@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-11-30T08:06:00.664210+00:00",
+  "generated_at": "2026-11-30T10:05:59.644143+00:00",
   "statistics": {
-    "total_files": 200611,
-    "total_size": 6577722026600,
-    "total_size_formatted": "5.98 TB",
+    "total_files": 200649,
+    "total_size": 6582352265724,
+    "total_size_formatted": "5.99 TB",
     "by_category": {
       "installer": {
-        "count": 186373,
-        "size": 5551360888247,
+        "count": 186409,
+        "size": 5555683484475,
         "size_formatted": "5.05 TB"
       },
       "other": {
-        "count": 8623,
-        "size": 39172987197,
+        "count": 8624,
+        "size": 39172992797,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -28,15 +28,15 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5487,
-        "size": 987152661835,
-        "size_formatted": "919.36 GB"
+        "count": 5488,
+        "size": 987460299131,
+        "size_formatted": "919.64 GB"
       }
     },
     "by_extension": {
-      ".deb": 185508,
-      ".gz": 4625,
-      ".dsc": 3662,
+      ".deb": 185544,
+      ".gz": 4626,
+      ".dsc": 3663,
       "no extension": 2299,
       ".bz2": 859,
       ".ddeb": 592,
@@ -45,7 +45,7 @@
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-11-30T08:06:00.571176+00:00"
+    "last_updated": "2026-11-30T10:05:59.548127+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -28617,7 +28617,7 @@
         "key": "qgis-api-doc.7z",
         "name": "qgis-api-doc.7z",
         "path": "",
-        "size": 3664282825,
+        "size": 3662492866,
         "size_formatted": "3.41 GB",
         "last_modified": "2026-04-26T02:52:59+00:00",
         "last_modified_timestamp": 1777171979,

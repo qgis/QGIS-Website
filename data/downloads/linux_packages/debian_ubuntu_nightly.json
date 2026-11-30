@@ -3,32 +3,32 @@
   "prefix": "",
   "distribution": "debian_ubuntu_nightly",
   "source_folder": "debian-nightly",
-  "generated_at": "2026-11-30T08:06:03.742732+00:00",
+  "generated_at": "2026-11-30T10:06:03.208800+00:00",
   "statistics": {
-    "total_files": 41214,
-    "total_size": 1580443006342,
+    "total_files": 41252,
+    "total_size": 1585075035425,
     "total_size_formatted": "1.44 TB",
     "by_category": {
       "other": {
-        "count": 1205,
-        "size": 70956562,
+        "count": 1206,
+        "size": 70962162,
         "size_formatted": "67.67 MB"
       },
       "archive": {
-        "count": 1080,
-        "size": 272631071014,
-        "size_formatted": "253.91 GB"
+        "count": 1081,
+        "size": 272940498269,
+        "size_formatted": "254.20 GB"
       },
       "installer": {
-        "count": 38929,
-        "size": 1307740978766,
+        "count": 38965,
+        "size": 1312063574994,
         "size_formatted": "1.19 TB"
       }
     },
     "by_extension": {
-      ".deb": 38929,
-      ".gz": 1027,
-      ".dsc": 935,
+      ".deb": 38965,
+      ".gz": 1028,
+      ".dsc": 936,
       "no extension": 217,
       ".bz2": 53,
       ".gpg": 33,
@@ -37,7 +37,7 @@
       ".d71472c4": 1,
       ".dd45f6c3": 1
     },
-    "last_updated": "2026-11-30T08:06:03.729339+00:00"
+    "last_updated": "2026-11-30T10:06:03.193726+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -4458,8 +4458,8 @@
                         "key": "debian-nightly/dists/sid/main/binary-amd64/Packages.bz2",
                         "name": "Packages.bz2",
                         "path": "dists/sid/main/binary-amd64",
-                        "size": 83090,
-                        "size_formatted": "81.14 KB",
+                        "size": 82921,
+                        "size_formatted": "80.98 KB",
                         "last_modified": "2026-04-26T02:47:30+00:00",
                         "last_modified_timestamp": 1777171650,
                         "extension": ".bz2",
@@ -4469,8 +4469,8 @@
                         "key": "debian-nightly/dists/sid/main/binary-amd64/Packages.gz",
                         "name": "Packages.gz",
                         "path": "dists/sid/main/binary-amd64",
-                        "size": 104698,
-                        "size_formatted": "102.24 KB",
+                        "size": 104722,
+                        "size_formatted": "102.27 KB",
                         "last_modified": "2026-04-26T02:47:30+00:00",
                         "last_modified_timestamp": 1777171650,
                         "extension": ".gz",
@@ -4510,8 +4510,8 @@
                         "key": "debian-nightly/dists/sid/main/binary-i386/Packages.bz2",
                         "name": "Packages.bz2",
                         "path": "dists/sid/main/binary-i386",
-                        "size": 74245,
-                        "size_formatted": "72.50 KB",
+                        "size": 74184,
+                        "size_formatted": "72.45 KB",
                         "last_modified": "2026-04-26T02:47:31+00:00",
                         "last_modified_timestamp": 1777171651,
                         "extension": ".bz2",
@@ -4521,8 +4521,8 @@
                         "key": "debian-nightly/dists/sid/main/binary-i386/Packages.gz",
                         "name": "Packages.gz",
                         "path": "dists/sid/main/binary-i386",
-                        "size": 93123,
-                        "size_formatted": "90.94 KB",
+                        "size": 93101,
+                        "size_formatted": "90.92 KB",
                         "last_modified": "2026-04-26T02:47:31+00:00",
                         "last_modified_timestamp": 1777171651,
                         "extension": ".gz",
@@ -4562,8 +4562,8 @@
                         "key": "debian-nightly/dists/sid/main/source/Sources.gz",
                         "name": "Sources.gz",
                         "path": "dists/sid/main/source",
-                        "size": 2187,
-                        "size_formatted": "2.14 KB",
+                        "size": 2179,
+                        "size_formatted": "2.13 KB",
                         "last_modified": "2026-04-26T02:47:31+00:00",
                         "last_modified_timestamp": 1777171651,
                         "extension": ".gz",
@@ -5559,8 +5559,8 @@
                         "key": "debian-nightly/dists/unstable/main/binary-amd64/Packages.bz2",
                         "name": "Packages.bz2",
                         "path": "dists/unstable/main/binary-amd64",
-                        "size": 83090,
-                        "size_formatted": "81.14 KB",
+                        "size": 82921,
+                        "size_formatted": "80.98 KB",
                         "last_modified": "2026-04-26T02:47:30+00:00",
                         "last_modified_timestamp": 1777171650,
                         "extension": ".bz2",
@@ -5570,8 +5570,8 @@
                         "key": "debian-nightly/dists/unstable/main/binary-amd64/Packages.gz",
                         "name": "Packages.gz",
                         "path": "dists/unstable/main/binary-amd64",
-                        "size": 104698,
-                        "size_formatted": "102.24 KB",
+                        "size": 104722,
+                        "size_formatted": "102.27 KB",
                         "last_modified": "2026-04-26T02:47:30+00:00",
                         "last_modified_timestamp": 1777171650,
                         "extension": ".gz",
@@ -5611,8 +5611,8 @@
                         "key": "debian-nightly/dists/unstable/main/binary-i386/Packages.bz2",
                         "name": "Packages.bz2",
                         "path": "dists/unstable/main/binary-i386",
-                        "size": 74245,
-                        "size_formatted": "72.50 KB",
+                        "size": 74184,
+                        "size_formatted": "72.45 KB",
                         "last_modified": "2026-04-26T02:47:31+00:00",
                         "last_modified_timestamp": 1777171651,
                         "extension": ".bz2",
@@ -5622,8 +5622,8 @@
                         "key": "debian-nightly/dists/unstable/main/binary-i386/Packages.gz",
                         "name": "Packages.gz",
                         "path": "dists/unstable/main/binary-i386",
-                        "size": 93123,
-                        "size_formatted": "90.94 KB",
+                        "size": 93101,
+                        "size_formatted": "90.92 KB",
                         "last_modified": "2026-04-26T02:47:31+00:00",
                         "last_modified_timestamp": 1777171651,
                         "extension": ".gz",
@@ -5663,8 +5663,8 @@
                         "key": "debian-nightly/dists/unstable/main/source/Sources.gz",
                         "name": "Sources.gz",
                         "path": "dists/unstable/main/source",
-                        "size": 2187,
-                        "size_formatted": "2.14 KB",
+                        "size": 2179,
+                        "size_formatted": "2.13 KB",
                         "last_modified": "2026-04-26T02:47:31+00:00",
                         "last_modified_timestamp": 1777171651,
                         "extension": ".gz",
@@ -20474,6 +20474,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-3d4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-3d4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 16984796,
+                        "size_formatted": "16.20 MB",
+                        "last_modified": "2026-11-30T09:22:42.866000+00:00",
+                        "last_modified_timestamp": 1796030562,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgis-analysis3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "name": "libqgis-analysis3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -35056,6 +35067,17 @@
                         "size_formatted": "34.22 MB",
                         "last_modified": "2026-11-30T06:16:48.485000+00:00",
                         "last_modified_timestamp": 1796019408,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-analysis4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-analysis4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 32613084,
+                        "size_formatted": "31.10 MB",
+                        "last_modified": "2026-11-30T09:22:51.240000+00:00",
+                        "last_modified_timestamp": 1796030571,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -49657,6 +49679,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-app4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-app4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 40050128,
+                        "size_formatted": "38.19 MB",
+                        "last_modified": "2026-11-30T09:22:54.262000+00:00",
+                        "last_modified_timestamp": 1796030574,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgis-core3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "name": "libqgis-core3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -64210,6 +64243,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-core4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-core4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 148769636,
+                        "size_formatted": "141.88 MB",
+                        "last_modified": "2026-11-30T09:23:34.644000+00:00",
+                        "last_modified_timestamp": 1796030614,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgis-customwidgets-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "name": "libqgis-customwidgets-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -76640,6 +76684,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-customwidgets_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-customwidgets_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5019892,
+                        "size_formatted": "4.79 MB",
+                        "last_modified": "2026-11-30T09:22:41.297000+00:00",
+                        "last_modified_timestamp": 1796030561,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgis-dev_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "name": "libqgis-dev_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -88604,6 +88659,17 @@
                         "size_formatted": "6.45 MB",
                         "last_modified": "2026-11-30T06:16:37.731000+00:00",
                         "last_modified_timestamp": 1796019397,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-dev_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-dev_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6784720,
+                        "size_formatted": "6.47 MB",
+                        "last_modified": "2026-11-30T09:22:42.010000+00:00",
+                        "last_modified_timestamp": 1796030562,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -103194,6 +103260,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-gui4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-gui4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 75002708,
+                        "size_formatted": "71.53 MB",
+                        "last_modified": "2026-11-30T09:23:07.467000+00:00",
+                        "last_modified_timestamp": 1796030587,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgis-native3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "name": "libqgis-native3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -117780,6 +117857,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-native4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-native4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4723832,
+                        "size_formatted": "4.50 MB",
+                        "last_modified": "2026-11-30T09:22:38.492000+00:00",
+                        "last_modified_timestamp": 1796030558,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgis-qt6-dev_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "name": "libqgis-qt6-dev_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -130305,6 +130393,17 @@
                         "size_formatted": "6.79 MB",
                         "last_modified": "2026-11-30T06:16:37.882000+00:00",
                         "last_modified_timestamp": 1796019397,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-quick_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-quick_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6848708,
+                        "size_formatted": "6.53 MB",
+                        "last_modified": "2026-11-30T09:22:39.294000+00:00",
+                        "last_modified_timestamp": 1796030559,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -144906,6 +145005,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgis-server4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgis-server4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7820844,
+                        "size_formatted": "7.46 MB",
+                        "last_modified": "2026-11-30T09:22:39.657000+00:00",
+                        "last_modified_timestamp": 1796030559,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgisgrass7-3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "name": "libqgisgrass7-3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -159503,6 +159613,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgisgrass8-4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgisgrass8-4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7680772,
+                        "size_formatted": "7.32 MB",
+                        "last_modified": "2026-11-30T09:22:39.615000+00:00",
+                        "last_modified_timestamp": 1796030559,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/libqgispython3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "name": "libqgispython3.13.0_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -174045,6 +174166,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/libqgispython4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "libqgispython4.5.0_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4576984,
+                        "size_formatted": "4.36 MB",
+                        "last_modified": "2026-11-30T09:22:38.506000+00:00",
+                        "last_modified_timestamp": 1796030558,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/python-qgis-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "name": "python-qgis-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "path": "pool/main/q/qgis",
@@ -184304,6 +184436,17 @@
                         "size_formatted": "4.05 MB",
                         "last_modified": "2026-11-30T06:16:36.809000+00:00",
                         "last_modified_timestamp": 1796019396,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/python-qgis-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "python-qgis-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251524,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-11-30T09:22:38.407000+00:00",
+                        "last_modified_timestamp": 1796030558,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -194593,6 +194736,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/python-qgis_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "python-qgis_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251520,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-11-30T09:22:38.530000+00:00",
+                        "last_modified_timestamp": 1796030558,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/python3-qgis-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "name": "python3-qgis-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "path": "pool/main/q/qgis",
@@ -204863,6 +205017,17 @@
                         "size_formatted": "6.24 MB",
                         "last_modified": "2026-11-30T06:16:39.297000+00:00",
                         "last_modified_timestamp": 1796019399,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/python3-qgis-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "python3-qgis-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6514880,
+                        "size_formatted": "6.21 MB",
+                        "last_modified": "2026-11-30T09:22:39.446000+00:00",
+                        "last_modified_timestamp": 1796030559,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -217297,6 +217462,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/python3-qgis_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "python3-qgis_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 75330480,
+                        "size_formatted": "71.84 MB",
+                        "last_modified": "2026-11-30T09:23:06.782000+00:00",
+                        "last_modified_timestamp": 1796030586,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-api-doc_3.99.0+git20250718+f78f5286a64+99sid_all.deb",
                         "name": "qgis-api-doc_3.99.0+git20250718+f78f5286a64+99sid_all.deb",
                         "path": "pool/main/q/qgis",
@@ -218888,6 +219064,17 @@
                         "size_formatted": "3.42 GB",
                         "last_modified": "2026-11-29T17:25:21.291000+00:00",
                         "last_modified_timestamp": 1795973121,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-api-doc_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "qgis-api-doc_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 3672318940,
+                        "size_formatted": "3.42 GB",
+                        "last_modified": "2026-11-30T09:30:39.452000+00:00",
+                        "last_modified_timestamp": 1796031039,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -229162,6 +229349,17 @@
                         "size_formatted": "29.28 MB",
                         "last_modified": "2026-11-30T06:16:48.502000+00:00",
                         "last_modified_timestamp": 1796019408,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "qgis-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 32520500,
+                        "size_formatted": "31.01 MB",
+                        "last_modified": "2026-11-30T09:22:50.949000+00:00",
+                        "last_modified_timestamp": 1796030570,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -241409,6 +241607,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-dbg_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-dbg_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251648,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-11-30T09:22:41.163000+00:00",
+                        "last_modified_timestamp": 1796030561,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-plugin-grass-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "name": "qgis-plugin-grass-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "path": "pool/main/q/qgis",
@@ -251690,6 +251899,17 @@
                         "size_formatted": "4.47 MB",
                         "last_modified": "2026-11-30T06:16:38.994000+00:00",
                         "last_modified_timestamp": 1796019398,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-plugin-grass-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "qgis-plugin-grass-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4687908,
+                        "size_formatted": "4.47 MB",
+                        "last_modified": "2026-11-30T09:22:41.468000+00:00",
+                        "last_modified_timestamp": 1796030561,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -264146,6 +264366,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-plugin-grass_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-plugin-grass_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 8574608,
+                        "size_formatted": "8.18 MB",
+                        "last_modified": "2026-11-30T09:22:43.188000+00:00",
+                        "last_modified_timestamp": 1796030563,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-provider-grass-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "name": "qgis-provider-grass-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -276576,6 +276807,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-provider-grass_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-provider-grass_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5863736,
+                        "size_formatted": "5.59 MB",
+                        "last_modified": "2026-11-30T09:22:43.670000+00:00",
+                        "last_modified_timestamp": 1796030563,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-providers-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "name": "qgis-providers-common_3.13.0+git20200223+13337b20cd+30disco_all.deb",
                         "path": "pool/main/q/qgis",
@@ -286857,6 +287099,17 @@
                         "size_formatted": "5.69 MB",
                         "last_modified": "2026-11-30T06:16:40.353000+00:00",
                         "last_modified_timestamp": 1796019400,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-providers-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "qgis-providers-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5813312,
+                        "size_formatted": "5.54 MB",
+                        "last_modified": "2026-11-30T09:22:43.799000+00:00",
+                        "last_modified_timestamp": 1796030563,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -299357,6 +299610,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-providers_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-providers_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 54705216,
+                        "size_formatted": "52.17 MB",
+                        "last_modified": "2026-11-30T09:23:02.159000+00:00",
+                        "last_modified_timestamp": 1796030582,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "name": "qgis-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -309814,6 +310078,17 @@
                         "size_formatted": "4.06 MB",
                         "last_modified": "2026-11-30T06:16:40.108000+00:00",
                         "last_modified_timestamp": 1796019400,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-quick-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "qgis-quick-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4254240,
+                        "size_formatted": "4.06 MB",
+                        "last_modified": "2026-11-30T09:22:43.921000+00:00",
+                        "last_modified_timestamp": 1796030563,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -321324,6 +321599,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-quick_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-quick_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251612,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-11-30T09:22:44.789000+00:00",
+                        "last_modified_timestamp": 1796030564,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-server-bin-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_all.deb",
                         "name": "qgis-server-bin-qt6_3.99.0+git20250723+ec5dcbc9496+41oracular_all.deb",
                         "path": "pool/main/q/qgis",
@@ -331697,6 +331983,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-bin_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "qgis-server-bin_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5071204,
+                        "size_formatted": "4.84 MB",
+                        "last_modified": "2026-11-30T09:22:45.335000+00:00",
+                        "last_modified_timestamp": 1796030565,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-server-common_3.17.0+git20201025+7a14973234+31eoan_amd64.deb",
                         "name": "qgis-server-common_3.17.0+git20201025+7a14973234+31eoan_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -342037,6 +342334,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "name": "qgis-server-common_4.5.0+git20261130+1fe8c088d4c+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5173864,
+                        "size_formatted": "4.93 MB",
+                        "last_modified": "2026-11-30T09:22:45.981000+00:00",
+                        "last_modified_timestamp": 1796030565,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-server-dummy_3.17.0+git20201025+7a14973234+31eoan_amd64.deb",
                         "name": "qgis-server-dummy_3.17.0+git20201025+7a14973234+31eoan_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -347709,6 +348017,17 @@
                         "size_formatted": "5.39 MB",
                         "last_modified": "2026-11-30T06:16:42.507000+00:00",
                         "last_modified_timestamp": 1796019402,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-landingpage_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-server-landingpage_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5539040,
+                        "size_formatted": "5.28 MB",
+                        "last_modified": "2026-11-30T09:22:46.166000+00:00",
+                        "last_modified_timestamp": 1796030566,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -360535,6 +360854,17 @@
                         "size_formatted": "5.33 MB",
                         "last_modified": "2026-11-30T06:16:42.595000+00:00",
                         "last_modified_timestamp": 1796019402,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-wcs_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-server-wcs_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5430252,
+                        "size_formatted": "5.18 MB",
+                        "last_modified": "2026-11-30T09:22:46.242000+00:00",
+                        "last_modified_timestamp": 1796030566,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -373420,6 +373750,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-wfs3_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-server-wfs3_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6566892,
+                        "size_formatted": "6.26 MB",
+                        "last_modified": "2026-11-30T09:22:47.512000+00:00",
+                        "last_modified_timestamp": 1796030567,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-server-wfs_3.17.0+git20201025+7a14973234+31eoan_amd64.deb",
                         "name": "qgis-server-wfs_3.17.0+git20201025+7a14973234+31eoan_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -385340,6 +385681,17 @@
                         "size_formatted": "7.29 MB",
                         "last_modified": "2026-11-30T06:16:43.751000+00:00",
                         "last_modified_timestamp": 1796019403,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-wfs_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-server-wfs_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7231672,
+                        "size_formatted": "6.90 MB",
+                        "last_modified": "2026-11-30T09:22:47.819000+00:00",
+                        "last_modified_timestamp": 1796030567,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -397737,6 +398089,17 @@
                         "size_formatted": "11.54 MB",
                         "last_modified": "2026-11-30T06:16:45.495000+00:00",
                         "last_modified_timestamp": 1796019405,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-wms_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-server-wms_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 11146176,
+                        "size_formatted": "10.63 MB",
+                        "last_modified": "2026-11-30T09:22:49.871000+00:00",
+                        "last_modified_timestamp": 1796030569,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -410171,6 +410534,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server-wmts_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-server-wmts_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5556004,
+                        "size_formatted": "5.30 MB",
+                        "last_modified": "2026-11-30T09:22:47.717000+00:00",
+                        "last_modified_timestamp": 1796030567,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly/pool/main/q/qgis/qgis-server_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "name": "qgis-server_3.13.0+git20200223+13337b20cd+30disco_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -422146,6 +422520,17 @@
                         "size_formatted": "4.05 MB",
                         "last_modified": "2026-11-30T06:16:48.631000+00:00",
                         "last_modified_timestamp": 1796019408,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis-server_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis-server_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251660,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-11-30T09:22:47.217000+00:00",
+                        "last_modified_timestamp": 1796030567,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -454728,6 +455113,39 @@
                         "size_formatted": "21.70 MB",
                         "last_modified": "2026-11-30T06:16:51.213000+00:00",
                         "last_modified_timestamp": 1796019411,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis_4.5.0+git20261130+1fe8c088d4c+99sid.dsc",
+                        "name": "qgis_4.5.0+git20261130+1fe8c088d4c+99sid.dsc",
+                        "path": "pool/main/q/qgis",
+                        "size": 5600,
+                        "size_formatted": "5.47 KB",
+                        "last_modified": "2026-11-30T09:22:46.242000+00:00",
+                        "last_modified_timestamp": 1796030566,
+                        "extension": ".dsc",
+                        "category": "other"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis_4.5.0+git20261130+1fe8c088d4c+99sid.tar.gz",
+                        "name": "qgis_4.5.0+git20261130+1fe8c088d4c+99sid.tar.gz",
+                        "path": "pool/main/q/qgis",
+                        "size": 309427727,
+                        "size_formatted": "295.09 MB",
+                        "last_modified": "2026-11-30T09:23:37.735000+00:00",
+                        "last_modified_timestamp": 1796030617,
+                        "extension": ".gz",
+                        "category": "archive"
+                      },
+                      {
+                        "key": "debian-nightly/pool/main/q/qgis/qgis_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "name": "qgis_4.5.0+git20261130+1fe8c088d4c+99sid_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 22163236,
+                        "size_formatted": "21.14 MB",
+                        "last_modified": "2026-11-30T09:22:54.942000+00:00",
+                        "last_modified_timestamp": 1796030574,
                         "extension": ".deb",
                         "category": "installer"
                       }
