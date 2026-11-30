@@ -16,7 +16,7 @@ QGIS as a Project is currently organised as an association legally based in Swit
 
 QGIS Organizational Structure
 
-The QGIS project is managed by the Board (3 members, legal representation) and the PSC which consists of 6 members.
+The QGIS project is managed by the Board (3 members, legal representation) and the PSC which consists of 7 members.
 
 Board
 ---------------------------------------
