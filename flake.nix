@@ -12,7 +12,7 @@
 
     # Fetch the Hugo theme submodule directly as a flake input
     qgis-website-theme = {
-      url = "github:qgis/QGIS-Hugo-Website-Theme/8ddbc7a9b617543058701a75d4fb03f25ce293d0";
+      url = "github:qgis/QGIS-Hugo-Website-Theme/15ad76aa99e78530c6825dcec54992cb78bd6f2b";
       flake = false; # it's not a flake, just a source tree
     };
   };

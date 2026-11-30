@@ -116,6 +116,10 @@
   translation: "Flagship membership"
 - id: largeMembership
   translation: "Large membership"
+- id: flagshipMembersThanks
+  translation: "Special thanks to our flagship members"
+- id: seeAllSustainingMembers
+  translation: "See all of our sustaining members"
 - id: downloadQGISForYourPlatform
   translation: "Download QGIS for your platform"
 - id: currentVersion
@@ -591,3 +595,15 @@
   translation: "Until {{ .Date }}"
 - id: organisationFromTo
   translation: "{{ .From }} to {{ .To }}"
+
+# Visual changelog category filter
+- id: changelogFilterByCategory
+  translation: "Filter by category"
+- id: changelogResetFilters
+  translation: "Reset filters"
+- id: changelogCount
+  translation: "Showing {{ .Showing }} of {{ .Total }} features"
+
+# Rich box GitHub link button
+- id: richBoxGithubLink
+  translation: "View on GitHub"
