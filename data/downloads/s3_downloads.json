@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-11-30T21:04:13.969846+00:00",
+  "generated_at": "2026-12-01T01:18:31.386141+00:00",
   "statistics": {
-    "total_files": 200649,
-    "total_size": 6582352265724,
-    "total_size_formatted": "5.99 TB",
+    "total_files": 200645,
+    "total_size": 6580220277022,
+    "total_size_formatted": "5.98 TB",
     "by_category": {
       "installer": {
-        "count": 186409,
-        "size": 5555683484475,
+        "count": 186407,
+        "size": 5553551495995,
         "size_formatted": "5.05 TB"
       },
       "other": {
-        "count": 8624,
-        "size": 39172992797,
+        "count": 8622,
+        "size": 39172992575,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -40,12 +40,12 @@
       "no extension": 2299,
       ".bz2": 859,
       ".ddeb": 592,
-      ".sha256sum": 590,
+      ".sha256sum": 588,
       ".exe": 391,
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-11-30T21:04:13.881488+00:00"
+    "last_updated": "2026-12-01T01:18:31.292833+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -9070,28 +9070,6 @@
             "children": [],
             "files": [
               {
-                "key": "windows/weekly/QGIS-Grids-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.msi",
-                "name": "QGIS-Grids-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.msi",
-                "path": "windows/weekly",
-                "size": 1463189504,
-                "size_formatted": "1.36 GB",
-                "last_modified": "2026-08-31T06:18:08.442000+00:00",
-                "last_modified_timestamp": 1788157088,
-                "extension": ".msi",
-                "category": "installer"
-              },
-              {
-                "key": "windows/weekly/QGIS-Grids-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.sha256sum",
-                "name": "QGIS-Grids-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.sha256sum",
-                "path": "windows/weekly",
-                "size": 114,
-                "size_formatted": "114.00 B",
-                "last_modified": "2026-08-31T06:14:11.395000+00:00",
-                "last_modified_timestamp": 1788156851,
-                "extension": ".sha256sum",
-                "category": "other"
-              },
-              {
                 "key": "windows/weekly/QGIS-Grids-OSGeo4W-4.3.0-1222-95f402b097c-1.msi",
                 "name": "QGIS-Grids-OSGeo4W-4.3.0-1222-95f402b097c-1.msi",
                 "path": "windows/weekly",
@@ -9176,28 +9154,6 @@
                 "size_formatted": "114.00 B",
                 "last_modified": "2026-10-23T10:11:33.804000+00:00",
                 "last_modified_timestamp": 1792750293,
-                "extension": ".sha256sum",
-                "category": "other"
-              },
-              {
-                "key": "windows/weekly/QGIS-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.msi",
-                "name": "QGIS-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.msi",
-                "path": "windows/weekly",
-                "size": 668798976,
-                "size_formatted": "637.82 MB",
-                "last_modified": "2026-08-31T07:33:51.009000+00:00",
-                "last_modified_timestamp": 1788161631,
-                "extension": ".msi",
-                "category": "installer"
-              },
-              {
-                "key": "windows/weekly/QGIS-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.sha256sum",
-                "name": "QGIS-OSGeo4W-4.3.0-1216-c4ac42b33b7-1.sha256sum",
-                "path": "windows/weekly",
-                "size": 108,
-                "size_formatted": "108.00 B",
-                "last_modified": "2026-08-31T07:32:03.903000+00:00",
-                "last_modified_timestamp": 1788161523,
                 "extension": ".sha256sum",
                 "category": "other"
               },
