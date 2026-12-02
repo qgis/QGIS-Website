@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-02T18:05:42.625714+00:00",
+  "generated_at": "2026-12-02T19:04:37.368554+00:00",
   "statistics": {
-    "total_files": 201310,
-    "total_size": 6535548950734,
-    "total_size_formatted": "5.94 TB",
+    "total_files": 201375,
+    "total_size": 6556776912242,
+    "total_size_formatted": "5.96 TB",
     "by_category": {
       "installer": {
-        "count": 187128,
-        "size": 5501749463137,
-        "size_formatted": "5.00 TB"
+        "count": 187175,
+        "size": 5522702878415,
+        "size_formatted": "5.02 TB"
       },
       "other": {
-        "count": 8542,
-        "size": 39173508511,
+        "count": 8559,
+        "size": 39173568325,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -28,24 +28,24 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5512,
-        "size": 994590489765,
-        "size_formatted": "926.28 GB"
+        "count": 5513,
+        "size": 994864976181,
+        "size_formatted": "926.54 GB"
       }
     },
     "by_extension": {
-      ".deb": 186361,
-      ".gz": 4650,
-      ".dsc": 3687,
+      ".deb": 186392,
+      ".gz": 4651,
+      ".dsc": 3688,
       "no extension": 2299,
       ".bz2": 859,
       ".ddeb": 592,
-      ".sha256sum": 544,
+      ".sha256sum": 560,
       ".gpg": 357,
       ".exe": 331,
       ".md5sum": 301
     },
-    "last_updated": "2026-12-02T18:05:42.529368+00:00"
+    "last_updated": "2026-12-02T19:04:37.269970+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -19700,6 +19700,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.30.3-1.msi",
+            "name": "QGIS-OSGeo4W-3.30.3-1.msi",
+            "path": "windows",
+            "size": 1222355456,
+            "size_formatted": "1.14 GB",
+            "last_modified": "2023-05-27T09:54:22+00:00",
+            "last_modified_timestamp": 1685181262,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.30.3-1.sha256sum",
             "name": "QGIS-OSGeo4W-3.30.3-1.sha256sum",
             "path": "windows",
@@ -19709,6 +19720,17 @@
             "last_modified_timestamp": 1685181279,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.32.0-1.msi",
+            "name": "QGIS-OSGeo4W-3.32.0-1.msi",
+            "path": "windows",
+            "size": 1231609856,
+            "size_formatted": "1.15 GB",
+            "last_modified": "2023-06-24T01:18:08+00:00",
+            "last_modified_timestamp": 1687569488,
+            "extension": ".msi",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.32.0-1.sha256sum",
@@ -19722,6 +19744,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.32.1-1.msi",
+            "name": "QGIS-OSGeo4W-3.32.1-1.msi",
+            "path": "windows",
+            "size": 1228976640,
+            "size_formatted": "1.14 GB",
+            "last_modified": "2023-07-24T16:40:22+00:00",
+            "last_modified_timestamp": 1690216822,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.32.1-1.sha256sum",
             "name": "QGIS-OSGeo4W-3.32.1-1.sha256sum",
             "path": "windows",
@@ -19731,6 +19764,17 @@
             "last_modified_timestamp": 1690216840,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.32.2-1.msi",
+            "name": "QGIS-OSGeo4W-3.32.2-1.msi",
+            "path": "windows",
+            "size": 1231697408,
+            "size_formatted": "1.15 GB",
+            "last_modified": "2023-08-18T16:14:52+00:00",
+            "last_modified_timestamp": 1692375292,
+            "extension": ".msi",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.32.2-1.sha256sum",
@@ -19744,6 +19788,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.32.3-1.msi",
+            "name": "QGIS-OSGeo4W-3.32.3-1.msi",
+            "path": "windows",
+            "size": 1245598208,
+            "size_formatted": "1.16 GB",
+            "last_modified": "2023-09-15T16:24:23+00:00",
+            "last_modified_timestamp": 1694795063,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.32.3-1.sha256sum",
             "name": "QGIS-OSGeo4W-3.32.3-1.sha256sum",
             "path": "windows",
@@ -19753,6 +19808,17 @@
             "last_modified_timestamp": 1694795078,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.0-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.0-1.msi",
+            "path": "windows",
+            "size": 1246257664,
+            "size_formatted": "1.16 GB",
+            "last_modified": "2023-10-27T18:50:33+00:00",
+            "last_modified_timestamp": 1698432633,
+            "extension": ".msi",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.34.0-1.sha256sum",
@@ -19766,6 +19832,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.34.0-2.msi",
+            "name": "QGIS-OSGeo4W-3.34.0-2.msi",
+            "path": "windows",
+            "size": 1246292480,
+            "size_formatted": "1.16 GB",
+            "last_modified": "2023-11-07T12:41:34+00:00",
+            "last_modified_timestamp": 1699360894,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.34.0-2.sha256sum",
             "name": "QGIS-OSGeo4W-3.34.0-2.sha256sum",
             "path": "windows",
@@ -19775,6 +19852,17 @@
             "last_modified_timestamp": 1699360910,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.1-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.1-1.msi",
+            "path": "windows",
+            "size": 1247287296,
+            "size_formatted": "1.16 GB",
+            "last_modified": "2023-11-24T17:23:22+00:00",
+            "last_modified_timestamp": 1700846602,
+            "extension": ".msi",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.34.1-1.sha256sum",
@@ -19788,6 +19876,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.34.1-2.msi",
+            "name": "QGIS-OSGeo4W-3.34.1-2.msi",
+            "path": "windows",
+            "size": 1247670784,
+            "size_formatted": "1.16 GB",
+            "last_modified": "2023-12-03T23:35:25+00:00",
+            "last_modified_timestamp": 1701646525,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.34.1-2.sha256sum",
             "name": "QGIS-OSGeo4W-3.34.1-2.sha256sum",
             "path": "windows",
@@ -19797,6 +19896,17 @@
             "last_modified_timestamp": 1701646540,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.10-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.10-1.msi",
+            "path": "windows",
+            "size": 1272696832,
+            "size_formatted": "1.19 GB",
+            "last_modified": "2024-08-16T19:30:43+00:00",
+            "last_modified_timestamp": 1723836643,
+            "extension": ".msi",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.34.10-1.sha256sum",
@@ -19810,6 +19920,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.34.11-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.11-1.msi",
+            "path": "windows",
+            "size": 1273032704,
+            "size_formatted": "1.19 GB",
+            "last_modified": "2024-09-13T14:06:09+00:00",
+            "last_modified_timestamp": 1726236369,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.34.11-1.sha256sum",
             "name": "QGIS-OSGeo4W-3.34.11-1.sha256sum",
             "path": "windows",
@@ -19819,6 +19940,17 @@
             "last_modified_timestamp": 1726236379,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.12-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.12-1.msi",
+            "path": "windows",
+            "size": 1327403008,
+            "size_formatted": "1.24 GB",
+            "last_modified": "2024-10-28T11:31:02+00:00",
+            "last_modified_timestamp": 1730115062,
+            "extension": ".msi",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.34.12-1.sha256sum",
@@ -19832,6 +19964,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.34.13-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.13-1.msi",
+            "path": "windows",
+            "size": 1315512320,
+            "size_formatted": "1.23 GB",
+            "last_modified": "2024-11-23T03:50:28+00:00",
+            "last_modified_timestamp": 1732333828,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.34.13-1.sha256sum",
             "name": "QGIS-OSGeo4W-3.34.13-1.sha256sum",
             "path": "windows",
@@ -19843,6 +19986,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.34.14-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.14-1.msi",
+            "path": "windows",
+            "size": 1315545088,
+            "size_formatted": "1.23 GB",
+            "last_modified": "2024-12-20T20:28:50+00:00",
+            "last_modified_timestamp": 1734726530,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.34.14-1.sha256sum",
             "name": "QGIS-OSGeo4W-3.34.14-1.sha256sum",
             "path": "windows",
@@ -19852,6 +20006,17 @@
             "last_modified_timestamp": 1734726539,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.15-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.15-1.msi",
+            "path": "windows",
+            "size": 1323724800,
+            "size_formatted": "1.23 GB",
+            "last_modified": "2025-01-26T10:47:41+00:00",
+            "last_modified_timestamp": 1737888461,
+            "extension": ".msi",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.34.15-1.sha256sum",
@@ -19872,6 +20037,193 @@
             "size_formatted": "93.00 B",
             "last_modified": "2025-01-26T00:02:41+00:00",
             "last_modified_timestamp": 1737849761,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.2-1.msi",
+            "name": "QGIS-OSGeo4W-3.34.2-1.msi",
+            "path": "windows",
+            "size": 1247727104,
+            "size_formatted": "1.16 GB",
+            "last_modified": "2023-12-23T16:20:24+00:00",
+            "last_modified_timestamp": 1703348424,
+            "extension": ".msi",
+            "category": "installer"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.2-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.2-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2023-12-23T16:20:44+00:00",
+            "last_modified_timestamp": 1703348444,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.3-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.3-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-01-19T16:29:28+00:00",
+            "last_modified_timestamp": 1705681768,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.4-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.4-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-02-25T01:29:34+00:00",
+            "last_modified_timestamp": 1708824574,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.5-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.5-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-03-22T22:40:13+00:00",
+            "last_modified_timestamp": 1711147213,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.6-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.6-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-04-19T19:34:42+00:00",
+            "last_modified_timestamp": 1713555282,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.7-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.7-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-05-21T03:15:46+00:00",
+            "last_modified_timestamp": 1716261346,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.7-2.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.7-2.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-05-30T18:36:39+00:00",
+            "last_modified_timestamp": 1717094199,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.8-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.8-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-06-21T17:31:44+00:00",
+            "last_modified_timestamp": 1718991104,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.34.9-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.34.9-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-07-21T23:16:57+00:00",
+            "last_modified_timestamp": 1721603817,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.36.0-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.36.0-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-02-25T00:12:38+00:00",
+            "last_modified_timestamp": 1708819958,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.36.1-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.36.1-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-03-22T21:39:33+00:00",
+            "last_modified_timestamp": 1711143573,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.36.2-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.36.2-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-04-19T18:15:49+00:00",
+            "last_modified_timestamp": 1713550549,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.36.3-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.36.3-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-05-21T01:56:41+00:00",
+            "last_modified_timestamp": 1716256601,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.36.3-2.sha256sum",
+            "name": "QGIS-OSGeo4W-3.36.3-2.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-05-30T17:43:40+00:00",
+            "last_modified_timestamp": 1717091020,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.38.0-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.38.0-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-06-21T16:29:05+00:00",
+            "last_modified_timestamp": 1718987345,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.38.1-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.38.1-1.sha256sum",
+            "path": "windows",
+            "size": 92,
+            "size_formatted": "92.00 B",
+            "last_modified": "2024-07-21T22:13:44+00:00",
+            "last_modified_timestamp": 1721600024,
             "extension": ".sha256sum",
             "category": "other"
           },
