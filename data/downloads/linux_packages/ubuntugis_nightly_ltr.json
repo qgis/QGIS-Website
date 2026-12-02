@@ -3,32 +3,32 @@
   "prefix": "",
   "distribution": "ubuntugis_nightly_ltr",
   "source_folder": "ubuntugis-nightly-ltr",
-  "generated_at": "2026-12-02T12:06:08.780272+00:00",
+  "generated_at": "2026-12-02T15:05:25.738762+00:00",
   "statistics": {
-    "total_files": 5583,
-    "total_size": 149904913017,
-    "total_size_formatted": "139.61 GB",
+    "total_files": 5616,
+    "total_size": 150923086936,
+    "total_size_formatted": "140.56 GB",
     "by_category": {
       "other": {
-        "count": 197,
-        "size": 23628122,
-        "size_formatted": "22.53 MB"
+        "count": 198,
+        "size": 23682929,
+        "size_formatted": "22.59 MB"
       },
       "archive": {
-        "count": 159,
-        "size": 33777275317,
-        "size_formatted": "31.46 GB"
+        "count": 160,
+        "size": 34051691249,
+        "size_formatted": "31.71 GB"
       },
       "installer": {
-        "count": 5227,
-        "size": 116104009578,
-        "size_formatted": "108.13 GB"
+        "count": 5258,
+        "size": 116847712758,
+        "size_formatted": "108.82 GB"
       }
     },
     "by_extension": {
-      ".deb": 5227,
-      ".gz": 148,
-      ".dsc": 130,
+      ".deb": 5258,
+      ".gz": 149,
+      ".dsc": 131,
       "no extension": 45,
       ".bz2": 11,
       ".db": 7,
@@ -37,7 +37,7 @@
       ".sh": 1,
       ".d71472c4": 1
     },
-    "last_updated": "2026-12-02T12:06:08.778566+00:00"
+    "last_updated": "2026-12-02T15:05:25.736706+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -161,8 +161,8 @@
             "key": "ubuntugis-nightly-ltr/db/packages.db",
             "name": "packages.db",
             "path": "db",
-            "size": 9908224,
-            "size_formatted": "9.45 MB",
+            "size": 9940992,
+            "size_formatted": "9.48 MB",
             "last_modified": "2026-04-23T14:16:14+00:00",
             "last_modified_timestamp": 1776953774,
             "extension": ".db",
@@ -194,8 +194,8 @@
             "key": "ubuntugis-nightly-ltr/db/references.db",
             "name": "references.db",
             "path": "db",
-            "size": 565248,
-            "size_formatted": "552.00 KB",
+            "size": 569344,
+            "size_formatted": "556.00 KB",
             "last_modified": "2026-04-23T14:16:14+00:00",
             "last_modified_timestamp": 1776953774,
             "extension": ".db",
@@ -709,8 +709,8 @@
                         "key": "ubuntugis-nightly-ltr/dists/noble/main/binary-amd64/Packages",
                         "name": "Packages",
                         "path": "dists/noble/main/binary-amd64",
-                        "size": 1586807,
-                        "size_formatted": "1.51 MB",
+                        "size": 1599532,
+                        "size_formatted": "1.53 MB",
                         "last_modified": "2026-04-23T14:16:16+00:00",
                         "last_modified_timestamp": 1776953776,
                         "extension": "",
@@ -720,8 +720,8 @@
                         "key": "ubuntugis-nightly-ltr/dists/noble/main/binary-amd64/Packages.bz2",
                         "name": "Packages.bz2",
                         "path": "dists/noble/main/binary-amd64",
-                        "size": 190304,
-                        "size_formatted": "185.84 KB",
+                        "size": 191848,
+                        "size_formatted": "187.35 KB",
                         "last_modified": "2026-04-23T14:16:16+00:00",
                         "last_modified_timestamp": 1776953776,
                         "extension": ".bz2",
@@ -731,8 +731,8 @@
                         "key": "ubuntugis-nightly-ltr/dists/noble/main/binary-amd64/Packages.gz",
                         "name": "Packages.gz",
                         "path": "dists/noble/main/binary-amd64",
-                        "size": 231449,
-                        "size_formatted": "226.02 KB",
+                        "size": 233309,
+                        "size_formatted": "227.84 KB",
                         "last_modified": "2026-04-23T14:16:16+00:00",
                         "last_modified_timestamp": 1776953776,
                         "extension": ".gz",
@@ -772,7 +772,7 @@
                         "key": "ubuntugis-nightly-ltr/dists/noble/main/source/Sources.gz",
                         "name": "Sources.gz",
                         "path": "dists/noble/main/source",
-                        "size": 2658,
+                        "size": 2664,
                         "size_formatted": "2.60 KB",
                         "last_modified": "2026-04-23T14:16:16+00:00",
                         "last_modified_timestamp": 1776953776,
@@ -4005,6 +4005,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-3d3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-3d3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 21618510,
+                        "size_formatted": "20.62 MB",
+                        "last_modified": "2026-12-02T14:39:57.403000+00:00",
+                        "last_modified_timestamp": 1796222397,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-3d3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgis-3d3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -6872,6 +6883,17 @@
                         "size_formatted": "66.78 MB",
                         "last_modified": "2026-12-02T11:09:25.958000+00:00",
                         "last_modified_timestamp": 1796209765,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-analysis3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-analysis3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 72440916,
+                        "size_formatted": "69.09 MB",
+                        "last_modified": "2026-12-02T14:40:12.578000+00:00",
+                        "last_modified_timestamp": 1796222412,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -9747,6 +9769,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-app3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-app3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 66564254,
+                        "size_formatted": "63.48 MB",
+                        "last_modified": "2026-12-02T14:40:10.199000+00:00",
+                        "last_modified_timestamp": 1796222410,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-app3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgis-app3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -12618,6 +12651,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-core3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-core3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 164232496,
+                        "size_formatted": "156.62 MB",
+                        "last_modified": "2026-12-02T14:40:48.335000+00:00",
+                        "last_modified_timestamp": 1796222448,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-core3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgis-core3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -14092,6 +14136,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-customwidgets_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-customwidgets_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5823032,
+                        "size_formatted": "5.55 MB",
+                        "last_modified": "2026-12-02T14:39:39.786000+00:00",
+                        "last_modified_timestamp": 1796222379,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-customwidgets_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgis-customwidgets_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -15562,6 +15617,17 @@
                         "size_formatted": "6.96 MB",
                         "last_modified": "2026-12-02T11:09:02.929000+00:00",
                         "last_modified_timestamp": 1796209742,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-dev_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-dev_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7288944,
+                        "size_formatted": "6.95 MB",
+                        "last_modified": "2026-12-02T14:39:41.087000+00:00",
+                        "last_modified_timestamp": 1796222381,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -18437,6 +18503,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-gui3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-gui3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 127688208,
+                        "size_formatted": "121.77 MB",
+                        "last_modified": "2026-12-02T14:40:36.235000+00:00",
+                        "last_modified_timestamp": 1796222436,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-gui3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgis-gui3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -21260,6 +21337,17 @@
                         "size_formatted": "4.08 MB",
                         "last_modified": "2026-12-02T11:09:01.612000+00:00",
                         "last_modified_timestamp": 1796209741,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-native3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-native3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4265458,
+                        "size_formatted": "4.07 MB",
+                        "last_modified": "2026-12-02T14:39:46.820000+00:00",
+                        "last_modified_timestamp": 1796222386,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -24179,6 +24267,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-server3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgis-server3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 10151024,
+                        "size_formatted": "9.68 MB",
+                        "last_modified": "2026-12-02T14:39:48.928000+00:00",
+                        "last_modified_timestamp": 1796222388,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgis-server3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgis-server3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -27061,6 +27160,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgisgrass8-3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgisgrass8-3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6510172,
+                        "size_formatted": "6.21 MB",
+                        "last_modified": "2026-12-02T14:39:41.404000+00:00",
+                        "last_modified_timestamp": 1796222381,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgisgrass8-3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgisgrass8-3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -29932,6 +30042,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgispython3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "libqgispython3.44.16_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4216432,
+                        "size_formatted": "4.02 MB",
+                        "last_modified": "2026-12-02T14:39:46.353000+00:00",
+                        "last_modified_timestamp": 1796222386,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/libqgispython3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "libqgispython3.44.8_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -31358,6 +31479,17 @@
                         "size_formatted": "3.74 MB",
                         "last_modified": "2026-12-02T11:09:01.743000+00:00",
                         "last_modified_timestamp": 1796209741,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/python-qgis-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "name": "python-qgis-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 3910776,
+                        "size_formatted": "3.73 MB",
+                        "last_modified": "2026-12-02T14:39:51.014000+00:00",
+                        "last_modified_timestamp": 1796222391,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -32814,6 +32946,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/python-qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "name": "python-qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 3910762,
+                        "size_formatted": "3.73 MB",
+                        "last_modified": "2026-12-02T14:39:50.748000+00:00",
+                        "last_modified_timestamp": 1796222390,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/python-qgis_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_all.deb",
                         "name": "python-qgis_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_all.deb",
                         "path": "pool/main/q/qgis",
@@ -34218,6 +34361,17 @@
                         "size_formatted": "6.84 MB",
                         "last_modified": "2026-12-02T11:09:03.279000+00:00",
                         "last_modified_timestamp": 1796209743,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/python3-qgis-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "name": "python3-qgis-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7171008,
+                        "size_formatted": "6.84 MB",
+                        "last_modified": "2026-12-02T14:39:49.262000+00:00",
+                        "last_modified_timestamp": 1796222389,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -35652,6 +35806,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/python3-qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "python3-qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 63920710,
+                        "size_formatted": "60.96 MB",
+                        "last_modified": "2026-12-02T14:40:10.448000+00:00",
+                        "last_modified_timestamp": 1796222410,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/python3-qgis_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "python3-qgis_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -37082,6 +37247,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "name": "qgis-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 29297652,
+                        "size_formatted": "27.94 MB",
+                        "last_modified": "2026-12-02T14:39:57.724000+00:00",
+                        "last_modified_timestamp": 1796222397,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-common_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_all.deb",
                         "name": "qgis-common_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_all.deb",
                         "path": "pool/main/q/qgis",
@@ -38453,6 +38629,17 @@
                         "size_formatted": "3.74 MB",
                         "last_modified": "2026-12-02T11:09:09.855000+00:00",
                         "last_modified_timestamp": 1796209749,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-dbg_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-dbg_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 3910900,
+                        "size_formatted": "3.73 MB",
+                        "last_modified": "2026-12-02T14:39:48.168000+00:00",
+                        "last_modified_timestamp": 1796222388,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -39916,6 +40103,17 @@
                         "size_formatted": "4.16 MB",
                         "last_modified": "2026-12-02T11:09:10.513000+00:00",
                         "last_modified_timestamp": 1796209750,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-plugin-grass-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "name": "qgis-plugin-grass-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4349732,
+                        "size_formatted": "4.15 MB",
+                        "last_modified": "2026-12-02T14:39:48.835000+00:00",
+                        "last_modified_timestamp": 1796222388,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -41394,6 +41592,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-plugin-grass_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-plugin-grass_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7380976,
+                        "size_formatted": "7.04 MB",
+                        "last_modified": "2026-12-02T14:39:50.213000+00:00",
+                        "last_modified_timestamp": 1796222390,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-plugin-grass_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "qgis-plugin-grass_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -42868,6 +43077,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-provider-grass_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-provider-grass_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5201526,
+                        "size_formatted": "4.96 MB",
+                        "last_modified": "2026-12-02T14:39:49.539000+00:00",
+                        "last_modified_timestamp": 1796222389,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-provider-grass_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "qgis-provider-grass_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -44294,6 +44514,17 @@
                         "size_formatted": "5.35 MB",
                         "last_modified": "2026-12-02T11:09:11.539000+00:00",
                         "last_modified_timestamp": 1796209751,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-providers-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "name": "qgis-providers-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5620608,
+                        "size_formatted": "5.36 MB",
+                        "last_modified": "2026-12-02T14:39:50.883000+00:00",
+                        "last_modified_timestamp": 1796222390,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -45772,6 +46003,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-providers_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-providers_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 58507460,
+                        "size_formatted": "55.80 MB",
+                        "last_modified": "2026-12-02T14:40:11.612000+00:00",
+                        "last_modified_timestamp": 1796222411,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-providers_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "qgis-providers_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -47176,6 +47418,17 @@
                         "size_formatted": "4.60 MB",
                         "last_modified": "2026-12-02T11:09:11.347000+00:00",
                         "last_modified_timestamp": 1796209751,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server-common_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4815858,
+                        "size_formatted": "4.59 MB",
+                        "last_modified": "2026-12-02T14:39:51.398000+00:00",
+                        "last_modified_timestamp": 1796222391,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -48709,6 +48962,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-landingpage_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server-landingpage_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5085604,
+                        "size_formatted": "4.85 MB",
+                        "last_modified": "2026-12-02T14:39:51.670000+00:00",
+                        "last_modified_timestamp": 1796222391,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-landingpage_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "qgis-server-landingpage_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -50113,6 +50377,17 @@
                         "size_formatted": "4.65 MB",
                         "last_modified": "2026-12-02T11:09:12.044000+00:00",
                         "last_modified_timestamp": 1796209752,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-wcs_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server-wcs_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4853660,
+                        "size_formatted": "4.63 MB",
+                        "last_modified": "2026-12-02T14:39:51.834000+00:00",
+                        "last_modified_timestamp": 1796222391,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -51525,6 +51800,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-wfs3_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server-wfs3_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5341718,
+                        "size_formatted": "5.09 MB",
+                        "last_modified": "2026-12-02T14:39:52.618000+00:00",
+                        "last_modified_timestamp": 1796222392,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-wfs3_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "qgis-server-wfs3_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -52929,6 +53215,17 @@
                         "size_formatted": "5.87 MB",
                         "last_modified": "2026-12-02T11:09:13.737000+00:00",
                         "last_modified_timestamp": 1796209753,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-wfs_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server-wfs_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6236282,
+                        "size_formatted": "5.95 MB",
+                        "last_modified": "2026-12-02T14:39:52.967000+00:00",
+                        "last_modified_timestamp": 1796222392,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -54341,6 +54638,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-wms_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server-wms_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 9027670,
+                        "size_formatted": "8.61 MB",
+                        "last_modified": "2026-12-02T14:39:54.571000+00:00",
+                        "last_modified_timestamp": 1796222394,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-wms_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "name": "qgis-server-wms_3.44.8+git20260309+41eafdbaa25+36jammy-ubuntugis_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -55745,6 +56053,17 @@
                         "size_formatted": "4.84 MB",
                         "last_modified": "2026-12-02T11:09:13.922000+00:00",
                         "last_modified_timestamp": 1796209753,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server-wmts_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server-wmts_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5056668,
+                        "size_formatted": "4.82 MB",
+                        "last_modified": "2026-12-02T14:39:53.348000+00:00",
+                        "last_modified_timestamp": 1796222393,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -57219,6 +57538,17 @@
                         "size_formatted": "3.74 MB",
                         "last_modified": "2026-12-02T11:09:13.663000+00:00",
                         "last_modified_timestamp": 1796209753,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis-server_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis-server_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 3910742,
+                        "size_formatted": "3.73 MB",
+                        "last_modified": "2026-12-02T14:39:52.750000+00:00",
+                        "last_modified_timestamp": 1796222392,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -61157,6 +61487,39 @@
                         "size_formatted": "14.71 MB",
                         "last_modified": "2026-12-02T11:09:18.363000+00:00",
                         "last_modified_timestamp": 1796209758,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis.dsc",
+                        "name": "qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis.dsc",
+                        "path": "pool/main/q/qgis",
+                        "size": 5218,
+                        "size_formatted": "5.10 KB",
+                        "last_modified": "2026-12-02T14:39:52.138000+00:00",
+                        "last_modified_timestamp": 1796222392,
+                        "extension": ".dsc",
+                        "category": "other"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis.tar.gz",
+                        "name": "qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis.tar.gz",
+                        "path": "pool/main/q/qgis",
+                        "size": 274412522,
+                        "size_formatted": "261.70 MB",
+                        "last_modified": "2026-12-02T14:40:32.183000+00:00",
+                        "last_modified_timestamp": 1796222432,
+                        "extension": ".gz",
+                        "category": "archive"
+                      },
+                      {
+                        "key": "ubuntugis-nightly-ltr/pool/main/q/qgis/qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "name": "qgis_3.44.16+git20261202+549eb301b24+40noble-ubuntugis_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 15393422,
+                        "size_formatted": "14.68 MB",
+                        "last_modified": "2026-12-02T14:39:58.316000+00:00",
+                        "last_modified_timestamp": 1796222398,
                         "extension": ".deb",
                         "category": "installer"
                       },
