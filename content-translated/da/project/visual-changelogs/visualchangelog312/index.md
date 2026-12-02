@@ -479,7 +479,7 @@ The drag\'n\'drop form designer has received some nice UX improvements
 This feature was funded by QGIS.org bugfixing
 
 This feature was developed by [Denis Rouzaud, OPENGIS.ch](https://opengis.ch)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Support for displaying WMTS legend graphics in layer tree
 We added support for displaying WMTS legend graphics directly in the layer tree, as is already the case with WMS legend graphics.
 

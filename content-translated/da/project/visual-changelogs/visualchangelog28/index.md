@@ -147,7 +147,7 @@ There is a new snapping mode : **snap to all layers** which makes it quick to en
 **This feature was developed by:** [Lutra Consulting](http://www.lutraconsulting.co.uk/)
 
 ![](images/entries/8454af2743154585eb82325ab2694e50e7d9efcd.webp)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Show rule-based renderer\'s legend as a tree
 Advanced users who leverage QGIS\'s rule based renderer system will be pleased to see that the rules are now presented as a tree in the legend. Better still, each node in the **tree** can be **toggled on/off** individually providing for great flexibility in which sublayers get rendered in your map.
 

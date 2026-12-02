@@ -1,13 +1,14 @@
 ---
-AnnouncementLinkText: Өзгерістер журналын қарау
-AnnouncementText: Жаңа мүмкіндіктермен, жақсартулармен және осы шығарылымды ерекше
-  ететін жаңалықтармен танысыңыз.
-AnnouncementTitle: шықты!
+AnnouncementEndDate: '2026-12-20'
+AnnouncementLink: project/visual-changelogs/visualchangelog44/
+AnnouncementLinkText: Find out what's new
+AnnouncementTitle: QGIS 4.4 is here!
+AnnouncementVideoId: _bGc5CPNpNs
 Badge: img/badges/dpg-badge.png
 BadgeLink: https://blog.qgis.org/2025/02/08/qgis-recognized-as-digital-public-good/
 ButtonLink: download/
 ButtonText: Жүктеп алу
-HasAnnouncement: false
+HasAnnouncement: true
 HasBanner: true
 HeroImage: img/hegobg1.webp
 LabelText: Еркін және ашық бастапқы кодты

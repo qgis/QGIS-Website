@@ -31,7 +31,7 @@ Vous trouverez la documentation relative à chaque version à support à long te
 
 {{<language-select >}}
 
-{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS testing (>|ltrversion|)" tab3="Versions archivés" tab4="Protection des données" >}}
+{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS |version|" tab3="QGIS testing (>|version|)" tab4="Versions archivés" tab5="Protection des données" >}}
 
 {{<tab-content-start tab="1" >}}
 
@@ -69,6 +69,40 @@ Vous trouverez la documentation relative à chaque version à support à long te
 
 {{<tab-content-start tab="2" >}}
 
+**For users (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Desktop User Guide — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS Training manual — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="Introduction en douceur à GIS — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Server Guide — <lang>" >}}
+
+**Pour écrire la documentation (QGIS {{< param "ltrversion" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="Recommandations pour la documentation — <lang>" >}}
+
+**Pour développer (QGIS {{< param "ltrversion" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS cookbook (for plugins and scripting) — <lang>" >}}
+
+{{<rich-list listLink="https://qgis.org/pyqgis/|version|/" layoutClass="inline-block" listTitle="PyQGIS - Documentation de l'API Python de QGIS" >}}
+
+{{<rich-list listLink="https://qgis.org/api/|version|/" layoutClass="inline-block" listTitle="Documentation de l'API C++" >}}
+
+{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|version|/INSTALL.md" layoutClass="inline-block" listTitle="Créer QGIS depuis le code source" >}}
+
+**Pour télécharger (QGIS {{< param "ltrversion" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/pdf" layoutClass="inline-block" listTitle="PDF des manuels" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/zip" layoutClass="inline-block" listTitle="Zip des manuels en HTML" >}}
+
+{{<tab-content-end >}}
+
+{{<tab-content-start tab="3" >}}
+
 We are still updating (not translating yet) the documentation for releases newer than QGIS {{< param "ltrversion" >}}. We call this version 'QGIS Testing' and the documentation can be found here:
 
 **Pour les utilisateurs (version de test de QGIS):**
@@ -103,7 +137,7 @@ We are still updating (not translating yet) the documentation for releases newer
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="3" >}}
+{{<tab-content-start tab="4" >}}
 
 {{<rich-list listLink="https://docs.qgis.org/3.40/<lang>" layoutClass="inline-block link-with-language" listTitle="Documentation QGIS 3.40 — <lang>" >}}
 
@@ -123,7 +157,7 @@ We are still updating (not translating yet) the documentation for releases newer
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="4" >}}
+{{<tab-content-start tab="5" >}}
 
 Conformément au RGPD et aux réglementations applicables en matière de protection des données, nous mettons à votre disposition les documents suivants :
 

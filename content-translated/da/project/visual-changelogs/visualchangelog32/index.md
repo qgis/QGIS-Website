@@ -281,7 +281,7 @@ QGIS 3.2 introduces drill-down (cascading) form support, where the values availa
 This feature was funded by Grant Boxer, NaturalGIS, Tudor Bărăscu, NotioGIS, République et canton de Neuchâtel, Arpa Piemonte, Nelson Silva, QGIS Danish User Group, Bo Victor Thomsen and Lene Fischer, North River Geographic
 
 This feature was developed by [Alessandro Pasotti (North Road)](https://north-road.com)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Optional text on top of symbols for vector layers
 This feature allows users to add extra information to the symbols in the legend.
 

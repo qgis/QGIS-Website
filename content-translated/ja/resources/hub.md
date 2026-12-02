@@ -31,7 +31,7 @@ QGISには充実したドキュメントが揃っています。ユーザーマ�
 
 {{<language-select >}}
 
-{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS testing (>|ltrversion|)" tab3="過去のリリース" tab4="データ保護" >}}
+{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS |version|" tab3="QGIS testing (>|version|)" tab4="過去のリリース" tab5="データ保護" >}}
 
 {{<tab-content-start tab="1" >}}
 
@@ -69,6 +69,40 @@ QGISには充実したドキュメントが揃っています。ユーザーマ�
 
 {{<tab-content-start tab="2" >}}
 
+**For users (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="デスクトップユーザーガイド — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS トレーニングマニュアル — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="GISのやさしい入門 — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="サーバーガイド — <lang>" >}}
+
+**For documentation writers (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="ドキュメンテーションガイドライン — <lang>" >}}
+
+**For developers (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS クックブック (プラグインとスクリプティング用) — <lang>" >}}
+
+{{<rich-list listLink="https://qgis.org/pyqgis/|version|/" layoutClass="inline-block" listTitle="PyQGIS - QGIS Python API ドキュメント" >}}
+
+{{<rich-list listLink="https://qgis.org/api/|version|/" layoutClass="inline-block" listTitle="C++ API ドキュメンテーション" >}}
+
+{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|version|/INSTALL.md" layoutClass="inline-block" listTitle="ソースからの QGIS ビルド" >}}
+
+**For download (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/pdf" layoutClass="inline-block" listTitle="PDF 版マニュアル" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/zip" layoutClass="inline-block" listTitle="HTML (zip) 版マニュアル" >}}
+
+{{<tab-content-end >}}
+
+{{<tab-content-start tab="3" >}}
+
 We are still updating (not translating yet) the documentation for releases newer than QGIS {{< param "ltrversion" >}}. We call this version 'QGIS Testing' and the documentation can be found here:
 
 **ユーザー向け (QGIS testing):**
@@ -103,7 +137,7 @@ We are still updating (not translating yet) the documentation for releases newer
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="3" >}}
+{{<tab-content-start tab="4" >}}
 
 {{<rich-list listLink="https://docs.qgis.org/3.40/<lang>" layoutClass="inline-block link-with-language" listTitle="QGIS 3.40 文書 — <lang>" >}}
 
@@ -123,7 +157,7 @@ We are still updating (not translating yet) the documentation for releases newer
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="4" >}}
+{{<tab-content-start tab="5" >}}
 
 GDPRおよび関連するデータ保護法規に基づき、以下のドキュメントをご用意しています:
 

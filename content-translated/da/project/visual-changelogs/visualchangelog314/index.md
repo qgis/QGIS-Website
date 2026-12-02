@@ -814,7 +814,7 @@ Note: the final label is **Force hide form on add feature**
 This feature was funded by [ARPA Piemonte](http://www.arpa.piemonte.it/)
 
 This feature was developed by [Alessandro Pasotti](https://www.itopen.it)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Added move to bottom in layertreeview context menu
 Moving around layers on big projects was made easier with *Move to top* but one still had to manually move basemaps to the bottom of the layer list, a cumbersome task in big layer trees. This feature adds a *Move to bottom* option to the layer tree context menu that works in the same way as Move to top.
 
@@ -864,7 +864,7 @@ With this feature we added a large collection of random number raster generation
 1. Opret tilfældigt rasterlag (binominal fordeling)
 2. Opret tilfældigt rasterlag (eksponentiel fordeling)
 3. Opret tilfældigt rasterlag (gammafordeling)
-4. Create random raster layer (negative binomial distribution)
+4. Opret tilfældigt rasterlag (negativ binomialfordeling)
 5. Opret tilfældigt rasterlag (normal fordeling)
 6. Opret tilfældigt rasterlag (poisson fordeling)
 7. Opret tilfældigt rasterlag (uniform fordeling)

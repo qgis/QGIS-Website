@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2023-04-04'
 description: Dear QGIS Community, We are very pleased to announce that this year’s

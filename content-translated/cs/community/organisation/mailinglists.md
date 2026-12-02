@@ -12,19 +12,19 @@ We communicate on mailing lists divided by topics and target groups. Feel free t
 
 Please don’t use these mailing lists to advertise your services or training courses. Use your local user group mailing lists to inform your local community about training offers.
 
-QGIS Users list
+Seznam uživatelů QGIS
 -
 The main list for user questions: used for discussion of QGIS in general, as well as specific questions regarding its installation and use.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-user" layoutClass="half" listTitle="QGIS Users list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-user" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-user" layoutClass="half" listTitle="Seznam uživatelů QGIS" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-user" >}}
 
 You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-user@lists.osgeo.org](mailto:qgis-user@lists.osgeo.org).
 
-QGIS Developers list
+Seznam vývojářů QGIS
 -
 The main list for questions about the development of QGIS core or plugins. You can discuss about coding, build process, chime in, collect and discuss QGIS related UX (User Experience) / usability issues.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-developer" layoutClass="half" listTitle="QGIS Developers list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-developer" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-developer" layoutClass="half" listTitle="Seznam vývojářů QGIS" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-developer" >}}
 
 You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-developer@lists.osgeo.org](mailto:qgis-developer@lists.osgeo.org).
 
@@ -44,11 +44,11 @@ This list deals with the translation efforts. If you want to work on the transla
 
 You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-tr@lists.osgeo.org](mailto:qgis-tr@lists.osgeo.org).
 
-QGIS Project Steering Committee (PSC) list
+Seznam členů řídicího výboru projektu (PSC) QGIS
 -
 This list is used to discuss Steering Committee issues related to overall management and direction of QGIS.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGIS Project Steering Committee (PSC) list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="Seznam členů řídicího výboru projektu (PSC) QGIS" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
 
 You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
 

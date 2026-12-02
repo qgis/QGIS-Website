@@ -1,12 +1,14 @@
 ---
-AnnouncementLinkText: 探索更新日志
-AnnouncementText: 探索新功能、改进，以及让此版本成为里程碑的重要亮点。
-AnnouncementTitle: is here!
+AnnouncementEndDate: '2026-12-20'
+AnnouncementLink: project/visual-changelogs/visualchangelog44/
+AnnouncementLinkText: Find out what's new
+AnnouncementTitle: QGIS 4.4 is here!
+AnnouncementVideoId: _bGc5CPNpNs
 Badge: img/badges/dpg-badge.png
 BadgeLink: https://blog.qgis.org/2025/02/08/qgis-recognized-as-digital-public-good/
 ButtonLink: download/
 ButtonText: 下载
-HasAnnouncement: false
+HasAnnouncement: true
 HasBanner: true
 HeroImage: img/hegobg1.webp
 LabelText: 免费开源

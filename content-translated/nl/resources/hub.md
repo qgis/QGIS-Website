@@ -31,7 +31,7 @@ Documentatie voor elke lange termijn uitgave (LTR) van QGIS kunt u vinden op de 
 
 {{<language-select >}}
 
-{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS testing (>|ltrversion|)" tab3="Gearchiveerde uitgaven" tab4="Gegevensbescherming" >}}
+{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS |version|" tab3="QGIS testing (>|version|)" tab4="Gearchiveerde uitgaven" tab5="Gegevensbescherming" >}}
 
 {{<tab-content-start tab="1" >}}
 
@@ -69,6 +69,40 @@ Documentatie voor elke lange termijn uitgave (LTR) van QGIS kunt u vinden op de 
 
 {{<tab-content-start tab="2" >}}
 
+**For users (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Desktop gebruikershandleiding — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS Trainingshandleiding — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="Kleine introductie voor GIS — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Server gebruikershandleiding — <lang>" >}}
+
+**Voor schrijvers van documentatie (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="Richtlijnen voor documentatie — <lang>" >}}
+
+**Voor ontwikkelaars (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS kookboek (voor plug-ins en scripten) — <lang>" >}}
+
+{{<rich-list listLink="https://qgis.org/pyqgis/|version|/" layoutClass="inline-block" listTitle="PyQGIS - documentatie voor QGIS Python Api " >}}
+
+{{<rich-list listLink="https://qgis.org/api/|version|/" layoutClass="inline-block" listTitle="C++ API-documentatie" >}}
+
+{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|version|/INSTALL.md" layoutClass="inline-block" listTitle="QGIS bouwen vanuit de bron" >}}
+
+**Voor downloaden (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/pdf" layoutClass="inline-block" listTitle="PDF van de handleidingen" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/zip" layoutClass="inline-block" listTitle="HTML-zip van de handleidingen" >}}
+
+{{<tab-content-end >}}
+
+{{<tab-content-start tab="3" >}}
+
 We zijn nog steeds de documentatie voor uitgaven nieuwer dan QGIS {{< param "ltrversion" >}} aan het bijwerken (nog niet aan het vertalen). We noemen deze versie 'QGIS testing' en de documentatie is hier te vinden:
 
 **Voor gebruikers (QGIS testing):**
@@ -103,7 +137,7 @@ We zijn nog steeds de documentatie voor uitgaven nieuwer dan QGIS {{< param "ltr
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="3" >}}
+{{<tab-content-start tab="4" >}}
 
 {{<rich-list listLink="https://docs.qgis.org/3.40/<lang>" layoutClass="inline-block link-with-language" listTitle="QGIS 3.40 documentatie — <lang>" >}}
 
@@ -123,7 +157,7 @@ We zijn nog steeds de documentatie voor uitgaven nieuwer dan QGIS {{< param "ltr
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="4" >}}
+{{<tab-content-start tab="5" >}}
 
 In lijn met de GDPR en gerelateerde regelgeving met betrekking tot gegevensbescherming verschaffen we de volgende documentatie: 
 

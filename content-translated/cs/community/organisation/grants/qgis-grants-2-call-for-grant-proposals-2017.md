@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2017-02-19'
 description: Dear QGIS Community Last year we held our first ever call for Grant Proposals

@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2023-09-20'
 description: Thanks to our generous donors and sustaining members, we are in the wonderful

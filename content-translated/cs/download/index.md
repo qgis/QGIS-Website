@@ -95,7 +95,7 @@ GNU/Linux is a Free operating system built on the same principles that QGIS is b
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="source" >}}
-## Source Code
+## Zdrojový kód
 QGIS is open source software available under the terms of the **GNU General Public License** meaning that its source code can be downloaded through 'tarballs' or the git repository.
 
 QGIS Source Code is available [here (latest release)](/downloads/qgis-latest.tar.bz2) and [here (long term release)](/downloads/qgis-latest-ltr.tar.bz2)

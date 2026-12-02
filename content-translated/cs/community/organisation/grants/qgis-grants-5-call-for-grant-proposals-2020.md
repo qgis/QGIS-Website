@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2020-04-26'
 description: Dear QGIS Community, Our previous rounds of grant proposals have always

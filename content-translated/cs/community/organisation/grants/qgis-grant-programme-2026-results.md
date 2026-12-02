@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2026-05-17'
 description: We are extremely pleased to announce the nine funded proposals for our

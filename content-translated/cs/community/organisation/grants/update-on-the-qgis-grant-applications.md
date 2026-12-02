@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2017-04-04'
 description: In February this year, we put out a call for applications for the second

@@ -326,7 +326,7 @@ The Value Relation widget previously ignored \"Use completer\" option when \"All
 This feature was funded by [QGIS Norway](http://www.qgis.no/)
 
 This feature was developed by [Stefanos Natsis (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: New layer ordering improvements
 New options for configurable layer tree insertion methods, and the automated sorting of layers added via drag and drop functions, are now available in QGIS.
 

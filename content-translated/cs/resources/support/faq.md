@@ -31,7 +31,7 @@ Keep in mind that the more precise your question is, the quicker and more accura
 {{<rich-box-start icon="💁" layoutClass="tips" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
+##### Poznámka
 In case of a broken function, you may give a look at [QGIS issue tracker](https://github.com/qgis/QGIS/issues) before mailing to the list. More information at [bug-reporting]({{< ref "resources/support/bug-reporting" >}}).
 
 {{<rich-content-end >}}
@@ -142,7 +142,7 @@ There is no requirement to mention QGIS for maps produced with it. It is of cour
 {{<rich-box-start icon="✋" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
+##### Poznámka
 Do not say ©QGIS as QGIS does not hold copyrights on your work.
 
 {{<rich-content-end >}}

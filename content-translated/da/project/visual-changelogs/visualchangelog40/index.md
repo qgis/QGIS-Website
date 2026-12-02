@@ -417,7 +417,7 @@ This feature was developed by [North Road](https://north-road.com/)
 These functions are designed to make it easy to customise the display of a degree-based grid annotation, by allowing easy extraction of the individual components of the decimal degree value for individual formatting (e.g., displaying the degrees in bold)
 - extract_degrees: Extracts the integer number of degrees from a decimal degrees value. The minutes and seconds components are ignored. The extracted degrees values will be truncated towards zero (not rounded).
 - extract_minutes: Extracts the integer number of minutes from a decimal degrees value. The degrees and seconds components are ignored. The extracted minutes values will be truncated towards zero (not rounded), and will always be a positive value.
-- Extracts the decimal number of seconds from a decimal degrees value. The degrees and minutes components are ignored. The extracted seconds value will always be a positive value.
+- Udtrækker decimaltallet af sekunder fra en decimalgradersværdi. Komponenterne grader og minutter ignoreres. Den udtrukne sekundværdi vil altid være en positiv værdi.
 
 <img src="images/entries/afca4fe52738eae1b242ae2720e0bbbb97f119fe.png" class="img-responsive img-rounded" />
 
@@ -539,7 +539,7 @@ QGIS Attribute Forms now include an enhanced user experience for handling the re
 This feature was funded by Funded by DB Fahrwegdienste GmbH
 
 This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Add control over whether layers are included in automatic print layout legends
 A new setting has been added in the layer properties legend tab (for vector, raster, mesh, and point cloud layers) for "Include automatically in print layout legend items". This setting is checked by default. Users must uncheck to exclude that layer from print layout legends.<br />This has also been added to the legend page for mesh and point cloud layers, with the generic setting for controlling embedded legend widgets.
 
@@ -573,7 +573,7 @@ This feature was funded by [City of Canning](https://www.canning.wa.gov.au/)
 This feature was developed by [North Road](https://north-road.com/)
 ### Feature: Add network analysis validation algorithms
 Two new algorithms useful for validating networks have been added:
-- Validate network
+- Valider netværk
 - Extract network endpoints
 
 **Validate network**<br />This algorithm analyzes a network vector layer to identify data and topology errors that may affect network analysis tools (like shortest path). Optional checks include:

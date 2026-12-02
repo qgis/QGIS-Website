@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2021-05-04'
 description: We are extremely pleased to announce the 8 winning proposals for our

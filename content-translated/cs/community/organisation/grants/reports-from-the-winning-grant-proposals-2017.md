@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2018-05-08'
 description: While we are waiting for this year’s grant proposals to come in, it is

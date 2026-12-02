@@ -116,7 +116,7 @@ Deprecated labelling tab can be enabled/disabled for the current project, via Py
 **NOTE**: There is a *very high likelihood* the deprecated labelling engine will be completely removed prior to the next stable release of QGIS. Please migrate older projects.
 
 ![image17](images/changelog-2.0_labels-deprecated.png)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Legend visual feedback and options
 - Total count for features in layer, as well as per symbol
 - Vector layers in edit mode now have a red pencil to indicate uncommitted (unsaved) edits

@@ -1,13 +1,14 @@
 ---
-AnnouncementLinkText: Scopri la lista dei cambiamenti
-AnnouncementText: Scopri le nuove funzionalità, i miglioramenti e tutto ciò che rende
-  questa versione un momento storico.
-AnnouncementTitle: È qui!
+AnnouncementEndDate: '2026-12-20'
+AnnouncementLink: project/visual-changelogs/visualchangelog44/
+AnnouncementLinkText: Find out what's new
+AnnouncementTitle: QGIS 4.4 is here!
+AnnouncementVideoId: _bGc5CPNpNs
 Badge: img/badges/dpg-badge.png
 BadgeLink: https://blog.qgis.org/2025/02/08/qgis-recognized-as-digital-public-good/
 ButtonLink: download/
 ButtonText: Scarica
-HasAnnouncement: false
+HasAnnouncement: true
 HasBanner: true
 HeroImage: img/hegobg1.webp
 LabelText: Free and Open Source

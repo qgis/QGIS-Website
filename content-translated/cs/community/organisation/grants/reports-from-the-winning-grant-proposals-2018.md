@@ -1,6 +1,6 @@
 ---
 build:
-  list: local
+  list: místní
   render: odkaz
 date: '2020-01-06'
 description: With the QGIS Grant Programme 2018, we were able to support seven proposals

@@ -483,10 +483,10 @@ More raster creation options have been added to native Processing algorithms for
 - Export mesh
 - Udfyld nodata
 - Fuzzify raster
-- Line density
+- Linjetæthed
 - Tilfældig raster
 - DTM-filter (hældningsbaseret)
-- Equal to frequency
+- Lige med frekvensen
 - Raster boolean AND/OR
 - Raster stack position
 - Reclassify

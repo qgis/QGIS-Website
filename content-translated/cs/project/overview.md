@@ -17,7 +17,7 @@ type: page
 ---
 {{<content-start >}}
 ## Key features
-{{<tabs tab1="Vytvořit mapy" tab2="Upravit vrstvy" tab3="Process and analyze" tab4="Sdílet mapy" >}}
+{{<tabs tab1="Vytvořit mapy" tab2="Upravit vrstvy" tab3="Zpracovat a analyzovat" tab4="Sdílet mapy" >}}
 
 {{<columns-start id="content-tab-1" >}}
 
@@ -28,9 +28,9 @@ type: page
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Class-leading cartography
+###### Kartografie špičkové úrovně
 Experience QGIS' extensive set of design options to bring your cartographic ideas to life.
-###### Professional map production
+###### Profesionální tvorba map
 Use the intuitive layout design tool to produce high-quality, large-format print maps.
 ###### Silné nástroje pro reporty
 Create atlases and reports with maps, media and tabular content.
@@ -50,9 +50,9 @@ Create atlases and reports with maps, media and tabular content.
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Exceptional digitizing proficiency
 Create and edit points, lines, polygons, and meshes with precision.
-###### Advanced construction tools
+###### Pokročilé konstrukční nástroje
 Build geometries with curves, CAD-like tools, and an extensive range of geometry transformations.
-###### Highly customizable forms
+###### Formuláře s širokými možnostmi přizpůsobení
 Create user-friendly forms using our form designer.
 
 {{<column-end >}}

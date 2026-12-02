@@ -31,7 +31,7 @@ QGIS拥有丰富的文档资料。所有核心文档 (用户手册、开发者�
 
 {{<language-select >}}
 
-{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS测试版 (>|ltrversion|)" tab3="归档版本" tab4="数据保护" >}}
+{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS |version|" tab3="QGIS testing (>|version|)" tab4="归档版本" tab5="数据保护" >}}
 
 {{<tab-content-start tab="1" >}}
 
@@ -69,6 +69,40 @@ QGIS拥有丰富的文档资料。所有核心文档 (用户手册、开发者�
 
 {{<tab-content-start tab="2" >}}
 
+**For users (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="桌面用户指南 — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS培训手册 — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="GIS轻松入门 — <lang>" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="服务器指南 — <lang>" >}}
+
+**For documentation writers (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="文档编写规范 — <lang>" >}}
+
+**For developers (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS Cookbook (用于插件和脚本) — <lang>" >}}
+
+{{<rich-list listLink="https://qgis.org/pyqgis/|version|/" layoutClass="inline-block" listTitle="PyQGIS - QGIS Python API 文档" >}}
+
+{{<rich-list listLink="https://qgis.org/api/|version|/" layoutClass="inline-block" listTitle="C++ API 文档" >}}
+
+{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|version|/INSTALL.md" layoutClass="inline-block" listTitle="从源码编译QGIS" >}}
+
+**For download (QGIS {{< param "version" >}}):**
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/pdf" layoutClass="inline-block" listTitle="手册PDF版" >}}
+
+{{<rich-list listLink="https://docs.qgis.org/|version|/zip" layoutClass="inline-block" listTitle="手册 HTML ZIP 版" >}}
+
+{{<tab-content-end >}}
+
+{{<tab-content-start tab="3" >}}
+
 我们仍在更新 QGIS {{< param "ltrversion" >}} 之后版本的文档 (尚未翻译)。该版本称之为 "QGIS测试版"，相关文档可在此处查看：
 
 **面向用户 (QGIS测试版):**
@@ -103,7 +137,7 @@ QGIS拥有丰富的文档资料。所有核心文档 (用户手册、开发者�
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="3" >}}
+{{<tab-content-start tab="4" >}}
 
 {{<rich-list listLink="https://docs.qgis.org/3.40/<lang>" layoutClass="inline-block link-with-language" listTitle="QGIS 3.40 文档 — <lang>" >}}
 
@@ -123,7 +157,7 @@ QGIS拥有丰富的文档资料。所有核心文档 (用户手册、开发者�
 
 {{<tab-content-end >}}
 
-{{<tab-content-start tab="4" >}}
+{{<tab-content-start tab="5" >}}
 
 根据GDPR及相关数据保护法规要求，我们提供以下文档资料：
 

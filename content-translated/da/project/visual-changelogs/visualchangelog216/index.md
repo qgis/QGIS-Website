@@ -450,7 +450,7 @@ Multiedit mode is only available for auto generated and drag and drop forms -it 
 This feature was funded by [Kanton Basel Stadt](http://www.geo.bs.ch/)
 
 This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: New option to zoom to a layer\'s visible scale range
 For layers with a visible scale range set, selecting this option will automatically set the scale to the closest scale where the layer is visible. Additionally, the interface has been tweaked so that layers which are outside their scale range and hidden are shown greyed out in the layer tree.
 

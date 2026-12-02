@@ -473,7 +473,7 @@ New view widget to display JSON data in a user friendly way. Data can be display
 This feature was funded by [Canton of Solothurn](https://so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/geoportal/)
 
 This feature was developed by [Damiano Lombardi](http://damiano@opengis.ch)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Vector \"label\" legend entries
 QGIS now supports adding legend entries for layer labels, which will display the font style and labeling classes for vector features.
 

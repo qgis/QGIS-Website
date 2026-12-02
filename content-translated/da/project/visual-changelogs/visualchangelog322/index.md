@@ -322,8 +322,8 @@ Layout map items gained support for the predefined scale mode when controlled by
 This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Indentation of legend groups and subgroups
 Two new entries have been added to the \"Spacing\" section of the Legend properties:
-- Indent of group items
-- Indent of subgroup items
+- Indrykning af gruppeposter
+- Indrykning af undergruppeposter
 
 Items belonging to groups or subgroups will be shifted right by the specified amount. When legend patches are added to the left of entries they will be indented as well.
 
@@ -448,7 +448,7 @@ Layer actions are now available in forms using the drag and drop designer
 This feature was funded by [Kanton Solothurn, Amt für Geoinformation](https://geo.so.ch/)
 
 This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Use placeholder icon in legend for raster layers
 A new feature has been added to allow the selection of a placeholder image which may be used in the legend item of a raster or vector layer. This is very useful in certain instances such as when using raster layers with QGIS server, preventing long lists of palleted values from GetLegendGraphic requests and instead returning a tailored result, among various other use cases.
 

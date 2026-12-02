@@ -402,7 +402,7 @@ A new algorithm in the processing toolbox called export layers information has b
 - Provider name
 - Sti til fil
 - Lagnavn
-- Subset filter
+- Filter for delmængde
 - Resumé
 - Navngivning
 

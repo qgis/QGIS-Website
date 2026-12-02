@@ -31,10 +31,10 @@ Celebrating QGIS contributors who received the prestigious Sol Katz Award for ex
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Contributing Organizations
+## Organizace, které se na projektu podílejí
 Organizations making meaningful contributions to the QGIS project through development and collaboration
 
-{{<button class="is-success" link="/community/contributors/organisations/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/organisations/" text="Zobrazit seznam" >}}
 
 {{<rich-content-end >}}
 
@@ -52,7 +52,7 @@ Organizations making meaningful contributions to the QGIS project through develo
 ## Jednotliví přispěvatelé
 Celebrating the developers and contributors who help build QGIS through their code contributions and collaborative efforts.
 
-{{<button class="is-success" link="/community/contributors/individuals/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/individuals/" text="Zobrazit seznam" >}}
 
 {{<rich-content-end >}}
 
@@ -67,10 +67,10 @@ Celebrating the developers and contributors who help build QGIS through their co
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Supporting Contributors
+## Podporující přispěvatelé
 Recognizing valuable contributions beyond code commits—community support, outreach, and behind-the-scenes efforts.
 
-{{<button class="is-success" link="/community/contributors/supporting/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/supporting/" text="Zobrazit seznam" >}}
 
 {{<rich-content-end >}}
 

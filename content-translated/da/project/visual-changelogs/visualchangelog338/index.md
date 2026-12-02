@@ -330,7 +330,7 @@ Grouping functionality has been added for the value relation editor widget, allo
 ![](images/entries/3ef4fa48ee89cc91babb736dd477a1db6b66bcbc.webp)
 
 This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-## Layer Legend
+## Lagets tegnforklaring
 ### Feature: Show a color ramp legend for vector heatmap layers
 Instead of showing no legend for these layers, QGIS will now show the color ramp as a gradient bar.
 
