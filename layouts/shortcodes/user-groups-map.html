@@ -92,7 +92,7 @@
   </article>
 </template>
 
-<script type="application/json" id="user-groups-countries">{{ site.Data.user_groups.countries | jsonify | safeJS }}</script>
+<script type="application/json" id="user-groups-countries">{{ hugo.Data.user_groups.countries | jsonify | safeJS }}</script>
 
 <!-- Load MapLibre GL JS -->
 {{ $maplibreJS := resources.Get "libs/maplibre/maplibre-gl.js" }}

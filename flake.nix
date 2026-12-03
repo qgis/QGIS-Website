@@ -7,12 +7,12 @@
   # };
 
   inputs = {
-    nixpkgs-version.url = "github:QGIS/qgis-nixpkgs-version";
-    nixpkgs.follows = "nixpkgs-version/nixpkgs-26-05";
+    nixpkgs-version.url = "github:QGIS/qgis-nixpkgs-version/upgrade_to_26_11";
+    nixpkgs.follows = "nixpkgs-version/nixpkgs-26-11";
 
     # Fetch the Hugo theme submodule directly as a flake input
     qgis-website-theme = {
-      url = "github:qgis/QGIS-Hugo-Website-Theme/def2d4441dede594f18159e1c0b6fa60cab1ce72";
+      url = "github:qgis/QGIS-Hugo-Website-Theme/af8d76c3a7236323e4f5416ada3f1f89af033adc";
       flake = false; # it's not a flake, just a source tree
     };
   };
@@ -125,6 +125,7 @@
               transifex-cli
               libxml2 # Required by lxml
               libxslt
+              dart-sass # Required for Hugo to build the website
             ];
 
             shellHook = ''
