@@ -69,7 +69,7 @@ Documentatie voor elke lange termijn uitgave (LTR) van QGIS kunt u vinden op de 
 
 {{<tab-content-start tab="2" >}}
 
-**For users (QGIS {{< param "version" >}}):**
+**Voor gebruikers (QGIS {{< param "version" >}}):**
 
 {{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Desktop gebruikershandleiding — <lang>" >}}
 

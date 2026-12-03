@@ -19,10 +19,12 @@ Se [Unit testing](https://docs.qgis.org/testing/en/docs/developers_guide/unittes
 ## OGC-överensstämmelse
 Se [OGC conformance testing documentation] (https://docs.qgis.org/testing/en/docs/developers_guide/ogcconformancetesting.html) för mer information och anvisningar om hur du själv kan köra dessa tester.
 
-{{<button class="is-primary1 is-small" link="http://test.qgis.org/ogc_cite" text="OGC Cite tests" >}}
+*Please note that the OGC testing server is temporarily unavailable due to an ongoing migration. Thank you for your patience and understanding.*
 
-{{<button class="is-primary1 is-small" link="http://test.qgis.org/ogc_cite/wms_130/latest/report.html" text="WMS 1.3.0 Tests" >}}
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="OGC Cite tests" >}}
 
-{{<button class="is-primary1 is-small" link="http://test.qgis.org/ogc_cite/wfs_110/latest/report.html" text="WFS 1.1.0 Tests" >}}
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="WMS 1.3.0 Tests" >}}
+
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="WFS 1.1.0 Tests" >}}
 
 {{<content-end >}}

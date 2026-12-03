@@ -19,10 +19,12 @@ Bekijk [Eenheidstesten](https://docs.qgis.org/testing/en/docs/developers_guide/u
 ## OGC conformiteit
 Bekijk [OGC conformiteit testen documentatie](https://docs.qgis.org/testing/en/docs/developers_guide/ogcconformancetesting.html) voor meer informatie en opmerkingen over hoe u deze testen zelf kunt uitvoeren.
 
-{{<button class="is-primary1 is-small" link="http://test.qgis.org/ogc_cite" text="OGC Cite-testen" >}}
+*Please note that the OGC testing server is temporarily unavailable due to an ongoing migration. Thank you for your patience and understanding.*
 
-{{<button class="is-primary1 is-small" link="http://test.qgis.org/ogc_cite/wms_130/latest/report.html" text="WMS 1.3.0-testen" >}}
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="OGC Cite-testen" >}}
 
-{{<button class="is-primary1 is-small" link="http://test.qgis.org/ogc_cite/wfs_110/latest/report.html" text="WFS 1.1.0-testen" >}}
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="WMS 1.3.0-testen" >}}
+
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="WFS 1.1.0-testen" >}}
 
 {{<content-end >}}
