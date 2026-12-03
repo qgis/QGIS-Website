@@ -28,8 +28,11 @@ jobs:
         with:
           # Same pin as the other Hugo workflows.
           # See https://github.com/peaceiris/actions-hugo/issues/652#issuecomment-2543985304
-          hugo-version: '0.162.1'
+          hugo-version: '0.170.0'
           extended: true
+
+      - name: 🎨 Install Dart Sass
+        uses: ./.github/actions/setup-dart-sass
 
       - name: 🧱 Hugo build (English only)
         run: hugo --gc --config ./config.toml,./config/config.linkcheck.toml -d public

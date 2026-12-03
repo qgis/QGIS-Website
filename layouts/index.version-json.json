@@ -1,4 +1,4 @@
-{{ with index .Site.Data.conf -}}
+{{ with index hugo.Data.conf -}}
 {{ $release := apply (split .release ".") "cast.ToInt" "." -}}
 {{ $ltrrelease := apply (split .ltrrelease ".") "cast.ToInt" "." -}}
 {{ $devversion := apply (split .devversion ".") "cast.ToInt" "." -}}

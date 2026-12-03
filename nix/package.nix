@@ -28,6 +28,7 @@ stdenv.mkDerivation {
   buildInputs = [
     hugo
     python3
+    dart-sass
   ];
 
   buildPhase = ''
