@@ -3,6 +3,7 @@
   stdenv,
   hugo,
   python3,
+  dart-sass,
   theme, # the Hugo theme passed in from the flake
   commitHash,
 }:
