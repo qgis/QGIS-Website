@@ -19,7 +19,7 @@ Bekijk [Eenheidstesten](https://docs.qgis.org/testing/en/docs/developers_guide/u
 ## OGC conformiteit
 Bekijk [OGC conformiteit testen documentatie](https://docs.qgis.org/testing/en/docs/developers_guide/ogcconformancetesting.html) voor meer informatie en opmerkingen over hoe u deze testen zelf kunt uitvoeren.
 
-*Please note that the OGC testing server is temporarily unavailable due to an ongoing migration. Thank you for your patience and understanding.*
+*Onthoud dat de OGC testserver momenteel niet beschikbaar is wegens een uit te voeren migratie. Dank u voor uw geduld en begrip.*
 
 {{<button class="is-primary1 is-small" link="#" disabled="true" text="OGC Cite-testen" >}}
 

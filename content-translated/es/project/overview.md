@@ -17,7 +17,7 @@ type: page
 ---
 {{<content-start >}}
 ## Key features
-{{<tabs tab1="Crea mapas" tab2="Edita capas" tab3="Process and analyze" tab4="Share maps" >}}
+{{<tabs tab1="Crea mapas" tab2="Edita capas" tab3="Procesar y analizar" tab4="Share maps" >}}
 
 {{<columns-start id="content-tab-1" >}}
 
@@ -48,10 +48,10 @@ Create atlases and reports with maps, media and tabular content.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Exceptional digitizing proficiency
+###### Competencia excepcional en digitalización
 Create and edit points, lines, polygons, and meshes with precision.
 ###### Advanced construction tools
-Build geometries with curves, CAD-like tools, and an extensive range of geometry transformations.
+Crea geometrías mediante curvas, herramientas de tipo CAD y una amplia gama de transformaciones geométricas.
 ###### Highly customizable forms
 Create user-friendly forms using our form designer.
 
@@ -68,11 +68,11 @@ Create user-friendly forms using our form designer.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Comprehensive analysis toolset
+###### Completo conjunto de herramientas de análisis
 Uncover insights from your data with our comprehensive array of hundreds of analysis tools.
-###### Automated analysis workflows
+###### Flujos de trabajo de análisis automatizados
 Visually combine analysis tools to create reproducible workflows easily.
-###### Extensible analysis environment
+###### Entorno de análisis extensible
 Explore our diverse plugin ecosystem of third-party analysis tools for expanded capabilities.
 
 {{<column-end >}}
@@ -90,9 +90,9 @@ Explore our diverse plugin ecosystem of third-party analysis tools for expanded 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Industry-leading format support
 Conquer data integration challenges with support for a multitude of data sources and formats.
-###### Standards and interoperability
+###### Estándares y interoperabilidad
 Amplify your impact by exploring, utilizing, and creating web services based on industry standards.
-###### Publish your work
+###### Publica tu trabajo
 Extend QGIS to the cloud and mobile devices for wider accessibility.
 
 {{<column-end >}}

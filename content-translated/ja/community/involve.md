@@ -20,7 +20,7 @@ type: page
 
 {{<button class="is-primary1 is-small is-rounded" link="community/organisation/mailinglists" text="QGISメーリングリスト" >}}
 
-{{<button class="is-primary1 is-small is-rounded" link="resources/support/#communication-channels" text="Chats rooms" >}}
+{{<button class="is-primary1 is-small is-rounded" link="resources/support/#communication-channels" text="チャットルーム" >}}
 
 各チャンネルを活用して、ユーザーや開発者からサポートを受けたり、プロジェクトの最新情報をキャッチアップしましょう。
 

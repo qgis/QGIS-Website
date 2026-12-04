@@ -16,7 +16,7 @@ type: page
 ## Sol Katz Award Recipients
 Celebrating QGIS contributors who received the prestigious Sol Katz Award for exceptional leadership and contributions to geospatial open source software.
 
-{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="View recipients" >}}
+{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="Ver destinatarios" >}}
 
 {{<rich-content-end >}}
 
@@ -31,10 +31,10 @@ Celebrating QGIS contributors who received the prestigious Sol Katz Award for ex
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Contributing Organizations
+## Organización colaboradora
 Organizations making meaningful contributions to the QGIS project through development and collaboration
 
-{{<button class="is-success" link="/community/contributors/organisations/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/organisations/" text="Ver lista" >}}
 
 {{<rich-content-end >}}
 
@@ -49,10 +49,10 @@ Organizations making meaningful contributions to the QGIS project through develo
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Individual Contributors
+## Colaboradores individuales
 Celebrating the developers and contributors who help build QGIS through their code contributions and collaborative efforts.
 
-{{<button class="is-success" link="/community/contributors/individuals/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/individuals/" text="Ver lista" >}}
 
 {{<rich-content-end >}}
 
@@ -68,9 +68,9 @@ Celebrating the developers and contributors who help build QGIS through their co
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Supporting Contributors
-Recognizing valuable contributions beyond code commits—community support, outreach, and behind-the-scenes efforts.
+Reconocimiento de contribuciones valiosas más allá del código: apoyo a la comunidad, divulgación y el trabajo que se hace entre bastidores.
 
-{{<button class="is-success" link="/community/contributors/supporting/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/supporting/" text="Ver lista" >}}
 
 {{<rich-content-end >}}
 

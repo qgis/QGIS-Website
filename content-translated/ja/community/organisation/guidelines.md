@@ -14,7 +14,7 @@ QGISの商標とブランドのガイドライン
 =
 We’re thrilled that you want to refer to either the QGIS project or the QGIS.ORG association and sincerely appreciate your help in spreading the word.
 
-This page aims to provide you with all the information and resources you need to correctly use the QGIS brand assets.
+このページは、QGISブランドの資産を正しく使用するために必要なすべての情報とリソースを提供することを目的としています。
 
 **Trademark Goals:** Our main aim is to encourage those who do business using QGIS name and logo to:
 * not misrepresent or bring disrepute to the QGIS project
@@ -38,7 +38,7 @@ QGIS.ORG はまた、この文書の下にある規則に従って、公式の�
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### 注意
-We require you to **give attribution** to the QGIS project and reference the project website somewhere in your book, article, etc. This could be a short paragraph in the Introduction or Preface. Avoid anything that may give the impression that your work is an official QGIS product.
+ご自分の本、記事などのどこかで、QGISプロジェクトへの **帰属** を与えて、プロジェクトのウェブサイトを参照することを私たちは要求します。これは序論または序文中の短い段落でも可能です。ご自分の作品が公式のQGIS製品であるという印象を与える可能性があるものは避けてください。
 
 {{<rich-content-end >}}
 

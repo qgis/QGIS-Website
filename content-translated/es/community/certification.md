@@ -15,10 +15,10 @@ type: page
 Are you looking for courses with the official QGIS certificate? At the [QGIS Certification Programme website](https://certification.qgis.org/), you can explore an interactive map to locate organisations in your country that offer certified QGIS training and find upcoming courses that provide an official QGIS certificate.
 
 ![Students with certificate](../students_with_certificate.webp "Students with certificate")
-## Become a QGIS certified training organisation
+## Conviértete en una organización de formación certificada por QGIS
 Does your organisation participate actively in the QGIS community and offer high-quality training courses with QGIS? Then consider applying for the **QGIS Certification Programme**. As a member, you'll be able to issue the official QGIS certificate to participants of your courses, workshops and training. Each certificate contributes €20 to QGIS.
 ### Proceso de Certificación
-#### Requirements
+#### Requisitos
 The QGIS Certification Programme is designed to promote both community involvement in the QGIS project and quality education for QGIS software. The application process requires applicants to detail their contributions to the QGIS project and make their training materials available for review. Contributions to the QGIS project include activities such as:
 * Desarrollo/confirmación en QGIS
 * Contribuciones a la Documentación de QGIS y materiales de capacitación

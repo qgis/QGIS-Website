@@ -81,7 +81,7 @@ QGIS.ORGは、QGISのユーザーと開発者の世界的な協会です。QGIS.
 
 以下のカテゴリが、会員のサイズに基づいて維持会員に提供され、自己宣言を通じ割り当てられます。
 * 小規模（例：小規模な都市または最大10人の従業員の企業）
-* Medium (e.g. for universities, medium size cities or companies up to 50 employees)
+* 中規模（例：大学、中規模都市、最大50人の従業員の企業向け）
 * 大規模（例：大都市、地方、または最大100人の従業員の企業）
 * 旗艦（例：従業員が100人を超える企業、連邦政府機関の場合）
 
@@ -120,13 +120,13 @@ QGIS.ORGは世界規模のプロジェクトであり、さまざまな企業、
 ### 8.1 PSC会員の選挙
 PSC 会員の任期が満了した場合、任意の QGIS コミュニティ会員によりQGISコミュニティの中から候補者が推薦されるものとします。退任する PSC 会員は、PSC会員を務めることを希望しない限り、自動的に推薦を受けるものとします。次期 PSC会員が投票会員である場合は、PSC に加わる際の総会において投票会員権を放棄します。
 
-Prior to the election, the outgoing PSC determines the total number of seats of the incoming committee. QGIS Voting Members shall be allowed a number of votes equal to the number of PSC memberships up for election and shall be asked to rank their votes in order of preference. After removing elected Board members from the vote results, PSC memberships shall be awarded on the total vote count, with the nominee receiving the greatest count being awarded PSC membership first and so on in descending order of number of votes received until all PSC memberships have been allocated. A list of currently serving PSC members shall be maintained at: https://qgis.org/community/organisation/
+選挙前に、退任するPSCは次の委員会の総席数を決定します。QGIS投票会員は、選挙に出るPSCメンバーシップの数と同じ数の投票権を持ち、優先順位で投票を順位付けするよう求められるものとします。選出された理事を投票結果から除外した後、PSC会員の地位は総投票数に基づいて授与されます。最も多くの投票を受けた候補者が最初にPSC会員の地位を受け取り、以降は受け取った投票数の降順で全てのPSC会員の地位が割り当てられるまで順次授与されます。現在のPSC会員のリストは次の場所で管理されるものとします：https://qgis.org/community/organisation/
 ### 8.2 PSCの会員規約
 PSC会員は2年間任用されます。
 ### 8.3 名誉PSC会員
 QGISプロジェクトの創始者であるゲーリー・シャーマンは、設立当初からQGIS PSCの名誉会員資格を与えられます。共通の投票により、QGIS.ORGは、個人にPSCの生涯名誉賞を授与することができます。
 ## 9 QGIS.ORGの運営
-The annual general meeting (AGM) will be held via a virtual forum. The online location and date is to be determined and communicated by the board in advance of the meeting. The board shall publish a meeting agenda prior to the meeting. The protocol of the past general meeting shall be provided by the board and sent to the voting members at least 15 days prior to each general meeting. The chair of the association authorizes the release of the protocol.
+年次総会（AGM）は、仮想フォーラムを介して開催されます。オンラインの場所と日付は、会議の前に理事会によって決定され、伝達されます。理事会は、会議の前にその会議の議題を公表するものとします。過去の総会の議定書は、理事会によって提供され、各総会の少なくとも15日前に投票会員に送付されるものとします。協会の議長が議定書の公表を許可します。
 
 会議はすべてのQGISコミュニティ会員に公開されるものとします。投票会員のみが、いかなる動議にも投票できます。将来のQGIS.ORG活動のためにQGISコミュニティ会員によって行われた重要な提案は、会議の前に議題項目として追加されるよう、書面で理事会に提出されなければなりません。軽微な提案は、AGMとは独立に理事会に提出され処理されなければなりません。
 
@@ -157,7 +157,7 @@ QGIS.ORGの財政収入は、寄付、会費、助成金、およびその他の
 
 総会では、毎年2名の監査役を選任するものとします。
 
-Limited Liability: the QGIS Association can only be held liable up to the amount of the current assets of the association. Personal liability of board members or other individual members is excluded.
+有限責任：QGIS協会は、協会の現在の資産の金額までしか責任を負うことができません。理事または他の個々の会員の個人的責任は免除されます。
 
 この憲章は、2019年3月17日のLoomioでの投票により総会で承認されました。
 
