@@ -3,32 +3,32 @@
   "prefix": "",
   "distribution": "debian_ubuntu_nightly_release",
   "source_folder": "debian-nightly-release",
-  "generated_at": "2026-12-04T04:04:05.836522+00:00",
+  "generated_at": "2026-12-04T05:04:31.434175+00:00",
   "statistics": {
-    "total_files": 34770,
-    "total_size": 857937985744,
-    "total_size_formatted": "799.02 GB",
+    "total_files": 34803,
+    "total_size": 858294919231,
+    "total_size_formatted": "799.35 GB",
     "by_category": {
       "other": {
-        "count": 901,
-        "size": 101187094,
+        "count": 902,
+        "size": 101192630,
         "size_formatted": "96.50 MB"
       },
       "archive": {
         "count": 783,
-        "size": 173512172556,
+        "size": 173512172583,
         "size_formatted": "161.60 GB"
       },
       "installer": {
-        "count": 33086,
-        "size": 684324626094,
-        "size_formatted": "637.33 GB"
+        "count": 33118,
+        "size": 684681554018,
+        "size_formatted": "637.66 GB"
       }
     },
     "by_extension": {
-      ".deb": 33086,
+      ".deb": 33118,
       ".gz": 731,
-      ".dsc": 642,
+      ".dsc": 643,
       "no extension": 214,
       ".bz2": 52,
       ".gpg": 33,
@@ -37,7 +37,7 @@
       ".d71472c4": 1,
       ".dd45f6c3": 1
     },
-    "last_updated": "2026-12-04T04:04:05.828379+00:00"
+    "last_updated": "2026-12-04T05:04:31.421981+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -4118,8 +4118,8 @@
                         "key": "debian-nightly-release/dists/resolute/main/binary-amd64/Packages.bz2",
                         "name": "Packages.bz2",
                         "path": "dists/resolute/main/binary-amd64",
-                        "size": 79423,
-                        "size_formatted": "77.56 KB",
+                        "size": 79430,
+                        "size_formatted": "77.57 KB",
                         "last_modified": "2026-04-27T03:46:48+00:00",
                         "last_modified_timestamp": 1777261608,
                         "extension": ".bz2",
@@ -4129,8 +4129,8 @@
                         "key": "debian-nightly-release/dists/resolute/main/binary-amd64/Packages.gz",
                         "name": "Packages.gz",
                         "path": "dists/resolute/main/binary-amd64",
-                        "size": 97729,
-                        "size_formatted": "95.44 KB",
+                        "size": 97750,
+                        "size_formatted": "95.46 KB",
                         "last_modified": "2026-04-27T03:46:48+00:00",
                         "last_modified_timestamp": 1777261608,
                         "extension": ".gz",
@@ -4219,7 +4219,7 @@
                         "key": "debian-nightly-release/dists/resolute/main/source/Sources.gz",
                         "name": "Sources.gz",
                         "path": "dists/resolute/main/source",
-                        "size": 2674,
+                        "size": 2673,
                         "size_formatted": "2.61 KB",
                         "last_modified": "2026-04-27T03:46:48+00:00",
                         "last_modified_timestamp": 1777261608,
@@ -23802,6 +23802,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-3d4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-3d4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 18142186,
+                        "size_formatted": "17.30 MB",
+                        "last_modified": "2026-12-04T05:03:28.802000+00:00",
+                        "last_modified_timestamp": 1796360608,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/libqgis-analysis2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "name": "libqgis-analysis2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -41908,6 +41919,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-analysis4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-analysis4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 35375064,
+                        "size_formatted": "33.74 MB",
+                        "last_modified": "2026-12-04T05:03:35.387000+00:00",
+                        "last_modified_timestamp": 1796360615,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/libqgis-app2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "name": "libqgis-app2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -60010,6 +60032,17 @@
                         "size_formatted": "41.05 MB",
                         "last_modified": "2026-12-04T03:03:43.846000+00:00",
                         "last_modified_timestamp": 1796353423,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-app4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-app4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 43363060,
+                        "size_formatted": "41.35 MB",
+                        "last_modified": "2026-12-04T05:03:38.442000+00:00",
+                        "last_modified_timestamp": 1796360618,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -87250,6 +87283,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-customwidgets_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-customwidgets_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5121764,
+                        "size_formatted": "4.88 MB",
+                        "last_modified": "2026-12-04T05:03:23.969000+00:00",
+                        "last_modified_timestamp": 1796360603,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/libqgis-dev_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "name": "libqgis-dev_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -96376,6 +96420,17 @@
                         "size_formatted": "6.46 MB",
                         "last_modified": "2026-12-04T03:03:29.410000+00:00",
                         "last_modified_timestamp": 1796353409,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-dev_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-dev_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6769202,
+                        "size_formatted": "6.46 MB",
+                        "last_modified": "2026-12-04T05:03:24.589000+00:00",
+                        "last_modified_timestamp": 1796360604,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -132548,6 +132603,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-native4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-native4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4760144,
+                        "size_formatted": "4.54 MB",
+                        "last_modified": "2026-12-04T05:03:23.854000+00:00",
+                        "last_modified_timestamp": 1796360603,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/libqgis-networkanalysis2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "name": "libqgis-networkanalysis2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -137604,6 +137670,17 @@
                         "size_formatted": "6.71 MB",
                         "last_modified": "2026-12-04T03:03:29.477000+00:00",
                         "last_modified_timestamp": 1796353409,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-quick_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-quick_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7060724,
+                        "size_formatted": "6.73 MB",
+                        "last_modified": "2026-12-04T05:03:24.827000+00:00",
+                        "last_modified_timestamp": 1796360604,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -155714,6 +155791,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-server4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgis-server4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 8115246,
+                        "size_formatted": "7.74 MB",
+                        "last_modified": "2026-12-04T05:03:25.064000+00:00",
+                        "last_modified_timestamp": 1796360605,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/libqgisgrass6-2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "name": "libqgisgrass6-2.18.16_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -173816,6 +173904,17 @@
                         "size_formatted": "7.66 MB",
                         "last_modified": "2026-12-04T03:03:29.931000+00:00",
                         "last_modified_timestamp": 1796353409,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgisgrass8-4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgisgrass8-4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 8058790,
+                        "size_formatted": "7.69 MB",
+                        "last_modified": "2026-12-04T05:03:25.069000+00:00",
+                        "last_modified_timestamp": 1796360605,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -191926,6 +192025,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgispython4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "libqgispython4.4.0_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4595858,
+                        "size_formatted": "4.38 MB",
+                        "last_modified": "2026-12-04T05:03:23.790000+00:00",
+                        "last_modified_timestamp": 1796360603,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/python-qgis-common_2.18.16+git20180222+9c2a0f8+13jessie_all.deb",
                         "name": "python-qgis-common_2.18.16+git20180222+9c2a0f8+13jessie_all.deb",
                         "path": "pool/main/q/qgis",
@@ -198962,6 +199072,17 @@
                         "size_formatted": "4.05 MB",
                         "last_modified": "2026-12-04T03:03:28.428000+00:00",
                         "last_modified_timestamp": 1796353408,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/python-qgis-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "python-qgis-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251306,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-12-04T05:03:23.731000+00:00",
+                        "last_modified_timestamp": 1796360603,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -206039,6 +206160,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/python-qgis_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "python-qgis_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251288,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-12-04T05:03:23.641000+00:00",
+                        "last_modified_timestamp": 1796360603,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/python3-qgis-common_3.10.2+git20200220+15d9249f71+30disco_all.deb",
                         "name": "python3-qgis-common_3.10.2+git20200220+15d9249f71+30disco_all.deb",
                         "path": "pool/main/q/qgis",
@@ -213042,6 +213174,17 @@
                         "size_formatted": "6.25 MB",
                         "last_modified": "2026-12-04T03:03:31.583000+00:00",
                         "last_modified_timestamp": 1796353411,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/python3-qgis-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "python3-qgis-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6545700,
+                        "size_formatted": "6.24 MB",
+                        "last_modified": "2026-12-04T05:03:26.368000+00:00",
+                        "last_modified_timestamp": 1796360606,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -229150,6 +229293,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "qgis-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 30673576,
+                        "size_formatted": "29.25 MB",
+                        "last_modified": "2026-12-04T05:03:35.636000+00:00",
+                        "last_modified_timestamp": 1796360615,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-dbg_3.34.3+git20240212+7f4de41f79d+40noble_amd64.deb",
                         "name": "qgis-dbg_3.34.3+git20240212+7f4de41f79d+40noble_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -238049,6 +238203,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-dbg_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-dbg_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251442,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-12-04T05:03:25.715000+00:00",
+                        "last_modified_timestamp": 1796360605,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-plugin-grass-common_2.18.16+git20180222+9c2a0f8+13jessie_all.deb",
                         "name": "qgis-plugin-grass-common_2.18.16+git20180222+9c2a0f8+13jessie_all.deb",
                         "path": "pool/main/q/qgis",
@@ -245096,6 +245261,17 @@
                         "size_formatted": "4.47 MB",
                         "last_modified": "2026-12-04T03:03:30.664000+00:00",
                         "last_modified_timestamp": 1796353410,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-plugin-grass-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "qgis-plugin-grass-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4690306,
+                        "size_formatted": "4.47 MB",
+                        "last_modified": "2026-12-04T05:03:25.952000+00:00",
+                        "last_modified_timestamp": 1796360605,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -254241,6 +254417,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-plugin-grass_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-plugin-grass_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 9088130,
+                        "size_formatted": "8.67 MB",
+                        "last_modified": "2026-12-04T05:03:28.190000+00:00",
+                        "last_modified_timestamp": 1796360608,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-provider-grass_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "name": "qgis-provider-grass_2.18.16+git20180222+9c2a0f8+13jessie_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -263382,6 +263569,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-provider-grass_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-provider-grass_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5947002,
+                        "size_formatted": "5.67 MB",
+                        "last_modified": "2026-12-04T05:03:27.311000+00:00",
+                        "last_modified_timestamp": 1796360607,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-providers-common_2.18.16+git20180222+9c2a0f8+13jessie_all.deb",
                         "name": "qgis-providers-common_2.18.16+git20180222+9c2a0f8+13jessie_all.deb",
                         "path": "pool/main/q/qgis",
@@ -270429,6 +270627,17 @@
                         "size_formatted": "5.68 MB",
                         "last_modified": "2026-12-04T03:03:32.464000+00:00",
                         "last_modified_timestamp": 1796353412,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-providers-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "qgis-providers-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5964944,
+                        "size_formatted": "5.69 MB",
+                        "last_modified": "2026-12-04T05:03:27.512000+00:00",
+                        "last_modified_timestamp": 1796360607,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -279574,6 +279783,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-providers_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-providers_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 58420158,
+                        "size_formatted": "55.71 MB",
+                        "last_modified": "2026-12-04T05:03:47.465000+00:00",
+                        "last_modified_timestamp": 1796360627,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-quick-common_4.0.0+git20260309+c441e96f295+18trixie_all.deb",
                         "name": "qgis-quick-common_4.0.0+git20260309+c441e96f295+18trixie_all.deb",
                         "path": "pool/main/q/qgis",
@@ -283695,6 +283915,17 @@
                         "size_formatted": "4.06 MB",
                         "last_modified": "2026-12-04T03:03:32.439000+00:00",
                         "last_modified_timestamp": 1796353412,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-quick-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "qgis-quick-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4254120,
+                        "size_formatted": "4.06 MB",
+                        "last_modified": "2026-12-04T05:03:26.901000+00:00",
+                        "last_modified_timestamp": 1796360606,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -288715,6 +288946,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-quick_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-quick_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251392,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-12-04T05:03:27.580000+00:00",
+                        "last_modified_timestamp": 1796360607,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-bin_4.0.0+git20260309+c441e96f295+18trixie_all.deb",
                         "name": "qgis-server-bin_4.0.0+git20260309+c441e96f295+18trixie_all.deb",
                         "path": "pool/main/q/qgis",
@@ -292836,6 +293078,17 @@
                         "size_formatted": "4.90 MB",
                         "last_modified": "2026-12-04T03:03:33.354000+00:00",
                         "last_modified_timestamp": 1796353413,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-bin_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "qgis-server-bin_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5144876,
+                        "size_formatted": "4.91 MB",
+                        "last_modified": "2026-12-04T05:03:28.205000+00:00",
+                        "last_modified_timestamp": 1796360608,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -300958,6 +301211,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "name": "qgis-server-common_4.4.0+git20261204+e4626279dde+44resolute_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5201450,
+                        "size_formatted": "4.96 MB",
+                        "last_modified": "2026-12-04T05:03:28.710000+00:00",
+                        "last_modified_timestamp": 1796360608,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-dummy_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "name": "qgis-server-dummy_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -306377,6 +306641,17 @@
                         "size_formatted": "5.37 MB",
                         "last_modified": "2026-12-04T03:03:34.952000+00:00",
                         "last_modified_timestamp": 1796353414,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-landingpage_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-server-landingpage_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5634524,
+                        "size_formatted": "5.37 MB",
+                        "last_modified": "2026-12-04T05:03:29.293000+00:00",
+                        "last_modified_timestamp": 1796360609,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -315390,6 +315665,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wcs_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-server-wcs_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5573622,
+                        "size_formatted": "5.32 MB",
+                        "last_modified": "2026-12-04T05:03:29.883000+00:00",
+                        "last_modified_timestamp": 1796360609,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wfs3_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "name": "qgis-server-wfs3_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -324395,6 +324681,17 @@
                         "size_formatted": "6.42 MB",
                         "last_modified": "2026-12-04T03:03:35.587000+00:00",
                         "last_modified_timestamp": 1796353415,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wfs3_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-server-wfs3_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 6734298,
+                        "size_formatted": "6.42 MB",
+                        "last_modified": "2026-12-04T05:03:30.411000+00:00",
+                        "last_modified_timestamp": 1796360610,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -333408,6 +333705,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wfs_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-server-wfs_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 7594772,
+                        "size_formatted": "7.24 MB",
+                        "last_modified": "2026-12-04T05:03:30.747000+00:00",
+                        "last_modified_timestamp": 1796360610,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wms_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "name": "qgis-server-wms_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -342417,6 +342725,17 @@
                         "category": "installer"
                       },
                       {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wms_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-server-wms_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 11997276,
+                        "size_formatted": "11.44 MB",
+                        "last_modified": "2026-12-04T05:03:33+00:00",
+                        "last_modified_timestamp": 1796360613,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
                         "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wmts_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "name": "qgis-server-wmts_3.16.3+git20210218+edb7b5256f+28bionic_amd64.deb",
                         "path": "pool/main/q/qgis",
@@ -351422,6 +351741,17 @@
                         "size_formatted": "5.43 MB",
                         "last_modified": "2026-12-04T03:03:35.948000+00:00",
                         "last_modified_timestamp": 1796353415,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server-wmts_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-server-wmts_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 5701858,
+                        "size_formatted": "5.44 MB",
+                        "last_modified": "2026-12-04T05:03:30.651000+00:00",
+                        "last_modified_timestamp": 1796360610,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -360563,6 +360893,17 @@
                         "size_formatted": "4.05 MB",
                         "last_modified": "2026-12-04T03:03:41.162000+00:00",
                         "last_modified_timestamp": 1796353421,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis-server_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis-server_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 4251460,
+                        "size_formatted": "4.05 MB",
+                        "last_modified": "2026-12-04T05:03:31.226000+00:00",
+                        "last_modified_timestamp": 1796360611,
                         "extension": ".deb",
                         "category": "installer"
                       },
@@ -383828,6 +384169,28 @@
                         "size_formatted": "14.39 MB",
                         "last_modified": "2026-12-04T03:03:41.313000+00:00",
                         "last_modified_timestamp": 1796353421,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis_4.4.0+git20261204+e4626279dde+44resolute.dsc",
+                        "name": "qgis_4.4.0+git20261204+e4626279dde+44resolute.dsc",
+                        "path": "pool/main/q/qgis",
+                        "size": 5536,
+                        "size_formatted": "5.41 KB",
+                        "last_modified": "2026-12-04T05:03:30.147000+00:00",
+                        "last_modified_timestamp": 1796360610,
+                        "extension": ".dsc",
+                        "category": "other"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/qgis_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "name": "qgis_4.4.0+git20261204+e4626279dde+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 15142386,
+                        "size_formatted": "14.44 MB",
+                        "last_modified": "2026-12-04T05:03:36.541000+00:00",
+                        "last_modified_timestamp": 1796360616,
                         "extension": ".deb",
                         "category": "installer"
                       }
