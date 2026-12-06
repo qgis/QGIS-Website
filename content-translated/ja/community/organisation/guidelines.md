@@ -16,14 +16,14 @@ We’re thrilled that you want to refer to either the QGIS project or the QGIS.O
 
 このページは、QGISブランドの資産を正しく使用するために必要なすべての情報とリソースを提供することを目的としています。
 
-**Trademark Goals:** Our main aim is to encourage those who do business using QGIS name and logo to:
+**商標の目標:** 主な目的は、QGISの名称やロゴを使用して事業を行う人々に、以下のことを促すことです:
 * not misrepresent or bring disrepute to the QGIS project
 * not present the QGIS project as their own work
 * participate actively in the project and help us to improve QGIS
 
-**Trademark Protection:** The QGIS name and logo are protected under European law from unauthorized and confusing uses of the trademark. You can find our trademark information at [EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222).
+**商標の保護:** QGISの名称およびロゴは、欧州法に基づき、無断使用や混同を招くような使用から保護されています。私たちの商標に関する情報は、[EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222) で確認いただけます。
 
-QGIS trademarks, service marks, logos and designs, as well as other works of authorship that are eligible for copyright protection (collectively termed “Marks”) are valuable assets that QGIS.ORG needs to protect. QGIS.ORG does not permit all uses of QGIS Marks. QGIS.ORG provides these Trademark Usage Guidelines (“Guidelines”) to assist you in properly using our Marks in the specific cases that we do permit. The strength of our Marks depends, in part, upon consistent and appropriate use. We ask that you properly use and credit our Marks in accordance with these Guidelines. We reserve the right to change these Guidelines at any time solely at our discretion.
+QGISの商標、サービスマーク、ロゴ、デザイン、および著作権保護の対象となるその他の著作物（まとめて「マーク」と呼びます）は、QGIS.ORGが保護する必要がある貴重な資産です。 QGIS.ORGはQGISマークのすべての使用を許可するわけではありません。 QGIS.ORGは、これらの商標使用ガイドライン（以下「ガイドライン」といいます）を提供しています。当社のマークの強みは、部分的には、一貫性のある適切な使用に依存しています。私たちはあなたがこれらのガイドラインに従って私たちのマークを適切に使いそして信用するようお願いします。私達は私達の判断でいつでもこれらのガイドラインを変更する権利を留保します。
 
 これらのガイドラインは、QGIS.ORG の Web サイトまたはその他のサイトに掲載されているすべての QGIS の規則および方針に従う必要があります。
 ## ユーザーグループ
@@ -54,25 +54,25 @@ QGISはフリーでオープンソースのソフトウェアであることを�
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Services**: If you provide services (support, development) for QGIS, you can use QGIS trademark to describe or advertise your services or products relating to QGIS, provided this is done in a way that is not misleading (such as presenting the QGIS project as your own work). See the requirements for product names below.
-* **Linking**: If you use the QGIS logo on a website linking to our websites ([https://QGIS.org](https://QGIS.org)) or any of our domains, or github, you do not need special permission.
+* **サービス** ：QGISに関するサービス（サポート、開発）を提供する場合、誤解を招かない方法（QGIS プロジェクトを自身の成果物であるかのように提示することなど）で、QGISに関連するサービスや製品を説明または宣伝するためにQGIS商標を使用することができます。製品名の要件については、以下をご覧ください。
+* **リンク** ：私たちのウェブサイト（[https://QGIS.org](https://QGIS.org)）や私たちのドメインのいずれか、あるいはgithubにリンクしているウェブサイト上でQGISロゴを使う場合、特別な許可を必要としません。
 * **商品** ：QGISの商標を使用して、Tシャツ、デスクトップの壁紙、帽子などの商品を非営利目的で作成できます。 またQGIS商標を使用した商品も製造できます。ただし、販売価格の一部がQGISプロジェクトに寄付される場合はそれを顧客に誠実に宣伝すること。 QGISプロジェクトへの寄付方法の詳細については、寄付ページを参照してください。
 
-## Examples of use requiring permission
-Some uses of our trademark require the user to obtain permission. If you need permission, please fill out [our form](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
+## 許可を必要とする使用例
+商標の使用目的によっては、ユーザーが許可を得る必要があります。許可が必要な場合は、[私たちのフォーム](https://goo.gl/forms/b57Rg6IyFy0FC47p2) に記入してください。
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### 注意
-Obtaining permission is not a formal endorsement of your QGIS related project and doesn’t constitute a statement on the quality of your service.
+許可を得ることは、あなたのQGIS関連のプロジェクトの正式な承認ではなく、そのサービスの質についての声明を構成するものでもありません。
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Product names**: If you plan to market a QGIS-based product or service to the public using a trademark or name that includes the word “QGIS”, such as “YourCompany QGIS” you are required to apply for and obtain a permission from the QGIS Project Steering Committee (QGIS-PSC). This is true whether or not you apply to register your trademark with a government. When developing and advertising QGIS-based products, we ask you to follow these guidelines:
-  1. **Don’t present your work as our work**: If you provide a customized QGIS version, make it clear that your offer is a derivative product, and not the official QGIS version. Do this by adding your company or brand name to the product name and accompanying text explaining that your product is a derivative as needed.
-  2. **Don’t present our work as your work**: Give credit to the QGIS project where due. Don’t hide the fact that your product is based on QGIS.
+* **製品名**: 「会社名 QGIS」など、語「QGIS」を含む商標または名前を使用しているQGISベースの製品またはサービスを一般に販売する予定の場合は、QGISプロジェクト運営委員会（QGIS-PSC）に申請し、許可を得る必要があります。あなたの商標を政府に登録するかどうかに関わらず、これは当てはまります。 QGISベースの製品を開発および宣伝する際には、次のガイドラインに従うようにお願いします:
+  1. **自分の作品を私たちの作品として提示しないでください** ：カスタマイズしたQGISバージョンを提供する場合は、提供するものが正式なQGISバージョンではなく派生製品であると明確にしてください。そのためには、製品名に自社名やブランド名を追加し、必要に応じ、その製品が派生物であることを説明する文言を添えてください。
+  2. **私たちの作品を自分の作品として提示しないでください**: QGISプロジェクトへの貢献については、適切にクレジットを明記してください。ご自分の製品がQGISに基づいているという事実を隠さないでください。
   3. **良い製品名の例には次のものがあります** ：
      * YourCompany QGIS
      * YourCompany Desktop/Suite powered by QGIS
@@ -91,11 +91,11 @@ QGISについて言及するときは、主なQGISプロジェクトの有効性
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Domain names and websites**: Proper use of our Marks on websites to name or accurately describe QGIS’s products, services or technology is permitted. The use of our Marks should not be misleading or likely to cause confusion as to whether the website is sponsored by or affiliated with QGIS or whether the products, services or technology are offered by QGIS. QGIS Reserves the right to request you to remove our mark from your domain name, web site or publication if we deem it’s use to be inappropriate.
-  1. **Companies, products, and commercial projects cannot use a qgis.tld (top level domain)**: Any principal or secondary level domain name, with or without commercial intent, should not be identical to or virtually identical to any of our Marks.
+* **ドメイン名とウェブサイト** ：QGISの製品、サービス、または技術に名前を付ける、または正確に説明するためのウェブサイト上の当社のマークの適切な使用は許可されています。当社のマークの使用は、WebサイトがQGISのスポンサーであるか提携しているのか、あるいは製品、サービスまたは技術がQGISにより提供されているのかについて誤解を招くようなものではない。 不適切であると判断した場合、ドメイン名、Webサイト、または出版物から私たちの商標を削除するようお客様に要求する権利をQGISでは留保します。
+  1. **会社、製品、および商業プロジェクトはqgis.tld（トップレベルドメイン）を使用することはできません** ：商業目的の有無にかかわらず、任意のプリンシパルまたはセカンダリレベルドメイン名は、当社のマークと同一または実質的に同一ではいけません。
   2. **会社、製品、商業プロジェクトはなるべく \*\*\*\*qgis\*\*\*\*.xxxx** を使用しないでください：当社のマークを含むドメイン名は登録しないでください。ドメイン名に商標または類似の所有権を主張しないでください。たとえば、「QGIStech.com」、「QGIS-group.com」、「QGISexperts.com」は許可を求めない限り許可されません。この方針に違反すると、法的措置が取られる可能性があります。その他の点では、Webサイトはドメイン名登録ポリシーおよび商標権の侵害および希薄化に関する適用法を遵守する必要があります。
   3. **例外**:
-     * QGIS.ORG voting members should use their country TLD (QGIS.ch, QGIS.dk, …)
+     * QGIS.ORG 投票会員はその国別 TLD を使うべきです(QGIS.ch, QGIS.dk, …)
      * 非営利プロジェクトではqgis.xxxxx（チュートリアルが無料の場合はqgis.tutorialsがこのカテゴリに入ります）を使用できますが、ドメインを登録する前に許可を求める必要があります。 QGIS.ORGは、ドメインを登録し、それを要求者によって提供されたネームサーバを指すように指示するか、そうするように要求者に指示することができます。
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}

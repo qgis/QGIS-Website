@@ -19,7 +19,7 @@ Ar jūs ieškote kursų su oficialiu QGIS sertifikatu? [QGIS sertifikavimo progr
 Ar jūsų organizacija aktyviai dalyvauja QGIS bendruomenėje ir siūlo aukštos kokybės QGIS mokymo kursus? Tada apsvarstykite pateikti paraišką prisijungti prie **QGIS sertifikavimo programos**. Kaip nariai, jūs gausite teisę suteikti jūsų kursų, darbų ar mokymų dalyviams oficialius QGIS sertifikatus. Kiekvienas sertifikatas €20 prisideda prie QGIS.
 ### Sertifikavimo procesas
 #### Reikalavimai
-The QGIS Certification Programme is designed to promote both community involvement in the QGIS project and quality education for QGIS software. The application process requires applicants to detail their contributions to the QGIS project and make their training materials available for review. Contributions to the QGIS project include activities such as:
+QGIS sertifikavimo programa sukurta tam, kad skleistų informaciją apie bendruomenės įsitraukimą į QGIS projektą ir kokybiškus QGIS programinės įrangos mokymus. Kandidatavimo procesas reikalauja, kad kandidatai detaliai aprašytų jų indėlį į QGIS projektą ir suteiktų prieigą mokymo medžiagos peržiūrai. Kaip indėlis QGIS projektui užskaitoma:
 * QGIS vystymas/kodo keitimas
 * Indėlis į QGIS dokumentaciją ir mokymo medžiagą
 * QGIS medžiagos vertimas
