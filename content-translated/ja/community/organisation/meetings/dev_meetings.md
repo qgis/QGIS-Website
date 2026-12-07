@@ -39,7 +39,7 @@ For a summary of the event, please see [http://blog.qgis.org/2016/06/30/report-b
 
 2015年：第13回QGIS開発者会議（ヌゼボー）
 -
-The 13th QGIS Developer Meeting from 18 -22 May 2015 organized in conjunction with the first [QGIS User Conference 2015](https://qgis2015.wordpress.com).
+第13回QGIS開発者会議は2015年5月18日～22日に [QGIS ユーザー会議2015](https://qgis2015.wordpress.com) とともに開催されました
 
 スポンサーに感謝します！
 * コペンハーゲン大学
@@ -51,27 +51,27 @@ The 13th QGIS Developer Meeting from 18 -22 May 2015 organized in conjunction wi
 * OSGeo
 
 参照：
-* [Tim Sutton’s Report back on the first QGIS User Conference in Nødebo, Denmark](http://kartoza.com/report-back-on-the-first-qgis-user-conference-in-nodebo-denmark/)
+* [Tim Sutton氏の報告書、デンマークのヌゼボーで開催された第1回QGISユーザー会議](http://kartoza.com/report-back-on-the-first-qgis-user-conference-in-nodebo-denmark/)
 * [Matthias Kuhn’s Tak Nødebo](http://www.opengis.ch/2015/05/27/tak-nodebo/)
-* [Anita Graser’s QGIS 2015 Conference and Developer Meeting Storify](https://storify.com/anitagraser/qgis-2015-conference-and-developer-meeting)
+* [Anita GraserのQGIS 2015カンファレンス＆開発者会議ストーリファイ](https://storify.com/anitagraser/qgis-2015-conference-and-developer-meeting)
 
 2014年：第12回QGIS開発者会議（エッセン）
 -
-The 12th QGIS Developer Meeting from 02 - 05 October 2014 was organised by [Geoinformatikbüro Dassau](http://www.gbd-consult.de) and held for the second time at the [Linuxhotel](http://www.linuxhotel.de/) in Essen, Germany. The Linuxhotel provided the venue, internet, accommodation and breakfast with very moderate conditions. It is a wonderful place and we are extremely grateful to them for organising and helping us to make the whole event went very smoothly.
+2014年10月2日〜5日に開催された第12回QGIS開発者会議は、 [Geoinformatikbüro Dassau](http://www.gbd-consult.de) によって企画され、ドイツエッセンの [Linuxhotel](http://www.linuxhotel.de/) で２回目の開催されました。 Linuxhotelは会場、インターネット、宿泊施設、朝食を非常に適度な条件で提供していました。すばらしい場所であり、イベント全体をスムーズに進めるために組織し、助けてくれたことにとても感謝しています。
 
-We also want to thank our gold sponsor **ASIA AIR SURVEY** [http://www.asiaairsurvey.com/](http://www.asiaairsurvey.com/), our silver sponsors [G.A.I.A. mbH](http://www.gaia-mbh.de), and [State of Vorarlberg](http://www.vorarlberg.at/), the German [FOSSGIS e.V.](http://www.fossgis.de/) for sponsoring this event explicitly with 1500 Euros and the many people who have donated sums large and small to the QGIS project.
+また、本イベントを後援し、1500ユーロを特別に提供いただいたゴールドスポンサーである **アジア航測** [http://www.asiaairsurvey.com/](http://www.asiaairsurvey.com/) 、シルバースポンサーの [G.A.I.A. mbH](http://www.gaia-mbh.de) 、 [フォアアールベルク州](http://www.vorarlberg.at/) 、ドイツの [FOSSGIS e.V.](http://www.fossgis.de/) 、およびQGISプロジェクトに大小の金額を寄付してくださった多くの人々に心より感謝申し上げます。
 
 参照：
-* [Pictures from the QGIS Hackfest in Essen 2014 by Alessandro Pasotti](https://www.flickr.com/photos/45502883@N06/sets/72157648185718289/)
-* [Pictures from the QGIS Hackfest in Essen 2014 collected by Anita Graser](https://www.flickr.com/groups/2286344@N25/)
+* [エッセン2014のQGISハッカソンからの写真 Alessandro Pasottiによる](https://www.flickr.com/photos/45502883@N06/sets/72157648185718289/)
+* [Anita Graserが集めた2014年エッセンでのQGISハッカソンからの写真](https://www.flickr.com/groups/2286344@N25/)
 
 2014年：第11回QGIS開発者会議（ウィーン）
 -
 2013年：第10回QGIS開発者会議（ブライトン）
 -
-The 10th QGIS Developer Meeting from 12 - 16 September 2013 was organised by [Lutra Consulting](http://www.lutraconsulting.co.uk/) and held at [University of Sussex](http://www.sussex.ac.uk/) in Brighton, Great Britain. The University sponsored the venue and internet access. We are extremely grateful to them for organising and helping us to make the whole event went very smoothly.
+2013年9月12日〜16日の第10回QGIS開発者会議は、 [Lutra Consulting](http://www.lutraconsulting.co.uk/) によって企画され、英国ブライトンの [サセックス大学](http://www.sussex.ac.uk/) で開催されました。当大学は会場とインターネットへのアクセスを主催しました。私たちは、イベント全体をスムーズに進めるために組織し、助けてくれたことにとても感謝しています。
 
-We also want to thank our gold sponsor [ASIA AIR SURVEY](http://www.asiaairsurvey.com/), our silver sponsors [G.A.I.A. mbH](http://www.gaia-mbh.de), and [State of Vorarlberg](http://www.vorarlberg.at/), the German [FOSSGIS e.V.](http://www.fossgis.de/) for sponsoring this event explicitly with 1500 Euros and the many people who have donated sums large and small to the QGIS project.
+また、本イベントを後援し、1500ユーロを特別に提供いただいた、ゴールドスポンサーの [アジア航測](http://www.asiaairsurvey.com/) 、シルバースポンサーの [G.A.I.A. mbH](http://www.gaia-mbh.de) 、 [フォアアールベルク州](http://www.vorarlberg.at/) 、ドイツ [FOSSGIS e.V.](http://www.fossgis.de/) 、そしてQGISプロジェクトに大小の金額を寄付してくださった多くの人々に心より感謝申し上げます。
 
 2013年：第9回QGIS開発者会議（ヴァルミエラ）
 -
@@ -102,37 +102,37 @@ We also want to thank our gold sponsor [ASIA AIR SURVEY](http://www.asiaairsurve
 
 2011年：第6回QGIS開発者会議（チューリッヒ）
 -
-The 6th QGIS Developer Meeting from 10 - 14 November 2011 was organised by QGIS Swiss User Group and and held at [Institute of Cartography, ETH Zurich](http://www.karto.ethz.ch/about/howtofind/index_EN) The Institute sponsored the venue and internet access. We are extremely grateful to them for organising and helping us to make the whole event went very smoothly.
+2011年11月10日〜14日の第6回QGIS開発者会議は、QGISスイスユーザーグループが主催し、 [ETHチューリッヒの地図学研究所](http://www.karto.ethz.ch/about/howtofind/index_EN) で開催されました。当研究所は会場とインターネットへのアクセスを主催しました。 私たちは、イベント全体をスムーズに進めるために組織し、助けてくれたことにとても感謝しています。
 
 2011年：第5回QGIS開発者会議（リスボン）
 -
 The 5th QGIS Developer Meeting from 14 - 18 April 2011 was held in Lisbon, Portugal. This meeting was organized by Vânia Neves and Giovanni Manghi ([Faunalia.pt](http://www.faunalia.pt/)) and [MUNICIPIA](http://www.municipia.pt/). The event was be partially supported by [MUNICIPIA](http://www.municipia.pt/) and by the local OSGeo chapter.
 
-University of Lisbon, [Institute of Geography and Land Management](http://www.igot.ul.pt/portal/page?_pageid=407,1&_dad=portal&_schema=PORTAL) provided the venue.
+リスボン大学、 [地理と土地研究所](http://www.igot.ul.pt/portal/page?_pageid=407,1&_dad=portal&_schema=PORTAL) が会場を提供しました。
 
 2010年：第4回QGIS開発者会議（ブロツラフ）
 -
 2010年11月11日〜15日の第4回QGIS開発者会議がポーランドのブロツラフで開催されました。
 
 スポンサーに感謝します！
-* [Department of Climatology and Atmosphere Protection](http://www.meteo.uni.wroc.pl/) of the University of Wroclaw provided the venue
+* ブロツラフ大学の [気候・大気保護部](http://www.meteo.uni.wroc.pl/）が会場を提供しました
 
 2010年：第3回QGIS開発者会議（ピサ）
 -
 2010年3月18日〜22日の第3回QGIS開発者会議は、イタリアのトスカーナ州ピサで開催されました。
 
 スポンサーに感謝します！
-* [GFOSS.it](http://gfoss.it/) added an euro for each euro of donations and manages all the expenses without overhead
-* The [Parco Naturale di San Rossore](http://www.parcosanrossore.it/) generously allowed us to use its facilities
-* The [GULP, Gruppo Utenti Linux Pisa](http://www.gulp.linux.it/), helped organizing the event
+* [GFOSS.it](http://gfoss.it/) は寄付のユーロごとに1ユーロを追加し、オーバーヘッドなしですべての経費を管理します
+* [Parco Naturale di San Rossore](http://www.parcosanrossore.it/) は、施設の利用を寛大に許してくれました
+* [GULP、Gruppo Utenti Linux Pisa](http://www.gulp.linux.it/) は、会議の計画を補助しました
 
 2009年：第2回QGIS開発者会議（ウィーン）
 -
 2009年11月5日〜9日の第2回QGIS開発者会議がオーストリアのウィーンで開催されました。
 
 スポンサーに感謝します！
-* [Institute of Surveying, Remote Sensing and Land Information](http://www.rali.boku.ac.at/ivfl.html?&L=1) provided the venue
-* [FOSSGIS e.V.](http://www.fossgis.de/) for donating 500€ to support the developers
+* [測量・リモートセンシング・土地研究所](http://www.rali.boku.ac.at/ivfl.html?&L=1) が会場を提供しました
+* [FOSSGIS eV](http://www.fossgis.de/) は開発者を支援するため500ユーロを寄付しました
 
 2009年：第1回QGIS開発者会議（ハノーファー）
 -

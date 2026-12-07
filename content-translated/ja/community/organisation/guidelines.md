@@ -107,7 +107,7 @@ Permission is not a formal endorsement from the QGIS project and doesn’t imply
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Social Media**: Any and all use of our Marks in connection with account names, profiles, avatars or handles on social media platforms is subject to the same guidelines set forth herein as for other uses. The use of any of our Marks in an account name, profile name, as an avatar, or in a handle on social media platforms requires a permission request.
+* **ソーシャルメディア**: ソーシャルメディアプラットフォームでのアカウント名、プロフィール、アバター、またはハンドルに関連した当社のマークの使用はすべて、他の使用と同じガイドラインに従います。アカウント名、プロフィール名、アバターとしての使用、またはソーシャルメディアプラットフォームでのハンドル内でのマークの使用には、許可の要求が必要です。
 
 ## 禁止されている商標の用途
 QGIS does not permit using any of our Marks in the following manner:
@@ -119,8 +119,8 @@ QGIS does not permit using any of our Marks in the following manner:
 * in connection with products, services or activities which, in our judgment, may diminish goodwill in our Marks;
 * in connection with any unlawful activities or to encourage unlawful activities.
 
-## Examples of unacceptable uses
-1. **Fake affiliation/endorsement**: You cannot use the QGIS trademark in anyway that suggests an affiliation with or endorsement by the QGIS project or community, if the same is not true.
+## 許容できない使用例
+1. **偽の提携/承認**: QGISの商標を、QGISのプロジェクトやコミュニティとの提携を示唆する方法で使用することはできません。
 2. **会社名**：QGISの商標は、会社名または商業団体名で使用することはできません。
 3. **紛らわしい類似の商標**：QGISの商標と混同しやすい名前は使用できません。
 
@@ -159,7 +159,7 @@ QGIS does not permit using any of our Marks in the following manner:
 
 **Q：** _私は商業団体（例えば、会社、パートナーシップ、または個人事業主、営利もしくは非営利団体）で、ソフトウェア関連の商品やサービスを販売し、その企業の名前の中に「QGIS」という語を使用しています。許可を申請する必要がありますか？_
 
-**A:** Using QGIS in the entity’s name is not permitted because you are using QGIS as part of a trademark in connection with software-related goods or services. Software-related goods are computer programs and systems, or packages bundling software with tools, utilities, hardware, etc. Software-related services are services that deploy, document, facilitate the use of, or enhance computer programs and systems. Even if you don’t use QGIS as part of the entity’s name, if the entity has a product or service (whether sold or given away for free) that uses “QGIS” in its name, you still need a permission for the use of the word QGIS in the name of the products or services.
+**Ａ：** ソフトウェア関連の商品またはサービスに関連してQGISを商標の一部として使用しているため、事業体の名前にQGISを使用することは許可されていません。ソフトウェア関連の商品とは、コンピュータプログラムおよびシステム、あるいはソフトウェア、ツール、ユーティリティ、ハードウェアなどをバンドルしたパッケージです。ソフトウェア関連のサービスとは、コンピュータプログラムおよびシステムの展開、文書化、使用の促進、または強化を行うサービスです。事業体の名前の一部としてQGISを使用しなくても、その事業体がその名前に“ QGIS”を使用する製品またはサービス（売却されているか無料で提供されているかを問わない）を持っている場合は、まだ製品やサービスの名前に単語QGISを使用するための許可が必要です。
 
 {{<rich-content-end >}}
 
@@ -169,7 +169,7 @@ QGIS does not permit using any of our Marks in the following manner:
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _If I get a permission for my trademark, will QGIS refuse to grant similar permissions to marks that are the same as, or confusingly similar to, my mark?_
+**Q：** _私の商標の許可を得た場合、QGISは私のマークと同じか紛らわしいマークに類似の許可を与えることを拒否しますか？_
 
 **A：** いいえ、QGISは、排他性を保証したり、侵害訴訟で商標を保護しようとはしません。QGISは、侵害に対する商標の保護を商標所有者の責任とみなしています。QGISは紛争解決機関ではなく、商標所有者間の紛争に関与しません。
 
@@ -181,9 +181,9 @@ QGIS does not permit using any of our Marks in the following manner:
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _Trademark Registration Consent: My organization has applied to register a trademark for software-related goods or services that includes QGIS as an element. The application was rejected for confusing similarity to QGIS trademark. If I have trademark usage permission, will QGIS consent to my registration?_
+**Q：** _商標登録の同意：私の組織は、QGISを要素とするソフトウェア関連の商品またはサービスの商標登録を申請しました。この申請は、QGISの商標との類似による混同の恐れから却下されました。私が商標使用の許可を得たら、QGISは私の登録に同意しますか？_
 
-**A:** No. The QGIS trademark usage permission is not a consent for the registration of other trademarks. To protect the QGIS mark from dilution, we do not consent to the registration of trademarks found to be confusingly similar to the QGIS mark.
+**Ａ：** いいえ。QGIS商標使用の許可は、他の商標の登録についての同意ではありません。QGISマークを稀釈化から保護するため、私たちはQGISマークと紛らわしく類似していることが判明した商標の登録には同意しません。
 
 {{<rich-content-end >}}
 
