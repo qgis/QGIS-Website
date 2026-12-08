@@ -5,7 +5,7 @@
     "how_to_update": "Run 'python scripts/update_individual_contributors.py --geojson-only' or with --token to update both files",
     "documentation": "See CONTRIBUTING.md section: Automated Content and Manual Edit Guidelines"
   },
-  "generated_at": "2026-12-08T03:32:26.096622+00:00",
+  "generated_at": "2026-12-08T09:35:29.231112+00:00",
   "type": "FeatureCollection",
   "features": [
     {
@@ -13,9 +13,9 @@
       "properties": {
         "login": "nyalldawson",
         "avatar_url": "https://avatars.githubusercontent.com/u/1829991?u=aa8023a3683a5a3799faa0e0fbcccbeb43575af5&v=4",
-        "total_contributions": 26547,
+        "total_contributions": 26549,
         "has_github_account": true,
-        "qgis_core": 26526,
+        "qgis_core": 26528,
         "documentation": 19,
         "web_sites": 2
       },
@@ -102,9 +102,9 @@
       "properties": {
         "login": "timlinux",
         "avatar_url": "https://avatars.githubusercontent.com/u/178003?u=7de7d52900af83c43539409c46e147411d59042a&v=4",
-        "total_contributions": 3820,
+        "total_contributions": 3818,
         "has_github_account": true,
-        "qgis_core": 2541,
+        "qgis_core": 2539,
         "documentation": 79,
         "web_sites": 1200,
         "is_honorary": true,
@@ -145,9 +145,9 @@
       "properties": {
         "login": "alexbruy",
         "avatar_url": "https://avatars.githubusercontent.com/u/776954?v=4",
-        "total_contributions": 3612,
+        "total_contributions": 3614,
         "has_github_account": true,
-        "qgis_core": 3504,
+        "qgis_core": 3506,
         "documentation": 108,
         "web_sites": 0
       },
@@ -164,9 +164,9 @@
       "properties": {
         "login": "Xpirix",
         "avatar_url": "https://avatars.githubusercontent.com/u/43842786?u=dfb83f0584fcef1516401ad9a1864fa82c98e7ce&v=4",
-        "total_contributions": 3409,
+        "total_contributions": 3414,
         "has_github_account": true,
-        "web_sites": 3404,
+        "web_sites": 3409,
         "qgis_core": 5,
         "documentation": 0
       },
@@ -418,9 +418,9 @@
       "properties": {
         "login": "ptitjano",
         "avatar_url": "https://avatars.githubusercontent.com/u/497207?v=4",
-        "total_contributions": 812,
+        "total_contributions": 814,
         "has_github_account": true,
-        "qgis_core": 809,
+        "qgis_core": 811,
         "documentation": 3,
         "web_sites": 0
       },
@@ -502,9 +502,9 @@
       "properties": {
         "login": "g-sherman",
         "avatar_url": "https://avatars.githubusercontent.com/u/494282?u=83d8f2c771f9a41efcb50143b69993d38d7cc2f7&v=4",
-        "total_contributions": 598,
+        "total_contributions": 597,
         "has_github_account": true,
-        "qgis_core": 584,
+        "qgis_core": 583,
         "web_sites": 12,
         "documentation": 2,
         "is_honorary": true,
@@ -1579,19 +1579,6 @@
     {
       "type": "Feature",
       "properties": {
-        "login": "larsl",
-        "avatar_url": "https://avatars.githubusercontent.com/u/1218082?v=4",
-        "total_contributions": 96,
-        "has_github_account": true,
-        "qgis_core": 96,
-        "documentation": 0,
-        "web_sites": 0
-      },
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "login": "Withalion",
         "avatar_url": "https://avatars.githubusercontent.com/u/56035375?u=25549da31013f8ebf2ded12781f07f17bb90abc6&v=4",
         "total_contributions": 95,
@@ -1612,6 +1599,19 @@
         "qgis_core": 94,
         "web_sites": 0,
         "documentation": 0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "login": "larsl",
+        "avatar_url": "https://avatars.githubusercontent.com/u/1218082?v=4",
+        "total_contributions": 93,
+        "has_github_account": true,
+        "qgis_core": 93,
+        "documentation": 0,
+        "web_sites": 0
       },
       "geometry": null
     },
@@ -11646,6 +11646,17 @@
         "documentation": 1,
         "web_sites": 0,
         "qgis_core": 0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "login": "SeanBlaney-UU",
+        "avatar_url": "https://avatars.githubusercontent.com/u/81045421?v=4",
+        "total_contributions": 1,
+        "has_github_account": true,
+        "web_sites": 1
       },
       "geometry": null
     },
