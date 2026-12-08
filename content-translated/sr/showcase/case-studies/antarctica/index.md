@@ -33,7 +33,7 @@ Quantarctica has been used to examine geographical data from continental to loca
 Since Quantarctica first came in use by our glaciologists three years ago, there has been many requests in the research community outside the institute to share this product, and we started to develop a public and improved version to replace the in-house version. Following Antarctic field testing, and adding new relevant datasets, Quantarctica version 1.0 was finally completed and made available for download in July 2013.
 
 Quantarctica is to be all about community effort. With contributions we aim to expand with data from other disciplines, such as oceanography, atmospheric sciences, geology and biology, and hope and believe that this tool can be useful for the Antarctic community as a complete Antarctic GIS package.
-## Links
+## Везе
 - Quantarctica website: <http://quantarctica.org/>
 - Norwegian Polar Institute: <http://www.npolar.no/en/>
 
