@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-08T15:04:37.025960+00:00",
+  "generated_at": "2026-12-08T16:05:05.705132+00:00",
   "statistics": {
-    "total_files": 203049,
-    "total_size": 6578914789825,
+    "total_files": 203088,
+    "total_size": 6579915214334,
     "total_size_formatted": "5.98 TB",
     "by_category": {
       "installer": {
-        "count": 188783,
-        "size": 5529979144130,
+        "count": 188818,
+        "size": 5530666070880,
         "size_formatted": "5.03 TB"
       },
       "other": {
-        "count": 8575,
-        "size": 39174909643,
+        "count": 8578,
+        "size": 39174919400,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -28,24 +28,24 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5563,
-        "size": 1009725246731,
-        "size_formatted": "940.38 GB"
+        "count": 5564,
+        "size": 1010038734733,
+        "size_formatted": "940.67 GB"
       }
     },
     "by_extension": {
-      ".deb": 188134,
-      ".gz": 4701,
-      ".dsc": 3738,
+      ".deb": 188169,
+      ".gz": 4702,
+      ".dsc": 3739,
       "no extension": 2299,
       ".bz2": 859,
       ".ddeb": 592,
       ".sha256sum": 554,
       ".gpg": 357,
-      ".md5sum": 278,
+      ".md5sum": 280,
       ".dmg": 258
     },
-    "last_updated": "2026-12-08T15:04:36.929749+00:00"
+    "last_updated": "2026-12-08T16:05:05.660582+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -11721,6 +11721,28 @@
             "size_formatted": "71.00 B",
             "last_modified": "2018-03-25T03:30:50+00:00",
             "last_modified_timestamp": 1521948650,
+            "extension": ".md5sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.18.18-1-Setup-x86_64.exe.md5sum",
+            "name": "QGIS-OSGeo4W-2.18.18-1-Setup-x86_64.exe.md5sum",
+            "path": "windows",
+            "size": 74,
+            "size_formatted": "74.00 B",
+            "last_modified": "2018-03-25T03:43:27+00:00",
+            "last_modified_timestamp": 1521949407,
+            "extension": ".md5sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.18.19-1-Setup-x86.exe.md5sum",
+            "name": "QGIS-OSGeo4W-2.18.19-1-Setup-x86.exe.md5sum",
+            "path": "windows",
+            "size": 71,
+            "size_formatted": "71.00 B",
+            "last_modified": "2018-04-22T09:18:35+00:00",
+            "last_modified_timestamp": 1524388715,
             "extension": ".md5sum",
             "category": "other"
           },
