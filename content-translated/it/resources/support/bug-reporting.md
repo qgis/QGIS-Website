@@ -67,7 +67,7 @@ Clicca su **Nuova Segnalazione**, digita un titolo e una descrizione chiara per 
 
 When you’re finished, click **Submit new issue**.
 
-Note
+Nota
 
 A `Fix me` link is provided at the bottom of any page of the web site to help you directly improve this page and submit pull request.
 

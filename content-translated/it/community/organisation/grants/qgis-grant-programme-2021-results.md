@@ -3,9 +3,9 @@ build:
   list: local
   render: link
 date: '2021-05-04'
-description: We are extremely pleased to announce the 8 winning proposals for our
-  2021 QGIS.ORG grant programme. Funding for the programme…
+description: Siamo davvero lieti di annunciare le 8 proposte vincitrici del programma
+  di sovvenzioni QGIS.ORG 2021. I fondi per il programma...
 externalLink: https://blog.qgis.org/2021/05/04/qgis-grant-programme-2021-results/
-title: QGIS Grant Programme 2021 Results
+title: Risultati del programma di sovvenzioni QGIS 2021
 
 ---

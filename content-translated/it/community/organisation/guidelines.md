@@ -10,107 +10,107 @@ type: page
 ---
 {{<content-start >}}
 
-QGIS Trademark and brand guidelines
+Linee guida sul marchio e sull’identità visiva di QGIS
 =
-We’re thrilled that you want to refer to either the QGIS project or the QGIS.ORG association and sincerely appreciate your help in spreading the word.
+Siamo felicissimi che tu voglia fare riferimento al progetto QGIS o all’associazione QGIS.ORG e ti ringraziamo sinceramente per l’aiuto a farli conoscere.
 
-This page aims to provide you with all the information and resources you need to correctly use the QGIS brand assets.
+Questa pagina ti fornisce tutte le informazioni e le risorse necessarie per usare correttamente gli elementi del marchio QGIS.
 
-**Trademark Goals:** Our main aim is to encourage those who do business using QGIS name and logo to:
-* not misrepresent or bring disrepute to the QGIS project
-* not present the QGIS project as their own work
-* participate actively in the project and help us to improve QGIS
+**Obiettivi del marchio:** il nostro scopo principale è incoraggiare chi svolge un’attività economica usando il nome e il logo di QGIS a:
+* non travisare il progetto QGIS né screditarlo
+* non presentare il progetto QGIS come proprio lavoro
+* partecipare attivamente al progetto e aiutarci a migliorare QGIS
 
-**Trademark Protection:** The QGIS name and logo are protected under European law from unauthorized and confusing uses of the trademark. You can find our trademark information at [EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222).
+**Tutela del marchio:** il nome e il logo di QGIS sono tutelati dal diritto europeo contro usi non autorizzati e fuorvianti del marchio. Le informazioni sul nostro marchio sono disponibili su [EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222).
 
-QGIS trademarks, service marks, logos and designs, as well as other works of authorship that are eligible for copyright protection (collectively termed “Marks”) are valuable assets that QGIS.ORG needs to protect. QGIS.ORG does not permit all uses of QGIS Marks. QGIS.ORG provides these Trademark Usage Guidelines (“Guidelines”) to assist you in properly using our Marks in the specific cases that we do permit. The strength of our Marks depends, in part, upon consistent and appropriate use. We ask that you properly use and credit our Marks in accordance with these Guidelines. We reserve the right to change these Guidelines at any time solely at our discretion.
+I marchi di QGIS, i marchi di servizio, i loghi e i design, così come le altre opere dell’ingegno che possono essere tutelate dal diritto d’autore (collettivamente denominati “Marchi”), sono beni di valore che QGIS.ORG deve proteggere. QGIS.ORG non consente tutti gli usi dei Marchi QGIS. QGIS.ORG fornisce queste Linee guida per l’uso del marchio (“Linee guida”) per aiutarti a usare correttamente i nostri Marchi nei casi specifici in cui lo consentiamo. La forza dei nostri Marchi dipende, in parte, da un uso coerente e appropriato. Ti chiediamo di usare e citare correttamente i nostri Marchi secondo queste Linee guida. Ci riserviamo il diritto di modificare queste Linee guida in qualsiasi momento, a nostra esclusiva discrezione.
 
-These Guidelines should be followed along with all QGIS’s rules and policies, posted on QGIS.ORG website or otherwise.
+Queste Linee guida vanno rispettate insieme a tutte le regole e le politiche di QGIS, pubblicate sul sito web di QGIS.ORG o altrove.
 ## Gruppi Utenti
-QGIS.ORG permits official [QGIS user groups]({{< ref "/community/groups" >}}), to modify the QGIS logo and use the modified QGIS logo for non-commercial communications and projects. This permission is subject to continued compliance with these Guidelines, QGIS Trademark Guidelines and all other rules and policies. QGIS reserves the right to cancel or change this permission at any time at its sole discretion. If you would like to use a modified version of the QGIS logo, please submit your artwork for approval at trademark@qgis.org. Upon approval, you will receive a license agreement to sign before you may begin using the artwork.
+QGIS.ORG consente ai [gruppi di utenti QGIS]({{< ref "/community/groups" >}}) ufficiali di modificare il logo QGIS e di usare il logo QGIS modificato per comunicazioni e progetti non commerciali. Questo permesso è subordinato al rispetto costante di queste Linee guida, delle Linee guida sul marchio QGIS e di tutte le altre regole e politiche. QGIS si riserva il diritto di annullare o modificare questo permesso in qualsiasi momento, a sua esclusiva discrezione. Se vuoi usare una versione modificata del logo QGIS, invia la tua grafica per l’approvazione a trademark@qgis.org. Dopo l’approvazione riceverai un contratto di licenza da firmare prima di poter iniziare a usare la grafica.
 
-QGIS.ORG also permits official user groups, to register a QGIS Top Level Domain (e.g. qgis.ch, qgis.dk etc.) according to the rules further down in this document.
-## Examples of use that do not require permission
-In cases of fair use, you may use or refer to QGIS trademark without explicit permission from QGIS.ORG. The following are examples of such permitted usages:
-* **Books, articles, tutorials**: If you write articles, books, blog articles, tutorials, study materials for university, and similar, you do not need a permission to cite QGIS name and use the logo in the content you produce.
+QGIS.ORG consente inoltre ai gruppi di utenti ufficiali di registrare un dominio di primo livello QGIS (per esempio qgis.ch, qgis.dk ecc.) secondo le regole riportate più avanti in questo documento.
+## Esempi di uso che non richiedono autorizzazione
+Nei casi di uso lecito (fair use), puoi usare il marchio QGIS o farvi riferimento senza un’autorizzazione esplicita di QGIS.ORG. Ecco alcuni esempi di questi usi consentiti:
+* **Libri, articoli, tutorial**: se scrivi articoli, libri, articoli di blog, tutorial, materiali di studio per l’università e simili, non ti serve un’autorizzazione per citare il nome QGIS e usare il logo nei contenuti che produci.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-We require you to **give attribution** to the QGIS project and reference the project website somewhere in your book, article, etc. This could be a short paragraph in the Introduction or Preface. Avoid anything that may give the impression that your work is an official QGIS product.
+##### Nota
+Ti chiediamo di **citare la fonte**, cioè il progetto QGIS, e di indicare il sito web del progetto da qualche parte nel tuo libro, articolo, ecc. Può bastare un breve paragrafo nell’Introduzione o nella Prefazione. Evita tutto ciò che possa far pensare che il tuo lavoro sia un prodotto ufficiale di QGIS.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Courses, training**: If you present a course on QGIS, in either an academic, free, or commercial context, you can use the logo and the name ‘QGIS’ in course material.
+* **Corsi, formazione**: se tieni un corso su QGIS, in un contesto accademico, gratuito o commerciale, puoi usare il logo e il nome ‘QGIS’ nel materiale del corso.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-Please routinely explain in your course materials that QGIS is free and open source software, and actively encourage anyone to contribute, directly or indirectly, to the project.
+##### Nota
+Spiega regolarmente nei materiali del corso che QGIS è un software libero e open source e incoraggia attivamente chiunque a contribuire al progetto, direttamente o indirettamente.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Services**: If you provide services (support, development) for QGIS, you can use QGIS trademark to describe or advertise your services or products relating to QGIS, provided this is done in a way that is not misleading (such as presenting the QGIS project as your own work). See the requirements for product names below.
-* **Linking**: If you use the QGIS logo on a website linking to our websites ([https://QGIS.org](https://QGIS.org)) or any of our domains, or github, you do not need special permission.
-* **Merchandise**: You can make t-shirts, desktop wallpapers, caps, or other merchandise with QGIS trademark for non-commercial usage. You can also make merchandise with QGIS trademark for commercial usage provided that you truthfully advertise to customers which part of the selling price, if any, will be donated to the QGIS project. See our donations page for more information on how to donate to the QGIS project.
+* **Servizi**: se offri servizi (supporto, sviluppo) per QGIS, puoi usare il marchio QGIS per descrivere o pubblicizzare i tuoi servizi o prodotti relativi a QGIS, purché ciò sia fatto in modo non fuorviante (come presentare il progetto QGIS come tuo lavoro). Consulta più sotto i requisiti per i nomi dei prodotti.
+* **Link**: se usi il logo QGIS su un sito web con un link ai nostri siti ([https://QGIS.org](https://QGIS.org)), a uno dei nostri domini o a github, non ti serve un’autorizzazione speciale.
+* **Merchandising**: puoi realizzare magliette, sfondi per il desktop, cappellini o altri gadget con il marchio QGIS per uso non commerciale. Puoi anche realizzare gadget con il marchio QGIS per uso commerciale, a condizione di indicare in modo veritiero ai clienti quale parte del prezzo di vendita, se prevista, sarà donata al progetto QGIS. Consulta la nostra pagina delle donazioni per sapere come donare al progetto QGIS.
 
-## Examples of use requiring permission
-Some uses of our trademark require the user to obtain permission. If you need permission, please fill out [our form](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
+## Esempi di uso che richiedono autorizzazione
+Alcuni usi del nostro marchio richiedono che l’utente ottenga un’autorizzazione. Se ti serve un’autorizzazione, compila il [nostro modulo](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-Obtaining permission is not a formal endorsement of your QGIS related project and doesn’t constitute a statement on the quality of your service.
+##### Nota
+Ottenere l’autorizzazione non equivale a un’approvazione formale del tuo progetto legato a QGIS e non costituisce una dichiarazione sulla qualità del tuo servizio.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
 * **Nomi di prodotti**: Se si prevede di commercializzare al pubblico un prodotto o servizio basato su QGIS utilizzando un marchio o un nome che include la parola "QGIS", come "YourCompany QGIS", è necessario richiedere e ottenere un'autorizzazione dal Comitato direttivo del progetto QGIS (QGIS-PSC). Questo vale sia che tu faccia o meno richiesta di registrazione del tuo marchio presso un ente pubblico. Quando si sviluppano e pubblicizzano prodotti basati su QGIS, ti chiediamo di seguire le seguenti linee guida:
-  1. **Don’t present your work as our work**: If you provide a customized QGIS version, make it clear that your offer is a derivative product, and not the official QGIS version. Do this by adding your company or brand name to the product name and accompanying text explaining that your product is a derivative as needed.
-  2. **Don’t present our work as your work**: Give credit to the QGIS project where due. Don’t hide the fact that your product is based on QGIS.
-  3. **Good product name examples include**:
+  1. **Non presentare il tuo lavoro come nostro**: se offri una versione personalizzata di QGIS, chiarisci che la tua offerta è un prodotto derivato e non la versione ufficiale di QGIS. Per farlo, aggiungi il nome della tua azienda o del tuo marchio al nome del prodotto e, ove necessario, un testo che spieghi che il tuo prodotto è derivato.
+  2. **Non presentare il nostro lavoro come tuo**: riconosci il merito al progetto QGIS quando è dovuto. Non nascondere che il tuo prodotto si basa su QGIS.
+  3. **Esempi di nomi di prodotto corretti**:
      * TuaAzienda QGIS
      * Suite/Desktop TuaAzienda basata su QGIS
      * TuoMarchio con tecnologia QGIS
      * TuoMarchio basato su QGIS
-  4. **Bad product name examples include**:
-     * YourCompany GIS
-     * QGIS special edition
+  4. **Esempi di nomi di prodotto da evitare**:
+     * TuaAzienda GIS
+     * QGIS edizione speciale
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Referring to QGIS
-When referring to QGIS please do not undermine the validity of the main QGIS project. We prefer that you refer to our software packages as “Official Packages” and not “Community Releases” or similar. If you create your own packages, please make it clear that these are derivative packages and not created or endorsed by the QGIS project.
+##### Come citare QGIS
+Quando citi QGIS, non sminuire la validità del progetto QGIS principale. Preferiamo che tu indichi i nostri pacchetti software come “Pacchetti ufficiali” e non come “Rilasci della comunità” o simili. Se crei pacchetti tuoi, chiarisci che sono pacchetti derivati, non creati né approvati dal progetto QGIS.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Domain names and websites**: Proper use of our Marks on websites to name or accurately describe QGIS’s products, services or technology is permitted. The use of our Marks should not be misleading or likely to cause confusion as to whether the website is sponsored by or affiliated with QGIS or whether the products, services or technology are offered by QGIS. QGIS Reserves the right to request you to remove our mark from your domain name, web site or publication if we deem it’s use to be inappropriate.
-  1. **Companies, products, and commercial projects cannot use a qgis.tld (top level domain)**: Any principal or secondary level domain name, with or without commercial intent, should not be identical to or virtually identical to any of our Marks.
-  2. **Companies, products, and commercial projects should preferably not to use \*\*\*\*qgis\*\*\*\*.xxxx**: The website owner should not register any domain name containing our Marks and should not claim any trademark or similar proprietary rights in the domain name. For example, “QGIStech.com”, “QGIS-group.com”, “QGISexperts.com” are not allowed without asking for permission. Any violation of this policy may result in legal action. The website should otherwise comply with domain name registry policies and applicable laws regarding trademark infringement and dilution.
-  3. **Exceptions**:
-     * QGIS.ORG voting members should use their country TLD (QGIS.ch, QGIS.dk, …)
-     * Non-commercial projects can use qgis.xxxxx (qgis.tutorials would fall into this category if the tutorials are free) but should ask for permission before registering the domain. QGIS.ORG may register the domain and point it to the name servers provided by the requestor or instruct the requestor to do so.
+* **Nomi di dominio e siti web**: è consentito l’uso corretto dei nostri Marchi sui siti web per nominare o descrivere con accuratezza prodotti, servizi o tecnologie di QGIS. L’uso dei nostri Marchi non deve essere fuorviante né creare confusione sul fatto che il sito web sia sponsorizzato da QGIS o affiliato a QGIS, o che i prodotti, i servizi o le tecnologie siano offerti da QGIS. QGIS si riserva il diritto di chiederti di rimuovere il nostro marchio dal tuo nome di dominio, sito web o pubblicazione se ne riteniamo inappropriato l’uso.
+  1. **Aziende, prodotti e progetti commerciali non possono usare un dominio qgis.tld (dominio di primo livello)**: nessun nome di dominio di primo o secondo livello, con o senza finalità commerciali, deve essere identico o praticamente identico a uno dei nostri Marchi.
+  2. **Aziende, prodotti e progetti commerciali preferibilmente non devono usare \*\*\*\*qgis\*\*\*\*.xxxx**: il proprietario del sito web non deve registrare alcun nome di dominio che contenga i nostri Marchi né rivendicare marchi o diritti di proprietà simili sul nome di dominio. Per esempio, senza chiedere l’autorizzazione non è permesso usare “QGIStech.com”, “QGIS-group.com”, “QGISexperts.com”. Qualsiasi violazione di questa politica può comportare azioni legali. Per il resto, il sito web deve rispettare le politiche dei registri dei nomi di dominio e le leggi applicabili in materia di violazione e indebolimento del marchio.
+  3. **Eccezioni**:
+     * I membri votanti di QGIS.ORG devono usare il TLD del proprio paese (QGIS.ch, QGIS.dk, …)
+     * I progetti non commerciali possono usare qgis.xxxxx (qgis.tutorials rientrerebbe in questa categoria se i tutorial sono gratuiti), ma devono chiedere l’autorizzazione prima di registrare il dominio. QGIS.ORG può registrare il dominio e farlo puntare ai name server indicati dal richiedente, oppure chiedere al richiedente di farlo.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Referring to QGIS
-Permission is not a formal endorsement from the QGIS project and doesn’t imply anything about quality of the service.
+##### Come citare QGIS
+L’autorizzazione non è un’approvazione formale da parte del progetto QGIS e non implica nulla sulla qualità del servizio.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Social Media**: Any and all use of our Marks in connection with account names, profiles, avatars or handles on social media platforms is subject to the same guidelines set forth herein as for other uses. The use of any of our Marks in an account name, profile name, as an avatar, or in a handle on social media platforms requires a permission request.
+* **Social media**: qualsiasi uso dei nostri Marchi in connessione con nomi di account, profili, avatar o handle sulle piattaforme social è soggetto alle stesse linee guida qui stabilite come per gli altri usi. L’uso di uno dei nostri Marchi nel nome di un account, nel nome di un profilo, come avatar o in un handle sulle piattaforme social richiede una richiesta di autorizzazione.
 
-## Prohibited Trademark uses
-QGIS does not permit using any of our Marks in the following manner:
+## Usi vietati del marchio
+QGIS non consente di usare i nostri Marchi nei modi seguenti:
 * as part of your own trademark;
 * to identify non-QGIS products, services or technology;
 * in a manner likely to cause confusion between products, services or technology of QGIS and those of another entity;

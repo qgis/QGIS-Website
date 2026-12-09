@@ -3,9 +3,9 @@ build:
   list: local
   render: link
 date: '2016-09-25'
-description: At the beginning of August this year, we put out a call for applications
-  in our newly launched grant programme.…
+description: All’inizio di agosto di quest’anno abbiamo aperto il bando per le domande
+  del nostro nuovo programma di sovvenzioni...
 externalLink: https://blog.qgis.org/2016/09/25/update-on-the-qgis-grant-programme/
-title: Update on the QGIS Grant Programme
+title: Aggiornamento sul programma di sovvenzioni QGIS
 
 ---

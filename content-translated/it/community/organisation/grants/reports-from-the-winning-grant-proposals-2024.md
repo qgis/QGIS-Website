@@ -3,9 +3,9 @@ build:
   list: local
   render: link
 date: '2025-02-07'
-description: 'With the QGIS Grant Programme 2024 (Updates #1 & #2), we were able to
-  support 7 enhancement proposals that improve…'
+description: Con il programma di sovvenzioni QGIS 2024 (aggiornamenti n. 1 e n. 2)
+  abbiamo potuto sostenere 7 proposte di miglioramento che perfezionano...
 externalLink: https://blog.qgis.org/2025/02/07/reports-from-the-winning-grant-proposals-2024/
-title: Reports from the winning grant proposals 2024
+title: Rapporti delle proposte di sovvenzione vincitrici 2024
 
 ---

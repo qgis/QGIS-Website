@@ -2,11 +2,12 @@
 HasBanner: false
 draft: false
 sidebar: true
-subtitle: The QGIS Grant Programme funds community contributions to QGIS — focusing
-  on infrastructure improvements and polishing of existing features. Proposals are
-  submitted as QGIS Enhancement Proposals (QEPs) and voted on by QGIS Voting Members.
-  For older posts, visit <a href="https://blog.qgis.org/category/qgis-grant-programme/">blog.qgis.org</a>.
-title: Grant Program
+subtitle: Il programma di sovvenzioni di QGIS finanzia i contributi della comunità
+  a QGIS, concentrandosi sul miglioramento dell'infrastruttura e sulla rifinitura
+  delle funzionalità esistenti. Le proposte vengono presentate come QGIS Enhancement
+  Proposals (QEP) e votate dai membri votanti di QGIS. Per i post meno recenti, visita
+  <a href="https://blog.qgis.org/category/qgis-grant-programme/">blog.qgis.org</a>.
+title: Programma di sovvenzioni
 type: page
 
 ---

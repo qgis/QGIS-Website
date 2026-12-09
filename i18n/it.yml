@@ -26,11 +26,11 @@
   translation: Grazie alla nostra licenza, QGIS è un Software libero e Open Source,
     per sempre.
 - id: changelogCount
-  translation: ''
+  translation: Mostrate {{ .Showing }} di {{ .Total }} funzionalità
 - id: changelogFilterByCategory
-  translation: ''
+  translation: Filtra per categoria
 - id: changelogResetFilters
-  translation: ''
+  translation: Ripristina i filtri
 - id: chooseYourLanguage
   translation: Scegli la tua lingua
 - id: codeOfConduct
@@ -85,7 +85,7 @@
 - id: findLocalGroups
   translation: Trova i gruppi di utenti locali e i fornitori di supporto.
 - id: flagshipMembersThanks
-  translation: ''
+  translation: Un ringraziamento speciale ai nostri membri Flagship
 - id: flagshipMembership
   translation: Adesione Flagship
 - id: forever
@@ -360,9 +360,9 @@
 - id: menuTesting
   translation: 'Testing '
 - id: menuUserGroupList
-  translation: ''
+  translation: Elenco dei gruppi
 - id: menuUserGroupMap
-  translation: ''
+  translation: Mappa dei gruppi
 - id: menuVisualChangelogs
   translation: Elenco cambiamenti visivi
 - id: menuWindows
@@ -455,7 +455,7 @@
 - id: reportIssue
   translation: Problemi con questo sito web? Segnala un problema qui 🐙
 - id: richBoxGithubLink
-  translation: ''
+  translation: Visualizza su GitHub
 - id: searchAllTags
   translation: tutte le etichette
 - id: searchClose
@@ -477,7 +477,7 @@
 - id: seconds
   translation: Sec.
 - id: seeAllSustainingMembers
-  translation: ''
+  translation: Vedi tutti i nostri membri sostenitori
 - id: skipToDownload
   translation: Salta e vai al download
 - id: spatialAnalysis
@@ -503,7 +503,7 @@
 - id: userGroupsColumnContacts
   translation: Contatti
 - id: userGroupsColumnContinent
-  translation: ''
+  translation: Continente
 - id: userGroupsColumnCountry
   translation: Nazione
 - id: userGroupsColumnLogo
@@ -511,71 +511,71 @@
 - id: userGroupsColumnName
   translation: Gruppo
 - id: userGroupsColumnSince
-  translation: ''
+  translation: Dal
 - id: userGroupsContact
-  translation: ''
+  translation: 'Contatto: {{ .Names }}'
 - id: userGroupsContinentAfrica
-  translation: ''
+  translation: Africa
 - id: userGroupsContinentAsia
-  translation: ''
+  translation: Asia
 - id: userGroupsContinentEurope
-  translation: ''
+  translation: Europa
 - id: userGroupsContinentGlobal
-  translation: ''
+  translation: Tutto il mondo
 - id: userGroupsContinentNorthAmerica
-  translation: ''
+  translation: America del Nord
 - id: userGroupsContinentOceania
-  translation: ''
+  translation: Oceania
 - id: userGroupsContinentSouthAmerica
-  translation: ''
+  translation: America del Sud
 - id: userGroupsCount
-  translation: ''
+  translation: Mostrati {{ .Showing }} di {{ .Total }} gruppi di utenti
 - id: userGroupsDisplayMode
-  translation: ''
+  translation: Modo di visualizzazione
 - id: userGroupsFilterByContinent
-  translation: ''
+  translation: Filtra per continente
 - id: userGroupsFilterByThisContinent
-  translation: ''
+  translation: Mostra solo i gruppi di questo continente
 - id: userGroupsGridView
-  translation: ''
+  translation: Vista a griglia
 - id: userGroupsIncludeInactive
-  translation: ''
+  translation: Includi i gruppi non più attivi
 - id: userGroupsMapDisplay
-  translation: ''
+  translation: Visualizzazione della mappa
 - id: userGroupsMapFlat
-  translation: ''
+  translation: Mappa piana
 - id: userGroupsMapGlobe
-  translation: ''
+  translation: Vista globo
 - id: userGroupsMapLoadError
-  translation: ''
+  translation: Non è stato possibile caricare la mappa. Ricarica la pagina per riprovare.
 - id: userGroupsMapLoading
-  translation: ''
+  translation: Caricamento della mappa
 - id: userGroupsNoResultsHint
-  translation: ''
+  translation: Prova un altro nome o paese, oppure ripristina i filtri.
 - id: userGroupsNoResultsTitle
-  translation: ''
+  translation: Nessun gruppo di utenti corrisponde alla ricerca
 - id: userGroupsRemoved
-  translation: ''
+  translation: Inattivo dal {{ .Year }}
 - id: userGroupsResetFilters
-  translation: ''
+  translation: Ripristina i filtri
 - id: userGroupsSearchLabel
-  translation: ''
+  translation: Cerca gruppi di utenti
 - id: userGroupsSearchPlaceholder
-  translation: ''
+  translation: Brasile, QGIS Sverige o il nome di un contatto
 - id: userGroupsSince
-  translation: ''
+  translation: Dal {{ .Year }}
 - id: userGroupsStatCountries
-  translation: ''
+  translation: Paesi
 - id: userGroupsStatGroups
-  translation: ''
+  translation: Gruppi attivi
 - id: userGroupsSuggestChange
-  translation: ''
+  translation: Suggerisci una modifica
 - id: userGroupsSuggestChangeHint
-  translation: ''
+  translation: Il tuo gruppo è mancante o non è aggiornato?
 - id: userGroupsTableView
   translation: Vista tabella
 - id: userGroupsVisitWebsite
-  translation: ''
+  translation: Visita il sito web
 - id: vectorAndRasterFormats
   translation: Formati vettoriali e raster
 - id: vectorEditing

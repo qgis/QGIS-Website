@@ -10,7 +10,7 @@ type: page
 # Who's Who
 QGIS come Progetto è correntemente organizzato come associazione con sede legale in Svizzera, con la seguente struttura:
 
-![QGIS Organizational Structure](./QGIS-ORG_Organizational_structure.png)
+![Struttura organizzativa di QGIS](./QGIS-ORG_Organizational_structure.png)
 
 Struttura Organizzativa di QGIS
 
@@ -63,25 +63,25 @@ In base ai nostri statuti, per ogni membro votante può essere eletto un membro 
 * Nathan Woodrow, Australia
 * Matthias Kuhn, Svizzera
 * Larry Shaffer, Stati Uniti
-* ~~Nyall Dawson, Australia~~ (moved to Honorable Voting Member status in 2020)
+* ~~Nyall Dawson, Australia~~ (passato allo stato di membro votante onorario nel 2020)
 * Giovanni Manghi, Portogallo
 * Denis Rouzaud, Svizzera
 * Alexander Bruy, Ucraina
-* Regis Haubourg, France (_suspended while serving as a PSC member_)
+* Regis Haubourg, Francia (_sospeso durante il mandato come membro del PSC_)
 * Even Rouault, Francia
 * Werner Macho, Austria
 * Vincent Picavet, Francia
 * Yves Jacolin, Francia
 
 Aggiunti nel 2017
-* Alessandro Pasotti, Italy (_suspended while serving as a PSC member_)
+* Alessandro Pasotti, Italia (_sospeso durante il mandato come membro del PSC_)
 * Victor Olaya, Francia/Spagna
 * Lene Fischer, Danimarca
 * Paul Blottiere, Francia
 * Mathieu Pellerin, Indonesia
 * Luigi Pirelli, Spagna
 * Alexandre Neto, Portogallo
-* Tom Chadwin, United Kingdom
+* Tom Chadwin, Regno Unito
 * Marco Hugentobler, Svizzera
 
 Aggiunti nel 2018
@@ -91,7 +91,7 @@ Aggiunti nel 2019
 * Nessuno (nessun nuovo gruppo di utenti creato)
 
 Aggiunti nel 2020
-* David Signer, Switzerland
+* David Signer, Svizzera
 * Enrico Ferreguti, Italia
 * Etienne Trimaille, Francia
 * Pedro Venâncio, Portogallo
@@ -105,12 +105,12 @@ Aggiunti nel 2022
 * Adelcides Varela, Capo Verde
 * Germán Carrillo, Colombia
 
-Added 2024
+Aggiunto nel 2024
 * Stefanos Natsis, Grecia
 * Isabel Kiefer, Svizzera
 * Damiano Lombardi, Svizzera
 
-Added 2026
+Aggiunto nel 2026
 * Lova Andriarimalala, Madagascar
 
 ### Membro con diritto di voto di OSGEO
@@ -142,21 +142,21 @@ Risorse della comunità
 -
 Le risorse della comunità QGIS sono gestite dal Community Team (Community Manager e Assistenti). Con numerosi contributori mantengono i contatti con la comunità, si occupano degli eventi QGIS, della documentazione, delle traduzioni della GUI, e garantiscono il corretto funzionamento dell'esperienza online di QGIS.org, inclusi siti web, blog e mailing list.
 
-Current Community Team Leaders:
-* Lene Fischer (community tasks)
+Attuali responsabili del Community Team:
+* Lene Fischer (attività della comunità)
 * Matteo Ghetta (documentazione)
 
-Find the list of documentation and website translators at: [https://github.com/qgis/QGIS-Documentation](https://github.com/qgis/QGIS-Documentation)
+Trovi l'elenco dei traduttori della documentazione e del sito web su: [https://github.com/qgis/QGIS-Documentation](https://github.com/qgis/QGIS-Documentation)
 ### Traduzione
-Current Translation Team Lead: Werner Macho
+Attuale responsabile del Translation Team: Werner Macho
 
-The QGIS Translation is managed by the Community Assistant (Translation Team Lead) and supported by additional language specific teams. Information about the current documentation status and the translation process is provided at the [Translators Corner](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html).
+La traduzione di QGIS è gestita dal Community Assistant (responsabile del Translation Team) con il supporto di team specifici per ciascuna lingua. Le informazioni sullo stato corrente della documentazione e sul processo di traduzione sono disponibili nel [Translators Corner](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html).
 
-Contact : [qgis-community-team](http://lists.osgeo.org/mailman/listinfo/qgis-community-team) list or [QGIS Translation Mailing list](http://lists.osgeo.org/mailman/listinfo/qgis-tr)
+Contatto: lista [qgis-community-team](http://lists.osgeo.org/mailman/listinfo/qgis-community-team) o [mailing list della traduzione di QGIS](http://lists.osgeo.org/mailman/listinfo/qgis-tr)
 ### Materiale per la stampa + Traduzione
-Current Press Material Team Lead: Anita Graser
+Attuale responsabile del Press Material Team: Anita Graser
 
-QGIS Press Material and its translations are managed by the Community Assistant (Press Material Team Lead) and supported by additional language specific teams. Information about current activities and the translation process is provided at the Press Centre.
+Il materiale stampa di QGIS e le sue traduzioni sono gestiti dal Community Assistant (responsabile del Press Material Team) con il supporto di team specifici per ciascuna lingua. Le informazioni sulle attività correnti e sul processo di traduzione sono disponibili nel Press Centre.
 
 TEAM
 -
@@ -164,8 +164,8 @@ Un progetto di successo richiede molta gente che ricoprono ruoli diversi. Alcuni
 
 Il numero di Contributori al progetto è illimitato. Partecipa anche tu oggi stesso. Tutti i contributi al progetto (aggiunta di codice o documentazione, correzione di errori di battitura, segnalazione di problemi…) sono molto apprezzati.
 
-These [individuals](https://github.com/qgis/QGIS/graphs/contributors) are recognised as Contributors to the main code [github repository](https://github.com/qgis/QGIS).
+Queste [persone](https://github.com/qgis/QGIS/graphs/contributors) sono riconosciute come Contributori del [repository github](https://github.com/qgis/QGIS) principale del codice.
 
-Follow the lists of maintainers of the [documentation](https://github.com/qgis/QGIS-Documentation/graphs/contributors) and the [website](https://github.com/qgis/QGIS-Website/graphs/contributors). Feel free to join any of those teams.
+Consulta gli elenchi dei manutentori della [documentazione](https://github.com/qgis/QGIS-Documentation/graphs/contributors) e del [sito web](https://github.com/qgis/QGIS-Website/graphs/contributors). Unisciti pure a uno di questi team.
 
 {{<content-end >}}
