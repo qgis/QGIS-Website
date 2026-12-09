@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-09T04:04:41.977646+00:00",
+  "generated_at": "2026-12-09T05:04:47.221422+00:00",
   "statistics": {
-    "total_files": 203378,
-    "total_size": 6584882099648,
+    "total_files": 203417,
+    "total_size": 6587230069312,
     "total_size_formatted": "5.99 TB",
     "by_category": {
       "installer": {
-        "count": 188993,
-        "size": 5534081613874,
-        "size_formatted": "5.03 TB"
+        "count": 189028,
+        "size": 5536429577912,
+        "size_formatted": "5.04 TB"
       },
       "other": {
-        "count": 8688,
-        "size": 39174955238,
+        "count": 8692,
+        "size": 39174961030,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -29,23 +29,23 @@
       },
       "archive": {
         "count": 5569,
-        "size": 1011590041215,
+        "size": 1011590041049,
         "size_formatted": "942.12 GB"
       }
     },
     "by_extension": {
-      ".deb": 188344,
+      ".deb": 188378,
       ".gz": 4707,
-      ".dsc": 3744,
+      ".dsc": 3745,
       "no extension": 2299,
       ".bz2": 859,
       ".ddeb": 592,
-      ".sha256sum": 582,
+      ".sha256sum": 584,
       ".gpg": 357,
-      ".md5sum": 353,
-      ".dmg": 258
+      ".md5sum": 354,
+      ".dmg": 259
     },
-    "last_updated": "2026-12-09T04:04:41.890184+00:00"
+    "last_updated": "2026-12-09T05:04:47.109203+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -6835,6 +6835,28 @@
                 "last_modified_timestamp": 1796618884,
                 "extension": ".sha256sum",
                 "category": "other"
+              },
+              {
+                "key": "macos/master/qgis_master_2026-12-09.dmg",
+                "name": "qgis_master_2026-12-09.dmg",
+                "path": "macos/master",
+                "size": 1828740707,
+                "size_formatted": "1.70 GB",
+                "last_modified": "2026-12-09T04:45:33.141000+00:00",
+                "last_modified_timestamp": 1796791533,
+                "extension": ".dmg",
+                "category": "installer"
+              },
+              {
+                "key": "macos/master/qgis_master_2026-12-09.sha256sum",
+                "name": "qgis_master_2026-12-09.sha256sum",
+                "path": "macos/master",
+                "size": 90,
+                "size_formatted": "90.00 B",
+                "last_modified": "2026-12-09T04:47:17.692000+00:00",
+                "last_modified_timestamp": 1796791637,
+                "extension": ".sha256sum",
+                "category": "other"
               }
             ]
           },
@@ -9159,10 +9181,10 @@
             "key": "macos/qgis-macos-master.dmg",
             "name": "qgis-macos-master.dmg",
             "path": "macos",
-            "size": 1828676346,
+            "size": 1828740707,
             "size_formatted": "1.70 GB",
-            "last_modified": "2026-12-07T04:48:03.060000+00:00",
-            "last_modified_timestamp": 1796618883,
+            "last_modified": "2026-12-09T04:47:16.872000+00:00",
+            "last_modified_timestamp": 1796791636,
             "extension": ".dmg",
             "category": "installer"
           },
@@ -9172,8 +9194,8 @@
             "path": "macos",
             "size": 90,
             "size_formatted": "90.00 B",
-            "last_modified": "2026-12-07T04:48:05.775000+00:00",
-            "last_modified_timestamp": 1796618885,
+            "last_modified": "2026-12-09T04:47:18.522000+00:00",
+            "last_modified_timestamp": 1796791638,
             "extension": ".sha256sum",
             "category": "other"
           },
@@ -16620,6 +16642,17 @@
             "category": "installer"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.22.15-1.sha256sum",
+            "name": "QGIS-OSGeo4W-3.22.15-1.sha256sum",
+            "path": "windows",
+            "size": 93,
+            "size_formatted": "93.00 B",
+            "last_modified": "2023-01-28T13:30:11+00:00",
+            "last_modified_timestamp": 1674912611,
+            "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.22.16-1.msi",
             "name": "QGIS-OSGeo4W-3.22.16-1.msi",
             "path": "windows",
@@ -18443,6 +18476,17 @@
             "last_modified": "2019-10-26T09:35:35+00:00",
             "last_modified_timestamp": 1572082535,
             "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.4.13-1-Setup-x86_64.exe.md5sum",
+            "name": "QGIS-OSGeo4W-3.4.13-1-Setup-x86_64.exe.md5sum",
+            "path": "windows",
+            "size": 73,
+            "size_formatted": "73.00 B",
+            "last_modified": "2019-10-26T09:43:18+00:00",
+            "last_modified_timestamp": 1572082998,
+            "extension": ".md5sum",
             "category": "other"
           },
           {
