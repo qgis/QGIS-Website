@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-09T06:06:47.018921+00:00",
+  "generated_at": "2026-12-09T07:05:23.065030+00:00",
   "statistics": {
-    "total_files": 203456,
-    "total_size": 6588671029625,
+    "total_files": 203492,
+    "total_size": 6589177424701,
     "total_size_formatted": "5.99 TB",
     "by_category": {
       "installer": {
-        "count": 189064,
-        "size": 5537259607520,
+        "count": 189098,
+        "size": 5537765996992,
         "size_formatted": "5.04 TB"
       },
       "other": {
-        "count": 8693,
-        "size": 39174966566,
+        "count": 8695,
+        "size": 39174972135,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -29,23 +29,23 @@
       },
       "archive": {
         "count": 5571,
-        "size": 1012200966218,
+        "size": 1012200966253,
         "size_formatted": "942.69 GB"
       }
     },
     "by_extension": {
-      ".deb": 188414,
+      ".deb": 188448,
       ".gz": 4709,
-      ".dsc": 3746,
+      ".dsc": 3747,
       "no extension": 2299,
       ".bz2": 859,
       ".ddeb": 592,
       ".sha256sum": 584,
       ".gpg": 357,
-      ".md5sum": 354,
+      ".md5sum": 355,
       ".dmg": 259
     },
-    "last_updated": "2026-12-09T06:06:46.925017+00:00"
+    "last_updated": "2026-12-09T07:05:23.006401+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -19412,6 +19412,17 @@
             "last_modified_timestamp": 1561189166,
             "extension": ".exe",
             "category": "installer"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.8.0-1-Setup-x86_64.exe.md5sum",
+            "name": "QGIS-OSGeo4W-3.8.0-1-Setup-x86_64.exe.md5sum",
+            "path": "windows",
+            "size": 72,
+            "size_formatted": "72.00 B",
+            "last_modified": "2019-06-22T07:39:26+00:00",
+            "last_modified_timestamp": 1561189166,
+            "extension": ".md5sum",
+            "category": "other"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.8.1-1-Setup-x86.exe",
