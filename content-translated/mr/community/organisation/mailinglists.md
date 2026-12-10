@@ -46,11 +46,11 @@ You can subscribe to the list by using the link above. Once you are subscribed, 
 
 QGIS प्रकल्प Steering Committe (P S C ) यादी. 
 -
-एकूण व्यवस्थापन आणि QGIS च्या दिशेने संबंधित स्टीरिंग समितीच्या समस्यांवर चर्च्या करण्यासाठी हि यादी वापरली जाते . 
+This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGIS प्रकल्प Steering Committe (P S C ) यादी. " listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="QGIS प्रकल्प Steering Committe (P S C ) यादी. " listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
+You can subscribe to the list by using the link above.
 
  QGIS Web ग्राहक 2
 -

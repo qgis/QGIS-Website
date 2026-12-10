@@ -46,11 +46,11 @@ QGIS翻訳
 
 QGISプロジェクト運営委員会 (PSC)リスト
 -
-このリストは、QGIS全体の管理と方向性に関する運営委員会の問題を議論するために使用されます。
+This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGISプロジェクト運営委員会 (PSC)リスト" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="QGISプロジェクト運営委員会 (PSC)リスト" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-上記のリンクからメーリングリストを購読できます。購読後は、以下のメールアドレスを使用して質問や議論の種を投稿できるようになります  : [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
+You can subscribe to the list by using the link above.
 
 QGIS Webクライアント2
 -

@@ -46,11 +46,11 @@ You can subscribe to the list by using the link above. Once you are subscribed, 
 
 QGIS Project Steering Committee (PSC) list
 -
-This list is used to discuss Steering Committee issues related to overall management and direction of QGIS.
+This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGIS Project Steering Committee (PSC) list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="QGIS Project Steering Committee (PSC) list" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
+You can subscribe to the list by using the link above.
 
 QGIS Web Client 2
 -

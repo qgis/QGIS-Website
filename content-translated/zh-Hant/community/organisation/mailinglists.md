@@ -46,11 +46,11 @@ You can subscribe to the list by using the link above. Once you are subscribed, 
 
 QGIS 專案指導委員會 (PSC) 論壇
 -
-這個論壇是用來討論指導委員會相關的 QGIS 整體管理和發展方向的事務。
+This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGIS 專案指導委員會 (PSC) 論壇" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="QGIS 專案指導委員會 (PSC) 論壇" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
+You can subscribe to the list by using the link above.
 
 QGIS Web Client 2
 -

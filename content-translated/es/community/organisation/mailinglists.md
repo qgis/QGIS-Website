@@ -46,11 +46,11 @@ You can subscribe to the list by using the link above. Once you are subscribed, 
 
 Lista del Comité Directivo del Proyecto QGIS (PSC)
 -
-Esta lista se utiliza para discutir temas del Comité Directivo relacionados con la gestión general y la dirección de QGIS.
+This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="Lista del Comité Directivo del Proyecto QGIS (PSC)" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="Lista del Comité Directivo del Proyecto QGIS (PSC)" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
+You can subscribe to the list by using the link above.
 
 QGIS Cliente Web 2
 -

@@ -365,6 +365,46 @@ Deze mogelijkheid werd ontwikkeld door [Nyall Dawson](https://github.com/nyallda
 
 {{< rich-content-end >}} {{< rich-box-end >}}
 
+{{<rich-box-start layoutClass="rounded" id="data-management-3" githubLink="https://github.com/qgis/QGIS/pull/68110" >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+### Allow saving style to DB on layer import
+When importing a layer into a database (PostgreSQL, Oracle or MS SQL Server), a new option allows the layer's current style to be saved into the database together with the imported layer. The API was also extended with a function for saving the style of one layer as the style of another layer in the database.
+
+<img src="images/entries/9f44122bbbb369acbb0578216c2fddd5cb6c2263.png" class="img-responsive img-rounded" />
+
+Dit werd mogelijk gemaakt door Ocean Winds
+
+Deze mogelijkheid werd ontwikkeld door [Jan Caha (Lutra Consulting)](https://github.com/JanCaha)
+
+{{< rich-content-end >}} {{< rich-box-end >}}
+
+{{<rich-box-start layoutClass="rounded" id="data-management-4" githubLink="https://github.com/qgis/QGIS/pull/66246" >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+### Indicate fields with a field domain in the Browser
+In the **Browser** panel, the icon of a field that has a field domain associated with it is now underlined, making it easy to see which fields are domain controlled.
+
+<img src="images/entries/4eab3a68aa0d45a741845a2f117ccfe4f95b725d.png" class="img-responsive img-rounded" />
+
+Dit werd mogelijk gemaakt door Ocean Winds
+
+Deze mogelijkheid werd ontwikkeld door [Jan Caha (Lutra Consulting)](https://github.com/JanCaha)
+
+{{< rich-content-end >}} {{< rich-box-end >}}
+
+{{<rich-box-start layoutClass="rounded" id="data-management-5" githubLink="https://github.com/qgis/QGIS/pull/67601" >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+### Drop overviews when dropping a PostGIS raster
+When a raster table is deleted from a PostgreSQL database, all of its associated overview tables are now deleted with it. If the overviews cannot be deleted, the whole operation is reverted so that the raster is not left without its overviews (or vice versa).
+
+Dit werd mogelijk gemaakt door Ocean Winds
+
+Deze mogelijkheid werd ontwikkeld door [Dominik Cindric (Lutra Consulting)](https://github.com/ViperMiniQ)
+
+{{< rich-content-end >}} {{< rich-box-end >}}
+
 {{<changelog-category-end >}}
 
 {{<changelog-category-start id="category-forms-and-widgets" >}}
@@ -380,6 +420,18 @@ Historisch gezien had de QML-bewerkerwidget de mogelijkheid om door expressies g
 Dit werd mogelijk gemaakt door [Zwitserse QGIS gebruikersgroep](https://www.qgis.ch/)
 
 Deze mogelijkheid werd ontwikkeld door [Mathieu Pellerin](https://www.opengis.ch/)
+
+{{< rich-content-end >}} {{< rich-box-end >}}
+
+{{<rich-box-start layoutClass="rounded" id="forms-and-widgets-2" githubLink="https://github.com/qgis/QGIS/pull/66839" >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+### Use Enumeration widget for domain controlled fields
+Fields controlled by a coded values field domain are now automatically configured to use the **Enumeration** widget instead of the **Value Map** widget. This keeps the values offered in the combo box in sync with what the data provider allows to be stored. Previously, users could modify the Value Map configuration without any warning, which could make commits fail. In addition, the NULL value can now be selected in the combo box if the field allows it.
+
+Dit werd mogelijk gemaakt door Ocean Winds
+
+Deze mogelijkheid werd ontwikkeld door [Stefanos Natsis (Lutra Consulting)](https://github.com/uclaros)
 
 {{< rich-content-end >}} {{< rich-box-end >}}
 
