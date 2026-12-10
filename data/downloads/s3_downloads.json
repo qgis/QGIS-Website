@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-10T15:04:59.270852+00:00",
+  "generated_at": "2026-12-10T16:04:50.460520+00:00",
   "statistics": {
-    "total_files": 204161,
-    "total_size": 6627726012126,
-    "total_size_formatted": "6.03 TB",
+    "total_files": 204270,
+    "total_size": 6654687536773,
+    "total_size_formatted": "6.05 TB",
     "by_category": {
       "installer": {
-        "count": 189717,
-        "size": 5571037792969,
-        "size_formatted": "5.07 TB"
+        "count": 189823,
+        "size": 5597685809447,
+        "size_formatted": "5.09 TB"
       },
       "other": {
-        "count": 8728,
-        "size": 39175041509,
+        "count": 8730,
+        "size": 39175047116,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -28,24 +28,24 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5588,
-        "size": 1017477688327,
-        "size_formatted": "947.60 GB"
+        "count": 5589,
+        "size": 1017791190889,
+        "size_formatted": "947.89 GB"
       }
     },
     "by_extension": {
-      ".deb": 189010,
-      ".gz": 4726,
-      ".dsc": 3763,
+      ".deb": 189045,
+      ".gz": 4727,
+      ".dsc": 3764,
       "no extension": 2299,
       ".bz2": 859,
       ".sha256sum": 595,
       ".ddeb": 592,
-      ".md5sum": 360,
+      ".md5sum": 361,
       ".gpg": 357,
-      ".dmg": 260
+      ".exe": 323
     },
-    "last_updated": "2026-12-10T15:04:59.167539+00:00"
+    "last_updated": "2026-12-10T16:04:50.351793+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -12836,6 +12836,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.18.28-3-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.18.28-3-Setup-x86.exe",
+            "path": "windows",
+            "size": 334242808,
+            "size_formatted": "318.76 MB",
+            "last_modified": "2019-02-14T22:35:02+00:00",
+            "last_modified_timestamp": 1550183702,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.18.28-3-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.18.28-3-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -12867,6 +12878,17 @@
             "last_modified_timestamp": 1550185474,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.18.3-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.18.3-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 309730396,
+            "size_formatted": "295.38 MB",
+            "last_modified": "2017-01-16T15:14:11+00:00",
+            "last_modified_timestamp": 1484579651,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.18.3-1-Setup-x86.exe.md5sum",
@@ -12968,6 +12990,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.18.5-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.18.5-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 389900936,
+            "size_formatted": "371.84 MB",
+            "last_modified": "2017-03-29T09:39:25+00:00",
+            "last_modified_timestamp": 1490780365,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.18.5-2-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.18.5-2-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -12977,6 +13010,17 @@
             "last_modified_timestamp": 1490780365,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.18.6-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.18.6-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 311415802,
+            "size_formatted": "296.99 MB",
+            "last_modified": "2017-04-08T03:18:58+00:00",
+            "last_modified_timestamp": 1491621538,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.18.6-1-Setup-x86.exe.md5sum",
@@ -13100,6 +13144,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.18.9-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.18.9-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 338876185,
+            "size_formatted": "323.18 MB",
+            "last_modified": "2017-05-27T05:14:56+00:00",
+            "last_modified_timestamp": 1495862096,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.18.9-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.18.9-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13109,6 +13164,17 @@
             "last_modified_timestamp": 1495862096,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.18.9-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.18.9-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 404952172,
+            "size_formatted": "386.19 MB",
+            "last_modified": "2017-05-27T05:25:29+00:00",
+            "last_modified_timestamp": 1495862729,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.18.9-1-Setup-x86_64.exe.md5sum",
@@ -13122,6 +13188,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.2.0-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.2.0-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 204140118,
+            "size_formatted": "194.68 MB",
+            "last_modified": "2014-02-26T17:13:59+00:00",
+            "last_modified_timestamp": 1393434839,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.2.0-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.2.0-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13131,6 +13208,17 @@
             "last_modified_timestamp": 1707994791,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.2.0-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.2.0-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 191407045,
+            "size_formatted": "182.54 MB",
+            "last_modified": "2014-02-26T16:09:22+00:00",
+            "last_modified_timestamp": 1393430962,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.2.0-1-Setup-x86_64.exe.md5sum",
@@ -13144,6 +13232,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.4.0-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.4.0-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 327029174,
+            "size_formatted": "311.88 MB",
+            "last_modified": "2014-06-27T23:33:50+00:00",
+            "last_modified_timestamp": 1403912030,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.4.0-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.4.0-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13153,6 +13252,17 @@
             "last_modified_timestamp": 1403913947,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.4.0-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.4.0-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 271109568,
+            "size_formatted": "258.55 MB",
+            "last_modified": "2014-06-27T23:46:25+00:00",
+            "last_modified_timestamp": 1403912785,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.4.0-1-Setup-x86_64.exe.md5sum",
@@ -13166,6 +13276,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.6.0-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.6.0-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 332667228,
+            "size_formatted": "317.26 MB",
+            "last_modified": "2014-10-31T17:31:24+00:00",
+            "last_modified_timestamp": 1414776684,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.6.0-1-Setup-x86.exe.md5",
             "name": "QGIS-OSGeo4W-2.6.0-1-Setup-x86.exe.md5",
             "path": "windows",
@@ -13175,6 +13296,17 @@
             "last_modified_timestamp": 1414778847,
             "extension": ".md5",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.6.0-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.6.0-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 274153542,
+            "size_formatted": "261.45 MB",
+            "last_modified": "2014-10-31T16:50:28+00:00",
+            "last_modified_timestamp": 1414774228,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.6.0-1-Setup-x86_64.exe.md5",
@@ -13188,6 +13320,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.6.1-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.6.1-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 332685565,
+            "size_formatted": "317.27 MB",
+            "last_modified": "2014-11-28T21:17:23+00:00",
+            "last_modified_timestamp": 1417209443,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.6.1-1-Setup-x86.exe.md5",
             "name": "QGIS-OSGeo4W-2.6.1-1-Setup-x86.exe.md5",
             "path": "windows",
@@ -13197,6 +13340,17 @@
             "last_modified_timestamp": 1417213180,
             "extension": ".md5",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.6.1-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.6.1-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 281299561,
+            "size_formatted": "268.27 MB",
+            "last_modified": "2014-11-28T21:21:38+00:00",
+            "last_modified_timestamp": 1417209698,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.6.1-1-Setup-x86_64.exe.md5",
@@ -13210,6 +13364,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.1-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.1-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 348782534,
+            "size_formatted": "332.62 MB",
+            "last_modified": "2015-02-26T12:31:27+00:00",
+            "last_modified_timestamp": 1424953887,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.1-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.1-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13219,6 +13384,17 @@
             "last_modified_timestamp": 1475854669,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.1-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.1-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 299536322,
+            "size_formatted": "285.66 MB",
+            "last_modified": "2015-02-26T13:06:45+00:00",
+            "last_modified_timestamp": 1424956005,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.1-1-Setup-x86_64.exe.md5sum",
@@ -13232,6 +13408,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.2-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.2-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 348627586,
+            "size_formatted": "332.48 MB",
+            "last_modified": "2015-05-10T13:31:12+00:00",
+            "last_modified_timestamp": 1431264672,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.2-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.2-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13241,6 +13428,17 @@
             "last_modified_timestamp": 1431269102,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.2-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.2-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 299402803,
+            "size_formatted": "285.53 MB",
+            "last_modified": "2015-05-10T13:42:40+00:00",
+            "last_modified_timestamp": 1431265360,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.2-1-Setup-x86_64.exe.md5sum",
@@ -13254,6 +13452,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.3-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.3-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 289796675,
+            "size_formatted": "276.37 MB",
+            "last_modified": "2015-07-29T15:52:54+00:00",
+            "last_modified_timestamp": 1438185174,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.3-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.3-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13263,6 +13472,17 @@
             "last_modified_timestamp": 1438185174,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.3-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.3-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 299530368,
+            "size_formatted": "285.65 MB",
+            "last_modified": "2015-07-29T15:53:10+00:00",
+            "last_modified_timestamp": 1438185190,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.3-1-Setup-x86_64.exe.md5sum",
@@ -13276,6 +13496,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.4-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.4-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 289480934,
+            "size_formatted": "276.07 MB",
+            "last_modified": "2015-11-28T12:11:41+00:00",
+            "last_modified_timestamp": 1448712701,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.4-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.4-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13285,6 +13516,17 @@
             "last_modified_timestamp": 1456693198,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.4-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.4-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 299300629,
+            "size_formatted": "285.44 MB",
+            "last_modified": "2015-11-28T12:17:54+00:00",
+            "last_modified_timestamp": 1448713074,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.4-1-Setup-x86_64.exe.md5sum",
@@ -13298,6 +13540,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.5-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.5-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 289998215,
+            "size_formatted": "276.56 MB",
+            "last_modified": "2015-12-21T00:24:28+00:00",
+            "last_modified_timestamp": 1450657468,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.5-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.5-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13307,6 +13560,17 @@
             "last_modified_timestamp": 1456693204,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.5-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.5-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 299579910,
+            "size_formatted": "285.70 MB",
+            "last_modified": "2015-12-21T00:30:31+00:00",
+            "last_modified_timestamp": 1450657831,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.5-1-Setup-x86_64.exe.md5sum",
@@ -13320,6 +13584,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.6-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.6-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 298555974,
+            "size_formatted": "284.73 MB",
+            "last_modified": "2016-01-16T06:34:08+00:00",
+            "last_modified_timestamp": 1452926048,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.6-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.6-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13329,6 +13604,17 @@
             "last_modified_timestamp": 1456693209,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.6-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.6-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 299417235,
+            "size_formatted": "285.55 MB",
+            "last_modified": "2016-01-16T06:40:19+00:00",
+            "last_modified_timestamp": 1452926419,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.6-1-Setup-x86_64.exe.md5sum",
@@ -13342,6 +13628,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.7-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.7-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 302773226,
+            "size_formatted": "288.75 MB",
+            "last_modified": "2016-02-27T14:13:05+00:00",
+            "last_modified_timestamp": 1456582385,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.7-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.7-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13351,6 +13648,17 @@
             "last_modified_timestamp": 1456693222,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.7-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.7-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 304117742,
+            "size_formatted": "290.03 MB",
+            "last_modified": "2016-02-27T14:19:26+00:00",
+            "last_modified_timestamp": 1456582766,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.7-1-Setup-x86_64.exe.md5sum",
@@ -13364,6 +13672,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.8-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.8-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 292954584,
+            "size_formatted": "279.38 MB",
+            "last_modified": "2016-03-26T16:30:34+00:00",
+            "last_modified_timestamp": 1459009834,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.8-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.8-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13373,6 +13692,17 @@
             "last_modified_timestamp": 1459009834,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.8-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.8-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 311052125,
+            "size_formatted": "296.64 MB",
+            "last_modified": "2016-03-26T16:37:04+00:00",
+            "last_modified_timestamp": 1459010224,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.8-1-Setup-x86_64.exe.md5sum",
@@ -13386,6 +13716,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.9-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.9-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 292998858,
+            "size_formatted": "279.43 MB",
+            "last_modified": "2016-04-30T06:01:05+00:00",
+            "last_modified_timestamp": 1461996065,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.9-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.9-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13395,6 +13736,17 @@
             "last_modified_timestamp": 1461996065,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.9-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.9-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 311016880,
+            "size_formatted": "296.61 MB",
+            "last_modified": "2016-04-30T06:07:18+00:00",
+            "last_modified_timestamp": 1461996438,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.9-1-Setup-x86_64.exe.md5sum",
@@ -13408,6 +13760,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.8.9-2-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-2.8.9-2-Setup-x86.exe",
+            "path": "windows",
+            "size": 292361130,
+            "size_formatted": "278.82 MB",
+            "last_modified": "2016-06-14T12:49:08+00:00",
+            "last_modified_timestamp": 1465908548,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.8.9-2-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-2.8.9-2-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13417,6 +13780,17 @@
             "last_modified_timestamp": 1465908548,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.8.9-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-2.8.9-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 393922162,
+            "size_formatted": "375.67 MB",
+            "last_modified": "2016-06-14T12:59:20+00:00",
+            "last_modified_timestamp": 1465909160,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.8.9-2-Setup-x86_64.exe.md5sum",
@@ -13430,6 +13804,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.0.0-2-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.0.0-2-Setup-x86.exe",
+            "path": "windows",
+            "size": 416444168,
+            "size_formatted": "397.15 MB",
+            "last_modified": "2018-02-25T18:29:52+00:00",
+            "last_modified_timestamp": 1519583392,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.0.0-2-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.0.0-2-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13439,6 +13824,17 @@
             "last_modified_timestamp": 1519583392,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.0.0-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.0.0-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 481178872,
+            "size_formatted": "458.89 MB",
+            "last_modified": "2018-02-25T18:44:26+00:00",
+            "last_modified_timestamp": 1519584266,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.0.0-2-Setup-x86_64.exe.md5sum",
@@ -13452,6 +13848,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.0.0-3-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.0.0-3-Setup-x86.exe",
+            "path": "windows",
+            "size": 416578504,
+            "size_formatted": "397.28 MB",
+            "last_modified": "2018-02-25T22:29:55+00:00",
+            "last_modified_timestamp": 1519597795,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.0.0-3-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.0.0-3-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13461,6 +13868,17 @@
             "last_modified_timestamp": 1519597795,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.0.0-3-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.0.0-3-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 481229808,
+            "size_formatted": "458.94 MB",
+            "last_modified": "2018-02-25T22:46:26+00:00",
+            "last_modified_timestamp": 1519598786,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.0.0-3-Setup-x86_64.exe.md5sum",
@@ -13474,6 +13892,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.0.1-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.0.1-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 416479248,
+            "size_formatted": "397.19 MB",
+            "last_modified": "2018-03-25T02:16:58+00:00",
+            "last_modified_timestamp": 1521944218,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.0.1-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.0.1-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13483,6 +13912,17 @@
             "last_modified_timestamp": 1521944218,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.0.1-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.0.1-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 481343256,
+            "size_formatted": "459.04 MB",
+            "last_modified": "2018-03-25T02:31:29+00:00",
+            "last_modified_timestamp": 1521945089,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.0.1-1-Setup-x86_64.exe.md5sum",
@@ -13496,6 +13936,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.0.2-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.0.2-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 431980576,
+            "size_formatted": "411.97 MB",
+            "last_modified": "2018-04-22T08:07:14+00:00",
+            "last_modified_timestamp": 1524384434,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.0.2-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.0.2-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13505,6 +13956,17 @@
             "last_modified_timestamp": 1524384434,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.0.2-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.0.2-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 497214968,
+            "size_formatted": "474.18 MB",
+            "last_modified": "2018-04-22T08:22:43+00:00",
+            "last_modified_timestamp": 1524385363,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.0.2-1-Setup-x86_64.exe.md5sum",
@@ -13518,6 +13980,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.0.3-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.0.3-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 431917232,
+            "size_formatted": "411.91 MB",
+            "last_modified": "2018-05-20T23:37:55+00:00",
+            "last_modified_timestamp": 1526859475,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.0.3-1-Setup-x86.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.0.3-1-Setup-x86.exe.md5sum",
             "path": "windows",
@@ -13529,6 +14002,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.0.3-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.0.3-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 497174152,
+            "size_formatted": "474.14 MB",
+            "last_modified": "2018-05-20T23:52:21+00:00",
+            "last_modified_timestamp": 1526860341,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.0.3-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.0.3-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13538,6 +14022,17 @@
             "last_modified_timestamp": 1526860341,
             "extension": ".md5sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.0-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.0-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 450119040,
+            "size_formatted": "429.27 MB",
+            "last_modified": "2019-10-26T08:32:50+00:00",
+            "last_modified_timestamp": 1572078770,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.0-1-Setup-x86.exe.md5sum",
@@ -13562,6 +14057,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.0-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.0-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 487151336,
+            "size_formatted": "464.58 MB",
+            "last_modified": "2019-10-26T08:41:00+00:00",
+            "last_modified_timestamp": 1572079260,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.0-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.0-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13582,6 +14088,17 @@
             "last_modified_timestamp": 1572079260,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.0-2-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.0-2-Setup-x86.exe",
+            "path": "windows",
+            "size": 434470376,
+            "size_formatted": "414.34 MB",
+            "last_modified": "2019-11-11T14:07:57+00:00",
+            "last_modified_timestamp": 1573481277,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.0-2-Setup-x86.exe.md5sum",
@@ -13606,6 +14123,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.0-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.0-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 491097528,
+            "size_formatted": "468.35 MB",
+            "last_modified": "2019-11-11T14:18:13+00:00",
+            "last_modified_timestamp": 1573481893,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.0-2-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.0-2-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13626,6 +14154,17 @@
             "last_modified_timestamp": 1573481893,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.1-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.1-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 432937944,
+            "size_formatted": "412.88 MB",
+            "last_modified": "2019-12-07T14:26:20+00:00",
+            "last_modified_timestamp": 1575728780,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.1-1-Setup-x86.exe.md5sum",
@@ -13650,6 +14189,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.1-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.1-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 487072320,
+            "size_formatted": "464.51 MB",
+            "last_modified": "2019-12-07T14:34:24+00:00",
+            "last_modified_timestamp": 1575729264,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.1-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.1-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13670,6 +14220,17 @@
             "last_modified_timestamp": 1575729264,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.10-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.10-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 350779512,
+            "size_formatted": "334.53 MB",
+            "last_modified": "2020-09-12T19:06:01+00:00",
+            "last_modified_timestamp": 1599937561,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.10-1-Setup-x86.exe.md5sum",
@@ -13694,6 +14255,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.10-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.10-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 403269200,
+            "size_formatted": "384.59 MB",
+            "last_modified": "2020-09-12T19:15:37+00:00",
+            "last_modified_timestamp": 1599938137,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.10-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.10-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13714,6 +14286,17 @@
             "last_modified_timestamp": 1599938137,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.10-2-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.10-2-Setup-x86.exe",
+            "path": "windows",
+            "size": 350630000,
+            "size_formatted": "334.39 MB",
+            "last_modified": "2020-09-17T00:45:58+00:00",
+            "last_modified_timestamp": 1600303558,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.10-2-Setup-x86.exe.md5sum",
@@ -13738,6 +14321,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.10-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.10-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 403196088,
+            "size_formatted": "384.52 MB",
+            "last_modified": "2020-09-17T00:53:14+00:00",
+            "last_modified_timestamp": 1600303994,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.10-2-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.10-2-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13758,6 +14352,17 @@
             "last_modified_timestamp": 1600303994,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.11-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.11-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 357452520,
+            "size_formatted": "340.89 MB",
+            "last_modified": "2020-10-24T10:03:37+00:00",
+            "last_modified_timestamp": 1603533817,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.11-1-Setup-x86.exe.md5sum",
@@ -13782,6 +14387,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.11-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.11-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 411244736,
+            "size_formatted": "392.19 MB",
+            "last_modified": "2020-10-24T10:11:02+00:00",
+            "last_modified_timestamp": 1603534262,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.11-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.11-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13802,6 +14418,17 @@
             "last_modified_timestamp": 1603534262,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.11-2-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.11-2-Setup-x86.exe",
+            "path": "windows",
+            "size": 357458824,
+            "size_formatted": "340.90 MB",
+            "last_modified": "2020-11-11T13:23:54+00:00",
+            "last_modified_timestamp": 1605101034,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.11-2-Setup-x86.exe.md5sum",
@@ -13826,6 +14453,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.11-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.11-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 411158744,
+            "size_formatted": "392.11 MB",
+            "last_modified": "2020-11-11T13:39:11+00:00",
+            "last_modified_timestamp": 1605101951,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.11-2-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.11-2-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13846,6 +14484,17 @@
             "last_modified_timestamp": 1605101951,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.12-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.12-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 357598360,
+            "size_formatted": "341.03 MB",
+            "last_modified": "2020-11-23T06:11:20+00:00",
+            "last_modified_timestamp": 1606111880,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.12-1-Setup-x86.exe.md5sum",
@@ -13870,6 +14519,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.12-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.12-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 411203952,
+            "size_formatted": "392.15 MB",
+            "last_modified": "2020-11-23T06:18:43+00:00",
+            "last_modified_timestamp": 1606112323,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.12-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.12-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13890,6 +14550,17 @@
             "last_modified_timestamp": 1606112323,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.13-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.13-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 351944216,
+            "size_formatted": "335.64 MB",
+            "last_modified": "2020-12-21T20:39:32+00:00",
+            "last_modified_timestamp": 1608583172,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.13-1-Setup-x86.exe.md5sum",
@@ -13914,6 +14585,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.13-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.13-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 404555080,
+            "size_formatted": "385.81 MB",
+            "last_modified": "2020-12-21T20:47:08+00:00",
+            "last_modified_timestamp": 1608583628,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.13-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.13-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13934,6 +14616,17 @@
             "last_modified_timestamp": 1608583628,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.13-2-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.13-2-Setup-x86.exe",
+            "path": "windows",
+            "size": 351886752,
+            "size_formatted": "335.59 MB",
+            "last_modified": "2021-01-05T00:15:14+00:00",
+            "last_modified_timestamp": 1609805714,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.13-2-Setup-x86.exe.md5sum",
@@ -13958,6 +14651,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.13-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.13-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 404534400,
+            "size_formatted": "385.79 MB",
+            "last_modified": "2021-01-05T00:22:57+00:00",
+            "last_modified_timestamp": 1609806177,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.13-2-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.13-2-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -13978,6 +14682,17 @@
             "last_modified_timestamp": 1609806177,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.14-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.14-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 351812992,
+            "size_formatted": "335.52 MB",
+            "last_modified": "2021-01-16T08:17:12+00:00",
+            "last_modified_timestamp": 1610785032,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.14-1-Setup-x86.exe.md5sum",
@@ -14002,6 +14717,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.14-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.14-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 404533904,
+            "size_formatted": "385.79 MB",
+            "last_modified": "2021-01-16T08:24:38+00:00",
+            "last_modified_timestamp": 1610785478,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.14-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.14-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -14022,6 +14748,17 @@
             "last_modified_timestamp": 1610785478,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.2-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.2-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 433318504,
+            "size_formatted": "413.24 MB",
+            "last_modified": "2020-01-18T15:49:23+00:00",
+            "last_modified_timestamp": 1579362563,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.2-1-Setup-x86.exe.md5sum",
@@ -14046,6 +14783,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.2-1-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.2-1-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 487328896,
+            "size_formatted": "464.75 MB",
+            "last_modified": "2020-01-18T15:58:15+00:00",
+            "last_modified_timestamp": 1579363095,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.2-1-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.2-1-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -14066,6 +14814,17 @@
             "last_modified_timestamp": 1579363095,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.2-2-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.2-2-Setup-x86.exe",
+            "path": "windows",
+            "size": 367008952,
+            "size_formatted": "350.01 MB",
+            "last_modified": "2020-01-23T16:33:51+00:00",
+            "last_modified_timestamp": 1579797231,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.2-2-Setup-x86.exe.md5sum",
@@ -14090,6 +14849,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.10.2-2-Setup-x86_64.exe",
+            "name": "QGIS-OSGeo4W-3.10.2-2-Setup-x86_64.exe",
+            "path": "windows",
+            "size": 420981184,
+            "size_formatted": "401.48 MB",
+            "last_modified": "2020-01-23T16:41:59+00:00",
+            "last_modified_timestamp": 1579797719,
+            "extension": ".exe",
+            "category": "installer"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.10.2-2-Setup-x86_64.exe.md5sum",
             "name": "QGIS-OSGeo4W-3.10.2-2-Setup-x86_64.exe.md5sum",
             "path": "windows",
@@ -14110,6 +14880,17 @@
             "last_modified_timestamp": 1579797719,
             "extension": ".sha256sum",
             "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.3-1-Setup-x86.exe",
+            "name": "QGIS-OSGeo4W-3.10.3-1-Setup-x86.exe",
+            "path": "windows",
+            "size": 360967920,
+            "size_formatted": "344.25 MB",
+            "last_modified": "2020-02-23T14:07:12+00:00",
+            "last_modified_timestamp": 1582466832,
+            "extension": ".exe",
+            "category": "installer"
           },
           {
             "key": "windows/QGIS-OSGeo4W-3.10.3-1-Setup-x86.exe.md5sum",
@@ -14329,6 +15110,17 @@
             "last_modified": "2020-04-19T20:34:25+00:00",
             "last_modified_timestamp": 1587328465,
             "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.10.6-1-Setup-x86.exe.md5sum",
+            "name": "QGIS-OSGeo4W-3.10.6-1-Setup-x86.exe.md5sum",
+            "path": "windows",
+            "size": 70,
+            "size_formatted": "70.00 B",
+            "last_modified": "2020-05-17T00:44:40+00:00",
+            "last_modified_timestamp": 1589676280,
+            "extension": ".md5sum",
             "category": "other"
           },
           {
