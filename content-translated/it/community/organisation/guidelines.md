@@ -111,20 +111,20 @@ L’autorizzazione non è un’approvazione formale da parte del progetto QGIS e
 
 ## Usi vietati del marchio
 QGIS non consente di usare i nostri Marchi nei modi seguenti:
-* as part of your own trademark;
-* to identify non-QGIS products, services or technology;
-* in a manner likely to cause confusion between products, services or technology of QGIS and those of another entity;
-* in a manner that inaccurately implies that QGIS sponsors or endorses or otherwise is affiliated with your own activities, products, services or technology;
-* in a manner that disparages QGIS or its products, services or technology;
-* in connection with products, services or activities which, in our judgment, may diminish goodwill in our Marks;
-* in connection with any unlawful activities or to encourage unlawful activities.
+* come parte del tuo marchio;
+* per identificare prodotti, servizi o tecnologie che non sono di QGIS;
+* in modo tale da creare confusione tra prodotti, servizi o tecnologie di QGIS e quelli di un altro soggetto;
+* in modo tale da far intendere, in modo inesatto, che QGIS sponsorizzi o approvi le tue attività, i tuoi prodotti, servizi o tecnologie, o che vi sia in qualche modo affiliato;
+* in modo denigratorio nei confronti di QGIS o dei suoi prodotti, servizi o tecnologie;
+* in connessione con prodotti, servizi o attività che, a nostro giudizio, possano danneggiare la reputazione dei nostri Marchi;
+* in connessione con attività illecite o per incoraggiare attività illecite.
 
-## Examples of unacceptable uses
-1. **Fake affiliation/endorsement**: You cannot use the QGIS trademark in anyway that suggests an affiliation with or endorsement by the QGIS project or community, if the same is not true.
+## Esempi di usi non accettabili
+1. **Falsa affiliazione/approvazione**: non puoi usare il marchio QGIS in alcun modo che suggerisca un’affiliazione con il progetto o la comunità QGIS, o una loro approvazione, se ciò non è vero.
 2. **Nomi di società**: Non è possibile utilizzare il marchio QGIS in un nome di un'azienda o di un'organizzazione commerciale.
 3. **Marchi simili che possono dare adito a confusione**: Non è possibile utilizzare un nome che sia simile al marchio QGIS punto da creare confusione.
 
-## If in doubt, find out!
+## Nel dubbio, informati!
 Molte domande trovano risposta nelle FAQ qui sotto. Se non riesci a trovare una risposta alla tua domanda, contatta il nostro consulente finanziario e di marketing (trademark@qgis.org).
 ## Segnala gli abusi
 Se conoscete persone, organizzazioni o aziende che utilizzano il nome o il logo QGIS come parte di un marchio senza autorizzazione, o se vedete riferimenti a QGIS senza le giuste attribuzioni, sentitevi liberi di informarli del nostro marchio. Vi saremmo grati se poteste inviarci una mail al nostro consulente finanziario e di marketing (trademark@qgis.org).
@@ -133,7 +133,7 @@ Se conoscete persone, organizzazioni o aziende che utilizzano il nome o il logo 
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _When do I have to show proper attribution?_
+**D:** _Quando devo indicare la corretta attribuzione?_
 
 **R:** Ogni qualvolta si usa il termine QGIS nella stampa, su internet, o nelle trasmissioni audio, si dovrebbe sempre dare la giusta attribuzione al progetto QGIS. Per maggiori informazioni vedere "Attribuzione del marchio".
 
@@ -145,21 +145,9 @@ Se conoscete persone, organizzazioni o aziende che utilizzano il nome o il logo 
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _I am registering or have registered a trademark with my country’s trademark authority. Do I still need a permission?_
+**D:** _Sto registrando, o ho registrato, un marchio presso l’ufficio marchi del mio paese. Mi serve comunque un’autorizzazione?_
 
-**A:** Yes, assuming your trademark includes the element QGIS and it is being used in connection with software-related goods and services. Please note, the permission applies to the QGIS trademark whether or not they are registered with a trademark authority. If you are using the term QGIS as a trademark (whether or not registered), you need to apply for a permission.
-
-{{<rich-content-end >}}
-
-{{<rich-box-end >}}
-
-{{<rich-box-start >}}
-
-{{<rich-content-start themeClass="coloring-1" >}}
-
-**Q:** _I am a commercial entity (for example, a company, partnership or sole proprietor, profit or non-profit) selling software-related goods or services and using the word “QGIS” in the entity’s name. Do I need to apply for a permission?_
-
-**A:** Using QGIS in the entity’s name is not permitted because you are using QGIS as part of a trademark in connection with software-related goods or services. Software-related goods are computer programs and systems, or packages bundling software with tools, utilities, hardware, etc. Software-related services are services that deploy, document, facilitate the use of, or enhance computer programs and systems. Even if you don’t use QGIS as part of the entity’s name, if the entity has a product or service (whether sold or given away for free) that uses “QGIS” in its name, you still need a permission for the use of the word QGIS in the name of the products or services.
+**R:** Sì, se il tuo marchio include l’elemento QGIS ed è usato in connessione con beni e servizi legati al software. Nota che l’autorizzazione si applica al marchio QGIS, che sia registrato o meno presso un ufficio marchi. Se usi il termine QGIS come marchio (registrato o no), devi richiedere un’autorizzazione.
 
 {{<rich-content-end >}}
 
@@ -169,7 +157,19 @@ Se conoscete persone, organizzazioni o aziende che utilizzano il nome o il logo 
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _If I get a permission for my trademark, will QGIS refuse to grant similar permissions to marks that are the same as, or confusingly similar to, my mark?_
+**D:** _Sono un soggetto commerciale (per esempio un’azienda, una società di persone o una ditta individuale, con o senza scopo di lucro) che vende beni o servizi legati al software e uso la parola “QGIS” nel nome del soggetto. Devo richiedere un’autorizzazione?_
+
+**R:** Usare QGIS nel nome del soggetto non è consentito, perché usi QGIS come parte di un marchio in connessione con beni o servizi legati al software. I beni legati al software sono programmi e sistemi informatici, o pacchetti che combinano software con strumenti, utility, hardware, ecc. I servizi legati al software sono servizi che installano, documentano, facilitano l’uso o migliorano programmi e sistemi informatici. Anche se non usi QGIS come parte del nome del soggetto, se il soggetto ha un prodotto o un servizio (venduto o offerto gratuitamente) che usa “QGIS” nel nome, ti serve comunque un’autorizzazione per usare la parola QGIS nel nome dei prodotti o servizi.
+
+{{<rich-content-end >}}
+
+{{<rich-box-end >}}
+
+{{<rich-box-start >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+
+**D:** _Se ottengo un’autorizzazione per il mio marchio, QGIS rifiuterà di concedere autorizzazioni simili a marchi uguali al mio o così simili da creare confusione?_
 
 **R:** No, QGIS non cercherà di garantire l'esclusività o proteggere i marchi dalla violazione. QGIS considera la protezione dei marchi commerciali contro la contraffazione come responsabilità del proprietario del marchio. QGIS non è un'autorità di risoluzione delle controversie e non viene coinvolta in controversie tra i proprietari dei marchi.
 
@@ -181,9 +181,9 @@ Se conoscete persone, organizzazioni o aziende che utilizzano il nome o il logo 
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _Trademark Registration Consent: My organization has applied to register a trademark for software-related goods or services that includes QGIS as an element. The application was rejected for confusing similarity to QGIS trademark. If I have trademark usage permission, will QGIS consent to my registration?_
+**D:** _Consenso alla registrazione del marchio: la mia organizzazione ha chiesto di registrare un marchio per beni o servizi legati al software che include QGIS come elemento. La domanda è stata respinta per somiglianza confondibile con il marchio QGIS. Se ho l’autorizzazione all’uso del marchio, QGIS darà il consenso alla mia registrazione?_
 
-**A:** No. The QGIS trademark usage permission is not a consent for the registration of other trademarks. To protect the QGIS mark from dilution, we do not consent to the registration of trademarks found to be confusingly similar to the QGIS mark.
+**R:** No. L’autorizzazione all’uso del marchio QGIS non è un consenso alla registrazione di altri marchi. Per tutelare il marchio QGIS dall’indebolimento, non diamo il consenso alla registrazione di marchi ritenuti così simili al marchio QGIS da creare confusione.
 
 {{<rich-content-end >}}
 

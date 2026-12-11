@@ -34,9 +34,9 @@ QGIS sertifikavimo programa sukurta tam, kad skleistų informaciją apie bendruo
 #### Programa
 Jūs turite pateikti visų jūsų kursų mokymo medžiagą, įskaitant pratimus, paskaitas ir duomenis. Bus tikrinamas medžiagos šiuolaikiškumas, QGIS projekto pateikimo tikslumas ir bendra kokybė. Jei medžiaga bus nepakankamos kokybės, tai gali būti atmetimo priežastis.
 
-Following an initial review, the application will be sent to local [QGIS User Groups](https://qgis.org/community/groups/) for their opinion. This part of the review should be completed within a month. If there is not a local QGIS User Group, the QGIS Project Steering Committee (PSC) will make a determination based on material provided and your reputation in the community. In this latter case, you are encouraged to establish a local QGIS User Group. If you are not considered a member in good standing of the QGIS community, this could be a reason for refusal.
+Po pirminės peržiūros, paraiška bus persiųsta vietinėms [QGIS naudotojų grupėms](https://qgis.org/community/groups/), kad būtų gauta jų nuomonė. Ši peržiūros dalis turi būti baigta per mėnesį. Jei vietinės QGIS naudotojų grupės nėra, QGIS projekto valdymo grupė (PVG) priims sprendimą atsižvelgiant į pateiktą medžiagą bei jūsų reputaciją bendruomenėje. Paskutiniuoju atveju, jums siūloma įsteigti vietinę QGIS naudotojų grupę. Jei QGIS bendruomenė jūsų nemini geru žodžiu, tai gali būti paraiškos atmetimo priežastimi.
 
-The PSC will make the final determination. If accepted as a QGIS Certified Organization, your contributions to the project will be published for transparency.
+PSC priims galutinį sprendimą. Jei būsite priimti kaip QGIS sertifikuota organizacija, jūsų indėlis į projektą bus publikuojamas viešumui užtikrinti.
 
 If approved, you are required to pay a **€20 certification fee** to the QGIS project for each certificate you issue. This creates a mechanism for financial support of the project. Payments for certificates are made either using online credit card transactions or on request by regular invoice and SEPA wire transfer. Payments can be handled in batches for many certificates at once.
 

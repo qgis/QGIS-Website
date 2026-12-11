@@ -3,8 +3,8 @@ HasBanner: true
 HeroImage: img/involve.jpg
 draft: false
 sidebar: true
-subtitle: Your support is vital to enhance and promote QGIS as an essential tool for
-  the global GIS community
+subtitle: Il tuo sostegno è fondamentale per migliorare e promuovere QGIS come strumento
+  essenziale per la comunità GIS globale
 title: Dona
 type: page
 
@@ -13,17 +13,17 @@ type: page
 
 QGIS è sviluppato da un team di volontari, società e organizzazioni.
 
-We rely on sponsorships and donations for much of our funding. If you would like to support us, donations are very welcome. Donations can be made by electronic funds transfer, by credit card, or by PayPal.
+Gran parte dei nostri fondi proviene da sponsorizzazioni e donazioni. Se vuoi sostenerci, le donazioni sono molto gradite. Puoi donare tramite bonifico elettronico, carta di credito o PayPal.
 
-Donations to QGIS might be tax-deductible in some countries. Please refer to your local tax office for details. If you want to tax-deduct as a german company or organization, please donate through the [German QGIS user group](https://qgis.de/doku.php/verein/spenden). They can issue a payment confirmation as a tax-exempt german association.
+In alcuni paesi le donazioni a QGIS possono essere deducibili dalle tasse. Per i dettagli rivolgiti al tuo ufficio fiscale locale. Se vuoi dedurle come azienda o organizzazione tedesca, dona tramite il [gruppo di utenti QGIS tedesco](https://qgis.de/doku.php/verein/spenden): può rilasciare una conferma di pagamento come associazione tedesca esente da imposte.
 
 {{<rich-box-start layoutClass="mt-6" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-## Sustaining Membership
-Create a recurring sustaining membership.
+## Adesione come sostenitore
+Crea un’adesione ricorrente come sostenitore.
 
-{{<button class="is-primary6" link="funding/membership" text="Subscribe" >}}
+{{<button class="is-primary6" link="funding/membership" text="Iscriviti" >}}
 
 {{<rich-content-end >}}
 
@@ -32,8 +32,8 @@ Create a recurring sustaining membership.
 {{<rich-box-start layoutClass="has-right mt-6" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-## Stripe Donation
-We use the [stripe.com](https://stripe.com) service to receive credit card donations. Note that the payment fees at Stripe are substantially lower than at Paypal - so we would appreciate it, if you could use Stripe instead of PayPal. No signup needed.
+## Donazione con Stripe
+Usiamo il servizio [stripe.com](https://stripe.com) per ricevere donazioni con carta di credito. Nota che le commissioni di pagamento di Stripe sono molto più basse di quelle di PayPal: ti saremmo grati se usassi Stripe invece di PayPal. Non serve registrarsi.
 
 {{<rich-content-end >}}
 
@@ -48,8 +48,8 @@ We use the [stripe.com](https://stripe.com) service to receive credit card donat
 {{<rich-box-start layoutClass="has-right mt-6" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Payrexx Donation
-We also use the [payrexx.com](https://payrexx.com) service to receive credit card donations. Note that the payment fees at Payrexx are substantially lower than at Paypal - so we would appreciate it, if you could use [Stripe](#stripe-donation) or Payrexx instead of PayPal. No signup needed.
+## Donazione con Payrexx
+Usiamo anche il servizio [payrexx.com](https://payrexx.com) per ricevere donazioni con carta di credito. Nota che le commissioni di pagamento di Payrexx sono molto più basse di quelle di PayPal: ti saremmo grati se usassi [Stripe](#stripe-donation) o Payrexx invece di PayPal. Non serve registrarsi.
 
 {{<rich-content-end >}}
 
@@ -64,7 +64,7 @@ We also use the [payrexx.com](https://payrexx.com) service to receive credit car
 {{<rich-box-start layoutClass="has-right mt-6" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Bank transfer
+## Bonifico bancario
 Utilizza i dati sottostanti per effettuare una donazione tramite bonifico bancario internazionale:
 
 {{<rich-content-end >}}
@@ -84,8 +84,8 @@ Account name: QGIS.ORG Address: Via Geinas 2 CH-7031 Laax BIC/SWIFT: POFICHBEXXX
 {{<rich-box-start layoutClass="has-right paypal mt-6 mb-6" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Paypal Donation
-You can use Paypal to donate using your own credit card (but we prefer to use [Payrexx](#payrexx-donation) for that). The payment is processed by PayPal but you don't need to have a PayPal account or sign-up for one if you are paying by credit card.
+## Donazione con PayPal
+Puoi usare PayPal per donare con la tua carta di credito (ma per questo preferiamo [Payrexx](#payrexx-donation)). Il pagamento è gestito da PayPal, ma se paghi con carta di credito non serve avere un account PayPal né crearne uno.
 
 È anche possibile usare il proprio account Paypal per effettuare una donazione.
 
