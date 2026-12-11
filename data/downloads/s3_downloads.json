@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-11T07:05:59.899553+00:00",
+  "generated_at": "2026-12-11T08:04:59.877758+00:00",
   "statistics": {
-    "total_files": 204624,
-    "total_size": 6722389963604,
+    "total_files": 204659,
+    "total_size": 6722883655551,
     "total_size_formatted": "6.11 TB",
     "by_category": {
       "installer": {
-        "count": 190162,
-        "size": 5663240767287,
+        "count": 190196,
+        "size": 5663734453079,
         "size_formatted": "5.15 TB"
       },
       "other": {
-        "count": 8738,
-        "size": 39175085862,
+        "count": 8739,
+        "size": 39175091379,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -29,14 +29,14 @@
       },
       "archive": {
         "count": 5596,
-        "size": 1019938621134,
+        "size": 1019938621772,
         "size_formatted": "949.89 GB"
       }
     },
     "by_extension": {
-      ".deb": 189291,
+      ".deb": 189325,
       ".gz": 4734,
-      ".dsc": 3771,
+      ".dsc": 3772,
       "no extension": 2299,
       ".bz2": 859,
       ".sha256sum": 596,
@@ -45,7 +45,7 @@
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-11T07:05:59.835692+00:00"
+    "last_updated": "2026-12-11T08:04:59.830278+00:00"
   },
   "tree": {
     "name": "qgis-download",
