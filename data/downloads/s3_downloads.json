@@ -1,10 +1,10 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-11T00:10:27.441354+00:00",
+  "generated_at": "2026-12-11T01:09:15.819345+00:00",
   "statistics": {
-    "total_files": 204405,
-    "total_size": 6705815315176,
+    "total_files": 204410,
+    "total_size": 6705815315534,
     "total_size_formatted": "6.10 TB",
     "by_category": {
       "installer": {
@@ -13,8 +13,8 @@
         "size_formatted": "5.14 TB"
       },
       "other": {
-        "count": 8725,
-        "size": 39175057718,
+        "count": 8730,
+        "size": 39175058076,
         "size_formatted": "36.48 GB"
       },
       "image": {
@@ -42,10 +42,10 @@
       ".sha256sum": 595,
       ".ddeb": 592,
       ".exe": 367,
-      ".gpg": 357,
-      ".md5sum": 355
+      ".md5sum": 360,
+      ".gpg": 357
     },
-    "last_updated": "2026-12-11T00:10:27.351629+00:00"
+    "last_updated": "2026-12-11T01:09:15.733550+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -12759,6 +12759,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-2.18.28-3-Setup-x86.exe.md5sum",
+            "name": "QGIS-OSGeo4W-2.18.28-3-Setup-x86.exe.md5sum",
+            "path": "windows",
+            "size": 71,
+            "size_formatted": "71.00 B",
+            "last_modified": "2019-02-14T22:35:02+00:00",
+            "last_modified_timestamp": 1550183702,
+            "extension": ".md5sum",
+            "category": "other"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-2.18.28-3-Setup-x86_64.exe",
             "name": "QGIS-OSGeo4W-2.18.28-3-Setup-x86_64.exe",
             "path": "windows",
@@ -12790,6 +12801,28 @@
             "last_modified_timestamp": 1484579651,
             "extension": ".exe",
             "category": "installer"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.18.3-1-Setup-x86.exe.md5sum",
+            "name": "QGIS-OSGeo4W-2.18.3-1-Setup-x86.exe.md5sum",
+            "path": "windows",
+            "size": 70,
+            "size_formatted": "70.00 B",
+            "last_modified": "2017-01-16T15:14:11+00:00",
+            "last_modified_timestamp": 1484579651,
+            "extension": ".md5sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-2.18.3-1-Setup-x86_64.exe.md5sum",
+            "name": "QGIS-OSGeo4W-2.18.3-1-Setup-x86_64.exe.md5sum",
+            "path": "windows",
+            "size": 73,
+            "size_formatted": "73.00 B",
+            "last_modified": "2017-01-16T15:28:47+00:00",
+            "last_modified_timestamp": 1484580527,
+            "extension": ".md5sum",
+            "category": "other"
           },
           {
             "key": "windows/QGIS-OSGeo4W-2.18.4-1-Setup-x86.exe",
@@ -15795,6 +15828,17 @@
             "category": "other"
           },
           {
+            "key": "windows/QGIS-OSGeo4W-3.14.1-1-Setup-x86_64.exe.md5sum",
+            "name": "QGIS-OSGeo4W-3.14.1-1-Setup-x86_64.exe.md5sum",
+            "path": "windows",
+            "size": 73,
+            "size_formatted": "73.00 B",
+            "last_modified": "2020-07-20T09:32:09+00:00",
+            "last_modified_timestamp": 1595237529,
+            "extension": ".md5sum",
+            "category": "other"
+          },
+          {
             "key": "windows/QGIS-OSGeo4W-3.14.1-1-Setup-x86_64.exe.sha256sum",
             "name": "QGIS-OSGeo4W-3.14.1-1-Setup-x86_64.exe.sha256sum",
             "path": "windows",
@@ -15803,6 +15847,17 @@
             "last_modified": "2020-07-20T09:32:09+00:00",
             "last_modified_timestamp": 1595237529,
             "extension": ".sha256sum",
+            "category": "other"
+          },
+          {
+            "key": "windows/QGIS-OSGeo4W-3.14.15-1-Setup-x86.exe.md5sum",
+            "name": "QGIS-OSGeo4W-3.14.15-1-Setup-x86.exe.md5sum",
+            "path": "windows",
+            "size": 71,
+            "size_formatted": "71.00 B",
+            "last_modified": "2020-08-15T22:37:10+00:00",
+            "last_modified_timestamp": 1597531030,
+            "extension": ".md5sum",
             "category": "other"
           },
           {
