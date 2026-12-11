@@ -3,11 +3,11 @@
   "prefix": "",
   "distribution": "debian_ubuntu_nightly_release",
   "source_folder": "debian-nightly-release",
-  "generated_at": "2026-12-11T05:05:06.037550+00:00",
+  "generated_at": "2026-12-11T06:07:11.456208+00:00",
   "statistics": {
-    "total_files": 35879,
-    "total_size": 886945702812,
-    "total_size_formatted": "826.03 GB",
+    "total_files": 35880,
+    "total_size": 887098977094,
+    "total_size_formatted": "826.18 GB",
     "by_category": {
       "other": {
         "count": 931,
@@ -20,13 +20,13 @@
         "size_formatted": "170.09 GB"
       },
       "installer": {
-        "count": 34135,
-        "size": 704213695474,
-        "size_formatted": "655.85 GB"
+        "count": 34136,
+        "size": 704366969756,
+        "size_formatted": "655.99 GB"
       }
     },
     "by_extension": {
-      ".deb": 34135,
+      ".deb": 34136,
       ".gz": 761,
       ".dsc": 672,
       "no extension": 214,
@@ -37,7 +37,7 @@
       ".d71472c4": 1,
       ".dd45f6c3": 1
     },
-    "last_updated": "2026-12-11T05:05:06.024448+00:00"
+    "last_updated": "2026-12-11T06:07:11.447048+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -79425,6 +79425,17 @@
                         "size_formatted": "145.70 MB",
                         "last_modified": "2026-12-11T03:04:29.890000+00:00",
                         "last_modified_timestamp": 1796958269,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian-nightly-release/pool/main/q/qgis/libqgis-core4.4.0_4.4.0+git20261211+f79bf37b3b0+44resolute_amd64.deb",
+                        "name": "libqgis-core4.4.0_4.4.0+git20261211+f79bf37b3b0+44resolute_amd64.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 153274282,
+                        "size_formatted": "146.17 MB",
+                        "last_modified": "2026-12-11T05:04:22.186000+00:00",
+                        "last_modified_timestamp": 1796965462,
                         "extension": ".deb",
                         "category": "installer"
                       },
