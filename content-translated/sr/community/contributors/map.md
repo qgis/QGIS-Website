@@ -3,7 +3,7 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Explore our global community of QGIS individual contributors
+subtitle: Istražite našu svetsku zajednicu pojedinaca koji doprinose QGIS-u
 title: Карта сарадника
 type: page
 
@@ -11,19 +11,19 @@ type: page
 {{<content-start >}}
 
 {{<contributors-map >}}
-## About This Map
-This interactive map displays the geographic distribution of QGIS contributors around the world. Each marker represents a contributor, with the size indicating their level of contribution to the project.
+## O ovoj karti
+Ova interaktivna karta prikazuje geografsku raspodelu saradnika QGIS-a širom sveta. Svaka oznaka predstavlja jednog saradnika, a njena veličina pokazuje obim njegovog doprinosa projektu.
 ### Елементи
-- **3D Globe View**: An animated, rotating globe that gradually reveals contributors
-- **Interactive Markers**: Click on any contributor to see detailed contribution statistics
-- **Contribution Categories**: View contributions broken down by thematic areas (Core, Documentation, Websites)
+- **Prikaz 3D globusa**: Animirani globus koji se okreće i postepeno otkriva saradnike
+- **Interaktivne oznake**: Kliknite na bilo kog saradnika da biste videli detaljnu statistiku doprinosa
+- **Kategorije doprinosa**: Pregledajte doprinose po tematskim oblastima (osnovni program, dokumentacija, veb-sajtovi)
 
 ### Извор података
-Contributor data is automatically generated from GitHub repositories and includes contributions to:
-- QGIS Core
-- QGIS Documentation
-- QGIS Websites and related projects
+Podaci o saradnicima automatski se generišu iz repozitorijuma na GitHub-u i obuhvataju doprinose za:
+- Osnovni program QGIS
+- Dokumentaciju QGIS-a
+- Veb-sajtove QGIS-a i povezane projekte
 
-*Note: Only contributors with publicly available location data are shown on the map.*
+*Napomena: Na karti su prikazani samo saradnici čiji su podaci o lokaciji javno dostupni.*
 
 {{<content-end >}}

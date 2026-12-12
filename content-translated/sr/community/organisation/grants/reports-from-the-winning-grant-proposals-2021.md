@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
-  render: link
+  list: lokalno
+  render: veza
 date: '2022-02-05'
-description: With the QGIS Grant Programme 2021, we were able to support eight proposals
-  that are aimed to improve the QGIS…
+description: Programom bespovratnih sredstava QGIS-a za 2021. mogli smo da podržimo
+  osam predloga usmerenih na unapređenje QGIS-a…
 externalLink: https://blog.qgis.org/2022/02/05/reports-from-the-winning-grant-proposals-2021/
-title: Reports from the winning grant proposals 2021
+title: Izveštaji o pobedničkim predlozima za bespovratna sredstva za 2021.
 
 ---

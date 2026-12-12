@@ -3,7 +3,7 @@ author: ''
 draft: true
 heroImage: img/banners/banner1.png
 thumbnail: ''
-title: QGIS Showcases
+title: Primeri upotrebe QGIS-a
 type: showcase
 
 ---

@@ -8,56 +8,56 @@ type: page
 ---
 {{<content-start >}}
 # Mejling liste
-We communicate on mailing lists divided by topics and target groups. Feel free to subscribe to any of these lists. Please remember to contribute to the list by answering questions and sharing your experiences.
+Komuniciramo putem mejling lista podeljenih prema temama i ciljnim grupama. Slobodno se prijavite na bilo koju listu. Ne zaboravite da doprinesete listi odgovaranjem na pitanja i deljenjem svojih iskustava.
 
-Please don’t use these mailing lists to advertise your services or training courses. Use your local user group mailing lists to inform your local community about training offers.
+Nemojte koristiti ove mejling liste za reklamiranje svojih usluga ili kurseva obuke. Za obaveštavanje lokalne zajednice o ponudama obuke koristite mejling liste svoje lokalne korisničke grupe.
 
-QGIS Users list
+Lista korisnika QGIS-a
 -
-The main list for user questions: used for discussion of QGIS in general, as well as specific questions regarding its installation and use.
+Glavna lista za korisnička pitanja: koristi se za opštu diskusiju o QGIS-u, kao i za konkretna pitanja o njegovoj instalaciji i korišćenju.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-user" layoutClass="half" listTitle="QGIS Users list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-user" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-user" layoutClass="half" listTitle="Lista korisnika QGIS-a" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-user" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-user@lists.osgeo.org](mailto:qgis-user@lists.osgeo.org).
+Na listu se možete prijaviti preko gornje veze. Nakon prijavljivanja, pitanja i priloge diskusiji možete slati na sledeću adresu e-pošte: [qgis-user@lists.osgeo.org](mailto:qgis-user@lists.osgeo.org).
 
-QGIS Developers list
+Lista programera QGIS-a
 -
-The main list for questions about the development of QGIS core or plugins. You can discuss about coding, build process, chime in, collect and discuss QGIS related UX (User Experience) / usability issues.
+Glavna lista za pitanja o razvoju osnovnog programa QGIS ili dodataka. Možete razgovarati o programiranju i procesu izgradnje, uključiti se, prikupljati i razmatrati pitanja korisničkog iskustva (UX) i upotrebljivosti QGIS-a.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-developer" layoutClass="half" listTitle="QGIS Developers list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-developer" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-developer" layoutClass="half" listTitle="Lista programera QGIS-a" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-developer" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-developer@lists.osgeo.org](mailto:qgis-developer@lists.osgeo.org).
+Na listu se možete prijaviti preko gornje veze. Nakon prijavljivanja, pitanja i priloge diskusiji možete slati na sledeću adresu e-pošte: [qgis-developer@lists.osgeo.org](mailto:qgis-developer@lists.osgeo.org).
 
-QGIS Community team
+Tim zajednice QGIS-a
 -
-This list deals with topics like documentation, user guide, web sites, blog, mailing lists, forums and translation efforts. If you want to work on the user guide as well, this list is a good starting point to ask your questions.
+Ova lista obrađuje teme poput dokumentacije, korisničkog vodiča, veb-sajtova, bloga, mejling lista, foruma i prevođenja. Ako želite da radite i na korisničkom vodiču, ova lista je dobro mesto za prva pitanja.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" layoutClass="half" listTitle="QGIS Community team" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" layoutClass="half" listTitle="Tim zajednice QGIS-a" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-community-team@lists.osgeo.org](mailto:qgis-community-team@lists.osgeo.org).
+Na listu se možete prijaviti preko gornje veze. Nakon prijavljivanja, pitanja i priloge diskusiji možete slati na sledeću adresu e-pošte: [qgis-community-team@lists.osgeo.org](mailto:qgis-community-team@lists.osgeo.org).
 
-QGIS Translations
+Prevodi QGIS-a
 -
-This list deals with the translation efforts. If you want to work on the translation of the web site, the manuals or the graphical user interface (GUI), this list is a good starting point to ask your questions.
+Ova lista posvećena je prevođenju. Ako želite da prevodite veb-sajt, priručnike ili grafički korisnički interfejs (GUI), ova lista je dobro mesto za prva pitanja.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-tr" layoutClass="half" listTitle="QGIS Translations" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-tr" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-tr" layoutClass="half" listTitle="Prevodi QGIS-a" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-tr" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-tr@lists.osgeo.org](mailto:qgis-tr@lists.osgeo.org).
+Na listu se možete prijaviti preko gornje veze. Nakon prijavljivanja, pitanja i priloge diskusiji možete slati na sledeću adresu e-pošte: [qgis-tr@lists.osgeo.org](mailto:qgis-tr@lists.osgeo.org).
 
-QGIS Project Steering Committee (PSC) list
+Lista Upravnog odbora projekta QGIS (PSC)
 -
-This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
+Ova lista premeštena je na Discourse i koristi se za raspravu o pitanjima Upravnog odbora vezanim za opšte upravljanje i usmeravanje QGIS-a.
 
-{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="QGIS Project Steering Committee (PSC) list" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
+{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="Lista Upravnog odbora projekta QGIS (PSC)" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-You can subscribe to the list by using the link above.
+Na listu se možete pretplatiti putem gornje veze.
 
 QGIS Web Client 2
 -
-This list is used to get help for setting up [QGIS Web Client 2 (QWC2)](https://github.com/qgis/qwc2-demo-app) and discuss future development of QWC2.
+Ova lista služi za pomoć pri podešavanju [QGIS Web Client 2 (QWC2)](https://github.com/qgis/qwc2-demo-app) i razgovor o budućem razvoju QWC2.
 
 {{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-qwc2" layoutClass="half" listTitle="QGIS Web Client 2" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-qwc2" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-qwc2@lists.osgeo.org](mailto:qgis-qwc2@lists.osgeo.org).
+Na listu se možete prijaviti preko gornje veze. Nakon prijavljivanja, pitanja i priloge diskusiji možete slati na sledeću adresu e-pošte: [qgis-qwc2@lists.osgeo.org](mailto:qgis-qwc2@lists.osgeo.org).
 
 {{<content-end >}}

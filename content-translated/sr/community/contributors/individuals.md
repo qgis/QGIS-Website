@@ -15,9 +15,9 @@ type: page
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Pojedinačni saradnici
-This list features individuals who contribute to QGIS, based on their activity (commits) on GitHub.
+Ovaj spisak predstavlja pojedince koji doprinose QGIS-u na osnovu njihove aktivnosti (izmena) na GitHub-u.
 
-**Special Recognition:** Look for the 👑 and ⭐ icons highlighting our **QGIS Project Founder** and **Honorary PSC Members** who have made extraordinary contributions to the project beyond commit numbers.
+**Posebno priznanje:** Potražite ikone 👑 i ⭐ koje ističu našeg **osnivača projekta QGIS** i **počasne članove PSC-a**, čiji izuzetni doprinosi projektu prevazilaze broj izmena koda.
 
 {{<rich-content-end >}}
 

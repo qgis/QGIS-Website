@@ -7,14 +7,14 @@ type: page
 ---
 {{<content-start classes="content narrow" >}}
 # Izjava o raznolikosti
-The QGIS Project welcomes and encourages participation by everyone.
+Projekat QGIS pozdravlja i podstiče svačije učešće.
 
-No matter how you identify yourself or how others perceive you: we welcome you. We welcome contributions from everyone as long as they interact constructively with our community.
+Bez obzira na to kako se izjašnjavate ili kako vas drugi doživljavaju, dobro ste došli. Prihvatamo svačije doprinose sve dok se odnosi prema našoj zajednici konstruktivno.
 
-While much of the work for our project is technical in nature, we value and encourage contributions from those with expertise in other areas, and welcome them into our community.
+Iako je veliki deo rada na našem projektu tehničke prirode, cenimo i podstičemo doprinose stručnjaka iz drugih oblasti i srdačno ih prihvatamo u našu zajednicu.
 
-Useful contacts:
+Korisni kontakti:
 
-QGIS PSC (Project Steering Commity: [psc@qgis.org](mailto:psc@qgis.org))
+QGIS PSC (Upravni odbor projekta: [psc@qgis.org](mailto:psc@qgis.org))
 
 {{<content-end >}}

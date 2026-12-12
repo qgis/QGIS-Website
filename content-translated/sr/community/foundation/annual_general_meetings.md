@@ -1,9 +1,9 @@
 ---
 HasBanner: false
-description: Starting in 2016 coinciding with the establishment of a formal legal
-  entity (Swiss “Verein”), we hold a virtual annual general meeting where QGIS Voting
-  Members approve the budget for the coming year, the financial report for the past
-  year, elect any new project members and so on.
+description: Počev od 2016. godine, kada je osnovano formalno pravno lice (švajcarski
+  „Verein”), održavamo virtuelnu godišnju skupštinu na kojoj članovi QGIS-a sa pravom
+  glasa usvajaju budžet za narednu godinu i finansijski izveštaj za prethodnu godinu,
+  biraju nove članove projekta i slično.
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
@@ -13,26 +13,26 @@ type: page
 ---
 {{<content-start >}}
 # Godišnje skupštine
-Starting in 2016 coinciding with the establishment of a formal legal entity (Swiss “Verein”), we hold a virtual annual general meeting where QGIS Voting Members approve the budget for the coming year, the financial report for the past year, elect any new project members and so on. The minutes of these meetings are provided here as a matter of public record:
+Počev od 2016. godine, kada je osnovano formalno pravno lice (švajcarski „Verein”), održavamo virtuelnu godišnju skupštinu na kojoj članovi QGIS-a sa pravom glasa usvajaju budžet za narednu godinu i finansijski izveštaj za prethodnu godinu, biraju nove članove projekta i slično. Zapisnici sa tih sastanaka javno su dostupni ovde:
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2025-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2025" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2025-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2025." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2024-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2024" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2024-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2024." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2023-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2023" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2023-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2023." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2022-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2022" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2022-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2022." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2021-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2021" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2021-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2021." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2020-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2020" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2020-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2020." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2019-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2019" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2019-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2019." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2018-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2018" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2018-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2018." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2017-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2017" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2017-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2017." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../agm-minutes/QGIS-AGM2016-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS AGM Minutes 2016" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../agm-minutes/QGIS-AGM2016-Minutes.pdf" linkAttr="download" layoutClass="half" listTitle="Zapisnik godišnje skupštine QGIS-a 2016." listSubtitle="Preuzmi PDF" >}}
 
 {{<content-end >}}

@@ -11,10 +11,10 @@ type: page
 {{<rich-box-start id="binary-availability" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-#### About these dates and binary availability
-The dates below are **source code** release dates. Binary installers are built by the platform maintainers and normally follow soon after, usually within a few days.
+#### O datumima i dostupnosti binarnih paketa
+Datumi ispod odnose se na objavljivanje **izvornog koda**. Binarne instalatere prave održavaoci platformi i obično slede ubrzo, za nekoliko dana.
 
-Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{< param "release" >}}**. Please see the [download page]({{< ref "download" >}}).
+Trenutno dostupni binarni paketi: **LTR {{< param "ltrrelease" >}}** i **najnoviji {{< param "release" >}}**. Pogledajte [stranicu preuzimanja]({{< ref "download" >}}).
 
 {{<rich-content-end >}}
 
@@ -52,7 +52,7 @@ Pakerima se šalje obaveštenje da pakovanje može da počne.
 
 Kada neki paketi postanu dostupni, izdanje se može objaviti, a sajt se u skladu s tim ažurira.
 ## Raspored izdanja
-The schedule is aligned to produce roughly the same dates for each year given our four-monthly releases with LTRs entering the LTR repo in late february.
+Raspored je usklađen za približno iste datume svake godine, uz izdanja na četiri meseca i ulazak LTR-a u njegov repozitorijum krajem februara.
 
 Počev od verzije 2.12 faza razvoja uvek traje 12 nedelja, a faza zamrzavanja najmanje 5 nedelja. Preostalo vreme koristi se za produženje faze zamrzavanja LTR izdanja.
 

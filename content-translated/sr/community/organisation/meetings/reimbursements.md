@@ -8,22 +8,22 @@ type: page
 ---
 {{<content-start >}}
 # Nadoknada troškova za sastanke programera
-The QGIS project holds twice-yearly developer meetings, typically somewhere in Europe. The purpose of the meetings is to provide face-to-face time for developers. It is a forum for presenting new ideas, planning, putting heads together to solve problems and so on.
+Projekat QGIS održava susrete programera dva puta godišnje, obično negde u Evropi. Njihova svrha je da programerima omoguće rad uživo. To je prilika za predstavljanje novih ideja, planiranje, zajedničko rešavanje problema i slično.
 
-We use funding from our [Sustaining Membership Program Overview]({{< ref "/funding/membership.md" >}}) to facilitate the event, with co-funding from the host who usually supplies the venue and the infrastructure for hosting the meeting. Individual developers also co-fund the event by donating their time and in many cases financially supporting their visit to the meeting directly.
+Za održavanje događaja koristimo sredstva iz našeg [programa članstva za finansijsku podršku]({{< ref "/funding/membership.md" >}}), uz sufinansiranje domaćina, koji obično obezbeđuje prostor i infrastrukturu za susret. I sami programeri sufinansiraju događaj poklanjajući svoje vreme i, u mnogim slučajevima, neposredno pokrivajući troškove svog dolaska.
 
-Need a refund for QGIS HF expenses?
+Potrebna vam je nadoknada troškova za programerski susret QGIS-a?
 -
-If you are a contributor to the project (to either code, documentation, translation, or infrastructure), you think your participation to the HF will be useful for the project, and you do not have funds to cover for travelling and lodging, you can [apply for refund](https://goo.gl/forms/YKm5fo7ll5GfQEJI3), at least 40 days in advance
-1. When applying, please let us know (i) an estimate of the total amount required, and (ii) how your participation will contribute to QGIS
-2. Later applications (<40 days) will be taken into account, based on the budget available and the priorities of the PSC
-3. Please note that our funds are limited, so we’ll generally not be able to refund all participants
-4. Core devs (anyone with direct commit rights to the repository) and psc members will have priority on the allocation of funds
-5. At least 30 days in advance, PSC will communicate a decision to all those who applied
-6. The refund will be sent to your bank account after the HF, on the basis of the bills actually paid and sent to our Treasurer.
+Ako doprinosite projektu (kodom, dokumentacijom, prevodima ili infrastrukturom), smatrate da će vaše učešće na programerskom susretu biti korisno za projekat i nemate sredstva za put i smeštaj, možete [zatražiti nadoknadu troškova](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) najmanje 40 dana unapred
+1. Pri podnošenju zahteva navedite (i) procenu ukupnog potrebnog iznosa i (ii) kako će vaše učešće doprineti QGIS-u
+2. Kasniji zahtevi (manje od 40 dana unapred) razmatraju se prema raspoloživom budžetu i prioritetima PSC-a
+3. Imajte u vidu da su naša sredstva ograničena, pa uglavnom nećemo moći da nadoknadimo troškove svim učesnicima
+4. Programeri osnovnog programa (svi sa pravom neposrednog upisa izmena u repozitorijum) i članovi PSC-a imaju prednost pri raspodeli sredstava
+5. PSC će odluku saopštiti svim podnosiocima zahteva najmanje 30 dana unapred
+6. Nadoknada će biti uplaćena na vaš bankovni račun nakon susreta, na osnovu stvarno plaćenih računa dostavljenih našem blagajniku.
 
-In case of doubt
+U slučaju nedoumice
 -
-The project steering committee shall provide arbitration for any query, complaint or appeal relating to funding requests by individual developers. In the event that the PSC is called apon to arbitrate, a resolution shall be proposed and the PSC members shall vote using the -1 / 0 / +1 system to indicate dissent, indifference and assent respectively. In the event of a tie-break, the PSC Chairman shall make the final decision. The decision made by the PSC shall be final.
+Upravni odbor projekta rešava pitanja, prigovore i žalbe u vezi sa zahtevima pojedinačnih programera za finansiranje. Ako se od PSC-a zatraži arbitraža, predlaže se rešenje i članovi PSC-a glasaju sistemom -1 / 0 / +1, čime izražavaju neslaganje, uzdržanost odnosno saglasnost. Ako je rezultat izjednačen, predsednik PSC-a donosi konačnu odluku. Odluka PSC-a je konačna.
 
 {{<content-end >}}

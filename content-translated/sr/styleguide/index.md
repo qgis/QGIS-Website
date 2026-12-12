@@ -7,19 +7,19 @@ type: page
 ---
 {{<content-start classes="content narrow" >}}
 # Vodič za vizuelni identitet
-## Version 1.0
-This is our QGIS Visual Style Guide. This document defines standards for the use of the our visual identity. It proposes a modernization of the QGIS brand to make it stronger, more visible and more adaptable to a broad range of use cases.
+## Verzija 1.0
+Ovo je naš vodič za vizuelni stil QGIS-a. Dokument definiše standarde upotrebe našeg vizuelnog identiteta. Predlaže modernizaciju brenda QGIS kako bi bio snažniji, uočljiviji i prilagodljiviji različitim namenama.
 
-The Visual Style Guide is a living document, initiated with the goal of developing a consistent message and image for QGIS. It is a "living" document because we expect it to expand as we cover more use cases where visual consistency is important and can be described using simpler rules. The standards and simple policies described here are designed to maintain the uniformity of presentation necessary for successful promotion and marketing efforts for the QGIS project.
+Vodič za vizuelni stil je dokument koji se stalno razvija, pokrenut radi dosledne poruke i slike QGIS-a. Očekujemo da će se proširivati kako obuhvatamo nove namene u kojima je vizuelna doslednost važna i može se opisati jednostavnijim pravilima. Ovde opisani standardi i jednostavna pravila treba da očuvaju ujednačenost predstavljanja potrebnu za uspešnu promociju i marketing projekta QGIS.
 
-Our visual identity symbolizes QGIS's strength, promise of quality and competence. Proper treatment of logo, fonts and color ensures that QGIS will be recognized and stand out amid communications clutter. Graphic standards are a visual expression of QGIS and should serve as the base for our overall communications strategy.
+Naš vizuelni identitet simbolizuje snagu QGIS-a, obećanje kvaliteta i stručnost. Pravilna upotreba logotipa, fontova i boja obezbeđuje prepoznatljivost QGIS-a i njegovo izdvajanje među brojnim porukama. Grafički standardi vizuelni su izraz QGIS-a i treba da budu osnova ukupne komunikacione strategije.
 
-This first version of the Graphic Style Guide outlines the core elements of the new QGIS logo. Future versions will focus on branding assets and how to spread the QGIS brand across the web, mobile devices and printed materials.
-## Logotype
-### Original
-![Main logo](visual/main_logo.png) ![Main logo monochrome](visual/main_logo_monochrome.png)
+Prva verzija vodiča za grafički stil opisuje osnovne elemente novog QGIS logotipa. Buduće verzije usredsrediće se na materijale brenda i širenje identiteta QGIS-a na vebu, mobilnim uređajima i štampanim materijalima.
+## Logotip
+### Izvorni
+![Glavni logotip](visual/main_logo.png) ![Jednobojni glavni logotip](visual/main_logo_monochrome.png)
 
-**Download logo file**
+**Preuzmite datoteku logotipa**
 
 [`SVG logo`](visual/qgis-logo.svg)
 
@@ -29,69 +29,69 @@ This first version of the Graphic Style Guide outlines the core elements of the 
 
 [`PNG monochrome logo`](visual/qgis-logo-monochrome.png)
 
-The new QGIS logo is presented here. Keeping the core elements of the original QGIS logo (Q letter with an arrow through it), this new version intends to be sharp and scalable, introducing simpler and bolder shapes.
+Ovde je predstavljen novi QGIS logotip. Zadržava osnovne elemente izvornog logotipa, slovo Q sa strelicom koja prolazi kroz njega, ali uvodi jednostavnije i izraženije oblike za jasan prikaz u različitim veličinama.
 
-The proposed changes are listed below.
-- The existing spirit is preserved but the logo is bold
-- Shadows removed
-- The Q is sans-serif
-- The arrow becomes the part of Q letter
-- The QGIS logo text is based on the free & libre Trueno Bold font.
+Predložene promene navedene su u nastavku.
+- Postojeći duh je očuvan, uz izraženiji logotip
+- Senke su uklonjene
+- Slovo Q je bez serifa
+- Strelica postaje deo slova Q
+- Tekst QGIS logotipa zasnovan je na slobodnom i otvorenom fontu Trueno Bold.
 
-### Minimal
-![Minimal](visual/minimal.png)
+### Minimalni
+![Minimalni logotip](visual/minimal.png)
 
-**Download minimal logo**
+**Preuzmite minimalni logotip**
 
 [`SVG 128px`](visual/qgis-icon128.svg) [`SVG 64px`](visual/qgis-icon64.svg) [`SVG 32px`](visual/qgis-icon32.svg)
 
 [`PNG 128px`](visual/qgis-icon128.png) [`PNG 64px`](visual/qgis-icon64.png) [`PNG 32px`](visual/qgis-icon32.png)
 
-![Minimal black](visual/minimal_black.png)
+![Minimalni crni logotip](visual/minimal_black.png)
 
-**Download minimal black**
+**Preuzmite minimalni crni logotip**
 
 [`SVG black 128px`](visual/qgis-icon-black128.svg) [`SVG black 64px`](visual/qgis-icon-black64.svg) [`SVG black 32px`](visual/qgis-icon-black32.svg)
 
 [`PNG black 128px`](visual/qgis-icon-black128.png) [`PNG black 64px`](visual/qgis-icon-black64.png) [`PNG black 32px`](visual/qgis-icon-black32.png)
 
-![Minimal green](visual/minimal_green.png)
+![Minimalni zeleni logotip](visual/minimal_green.png)
 
-**Download minimal green**
+**Preuzmite minimalni zeleni logotip**
 
 [`SVG green 128px`](visual/qgis-icon-green128.svg) [`SVG green 64px`](visual/qgis-icon-green64.svg) [`SVG green 32px`](visual/qgis-icon-green32.svg)
 
 [`PNG green 128px`](visual/qgis-icon-green128.png) [`PNG green 64px`](visual/qgis-icon-green64.png) [`PNG green 32px`](visual/qgis-icon-green32.png)
 
-![Minimal white](visual/minimal_white.png)
+![Minimalni beli logotip](visual/minimal_white.png)
 
-**Download minimal white**
+**Preuzmite minimalni beli logotip**
 
 [`SVG white 128px`](visual/qgis-icon-white128.svg) [`SVG white 64px`](visual/qgis-icon-white64.svg) [`SVG white 32px`](visual/qgis-icon-white32.svg)
 
 [`PNG white 128px`](visual/qgis-icon-white128.png) [`PNG white 64px`](visual/qgis-icon-white64.png) [`PNG white 32px`](visual/qgis-icon-white32.png)
-## Typography
-### Trueno fonts
-Trueno is a free Font Library serif font. In order to embed it, please use
+## Tipografija
+### Fontovi Trueno
+Trueno je slobodan serifni font iz biblioteke Font Library. Da biste ga ugradili, koristite
 ```
 <link rel="stylesheet" media="screen" href="https://fontlibrary.org/face/trueno" type="text/css"/>
 ```
-in the site header
+u zaglavlju sajta
 
 {{<table >}}
 
-| Name | Font-family |:-------:|:----------------------:|------------| | Trueno Ultra light | 'TruenoUltraLight' | | Trueno Regular | 'TruenoRegular' | | Trueno Bold | 'TruenoBold' |
+| Naziv | Porodica fontova |:-------:|:----------------------:|------------| | Trueno Ultra light | 'TruenoUltraLight' | | Trueno Regular | 'TruenoRegular' | | Trueno Bold | 'TruenoBold' |
 
 {{</table >}}
 ## Боја
-### Primary colors
-**Dark Green**
+### Osnovne boje
+**Tamnozelena**
 
 {{<columns-start >}}
 
 {{<column-start class="is-one-third" >}}
 
-![Dark green](visual/dark_green.png)
+![Tamnozelena](visual/dark_green.png)
 
 {{<column-end >}}
 
@@ -103,15 +103,15 @@ HEX: #589632<br />RGB: 88, 150, 50<br />CMYK: 70.53, 18.84, 100, 3.7
 
 {{<columns-end >}}
 
-The QGIS Dark Green color to be used for every logo element in the monochrome version. It can also be used as background, primary headline or text color.
+QGIS tamnozelenu boju treba koristiti za svaki element logotipa u jednobojnoj verziji. Može se koristiti i kao boja pozadine, glavnog naslova ili teksta.
 
-**Light Green**
+**Svetlozelena**
 
 {{<columns-start >}}
 
 {{<column-start class="is-one-third" >}}
 
-![Light green](visual/light_green.png)
+![Svetlozelena](visual/light_green.png)
 
 {{<column-end >}}
 
@@ -123,25 +123,25 @@ HEX: #93b023<br />RGB: 147, 176, 35<br />CMYK: 50.62, 12.6, 100, 0.86
 
 {{<columns-end >}}
 
-The QGIS Light Green color to be used for content of lesser importance. It can be used as secondary background, text or links color.
+QGIS svetlozelenu boju treba koristiti za sadržaj manjeg značaja. Može se koristiti kao boja sporedne pozadine, teksta ili veza.
 
-**The gradient**
+**Preliv**
 
-![Gradient](visual/gradient.png)
+![Preliv](visual/gradient.png)
 
-The two primary colors are used as a vertical linear gradient in the logo, and this gradient can be used for website and printed materials background
+Dve osnovne boje koriste se kao vertikalni linearni preliv u logotipu, a taj preliv može se koristiti za pozadine sajta i štampanih materijala
 
-**Color Palette**
+**Paleta boja**
 
-![Dark green palette](visual/dark_green_palette.png) ![Light green palette](visual/light_green_palette.png)
-### Secondary colors
-**Lemon**
+![Paleta tamnozelene](visual/dark_green_palette.png) ![Paleta svetlozelene](visual/light_green_palette.png)
+### Sporedne boje
+**Limunžuta**
 
 {{<columns-start >}}
 
 {{<column-start class="is-one-third" >}}
 
-![Lemon](visual/lemon.png)
+![Limunžuta](visual/lemon.png)
 
 {{<column-end >}}
 
@@ -153,13 +153,13 @@ HEX: #f0e64a<br />RGB: 240, 230, 74<br />CMYK: 11, 0, 79, 0
 
 {{<columns-end >}}
 
-**Orange**
+**Narandžasta**
 
 {{<columns-start >}}
 
 {{<column-start class="is-one-third" >}}
 
-![Orange](visual/orange.png)
+![Narandžasta](visual/orange.png)
 
 {{<column-end >}}
 
@@ -171,10 +171,10 @@ HEX: #ee7913<br />RGB: 238, 121, 19<br />CMYK: 0, 62, 96, 0
 
 {{<columns-end >}}
 
-The QGIS Lemon and Orange colors to be used for the accents and call-to-actions
+QGIS limunžutu i narandžastu boju treba koristiti za istaknute elemente i pozive na akciju
 
-**Color Palette**
+**Paleta boja**
 
-![Lemon palette](visual/lemon_palette.png) ![Orange palette](visual/orange_palette.png)
+![Paleta limunžute](visual/lemon_palette.png) ![Paleta narandžaste](visual/orange_palette.png)
 
 {{<content-end >}}

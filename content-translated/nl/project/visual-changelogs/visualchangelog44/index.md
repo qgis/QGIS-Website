@@ -368,8 +368,8 @@ Deze mogelijkheid werd ontwikkeld door [Nyall Dawson](https://github.com/nyallda
 {{<rich-box-start layoutClass="rounded" id="data-management-3" githubLink="https://github.com/qgis/QGIS/pull/68110" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### Allow saving style to DB on layer import
-When importing a layer into a database (PostgreSQL, Oracle or MS SQL Server), a new option allows the layer's current style to be saved into the database together with the imported layer. The API was also extended with a function for saving the style of one layer as the style of another layer in the database.
+### Opslaan van stijl naar database toestaan bij importeren van laag
+Bij het importeren van een laag naar een database (PostgreSQL, Oracle of MS SQL Server), maakt een nieuwe optie het mogelijk de huidige stijl van de laag op te slaan in de database, samen met de geïmporteerde laag. De API werd ook uitgebreid met een functie voor het opslaan van de stijl van een laag als de stijl van een andere laag in de database.
 
 <img src="images/entries/9f44122bbbb369acbb0578216c2fddd5cb6c2263.png" class="img-responsive img-rounded" />
 
@@ -382,8 +382,8 @@ Deze mogelijkheid werd ontwikkeld door [Jan Caha (Lutra Consulting)](https://git
 {{<rich-box-start layoutClass="rounded" id="data-management-4" githubLink="https://github.com/qgis/QGIS/pull/66246" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### Indicate fields with a field domain in the Browser
-In the **Browser** panel, the icon of a field that has a field domain associated with it is now underlined, making it easy to see which fields are domain controlled.
+### Velden met een velddomein aangeven in de Browser
+In het paneel **Browser** wordt het pictogram van een veld dat een velddomein aan zich heeft geassocieerd nu onderstreept, wat het gemakkelijker maakt om te zien welke velden door domeinen worden beheerd.
 
 <img src="images/entries/4eab3a68aa0d45a741845a2f117ccfe4f95b725d.png" class="img-responsive img-rounded" />
 
@@ -396,8 +396,8 @@ Deze mogelijkheid werd ontwikkeld door [Jan Caha (Lutra Consulting)](https://git
 {{<rich-box-start layoutClass="rounded" id="data-management-5" githubLink="https://github.com/qgis/QGIS/pull/67601" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### Drop overviews when dropping a PostGIS raster
-When a raster table is deleted from a PostgreSQL database, all of its associated overview tables are now deleted with it. If the overviews cannot be deleted, the whole operation is reverted so that the raster is not left without its overviews (or vice versa).
+### Overzichten verwijderen bij het verwijderen van een PostGIS-raster
+Wanneer een rastertabel wordt verwijderd uit een database van PostgreSQL, worden nu al zijn geassocieerde overzichtstabellen ermee verwijderd. Als de overzichten niet kunnen worden verwijderd,  wordt de gehele bewerking teruggedraaid, zodat het raster niet zonder zijn overzichten wordt achtergelaten (of vice versa).
 
 Dit werd mogelijk gemaakt door Ocean Winds
 
@@ -426,8 +426,8 @@ Deze mogelijkheid werd ontwikkeld door [Mathieu Pellerin](https://www.opengis.ch
 {{<rich-box-start layoutClass="rounded" id="forms-and-widgets-2" githubLink="https://github.com/qgis/QGIS/pull/66839" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### Use Enumeration widget for domain controlled fields
-Fields controlled by a coded values field domain are now automatically configured to use the **Enumeration** widget instead of the **Value Map** widget. This keeps the values offered in the combo box in sync with what the data provider allows to be stored. Previously, users could modify the Value Map configuration without any warning, which could make commits fail. In addition, the NULL value can now be selected in the combo box if the field allows it.
+### De widget Enumeratie gebruiken voor door domeinen beheerde velden
+Velden die worden beheerd door een velddomain voor gecodeerde waarden worden nu automatisch geconfigureerd om de widget **Enumeratie** te gebruiken, in plaats van de widget **Waardenkaart**. Dat houdt de in het combinatievak aangeboden waarden synchroon met wat de gegevensprovider toestaat om op te slaan. Eerder konden gebruikers de configuratie voor de Waardenkaart aanpassen zonder enige waarschuwing, wat zou kunnen leiden tot het mislukken van indieningen. In aanvulling daarop kan de waarde NULL nu worden geselecteerd in het combinatievak, als het veld dat toestaat.
 
 Dit werd mogelijk gemaakt door Ocean Winds
 

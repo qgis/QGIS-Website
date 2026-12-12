@@ -8,14 +8,14 @@ type: page
 ---
 {{<content-start >}}
 # Zasluge saradnika
-Individuals, institutions and firms who contributed code to QGIS can let people know about their contribution by:
-* adding a short note on the commit itself (something like “Funded by …); please keep wording to an absolute minimum
-* adding a note to the changelog for the first version where the code has been incorporated, of the type:
+Pojedinci, ustanove i preduzeća koji su doprineli programskim kodom QGIS-u mogu obavestiti druge o svom doprinosu tako što će:
+* dodati kratku napomenu uz samu izmenu koda (nešto poput „Finansirao …”); neka tekst bude što kraći
+* dodati napomenu u dnevnik izmena za prvo izdanje koje sadrži taj kod, u sledećem obliku:
 
 ```
 This feature was funded by: Olmiomland <http://olmiomland.ol>
 This feature was developed by: Chuck Norris <http://chucknorris.kr>
 ```
-If you have questions, feel free to contact us: [psc@qgis.org](mailto:psc@qgis.org)
+Ako imate pitanja, slobodno nas kontaktirajte: [psc@qgis.org](mailto:psc@qgis.org)
 
 {{<content-end >}}

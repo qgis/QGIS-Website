@@ -10,144 +10,132 @@ type: page
 ---
 {{<content-start >}}
 
-QGIS Trademark and brand guidelines
+Smernice za žig i vizuelni identitet QGIS-a
 =
-We’re thrilled that you want to refer to either the QGIS project or the QGIS.ORG association and sincerely appreciate your help in spreading the word.
+Drago nam je što želite da pomenete projekat QGIS ili udruženje QGIS.ORG i iskreno cenimo vašu pomoć u širenju informacija.
 
-This page aims to provide you with all the information and resources you need to correctly use the QGIS brand assets.
+Ova stranica pruža sve informacije i resurse potrebne za pravilnu upotrebu elemenata vizuelnog identiteta QGIS-a.
 
-**Trademark Goals:** Our main aim is to encourage those who do business using QGIS name and logo to:
-* not misrepresent or bring disrepute to the QGIS project
-* not present the QGIS project as their own work
-* participate actively in the project and help us to improve QGIS
+**Ciljevi zaštite žiga:** Naš glavni cilj je da podstaknemo one koji posluju koristeći naziv i logotip QGIS-a da:
+* ne predstavljaju projekat QGIS netačno i ne narušavaju njegov ugled
+* ne predstavljaju projekat QGIS kao sopstveni rad
+* aktivno učestvuju u projektu i pomažu nam da unapredimo QGIS
 
-**Trademark Protection:** The QGIS name and logo are protected under European law from unauthorized and confusing uses of the trademark. You can find our trademark information at [EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222).
+**Zaštita žiga:** Naziv i logotip QGIS-a zaštićeni su evropskim pravom od neovlašćene upotrebe žiga i upotrebe koja izaziva zabunu. Podatke o našem žigu možete pronaći na sajtu [EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222).
 
-QGIS trademarks, service marks, logos and designs, as well as other works of authorship that are eligible for copyright protection (collectively termed “Marks”) are valuable assets that QGIS.ORG needs to protect. QGIS.ORG does not permit all uses of QGIS Marks. QGIS.ORG provides these Trademark Usage Guidelines (“Guidelines”) to assist you in properly using our Marks in the specific cases that we do permit. The strength of our Marks depends, in part, upon consistent and appropriate use. We ask that you properly use and credit our Marks in accordance with these Guidelines. We reserve the right to change these Guidelines at any time solely at our discretion.
+Žigovi, uslužni žigovi, logotipi i dizajni QGIS-a, kao i druga autorska dela koja mogu biti zaštićena autorskim pravom (zajednički naziv: „Oznake”), vredna su imovina koju QGIS.ORG mora da štiti. QGIS.ORG ne dozvoljava svaki oblik upotrebe Oznaka QGIS-a. QGIS.ORG objavljuje ove Smernice za upotrebu žigova („Smernice”) kako bi vam pomogao da pravilno koristite naše Oznake u posebnim slučajevima u kojima je to dozvoljeno. Snaga naših Oznaka delimično zavisi od dosledne i odgovarajuće upotrebe. Molimo vas da naše Oznake pravilno koristite i navedete njihovo poreklo u skladu sa ovim Smernicama. Zadržavamo pravo da ove Smernice izmenimo u bilo kom trenutku prema sopstvenoj proceni.
 
-These Guidelines should be followed along with all QGIS’s rules and policies, posted on QGIS.ORG website or otherwise.
+Ove Smernice treba poštovati zajedno sa svim pravilima i politikama QGIS-a objavljenim na veb-sajtu QGIS.ORG ili na drugi način.
 ## Korisničke grupe
-QGIS.ORG permits official [QGIS user groups]({{< ref "/community/groups" >}}), to modify the QGIS logo and use the modified QGIS logo for non-commercial communications and projects. This permission is subject to continued compliance with these Guidelines, QGIS Trademark Guidelines and all other rules and policies. QGIS reserves the right to cancel or change this permission at any time at its sole discretion. If you would like to use a modified version of the QGIS logo, please submit your artwork for approval at trademark@qgis.org. Upon approval, you will receive a license agreement to sign before you may begin using the artwork.
+QGIS.ORG dozvoljava zvaničnim [korisničkim grupama QGIS-a]({{< ref "/community/groups" >}}) da izmene logotip QGIS-a i koriste izmenjeni logotip za nekomercijalne komunikacije i projekte. Ova dozvola uslovljena je stalnim poštovanjem ovih Smernica, Smernica za žig QGIS-a i svih drugih pravila i politika. QGIS zadržava pravo da ovu dozvolu ukine ili izmeni u bilo kom trenutku prema sopstvenoj proceni. Ako želite da koristite izmenjenu verziju logotipa QGIS-a, pošaljite svoj grafički predlog na odobrenje na trademark@qgis.org. Nakon odobrenja dobićete ugovor o licenci koji morate potpisati pre početka korišćenja tog grafičkog rešenja.
 
-QGIS.ORG also permits official user groups, to register a QGIS Top Level Domain (e.g. qgis.ch, qgis.dk etc.) according to the rules further down in this document.
-## Examples of use that do not require permission
-In cases of fair use, you may use or refer to QGIS trademark without explicit permission from QGIS.ORG. The following are examples of such permitted usages:
-* **Books, articles, tutorials**: If you write articles, books, blog articles, tutorials, study materials for university, and similar, you do not need a permission to cite QGIS name and use the logo in the content you produce.
-
-{{<rich-box-start icon="💭" layoutClass="tips" >}}
-
-{{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-We require you to **give attribution** to the QGIS project and reference the project website somewhere in your book, article, etc. This could be a short paragraph in the Introduction or Preface. Avoid anything that may give the impression that your work is an official QGIS product.
-
-{{<rich-content-end >}}
-
-{{<rich-box-end >}}
-* **Courses, training**: If you present a course on QGIS, in either an academic, free, or commercial context, you can use the logo and the name ‘QGIS’ in course material.
+QGIS.ORG takođe dozvoljava zvaničnim korisničkim grupama da registruju nacionalni domen QGIS-a (npr. qgis.ch, qgis.dk itd.) prema pravilima navedenim dalje u ovom dokumentu.
+## Primeri upotrebe za koju nije potrebna dozvola
+U slučajevima pravične upotrebe možete koristiti ili navoditi žig QGIS-a bez izričite dozvole QGIS.ORG. Primeri takve dozvoljene upotrebe su:
+* **Knjige, članci, vodiči**: Ako pišete članke, knjige, objave na blogu, vodiče, nastavne materijale za univerzitet i slično, nije vam potrebna dozvola da navedete naziv QGIS i koristite logotip u svom sadržaju.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-Please routinely explain in your course materials that QGIS is free and open source software, and actively encourage anyone to contribute, directly or indirectly, to the project.
+##### Napomena
+Zahtevamo da **odate priznanje** projektu QGIS i negde u svojoj knjizi, članku itd. navedete veb-sajt projekta. To može biti kratak pasus u uvodu ili predgovoru. Izbegavajte sve što bi moglo ostaviti utisak da je vaš rad zvaničan proizvod QGIS-a.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Services**: If you provide services (support, development) for QGIS, you can use QGIS trademark to describe or advertise your services or products relating to QGIS, provided this is done in a way that is not misleading (such as presenting the QGIS project as your own work). See the requirements for product names below.
-* **Linking**: If you use the QGIS logo on a website linking to our websites ([https://QGIS.org](https://QGIS.org)) or any of our domains, or github, you do not need special permission.
-* **Merchandise**: You can make t-shirts, desktop wallpapers, caps, or other merchandise with QGIS trademark for non-commercial usage. You can also make merchandise with QGIS trademark for commercial usage provided that you truthfully advertise to customers which part of the selling price, if any, will be donated to the QGIS project. See our donations page for more information on how to donate to the QGIS project.
-
-## Examples of use requiring permission
-Some uses of our trademark require the user to obtain permission. If you need permission, please fill out [our form](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
+* **Kursevi, obuka**: Ako držite kurs o QGIS-u u akademskom, besplatnom ili komercijalnom okruženju, možete koristiti logotip i naziv „QGIS” u materijalima za kurs.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-Obtaining permission is not a formal endorsement of your QGIS related project and doesn’t constitute a statement on the quality of your service.
+##### Napomena
+U materijalima za kurs redovno objašnjavajte da je QGIS slobodan softver otvorenog koda i aktivno podstičite sve da neposredno ili posredno doprinesu projektu.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Product names**: If you plan to market a QGIS-based product or service to the public using a trademark or name that includes the word “QGIS”, such as “YourCompany QGIS” you are required to apply for and obtain a permission from the QGIS Project Steering Committee (QGIS-PSC). This is true whether or not you apply to register your trademark with a government. When developing and advertising QGIS-based products, we ask you to follow these guidelines:
-  1. **Don’t present your work as our work**: If you provide a customized QGIS version, make it clear that your offer is a derivative product, and not the official QGIS version. Do this by adding your company or brand name to the product name and accompanying text explaining that your product is a derivative as needed.
-  2. **Don’t present our work as your work**: Give credit to the QGIS project where due. Don’t hide the fact that your product is based on QGIS.
-  3. **Good product name examples include**:
-     * YourCompany QGIS
-     * YourCompany Desktop/Suite powered by QGIS
-     * YourBrand powered by QGIS
-     * YourBrand based on QGIS
-  4. **Bad product name examples include**:
-     * YourCompany GIS
-     * QGIS special edition
+* **Usluge**: Ako pružate usluge vezane za QGIS (podršku, razvoj), možete koristiti žig QGIS-a da opišete ili reklamirate svoje usluge ili proizvode povezane sa QGIS-om, pod uslovom da to ne dovodi u zabludu (na primer, predstavljanjem projekta QGIS kao sopstvenog rada). Pogledajte zahteve za nazive proizvoda ispod.
+* **Povezivanje**: Ako koristite logotip QGIS-a na veb-sajtu kao vezu ka našim veb-sajtovima ([https://QGIS.org](https://QGIS.org)), bilo kom od naših domena ili GitHub-u, nije vam potrebna posebna dozvola.
+* **Promotivni proizvodi**: Možete praviti majice, pozadine za radnu površinu, kačkete ili druge proizvode sa žigom QGIS-a za nekomercijalnu upotrebu. Možete praviti i proizvode sa žigom QGIS-a za komercijalnu upotrebu, pod uslovom da kupce istinito obavestite koji deo prodajne cene će, ako će uopšte, biti doniran projektu QGIS. Više informacija o doniranju projektu QGIS potražite na našoj stranici za donacije.
+
+## Primeri upotrebe za koju je potrebna dozvola
+Za neke načine korišćenja našeg žiga potrebno je pribaviti dozvolu. Ako vam je potrebna dozvola, popunite [naš obrazac](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Referring to QGIS
-When referring to QGIS please do not undermine the validity of the main QGIS project. We prefer that you refer to our software packages as “Official Packages” and not “Community Releases” or similar. If you create your own packages, please make it clear that these are derivative packages and not created or endorsed by the QGIS project.
+##### Napomena
+Dobijanje dozvole ne predstavlja zvaničnu podršku vašem projektu povezanom sa QGIS-om, niti izjavu o kvalitetu vaših usluga.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Domain names and websites**: Proper use of our Marks on websites to name or accurately describe QGIS’s products, services or technology is permitted. The use of our Marks should not be misleading or likely to cause confusion as to whether the website is sponsored by or affiliated with QGIS or whether the products, services or technology are offered by QGIS. QGIS Reserves the right to request you to remove our mark from your domain name, web site or publication if we deem it’s use to be inappropriate.
-  1. **Companies, products, and commercial projects cannot use a qgis.tld (top level domain)**: Any principal or secondary level domain name, with or without commercial intent, should not be identical to or virtually identical to any of our Marks.
-  2. **Companies, products, and commercial projects should preferably not to use \*\*\*\*qgis\*\*\*\*.xxxx**: The website owner should not register any domain name containing our Marks and should not claim any trademark or similar proprietary rights in the domain name. For example, “QGIStech.com”, “QGIS-group.com”, “QGISexperts.com” are not allowed without asking for permission. Any violation of this policy may result in legal action. The website should otherwise comply with domain name registry policies and applicable laws regarding trademark infringement and dilution.
-  3. **Exceptions**:
-     * QGIS.ORG voting members should use their country TLD (QGIS.ch, QGIS.dk, …)
-     * Non-commercial projects can use qgis.xxxxx (qgis.tutorials would fall into this category if the tutorials are free) but should ask for permission before registering the domain. QGIS.ORG may register the domain and point it to the name servers provided by the requestor or instruct the requestor to do so.
+* **Nazivi proizvoda**: Ako nameravate da javnosti ponudite proizvod ili uslugu zasnovanu na QGIS-u pod žigom ili nazivom koji sadrži reč „QGIS”, poput „VašaKompanija QGIS”, morate zatražiti i dobiti dozvolu Upravnog odbora projekta QGIS (QGIS-PSC). To važi bez obzira na to da li podnosite zahtev državnom organu za registraciju svog žiga. Pri razvoju i reklamiranju proizvoda zasnovanih na QGIS-u tražimo da poštujete sledeće smernice:
+  1. **Ne predstavljajte svoj rad kao naš**: Ako nudite prilagođenu verziju QGIS-a, jasno navedite da je vaša ponuda izvedeni proizvod, a ne zvanična verzija QGIS-a. Učinite to dodavanjem naziva svog preduzeća ili brenda u naziv proizvoda i, po potrebi, pratećeg objašnjenja da je proizvod izveden iz QGIS-a.
+  2. **Ne predstavljajte naš rad kao svoj**: Odajte priznanje projektu QGIS tamo gde je to primereno. Ne skrivajte činjenicu da je vaš proizvod zasnovan na QGIS-u.
+  3. **Primeri dobrih naziva proizvoda**:
+     * VašaKompanija QGIS
+     * VašaKompanija Desktop/Suite koji pokreće QGIS
+     * VašBrend koji pokreće QGIS
+     * VašBrend zasnovan na QGIS-u
+  4. **Primeri loših naziva proizvoda**:
+     * VašaKompanija GIS
+     * Posebno izdanje QGIS-a
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Referring to QGIS
-Permission is not a formal endorsement from the QGIS project and doesn’t imply anything about quality of the service.
+##### Pominjanje QGIS-a
+Kada pominjete QGIS, nemojte podrivati verodostojnost glavnog projekta QGIS. Poželjno je da naše softverske pakete nazivate „zvaničnim paketima”, a ne „izdanjima zajednice” ili slično. Ako pravite sopstvene pakete, jasno navedite da su to izvedeni paketi i da ih projekat QGIS nije napravio niti odobrio.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Social Media**: Any and all use of our Marks in connection with account names, profiles, avatars or handles on social media platforms is subject to the same guidelines set forth herein as for other uses. The use of any of our Marks in an account name, profile name, as an avatar, or in a handle on social media platforms requires a permission request.
+* **Nazivi domena i veb-sajtovi**: Dozvoljena je pravilna upotreba naših Oznaka na veb-sajtovima radi imenovanja ili tačnog opisivanja proizvoda, usluga ili tehnologija QGIS-a. Upotreba Oznaka ne sme dovoditi u zabludu niti stvarati zabunu o tome da li QGIS sponzoriše veb-sajt ili je povezan sa njim, odnosno da li proizvode, usluge ili tehnologiju nudi QGIS. QGIS zadržava pravo da zatraži uklanjanje svoje oznake iz vašeg naziva domena, veb-sajta ili publikacije ako proceni da je upotreba neprimerena.
+  1. **Preduzeća, proizvodi i komercijalni projekti ne mogu koristiti qgis.tld (domen najvišeg nivoa)**: Nijedan naziv domena prvog ili drugog nivoa, sa komercijalnom namerom ili bez nje, ne treba da bude identičan ili gotovo identičan bilo kojoj od naših Oznaka.
+  2. **Preduzeća, proizvodi i komercijalni projekti po mogućstvu ne treba da koriste \*\*\*\*qgis\*\*\*\*.xxxx**: Vlasnik veb-sajta ne treba da registruje naziv domena koji sadrži naše Oznake niti da polaže pravo na žig ili slična vlasnička prava nad nazivom domena. Na primer, „QGIStech.com”, „QGIS-group.com” i „QGISexperts.com” nisu dozvoljeni bez prethodnog traženja dozvole. Svako kršenje ove politike može dovesti do pravnog postupka. Veb-sajt inače treba da poštuje pravila registra domena i važeće propise o povredi i razvodnjavanju žiga.
+  3. **Izuzeci**:
+     * Članovi QGIS.ORG sa pravom glasa treba da koriste nacionalni domen svoje zemlje (QGIS.ch, QGIS.dk, …)
+     * Nekomercijalni projekti mogu koristiti qgis.xxxxx (qgis.tutorials pripada ovoj kategoriji ako su vodiči besplatni), ali pre registracije domena treba da zatraže dozvolu. QGIS.ORG može registrovati domen i usmeriti ga na servere imena koje je naveo podnosilac zahteva ili uputiti podnosioca da to uradi.
 
-## Prohibited Trademark uses
-QGIS does not permit using any of our Marks in the following manner:
-* as part of your own trademark;
-* to identify non-QGIS products, services or technology;
-* in a manner likely to cause confusion between products, services or technology of QGIS and those of another entity;
-* in a manner that inaccurately implies that QGIS sponsors or endorses or otherwise is affiliated with your own activities, products, services or technology;
-* in a manner that disparages QGIS or its products, services or technology;
-* in connection with products, services or activities which, in our judgment, may diminish goodwill in our Marks;
-* in connection with any unlawful activities or to encourage unlawful activities.
+{{<rich-box-start icon="💭" layoutClass="tips" >}}
 
-## Examples of unacceptable uses
-1. **Fake affiliation/endorsement**: You cannot use the QGIS trademark in anyway that suggests an affiliation with or endorsement by the QGIS project or community, if the same is not true.
-2. **Company names**: You cannot use QGIS trademark in a company or commercial organization name.
-3. **Confusingly similar trademarks**: You cannot use a name that is confusingly similar to QGIS trademark.
+{{<rich-content-start themeClass="coloring-1" >}}
+##### Pominjanje QGIS-a
+Dozvola ne predstavlja zvaničnu podršku projekta QGIS i ne govori ništa o kvalitetu usluge.
 
-## If in doubt, find out!
-Many questions are answered in the FAQ below. If you are unable to locate an answer to your question, please contact our Financial and Marketing Advisor (trademark@qgis.org).
-## Report abuse
-If you know of people, organizations or companies using the QGIS name or logo as part of a trademark without a permission, or if you see references to QGIS without the proper attributions, please feel free to let them know about our trademark. We would appreciate if you could notify us through a mail to our Financial and Marketing Advisor (trademark@qgis.org).
-## Frequently Asked Questions
+{{<rich-content-end >}}
+
+{{<rich-box-end >}}
+* **Društvene mreže**: Svaka upotreba naših Oznaka u nazivima naloga, profilima, avatarima ili korisničkim imenima na društvenim mrežama podleže istim smernicama kao i ostale upotrebe opisane ovde. Za upotrebu bilo koje naše Oznake u nazivu naloga, nazivu profila, kao avatara ili u korisničkom imenu na društvenim mrežama potrebno je zatražiti dozvolu.
+
+## Zabranjeni načini korišćenja žiga
+QGIS ne dozvoljava upotrebu bilo koje svoje Oznake na sledeće načine:
+* kao dela vašeg sopstvenog žiga;
+* za označavanje proizvoda, usluga ili tehnologija koje nisu QGIS-ove;
+* na način koji može izazvati zabunu između proizvoda, usluga ili tehnologija QGIS-a i onih drugog subjekta;
+* na način koji netačno ukazuje da QGIS sponzoriše, odobrava ili je na drugi način povezan sa vašim aktivnostima, proizvodima, uslugama ili tehnologijama;
+* na način koji omalovažava QGIS ili njegove proizvode, usluge ili tehnologije;
+* u vezi sa proizvodima, uslugama ili aktivnostima koje, prema našoj proceni, mogu umanjiti ugled naših Oznaka;
+* u vezi sa bilo kojim nezakonitim aktivnostima ili radi podsticanja nezakonitih aktivnosti.
+
+## Primeri neprihvatljive upotrebe
+1. **Lažno predstavljanje povezanosti ili podrške**: Ne smete koristiti žig QGIS-a na način koji ukazuje na povezanost sa projektom ili zajednicom QGIS-a ili na njihovu podršku ako to nije istina.
+2. **Nazivi preduzeća**: Ne smete koristiti žig QGIS-a u nazivu preduzeća ili komercijalne organizacije.
+3. **Žigovi koji izazivaju zabunu sličnošću**: Ne smete koristiti naziv koji je toliko sličan žigu QGIS-a da može izazvati zabunu.
+
+## Ako niste sigurni, raspitajte se!
+Na mnoga pitanja odgovoreno je u odeljku sa čestim pitanjima ispod. Ako ne možete da pronađete odgovor na svoje pitanje, obratite se našem savetniku za finansije i marketing (trademark@qgis.org).
+## Prijavite zloupotrebu
+Ako znate za osobe, organizacije ili preduzeća koja bez dozvole koriste naziv ili logotip QGIS-a kao deo žiga, ili primetite pominjanje QGIS-a bez odgovarajućeg navođenja porekla, slobodno ih obavestite o našem žigu. Bili bismo zahvalni da i nas obavestite porukom našem savetniku za finansije i marketing (trademark@qgis.org).
+## Česta pitanja
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _When do I have to show proper attribution?_
+**P:** _Kada moram pravilno da navedem poreklo?_
 
-**A:** Whenever and however you use the term QGIS in print, on the internet, or in audio broadcasts, you should always give proper attribution to QGIS project. For more information see “Trademark Attribution.”
-
-{{<rich-content-end >}}
-
-{{<rich-box-end >}}
-
-{{<rich-box-start >}}
-
-{{<rich-content-start themeClass="coloring-1" >}}
-
-**Q:** _I am registering or have registered a trademark with my country’s trademark authority. Do I still need a permission?_
-
-**A:** Yes, assuming your trademark includes the element QGIS and it is being used in connection with software-related goods and services. Please note, the permission applies to the QGIS trademark whether or not they are registered with a trademark authority. If you are using the term QGIS as a trademark (whether or not registered), you need to apply for a permission.
+**O:** Kad god i na koji god način koristite pojam QGIS u štampi, na internetu ili u audio-emisijama, uvek treba pravilno da navedete projekat QGIS kao izvor. Više informacija potražite u odeljku „Navođenje porekla žiga”.
 
 {{<rich-content-end >}}
 
@@ -157,21 +145,9 @@ If you know of people, organizations or companies using the QGIS name or logo as
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _I am a commercial entity (for example, a company, partnership or sole proprietor, profit or non-profit) selling software-related goods or services and using the word “QGIS” in the entity’s name. Do I need to apply for a permission?_
+**P:** _Registrujem ili sam registrovao/la žig kod nadležnog organa za žigove u svojoj zemlji. Da li mi je i dalje potrebna dozvola?_
 
-**A:** Using QGIS in the entity’s name is not permitted because you are using QGIS as part of a trademark in connection with software-related goods or services. Software-related goods are computer programs and systems, or packages bundling software with tools, utilities, hardware, etc. Software-related services are services that deploy, document, facilitate the use of, or enhance computer programs and systems. Even if you don’t use QGIS as part of the entity’s name, if the entity has a product or service (whether sold or given away for free) that uses “QGIS” in its name, you still need a permission for the use of the word QGIS in the name of the products or services.
-
-{{<rich-content-end >}}
-
-{{<rich-box-end >}}
-
-{{<rich-box-start >}}
-
-{{<rich-content-start themeClass="coloring-1" >}}
-
-**Q:** _If I get a permission for my trademark, will QGIS refuse to grant similar permissions to marks that are the same as, or confusingly similar to, my mark?_
-
-**A:** No, QGIS will not attempt to ensure exclusivity or protect marks from infringement. QGIS considers the protection of trademarks against infringement to be the responsibility of the trademark owner. QGIS is not a dispute resolution authority, and does not become involved in disputes between trademark owners.
+**O:** Da, ako vaš žig sadrži element QGIS i koristi se u vezi sa robom i uslugama vezanim za softver. Imajte u vidu da se dozvola odnosi na žig QGIS-a bez obzira na to da li je registrovan kod nadležnog organa. Ako koristite pojam QGIS kao žig (registrovan ili neregistrovan), morate podneti zahtev za dozvolu.
 
 {{<rich-content-end >}}
 
@@ -181,9 +157,33 @@ If you know of people, organizations or companies using the QGIS name or logo as
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _Trademark Registration Consent: My organization has applied to register a trademark for software-related goods or services that includes QGIS as an element. The application was rejected for confusing similarity to QGIS trademark. If I have trademark usage permission, will QGIS consent to my registration?_
+**P:** _Poslovni sam subjekt (na primer preduzeće, partnerstvo ili preduzetnik, profitni ili neprofitni) koji prodaje robu ili usluge vezane za softver i koristi reč „QGIS” u svom nazivu. Da li moram da podnesem zahtev za dozvolu?_
 
-**A:** No. The QGIS trademark usage permission is not a consent for the registration of other trademarks. To protect the QGIS mark from dilution, we do not consent to the registration of trademarks found to be confusingly similar to the QGIS mark.
+**O:** Upotreba QGIS-a u nazivu subjekta nije dozvoljena jer time koristite QGIS kao deo žiga u vezi sa robom ili uslugama vezanim za softver. Roba vezana za softver obuhvata računarske programe i sisteme ili pakete koji povezuju softver sa alatima, pomoćnim programima, hardverom itd. Usluge vezane za softver obuhvataju usluge postavljanja, dokumentovanja, olakšavanja korišćenja ili unapređivanja računarskih programa i sistema. Čak i ako ne koristite QGIS kao deo naziva subjekta, ukoliko subjekt ima proizvod ili uslugu (koja se prodaje ili besplatno deli) sa „QGIS” u nazivu, i dalje vam je potrebna dozvola za upotrebu reči QGIS u nazivu tih proizvoda ili usluga.
+
+{{<rich-content-end >}}
+
+{{<rich-box-end >}}
+
+{{<rich-box-start >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+
+**P:** _Ako dobijem dozvolu za svoj žig, da li će QGIS odbiti da izda slične dozvole za oznake koje su iste ili toliko slične mojoj da izazivaju zabunu?_
+
+**O:** Ne, QGIS neće pokušavati da obezbedi isključivost niti da štiti žigove od povreda prava. QGIS smatra da je zaštita žiga od povrede odgovornost vlasnika žiga. QGIS nije organ za rešavanje sporova i ne uključuje se u sporove između vlasnika žigova.
+
+{{<rich-content-end >}}
+
+{{<rich-box-end >}}
+
+{{<rich-box-start >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+
+**P:** _Saglasnost za registraciju žiga: Moja organizacija podnela je zahtev za registraciju žiga za robu ili usluge vezane za softver koji sadrži QGIS kao element. Zahtev je odbijen zbog sličnosti koja može izazvati zabunu sa žigom QGIS-a. Ako imam dozvolu za upotrebu žiga, da li će QGIS dati saglasnost za moju registraciju?_
+
+**O:** Ne. Dozvola za upotrebu žiga QGIS-a nije saglasnost za registraciju drugih žigova. Radi zaštite žiga QGIS-a od razvodnjavanja, ne dajemo saglasnost za registraciju žigova za koje je utvrđeno da su toliko slični žigu QGIS-a da mogu izazvati zabunu.
 
 {{<rich-content-end >}}
 

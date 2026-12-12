@@ -9,30 +9,30 @@ type: page
 
 ---
 {{<content-start >}}
-# Daily Reports
-We generate reports on a daily basis to monitor the status of QGIS Server.
+# Dnevni izveštaji
+Svakodnevno generišemo izveštaje radi praćenja stanja QGIS Server-a.
 ## OGC sertifikacija
-QGIS Server 3.28 is currently certified for WMS 1.3.0 (see [OGC Reference Implementation](http://www.opengeospatial.org/resource/products)).
+QGIS Server 3.28 trenutno je sertifikovan za WMS 1.3.0 (pogledajte [OGC referentnu implementaciju](http://www.opengeospatial.org/resource/products)).
 
 ![](qgis_server_wms_ogc_badge.png)
 
-In order to detect regressions, OGC tests are run daily basis **master** branch. Reports are generated for several OGC testsuites:
+Radi otkrivanja regresija OGC testovi svakodnevno se izvršavaju na grani **master**. Izveštaji se generišu za više OGC skupova testova:
 - WMS 1.3.0 : http://test.qgis.org/ogc_cite/wms_130/
-- OGC API Features (aka WFS 3) : http://test.qgis.org/ogc_cite/ogcapif/
+- OGC API Features (poznat i kao WFS 3): http://test.qgis.org/ogc_cite/ogcapif/
 - WFS 1.1.0 : http://test.qgis.org/ogc_cite/wfs_110/
 
-Latest reports are [WMS 1.3.0](http://test.qgis.org/ogc_cite/wms_130/latest/report.html) and [WFS 1.1.0](http://test.qgis.org/ogc_cite/wfs_110/latest/report.html).
+Najnoviji izveštaji su [WMS 1.3.0](http://test.qgis.org/ogc_cite/wms_130/latest/report.html) i [WFS 1.1.0](http://test.qgis.org/ogc_cite/wfs_110/latest/report.html).
 ## Performanse
-At the moment, two tools are available to test and generate performance reports.
+Trenutno su dostupne dve alatke za testiranje i izveštavanje o performansama.
 
-The first one is [MS-Perfs](https://github.com/camptocamp/ms_perfs) which supports comparison of QGIS Server with other map servers (like GeoServer or MapServer). Reports are generated weekly and available [here](http://test.qgis.org/perf_test/ms_perf/).
+Prva je [MS-Perfs](https://github.com/camptocamp/ms_perfs), za poređenje QGIS Server-a sa drugim serverima karata, poput GeoServer-a ili MapServer-a. Izveštaji se generišu nedeljno i dostupni su [ovde](http://test.qgis.org/perf_test/ms_perf/).
 
-The second one is [Graffiti](https://github.com/pblottiere/graffiti), which supports comparing versions of QGIS Server and/or specific project options (parallel rendering, trust option, and so on). Reports are also generated daily, and are available [at](http://test.qgis.org/perf_test/graffiti/). Note that [QGIS-Server-PerfSuite](https://github.com/Oslandia/QGIS-Server-PerfSuite) provides the deployment infrastructure to run Graffiti in continuous integration.
+Druga je [Graffiti](https://github.com/pblottiere/graffiti), za poređenje QGIS Server verzija i/ili određenih opcija projekta, poput paralelnog iscrtavanja i poverenja. Izveštaji se generišu svakodnevno i dostupni su [ovde](http://test.qgis.org/perf_test/graffiti/). [QGIS-Server-PerfSuite](https://github.com/Oslandia/QGIS-Server-PerfSuite) obezbeđuje infrastrukturu za pokretanje Graffiti-ja u kontinualnoj integraciji.
 ## Bezbednost
-A global overview of our security can be found using the [OpenSSF Scorecard report tool](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
+Opšti pregled bezbednosti dostupan je pomoću [OpenSSF Scorecard izveštaja](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
 
-This gives a quick overview of the best practices used in QGIS project. Some practices are however not applicable to a desktop GUI, like Fuzz testing, or Pinned Dependencies.
+Daje brz pregled najboljih praksi QGIS projekta. Neke prakse, poput Fuzz testiranja ili fiksiranih zavisnosti, ipak nisu primenljive na desktop grafički interfejs.
 
-Security is a permanent process, more details about our security approach are available on [our dedicated page](/resources/support/security/).
+Bezbednost je stalan proces. Detalji našeg pristupa nalaze se na [posebnoj stranici](/resources/support/security/).
 
 {{<content-end >}}

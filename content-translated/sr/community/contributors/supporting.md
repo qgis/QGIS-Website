@@ -15,14 +15,14 @@ type: page
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Podržavajući saradnici
-This list highlights individuals and organizations whose valuable contributions to QGIS may not be reflected in commit histories—such as community support, outreach, or other behind-the-scenes efforts. If you believe your work should be recognized here, please review our [application guidelines](/community/contributors/application-guidelines/) and fill out the [QGIS Supporting Contributors Application form](https://forms.gle/wZr4EfCjqPWGaoq37). The QGIS Project Steering Committee (PSC) reviews submissions on a monthly basis.
+Ovaj spisak ističe pojedince i organizacije čiji vredni doprinosi QGIS-u možda nisu vidljivi u istoriji izmena koda — kao što su podrška zajednici, promocija ili drugi napori iza scene. Ako smatrate da vaš rad treba da bude priznat ovde, pročitajte naše [smernice za prijavljivanje](/community/contributors/application-guidelines/) i popunite [obrazac za prijavu saradnika koji pružaju podršku QGIS-u](https://forms.gle/wZr4EfCjqPWGaoq37). Upravni odbor projekta QGIS (PSC) pregleda prijave svakog meseca.
 
 <div style="text-align:center;">
   <a href="/community/contributors/application-guidelines/" class="button is-success is-outlined" style="margin-right: 1rem;">
-    📋 Application Guidelines
+    📋 Smernice za prijavljivanje
   </a>
   <a href="https://forms.gle/wZr4EfCjqPWGaoq37" class="button is-success">
-    🚀 Submit Your Contribution
+    🚀 Prijavite svoj doprinos
   </a>
 </div>
 

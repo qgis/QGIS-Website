@@ -8,110 +8,110 @@ type: page
 ---
 {{<content-start >}}
 # Česta pitanja
-Here we collect answers to question that come up very often.
-## User questions
-### Downloading issues
-If you are trying to download QGIS and nothing seems to happen, please consult the download manager of your browser. It can usually be found as an icon (based on arrow, stop-watch or pie-chart) at the top-right corner of your browser window. Click on the icon to see the download progress or cancel the download. The normal procedure with downloads in the browser is such, that it first asks you where to save the file (with a file browser dialogue) and then you have to wait until the download is finished. Because QGIS install packages can be rather large, depending on the operating system, you have to be patient. The download size can be anywhere between several hundred megabytes to sometimes more than one gigabyte (in case of MS Windows MSI packages). Depending on your download speed and the QGIS server load, downloads can take from several minutes up to several hours.
-### Do I have to donate in order to download QGIS?
-This is a misconception that we hear from time to time, but it is not true. Donating to QGIS is optional. After downloading QGIS, there is a message appearing, reminding that you can optionally donate to QGIS. However, you can press "Close this message" and continue downloading without any problem. We want QGIS to be accessible to anyone, no matter how your financial situation might be. If you are a first-time QGIS user, we recommend that you download, install and test QGIS first and find out if the software is useful for the tasks you want to solve. Only if you like QGIS and it substantially helps with your business, tasks or processes, you should think about donating towards QGIS or supporting it as a sustaining member.
-### How to ask a QGIS question?
-If you are going to ask a QGIS related question via the [mailing lists]({{< ref "community/organisation/mailinglists" >}}), please provide enough information to help others easily understand what your problem is. Without a clear and precise question, it is very hard for anybody to answer, or it just takes too much time because the answer will be a question to you etc etc. You may provide information such as:
-- preferably a descriptive title for your email
-- which QGIS version you used at that moment (exact)
-- what are you expecting to get
-- if applicable, what have you tried and the result you got
-- if your question is about something broken, you may also provide:
-  - what exactly is the error (if possible: screendump, stacktrace, copy of error text)
-  - which Operating System and version
-  - how you installed it (osgeo4w? standalone-installer? own build?)
-  - at what time did it break (reinstall, new install, system update, project changes)
+Ovde prikupljamo odgovore na veoma česta pitanja.
+## Korisnička pitanja
+### Problemi preuzimanja
+Ako pokušavate da preuzmete QGIS, a deluje da se ništa ne dešava, otvorite upravljač preuzimanjima pregledača. Obično je ikona strelice, štoperice ili kružnog grafikona gore desno. Kliknite za napredak ili otkazivanje. Pregledač obično prvo traži mesto čuvanja fajla, a zatim morate sačekati kraj preuzimanja. QGIS instalacioni paketi mogu biti veliki, zavisno od sistema, od nekoliko stotina megabajta do više od gigabajta za Windows MSI, pa budite strpljivi. Zavisno od brzine veze i opterećenja servera preuzimanje može trajati od nekoliko minuta do nekoliko sati.
+### Da li moram da doniram da bih preuzeo QGIS?
+To je povremena zabluda, ali nije tačna. Doniranje QGIS-u je dobrovoljno. Pri preuzimanju se prikazuje podsetnik za opcionu donaciju, ali možete zatvoriti poruku i nastaviti bez problema. Želimo da QGIS bude dostupan svima bez obzira na finansijski položaj. Ako ga prvi put koristite, prvo ga preuzmite, instalirajte i isprobajte da vidite da li odgovara zadacima. Tek ako vam se dopada i znatno pomaže u poslu ili radu, razmislite o donaciji ili stalnoj podršci članstvom.
+### Kako postaviti QGIS pitanje?
+Pri postavljanju pitanja na [dopisnim listama]({{< ref "community/organisation/mailinglists" >}}) pružite dovoljno informacija za lako razumevanje problema. Bez jasnog i preciznog pitanja teško je odgovoriti, ili to dugo traje zbog dopunskih pitanja. Navedite:
+- po mogućnosti opisni naslov poruke
+- tačnu QGIS verziju koju ste koristili
+- šta očekujete da dobijete
+- ako je primenljivo, šta ste pokušali i koji rezultat dobili
+- ako nešto ne radi, dodajte:
+  - tačnu grešku, ako je moguće snimak ekrana, trag steka ili kopiju poruke
+  - operativni sistem i verziju
+  - način instaliranja (OSGeo4W, samostalni instalater, sopstvena izgradnja)
+  - kada je prestalo da radi (ponovna ili nova instalacija, ažuriranje sistema, promene projekta)
 
-Keep in mind that the more precise your question is, the quicker and more accurate the answer can be.
+Što je pitanje preciznije, odgovor može biti brži i tačniji.
 
 {{<rich-box-start icon="💁" layoutClass="tips" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-In case of a broken function, you may give a look at [QGIS issue tracker](https://github.com/qgis/QGIS/issues) before mailing to the list. More information at [bug-reporting]({{< ref "resources/support/bug-reporting" >}}).
+##### Napomena
+Za neispravnu funkciju pre slanja poruke pogledajte [QGIS prijave problema](https://github.com/qgis/QGIS/issues). Više informacija na [prijavljivanju grešaka]({{< ref "resources/support/bug-reporting" >}}).
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-### How are QGIS release names selected?
-After a successful developer meeting in Zurich (Switzerland), we decided that the next release should be related to it. Since then, all releases have been named after locations of our developer meetings.
-### Can I open ECW files with QGIS?
-ECW is a proprietary file format - please consult their [Licensing Page](https://supportsi.hexagon.com/s/article/License-for-reading-or-writing-ECW-in-third-party-software) to understand how you may use it. Also, please consult the [GDAL documentation](https://gdal.org/en/stable/drivers/raster/ecw.html#creation-options-1) for notes on how to enable licensed features if you have a paid version of ECW. ECW support is not included in all QGIS binary versions and for all platforms by default.
+### Kako se biraju imena QGIS izdanja?
+Posle uspešnog sastanka programera u Cirihu, Švajcarska, odlučili smo da sledeće izdanje bude povezano sa tim mestom. Od tada izdanja nose imena mesta naših sastanaka.
+### Mogu li otvoriti ECW fajlove u QGIS-u?
+ECW je vlasnički format; uslove upotrebe proverite na [stranici licence](https://supportsi.hexagon.com/s/article/License-for-reading-or-writing-ECW-in-third-party-software). U [GDAL dokumentaciji](https://gdal.org/en/stable/drivers/raster/ecw.html#creation-options-1) pročitajte uključivanje licenciranih mogućnosti za plaćenu verziju. ECW podrška nije podrazumevano uključena u sve binarne QGIS verzije za sve platforme.
 
-**Platform specific notes:**
+**Napomene za platforme:**
 
-***Windows***: If you are using Windows and have downloaded the **offline installers** (provided by the download buttons labelled **Long Term Version for Windows ({{< param "ltrversion" >}} {{< param "ltrnote" >}})** and **Latest Version for Windows ({{< param "version" >}})**), ECW read support is included by default.
+***Windows***: Ako koristite Windows i preuzeli ste **instalatere van mreže**, ponuđene dugmadima **Verzija sa dugoročnom podrškom za Windows ({{< param "ltrversion" >}} {{< param "ltrnote" >}})** i **Najnovija verzija za Windows ({{< param "version" >}})**, ECW čitanje uključeno je podrazumevano.
 
-If you are using the **OSGeo4W Network Installer**, ECW support is installed by default if you use the express install workflow. If manually selecting components, you need to explicitly enable the `gdal-ecw` package in order to ensure that ECW support is included in your installation.
+Ako koristite **OSGeo4W mrežni instalater**, ECW podrška instalira se pri brzoj instalaciji. Pri ručnom izboru komponenti uključite paket `gdal-ecw` da biste obezbedili podršku.
 
-***macOS***: If you are using macOS, you can download the DMG file from [QGIS Downloads](https://qgis.org/download/). This includes ECW support by default.
+***macOS***: DMG fajl dostupan je na [QGIS preuzimanjima](https://qgis.org/download/), sa podrazumevanom ECW podrškom.
 
-***Linux***: By default, the QGIS binaries for most Linux distributions *do not* include default ECW support. However, you can find discussions and solutions for adding this support in various resources for guidance.
+***Linux***: Binarni QGIS paketi većine Linux distribucija podrazumevano *ne* uključuju ECW. Rasprave i rešenja za dodavanje podrške dostupni su u različitim izvorima.
 
-For Ubuntu, for example, you can check out the following resources:
-- [Github - GDAL: How to open ECW Maps in QGIS 3.22](https://github.com/OSGeo/gdal/issues/8239)
-- [Reddit - QGIS: Problem loading ECW file in Ubuntu (Linux)](https://www.reddit.com/r/QGIS/comments/icw98f/problem_loading_ecw_file_in_ubuntu_linux/?rdt=54968)
-- [GIS Stack Exchange: Installing QGIS with ECW support on ubuntu 20.04](https://gis.stackexchange.com/questions/429214/installing-qgis-with-ecw-support-on-ubuntu-20-04/434980#434980).
+Za Ubuntu, na primer, pogledajte:
+- [GitHub — GDAL: otvaranje ECW karata u QGIS 3.22](https://github.com/OSGeo/gdal/issues/8239)
+- [Reddit — QGIS: problem učitavanja ECW fajla na Ubuntu-u (Linux)](https://www.reddit.com/r/QGIS/comments/icw98f/problem_loading_ecw_file_in_ubuntu_linux/?rdt=54968)
+- [GIS Stack Exchange: instaliranje QGIS-a sa ECW podrškom na Ubuntu 20.04](https://gis.stackexchange.com/questions/429214/installing-qgis-with-ecw-support-on-ubuntu-20-04/434980#434980).
 
-### How can I get a VPAT / HECVAT / other US compliance form or information?
-Please get in touch with the US User group. They are looking into these topics. More info and contact details: https://www.qgis-us.org
-## Developer questions
-### Can I compile QGIS myself?
-Yes, compiling QGIS from source is possible whatever OS you use (Windows, macOS, Linux). Please read [Building QGIS from source](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
-## Citation information
-### How to cite QGIS?
-If you need to cite QGIS in your work or for an assignment, please use the citation style that would be most helpful:
+### Kako dobiti VPAT / HECVAT / drugi američki obrazac usaglašenosti ili informacije?
+Obratite se američkoj korisničkoj grupi, koja razmatra ove teme. Informacije i kontakt: https://www.qgis-us.org
+## Pitanja programera
+### Mogu li sam da kompajliram QGIS?
+Da, kompajliranje iz izvora moguće je na Windows-u, macOS-u i Linux-u. Pročitajte [Izgradnja QGIS-a iz izvornog koda](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
+## Informacije za citiranje
+### Kako citirati QGIS?
+Ako treba da citirate QGIS u radu ili zadatku, koristite najprikladniji način citiranja:
 
-Here are some choices to cite the overall QGIS software project, a specific QGIS version being used used, or QGIS documentation to allow reproducibility:
+Slede opcije za citiranje celog softverskog projekta, određene korišćene verzije ili dokumentacije radi ponovljivosti:
 
-**The QGIS project as an evolving software project, independent of a specific software release, by Digital Object Identifier (concept DOI)**
+**QGIS kao softverski projekat koji se razvija, nezavisno od određenog izdanja, pomoću digitalnog identifikatora objekta (konceptualni DOI)**
 
-Use the concept DOI [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6139224.svg)](https://doi.org/10.5281/zenodo.6139224) when
-- referring to the QGIS software in general (e.g., in introductions or background sections)
-- describing workflows where the exact version is not critical
-- citing QGIS as a long-term research tool or infrastructure
+Koristite konceptualni DOI [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.6139224.svg)](https://doi.org/10.5281/zenodo.6139224) kada
+- pominjete QGIS softver uopšteno, na primer u uvodu ili pregledu teme
+- opisujete postupke u kojima tačna verzija nije presudna
+- citirate QGIS kao dugoročnu istraživačku alatku ili infrastrukturu
 
-The concept DOI will always resolve to the latest version of QGIS and provide a stable reference to the software project over time.
+Konceptualni DOI uvek upućuje na najnoviju QGIS verziju i pruža stabilnu referencu na projekat tokom vremena.
 
-**Specific QGIS software releases by Digital Object Identifier (version DOI)**
+**Određena QGIS izdanja pomoću digitalnog identifikatora objekta (DOI verzije)**
 
-Each QGIS release since release 3.22.4 (2022) has its own version DOI identifying a precise, archived snapshot of the software (e.g., a specific software release). All version DOI are linked to the concept DOI of the QGIS project.
+Svako QGIS izdanje od 3.22.4 (2022) ima sopstveni DOI koji označava tačan arhivirani snimak softvera. Svi DOI-jevi verzija povezani su sa konceptualnim DOI-jem projekta.
 
-Please refer to the QGIS Zenodo Landing Page ([QGIS Zenodo Landing Page](https://zenodo.org/search?q=parent.id%3A6139224&f=allversions%3Atrue&l=list&p=1&s=10&sort=version)) for all specific version DOI.
+Sve DOI-jeve određenih verzija pogledajte na [QGIS Zenodo stranici](https://zenodo.org/search?q=parent.id%3A6139224&f=allversions%3Atrue&l=list&p=1&s=10&sort=version).
 - QGIS 4.0.0 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18889261.svg)](https://doi.org/10.5281/zenodo.18889261)
 - QGIS 3.44 LTR [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15705458.svg)](https://doi.org/10.5281/zenodo.15705458)
 
-**Cite the QGIS project in general**
+**Citiranje QGIS projekta uopšteno**
 
 QGIS.org, {{< yeartag >}}. QGIS Geographic Information System. QGIS Association. http://www.qgis.org
 
-**Cite the QGIS Developers Manual**
+**Citiranje priručnika za QGIS programere**
 
-QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System Developers Manual. QGIS Association. Electronic document: {{< param-link "devcite" >}}
+QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System Developers Manual. QGIS Association. Elektronski dokument: {{< param-link "devcite" >}}
 
-**Cite the QGIS Installation Guide**
+**Citiranje vodiča za QGIS instalaciju**
 
-QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System Installation Guide. QGIS Association. Electronic document: https://github.com/qgis/QGIS/blob/master/INSTALL.md
+QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System Installation Guide. QGIS Association. Elektronski dokument: https://github.com/qgis/QGIS/blob/master/INSTALL.md
 
-**Cite the QGIS User Guide**
+**Citiranje QGIS korisničkog vodiča**
 
-QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System User Guide. QGIS Association. Electronic document: {{< param-link "userguidecite" >}}
+QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System User Guide. QGIS Association. Elektronski dokument: {{< param-link "userguidecite" >}}
 
-**Cite the QGIS Server Documentation**
+**Citiranje dokumentacije QGIS Server-a**
 
-QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System API Documentation. QGIS Association. Electronic document: {{< param-link "servercite" >}}
+QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System API Documentation. QGIS Association. Elektronski dokument: {{< param-link "servercite" >}}
 
-**Cite the QGIS API Documentation**
+**Citiranje dokumentacije QGIS API-ja**
 
-QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System API Documentation. QGIS Association. Electronic document: {{< param-link "apicite" >}}
+QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System API Documentation. QGIS Association. Elektronski dokument: {{< param-link "apicite" >}}
 
-**Preferred format:** [BibTeX](https://en.wikipedia.org/wiki/BibTeX)
+**Poželjni format:** [BibTeX](https://en.wikipedia.org/wiki/BibTeX)
 
-Example BibTeX entry:
+Primer BibTeX zapisa:
 ```
 @Manual{QGIS_software,
   title = {QGIS Geographic Information System},
@@ -121,7 +121,7 @@ Example BibTeX entry:
   url = {https://www.qgis.org},
 }
 ```
-**Cite the QGIS paper in Patterns**
+**Citiranje QGIS rada u časopisu Patterns**
 ```
 @article{graser2025,
   title = {The QGIS project: Spatial without compromise},
@@ -136,14 +136,14 @@ Example BibTeX entry:
   author = {Anita Graser and Tim Sutton and Marco Bernasocchi}
 }
 ```
-### I created a map with QGIS, do I have to mention QGIS?
-There is no requirement to mention QGIS for maps produced with it. It is of course really welcome if you would like to add a note saying that the map was produced with QGIS. "Made with QGIS" or "Map created using the Free and Open Source QGIS" are good examples of such a note.
+### Napravio sam kartu QGIS-om, moram li da ga pomenem?
+Nije obavezno pominjanje QGIS-a na kartama napravljenim njime. Naravno, dobrodošla je napomena da je karta napravljena u QGIS-u. „Napravljeno pomoću QGIS-a” ili „Karta izrađena slobodnim QGIS softverom otvorenog koda” dobri su primeri.
 
 {{<rich-box-start icon="✋" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-Do not say ©QGIS as QGIS does not hold copyrights on your work.
+##### Napomena
+Ne pišite ©QGIS, jer QGIS nema autorska prava na vaš rad.
 
 {{<rich-content-end >}}
 

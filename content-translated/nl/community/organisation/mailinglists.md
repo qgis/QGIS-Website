@@ -46,11 +46,11 @@ U kunt zich abonneren op de lijst met de link hierboven. Als u eenmaal bent geab
 
 QGIS lijst voor Project Steering Committee (PSC)
 -
-This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
+Deze lijst is verplaatst naar Discourse en wordt gebruikt voor het bespreken van onderwerpen door het Steering Committee die zijn gerelateerd aan het algemene beheer, de aansturing en het richting geven van QGIS.
 
 {{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="QGIS lijst voor Project Steering Committee (PSC)" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-You can subscribe to the list by using the link above.
+U kunt zich op de list abonneren met de link hierboven.
 
 QGIS Webcliënt 2
 -

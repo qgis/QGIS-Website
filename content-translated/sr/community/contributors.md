@@ -16,7 +16,7 @@ type: page
 ## Dobitnici nagrade Sol Kac
 Proslava saradnika QGIS-a koji su dobili prestižnu nagradu Sol Kac za izuzetno liderstvo i doprinos geoprostornom softveru otvorenog koda.
 
-{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="View recipients" >}}
+{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="Pogledajte dobitnike" >}}
 
 {{<rich-content-end >}}
 
@@ -34,7 +34,7 @@ Proslava saradnika QGIS-a koji su dobili prestižnu nagradu Sol Kac za izuzetno 
 ## Organizacije koje doprinose
 Organizacije koje daju značajan doprinos projektu QGIS kroz razvoj i saradnju
 
-{{<button class="is-success" link="/community/contributors/organisations/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/organisations/" text="Pogledajte spisak" >}}
 
 {{<rich-content-end >}}
 
@@ -52,7 +52,7 @@ Organizacije koje daju značajan doprinos projektu QGIS kroz razvoj i saradnju
 ## Pojedinačni saradnici
 Slavimo programere i saradnike koji pomažu u izgradnji QGIS-a kroz svoj doprinos kodu i zajedničke napore.
 
-{{<button class="is-success" link="/community/contributors/individuals/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/individuals/" text="Pogledajte spisak" >}}
 
 {{<rich-content-end >}}
 
@@ -70,7 +70,7 @@ Slavimo programere i saradnike koji pomažu u izgradnji QGIS-a kroz svoj doprino
 ## Podržavajući saradnici
 Prepoznavanje vrednih doprinosa izvan obaveza na izmene koda – podrška zajednice, terenski rad i napori iza kulisa.
 
-{{<button class="is-success" link="/community/contributors/supporting/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/supporting/" text="Pogledajte spisak" >}}
 
 {{<rich-content-end >}}
 

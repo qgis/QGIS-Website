@@ -38,8 +38,8 @@ Po pirminės peržiūros, paraiška bus persiųsta vietinėms [QGIS naudotojų g
 
 PSC priims galutinį sprendimą. Jei būsite priimti kaip QGIS sertifikuota organizacija, jūsų indėlis į projektą bus publikuojamas viešumui užtikrinti.
 
-If approved, you are required to pay a **€20 certification fee** to the QGIS project for each certificate you issue. This creates a mechanism for financial support of the project. Payments for certificates are made either using online credit card transactions or on request by regular invoice and SEPA wire transfer. Payments can be handled in batches for many certificates at once.
+Patvirtinus jums reikės atlikti **€20 sertifikavimo mokestį** QGIS projektui už kiekvieną sertifikatą. Tai sukuria projekto finansinio rėmimo mechanizmą. Mokėjimas už sertifikatus vykdomas arba internetu kreditine kortele, arba paprašius paprasta SEPA perlaidos sąskaita. Mokėjimus galima vykdyti už kelis sertifikatus iš karto.
 
-You can apply through the [QGIS Certification Programme website](https://certification.qgis.org/).
+Paraišką galite pateikti [QGIS sertifikavimo programos svetainėje](https://certification.qgis.org/).
 
 {{<content-end >}}

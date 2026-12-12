@@ -8,9 +8,9 @@ type: page
 ---
 {{<content-start >}}
 # Donatori
-Donations can be of any amount, via our bank account, Stripe or Paypal (information available at [Donations]({{< ref "/funding/donate.md" >}}) page). Even a small donation can make a difference and help to reach important project goals!
+Le donazioni possono essere di qualsiasi importo, tramite il nostro conto bancario, Stripe o PayPal (informazioni nella pagina [Donazioni]({{< ref "/funding/donate.md" >}})). Anche una piccola donazione può fare la differenza e aiutare a raggiungere obiettivi importanti del progetto!
 
-If you wish to send us a larger donation, you are strongly encouraged to use the bank account or stripe (if you want to do credit card payments) rather than PayPal (they have higher payment fees and an unnecessary currency conversion is involved). Please contact [finance@qgis.org](mailto:finance@qgis.org) if you want to pay larger amounts with credit cards through Stripe. We can send you a payment link and/or invoice.
+Se desideri inviarci una donazione più consistente, ti consigliamo vivamente di usare il conto bancario o Stripe (se vuoi pagare con carta di credito) invece di PayPal (che ha commissioni di pagamento più alte e comporta una conversione di valuta non necessaria). Contatta [finance@qgis.org](mailto:finance@qgis.org) se vuoi pagare importi più consistenti con carta di credito tramite Stripe. Possiamo inviarti un link di pagamento e/o una fattura.
 
 Le donazioni per QGIS sono detraibili dalle tasse in diversi Paesi. Fai riferimento all'ufficio delle imposte locale per maggiori informazioni.
 

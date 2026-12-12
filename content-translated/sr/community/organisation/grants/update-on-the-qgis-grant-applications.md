@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
-  render: link
+  list: lokalno
+  render: veza
 date: '2017-04-04'
-description: In February this year, we put out a call for applications for the second
-  (yay!) round of the QGIS grant…
+description: U februaru ove godine raspisali smo poziv za prijave za drugi (ura!)
+  krug dodele bespovratnih sredstava QGIS-a…
 externalLink: https://blog.qgis.org/2017/04/04/update-on-the-qgis-grant-applications/
-title: Update on the QGIS Grant Applications
+title: Novosti o prijavama za bespovratna sredstva QGIS-a
 
 ---

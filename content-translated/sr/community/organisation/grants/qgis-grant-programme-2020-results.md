@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
-  render: link
+  list: lokalno
+  render: veza
 date: '2020-07-10'
-description: We are extremely pleased to announce the winning proposals for our 2020
-  QGIS.ORG grant programme. Funding for the programme was…
+description: Sa velikim zadovoljstvom objavljujemo pobedničke predloge u okviru programa
+  bespovratnih sredstava QGIS.ORG za 2020. godinu. Sredstva za program bila su…
 externalLink: https://blog.qgis.org/2020/07/10/qgis-grant-programme-2020-results/
-title: QGIS Grant Programme 2020 Results
+title: Rezultati programa bespovratnih sredstava QGIS-a za 2020.
 
 ---

@@ -1,66 +1,66 @@
 ---
-author: 'Prof. Alberto Vázquez & Mauro Novara '
+author: 'Prof. Alberto Vázquez i Mauro Novara '
 categories:
 - Studije slučaja
 date: '2011-09-01'
-description: 'In our region, Argentinean Patagonia, we have very few references about
-  the application of GIS in High School for the construction of geographical knowledge
-  as a mean to face territorial and environmental issues. '
+description: 'U našem regionu, argentinskoj Patagoniji, postoji veoma malo primera
+  primene GIS-a u srednjoj školi za sticanje geografskih znanja potrebnih za suočavanje
+  sa prostornim i ekološkim pitanjima. '
 draft: 'true'
 heroImage: ''
 tags:
-- education
+- obrazovanje
 - argentina
 - case-study
 - showcase
 thumbnail: argentinia_thumbnail.png
-title: 'QGIS at high school: the urban green spaces in Rada Tilly coastal town, Chubut
-  province, Argentina'
+title: 'QGIS u srednjoj školi: gradske zelene površine priobalnog mesta Rada Tilly,
+  pokrajina Čubut, Argentina'
 type: showcase/case-studies
 
 ---
 {{<content-start classes="notification is-light" >}}
-## Introduction
-In our region, Argentinean Patagonia, we have very few references about the application of GIS in High School for the construction of geographical knowledge as a mean to face territorial and environmental issues. The case of the urban green spaces in Rada Tilly coastal town analyzed by QGIS, tends to demonstrate a methodology of an academic exercise that can project, with important reaches, as formative instances related to the geographical reasoning in students of 12th grade of the Abraham Lincoln School.
+## Uvod
+U našem regionu, argentinskoj Patagoniji, veoma je malo primera primene GIS-a u srednjoj školi radi sticanja geografskog znanja za rešavanje prostornih i ekoloških pitanja. Primer analize gradskih zelenih površina u priobalnom gradu Rada Tili pomoću QGIS-a nastoji da pokaže metodologiju školske vežbe koja može imati značajan obrazovni domet u razvoju geografskog razmišljanja učenika 12. razreda škole Abraham Lincoln.
 
-We started by the observation (inventory), digitizing the cadastral blocks and the green areas (tree´s canopy) using Google Earth satellite images. As a conceptual framework, we lectured about cartographic design, satellite images reading and interpretation, and specially, location analysis to contrast the situation (in m^2^) of the urban green spaces by inhabitant in Rada Villa coastal town, with values suggested by the World Health Organization, WHO (a minimum of 9 m^2^ of green areas, by person, in urban areas).
-## About the project
-The main objective of the experience was to lecture the 12th grade students, in the implementation of a GIS as tool to optimize and enhance the management of spatial information, and to provide a support to the decision making process.
+Počeli smo posmatranjem i popisom, digitalizujući katastarske blokove i zelene površine (krošnje drveća) pomoću satelitskih snimaka Google Earth-a. Kao konceptualnu osnovu obrađivali smo kartografski dizajn, čitanje i tumačenje satelitskih snimaka, a naročito analizu lokacije radi poređenja površine gradskog zelenila po stanovniku (u m^2^) u priobalnom gradu Rada Vila sa vrednostima koje preporučuje Svetska zdravstvena organizacija, SZO (najmanje 9 m^2^ zelenih površina po stanovniku u gradskim područjima).
+## O projektu
+Glavni cilj bio je da se učenici 12. razreda obuče za primenu GIS-a kao alata za poboljšanje upravljanja prostornim informacijama i podršku odlučivanju.
 
-**Specific objectives:**
-- Student´s appropriation of a local issue (the Rada Tilly´s green areas related the 9 m^2^ by inhabitant proposed by WHO) from a geographical perspective through GIS tools.
-- Usage of GIS as a technical tool to validate of socio-spatial hypothesis.
-- Verification of the viability of capture, processing, storage, analysis, recovery and updating of spatial data using a FOSS QGIS.
+**Posebni ciljevi:**
+- Sagledavanje lokalnog pitanja iz geografske perspektive pomoću GIS alata: zelene površine u Rada Tiliju u odnosu na preporuku SZO od 9 m^2^ po stanovniku.
+- Upotreba GIS-a kao tehničkog alata za proveru društveno-prostornih hipoteza.
+- Provera izvodljivosti prikupljanja, obrade, čuvanja, analize, pronalaženja i ažuriranja prostornih podataka pomoću slobodnog softvera otvorenog koda QGIS.
 
-**Methodology:**
+**Metodologija:**
 
-To generate the project we continue the following methodology:
-- Practical and theoretical lectures; mainly about the usage of QGIS and the benefits of urban green spaces and its territorial implications.
-- Cartographic modeling, vector layers definition, development of GIS databases.
-- Field work (trees data records and GPS locations).
-- Vector digitizing of urban cadastral blocks and the tree´s canopies, using a Google Earth (GeoEye) image. In order to consider the amount inhabitants by cadastral block, we assigned an average value of 4 inhabitants by plot.
-- Results presentation through thematic cartography.
+Pri izradi projekta primenili smo sledeću metodologiju:
+- Praktična i teorijska nastava, uglavnom o korišćenju QGIS-a, koristima gradskih zelenih površina i njihovim prostornim posledicama.
+- Kartografsko modeliranje, definisanje vektorskih slojeva i razvoj GIS baza podataka.
+- Terenski rad (evidencija podataka o drveću i GPS lokacija).
+- Vektorska digitalizacija gradskih katastarskih blokova i krošnji drveća pomoću snimka Google Earth (GeoEye). Radi procene broja stanovnika po katastarskom bloku dodelili smo prosečnu vrednost od četiri stanovnika po parceli.
+- Predstavljanje rezultata tematskom kartografijom.
 
-![Attribute table of "blocks" vector layer](argentinia_chubut1.png)
-## Conclusion
-Based in the projection of an average value of 4 inhabitants by cadastral plot, we estimated that the current (2010) urban population Rada Tilly would go up to around 9.600 inhabitants. These people reside in 209 blocks and they represent 157.6 hectares. The average population density would be of 61 inhabitants by hectare.
+![Tabela atributa vektorskog sloja „blocks”](argentinia_chubut1.png)
+## Zaključak
+Na osnovu projekcije proseka od četiri stanovnika po katastarskoj parceli procenili smo da gradsko stanovništvo Rada Tilija u tom trenutku (2010) broji oko 9.600 ljudi. Oni žive u 209 blokova na 157,6 hektara. Prosečna gustina naseljenosti iznosi 61 stanovnik po hektaru.
 
-The total inventoried green areas grow up to 150.736 m^2^ (15 hectares). Reason why we can consider that the green area by inhabitant in the study area is 15.7 m^2^ (the WHO suggested value is 9 m^2^ of green area by inhabitant). This value proves a very favorable situation, as far as the environmental benefits, that trees offer to the inhabitants in this marine coastal town.
+Ukupna popisana zelena površina iznosi 150.736 m^2^ (15 hektara). Zato zelena površina po stanovniku u istraživanom području iznosi 15,7 m^2^ (SZO preporučuje 9 m^2^ zelenila po stanovniku). Ova vrednost pokazuje veoma povoljno stanje u pogledu koristi koje drveće pruža stanovnicima ovog priobalnog grada.
 
-![Distribution of urban green spaces (green) and population density by blocks (white to brown) at Rada Tilly coastal town, Chubut Provinc, Argentina.](./images/argentinia_chubut2.png){.align-right}
+![Raspored gradskih zelenih površina (zeleno) i gustina stanovništva po blokovima (od bele do smeđe) u priobalnom mestu Rada Tilly, pokrajina Čubut, Argentina.](./images/argentinia_chubut2.png){.align-right}
 
-Although the project was an academic exercise of High School, we deeply value the inventory´s results obtained by QGIS. Students worked with all academic rigor and seriousness, showing appropriation of the thematic (urban green spaces) and also of the tool (QGIS). It was a very enriching experience for them and also for the educational staff involved.
+Iako je projekat bio školska vežba, veoma cenimo rezultate popisa dobijene pomoću QGIS-a. Učenici su radili sa naučnom preciznošću i ozbiljnošću, pokazujući razumevanje teme (gradske zelene površine) i alata (QGIS). To je bilo veoma podsticajno iskustvo i za njih i za uključene nastavnike.
 
-After the project experience we can assure that the FOSS QGIS is an extremely recommendable alternative for capture, processing, storage, analysis, recovery and updating of spatial data, in fast and efficient form. We have such a positive impression of the software that we will start the use of QGIS in our university courses, replacing GIS Proprietary software that we have being using.
-## Authors
-This article was contributed in September 2011 by Mauro Novara and Alberto Vázquez from Argentina.
+Nakon ovog projekta možemo potvrditi da je slobodni softver otvorenog koda QGIS izuzetno preporučljiva alternativa za brzo i efikasno prikupljanje, obradu, čuvanje, analizu, pronalaženje i ažuriranje prostornih podataka. Utisak nam je toliko pozitivan da ćemo početi da koristimo QGIS i na univerzitetskim kursevima, umesto dosadašnjeg vlasničkog GIS softvera.
+## Autori
+Članak su u septembru 2011. pripremili Mauro Novara i Alberto Vázquez iz Argentine.
 
 ![Mauro Novara](argentinia_chubutaut1.png)
 
-Mauro Novara is Professor of Territorial Information Systems course. Lecturer and researcher of National University of Patagonia San Juan Bosco, Faculty of Humanities and Social Sciences. Geography Department. Comodoro Rivadavia, Chubut Province, Argentina.
+Mauro Novara predaje predmet Teritorijalni informacioni sistemi. Nastavnik je i istraživač na Nacionalnom univerzitetu Patagonije San Huan Bosko, Fakultet humanističkih i društvenih nauka, Odeljenje za geografiju. Komodoro Rivadavija, provincija Čubut, Argentina.
 
 ![Alberto Vázquez](argentinia_chubutaut2.png)
 
-Prof. Alberto Vázquez is a graduate teaching assistant of Territorial Information Systems course. National University of Patagonia San Juan Bosco, Faculty of Humanities and Social Sciences. Geography Department. Comodoro Rivadavia, Chubut Province, Argentina.
+Prof. Alberto Vázquez je asistent na predmetu Teritorijalni informacioni sistemi na Nacionalnom univerzitetu Patagonije San Huan Bosko, Fakultet humanističkih i društvenih nauka, Odeljenje za geografiju. Komodoro Rivadavija, provincija Čubut, Argentina.
 
 {{<content-end >}}

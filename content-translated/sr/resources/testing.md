@@ -9,22 +9,22 @@ type: page
 
 ---
 {{<content-start >}}
-# Tests
-## Continuous Integration Tests
-Both QGIS Desktop and QGIS server are tested rigorously. Each pull request (i.e. code contribution) to QGIS undergoes automated Continuous Integration build tests (github workflows). Our QGIS Server platform is tested using our OGC conformance testing suite.
+# Testovi
+## Testovi kontinuirane integracije
+I QGIS Desktop i QGIS Server temeljno se testiraju. Svaki zahtev za uključivanje koda u QGIS prolazi automatizovane provere izgradnje u kontinuiranoj integraciji, kroz GitHub tokove rada. Naša QGIS Server platforma proverava se skupom testova usaglašenosti sa OGC-om.
 
-[![Tests](https://github.com/qgis/QGIS/actions/workflows/run-tests.yml/badge.svg)](https://github.com/qgis/QGIS/actions/workflows/run-tests.yml?query=branch%3Amaster+event%3Apush) [![Docker Automated Build](https://img.shields.io/docker/automated/qgis/qgis.svg)](https://hub.docker.com/r/qgis/qgis/tags)
+[![Testovi](https://github.com/qgis/QGIS/actions/workflows/run-tests.yml/badge.svg)](https://github.com/qgis/QGIS/actions/workflows/run-tests.yml?query=branch%3Amaster+event%3Apush) [![Automatska Docker izgradnja](https://img.shields.io/docker/automated/qgis/qgis.svg)](https://hub.docker.com/r/qgis/qgis/tags)
 
-See [Unit testing](https://docs.qgis.org/testing/en/docs/developers_guide/unittesting.html) in our documentation for notes on the test suite.
-## OGC Conformance
-See the [OGC conformance testing documentation](https://docs.qgis.org/testing/en/docs/developers_guide/ogcconformancetesting.html) for more information and notes on how to run these tests yourself.
+Napomene o skupu testova nalaze se u odeljku [Jedinično testiranje](https://docs.qgis.org/testing/en/docs/developers_guide/unittesting.html) naše dokumentacije.
+## Usaglašenost sa OGC-om
+Dodatne informacije i uputstva za samostalno pokretanje ovih testova nalaze se u [dokumentaciji za ispitivanje usaglašenosti sa OGC-om](https://docs.qgis.org/testing/en/docs/developers_guide/ogcconformancetesting.html).
 
-*Please note that the OGC testing server is temporarily unavailable due to an ongoing migration. Thank you for your patience and understanding.*
+*Server za OGC testiranje trenutno nije dostupan zbog migracije koja je u toku. Hvala na strpljenju i razumevanju.*
 
-{{<button class="is-primary1 is-small" link="#" disabled="true" text="OGC Cite tests" >}}
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="OGC CITE testovi" >}}
 
-{{<button class="is-primary1 is-small" link="#" disabled="true" text="WMS 1.3.0 Tests" >}}
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="WMS 1.3.0 testovi" >}}
 
-{{<button class="is-primary1 is-small" link="#" disabled="true" text="WFS 1.1.0 Tests" >}}
+{{<button class="is-primary1 is-small" link="#" disabled="true" text="WFS 1.1.0 testovi" >}}
 
 {{<content-end >}}

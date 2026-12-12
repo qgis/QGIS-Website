@@ -15,7 +15,7 @@
 - id: alternativeDownloads
   translation: Alternativna preuzimanja
 - id: anOsgeoProject
-  translation: ''
+  translation: Projekat fondacije OSGeo
 - id: annualInternationalConference
   translation: godišnjoj međunarodnoj konferenciji
 - id: archive
@@ -26,11 +26,11 @@
   translation: Zahvaljujući našoj licenci, QGIS je zauvek slobodan softver otvorenog
     koda.
 - id: changelogCount
-  translation: ''
+  translation: Prikazano {{ .Showing }} od {{ .Total }} mogućnosti
 - id: changelogFilterByCategory
-  translation: ''
+  translation: Filtriraj po kategoriji
 - id: changelogResetFilters
-  translation: ''
+  translation: Poništi filtere
 - id: chooseYourLanguage
   translation: Izaberite jezik
 - id: codeOfConduct
@@ -85,7 +85,7 @@
 - id: findLocalGroups
   translation: Pronađite lokalne korisničke grupe i pružaoce podrške.
 - id: flagshipMembersThanks
-  translation: ''
+  translation: Posebno zahvaljujemo našim vodećim članovima
 - id: flagshipMembership
   translation: Flagship članstvo
 - id: forever
@@ -327,7 +327,7 @@
 - id: menuQGISTestingWarning
   translation: Upozorenje za QGIS Testing
 - id: menuQGISUC
-  translation: ''
+  translation: Konferencija korisnika QGIS-a
 - id: menuQGISUserMeetings
   translation: QGIS korisnički sastanci
 - id: menuReimbursementsForDeveloperMeetings
@@ -355,9 +355,9 @@
 - id: menuTesting
   translation: Testiranje
 - id: menuUserGroupList
-  translation: ''
+  translation: Spisak grupa
 - id: menuUserGroupMap
-  translation: ''
+  translation: Karta grupa
 - id: menuVisualChangelogs
   translation: Vizuelni spiskovi izmena
 - id: menuWindows
@@ -448,29 +448,29 @@
 - id: reportIssue
   translation: Problemi sa ovim sajtom? Prijavite ih ovde 🐙
 - id: richBoxGithubLink
-  translation: ''
+  translation: Pogledaj na GitHub-u
 - id: searchAllTags
-  translation: ''
+  translation: sve oznake
 - id: searchClose
-  translation: ''
+  translation: Zatvori pretragu
 - id: searchHint
-  translation: ''
+  translation: Pritisnite Enter za pretragu, Esc za zatvaranje
 - id: searchNoResults
-  translation: ''
+  translation: Nema podudaranja
 - id: searchPlaceholder
   translation: Тражи
 - id: searchPrompt
-  translation: ''
+  translation: Unesite reč ili izraz iznad ili pogledajte
 - id: searchResults
   translation: Rezultati pretrage
 - id: searchResultsCount
-  translation: ''
+  translation: odeljaka koji se podudaraju
 - id: searchTitle
-  translation: ''
+  translation: Pretraži veb-sajt QGIS-a
 - id: seconds
   translation: Sek.
 - id: seeAllSustainingMembers
-  translation: ''
+  translation: Pogledajte sve naše članove koji pružaju podršku
 - id: skipToDownload
   translation: Preskoči i idi na preuzimanje
 - id: spatialAnalysis
@@ -496,79 +496,80 @@
 - id: userGroupsColumnContacts
   translation: Контакти
 - id: userGroupsColumnContinent
-  translation: ''
+  translation: Kontinent
 - id: userGroupsColumnCountry
   translation: Држава
 - id: userGroupsColumnLogo
-  translation: ''
+  translation: Logo
 - id: userGroupsColumnName
   translation: Група
 - id: userGroupsColumnSince
-  translation: ''
+  translation: Od
 - id: userGroupsContact
-  translation: ''
+  translation: 'Kontakt: {{ .Names }}'
 - id: userGroupsContinentAfrica
-  translation: ''
+  translation: Afrika
 - id: userGroupsContinentAsia
-  translation: ''
+  translation: Azija
 - id: userGroupsContinentEurope
-  translation: ''
+  translation: Evropa
 - id: userGroupsContinentGlobal
-  translation: ''
+  translation: Širom sveta
 - id: userGroupsContinentNorthAmerica
-  translation: ''
+  translation: Severna Amerika
 - id: userGroupsContinentOceania
-  translation: ''
+  translation: Okeanija
 - id: userGroupsContinentSouthAmerica
-  translation: ''
+  translation: Južna Amerika
 - id: userGroupsCount
-  translation: ''
+  translation: Prikazano {{ .Showing }} od {{ .Total }} korisničkih grupa
 - id: userGroupsDisplayMode
-  translation: ''
+  translation: Način prikaza
 - id: userGroupsFilterByContinent
-  translation: ''
+  translation: Filtriraj po kontinentu
 - id: userGroupsFilterByThisContinent
-  translation: ''
+  translation: Prikaži samo grupe na ovom kontinentu
 - id: userGroupsGridView
-  translation: ''
+  translation: Prikaz u mreži
 - id: userGroupsIncludeInactive
-  translation: ''
+  translation: Uključi grupe koje više nisu aktivne
 - id: userGroupsMapDisplay
-  translation: ''
+  translation: Prikaz karte
 - id: userGroupsMapFlat
-  translation: ''
+  translation: Ravna karta
 - id: userGroupsMapGlobe
-  translation: ''
+  translation: Prikaz globusa
 - id: userGroupsMapLoadError
-  translation: ''
+  translation: Nismo uspeli da učitamo kartu. Osvežite stranicu da biste pokušali
+    ponovo.
 - id: userGroupsMapLoading
-  translation: ''
+  translation: Učitavanje karte
 - id: userGroupsNoResultsHint
-  translation: ''
+  translation: Pokušajte sa drugim nazivom ili državom ili poništite filtere.
 - id: userGroupsNoResultsTitle
-  translation: ''
+  translation: Nijedna korisnička grupa ne odgovara vašoj pretrazi
 - id: userGroupsRemoved
-  translation: ''
+  translation: Neaktivna od {{ .Year }}. godine
 - id: userGroupsResetFilters
-  translation: ''
+  translation: Poništi filtere
 - id: userGroupsSearchLabel
-  translation: ''
+  translation: Pretraži korisničke grupe
 - id: userGroupsSearchPlaceholder
-  translation: ''
+  translation: Brazil, QGIS Sverige ili ime osobe za kontakt
 - id: userGroupsSince
-  translation: ''
+  translation: Od {{ .Year }}. godine
 - id: userGroupsStatCountries
-  translation: ''
+  translation: Države
 - id: userGroupsStatGroups
-  translation: ''
+  translation: Aktivne grupe
 - id: userGroupsSuggestChange
-  translation: ''
+  translation: Predloži izmenu
 - id: userGroupsSuggestChangeHint
-  translation: ''
+  translation: Vaša grupa nedostaje ili su podaci o njoj zastareli?
 - id: userGroupsTableView
-  translation: ''
+  translation: Tabelarni prikaz
 - id: userGroupsVisitWebsite
-  translation: ''
+  translation: Poseti veb-sajt
 - id: vectorAndRasterFormats
   translation: Vektorski i rasterski formati
 - id: vectorEditing

@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
-  render: link
+  list: lokalno
+  render: veza
 date: '2023-09-20'
-description: Thanks to our generous donors and sustaining members, we are in the wonderful
-  position to be able to further extend…
+description: Zahvaljujući našim velikodušnim donatorima i članovima koji pružaju finansijsku
+  podršku, u izuzetnoj smo prilici da dodatno proširimo…
 externalLink: https://blog.qgis.org/2023/09/20/qgis-grant-programme-2023-update/
-title: QGIS Grant Programme 2023 Update
+title: Novosti o programu bespovratnih sredstava QGIS-a za 2023.
 
 ---

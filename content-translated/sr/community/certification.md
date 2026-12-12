@@ -14,7 +14,7 @@ type: page
 ## QGIS sertifikat
 Da li tražite kurseve sa zvaničnim QGIS sertifikatom? Na [veb-sajtu QGIS programa sertifikacije](https://certification.qgis.org/), možete istražiti interaktivnu mapu da biste pronašli organizacije u vašoj zemlji koje nude sertifikovanu QGIS obuku i pronaći predstojeće kurseve koji pružaju zvanični QGIS sertifikat.
 
-![Students with certificate](../students_with_certificate.webp "Students with certificate")
+![Polaznici sa sertifikatom](../students_with_certificate.webp "Polaznici sa sertifikatom")
 ## Postanite QGIS sertifikovana organizacija za obuku
 Da li vaša organizacija aktivno učestvuje u QGIS zajednici i nudi visokokvalitetne kurseve obuke sa QGIS-om? Onda razmislite o prijavljivanju za **QGIS program sertifikacije**. Kao član, moći ćete da izdate zvanični QGIS sertifikat učesnicima vaših kurseva, radionica i obuka. Svaki sertifikat doprinosi QGIS-u sa 20 evra.
 ### Proces sertifikacije

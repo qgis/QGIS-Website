@@ -3,7 +3,7 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Recognizing the amazing people and organizations that make QGIS possible
+subtitle: Įvertinkime nepakartojamus žmones ir organizacijos, dėl kurių QGIS yra įmanomas
 title: QGIS talkininkai
 type: page
 
@@ -13,10 +13,10 @@ type: page
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Sol Katz Award Recipients
-Celebrating QGIS contributors who received the prestigious Sol Katz Award for exceptional leadership and contributions to geospatial open source software.
+## Sol Katz apdovanojimų gavėjai
+Pasveikinkime QGIS talkininkus, kurie gavo prestižinį Sol Katz apdovanojimą už išskirtinę lyderyste ir indėlį į geoerdvinę atviro kodo programinę įrangą.
 
-{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="View recipients" >}}
+{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="Žiūrėti gavėjus" >}}
 
 {{<rich-content-end >}}
 
@@ -31,10 +31,10 @@ Celebrating QGIS contributors who received the prestigious Sol Katz Award for ex
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Contributing Organizations
-Organizations making meaningful contributions to the QGIS project through development and collaboration
+## Prisidedančios organizacijos
+Organizacijos, teikiančios reikšmingą indėlį į QGIS projektą per vystymą ir bendradarbiavimą
 
-{{<button class="is-success" link="/community/contributors/organisations/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/organisations/" text="Žiūrėti sąrašą" >}}
 
 {{<rich-content-end >}}
 
@@ -49,10 +49,10 @@ Organizations making meaningful contributions to the QGIS project through develo
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Individual Contributors
-Celebrating the developers and contributors who help build QGIS through their code contributions and collaborative efforts.
+## Invididualūs talkininkai
+Džiaugiamės programuotojais ir talkininkais, kurie padeda kurti QGIS prisidėdami prie kodo ar bendradarbiavimo pastangų.
 
-{{<button class="is-success" link="/community/contributors/individuals/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/individuals/" text="Žiūrėti sąrašą" >}}
 
 {{<rich-content-end >}}
 
@@ -67,10 +67,10 @@ Celebrating the developers and contributors who help build QGIS through their co
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Supporting Contributors
-Recognizing valuable contributions beyond code commits—community support, outreach, and behind-the-scenes efforts.
+## Remiantys talkininkai
+Pažymėkime reikšmingą indėlį be kodo - bendruomenės palaikymą, kontaktą ir užkulisinės pastangos.
 
-{{<button class="is-success" link="/community/contributors/supporting/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/supporting/" text="Žiūrėti sąrašą" >}}
 
 {{<rich-content-end >}}
 

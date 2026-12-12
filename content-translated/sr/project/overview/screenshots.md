@@ -2,7 +2,7 @@
 HasBanner: false
 draft: false
 sidebar: true
-title: QGIS Screenshots
+title: Snimci ekrana QGIS-a
 type: page
 
 ---

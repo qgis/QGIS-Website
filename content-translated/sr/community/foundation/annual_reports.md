@@ -1,7 +1,7 @@
 ---
 HasBanner: false
-description: We are publishing an annual report for the preceding year highlighting
-  key activities within the QGIS project.
+description: Objavljujemo godišnji izveštaj za prethodnu godinu u kojem ističemo ključne
+  aktivnosti u okviru projekta QGIS.
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
@@ -11,28 +11,28 @@ type: page
 ---
 {{<content-start >}}
 # Godišnji izveštaji
-Starting in 2016, coincident with the establishment of a formal legal entity (Swiss “Verein”), we are publishing an annual report for the preceding year highlighting key activities within the QGIS project.
+Počev od 2016. godine, kada je osnovano formalno pravno lice (švajcarski „Verein”), objavljujemo godišnji izveštaj za prethodnu godinu u kojem ističemo ključne aktivnosti u okviru projekta QGIS.
 
-Note that the report will contain some financial information which is also available as a separate report in the finances section of this web site.
+Imajte u vidu da izveštaj sadrži i finansijske podatke koji su dostupni i u zasebnom izveštaju u odeljku ovog veb-sajta posvećenom finansijama.
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2025.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2025" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2025.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2025." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2024.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2024" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2024.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2024." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2023.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2023" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2023.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2023." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2022.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2022" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2022.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2022." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2021.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2021" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2021.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2021." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2020.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2020" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2020.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2020." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2019.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2019" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2019.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2019." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2018.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2018" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2018.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2018." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2017.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2017" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2017.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2017." listSubtitle="Preuzmi PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2016.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2016" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2016.pdf" linkAttr="download" layoutClass="half" listTitle="Godišnji izveštaj QGIS-a za 2016." listSubtitle="Preuzmi PDF" >}}
 
 {{<content-end >}}

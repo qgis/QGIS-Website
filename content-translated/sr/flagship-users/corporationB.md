@@ -1,7 +1,7 @@
 ---
 draft: 'true'
 logo: corporationB.png
-title: Corporation B
+title: Korporacija B
 type: flagship-user
 
 ---

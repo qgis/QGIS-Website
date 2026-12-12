@@ -3,14 +3,14 @@ author: ''
 categories:
 - Studije slučaja
 date: '2015-04-01'
-description: Stories from our users around the world.
+description: Priče naših korisnika širom sveta.
 draft: 'true'
 heroImage: ''
 tags:
 - case-study
 - showcase
 thumbnail: ''
-title: QGIS Case Studies
+title: QGIS studije primene
 type: showcase
 
 ---

@@ -4,22 +4,22 @@ aliases:
 - /sr/download/thank-you
 draft: false
 sidebar: true
-title: Thank you for choosing QGIS!
+title: Hvala što ste izabrali QGIS!
 type: page
 
 ---
 {{<content-start >}}
-# Thank you for choosing QGIS!
-## Your freshly baked copy of QGIS is downloading.
+# Hvala što ste izabrali QGIS!
+## Preuzimanje vaše sveže pripremljene kopije QGIS-a je u toku.
 {{<progress-bar autoHideAfter="60000" >}}
 
 {{<rich-box-start icon="⬇️" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Monitor Your Download
-Downloads may take a while. Please **monitor the progress** using your **download manager**.
+##### Pratite preuzimanje
+Preuzimanje može potrajati. **Pratite napredak** pomoću svog **upravljača preuzimanjima**.
 
-If your download didn't start, you can manually download QGIS from the [QGIS.org hosted downloads](https://download.qgis.org/downloads/).
+Ako preuzimanje nije počelo, možete ručno preuzeti QGIS iz [arhive preuzimanja na QGIS.org](https://download.qgis.org/downloads/).
 
 {{<rich-content-end >}}
 
@@ -28,7 +28,7 @@ If your download didn't start, you can manually download QGIS from the [QGIS.org
 {{<rich-box-start mode="html" layoutClass="has-right" id="donate-prompt" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-## Your support is vital to keep QGIS improving
+## Vaša podrška je ključna za dalje unapređivanje QGIS-a
 Naš softver jeste i uvek će biti besplatan ako se preuzme sa QGIS.org.
 
 Projekat je rezultat ogromnog truda i društvenog doprinosa mnogih članova zajednice koji dobrovoljno ulažu svoje vreme i znanje. Pored toga, mnoga preduzeća, državne agencije i komercijalni subjekti doprineli su razvoju QGIS-a. To čine kako bi obezbedili da QGIS zadovolji njihove specifične potrebe ili kako bi doprineli ogromnom društvenom uticaju koji nastaje time što je alat poput QGIS-a slobodno dostupan, i ubrzali ga. Naš cilj je bolje društvo kroz informisano prostorno odlučivanje. Ako ste u mogućnosti, ljubazno vas molimo da podržite naš rad.
@@ -51,7 +51,7 @@ Srdačan pozdrav!
 
 {{<rich-content-start >}}
 
-![QGIS Developers 1st meeting](qgis_1st_conference.png "QGIS Developers 1st meeting")
+![Prvi sastanak QGIS programera](qgis_1st_conference.png "Prvi sastanak QGIS programera")
 
 {{<rich-content-end >}}
 
@@ -101,7 +101,7 @@ Pridružite se zajednici istomišljenika u svom regionu.
 
 {{<rich-right-start >}}
 
-![Local user groups](../project/img/groups.jpg "Local user groups")
+![Lokalne korisničke grupe](../project/img/groups.jpg "Lokalne korisničke grupe")
 
 {{<rich-right-end >}}
 

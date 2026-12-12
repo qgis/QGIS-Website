@@ -14,11 +14,11 @@ type: page
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Organizacije koje doprinose
-These organizations actively contribute to QGIS, as reflected by their GitHub commit activity.
+Ove organizacije aktivno doprinose QGIS-u, što se vidi iz njihove aktivnosti na GitHub-u.
 
 <div style="text-align:center;">
 	<a href="/community/contributors/add-organisation/" class="button is-success">
-		🚀 Add your Organisation!
+		🚀 Dodajte svoju organizaciju!
 	</a>
 </div>
 

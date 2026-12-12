@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
-  render: link
+  list: lokalno
+  render: veza
 date: '2024-05-04'
-description: With the QGIS Grant Programme 2023, we were able to support four proposals
-  in the first round and an additional…
+description: Programom bespovratnih sredstava QGIS-a za 2023. mogli smo da podržimo
+  četiri predloga u prvom krugu i dodatni…
 externalLink: https://blog.qgis.org/2024/05/04/reports-from-the-winning-grant-proposals-2023/
-title: Reports from the winning grant proposals 2023
+title: Izveštaji o pobedničkim predlozima za bespovratna sredstva za 2023.
 
 ---
