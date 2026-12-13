@@ -1,15 +1,15 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-13T15:04:19.252538+00:00",
+  "generated_at": "2026-12-13T16:05:02.924969+00:00",
   "statistics": {
     "total_files": 205597,
-    "total_size": 6757179812629,
+    "total_size": 6757179959949,
     "total_size_formatted": "6.15 TB",
     "by_category": {
       "installer": {
         "count": 191079,
-        "size": 5690126530000,
+        "size": 5690126677320,
         "size_formatted": "5.18 TB"
       },
       "other": {
@@ -45,7 +45,7 @@
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-13T15:04:19.168797+00:00"
+    "last_updated": "2026-12-13T16:05:02.877444+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -6928,10 +6928,10 @@
                 "key": "macos/master/qgis_master_2026-12-13.dmg",
                 "name": "qgis_master_2026-12-13.dmg",
                 "path": "macos/master",
-                "size": 1843647591,
+                "size": 1843721251,
                 "size_formatted": "1.72 GB",
-                "last_modified": "2026-12-13T04:43:05.122000+00:00",
-                "last_modified_timestamp": 1797136985,
+                "last_modified": "2026-12-13T16:00:15.052000+00:00",
+                "last_modified_timestamp": 1797177615,
                 "extension": ".dmg",
                 "category": "installer"
               },
@@ -6941,8 +6941,8 @@
                 "path": "macos/master",
                 "size": 90,
                 "size_formatted": "90.00 B",
-                "last_modified": "2026-12-13T04:45:13.543000+00:00",
-                "last_modified_timestamp": 1797137113,
+                "last_modified": "2026-12-13T16:03:10.052000+00:00",
+                "last_modified_timestamp": 1797177790,
                 "extension": ".sha256sum",
                 "category": "other"
               }
@@ -9269,10 +9269,10 @@
             "key": "macos/qgis-macos-master.dmg",
             "name": "qgis-macos-master.dmg",
             "path": "macos",
-            "size": 1843647591,
+            "size": 1843721251,
             "size_formatted": "1.72 GB",
-            "last_modified": "2026-12-13T04:45:12.635000+00:00",
-            "last_modified_timestamp": 1797137112,
+            "last_modified": "2026-12-13T16:03:08.783000+00:00",
+            "last_modified_timestamp": 1797177788,
             "extension": ".dmg",
             "category": "installer"
           },
@@ -9282,8 +9282,8 @@
             "path": "macos",
             "size": 90,
             "size_formatted": "90.00 B",
-            "last_modified": "2026-12-13T04:45:14.319000+00:00",
-            "last_modified_timestamp": 1797137114,
+            "last_modified": "2026-12-13T16:03:11.202000+00:00",
+            "last_modified_timestamp": 1797177791,
             "extension": ".sha256sum",
             "category": "other"
           },
