@@ -18,8 +18,8 @@ ____
 - ✅ Jūsų organizacijos logotipas (PNG ar SVG, optimizuotas žiniatinkliui)
 
 ____
-## Step 2: Fill Out the Template
-Copy and customize this template with your organization's information:
+## Žingsnis 2: Užpildykite šabloną
+Nukopijuokite ir pritaikykite šį šabloną jūsų organizacijos informacijai:
 ```
 {
   "name": "Your Organization Name",
@@ -43,25 +43,25 @@ Copy and customize this template with your organization's information:
   }
 }
 ```
-### Field Guide:
-| Laukas | Aprašymas | Example |
+### Laukų gidas:
+| Laukas | Aprašymas | Pavyzdys |
 | --- | --- | --- |
-| **name** | Your organization's full name | `"Kartoza"` |
-| **subtitle** | Short tagline or motto | `"Mapping the Future"` |
-| **image** | Logo filename (add to `static/img/contributors/`) | `"img/contributors/kartoza-logo.png"` |
-| **width** | Logo display width | `"200px"` (keep as is) |
-| **url** | Your website | `"https://kartoza.com"` |
-| **description** | Brief description (2-3 sentences) | `"Kartoza provides open-source GIS solutions..."` |
-| **members** | GitHub usernames of your team members | See below |
-| **contributions** | Leave as is—auto-updated by scripts | Keep zeros and null values |
+| **name** | Jūsų organizacijos pilnas pavadinimas | `"Kartoza"` |
+| **subtitle** | Trumpas šūkis ar moto | `"Ateities žemėlapiai"` |
+| **image** | Logo failas (pridėkite į `static/img/contributors/`) | `"img/contributors/kartoza-logo.png"` |
+| **width** | Logo rodymo plotis | `"200px"` (palikti kaip yra) |
+| **url** | Jūsų svetainė | `"https://kartoza.com"` |
+| **description** | Trumpas aprašymas (2-3 sakiniai) | `"Kartoza provides open-source GIS solutions..."` |
+| **members** | Jūsų komandos narių GitHub naudotojų vardai | Žr. žemiau |
+| **contributions** | Palikite kaip yra—automatiškai užpildo skriptai | Palikite nulių ir tuščias reikšmes |
 
-### Members Array Explained:
-- **username**: GitHub username (must match exactly)
-- **author_names**: Full name as it appears in Git commits. `"Jean Luc"` or `"Jean Luc,Jean Lucas"` for multiple names.
-- **from**: Date when this person started contributing for your org (YYYY-MM-DD)
-- **to**: Leave as `null` if still active, or add end date (YYYY-MM-DD)
+### Narių masyvo paaiškinimai:
+- **username**: GitHub naudotojo vardas (turi atitikti tiksliai)
+- **author_names**: Pilnas vardas, kaip jis matomas Git commit'uose. `"Jean Luc"` ar `"Jean Luc,Jean Lucas"` keliems vardams.
+- **from**: Data, nuo kurios šis asmuo prisidėjo prie jūsų organizacijos (YYYY-MM-DD)
+- **to**: Palikite `null` jei vis dar aktyvus, o jei ne - pridėkite pabaigos datą (YYYY-MM-DD)
 
-💡 **Tip:** You can add multiple members—just duplicate the member object for each person.
+💡 **Patarimas:** Jūs galite pridėti kelis narius—tiesiog kelis kartus pakartokite objektą kiekvienam asmeniui.
 ____
 ## Step 3: Submit via GitHub Pull Request
 ### Option A: Use GitHub's Web Editor (Easiest)
