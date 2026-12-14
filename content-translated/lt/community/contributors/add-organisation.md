@@ -63,25 +63,25 @@ Nukopijuokite ir pritaikykite šį šabloną jūsų organizacijos informacijai:
 
 💡 **Patarimas:** Jūs galite pridėti kelis narius—tiesiog kelis kartus pakartokite objektą kiekvienam asmeniui.
 ____
-## Step 3: Submit via GitHub Pull Request
-### Option A: Use GitHub's Web Editor (Easiest)
-1. **Click here to edit the file directly:** [Edit organizations.json](https://github.com/qgis/QGIS-Website/edit/main/data/contributors/organizations.json)
-   - GitHub will automatically fork the repository for you
-2. **Scroll to the bottom** of the file
-3. **Add a comma** after the last `}` of the previous entry
-4. **Paste your organization entry** (from Step 2)
-5. **Click "Commit changes"** and provide a description like: *"Add [Your Org Name] to contributors"*
-6. **Create a Pull Request** by clicking the green button
+## Žingsnis 3: Pateikite per GitHub Pull Request'ą
+### Variantas A: Naudokite GitHub žiniatinklio redaktorių (lengviausia)
+1. **Spauskite čia, kad keistumėte failą tiesiogiai:** [Keisti organizations.json](https://github.com/qgis/QGIS-Website/edit/main/data/contributors/organizations.json)
+   - GitHub automatiškai sukurs jums repozitorijos kopiją
+2. **Nuslinkite į failo apačią**
+3. **Pridėkite kablelį** po ankstesnio įrašo paskutinio `}`
+4. **Įkelkite jūsų organizacijos įrašą** (iš 2 žingsnio)
+5. **Spauskite „Įkelti pokyčius“** ir pateikite aprašymą, tokį kaip: *"Pridėti [Jūsų organizacijos pavadinimas] bendradarbiai"*
+6. **Sukurkite Pull Request'ą** spausdami žalią mygtuką
 
-### Option B: Fork and Clone (For Advanced Users)
-1. Fork the [QGIS-Website repository](https://github.com/qgis/QGIS-Website/)
-2. Clone your fork locally
-3. Add your entry to `data/contributors/organizations.json`
-4. Add your logo to `static/img/contributors/` (optimize file size!)
-5. Commit and push your changes
-6. [Open a Pull Request](https://github.com/qgis/QGIS-Website/pulls)
+### Variantas B: Sukurkite kloną (pažengusiems naudotojams)
+1. Nukopijuokite [QGIS-Website repozitoriją](https://github.com/qgis/QGIS-Website/)
+2. Atsisiųskite kopiją į jūsų kompiuterį
+3. Pridėkite jūsų įrašą į `data/contributors/organizations.json`
+4. Pridėkite jūsų logo į `static/img/contributors/` (optimizuokite failo dydį!)
+5. Įrašykite ir pateikite jūsų pokyčius
+6. [Atverkite Pull Request'ą](https://github.com/qgis/QGIS-Website/pulls)
 
-⚠️ **Important:** Make sure your JSON is valid! Use a [JSON validator](https://jsonlint.com/) if needed.
+⚠️ **Svarbu:** Įsitikinkite, kad jūsų JSON yra tinkamas! Naudokite [JSON tikrintoją](https://jsonlint.com/), jei reikia.
 ____
 ## Step 4: Add Your Logo
 Upload your logo to the `static/img/contributors/` folder:
