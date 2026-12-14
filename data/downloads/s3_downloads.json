@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-14T00:10:11.804461+00:00",
+  "generated_at": "2026-12-14T01:13:12.996847+00:00",
   "statistics": {
-    "total_files": 205819,
-    "total_size": 6763569612491,
+    "total_files": 205851,
+    "total_size": 6763986629033,
     "total_size_formatted": "6.15 TB",
     "by_category": {
       "installer": {
-        "count": 191289,
-        "size": 5694852471220,
+        "count": 191320,
+        "size": 5694992322144,
         "size_formatted": "5.18 TB"
       },
       "other": {
         "count": 8773,
-        "size": 39176055898,
+        "size": 39176060901,
         "size_formatted": "36.49 GB"
       },
       "image": {
@@ -28,24 +28,24 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5629,
-        "size": 1029505596052,
-        "size_formatted": "958.80 GB"
+        "count": 5630,
+        "size": 1029782756667,
+        "size_formatted": "959.06 GB"
       }
     },
     "by_extension": {
-      ".deb": 190416,
-      ".gz": 4767,
-      ".dsc": 3804,
+      ".deb": 190448,
+      ".gz": 4768,
+      ".dsc": 3805,
       "no extension": 2299,
       ".bz2": 859,
-      ".sha256sum": 598,
+      ".sha256sum": 597,
       ".ddeb": 592,
       ".exe": 391,
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-14T00:10:11.703335+00:00"
+    "last_updated": "2026-12-14T01:13:12.902665+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -9396,28 +9396,6 @@
                 "size_formatted": "114.00 B",
                 "last_modified": "2026-10-23T10:11:33.804000+00:00",
                 "last_modified_timestamp": 1792750293,
-                "extension": ".sha256sum",
-                "category": "other"
-              },
-              {
-                "key": "windows/weekly/QGIS-OSGeo4W-4.3.0-1225-9de1b70b891-1.msi",
-                "name": "QGIS-OSGeo4W-4.3.0-1225-9de1b70b891-1.msi",
-                "path": "windows/weekly",
-                "size": 675053568,
-                "size_formatted": "643.78 MB",
-                "last_modified": "2026-12-10T18:37:20.771000+00:00",
-                "last_modified_timestamp": 1796927840,
-                "extension": ".msi",
-                "category": "installer"
-              },
-              {
-                "key": "windows/weekly/QGIS-OSGeo4W-4.3.0-1225-9de1b70b891-1.sha256sum",
-                "name": "QGIS-OSGeo4W-4.3.0-1225-9de1b70b891-1.sha256sum",
-                "path": "windows/weekly",
-                "size": 108,
-                "size_formatted": "108.00 B",
-                "last_modified": "2026-12-10T04:34:35.549000+00:00",
-                "last_modified_timestamp": 1796877275,
                 "extension": ".sha256sum",
                 "category": "other"
               },
