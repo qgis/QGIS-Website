@@ -22,13 +22,13 @@ Sul nostro sito web offriamo accesso gratuito al codice sorgente e ai binari di 
 Ecco alcune delle cose per cui usiamo i fondi che riceviamo:
 * pagare gli sviluppatori per la correzione dei bachi
 * il nostro programma annuale di sovvenzioni, che finanzia miglioramenti sostanziali al progetto QGIS
-* hosting fees for our server infrastructure
-* improvements to upstream libraries that QGIS depends on,
-* a full time web infrastructure maintainer
-* a full time documentation writer
+* canoni di hosting per la nostra infrastruttura server
+* miglioramenti alle librerie upstream da cui QGIS dipende,
+* un manutentore a tempo pieno dell’infrastruttura web
+* un autore di documentazione a tempo pieno
 
-In the future we hope to expand these activities as funding allows.
-## Membership levels
+In futuro speriamo di ampliare queste attività, nella misura in cui i fondi lo permetteranno.
+## Livelli di adesione
 {{<columns-start >}}
 
 {{<column-start >}}
@@ -36,8 +36,8 @@ In the future we hope to expand these activities as funding allows.
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-### € 27,000+
-Flagship Member (e.g. for companies larger than 100 employees, federal governmental organizations)
+### € 27.000+
+Membro Flagship (per esempio aziende con più di 100 dipendenti, enti governativi nazionali)
 
 {{<rich-content-end >}}
 
@@ -50,8 +50,8 @@ Flagship Member (e.g. for companies larger than 100 employees, federal governmen
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### € 9,000+
-Large Member (e.g. for larger cities, provinces or companies up to 100 employees)
+### € 9.000+
+Membro Large (per esempio grandi città, province o aziende fino a 100 dipendenti)
 
 {{<rich-content-end >}}
 
@@ -64,8 +64,8 @@ Large Member (e.g. for larger cities, provinces or companies up to 100 employees
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### € 3,000+
-Medium Member (e.g. for universities, medium size cities or companies up to 50 employees)
+### € 3.000+
+Membro Medium (per esempio università, città di medie dimensioni o aziende fino a 50 dipendenti)
 
 {{<rich-content-end >}}
 
@@ -79,7 +79,7 @@ Medium Member (e.g. for universities, medium size cities or companies up to 50 e
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 500+
-Small Member (e.g. for smaller cities or companies up to 10 employees)
+Membro Small (per esempio piccole città o aziende fino a 10 dipendenti)
 
 {{<rich-content-end >}}
 
@@ -89,15 +89,15 @@ Small Member (e.g. for smaller cities or companies up to 10 employees)
 
 {{<columns-end >}}
 
-Sustaining memberships last one year, after which they may be continued with a new payment, or allowed to lapse. Sustaining memberships do not include voting rights. Existing voting rights remain unaffected.
+Le adesioni come sostenitore durano un anno, dopodiché possono essere rinnovate con un nuovo pagamento o lasciate scadere. Le adesioni come sostenitore non includono il diritto di voto. I diritti di voto esistenti restano invariati.
 
-Membership fees are approved or changed by the QGIS general assembly. They are defined as minimum fees per category, but the sustaining member may choose to pay more than the minimum if they wish.
+I canoni di adesione sono approvati o modificati dall’assemblea generale di QGIS. È previsto un canone minimo per ciascuna categoria, ma il membro sostenitore può scegliere di pagare più del minimo, se lo desidera.
 
-Because QGIS.ORG is a global project and different companies, NGOs or governmental organizations have different financial means, we do not mandate membership levels. Sustaining members self-select whichever level they are able to afford.
+Poiché QGIS.ORG è un progetto globale e aziende, ONG ed enti pubblici hanno disponibilità economiche diverse, non imponiamo i livelli di adesione. Ogni membro sostenitore sceglie il livello che può permettersi.
 
 L'accettazione dei membri sostenitori sarà soggetta alla discrezione e all'approvazione del Consiglio, che si riserva il diritto di accettare o respingere le domande di adesione come membro sostenitore e l'iscrizione corrente come ritenuto opportuno.
-## Sustaining membership benefits
-Supporting the QGIS project as a sustaining member provides the following benefits:
+## Vantaggi per i membri sostenitori
+Sostenere il progetto QGIS come membro sostenitore offre i seguenti vantaggi:
 
 {{<columns-start >}}
 
@@ -106,8 +106,8 @@ Supporting the QGIS project as a sustaining member provides the following benefi
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-4 rich-content-text" >}}
-#### Public Acknowledgment
-All sustaining members and donors will be listed on the project [Members page]({{< ref "/funding/membership.md" >}}), ordered by membership category with a link back to the sustaining member's organization or company website and their logo sized according to their membership category.
+#### Riconoscimento pubblico
+Tutti i membri sostenitori e i donatori saranno elencati nella [pagina dei membri]({{< ref "/funding/membership.md" >}}) del progetto, in ordine di categoria di adesione, con un link al sito web dell’organizzazione o dell’azienda e il logo dimensionato in base alla categoria di adesione.
 
 {{<rich-content-end >}}
 
@@ -124,8 +124,8 @@ All sustaining members and donors will be listed on the project [Members page]({
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-4 rich-content-text" >}}
-#### Enhanced Software Quality
-Contributions from sustaining memberships aid in resolving bugs and issues promptly, resulting in a better user experience.
+#### Software di qualità migliore
+I contributi dei membri sostenitori aiutano a risolvere tempestivamente bachi e problemi, con il risultato di un’esperienza d’uso migliore.
 
 {{<rich-content-end >}}
 
@@ -138,8 +138,8 @@ Contributions from sustaining memberships aid in resolving bugs and issues promp
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-4 rich-content-text" >}}
-#### Enhanced Brand Exposure
-Flagship, large and medium sustaining members will have their logo on the QGIS homepage footer banner with a logo size and order reflecting their membership category
+#### Maggiore visibilità del marchio
+I membri sostenitori Flagship, Large e Medium avranno il loro logo nel banner a piè di pagina della homepage di QGIS, con dimensione e ordine del logo in base alla categoria di adesione
 
 {{<rich-content-end >}}
 
@@ -160,8 +160,8 @@ Flagship, large and medium sustaining members will have their logo on the QGIS h
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-4" >}}
-#### Featured in Software Updates
-Sustaining members are highlighted in the visual changelogs of QGIS software releases, showcasing their ongoing commitment to supporting the project.
+#### In evidenza negli aggiornamenti del software
+I membri sostenitori sono messi in evidenza nell’elenco cambiamenti visuale di ogni versione di QGIS, per mostrare il loro impegno costante nel sostenere il progetto.
 
 {{<rich-content-end >}}
 
@@ -174,8 +174,8 @@ Sustaining members are highlighted in the visual changelogs of QGIS software rel
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-4" >}}
-#### Public Acknowledgment
-You may use a special version of the QGIS logo on your website and materials, signaling your support for the project.
+#### Riconoscimento pubblico
+Puoi usare una versione speciale del logo QGIS sul tuo sito web e nei tuoi materiali, per mostrare il tuo sostegno al progetto.
 
 {{<rich-content-end >}}
 
@@ -188,8 +188,8 @@ You may use a special version of the QGIS logo on your website and materials, si
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-4" >}}
-#### Keep QGIS Ad Free
-Sustaining memberships help to ensure we do not need to employ 'user hostile' tactics, such as advertising, to fund the project.
+#### Mantieni QGIS senza annunci pubblicitari
+Le adesioni come sostenitore ci aiutano a non dover ricorrere a tattiche ‘ostili agli utenti’, come la pubblicità, per finanziare il progetto.
 
 {{<rich-content-end >}}
 
@@ -200,18 +200,18 @@ Sustaining memberships help to ensure we do not need to employ 'user hostile' ta
 {{<columns-end >}}
 
 La decisione relativa all'utilizzo dei fondi spetterà al Comitato direttivo del progetto QGIS, che presenterà una proposta di bilancio che dovrà essere approvata o respinta dall'assemblea generale di QGIS.ORG.
-## How become a sustaining member
+## Come diventare membro sostenitore
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Initial Contact
+#### Primo contatto
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
 Puoi contattare il tesoriere all'indirizzo finance@qgis.org o qualsiasi altro membro del Comitato direttivo del progetto (PSC) per manifestare il tuo interesse a diventare socio sostenitore.
 
-{{<button class="is-primary6" link="mailto:finance@qgis.org" text="Write to treasurer" >}}
+{{<button class="is-primary6" link="mailto:finance@qgis.org" text="Scrivi al tesoriere" >}}
 
 {{<column-end >}}
 
@@ -220,12 +220,12 @@ Puoi contattare il tesoriere all'indirizzo finance@qgis.org o qualsiasi altro me
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Clarification and Invoice Issuance
+#### Chiarimenti ed emissione della fattura
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-The treasurer will gather necessary details (such as contact information, address, and permission to use the organization's logo on the QGIS sustaining membership page) and issue an invoice for the membership fee.
+Il tesoriere raccoglierà i dati necessari (come le informazioni di contatto, l’indirizzo e l’autorizzazione a usare il logo dell’organizzazione nella pagina dei membri sostenitori di QGIS) ed emetterà una fattura per il canone di adesione.
 
 {{<column-end >}}
 
@@ -234,12 +234,12 @@ The treasurer will gather necessary details (such as contact information, addres
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Payment Verification
+#### Verifica del pagamento
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-The treasurer verifies the receipt of the payment to officially recognize the organization as a sustaining member.
+Il tesoriere verifica la ricezione del pagamento per riconoscere ufficialmente l’organizzazione come membro sostenitore.
 
 {{<column-end >}}
 
@@ -248,14 +248,14 @@ The treasurer verifies the receipt of the payment to officially recognize the or
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Membership Management
+#### Gestione delle adesioni
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-We provide a website where sustaining members are listed, categorized by level and sorted by the date of introduction or renewal etc.
+Mettiamo a disposizione un sito web in cui sono elencati i membri sostenitori, categorizzati per livello e ordinati per data di adesione o rinnovo, ecc.
 
-[Open Sustaining Members](https://members.qgis.org/)
+[Apri l’elenco dei membri sostenitori](https://members.qgis.org/)
 
 {{<column-end >}}
 
@@ -264,16 +264,16 @@ We provide a website where sustaining members are listed, categorized by level a
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Recognition and Promotion
+#### Riconoscimento e promozione
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-**Recognition**: Sustaining members are acknowledged on the QGIS website, with logos of flagship, large, and medium members featured in the footer banner.
+**Riconoscimento**: i membri sostenitori sono citati sul sito web di QGIS e i loghi dei membri Flagship, Large e Medium compaiono nel banner a piè di pagina.
 
-**Visibility**: Members are listed in the visual changelog of QGIS releases.
+**Visibilità**: i membri sono elencati nell’elenco cambiamenti visuale delle versioni di QGIS.
 
-**Promotion**: When appropriate, QGIS will conduct social media promotion to highlight the support from sustaining members.
+**Promozione**: quando opportuno, QGIS farà promozione sui social media per evidenziare il sostegno dei membri sostenitori.
 
 {{<column-end >}}
 
@@ -282,12 +282,12 @@ We provide a website where sustaining members are listed, categorized by level a
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Ongoing Engagement
+#### Coinvolgimento continuo
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-Past sustaining members are listed separately for a period of two years to acknowledge their previous contributions.
+Gli ex membri sostenitori sono elencati a parte per due anni, in riconoscimento dei contributi passati.
 
 {{<column-end >}}
 
@@ -296,8 +296,8 @@ Past sustaining members are listed separately for a period of two years to ackno
 {{<rich-box-start icon="💡" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### One-time payments
-Donations can be of any amount, via direct transfers to our bank account (SEPA payment), credit card payment (through stripe.com) or Paypal (information available at [Donations]({{< ref "/funding/donate.md" >}}) page). Even a small donation can make a difference and help us to reach important project goals!
+##### Pagamenti una tantum
+Le donazioni possono essere di qualsiasi importo, tramite bonifico diretto sul nostro conto bancario (pagamento SEPA), carta di credito (tramite stripe.com) o PayPal (informazioni nella pagina [Donazioni]({{< ref "/funding/donate.md" >}})). Anche una piccola donazione può fare la differenza e aiutarci a raggiungere obiettivi importanti del progetto!
 
 {{<rich-content-end >}}
 
@@ -306,8 +306,8 @@ Donations can be of any amount, via direct transfers to our bank account (SEPA p
 {{<rich-box-start icon="💁" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### About ‘earmarked’ funding
-We regret that we do not accept ‘earmarked’ funding as it creates many administrative issues. If you are interested in funding specific aspects of QGIS development, we encourage you to allocate additional human resources to the project, e.g. hiring a developer, or participating in our bug fixing initiative.
+##### Informazioni sui fondi ‘vincolati’
+Ci dispiace, ma non accettiamo fondi ‘vincolati’, poiché ciò crea molti problemi amministrativi. Se vuoi finanziare aspetti specifici dello sviluppo di QGIS, ti invitiamo ad allocare risorse umane aggiuntive al progetto, per esempio assumendo uno sviluppatore o partecipando alla nostra iniziativa di correzione dei bachi.
 
 {{<rich-content-end >}}
 
@@ -317,7 +317,7 @@ We regret that we do not accept ‘earmarked’ funding as it creates many admin
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ##### Attenzione
-Acceptance of sustaining membership applications is at the discretion of the QGIS PSC. We reserve the right to decline offers of sustaining members if the membership organisation or party seems to be at odds with the ethos of our project. For example offers from marketing companies that have nothing to do with GIS / spatial services, or offers where we have reason to believe the presence of the sustaining member logo and marketing materials on our site and other materials will degrade the experience of our users will be declined.
+L’accettazione delle domande di adesione come sostenitore è a discrezione del PSC di QGIS. Ci riserviamo il diritto di rifiutare le offerte di membri sostenitori se l’organizzazione o la parte richiedente sembra in contrasto con i valori del nostro progetto. Saranno rifiutate, per esempio, le offerte di aziende di marketing che non hanno nulla a che fare con il GIS o i servizi spaziali, oppure quelle per cui abbiamo motivo di ritenere che la presenza del logo e dei materiali di marketing del membro sostenitore sul nostro sito e su altri materiali peggiorerebbe l’esperienza dei nostri utenti.
 
 {{<rich-content-end >}}
 

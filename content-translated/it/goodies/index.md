@@ -10,7 +10,7 @@ type: page
 
 Chicche
 =
-If you are a fan of QGIS, you might want to visit our store so you can buy some mementos to show off your favourite desktop GIS. We have a number of great t-shirts, mugs, hoodies, caps and more, so do pay a visit to one of our stores below!
+Se sei un fan di QGIS, potresti visitare il nostro negozio e acquistare qualche ricordo per mostrare con orgoglio il tuo GIS desktop preferito. Abbiamo magliette, tazze, felpe con cappuccio, cappellini e altro ancora: fai un salto in uno dei nostri negozi qui sotto!
 
 Con l'acquisto di oggetti marchiati QGIS non solo mostri agli altri che usi QGIS, per ogni maglietta venduta una parte del ricavato è donato al progetto QGIS.
 

@@ -60,7 +60,7 @@ kur A yra laikinas nuokalnės rastras, sukurtas gdaldem;
 - The GDAL tool "gdal_polygonize" converts the 1 bit raster to polygons;
 - The QGIS tool "Intersection" is used to overlay the areas with slope greater than 15 degrees with the chosen intersection layer.
 
-Gaunamas poligonų sluoksnis su plotais, linkusiais į nestabilumą dėl nuokalnės, didesnės nei 15 laipsnių, automatiškai ištrauktais iš tematinio žemėlapio, tokio kaip nuošliaužų poligono sluoksnio (Pav. 3) arba litologinio žemėlapio.
+Gaunamas poligonų sluoksnis su plotais, linkusiais į nestabilumą dėl didesnės nei 15 laipsnių nuokalnės, automatiškai ištrauktais iš tematinio žemėlapio, tokio kaip nuošliaužų poligono sluoksnio (Pav. 3) arba litologinio žemėlapio.
 
 ![(Fig. 3) The model output (in red) shows highly unstable areas extracted from a landslides layer (orange).](./images/italy_igag3.png){.align-right}
 ## Išvados

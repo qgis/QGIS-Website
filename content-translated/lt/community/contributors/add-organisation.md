@@ -83,21 +83,21 @@ ____
 
 ⚠️ **Svarbu:** Įsitikinkite, kad jūsų JSON yra tinkamas! Naudokite [JSON tikrintoją](https://jsonlint.com/), jei reikia.
 ____
-## Step 4: Add Your Logo
-Upload your logo to the `static/img/contributors/` folder:
-- **Format:** PNG or SVG
-- **Size:** Optimize for web (aim for under 100KB)
-- **Dimensions:** Width around 400-600px works well
-- **Naming:** Use lowercase and hyphens (e.g., `acme-geospatial.png`)
+## Žingsnis 4: Pridėkite jūsų logo
+Įkelkite jūsų logo į aplanką `static/img/contributors/`:
+- **Formatas:** PNG arba SVG
+- **Dydis:** Optimizuota žiniatinkliui (taikykite mažiau už 100KB)
+- **Matmenys:** Tinkamas plotis yra apie 400-600px
+- **Pavadinimas:** Naudokite mažąsias raides ir brūkšnelius (pvz., `acme-geospatial.png`)
 
 ____
-## Step 5: Review & Approval
-✨ Once you submit your Pull Request:
-1. The QGIS website team will review your submission
-2. We may ask for minor adjustments
-3. Once approved and merged, your organization will appear on the [contributors page](/community/contributors/)!
+## Žingsnis 5: Peržiūra ir patvirtinimas
+✨ Kai pateikiate savo Pull Request'ą:
+1. QGIS svetainės komanda išnagrinės jūsų paraišką
+2. Mes galime paprašyti nedidelių pakeitimų
+3. Patvirtinus ir suliejus, jūsų organizacija pasirodys [talkininkų puslapyje](/community/contributors/)!
 
 ____
-Thank you for contributing to QGIS! 🎉
+Ačiū, kad prisidedate prie QGIS! 🎉
 
 {{<content-end >}}

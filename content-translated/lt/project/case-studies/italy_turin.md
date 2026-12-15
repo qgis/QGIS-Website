@@ -21,7 +21,7 @@ type: case-study
   <span>January 01, 2013</span>
 </p>
 
-Geo-hidrologinių Turino apsaugos tyrimo institutas (IRPI), kuris yra Italijos nacionalinės tyrimų tarybos (CNR) narys, savo veiklą pradėjo 1970 metais. Nuo įsteigimo surinktos įvairios žinios, pavyzdžiui hirdogeologinių Alpine-Po upės (šiaurės Italijoje) savybių sistemos studija, natūralių nelaimių stebėjimas, prognozavimas ir prevencija. Šios užduotys vykdomos naudojant tarpdisciplininį požiūrį, įskaitant židinio mokslus, inžineriją ir geomatiką.
+Geo-hidrologinių Turino apsaugos tyrimo institutas (IRPI), kuris yra Italijos nacionalinės tyrimų tarybos (CNR) narys, savo veiklą pradėjo 1970 metais. Nuo įsteigimo surinktos įvairios žinios, pavyzdžiui hidrogeologinių Alpine-Po upės (šiaurės Italijoje) savybių sistemos studija, natūralių nelaimių stebėjimas, prognozavimas ir prevencija. Šios užduotys vykdomos naudojant tarpdisciplininį požiūrį, įskaitant židinio mokslus, inžineriją ir geomatiką.
 
 In order to carry out exhaustive researches and studies, in addition to field survey, modelling and historical records analysis, aerial photograms are employed. Their use varies, from "simple" visual analyses to complex processing as stereoplotting or image segmentation.
 

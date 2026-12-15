@@ -23,7 +23,7 @@ type: case-study
 ## Problemos apibrėžimas
 Per paskutinius kelis metus daugelis ES šalių pradėjo vykdyti programas, Europos Skaitmeninės Iniciatyvos (EAC), 2010 metais vystytos Europos Komisijoje, įgyvendinimui. Pagal jos gaires, iki 2020 metų kiekvienas Europos Sąjungos pilietis privalo turėti prieigą prie 30 Mbps Interneto ir bent pusė jų turi turėti prieigą, ne lėtesnę už 100 Mbps.
 
-Lenkija yra viena iš šalių, kur diegiamos šitos gairės. Naudodamos Europos Sąjungos lėšas daug vietinių operatorių gali konkuruoti su dideliais telekomunikacijų teikėjais didelio greičio plačiajuosčio ryšio paslaugose. Deja, finansavimo prašymui reikia daug darbo, norit paruošti reikiamą dokumentaciją, įskaitant, be kitų dalykų, planuojamų FTTH (laidas iki namų) tinklų konceptualius žemėlapius.
+Lenkija yra viena iš šalių, kur diegiamos šitos gairės. Naudodami Europos Sąjungos lėšas, daug vietinių operatorių gali konkuruoti su dideliais telekomunikacijų teikėjais didelio greičio plačiajuosčio ryšio paslaugose. Deja, finansavimo prašymui reikia daug darbo, norint paruošti reikiamą dokumentaciją, įskaitant, be kitų dalykų, planuojamų FTTH (laidas iki namų) tinklų konceptualius žemėlapius.
 
 Dar daugiau, šiuo metu nėra GIS IT įrankių, padedančių potencialiems naudos gavėjams ruošiant dokumentaciją. Problema yra dar sudėtingesnė dėl fakto, kad tokia programinė įranga turėtų leisti kurti dokumentaciją pagal konkrečias programos gaires (pvz. reikalavimas prijungti mokymo įstaigas).
 
