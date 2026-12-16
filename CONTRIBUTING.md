@@ -79,20 +79,13 @@ git submodule update --init --recursive
 
 For Nix based development environment, please skip directly to the [Nix](#nix) section.
 
-First install hugo for your local machine:
+First install hugo and Dart Sass for your local machine:
 
-**📝 Note:** we need to install the 'extended' hugo version which includes a SASS compiler. If you don't install the extended version you will get errors like this when compiling:
+**📝 Note:** Hugo compiles the theme's Sass with [Dart Sass](https://sass-lang.com/dart-sass/), which you install separately. Hugo looks for the `sass` command on your `PATH`. The [Hugo docs on Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass) show how to install it on each system.
 
-```
-ERROR 2022/12/11 07:33:37 Rebuild failed: TOCSS: failed to transform 
-"css/style.scss" (text/x-scss). Check your Hugo installation; you need 
-the extended version to build SCSS/SASS.: this feature is not available 
-in your current Hugo version, see https://goo.gl/YMrWcn for more information
-```
+Currently, the website requires Hugo with a minimum version of `v0.170.0`. Older versions compile Sass with LibSass, and the theme no longer builds with it.
 
-Currently, the website requires Hugo with a minimum version of `v0.158.0`. Ensure you have a compatible version installed to avoid any build issues.
-
-You can find the extended version `v0.162.1`, the version the CI workflows use, [here](https://github.com/gohugoio/hugo/releases/tag/v0.162.1).
+You can find the extended version `v0.170.0`, the version the CI workflows use, [here](https://github.com/gohugoio/hugo/releases/tag/v0.170.0). The CI workflows use [Dart Sass `1.108.2`](https://github.com/sass/dart-sass/releases/tag/1.108.2).
 
 ![Download](./img/hugo-download.png)
 
@@ -106,10 +99,12 @@ Download the latest version and then do
 Example, assuming that you use a dedicated directory for your local binaries :
 
 ```sh
-mkdir -p ~/apps/hugo_162/
-wget https://github.com/gohugoio/hugo/releases/download/v0.162.1/hugo_extended_0.162.1_linux-amd64.deb --output-document ~/apps/hugo_162/hugo_extended_0.162.1_linux-amd64.deb
-dpkg -x ~/apps/hugo_162/hugo_extended_0.162.1_linux-amd64.deb ~/apps/hugo_162/
-~/apps/hugo_162/usr/local/bin/hugo server
+mkdir -p ~/apps/hugo_170/
+wget https://github.com/gohugoio/hugo/releases/download/v0.170.0/hugo_extended_0.170.0_linux-amd64.deb --output-document ~/apps/hugo_170/hugo_extended_0.170.0_linux-amd64.deb
+dpkg -x ~/apps/hugo_170/hugo_extended_0.170.0_linux-amd64.deb ~/apps/hugo_170/
+wget https://github.com/sass/dart-sass/releases/download/1.108.2/dart-sass-1.108.2-linux-x64.tar.gz --output-document ~/apps/dart-sass-1.108.2-linux-x64.tar.gz
+tar -xzf ~/apps/dart-sass-1.108.2-linux-x64.tar.gz -C ~/apps/
+PATH="$HOME/apps/dart-sass:$PATH" ~/apps/hugo_170/usr/local/bin/hugo server
 ```
 
 ### 🪟 Windows
@@ -487,7 +482,7 @@ Example usage in HTML:
 to use params inside shortcode or partial, use wrapper:
 
 ```
-{{ with index .Site.Data.conf }}
+{{ with index hugo.Data.conf }}
 ...
 <a
   class="button is-primary1 mb-3"

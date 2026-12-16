@@ -24,8 +24,11 @@ jobs:
           # Using the latest value doesn't work for now. 
           # See https://github.com/peaceiris/actions-hugo/issues/652#issuecomment-2543985304
           # and https://github.com/peaceiris/actions-hugo/issues/662
-          hugo-version: '0.162.1'
+          hugo-version: '0.170.0'
           extended: true
+
+      - name: 🎨 Install Dart Sass
+        uses: ./.github/actions/setup-dart-sass
 
       - name: 🧱 Hugo build (dev overlay, reduced languages)
         run: hugo --gc --config ./config.toml,./config/config.dev.toml -b http://127.0.0.1:1313 -d public

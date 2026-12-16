@@ -30,7 +30,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     env:
-      HUGO_VERSION: 0.162.1
+      HUGO_VERSION: 0.170.0
     steps:
       - name: Install Hugo CLI
         run: |
@@ -40,6 +40,8 @@ jobs:
         uses: actions/checkout@v7
         with:
           submodules: recursive
+      - name: Install Dart Sass
+        uses: ./.github/actions/setup-dart-sass
       - name: Setup Pages
         id: pages
         uses: actions/configure-pages@v6
