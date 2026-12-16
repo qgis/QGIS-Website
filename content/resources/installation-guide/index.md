@@ -251,8 +251,9 @@ Next release: {{< param "nextreleasedate" >}}
 |Debian      |12.x (oldstable)|bookworm           |yes                |                    |
 |            |13.x (stable)   |trixie[[3]](#id3)  |                   |                    |
 |            |unstable        |sid                |                   |                    |
-|Ubuntu      |26.04 (LTS)     |resolute[[5]](#id5)|                   |                    |
-|            |25.10           |questing[[4]](#id4)|                   |                    |
+|Ubuntu      |26.10           |stonking[[4]](#id4)|                   |                    |
+|            |26.04 (LTS)     |resolute[[5]](#id5)|                   |                    |
+|            |25.10           |questing[[6]](#id6)|                   |                    |
 |            |25.04           |plucky[[3]](#id3)  |                   |                    |
 |            |24.04 (LTS)     |noble              |yes                |yes                 |
 |            |22.04 (LTS)     |jammy              |yes                |yes                 |
@@ -263,9 +264,11 @@ Next release: {{< param "nextreleasedate" >}}
 
 {{< footnote "3" >}} starting with 3.40.8/3.44.0
 
-{{< footnote "4" >}} starting with 3.40.11/3.44.3
+{{< footnote "4" >}} starting with 3.44.16/4.4.0
 
-{{< footnote "5" >}} starting with 4.0.1/3.44.9
+{{< footnote "5" >}} starting with 3.44.9/4.0.1
+
+{{< footnote "6" >}} starting with 3.40.11/3.44.3
 
 
 
