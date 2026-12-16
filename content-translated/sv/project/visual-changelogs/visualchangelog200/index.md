@@ -199,7 +199,7 @@ The following improvements have been made to map composer management:
 - All composer management actions now accessible directly from the composer work space
 
 ![image31](images/changelog-2.0_composer-mngmnt.png)
-## Plugin
+## Insticksprogram
 ### Feature: Revamped plugin manager
 In QGIS 1.x managing plugins was somewhat confusing with two interfaces - one for managing already installed plugins and one for fetching python plugins from an only plugin repository. In QGIS 2.0 we introduce **a new, unified, plugin manager** which provides a *one stop shop* for downloading, enabling/disabling and generally managing you plugins. Oh, and the user interface is gorgeous too with side tabs and easy to recognise icons!
 

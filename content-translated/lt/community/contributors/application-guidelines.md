@@ -76,21 +76,21 @@ ____
     - Naudokite dešimtainių laipsnių formatą (pvz., 51.5074, -0.1278)
 
 ____
-## For Organizations
-If you're applying as an organization, also include:
-- **Organization Name**
-- **Logo** (PNG format, 150×150px maximum)
-- Brief description of your organization's QGIS involvement
-- Types of support you provide to the community
+## Organizacijoms
+Jei paraišką teikiate kaip organizaciją, taipogi pridėkite:
+- **Organizacijos pavadinimą**
+- **Logo** (PNG formatu, ne didesnį nei 150×150px)
+- Trumpas jūsų organizacijos įsitraukimo į QGIS aprašymas
+- Kokios tipo palaikymą jūs teikiate bendruomenei
 
 ____
-## What Happens After You Apply?
-### Review Process
-1. **Submission:** Complete the [application form](https://forms.gle/wZr4EfCjqPWGaoq37)
-2. **Review:** The QGIS Project Steering Committee (PSC) reviews all submissions
-3. **Timeline:** Reviews are conducted **monthly**
-4. **Notification:** You'll be contacted about your application status
-5. **Publication:** Approved contributors appear on the [Supporting Contributors page](/community/contributors/supporting/)
+## Kas nutinka, kai pateikiate paraišką?
+### Peržiūros procesas
+1. **Pateikimas:** Užpildote [paraiškos formą](https://forms.gle/wZr4EfCjqPWGaoq37)
+2. **Peržiūra:** QGIS projekto valdymo komitetas (PSC) peržiūri visas paraiškas
+3. **Laikas:** Peržiūros vykdomos **kas mėnesį**
+4. **Pranešimas:** Su jumis susisieks, kad praneštų paraiškos būseną
+5. **Publikavimas:** Patvirtinti talkininkai pasirodo [palaikančių talkininkų puslapyje](/community/contributors/supporting/)
 
 ### Approval Criteria
 Your application will be evaluated based on:

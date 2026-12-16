@@ -535,7 +535,7 @@ The Composer Manager has gained support for managing multiple compositions at th
 ![image61](images/entries/2603b37c6a6ccec10f56f37951d9494cb44c8d0a.png.400x300_q85_crop.webp)
 
 This feature was developed by [Médéric Ribreux](https://medspx.fr)
-## Plugin
+## Insticksprogram
 ### Feature: Authentication system support for plugin manager
 Support for the new authentication system has been added to the plugin manager. This allows users to apply authentication configurations for connections to plugin repositories, and system administrators to create authenticated access to plugin repositories and/or the download packages of plugins.
 

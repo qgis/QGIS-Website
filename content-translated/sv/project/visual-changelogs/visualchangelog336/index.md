@@ -366,7 +366,7 @@ For example:
 `text <Layer queryable="1"> <Name>layer_name</Name> <--- this will be skipped when option is enabled <Title>Human readable name</Title>`
 
 This feature was developed by [Tomas Straupis](https://github.com/tomass)
-## Plugin
+## Insticksprogram
 ### Feature: Use active layer when importing vector data with DB Manager
 When importing vector data in the DB Manager core plugin, the "Input" combo box, which is populated with all the vector data in the layer tree, is now automatically set to the active layer whenever possible. This small change makes it much more user-friendly, especially when working with large and complex projects!
 

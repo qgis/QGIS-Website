@@ -46,7 +46,7 @@ I QGIS användes insticksprogrammet för GRASS för att importera in 5 meters ni
 
 Den sista delen i processen var fältverifiering via den lokala brandorganisationen. Efter en genomgång så användes QGIS till att skriva ut de slutliga kartorna för presentation.
 
-Eftersom alla GRASS-kommandon körs från kommandoraden så så spelades alla kommandona in för dokumentationsändamål och för att kartorna ska kunna återskapas i framtiden.
+Eftersom alla GRASS-kommandon körs från kommandoraden så spelades alla kommandona in för dokumentationsändamål och för att kartorna ska kunna återskapas i framtiden.
 ## Slutsats
 QGIS, tillsammans med GRASS-insticksprogrammet, erbjöd ett bra stöd och ett gott resultat för myndighetens riskbedömning av skogsbränder. Insticksprogrammet för GRASS erbjuder ett enkelt sätt använda GRASS genom QGIS. Eftersom QGIS enkelt kan öppna GRASS rasterformat så är integrationen sömlös och kartproduktionen enkel.
 

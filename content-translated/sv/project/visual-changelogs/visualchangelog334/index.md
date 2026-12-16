@@ -281,7 +281,7 @@ QGIS now supports the automated discovery of relations for the Oracle data provi
 This feature was funded by Métropole de Lille
 
 This feature was developed by [Jacky Volpes](https://github.com/Djedouas)
-## Plugin
+## Insticksprogram
 ### Feature: Drop interactive shell from GRASS C++ Plugin
 For maintenance reasons, the interactive shell for the GRASS C++ Plugin, as well as the embedded QTermWidget, have been removed from future releases.
 

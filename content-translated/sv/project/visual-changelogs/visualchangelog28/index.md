@@ -174,7 +174,7 @@ New vertical descending direction for annotations. This change adds a new descen
 - You can now specify negative margins for label items, **allowing text to be drawn slightly outside of a label item\'s bounds**. This is desirable for aligning label items with other items while allowing for optical margin alignment for the label type.
 
 ![](images/entries/7f4905d74ca140ed369bea8866357b9d952ee212.webp)
-## Plugin
+## Insticksprogram
 ### Feature: Python console improvements
 You can now drag and drop python scripts into QGIS window and they will be executed automatically. We also added a toolbar icon to the plugins toolbar and a shortcut ( `Ctrl-Alt-P` ) for quick access to the python console.
 

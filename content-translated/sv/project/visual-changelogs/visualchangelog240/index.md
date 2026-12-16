@@ -103,7 +103,7 @@ There are a number of additions to the map composer to make life easier while wo
 HTML Frames in the composer have been improved. There is a new **add frame** button which can be used to manually create multiple linked frames. We have also improved our page break logic making it less likely that you will get page breaks that cut through the middle of lines of text when paginating HTML frames.
 
 ![image13](images/entries/792d6c3cfc682d2132caec8b6be0ce30c855e39f.webp)
-## Plugin
+## Insticksprogram
 ### Feature: MetaSearch Catalogue Client Plugin
 MetaSearch is a QGIS plugin to interact with metadata catalogue services, supporting the OGC Catalogue Service for the Web (CSW) standard. This plugin provides an easy and intuitive approach and user-friendly interface to searching metadata catalogues within QGIS and now ships by default with the QGIS core product.
 

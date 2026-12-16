@@ -455,7 +455,7 @@ This includes various underlying API changes to support read-only configuration 
 This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
 
 This feature was developed by [rldhont](https://github.com/rldhont)
-## Plugin
+## Insticksprogram
 ### Feature: Changes to plugin automatic updates behaviour
 This change moves the old `app/plugin_installer/checkOnStart` setting key to a new `plugins/automatically-check-for-updates` key, and switches the default value to enable automatic checks.
 

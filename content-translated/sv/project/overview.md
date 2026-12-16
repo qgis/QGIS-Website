@@ -73,7 +73,7 @@ Få insikter från dina data med hjälp av vårt omfattande utbud av hundratals 
 ###### Automatiserade arbetsflöden för analys
 Kombinera analysverktyg visuellt för att enkelt skapa reproducerbara arbetsflöden.
 ###### Utökad analysmiljö
-Utforska vårt mångsidiga plugin-ekosystem med analysverktyg från tredje part för utökade möjligheter.
+Utforska vårt mångsidiga utbud av insticksmoduler med analysverktyg från tredje part för utökade möjligheter.
 
 {{<column-end >}}
 
@@ -108,7 +108,7 @@ Utöka QGIS till molnet och mobila enheter för ökad tillgänglighet.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### 2000+ plugins utvecklade av gemenskapen
+### 2000+ insticksprogram utvecklade av gemenskapen
 Utöka funktionaliteten i QGIS-programmet med tusentals kostnadsfria tilläggsfunktioner.
 
 [Go to plugins](https://plugins.qgis.org/)

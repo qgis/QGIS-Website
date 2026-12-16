@@ -54,7 +54,7 @@ Every highlighted country has a local group. Select a logo to meet the group.
 * Vietinio QGIS panaudojimo atvejų rinkimas
 * Sponsoring: local user groups are encouraged to collect reasonable annual membership fees (depending on the country). These collected funds can be used to fund the development of relevant features, help with bug-fixing or as a donation to the international QGIS project.
 * Įnteresų grupių kūrimas, pavyzdžiui matininkų, miestų planavimo, serverių/klientų ir pan.
-* Aplikacijos modulių iniciavimas/koordinavimas, pvz. matavimo, miestų planavimo, serverių/klientų ir pan.
+* Aplikacijos modulių inicijavimas/koordinavimas, pvz. matavimo, miestų planavimo, serverių/klientų ir pan.
 * Electing a representative to act as a [QGIS Voting Member]({{< ref "/community/organisation#voting-members" >}})
 
 ## Bendros prielaidos/rekomendacijos

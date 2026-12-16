@@ -1293,7 +1293,7 @@ With webp QGIS server now supports a format that provides smaller file sizes for
 This feature was funded by [OPENGIS.ch](https://www.opengis.ch)
 
 This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-## Plugin
+## Insticksprogram
 ### Feature: Allow plugins to register custom \"Project Open\" handlers
 These allow plugins to extend the \"Open Project\" dialog by adding in support for new file filters, which appear in the formats drop down list alongside the existing \"QGS Projects\" entry.
 

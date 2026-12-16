@@ -340,7 +340,7 @@ Ads option to PostGIS Connection to not list raster overview tables from Browser
 This feature was funded by Ocean Winds.
 
 This feature was developed by [Jan Caha](https://github.com/JanCaha)
-## Plugin
+## Insticksprogram
 ### Db manager table comment multiline
 Makes table comments in DB Manager multiline (turning original QLineEdit to QTextEdit)). Also fixes one minor error, where the comment was not properly updated on second open of the "Table properties" window.
 

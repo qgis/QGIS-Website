@@ -51,7 +51,7 @@ Nukopijuokite ir pritaikykite šį šabloną jūsų organizacijos informacijai:
 | **image** | Logo failas (pridėkite į `static/img/contributors/`) | `"img/contributors/kartoza-logo.png"` |
 | **width** | Logo rodymo plotis | `"200px"` (palikti kaip yra) |
 | **url** | Jūsų svetainė | `"https://kartoza.com"` |
-| **description** | Trumpas aprašymas (2-3 sakiniai) | `"Kartoza provides open-source GIS solutions..."` |
+| **description** | Trumpas aprašymas (2-3 sakiniai) | `"Kartoza teikia atviro kodo GIS sprendimus..."` |
 | **members** | Jūsų komandos narių GitHub naudotojų vardai | Žr. žemiau |
 | **contributions** | Palikite kaip yra—automatiškai užpildo skriptai | Palikite nulių ir tuščias reikšmes |
 

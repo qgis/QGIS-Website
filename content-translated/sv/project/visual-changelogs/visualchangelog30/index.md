@@ -1112,7 +1112,7 @@ Many web clients can\'t display circular arcs in geometries. To allow such clien
 This feature was funded by [Kanton of Zug](https://geo.zg.ch/)
 
 This feature was developed by [Marco Hugentobler](https://www.sourcepole.ch/)
-## Plugin
+## Insticksprogram
 ### Feature: Remove trusted status from Plugin Manager
 <https://github.com/qgis/QGIS/pull/5272>
 ### Feature: Offline editing: Add flag to only copy selected features

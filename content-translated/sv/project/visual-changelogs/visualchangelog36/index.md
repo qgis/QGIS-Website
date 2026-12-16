@@ -586,7 +586,7 @@ Thanks to this new feature, the FORMAT parameter of GetFeatureInfo for the WMS s
 This feature was funded by [Veolia](https://www.veolia.com)
 
 This feature was developed by [Paul Blottiere (Oslandia)](http://oslandia.com/)
-## Plugin
+## Insticksprogram
 ### Feature: DB Manager: Adds buttons to load and save an external SQL file
 The new buttons allow the user to load and save the query in an external SQL file.
 

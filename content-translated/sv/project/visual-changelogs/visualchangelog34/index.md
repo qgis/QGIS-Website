@@ -689,7 +689,7 @@ It\'s now possible to configure QGIS Server to make it write its logs to stderr.
 This feature was funded by [OSLANDIA](https://oslandia.com)
 
 This feature was developed by [Eric Lemoine](https://github.com/elemoine)
-## Plugin
+## Insticksprogram
 ### Feature: Support for encrypted zips in the Plugin Manager
 Plugin Manager is now able to install plugins from local zip files even if encrypted.
 

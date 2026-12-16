@@ -557,7 +557,7 @@ Previously these geometries were silently discarded.
 This feature was funded by [Open Spatial](http://www.openspatial.com)
 
 This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-## Plugin
+## Insticksprogram
 ### Feature: Adding query history in DB Manager
 In 3.2 it is possible to store SQL queries. The query history is available into the SQL Window tab of the DB Manager plugin.
 

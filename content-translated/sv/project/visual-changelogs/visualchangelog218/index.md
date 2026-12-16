@@ -231,7 +231,7 @@ This feature can be enabled in the \"OWS server\" tab in the \"Project Propertie
 This feature was funded by Andreas Neumann
 
 This feature was developed by [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
-## Plugin
+## Insticksprogram
 ### Feature: DB Manager: Add the ability to update SQL Layer
 With this feature the user can update the layer datasource if it\'s based on an SQL request.
 

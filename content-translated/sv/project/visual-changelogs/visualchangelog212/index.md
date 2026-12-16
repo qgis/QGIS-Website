@@ -382,7 +382,7 @@ There\'s now an option to hide the display of pages while editing and exporting 
 **Sponsored by:** [NIWA](https://www.niwa.co.nz/)
 
 **This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
-## Plugin
+## Insticksprogram
 ### Feature: Update of the GRASS plugin
 The GRASS plugin was updated to enable support for GRASS 7. GRASS layers can be browsed and loaded from the QGIS browser or browser panel. GRASS vector data can be edited directly within QGIS. The project contains the following work packages:
 - Plugin library upgrade and multi version build

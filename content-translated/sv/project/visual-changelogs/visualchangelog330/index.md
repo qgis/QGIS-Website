@@ -526,7 +526,7 @@ JSON support has been added as an output format for DescribeFeatureType requests
 This feature was funded by [Kristianstads kommun](https://www.kristianstad.se/)
 
 This feature was developed by [David Marteau](https://github.com/dmarteau)
-## Plugin
+## Insticksprogram
 ### Feature: Topology checker rules enabling/disabling and filtering
 The topology checker plugin has been improved to provide functionality for better management of rules, as well as filtering on large error sets. Additional enhancements bring the UX more in line with later QGIS releases and allow productivity enhancement such as bulk deletions and rule disablement.
 

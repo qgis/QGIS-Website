@@ -23,7 +23,7 @@ QGIS-certifieringsprogrammet är utformat för att främja både samhällsengage
 * Utveckling/engagemang för QGIS
 * Bidrag till QGIS-dokumentation och utbildningsmaterial
 * Översättning av QGIS-material
-* Skapa plugins
+* Skapa insticksprogram
 * Inlämning av felrapporter
 * Finansiellt stöd för utveckling av nya funktioner
 * Ekonomiska bidrag till och sponsring av QGIS

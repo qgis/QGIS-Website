@@ -701,7 +701,7 @@ This feature was developed by [Marco Hugentobler, Sourcepole](https://www.source
 Will have to dig through <https://github.com/qgis/QGIS/commit/70863ecaf0ccfcb538e3892af4b528304b21a0a2> to find details
 
 This feature was developed by [Marco Hugentobler (Sourcepole)](https://www.sourcepole.com/)
-## Plugin
+## Insticksprogram
 ### Feature: Refreshed globe plugin
 - Update to OsgEarth 2.8
 - Rewrite of QGIS globe tile driver
