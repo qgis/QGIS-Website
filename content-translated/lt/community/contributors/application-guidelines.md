@@ -92,13 +92,13 @@ ____
 4. **Pranešimas:** Su jumis susisieks, kad praneštų paraiškos būseną
 5. **Publikavimas:** Patvirtinti talkininkai pasirodo [palaikančių talkininkų puslapyje](/community/contributors/supporting/)
 
-### Approval Criteria
-Your application will be evaluated based on:
-- ✅ **Relevance:** Activities directly support QGIS or its community
-- ✅ **Impact:** Contributions have meaningful benefit to users or the project
-- ✅ **Duration:** Sustained engagement (not one-off efforts)
-- ✅ **Verifiability:** Activities can be confirmed (links, references, etc.)
-- ✅ **Community Spirit:** Aligns with QGIS values and code of conduct
+### Patvirtinimo kriterijus
+Jūsų paraiška bus vertinama atsižvelgiant į:
+- ✅ **Ryšį:** veikla tiesiogiai remia QGIS ar jo bendruomenę
+- ✅ **Įtaka:** pagalba turi prasmingą naudą naudotojams ar projektui
+- ✅ **Trukmė:** tęstinis įsitraukimas (ne vienkartinės pastangos)
+- ✅ **Patikrinamumas:** veiksmus galima patvirtinti (nuorodos, šaltiniai ir kt.)
+- ✅ **Bendruomenės dvasia:** dera su QGIS vertybėmis ir veiklos dvasia
 
 ____
 ## Tips for a Successful Application
