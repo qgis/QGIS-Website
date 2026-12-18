@@ -123,6 +123,7 @@ The voting members shall be appointed according to the following scheme:
   be one voting community member elected.
 * OSGeo Voting Member: One voting member representing the OSGeo foundation
   put forward by the OSGeo board.
+* No individual can hold more than one Voting Member position at any given time
 
 ### 5.3 Election and eligibility of QGIS User Group voting members
 
@@ -157,11 +158,9 @@ Voting memberships will be valid until:
 * The voting member resigns
 * There is a motion raised from within the voting membership, and passed vote by the
   voting membership to remove the member
-* A voting member gets elected to the PSC in which case voting membership of the
-  new PSC member will be relinquished and a new voting member will be elected in
-  the new PSC member’s place. Outgoing PSC members that were previously voting
-  members will need to be re-elected into the voting membership should they wish to
-  return to their former role.
+* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
+* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
+
 
 ## 6 Sustaining Members
 
@@ -240,9 +239,7 @@ ranks a replacement for the board who shall serve in that position until the nex
 
 On expiration of a PSC member’s term, nominees from within the QGIS Community shall be
 put forward by any QGIS Community Member. The outgoing PSC member shall
-automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If
-an incoming PSC member is a Voting Member, they will relinquish their voting membership
-in the general meeting on joining the PSC.
+automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
 
 Prior to the election, the outgoing PSC determines the total number of seats of the incoming
 committee. QGIS Voting Members shall be allowed a number of votes equal to the number
