@@ -175,6 +175,18 @@ Added 2024
 Added 2026
 
 * Lova Andriarimalala, Madagascar
+  
+* Jürgen Fischer, Germany
+  
+* Kurt Menke, Denmark
+  
+* Hans van der Kwast, the Netherlands
+  
+* Célia Buira, France
+  
+* Emma Hain, Australia
+  
+* Rosa Aguilar, Venezuela & The Netherlands
 
 ### OSGEO Voting Member
   
