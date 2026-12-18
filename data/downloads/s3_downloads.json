@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-18T11:03:30.079101+00:00",
+  "generated_at": "2026-12-18T13:04:15.810774+00:00",
   "statistics": {
-    "total_files": 207452,
-    "total_size": 6828310453065,
+    "total_files": 207493,
+    "total_size": 6829729966144,
     "total_size_formatted": "6.21 TB",
     "by_category": {
       "installer": {
-        "count": 192832,
-        "size": 5745970505365,
+        "count": 192867,
+        "size": 5746658892085,
         "size_formatted": "5.23 TB"
       },
       "other": {
-        "count": 8819,
-        "size": 39176298483,
+        "count": 8822,
+        "size": 39176304171,
         "size_formatted": "36.49 GB"
       },
       "image": {
@@ -28,24 +28,24 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5673,
-        "size": 1043128159896,
-        "size_formatted": "971.49 GB"
+        "count": 5676,
+        "size": 1043859280567,
+        "size_formatted": "972.17 GB"
       }
     },
     "by_extension": {
-      ".deb": 191957,
-      ".gz": 4811,
-      ".dsc": 3848,
+      ".deb": 191992,
+      ".gz": 4812,
+      ".dsc": 3849,
       "no extension": 2299,
-      ".bz2": 859,
+      ".bz2": 861,
       ".sha256sum": 600,
       ".ddeb": 592,
       ".exe": 391,
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-18T11:03:29.981751+00:00"
+    "last_updated": "2026-12-18T13:04:15.710114+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -28284,6 +28284,28 @@
         "category": "other"
       },
       {
+        "key": "qgis-3.44.17.tar.bz2",
+        "name": "qgis-3.44.17.tar.bz2",
+        "path": "",
+        "size": 195532910,
+        "size_formatted": "186.47 MB",
+        "last_modified": "2026-12-18T13:02:11.642000+00:00",
+        "last_modified_timestamp": 1797598931,
+        "extension": ".bz2",
+        "category": "archive"
+      },
+      {
+        "key": "qgis-3.44.17.tar.bz2.sha256",
+        "name": "qgis-3.44.17.tar.bz2.sha256",
+        "path": "",
+        "size": 87,
+        "size_formatted": "87.00 B",
+        "last_modified": "2026-12-18T13:00:53.738000+00:00",
+        "last_modified_timestamp": 1797598853,
+        "extension": ".sha256",
+        "category": "other"
+      },
+      {
         "key": "qgis-3.44.2.tar.bz2",
         "name": "qgis-3.44.2.tar.bz2",
         "path": "",
@@ -28830,6 +28852,28 @@
         "size_formatted": "85.00 B",
         "last_modified": "2026-11-20T13:01:00.049000+00:00",
         "last_modified_timestamp": 1795179660,
+        "extension": ".sha256",
+        "category": "other"
+      },
+      {
+        "key": "qgis-4.4.1.tar.bz2",
+        "name": "qgis-4.4.1.tar.bz2",
+        "path": "",
+        "size": 221683748,
+        "size_formatted": "211.41 MB",
+        "last_modified": "2026-12-18T13:01:30.670000+00:00",
+        "last_modified_timestamp": 1797598890,
+        "extension": ".bz2",
+        "category": "archive"
+      },
+      {
+        "key": "qgis-4.4.1.tar.bz2.sha256",
+        "name": "qgis-4.4.1.tar.bz2.sha256",
+        "path": "",
+        "size": 85,
+        "size_formatted": "85.00 B",
+        "last_modified": "2026-12-18T13:00:53.841000+00:00",
+        "last_modified_timestamp": 1797598853,
         "extension": ".sha256",
         "category": "other"
       },
