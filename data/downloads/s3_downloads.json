@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-18T13:04:15.810774+00:00",
+  "generated_at": "2026-12-18T14:03:32.886622+00:00",
   "statistics": {
-    "total_files": 207493,
-    "total_size": 6829729966144,
+    "total_files": 207532,
+    "total_size": 6832539684014,
     "total_size_formatted": "6.21 TB",
     "by_category": {
       "installer": {
-        "count": 192867,
-        "size": 5746658892085,
+        "count": 192903,
+        "size": 5749154689176,
         "size_formatted": "5.23 TB"
       },
       "other": {
-        "count": 8822,
-        "size": 39176304171,
+        "count": 8824,
+        "size": 39176309794,
         "size_formatted": "36.49 GB"
       },
       "image": {
@@ -28,24 +28,24 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5676,
-        "size": 1043859280567,
-        "size_formatted": "972.17 GB"
+        "count": 5677,
+        "size": 1044173195723,
+        "size_formatted": "972.46 GB"
       }
     },
     "by_extension": {
-      ".deb": 191992,
-      ".gz": 4812,
-      ".dsc": 3849,
+      ".deb": 192027,
+      ".gz": 4813,
+      ".dsc": 3850,
       "no extension": 2299,
       ".bz2": 861,
-      ".sha256sum": 600,
+      ".sha256sum": 601,
       ".ddeb": 592,
       ".exe": 391,
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-18T13:04:15.710114+00:00"
+    "last_updated": "2026-12-18T14:03:32.790977+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -9337,6 +9337,28 @@
                 "last_modified_timestamp": 1795698569,
                 "extension": ".sha256sum",
                 "category": "other"
+              },
+              {
+                "key": "macos/pr/qgis_pr_final-4_4_1.dmg",
+                "name": "qgis_pr_final-4_4_1.dmg",
+                "path": "macos/pr",
+                "size": 1814445613,
+                "size_formatted": "1.69 GB",
+                "last_modified": "2026-12-18T13:26:55.556000+00:00",
+                "last_modified_timestamp": 1797600415,
+                "extension": ".dmg",
+                "category": "installer"
+              },
+              {
+                "key": "macos/pr/qgis_pr_final-4_4_1.sha256sum",
+                "name": "qgis_pr_final-4_4_1.sha256sum",
+                "path": "macos/pr",
+                "size": 87,
+                "size_formatted": "87.00 B",
+                "last_modified": "2026-12-18T13:29:08.676000+00:00",
+                "last_modified_timestamp": 1797600548,
+                "extension": ".sha256sum",
+                "category": "other"
               }
             ]
           }
@@ -9401,10 +9423,10 @@
             "key": "macos/qgis-macos-pr.dmg",
             "name": "qgis-macos-pr.dmg",
             "path": "macos",
-            "size": 1823476927,
-            "size_formatted": "1.70 GB",
-            "last_modified": "2026-11-26T13:09:28.461000+00:00",
-            "last_modified_timestamp": 1795698568,
+            "size": 1814445613,
+            "size_formatted": "1.69 GB",
+            "last_modified": "2026-12-18T13:29:07.703000+00:00",
+            "last_modified_timestamp": 1797600547,
             "extension": ".dmg",
             "category": "installer"
           },
@@ -9425,8 +9447,8 @@
             "path": "macos",
             "size": 87,
             "size_formatted": "87.00 B",
-            "last_modified": "2026-11-26T13:09:31.177000+00:00",
-            "last_modified_timestamp": 1795698571,
+            "last_modified": "2026-12-18T13:29:09.505000+00:00",
+            "last_modified_timestamp": 1797600549,
             "extension": ".sha256sum",
             "category": "other"
           }
