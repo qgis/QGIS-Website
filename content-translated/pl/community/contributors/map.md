@@ -3,7 +3,7 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Explore our global community of QGIS individual contributors
+subtitle: Poznaj naszą światową społeczność indywidualnych współtwórców QGIS
 title: Mapa współtwórców
 type: page
 
@@ -11,19 +11,19 @@ type: page
 {{<content-start >}}
 
 {{<contributors-map >}}
-## About This Map
-This interactive map displays the geographic distribution of QGIS contributors around the world. Each marker represents a contributor, with the size indicating their level of contribution to the project.
+## O tej mapie
+Ta interaktywna mapa pokazuje rozmieszczenie geograficzne współtwórców QGIS na całym świecie. Każdy znacznik reprezentuje jednego współtwórcę, a jego rozmiar wskazuje poziom wkładu tej osoby w projekt.
 ### Funkcje
-- **3D Globe View**: An animated, rotating globe that gradually reveals contributors
-- **Interactive Markers**: Click on any contributor to see detailed contribution statistics
-- **Contribution Categories**: View contributions broken down by thematic areas (Core, Documentation, Websites)
+- **Widok globu 3D**: Animowany, obracający się glob, na którym stopniowo pojawiają się współtwórcy
+- **Interaktywne znaczniki**: Kliknij znacznik dowolnego współtwórcy, aby zobaczyć szczegółowe statystyki jego wkładu
+- **Kategorie wkładu**: Przeglądaj wkład w podziale na obszary tematyczne (rdzeń, dokumentacja, strony internetowe)
 
 ### Źródło danych
-Contributor data is automatically generated from GitHub repositories and includes contributions to:
-- QGIS Core
+Dane o współtwórcach są generowane automatycznie na podstawie repozytoriów GitHub i obejmują ich wkład w:
+- Rdzeń QGIS
 - Dokumentacja QGIS
-- QGIS Websites and related projects
+- Witryny QGIS i powiązane projekty
 
-*Note: Only contributors with publicly available location data are shown on the map.*
+*Uwaga: Na mapie widoczni są tylko współtwórcy, których dane o lokalizacji są publicznie dostępne.*
 
 {{<content-end >}}

@@ -3,9 +3,9 @@ build:
   list: local
   render: odwołanie
 date: '2023-09-20'
-description: Thanks to our generous donors and sustaining members, we are in the wonderful
-  position to be able to further extend…
+description: Dzięki naszym hojnym darczyńcom i członkom wspierającym jesteśmy w tak
+  dobrej sytuacji, że możemy dalej rozszerzać…
 externalLink: https://blog.qgis.org/2023/09/20/qgis-grant-programme-2023-update/
-title: QGIS Grant Programme 2023 Update
+title: Program grantowy QGIS 2023 – aktualizacja
 
 ---

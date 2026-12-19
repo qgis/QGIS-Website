@@ -3,9 +3,9 @@ build:
   list: local
   render: odwołanie
 date: '2024-06-14'
-description: Thanks to generous supporters, we are in the wonderful position to be
-  able to announce that another project is successfully…
+description: Dzięki hojności wspierających nas osób jesteśmy w tak dobrej sytuacji,
+  że możemy ogłosić, iż kolejny projekt z powodzeniem…
 externalLink: https://blog.qgis.org/2024/06/14/qgis-grant-programme-2024-update-no.-2/
-title: QGIS Grant Programme 2024 Update no. 2
+title: Program grantowy QGIS 2024 – aktualizacja nr 2
 
 ---

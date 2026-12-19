@@ -57,6 +57,7 @@ Os membros votantes serão nomeados de acordo com o seguinte esquema:
 * Membros votantes do grupo de usuários QGIS: Um membro votante por grupo de usuários no nível do país do QGIS. Cada grupo de usuários indicará quem será seu membro votante.
 * Membros votantes da comunidade QGIS: Para cada membro votante do grupo de usuários, haverá um membro da comunidade votante eleito.
 * Membro votante da OSGeo: Um membro votante representando a fundação OSGeo apresentada pela diretoria da OSGeo.
+* No individual can hold more than one Voting Member position at any given time
 
 ### 5.3 Eleição e elegibilidade dos membros votantes do Grupo de Usuários do QGIS
 * Somente grupos de usuários em nível de país podem apresentar um membro votante nomeado.
@@ -74,7 +75,8 @@ Membros honoráveis são pessoas individuais que recebem reconhecimento especial
 As filiações de voto serão válidas até:
 * O membro votante renuncia
 * Há uma moção levantada de dentro da filiação votante, e passou a votação pela filiação votante para remover o membro
-* Um membro votante é eleito para o PSC, caso em que a filiação votante do novo membro do PSC será abandonada e um novo membro votante será eleito no lugar do novo membro do PSC. Os membros do PSC de saída que anteriormente eram membros votantes precisarão ser reeleitos para a filiação votante, caso desejem retornar à sua função anterior.
+* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
+* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
 
 ## 6 Membros Mantenedores
 Membros mantenedores são membros que apóiam o QGIS.ORG financeiramente com uma taxa anual de associação. Essa taxa de associação é usada para cobrir despesas de infraestrutura, eventos e outras iniciativas do QGIS.ORG para melhorar o projeto. As taxas de associação ajudam a garantir que a comunidade QGIS e o software que produzimos possam ser mantidos e aprimorados de maneira sustentável. Os membros mantenedores não têm direito a voto (a menos que sejam, simultaneamente, membros votantes, caso em que seus direitos de voto não são afetados).
@@ -118,7 +120,7 @@ Os membros do conselho e do PSC não receberão remuneração por seus serviços
 No caso de um membro do conselho renunciar ao conselho, o CDP deverá propor dentre seus membros um substituto para o conselho que deve servir nessa posição até a próxima assembleia geral ser convocada.
 ## 8 O Comitê Diretor do Projeto (CDP)
 ### 8.1 Eleição dos membros do CDP
-On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, they will relinquish their voting membership in the general meeting on joining the PSC.
+On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
 
 Prior to the election, the outgoing PSC determines the total number of seats of the incoming committee. QGIS Voting Members shall be allowed a number of votes equal to the number of PSC memberships up for election and shall be asked to rank their votes in order of preference. After removing elected Board members from the vote results, PSC memberships shall be awarded on the total vote count, with the nominee receiving the greatest count being awarded PSC membership first and so on in descending order of number of votes received until all PSC memberships have been allocated. A list of currently serving PSC members shall be maintained at: https://qgis.org/community/organisation/
 ### 8.2 Mandato de membros do PSC

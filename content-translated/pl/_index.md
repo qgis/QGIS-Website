@@ -1,8 +1,8 @@
 ---
 AnnouncementEndDate: '2026-12-20'
 AnnouncementLink: project/visual-changelogs/visualchangelog44/
-AnnouncementLinkText: Find out what's new
-AnnouncementTitle: QGIS 4.4 is here!
+AnnouncementLinkText: Sprawdź, co nowego
+AnnouncementTitle: QGIS 4.4 już jest!
 AnnouncementVideoId: _bGc5CPNpNs
 Badge: img/badges/dpg-badge.png
 BadgeLink: https://blog.qgis.org/2025/02/08/qgis-recognized-as-digital-public-good/
@@ -17,14 +17,14 @@ draft: false
 heroLogo: img/logosign.svg
 heroSize: is-medium
 subtitle: Narzędzi do wizualizacji przestrzennych i podejmowania decyzji  dla każdego
-title: Spatial without Compromise
+title: Przestrzeń bez kompromisów
 type: page
 
 ---
-{{<feature title="Twórz mapy" link="project/overview/maps/" text="Explore QGIS's exceptional cartographic design features to craft outstanding maps for desktop, mobile, cloud, and print media." col-title-1="Class-leading cartography" col-text-1="Experience QGIS's extensive set of design options to bring your maps to life." col-title-2="Professional map production" col-text-2="Use the intuitive layout designer to produce high-quality, large-format print maps." col-title-3="Powerful reporting tools" col-text-3="Create atlases and reports including maps and tabular content." img="img/main-create.webp" order=1 >}}
+{{<feature title="Twórz mapy" link="project/overview/maps/" text="Poznaj wyjątkowe funkcje projektowania kartograficznego w QGIS, aby tworzyć znakomite mapy na komputery, urządzenia mobilne, do chmury i do druku." col-title-1="Kartografia najwyższej klasy" col-text-1="Wypróbuj bogaty zestaw opcji projektowania w QGIS, aby ożywić swoje mapy." col-title-2="Profesjonalne tworzenie map" col-text-2="Użyj intuicyjnego projektanta układów, aby tworzyć wysokiej jakości wielkoformatowe mapy do druku." col-title-3="Zaawansowane narzędzia raportowania" col-text-3="Twórz atlasy i raporty zawierające mapy oraz treści tabelaryczne." img="img/main-create.webp" order=1 >}}
 
-{{<feature title="Edit layers" text="Harness the unmatched capabilities of powerful digitizing and construction tools." col-title-1="Exceptional digitizing proficiency" col-text-1="Craft and edit points, lines, polygons, and meshes with precision." col-title-2="Advanced construction tools" col-text-2="Build geometries with curves, CAD-like tools, and an extensive range of geometry transformations." col-title-3="Highly customizable forms" col-text-3="Create user-friendly forms using our form designer." img="img/main-edit.webp" order=2 >}}
+{{<feature title="Edytuj warstwy" text="Wykorzystaj niezrównane możliwości zaawansowanych narzędzi do digitalizacji i konstruowania geometrii." col-title-1="Wyjątkowe możliwości digitalizacji" col-text-1="Precyzyjnie twórz i edytuj punkty, linie, poligony i siatki." col-title-2="Zaawansowane narzędzia konstrukcyjne" col-text-2="Twórz geometrie za pomocą krzywych, narzędzi typu CAD i szerokiego zakresu transformacji geometrii." col-title-3="Formularze o szerokich możliwościach dostosowania" col-text-3="Twórz formularze przyjazne dla użytkownika za pomocą naszego projektanta formularzy." img="img/main-edit.webp" order=2 >}}
 
-{{<feature title="Process and analyze" text="Benefit from state-of-the-art analysis tools seamlessly integrated into our toolbox." col-title-1="Comprehensive analysis toolset" col-text-1="Uncover insights from your data with our comprehensive array of analysis tools." col-title-2="Automated analysis workflows" col-text-2="Visually combine analysis tools to create easily reproducible workflows." col-title-3="Extensible analysis environment" col-text-3="Explore a diverse ecosystem of third-party analysis tools for expanded capabilities." img="img/main-analyze.webp" order=3 >}}
+{{<feature title="Przetwarzaj i analizuj" text="Korzystaj z najnowocześniejszych narzędzi analizy, które stanowią integralną część naszego zestawu narzędzi." col-title-1="Wszechstronny zestaw narzędzi analizy" col-text-1="Wydobywaj wiedzę ze swoich danych dzięki naszemu wszechstronnemu zestawowi narzędzi analizy." col-title-2="Zautomatyzowane procesy analityczne" col-text-2="Łącz graficznie narzędzia analizy, aby tworzyć łatwo odtwarzalne procesy analityczne." col-title-3="Rozszerzalne środowisko analiz" col-text-3="Poznaj różnorodny ekosystem narzędzi analitycznych innych dostawców, aby zyskać dodatkowe możliwości." img="img/main-analyze.webp" order=3 >}}
 
-{{<feature title="Share maps" text="QGIS provides an equal-access platform for everyone to share their results." col-title-1="Industry-leading format support" col-text-1="Conquer data integration challenges with support for various data sources and formats." col-title-2="Standards and interoperability" col-text-2="Amplify your impact by exploring, utilizing, and creating web services based on industry standards." col-title-3="Publikuj swoje prace" col-text-3="Rozszerz QGIS do chmury i na urządzenia mobilne, dla szerszego dostępu" img="img/main-share.webp" order=4 >}}
+{{<feature title="Udostępniaj mapy" text="QGIS zapewnia wszystkim równy dostęp do platformy umożliwiającej udostępnianie własnych wyników." col-title-1="Wiodąca w branży obsługa formatów" col-text-1="Pokonaj trudności związane z integracją danych dzięki obsłudze różnych źródeł i formatów danych." col-title-2="Standardy i interoperacyjność" col-text-2="Zwiększ wpływ swojej pracy, poznając, wykorzystując i tworząc usługi sieciowe oparte na standardach branżowych." col-title-3="Publikuj swoje prace" col-text-3="Rozszerz QGIS do chmury i na urządzenia mobilne, dla szerszego dostępu" img="img/main-share.webp" order=4 >}}

@@ -8,11 +8,11 @@ type: page
 ---
 {{<content-start >}}
 # Sponsorzy
-Donations can be of any amount, via our bank account, Stripe or Paypal (information available at [Donations]({{< ref "/funding/donate.md" >}}) page). Even a small donation can make a difference and help to reach important project goals!
+Darowizny można przekazywać w dowolnej kwocie na nasze konto bankowe, przez Stripe lub Paypal (informacje są dostępne na stronie [Darowizny]({{< ref "/funding/donate.md" >}})). Nawet niewielka darowizna może mieć znaczenie i pomóc w osiągnięciu ważnych celów projektu!
 
-If you wish to send us a larger donation, you are strongly encouraged to use the bank account or stripe (if you want to do credit card payments) rather than PayPal (they have higher payment fees and an unnecessary currency conversion is involved). Please contact [finance@qgis.org](mailto:finance@qgis.org) if you want to pay larger amounts with credit cards through Stripe. We can send you a payment link and/or invoice.
+Jeśli chcesz przekazać nam większą darowiznę, zdecydowanie zachęcamy do skorzystania z konta bankowego lub Stripe (w przypadku płatności kartą kredytową) zamiast PayPal (pobiera wyższe opłaty za płatności i wiąże się z niepotrzebnym przewalutowaniem). Skontaktuj się z nami pod adresem [finance@qgis.org](mailto:finance@qgis.org), jeśli chcesz wpłacić większą kwotę kartą kredytową przez Stripe. Możemy przesłać ci link do płatności i/lub fakturę.
 
-Donations to QGIS are tax-deductible in several countries. Please refer to your local tax office for details.
+W kilku krajach darowizny na rzecz QGIS można odliczyć od podatku. O szczegóły zapytaj w swoim urzędzie skarbowym.
 
 {{<donors >}}
 

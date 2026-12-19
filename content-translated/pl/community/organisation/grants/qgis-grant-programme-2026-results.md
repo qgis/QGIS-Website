@@ -3,9 +3,9 @@ build:
   list: local
   render: odwołanie
 date: '2026-05-17'
-description: We are extremely pleased to announce the nine funded proposals for our
-  2026 QGIS.ORG grant programme. Funding for the programme…
+description: Z ogromną przyjemnością przedstawiamy dziewięć wniosków dofinansowanych
+  w ramach naszego programu grantowego QGIS.ORG na 2026 rok. Finansowanie programu…
 externalLink: https://blog.qgis.org/2026/05/17/qgis-grant-programme-2026-results/
-title: QGIS Grant Programme 2026 Results
+title: Program grantowy QGIS 2026 – wyniki
 
 ---

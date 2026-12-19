@@ -3,9 +3,9 @@ build:
   list: local
   render: odwołanie
 date: '2019-06-30'
-description: We are extremely pleased to announce the winning proposals for our 2019
-  QGIS.ORG grant programme. Funding for the programme was…
+description: Z ogromną przyjemnością ogłaszamy zwycięskie wnioski w naszym programie
+  grantowym QGIS.ORG na 2019 rok. Finansowanie programu było…
 externalLink: https://blog.qgis.org/2019/06/30/qgis-grant-programme-2019-results/
-title: QGIS Grant Programme 2019 Results
+title: Wyniki programu grantowego QGIS na 2019 rok
 
 ---

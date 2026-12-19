@@ -10,13 +10,13 @@ type: list
 ---
 {{<content-start >}}
 # Spotkania
-Since 2009 the QGIS community has been organizing developer and user meetings around the world.
+Od 2009 roku społeczność QGIS organizuje spotkania programistów i użytkowników na całym świecie.
 
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-### QGIS User Conference 2026
-When: 5-7 October 2026 Where: Switzerland
+### Konferencja Użytkowników QGIS 2026
+Kiedy: 5-7 października 2026 Gdzie: Szwajcaria
 
 {{<button class="is-primary1" link="https://conference.qgis.org/" text="Czytaj więcej" >}}
 
@@ -36,7 +36,7 @@ When: 5-7 October 2026 Where: Switzerland
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### Spotkania programistów
-[Go to meetings](dev_meetings)
+[Przejdź do spotkań](dev_meetings)
 
 {{<rich-content-end >}}
 
@@ -49,8 +49,8 @@ When: 5-7 October 2026 Where: Switzerland
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
-### Users Meetings
-[Go to meetings](user_meetings)
+### Spotkania użytkowników
+[Przejdź do spotkań](user_meetings)
 
 {{<rich-content-end >}}
 
@@ -63,8 +63,8 @@ When: 5-7 October 2026 Where: Switzerland
 {{<rich-box-start icon="💁" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Do you want to organize a new meeting?
-The organization of events happens on the [QGIS wiki](https://github.com/qgis/QGIS/wiki#qgis-hackfests).
+##### Chcesz zorganizować nowe spotkanie?
+Wydarzenia organizowane są na [wiki QGIS](https://github.com/qgis/QGIS/wiki#qgis-hackfests).
 
 {{<rich-content-end >}}
 

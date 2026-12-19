@@ -3,9 +3,9 @@ build:
   list: local
   render: odwołanie
 date: '2016-10-04'
-description: We are extremely pleased to announce the winning proposals for our 2016
-  QGIS.ORG grant programme. Funding for the programme was…
+description: Z ogromną przyjemnością ogłaszamy zwycięskie wnioski w naszym programie
+  grantowym QGIS.ORG na 2016 rok. Finansowanie programu było…
 externalLink: https://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/
-title: Winning QGIS Grant Proposals for 2016
+title: Zwycięskie wnioski o granty QGIS na 2016 rok
 
 ---

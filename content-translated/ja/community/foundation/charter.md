@@ -57,6 +57,7 @@ QGIS.ORGは、QGISのユーザーと開発者の世界的な協会です。QGIS.
 * QGISユーザーグループ投票会員：QGIS国レベルユーザーグループごとに1人の投票会員。各ユーザーグループは、投票会員が誰であるかを指名します。
 * QGISコミュニティ投票会員：各ユーザーグループの投票会員について、投票するコミュニティ会員が1名選出されます。
 * OSGeo投票会員：OSGeo理事会が提出したOSGeo財団を代表する1名の投票会員。
+* No individual can hold more than one Voting Member position at any given time
 
 ### 5.3 QGISユーザーグループの投票会員の選挙と適格性
 * 国レベルのユーザーグループのみが、指定された投票会員を提出することができます。
@@ -74,7 +75,8 @@ QGIS.ORGは、QGISのユーザーと開発者の世界的な協会です。QGIS.
 投票会員資格は、以下の日まで有効です。
 * 投票会員が辞任
 * 投票会員資格の中から提起された動議があり、投票会員による投票を通過してその会員を除名した
-* 投票会員がPSCに選出された場合、その新しいPSC会員の投票会員資格は棄却され、その新しいPSC会員の場所に新しい投票会員が選出されます。以前に投票会員であった辞任するPSC会員は、元の役割に戻ることを希望する場合は、投票会員に再選される必要があります。
+* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
+* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
 
 ## 6 維持会員
 維持会員は、年会費でQGIS.ORGを財政的に支援する会員です。この会費は、プロジェクトを改善するためのQGIS.ORGインフラストラクチャー、イベントおよびその他のイニシアチブの費用を賄うために使用されます。会費は、QGISコミュニティと私たちが作り出すソフトウェアが持続可能な方法で維持され改善されることを確実にするのを助けます。維持会員には議決権がありません（同時に投票会員である場合、議決権に影響はありません）。
@@ -118,7 +120,7 @@ QGIS.ORGは世界規模のプロジェクトであり、さまざまな企業、
 理事会メンバーが理事会を辞任した場合、PSCは、次のAGMが召集されるまでその役職を務める理事会の代わりに、その職位の中から推薦するものとします。
 ## 8 プロジェクト運営委員会（PSC）
 ### 8.1 PSC会員の選挙
-PSC 会員の任期が満了した場合、任意の QGIS コミュニティ会員によりQGISコミュニティの中から候補者が推薦されるものとします。退任する PSC 会員は、PSC会員を務めることを希望しない限り、自動的に推薦を受けるものとします。次期 PSC会員が投票会員である場合は、PSC に加わる際の総会において投票会員権を放棄します。
+On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
 
 選挙前に、退任するPSCは次の委員会の総席数を決定します。QGIS投票会員は、選挙に出るPSCメンバーシップの数と同じ数の投票権を持ち、優先順位で投票を順位付けするよう求められるものとします。選出された理事を投票結果から除外した後、PSC会員の地位は総投票数に基づいて授与されます。最も多くの投票を受けた候補者が最初にPSC会員の地位を受け取り、以降は受け取った投票数の降順で全てのPSC会員の地位が割り当てられるまで順次授与されます。現在のPSC会員のリストは次の場所で管理されるものとします：https://qgis.org/community/organisation/
 ### 8.2 PSCの会員規約

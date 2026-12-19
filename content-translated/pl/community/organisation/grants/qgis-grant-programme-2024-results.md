@@ -3,9 +3,9 @@ build:
   list: local
   render: odwołanie
 date: '2024-05-01'
-description: 'We are extremely pleased to announce the 5 winning proposals for our
-  2024 QGIS.ORG grant programme: QEP#289 Authentication system revision…'
+description: 'Z ogromną przyjemnością ogłaszamy 5 zwycięskich wniosków w naszym programie
+  grantowym QGIS.ORG na 2024 rok: QEP#289 Zmiany w systemie uwierzytelniania…'
 externalLink: https://blog.qgis.org/2024/05/01/qgis-grant-programme-2024-results/
-title: QGIS Grant Programme 2024 Results
+title: Program grantowy QGIS 2024 – wyniki
 
 ---

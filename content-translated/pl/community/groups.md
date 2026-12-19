@@ -10,15 +10,15 @@ type: page
 ---
 {{<content-start >}}
 # Grupy użytkowników
-Local user groups bring QGIS users together in their own country and language. They run meetings, share know how and help shape QGIS. This page explains how a group works and how to start one.
+Lokalne grupy użytkowników zrzeszają użytkowników QGIS w ich krajach i językach. Organizują spotkania, dzielą się wiedzą i pomagają kształtować QGIS. Na tej stronie opisano, jak działa taka grupa i jak ją założyć.
 
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Find a group near you
-Search the groups by name, country or continent. Switch between cards and a sortable table.
+## Znajdź grupę w swojej okolicy
+Wyszukuj grupy według nazwy, kraju lub kontynentu. Przełączaj się między widokiem kart a tabelą z możliwością sortowania.
 
-{{<button class="is-success" link="/community/groups/list/" text="Browse the list" >}}
+{{<button class="is-success" link="/community/groups/list/" text="Przeglądaj listę" >}}
 
 {{<rich-content-end >}}
 
@@ -33,10 +33,10 @@ Search the groups by name, country or continent. Switch between cards and a sort
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## See the groups on a map
-Every highlighted country has a local group. Select a logo to meet the group.
+## Zobacz grupy na mapie
+W każdym wyróżnionym kraju działa lokalna grupa. Wybierz logo, aby poznać grupę.
 
-{{<button class="is-success" link="/community/groups/map/" text="Open the map" >}}
+{{<button class="is-success" link="/community/groups/map/" text="Otwórz mapę" >}}
 
 {{<rich-content-end >}}
 
@@ -49,44 +49,44 @@ Every highlighted country has a local group. Select a logo to meet the group.
 {{<rich-box-end >}}
 ## Cele grupy użytkowników
 * Organizacja spotkań użytkowników
-* Coordination of development, with an emphasis on regional/national standards and requirements
-* QGIS information dissemination: meetings, articles in GIS magazines, QGIS information in social media, GIS discussion boards, etc.
+* Koordynowanie rozwoju ze szczególnym uwzględnieniem regionalnych/krajowych standardów i wymagań
+* Rozpowszechnianie informacji o QGIS: spotkania, artykuły w czasopismach GIS, informacje o QGIS w mediach społecznościowych, fora dyskusyjne GIS itp.
 * Zbieranie lokalnych przykładów użycia QGIS
-* Sponsoring: local user groups are encouraged to collect reasonable annual membership fees (depending on the country). These collected funds can be used to fund the development of relevant features, help with bug-fixing or as a donation to the international QGIS project.
-* Establishment of interest groups, e.g. surveying, urban planning, server/web client, etc.
-* Initialization/coordination of application modules, e.g. surveying, urban planning, server/web client, etc.
-* Electing a representative to act as a [QGIS Voting Member]({{< ref "/community/organisation#voting-members" >}})
+* Wsparcie finansowe: zachęca się lokalne grupy użytkowników do pobierania rocznych składek członkowskich w rozsądnej wysokości (zależnie od kraju). Zebrane środki można przeznaczyć na finansowanie rozwoju istotnych funkcji, wsparcie usuwania błędów lub darowiznę na rzecz międzynarodowego projektu QGIS.
+* Tworzenie grup tematycznych, np. zajmujących się geodezją, urbanistyką, serwerem/klientem WWW itp.
+* Uruchamianie/koordynowanie modułów aplikacji, np. z zakresu geodezji, urbanistyki, serwera/klienta internetowego itp.
+* Wybór przedstawiciela pełniącego funkcję [członka QGIS z prawem głosu]({{< ref "/community/organisation#voting-members" >}})
 
 ## Ogólne założenia/rekomendacje
-* local user groups should stay vendor/company neutral
-* establish democratic structures for the local steering committee, voting and making important decisions
-* stay transparent, especially if you deal with membership-fees and how you spend them
+* lokalne grupy użytkowników powinny zachowywać neutralność wobec dostawców i firm
+* ustanówcie demokratyczne struktury lokalnego komitetu sterującego oraz zasady głosowania i podejmowania ważnych decyzji
+* działajcie przejrzyście, zwłaszcza jeśli pobieracie składki członkowskie i decydujecie o ich wydatkowaniu
 * okresowe informowanie projektu międzynarodowego o podejmowanych działaniach lokalnych
 
 ## Organizacja
-Depending on your country, a smaller legal entity, e.g. an association or non-profit organisation, can be established. Depending on local legislation, such an entity implies that you meet at least once per year (general assembly), publish a yearly report and make the financial report available to your members. Often it also implies the creation of statutes.
+W zależności od kraju możecie utworzyć niewielki podmiot prawny, np. stowarzyszenie lub organizację non-profit. Zależnie od lokalnych przepisów prowadzenie takiego podmiotu wiąże się z obowiązkiem spotykania się co najmniej raz w roku (walne zgromadzenie), publikowania rocznego raportu i udostępniania członkom raportu finansowego. Często wymaga też opracowania statutu.
 
 Statuty szwajcarskiej grupy użytkowników QGIS mogą posłużyć jako przykład:
-* German (master): [https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf](https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf)
-* French (translation): [https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf](https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf)
+* Niemiecki (wersja źródłowa): [https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf](https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf)
+* Francuski (tłumaczenie): [https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf](https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf)
 
 Wzory podania o członkostwo:
-* German: [https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf](https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf)
-* French: [https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf](https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf)
+* Niemiecki: [https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf](https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf)
+* Francuski: [https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf](https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf)
 
-You can use these statutes and membership application forms as a reference and change them as needed for your local situation.
+Możecie wykorzystać te statuty i formularze zgłoszeń członkowskich jako wzór i dostosować je do lokalnych warunków.
 ## Domena narodowa qgis.xx
-User groups can register their local country domains, e.g. qgis.ch or qgis.uk. If the domain is already taken by another organization, company or person, please negotiate if you can transfer the owner to the local QGIS user group. The QGIS international project has registered [QGIS as a trademark](../organisation/guidelines), which should help you during your negotiations.
+Grupy użytkowników mogą rejestrować domeny krajowe, np. qgis.ch lub qgis.uk. Jeśli domena jest już zajęta przez inną organizację, firmę lub osobę, podejmijcie negocjacje w sprawie możliwości przeniesienia praw do niej na lokalną grupę użytkowników QGIS. Międzynarodowy projekt QGIS zarejestrował [QGIS jako znak towarowy](../organisation/guidelines), co powinno pomóc wam w negocjacjach.
 ## Strona internetowa
-Your local user group website should be used to publish any material in relation to the information and management of the user group. Examples include the user meetings, case study, shared material, discussion boards, etc. Public material should be available without login requirements (e.g. do not require interested people to be a member of a social media network like Facebook or Google+). Usage of social media is recommended but should not be the only channel of information. RSS feeds should be made available at the Website of the QGIS user group.
+Witryna waszej lokalnej grupy użytkowników powinna służyć do publikowania wszelkich materiałów związanych z informowaniem o grupie i zarządzaniem nią. Przykłady obejmują spotkania użytkowników, studia przypadków, udostępniane materiały, fora dyskusyjne itp. Materiały publiczne powinny być dostępne bez konieczności logowania (np. nie należy wymagać od zainteresowanych osób posiadania konta w serwisie społecznościowym takim jak Facebook czy Google+). Korzystanie z mediów społecznościowych jest zalecane, ale nie powinny one być jedynym kanałem informacyjnym. W witrynie grupy użytkowników QGIS należy udostępnić kanały RSS.
 
-Good luck with organizing your local user group! Please inform the international QGIS team by registering at the QGIS community list and reporting about your progress. Please do not hesitate to ask questions regarding the establishment and maintenance of your local user group.
-## Starter pack
-### QGIS.org subdomain hosting
-User groups are encouraged to use the official QGIS.org branding and host the user group's website on a QGIS.org subdomain (e.g., `sweden.qgis.org`), you can utilize the provided template repository at [https://github.com/qgis/QGIS-User-Group-Website](https://github.com/qgis/QGIS-User-Group-Website). This option ensures consistency with the main QGIS website design. Please carefully read and follow the setup instructions provided in the repository.
-### QGIS News Feed submission access
-Local user groups can request access to the [QGIS News Feed system](https://feed.qgis.org), which allows you to submit news entries (such as events, crowdfunding campaigns, meetups, or announcements) that will appear in the QGIS news section once approved by moderators. This is an excellent way to share your group's activities with the global QGIS community.
-### Template for local country domain qgis.xx
-If you do not wish to use the QGIS.org subdomain hosting you can design your website using the template provided at [https://github.com/qgis/qgis-template.github.io](https://github.com/qgis/qgis-template.github.io) or create your own from scratch.
+Powodzenia w organizowaniu lokalnej grupy użytkowników! Prosimy o kontakt z międzynarodowym zespołem QGIS poprzez zapisanie się na listę społeczności QGIS i informowanie o postępach. Zachęcamy do zadawania pytań dotyczących zakładania i prowadzenia lokalnej grupy użytkowników.
+## Pakiet startowy
+### Hosting w subdomenie QGIS.org
+Zachęcamy grupy użytkowników do korzystania z oficjalnej identyfikacji wizualnej QGIS.org i hostowania strony internetowej grupy w subdomenie QGIS.org (np. `sweden.qgis.org`). Możecie skorzystać z udostępnionego repozytorium szablonu pod adresem [https://github.com/qgis/QGIS-User-Group-Website](https://github.com/qgis/QGIS-User-Group-Website). To rozwiązanie zapewnia spójność z wyglądem głównej strony internetowej QGIS. Uważnie przeczytajcie instrukcje konfiguracji zamieszczone w repozytorium i postępujcie zgodnie z nimi.
+### Dostęp do zgłaszania aktualności QGIS
+Lokalne grupy użytkowników mogą poprosić o dostęp do [systemu aktualności QGIS](https://feed.qgis.org), który umożliwia zgłaszanie wpisów (takich jak informacje o wydarzeniach, kampaniach finansowania społecznościowego, spotkaniach czy ogłoszenia). Po zatwierdzeniu przez moderatorów wpisy pojawią się w sekcji aktualności QGIS. To doskonały sposób na informowanie światowej społeczności QGIS o działaniach waszej grupy.
+### Szablon dla lokalnej domeny krajowej qgis.xx
+Jeśli nie chcecie korzystać z hostingu w subdomenie QGIS.org, możecie zaprojektować swoją stronę przy użyciu szablonu dostępnego pod adresem [https://github.com/qgis/qgis-template.github.io](https://github.com/qgis/qgis-template.github.io) lub stworzyć własną od podstaw.
 
 {{<content-end >}}

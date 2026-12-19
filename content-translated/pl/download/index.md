@@ -14,18 +14,18 @@ type: page
 {{<rich-box-start mode="html" layoutClass="has-right" id="donate-prompt" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-## Before download starts
-Our software is, and always will be, available free of charge if downloaded from QGIS.org.
+## Zanim rozpocznie się pobieranie
+Nasze oprogramowanie jest i zawsze będzie dostępne bezpłatnie, jeśli pobierzesz je z QGIS.org.
 
-The project is a result of a huge effort and social contribution from many community members who volunteer their time and expertise. In addition, many businesses, government agencies and commercial entities have contributed to the development of QGIS. They do this either to ensure that QGIS meets their specific needs or to contribute to and accelerate the huge social impact that is realised by making a tool such as QGIS freely available. Our goal is the betterment of society through informed spatial decision making. If you are able, we gently request that you support our work.
+Projekt jest rezultatem ogromnego wysiłku i społecznego zaangażowania wielu członków społeczności, którzy dobrowolnie poświęcają swój czas i dzielą się wiedzą. Ponadto do rozwoju QGIS przyczyniło się wiele firm, agencji rządowych i podmiotów komercyjnych. Robią to, aby zapewnić, że QGIS spełnia ich konkretne potrzeby, lub by wspierać i przyspieszać ogromne zmiany społeczne, jakie umożliwia bezpłatne udostępnianie narzędzia takiego jak QGIS. Naszym celem jest poprawa życia społeczeństwa dzięki podejmowaniu świadomych decyzji dotyczących przestrzeni. Jeśli masz taką możliwość, uprzejmie prosimy o wsparcie naszej pracy.
 
-Whether you choose to donate or not, we hope that you enjoy using our labour of love and encourage you to share and spread your downloaded copy far and wide so that others may enjoy it too.
+Niezależnie od tego, czy zdecydujesz się przekazać darowiznę, mamy nadzieję, że korzystanie z owocu naszej pracy z pasji sprawi ci przyjemność. Zachęcamy do dzielenia się pobraną kopią i jej szerokiego rozpowszechniania, aby inni również mogli się nią cieszyć.
 
-Our very best regards!
+Serdecznie pozdrawiamy!
 
 {{<paragraph-start textClasses="is-size-7 has-text-weight-medium" >}}
 
-Donations to QGIS might be tax-deductible in some countries. Please refer to your local tax office for details. If you want to tax-deduct as a German company or organization, please donate through the [German QGIS user group](https://qgis.de/doku.php/verein/spenden). They can issue a payment confirmation as a tax-exempt German association.
+Darowizny na rzecz QGIS mogą w niektórych krajach podlegać odliczeniu od podatku. Szczegółowe informacje uzyskasz w lokalnym urzędzie skarbowym. Jeśli chcesz skorzystać z odliczenia jako niemiecka firma lub organizacja, przekaż darowiznę za pośrednictwem [niemieckiej grupy użytkowników QGIS](https://qgis.de/doku.php/verein/spenden). Jako niemieckie stowarzyszenie zwolnione z podatku może ona wystawić potwierdzenie wpłaty.
 
 {{<paragraph-end >}}
 
@@ -51,9 +51,9 @@ Donations to QGIS might be tax-deductible in some countries. Please refer to you
 ## macOS
 {{<download-macos >}}
 
-Official All-in-one, signed and notarized installers for macOS. [Learn more]({{< ref "resources/installation-guide#binary-packages-installers" >}}).
+Oficjalne, podpisane i poddane notaryzacji instalatory typu „wszystko w jednym” dla macOS. [Dowiedz się więcej]({{< ref "resources/installation-guide#binary-packages-installers" >}}).
 
-Alternatively, it is also possible to install QGIS via MacPorts, see the [MacPorts Installing Instructions]({{< ref "resources/installation-guide/#macports" >}})
+QGIS można również zainstalować za pomocą MacPorts — zobacz [instrukcje instalacji przez MacPorts]({{< ref "resources/installation-guide/#macports" >}})
 
 {{<platform-content-end >}}
 
@@ -61,7 +61,7 @@ Alternatively, it is also possible to install QGIS via MacPorts, see the [MacPor
 
 {{<platform-content-start platform="linux" >}}
 ## Linux
-GNU/Linux is a Free operating system built on the same principles that QGIS is built on. We provide installers for many flavors of GNU/Linux binary packages (including rpm and deb packages). Please select your choice of distro below:
+GNU/Linux to wolny system operacyjny oparty na tych samych zasadach co QGIS. Udostępniamy instalatory w wielu formatach pakietów binarnych dla systemu GNU/Linux (w tym pakiety rpm i deb). Wybierz poniżej swoją dystrybucję:
 - [Debian/Ubuntu]({{< ref "resources/installation-guide#debian--ubuntu" >}})
 - [Fedora]({{< ref "resources/installation-guide#fedora" >}})
 - [NixOS]({{< ref "resources/installation-guide#nixos" >}})
@@ -72,43 +72,43 @@ GNU/Linux is a Free operating system built on the same principles that QGIS is b
 - [Flatpak]({{< ref "resources/installation-guide#flatpak" >}})
 - [Spack]({{< ref "resources/installation-guide#spack" >}})
 
-[Linux Installation Instructions]({{< ref "resources/installation-guide#linux" >}})
+[Instrukcje instalacji w systemie Linux]({{< ref "resources/installation-guide#linux" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="bsd" >}}
 ## BSD
-[BSD Installation Instructions]({{< ref "resources/installation-guide#freebsd" >}})
+[Instrukcje instalacji w systemie BSD]({{< ref "resources/installation-guide#freebsd" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="container" >}}
-## Container Images
-[Container Images Installation Instructions]({{< ref "resources/installation-guide#container-images" >}})
+## Obrazy kontenerów
+[Instrukcje instalacji obrazów kontenerów]({{< ref "resources/installation-guide#container-images" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="mobile" >}}
-## Mobile and tablet
+## Urządzenia mobilne i tablety
 {{<mobile-downloads >}}
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="source" >}}
-## Source Code
-QGIS is open source software available under the terms of the **GNU General Public License** meaning that its source code can be downloaded through 'tarballs' or the git repository.
+## Kod źródłowy
+QGIS jest otwartym oprogramowaniem dostępnym na warunkach **Powszechnej Licencji Publicznej GNU**, co oznacza, że jego kod źródłowy można pobrać w postaci 'archiwów tar' lub z repozytorium git.
 
-QGIS Source Code is available [here (latest release)](/downloads/qgis-latest.tar.bz2) and [here (long term release)](/downloads/qgis-latest-ltr.tar.bz2)
+Kod źródłowy QGIS jest dostępny [tutaj (najnowsze wydanie)](/downloads/qgis-latest.tar.bz2) i [tutaj (wydanie z długoterminowym wsparciem)](/downloads/qgis-latest-ltr.tar.bz2)
 
-Refer to the installation guide on how to compile QGIS from source for the different platforms: [here](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
+Zapoznaj się z instrukcją instalacji, aby dowiedzieć się, jak skompilować QGIS z kodu źródłowego na różnych platformach: [tutaj](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
 
-You can also obtain the source code by cloning or forking our [GitHub repository](https://github.com/qgis/QGIS).
+Możesz też uzyskać kod źródłowy, klonując nasze [repozytorium GitHub](https://github.com/qgis/QGIS) lub tworząc jego fork.
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="example" >}}
-## Example Datasets
-For testing and learning purposes, [a sample dataset is available](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), which contains collections of data from different sources and in different formats.
+## Przykładowe zestawy danych
+Do testów i nauki [dostępny jest przykładowy zestaw danych](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), który zawiera zbiory danych z różnych źródeł i w różnych formatach.
 
 {{<platform-content-end >}}
 

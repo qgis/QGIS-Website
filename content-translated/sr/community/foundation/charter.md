@@ -57,6 +57,7 @@ Ova tri organa postoje da bi podržavala i predstavljala širu zajednicu QGIS-a.
 * Članovi sa pravom glasa iz korisničkih grupa QGIS-a: jedan član sa pravom glasa po nacionalnoj korisničkoj grupi QGIS-a. Svaka korisnička grupa predlaže svog člana sa pravom glasa.
 * Članovi sa pravom glasa iz zajednice QGIS-a: za svakog člana sa pravom glasa iz korisničke grupe bira se jedan član sa pravom glasa iz zajednice.
 * Član sa pravom glasa iz OSGeo-a: jedan član koji predstavlja fondaciju OSGeo, koga predlaže izvršni odbor OSGeo-a.
+* No individual can hold more than one Voting Member position at any given time
 
 ### 5.3 Izbor i uslovi za članove sa pravom glasa iz korisničkih grupa QGIS-a
 * Samo korisničke grupe na nacionalnom nivou mogu predložiti člana sa pravom glasa.
@@ -74,7 +75,8 @@ Počasni članovi su pojedinci kojima se odaje posebno priznanje za izuzetna dos
 Članstvo sa pravom glasa važi dok:
 * Član sa pravom glasa ne podnese ostavku
 * Članovi sa pravom glasa ne podnesu i izglasaju predlog za isključenje tog člana
-* Član sa pravom glasa ne bude izabran u PSC; u tom slučaju prestaje njegovo prethodno članstvo sa pravom glasa i na njegovo mesto bira se novi član. Bivši članovi PSC-a koji su ranije bili članovi sa pravom glasa moraju ponovo biti izabrani ako žele da se vrate na svoju prethodnu ulogu.
+* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
+* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
 
 ## 6 Članovi koji pružaju finansijsku podršku
 Članovi koji pružaju finansijsku podršku podržavaju QGIS.ORG godišnjom članarinom. Članarina se koristi za pokrivanje troškova infrastrukture QGIS.ORG, događaja i drugih inicijativa za unapređenje projekta. Članarine pomažu da se zajednica QGIS-a i softver koji stvaramo održavaju i unapređuju na održiv način. Ovi članovi nemaju pravo glasa, osim ako istovremeno nisu i članovi sa pravom glasa, u kom slučaju njihovo pravo glasa ostaje nepromenjeno.
@@ -118,7 +120,7 @@ Izvršni odbor mora imati najmanje sledeće funkcije:
 Ako član izvršnog odbora podnese ostavku, PSC predlaže zamenu iz svojih redova koja tu funkciju obavlja do sazivanja sledeće godišnje skupštine.
 ## 8 Upravni odbor projekta (PSC)
 ### 8.1 Izbor članova PSC-a
-Po isteku mandata člana PSC-a, svaki član zajednice QGIS-a može predložiti kandidate iz zajednice. Odlazeći član PSC-a automatski se kandiduje, osim ako više ne želi da obavlja tu dužnost. Ako je novi član PSC-a prethodno bio član skupštine sa pravom glasa, njegovim ulaskom u PSC to članstvo prestaje.
+On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
 
 Pre izbora odlazeći PSC određuje ukupan broj mesta u novom odboru. Članovi QGIS-a sa pravom glasa imaju onoliko glasova koliko se članova PSC-a bira i rangiraju svoje glasove prema redosledu prvenstva. Nakon uklanjanja izabranih članova izvršnog odbora iz rezultata glasanja, mesta u PSC-u dodeljuju se prema ukupnom broju glasova: prvo kandidatu sa najviše glasova, a zatim ostalima po opadajućem broju glasova, dok se sva mesta ne popune. Spisak aktuelnih članova PSC-a održava se na adresi: https://qgis.org/community/organisation/
 ### 8.2 Mandati članova PSC-a

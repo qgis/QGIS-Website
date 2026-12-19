@@ -3,7 +3,7 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Recognizing the amazing people and organizations that make QGIS possible
+subtitle: Wyrazy uznania dla niezwykłych osób i organizacji, dzięki którym QGIS istnieje
 title: Współtwórcy QGIS
 type: page
 
@@ -13,10 +13,10 @@ type: page
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Sol Katz Award Recipients
-Celebrating QGIS contributors who received the prestigious Sol Katz Award for exceptional leadership and contributions to geospatial open source software.
+## Laureaci Nagrody im. Sola Katza
+Doceniamy współtwórców QGIS, którzy otrzymali prestiżową Nagrodę im. Sola Katza za wybitne przywództwo i wkład w rozwój oprogramowania geoprzestrzennego o otwartym kodzie źródłowym.
 
-{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="View recipients" >}}
+{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="Zobacz laureatów" >}}
 
 {{<rich-content-end >}}
 
@@ -31,10 +31,10 @@ Celebrating QGIS contributors who received the prestigious Sol Katz Award for ex
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Contributing Organizations
-Organizations making meaningful contributions to the QGIS project through development and collaboration
+## Organizacje współtworzące projekt
+Organizacje wnoszące istotny wkład w projekt QGIS poprzez prace rozwojowe i współpracę
 
-{{<button class="is-success" link="/community/contributors/organisations/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/organisations/" text="Zobacz listę" >}}
 
 {{<rich-content-end >}}
 
@@ -49,10 +49,10 @@ Organizations making meaningful contributions to the QGIS project through develo
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Individual Contributors
-Celebrating the developers and contributors who help build QGIS through their code contributions and collaborative efforts.
+## Indywidualni współtwórcy
+Doceniamy programistów i współtwórców, którzy pomagają tworzyć QGIS, wnosząc wkład w kod i współpracując z innymi.
 
-{{<button class="is-success" link="/community/contributors/individuals/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/individuals/" text="Zobacz listę" >}}
 
 {{<rich-content-end >}}
 
@@ -67,10 +67,10 @@ Celebrating the developers and contributors who help build QGIS through their co
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Supporting Contributors
-Recognizing valuable contributions beyond code commits—community support, outreach, and behind-the-scenes efforts.
+## Wspierający projekt
+Doceniamy cenny wkład wykraczający poza zmiany w kodzie: wsparcie społeczności, działania popularyzatorskie i pracę za kulisami.
 
-{{<button class="is-success" link="/community/contributors/supporting/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/supporting/" text="Zobacz listę" >}}
 
 {{<rich-content-end >}}
 

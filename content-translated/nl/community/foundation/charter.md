@@ -57,6 +57,7 @@ De stemmende leden zullen worden aangewezen overeenkomstig het volgende schema:
 * QGIS gebruikersgroep stemmende leden: Eén stemmend lid per QGIS gebruikersgroep op landniveau. Elke gebruikersgroep zal nomineren wie hun stemmend lid zal zijn.
 * QGIS gemeenschap stemmende leden: Voor elke gebruikersgroep stemmend lid zal één stemmend lid voor de gemeenschap worden gekozen.
 * OSGeo stemmend lid: Eén stemmend lid die de stichting OSGeo vertegenwoordigt, voorgedragen door het bestuur van OSGeo.
+* No individual can hold more than one Voting Member position at any given time
 
 ### 5.3 Verkiezing en geschiktheid van QGIS gebruikersgroep stemmende leden
 * Alleen gebruikersgroepen op landniveau mogen een genomineerd stemmend lid voordragen.
@@ -74,7 +75,8 @@ Ereleden zijn individuele personen die speciale erkenning ontvangen voor buiteng
 Lidmaatschap voor stemmende leden is geldig tot:
 * Het stemmend lid terugtreedt
 * Er een motie wordt ingediend vanuit de leden van Stemmende leden, en door de Stemmende leden wordt gestemd om het lid te verwijderen
-* Een Stemmend lid wordt gekozen in de PSC in welk geval het lidmaatschap van Stemmende leden voor het nieuwe lid van de PSC wordt opgeheven en een nieuw lid voor Stemmende leden wordt gekozen in de plaats van het nieuwe lid van de PSC. Leden van de PSC die hun positie verlaten en eerder Stemmende leden waren, dienen opnieuw te worden gekozen als lid van Stemmende leden als zij terug zouden willen keren naar hun vorige rol.
+* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
+* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
 
 ## 6 Dragende leden
 Dragende leden zijn leden die QGIS.ORG financieel ondersteunen met een jaarlijkse bijdrage. Deze lidmaatschapsbijdrage wordt gebruikt voor de dekking van kosten voor de infrastructuur van QGIS.ORG, evenementen en andere initiatieven om het project te verbeteren. Bijdragen voor lidmaatschap helpen er voor te zorgen dat de gemeenschap van QGIS en de software die we produceren op een duurzame manier kan worden onderhouden en verbeterd. Dragende leden hebben geen stemrecht (tenzij zij tegelijkertijd stemmende leden zijn, in welk geval hun stemrecht niet wordt aangetast).
@@ -118,7 +120,7 @@ Leden van de Board en PSC zullen geen schadeloosstelling ontvangen voor hun dien
 In het geval dat een lid van Board zich terugtrekt uit die Board zal de PSC, uit hun midden, een vervanger voor de Board leveren die zal dienen totdat de volgende AGM wordt uitgeschreven.
 ## 8 Het Project Steering Committee (PSC)
 ### 8.1 Kiezen van leden van de PSC
-Bij het verstrijken van een termijn van een lid van de PSC, kunnen genomineerden van binnen de gemeenschap van QGIS worden voorgedragen door elk lid van de QGIS gemeenschap. Het terugtredende lid van de PSC zal automatisch een nominatie krijgen, tenzij hij/zij niet langer deel wenst uit te maken van de PSC. Als een inkomend lid van de PSC een Stemmend lid is, zullen zij hun lidmaatschap van Stemmende leden in de Algemene vergadering verliezen bij het lid worden van de PSC.
+On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
 
 Voorafgaande aan de verkiezing, bepaalt het terugtredende PSC het aantal zetels voor het nieuw te kiezen PSC. QGIS Stemmende leden zal het aantal stemmen worden toegekend dat gelijk is aan het aantal leden voor de PSC die dienen te worden gekozen en zullen worden gevraagd hun stemmen op voorkeur in te dienen. Na het verwijderen van de gekozen leden voor de Board uit de resultaatstemmen zal worden toegekend op basis van het totale aantal stemmen, waarbij de genomineerde die het grootste aantal stemmen krijgt als eerste het lidmaatschap van de PSC zal verkrijgen, enzovoort in aflopende volgorde van het aantal stemmen, totdat alle lidmaatschappen voor de PSC zijn toegekend. Een lijst met de huidige dienende leden van de PSC zal worden onderhouden op: https://qgis.org/community/organisation/
 ### 8.2 Termijnen voor de leden van de PSC

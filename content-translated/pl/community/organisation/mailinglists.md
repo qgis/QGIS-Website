@@ -8,56 +8,56 @@ type: page
 ---
 {{<content-start >}}
 # Listy dyskusyjne
-We communicate on mailing lists divided by topics and target groups. Feel free to subscribe to any of these lists. Please remember to contribute to the list by answering questions and sharing your experiences.
+Komunikujemy się na listach dyskusyjnych podzielonych według tematyki i grup docelowych. Zachęcamy do zapisania się na dowolną z tych list. Pamiętaj też, by uczestniczyć w życiu listy, odpowiadając na pytania i dzieląc się swoimi doświadczeniami.
 
-Please don’t use these mailing lists to advertise your services or training courses. Use your local user group mailing lists to inform your local community about training offers.
+Prosimy, nie używaj tych list dyskusyjnych do reklamowania swoich usług lub szkoleń. Aby informować lokalną społeczność o ofertach szkoleń, korzystaj z list dyskusyjnych lokalnej grupy użytkowników.
 
-QGIS Users list
+Lista użytkowników QGIS
 -
-The main list for user questions: used for discussion of QGIS in general, as well as specific questions regarding its installation and use.
+Główna lista poświęcona pytaniom użytkowników: służy do ogólnych dyskusji o QGIS, a także do zadawania szczegółowych pytań dotyczących jego instalacji i użytkowania.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-user" layoutClass="half" listTitle="QGIS Users list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-user" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-user" layoutClass="half" listTitle="Lista użytkowników QGIS" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-user" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-user@lists.osgeo.org](mailto:qgis-user@lists.osgeo.org).
+Możesz zapisać się na listę, korzystając z powyższego linku. Po zapisaniu się możesz wysyłać pytania lub głosy w dyskusji na adres e-mail: [qgis-user@lists.osgeo.org](mailto:qgis-user@lists.osgeo.org).
 
-QGIS Developers list
+Lista programistów QGIS
 -
-The main list for questions about the development of QGIS core or plugins. You can discuss about coding, build process, chime in, collect and discuss QGIS related UX (User Experience) / usability issues.
+Główna lista poświęcona pytaniom o rozwój rdzenia QGIS lub wtyczek. Możesz rozmawiać o programowaniu i procesie budowania, włączać się do dyskusji, zbierać i omawiać kwestie związane z doświadczeniami użytkowników (UX) i użytecznością QGIS.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-developer" layoutClass="half" listTitle="QGIS Developers list" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-developer" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-developer" layoutClass="half" listTitle="Lista programistów QGIS" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-developer" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-developer@lists.osgeo.org](mailto:qgis-developer@lists.osgeo.org).
+Możesz zapisać się na listę, korzystając z powyższego linku. Po zapisaniu się możesz wysyłać pytania lub głosy w dyskusji na adres e-mail: [qgis-developer@lists.osgeo.org](mailto:qgis-developer@lists.osgeo.org).
 
-QGIS Community team
+Zespół społeczności QGIS
 -
-This list deals with topics like documentation, user guide, web sites, blog, mailing lists, forums and translation efforts. If you want to work on the user guide as well, this list is a good starting point to ask your questions.
+Ta lista poświęcona jest takim tematom jak dokumentacja, podręcznik użytkownika, strony internetowe, blog, listy dyskusyjne, fora i prace nad tłumaczeniami. Jeśli również chcesz pracować nad podręcznikiem użytkownika, ta lista to dobre miejsce, by zadać pierwsze pytania.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" layoutClass="half" listTitle="QGIS Community team" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" layoutClass="half" listTitle="Zespół społeczności QGIS" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-community-team" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-community-team@lists.osgeo.org](mailto:qgis-community-team@lists.osgeo.org).
+Możesz zapisać się na listę, korzystając z powyższego linku. Po zapisaniu się możesz wysyłać pytania lub głosy w dyskusji na adres e-mail: [qgis-community-team@lists.osgeo.org](mailto:qgis-community-team@lists.osgeo.org).
 
-QGIS Translations
+Tłumaczenia QGIS
 -
-This list deals with the translation efforts. If you want to work on the translation of the web site, the manuals or the graphical user interface (GUI), this list is a good starting point to ask your questions.
+Ta lista służy do omawiania prac nad tłumaczeniami. Jeśli chcesz pracować nad tłumaczeniem strony internetowej, podręczników lub graficznego interfejsu użytkownika (GUI), warto zacząć od zadania pytań na tej liście.
 
-{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-tr" layoutClass="half" listTitle="QGIS Translations" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-tr" >}}
+{{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-tr" layoutClass="half" listTitle="Tłumaczenia QGIS" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-tr" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-tr@lists.osgeo.org](mailto:qgis-tr@lists.osgeo.org).
+Możesz zapisać się na listę, korzystając z powyższego linku. Po zapisaniu się możesz wysyłać pytania lub głosy w dyskusji na adres: [qgis-tr@lists.osgeo.org](mailto:qgis-tr@lists.osgeo.org).
 
-QGIS Project Steering Committee (PSC) list
+Lista Komitetu Sterującego Projektem QGIS (PSC)
 -
-This list has been moved to Discourse and is used to discuss Steering Committee issues related to overall management and direction of QGIS.
+Ta lista została przeniesiona na Discourse i służy do omawiania spraw Komitetu Sterującego związanych z ogólnym zarządzaniem i kierunkiem rozwoju QGIS.
 
-{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="QGIS Project Steering Committee (PSC) list" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
+{{<rich-list listLink="https://discourse.osgeo.org/c/qgis/qgis-psc/82" layoutClass="half" listTitle="Lista Komitetu Sterującego Projektem QGIS (PSC)" listSubtitle="https://discourse.osgeo.org/c/qgis/qgis-psc" >}}
 
-You can subscribe to the list by using the link above.
+Możesz zapisać się na listę, korzystając z powyższego linku.
 
 QGIS Web Client 2
 -
-This list is used to get help for setting up [QGIS Web Client 2 (QWC2)](https://github.com/qgis/qwc2-demo-app) and discuss future development of QWC2.
+Ta lista służy do uzyskiwania pomocy w konfiguracji [QGIS Web Client 2 (QWC2)](https://github.com/qgis/qwc2-demo-app) i omawiania dalszego rozwoju QWC2.
 
 {{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-qwc2" layoutClass="half" listTitle="QGIS Web Client 2" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-qwc2" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-qwc2@lists.osgeo.org](mailto:qgis-qwc2@lists.osgeo.org).
+Możesz zapisać się na listę, korzystając z powyższego linku. Po zapisaniu się możesz wysyłać pytania lub głosy w dyskusji na adres: [qgis-qwc2@lists.osgeo.org](mailto:qgis-qwc2@lists.osgeo.org).
 
 {{<content-end >}}

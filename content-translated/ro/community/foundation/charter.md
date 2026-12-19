@@ -57,6 +57,7 @@ Membrii cu drept de vot vor fi numiți după următoarea schemă:
 * Membrii cu drept de vot ai Grupului de Utilizatori QGIS: Un membru cu vot pentru fiecare grup de utilizatori QGIS dintr-o țară. Fiecare grup de utilizatori își va nominaliza membrul cu drept de vot.
 * Membrii cu drept de vot ai Comunității QGIS: Dintre toți membrii cu drept de vot  ai grupurilor de utilizatori, se va alege membrul cu drept vot al comunității.
 * Membrul cu drept de vot OSGeo: Un membru cu drept de vot reprezentând fundația OSGeo, propus de consiliul de administrație OSGeo.
+* No individual can hold more than one Voting Member position at any given time
 
 ### 5.3 Alegerea și eligibilitatea membrilor cu drept de vot ai unui Grup de Utilizatori QGIS
 * Numai grupurile de utilizatori la nivel de țară pot nominaliza un membru cu drept de vot.
@@ -74,7 +75,8 @@ Membrii de onoare sunt persoane individuale care primesc o recunoaștere special
 Un membru are drept de vot până când:
 * Demisionează
 * Se aprobă o moțiune de eliminare a sa, propusă de către ceilalți membri cu drept de vot
-* Este ales în PSC, caz în care va fi ales în locul său un nou membru cu drept de vot. Membrii care ies din PSC, chiar dacă au avut anterior drept de vot, va trebui să fie realeși în calitatea de membru cu drept de vot, în cazul în care doresc să revină la statutul anterior.
+* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
+* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
 
 ## 6 Membrii Susținători
 Membrii susținători sunt membrii care susțin financiar QGIS.ORG, plătind anual o taxă de membru. Această taxă este utilizată pentru a acoperi cheltuielile cu infrastructura QGIS.ORG, evenimente și alte inițiative de îmbunătățire a proiectului. Taxele de membru ne ajută să ne asigurăm că comunitatea QGIS și software-ul pe care îl producem pot fi menținute și dezvoltate într-un mod durabil. Membrii susținători nu au drept de vot (cu excepția cazului în care sunt membri cu drept de vot simultan, situație în care drepturile lor de vot nu sunt afectate).
@@ -118,7 +120,7 @@ Membrii Consiliului de Administrație și ai PSC nu vor primi nicio remunerație
 În cazul în care un membru al consiliului demisionează, CPS va propune din rândurile lor un înlocuitor, care va ocupa această funcție până la convocarea următoarei ședințe AGA.
 ## 8 Comitetul de Dirijare a Proiectului QGIS (PSC)
 ### 8.1 Alegerea membrilor PSC
-La expirarea mandatului unui membru PSC, noul candidat va fi propuși de către orice membru al comunității QGIS. Membrul PSC al cărui mandat expiră va primi automat o nominalizare, cu excepția cazului în care el/ea nu mai dorește să facă parte din PSC. Dacă un nou membru al PSC este Membru QGIS cu drept de vot, acesta va renunța la calitatea de membru cu drept de vot în adunarea generală, în momentul aderării la PSC.
+On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
 
 Prior to the election, the outgoing PSC determines the total number of seats of the incoming committee. QGIS Voting Members shall be allowed a number of votes equal to the number of PSC memberships up for election and shall be asked to rank their votes in order of preference. After removing elected Board members from the vote results, PSC memberships shall be awarded on the total vote count, with the nominee receiving the greatest count being awarded PSC membership first and so on in descending order of number of votes received until all PSC memberships have been allocated. A list of currently serving PSC members shall be maintained at: https://qgis.org/community/organisation/
 ### 8.2 Durata mandatului membrilor consiliului

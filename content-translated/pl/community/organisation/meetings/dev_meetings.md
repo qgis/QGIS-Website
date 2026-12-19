@@ -11,38 +11,38 @@ type: page
 {{<rich-box-start icon="💁" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Do you want to organize a new meeting?
-The organization of events happens on the [QGIS wiki](https://github.com/qgis/QGIS/wiki#qgis-hackfests).
+##### Chcesz zorganizować nowe spotkanie?
+Wydarzenia organizowane są na [wiki QGIS](https://github.com/qgis/QGIS/wiki#qgis-hackfests).
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
 
-2016 - 16th QGIS Developer Meeting in Bonn
+2016 - 16. spotkanie programistów QGIS w Bonn
 -
-The 16th QGIS Developer Meeting from 21 - 23 August and 27 - 28 August took place in Bonn, Germany together with the FOSS4G 2016 Code Sprint before and after the conference.
+Szesnaste spotkanie programistów QGIS odbyło się w dniach 21–23 sierpnia oraz 27–28 sierpnia w Bonn w Niemczech, w związku z FOSS4G 2016 Code Sprint, przed konferencją i po niej.
 
-2016 - 15th QGIS Developer Meeting in Girona
+2016 - 15. spotkanie programistów QGIS w Gironie
 -
-The 15th QGIS Developer Meeting from 27 - 29 May 2016 took place in Girona, Spain right after the 2nd International QGIS User and Developer Conference and the Jornadas SIG Libre.
+Piętnaste spotkanie programistów QGIS odbyło się w dniach 27–29 maja 2016 r. w Gironie w Hiszpanii, bezpośrednio po drugiej międzynarodowej konferencji użytkowników i programistów QGIS oraz Jornadas SIG Libre.
 
-For a summary of the event, please see [http://blog.qgis.org/2016/06/30/report-back-15th-qgis-hackfest-in-girona-spain/](http://blog.qgis.org/2016/06/30/report-back-15th-qgis-hackfest-in-girona-spain/)
+Podsumowanie wydarzenia znajdziesz pod adresem [http://blog.qgis.org/2016/06/30/report-back-15th-qgis-hackfest-in-girona-spain/](http://blog.qgis.org/2016/06/30/report-back-15th-qgis-hackfest-in-girona-spain/)
 
-2015 - 14th QGIS Developer Meeting in Las Palmas
+2015 - 14. spotkanie programistów QGIS w Las Palmas
 -
-The 14th QGIS Developer Meeting from 5 -8 November 2015 was organised by:
-* Universidad de las Palmas de Gran Canaria.
-* Oficina de Software libre de la Universidad de las Palmas de Gran Canaria.
-* Ayuntamiento de las Palmas de Gran Canaria.
+Czternaste spotkanie programistów QGIS w dniach 5–8 listopada 2015 r. zorganizowali:
+* Uniwersytet w Las Palmas de Gran Canaria.
+* Biuro Wolnego Oprogramowania Uniwersytetu w Las Palmas de Gran Canaria.
+* Urząd Miasta Las Palmas de Gran Canaria.
 
-Thanks for this! And kudos to Pablo Fernández Moniz and his crew for his efforts to make this a great hackfest.
+Dzięki za to! Słowa uznania należą się też Pablowi Fernándezowi Monizowi i jego zespołowi za starania, by był to znakomity hackfest.
 
-2015 - 13th QGIS Developer Meeting in Nodebo
+2015 - 13. spotkanie programistów QGIS w Nodebo
 -
-The 13th QGIS Developer Meeting from 18 -22 May 2015 organized in conjunction with the first [QGIS User Conference 2015](https://qgis2015.wordpress.com).
+Trzynaste spotkanie programistów QGIS w dniach 18–22 maja 2015 r. zorganizowano w połączeniu z pierwszą [konferencją użytkowników QGIS w 2015 r.](https://qgis2015.wordpress.com).
 
-Many thanks to our sponsors!
-* University of Copenhagen
+Wielkie podziękowania dla naszych sponsorów!
+* Uniwersytet Kopenhaski
 * [http://www.ku.dk/english](http://www.ku.dk/english)
 * [https://www.lifa.dk/](https://www.lifa.dk/)
 * [http://www.dge.dk/](http://www.dge.dk/)
@@ -50,97 +50,97 @@ Many thanks to our sponsors!
 * [http://www.septima.dk/](http://www.septima.dk/)
 * OSGeo
 
-See also:
-* [Tim Sutton’s Report back on the first QGIS User Conference in Nødebo, Denmark](http://kartoza.com/report-back-on-the-first-qgis-user-conference-in-nodebo-denmark/)
-* [Matthias Kuhn’s Tak Nødebo](http://www.opengis.ch/2015/05/27/tak-nodebo/)
-* [Anita Graser’s QGIS 2015 Conference and Developer Meeting Storify](https://storify.com/anitagraser/qgis-2015-conference-and-developer-meeting)
+Zobacz też:
+* [Raport Tima Suttona z pierwszej konferencji użytkowników QGIS w Nødebo w Danii](http://kartoza.com/report-back-on-the-first-qgis-user-conference-in-nodebo-denmark/)
+* [„Dziękuję, Nødebo” Matthiasa Kuhna](http://www.opengis.ch/2015/05/27/tak-nodebo/)
+* [Relacja Anity Graser z konferencji i spotkania programistów QGIS 2015 w serwisie Storify](https://storify.com/anitagraser/qgis-2015-conference-and-developer-meeting)
 
-2014 - 12th QGIS Developer Meeting in Essen
+2014 - 12. spotkanie programistów QGIS w Essen
 -
-The 12th QGIS Developer Meeting from 02 - 05 October 2014 was organised by [Geoinformatikbüro Dassau](http://www.gbd-consult.de) and held for the second time at the [Linuxhotel](http://www.linuxhotel.de/) in Essen, Germany. The Linuxhotel provided the venue, internet, accommodation and breakfast with very moderate conditions. It is a wonderful place and we are extremely grateful to them for organising and helping us to make the whole event went very smoothly.
+Dwunaste spotkanie programistów QGIS w dniach 2–5 października 2014 r. zorganizowała firma [Geoinformatikbüro Dassau](http://www.gbd-consult.de), a odbyło się ono po raz drugi w [Linuxhotelu](http://www.linuxhotel.de/) w Essen w Niemczech. Linuxhotel zapewnił miejsce spotkania, dostęp do Internetu, zakwaterowanie i śniadanie na bardzo korzystnych warunkach. To wspaniałe miejsce i jesteśmy niezwykle wdzięczni za organizację oraz pomoc w sprawnym przebiegu całego wydarzenia.
 
-We also want to thank our gold sponsor **ASIA AIR SURVEY** [http://www.asiaairsurvey.com/](http://www.asiaairsurvey.com/), our silver sponsors [G.A.I.A. mbH](http://www.gaia-mbh.de), and [State of Vorarlberg](http://www.vorarlberg.at/), the German [FOSSGIS e.V.](http://www.fossgis.de/) for sponsoring this event explicitly with 1500 Euros and the many people who have donated sums large and small to the QGIS project.
+Chcemy również podziękować naszemu złotemu sponsorowi **ASIA AIR SURVEY** [http://www.asiaairsurvey.com/](http://www.asiaairsurvey.com/), naszym srebrnym sponsorom [G.A.I.A. mbH](http://www.gaia-mbh.de) i [krajowi związkowemu Vorarlberg](http://www.vorarlberg.at/), niemieckiemu stowarzyszeniu [FOSSGIS e.V.](http://www.fossgis.de/) za wsparcie przeznaczone specjalnie na to wydarzenie w wysokości 1500 euro oraz wielu osobom, które przekazały większe i mniejsze kwoty na projekt QGIS.
 
-See also:
-* [Pictures from the QGIS Hackfest in Essen 2014 by Alessandro Pasotti](https://www.flickr.com/photos/45502883@N06/sets/72157648185718289/)
-* [Pictures from the QGIS Hackfest in Essen 2014 collected by Anita Graser](https://www.flickr.com/groups/2286344@N25/)
+Zobacz też:
+* [Zdjęcia z hackfestu QGIS w Essen w 2014 roku autorstwa Alessandra Pasottiego](https://www.flickr.com/photos/45502883@N06/sets/72157648185718289/)
+* [Zdjęcia z hackfestu QGIS w Essen w 2014 roku zebrane przez Anitę Graser](https://www.flickr.com/groups/2286344@N25/)
 
-2014 - 11th QGIS Developer Meeting in Vienna
+2014 - 11. spotkanie programistów QGIS w Wiedniu
 -
-2013 - 10th QGIS Developer Meeting in Brighton
+2013 - 10. spotkanie programistów QGIS w Brighton
 -
-The 10th QGIS Developer Meeting from 12 - 16 September 2013 was organised by [Lutra Consulting](http://www.lutraconsulting.co.uk/) and held at [University of Sussex](http://www.sussex.ac.uk/) in Brighton, Great Britain. The University sponsored the venue and internet access. We are extremely grateful to them for organising and helping us to make the whole event went very smoothly.
+Dziesiąte spotkanie programistów QGIS, które odbyło się w dniach 12–16 września 2013 r., zorganizowała firma [Lutra Consulting](http://www.lutraconsulting.co.uk/) na [Uniwersytecie Sussex](http://www.sussex.ac.uk/) w Brighton w Wielkiej Brytanii. Uniwersytet zapewnił miejsce spotkania i dostęp do Internetu. Jesteśmy mu niezwykle wdzięczni za organizację i pomoc w sprawnym przebiegu całego wydarzenia.
 
-We also want to thank our gold sponsor [ASIA AIR SURVEY](http://www.asiaairsurvey.com/), our silver sponsors [G.A.I.A. mbH](http://www.gaia-mbh.de), and [State of Vorarlberg](http://www.vorarlberg.at/), the German [FOSSGIS e.V.](http://www.fossgis.de/) for sponsoring this event explicitly with 1500 Euros and the many people who have donated sums large and small to the QGIS project.
+Chcemy również podziękować naszemu złotemu sponsorowi [ASIA AIR SURVEY](http://www.asiaairsurvey.com/), naszym srebrnym sponsorom [G.A.I.A. mbH](http://www.gaia-mbh.de) i [krajowi związkowemu Vorarlberg](http://www.vorarlberg.at/), niemieckiemu [FOSSGIS e.V.](http://www.fossgis.de/) za przekazanie 1500 euro specjalnie na to wydarzenie oraz wielu osobom, które wsparły projekt QGIS większymi i mniejszymi kwotami.
 
-2013 - 9th QGIS Developer Meeting in Valmiera
+2013 - 9. spotkanie programistów QGIS w Valmierze
 -
-The 9th QGIS Developer Meeting from 11 - 14 April, 2013 was held in Valmiera Latvia.
+Dziewiąte spotkanie programistów QGIS odbyło się w dniach 11–14 kwietnia 2013 r. w Valmierze na Łotwie.
 
-Many thanks to our sponsors!
-* [Valmiera Business and Innovation Incubator (VBII)](http://www.vbii.lv/en/)
+Wielkie podziękowania dla naszych sponsorów!
+* [Inkubator Przedsiębiorczości i Innowacji w Valmierze (VBII)](http://www.vbii.lv/en/)
 * [SunGIS](http://www.sungis.lv/)
 
-2012 - 8th QGIS Developer Meeting in Essen
+2012 - 8. spotkanie programistów QGIS w Essen
 -
-The 8th QGIS Developer Meeting from 3 - 7 October 2012, was held in Essen, Germany.
+Ósme spotkanie programistów QGIS odbyło się w dniach 3–7 października 2012 r. w Essen w Niemczech.
 
-Many thanks to our sponsors!
+Wielkie podziękowania dla naszych sponsorów!
 * [Geoinformatikbüro Dassau](http://www.gbd-consult.de)
 * [Linuxhotel](http://www.linuxhotel.de/)
 
-2012 - 7th QGIS Developer Meeting in Lyon
+2012 - 7. spotkanie programistów QGIS w Lyonie
 -
-The 7th QGIS Developer Meeting from 12 - 16 April 2012, was held in Lyon, France.
+Siódme spotkanie programistów QGIS odbyło się w dniach 12–16 kwietnia 2012 r. w Lyonie we Francji.
 
-Many thanks to our sponsors!
+Wielkie podziękowania dla naszych sponsorów!
 * [3Liz](http://www.3liz.com)
 * [Camptocamp](http://www.camptocamp.com)
 * [Oslandia](http://www.oslandia.com)
 * [Services geographiques](http://servicesgeographiques.com)
-* QGIS Swiss user group
+* Szwajcarska grupa użytkowników QGIS
 
-2011 - 6th QGIS Developer Meeting in Zurich
+2011 - 6. spotkanie programistów QGIS w Zurychu
 -
-The 6th QGIS Developer Meeting from 10 - 14 November 2011 was organised by QGIS Swiss User Group and and held at [Institute of Cartography, ETH Zurich](http://www.karto.ethz.ch/about/howtofind/index_EN) The Institute sponsored the venue and internet access. We are extremely grateful to them for organising and helping us to make the whole event went very smoothly.
+Szóste spotkanie programistów QGIS, które odbyło się w dniach 10–14 listopada 2011 r., zorganizowała szwajcarska grupa użytkowników QGIS. Miejscem spotkania był [Instytut Kartografii ETH w Zurychu](http://www.karto.ethz.ch/about/howtofind/index_EN). Instytut zapewnił miejsce spotkania i dostęp do Internetu. Jesteśmy mu niezwykle wdzięczni za organizację i pomoc w sprawnym przebiegu całego wydarzenia.
 
-2011 - 5th QGIS Developer Meeting in Lisbon
+2011 - 5. spotkanie programistów QGIS w Lizbonie
 -
-The 5th QGIS Developer Meeting from 14 - 18 April 2011 was held in Lisbon, Portugal. This meeting was organized by Vânia Neves and Giovanni Manghi ([Faunalia.pt](http://www.faunalia.pt/)) and [MUNICIPIA](http://www.municipia.pt/). The event was be partially supported by [MUNICIPIA](http://www.municipia.pt/) and by the local OSGeo chapter.
+Piąte spotkanie programistów QGIS odbyło się w dniach 14–18 kwietnia 2011 r. w Lizbonie w Portugalii. Spotkanie zorganizowali Vânia Neves i Giovanni Manghi ([Faunalia.pt](http://www.faunalia.pt/)) oraz [MUNICIPIA](http://www.municipia.pt/). Wydarzenie częściowo wsparły [MUNICIPIA](http://www.municipia.pt/) i lokalny oddział OSGeo.
 
-University of Lisbon, [Institute of Geography and Land Management](http://www.igot.ul.pt/portal/page?_pageid=407,1&_dad=portal&_schema=PORTAL) provided the venue.
+[Instytut Geografii i Gospodarki Przestrzennej](http://www.igot.ul.pt/portal/page?_pageid=407,1&_dad=portal&_schema=PORTAL) Uniwersytetu Lizbońskiego udostępnił miejsce na spotkanie.
 
-2010 - 4th QGIS Developer Meeting in Wroclaw
+2010 - 4. spotkanie programistów QGIS we Wrocławiu
 -
-The 4th QGIS Developer Meeting from 11 - 15 November 2010 was held in Wroclaw, Poland.
+Czwarte spotkanie programistów QGIS odbyło się w dniach 11–15 listopada 2010 r. we Wrocławiu w Polsce.
 
-Many thanks to our sponsors!
-* [Department of Climatology and Atmosphere Protection](http://www.meteo.uni.wroc.pl/) of the University of Wroclaw provided the venue
+Wielkie podziękowania dla naszych sponsorów!
+* [Zakład Klimatologii i Ochrony Atmosfery](http://www.meteo.uni.wroc.pl/) Uniwersytetu Wrocławskiego udostępnił miejsce na spotkanie
 
-2010 - 3rd QGIS Developer Meeting in Pisa
+2010 - 3. spotkanie programistów QGIS w Pizie
 -
-The 3rd QGIS Developer Meeting from 18- 22 March 2010 was held in Pisa, Tuscany, Italy.
+Trzecie spotkanie programistów QGIS odbyło się w dniach 18–22 marca 2010 r. w Pizie w Toskanii we Włoszech.
 
-Many thanks to our sponsors!
-* [GFOSS.it](http://gfoss.it/) added an euro for each euro of donations and manages all the expenses without overhead
-* The [Parco Naturale di San Rossore](http://www.parcosanrossore.it/) generously allowed us to use its facilities
-* The [GULP, Gruppo Utenti Linux Pisa](http://www.gulp.linux.it/), helped organizing the event
+Wielkie podziękowania dla naszych sponsorów!
+* [GFOSS.it](http://gfoss.it/) dołożyło jedno euro do każdego euro z darowizn i zarządza wszystkimi wydatkami bez kosztów administracyjnych
+* [Park Przyrodniczy San Rossore](http://www.parcosanrossore.it/) uprzejmie pozwolił nam korzystać ze swoich obiektów
+* [GULP, Grupa Użytkowników Linuksa w Pizie](http://www.gulp.linux.it/), pomogła w organizacji wydarzenia
 
-2009 - 2nd QGIS Developer Meeting in Vienna
+2009 - 2. spotkanie programistów QGIS w Wiedniu
 -
-The 2nd QGIS Developer Meeting from 5 - 9 November 2009 was held in Vienna, Austria.
+Drugie spotkanie programistów QGIS odbyło się w dniach 5–9 listopada 2009 r. w Wiedniu w Austrii.
 
-Many thanks to our sponsors!
-* [Institute of Surveying, Remote Sensing and Land Information](http://www.rali.boku.ac.at/ivfl.html?&L=1) provided the venue
-* [FOSSGIS e.V.](http://www.fossgis.de/) for donating 500€ to support the developers
+Wielkie podziękowania dla naszych sponsorów!
+* [Instytut Geodezji, Teledetekcji i Informacji o Terenie](http://www.rali.boku.ac.at/ivfl.html?&L=1) udostępnił miejsce spotkania
+* [FOSSGIS e.V.](http://www.fossgis.de/) za przekazanie 500€ na wsparcie programistów
 
-2009 - 1st QGIS Developer Meeting in Hannover
+2009 - 1. spotkanie programistów QGIS w Hanowerze
 -
-The 1st QGIS Developer Meeting from 19 - 22 March 2009 was held in Hannover, Germany.
+Pierwsze spotkanie programistów QGIS odbyło się w dniach 19–22 marca 2009 r. w Hanowerze w Niemczech.
 
-Many thanks to our sponsors!
-* [German FOSSGIS e.V.](http://www.fossgis.de/) sponsors the meeting with 500 Euro.
-* [Institute of Environmental Planning, Hannover](http://www.umwelt.uni-hannover.de/umweltplanung.html?&L=1) provided the venue
-* [nature-consult](http://www.nature-consult.de/) provides technical equipment
+Wielkie podziękowania dla naszych sponsorów!
+* [Niemieckie stowarzyszenie FOSSGIS e.V.](http://www.fossgis.de/) wspiera spotkanie kwotą 500 euro.
+* [Instytut Planowania Środowiskowego w Hanowerze](http://www.umwelt.uni-hannover.de/umweltplanung.html?&L=1) udostępnił miejsce spotkania
+* [nature-consult](http://www.nature-consult.de/) zapewnia sprzęt techniczny
 
 {{<content-end >}}

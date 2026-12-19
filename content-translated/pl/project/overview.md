@@ -2,7 +2,7 @@
 ButtonLink: download/
 ButtonText: Pobierz
 HasBanner: true
-LabelText: Free and open source
+LabelText: Wolne i otwarte oprogramowanie
 Reviewed: 1 June 2024
 Reviewer: Tim Sutton
 SupportedOS: Dostępny na Windows, macOS i Linux'a
@@ -10,14 +10,15 @@ draft: false
 heroImage: img/project.jpg
 og_image: img/project.jpg
 sidebar: true
-subtitle: Giving the power of spatial visualization and decision making tools to everyone
+subtitle: Udostępniamy wszystkim możliwości wizualizacji przestrzennej i narzędzia
+  wspomagające podejmowanie decyzji
 title: QGIS overview
 type: page
 
 ---
 {{<content-start >}}
 ## Key features
-{{<tabs tab1="Twórz mapy" tab2="Edit layers" tab3="Process and analyze" tab4="Share maps" >}}
+{{<tabs tab1="Twórz mapy" tab2="Edytuj warstwy" tab3="Przetwarzaj i analizuj" tab4="Udostępniaj mapy" >}}
 
 {{<columns-start id="content-tab-1" >}}
 
@@ -28,11 +29,11 @@ type: page
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Class-leading cartography
+###### Kartografia najwyższej klasy
 Experience QGIS' extensive set of design options to bring your cartographic ideas to life.
-###### Professional map production
+###### Profesjonalne tworzenie map
 Use the intuitive layout design tool to produce high-quality, large-format print maps.
-###### Powerful reporting tools
+###### Zaawansowane narzędzia raportowania
 Create atlases and reports with maps, media and tabular content.
 
 {{<column-end >}}
@@ -48,12 +49,12 @@ Create atlases and reports with maps, media and tabular content.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Exceptional digitizing proficiency
+###### Wyjątkowe możliwości digitalizacji
 Create and edit points, lines, polygons, and meshes with precision.
-###### Advanced construction tools
-Build geometries with curves, CAD-like tools, and an extensive range of geometry transformations.
-###### Highly customizable forms
-Create user-friendly forms using our form designer.
+###### Zaawansowane narzędzia konstrukcyjne
+Twórz geometrie za pomocą krzywych, narzędzi typu CAD i szerokiego zakresu transformacji geometrii.
+###### Formularze o szerokich możliwościach dostosowania
+Twórz formularze przyjazne dla użytkownika za pomocą naszego projektanta formularzy.
 
 {{<column-end >}}
 
@@ -68,11 +69,11 @@ Create user-friendly forms using our form designer.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Comprehensive analysis toolset
+###### Wszechstronny zestaw narzędzi analizy
 Uncover insights from your data with our comprehensive array of hundreds of analysis tools.
-###### Automated analysis workflows
+###### Zautomatyzowane procesy analityczne
 Visually combine analysis tools to create reproducible workflows easily.
-###### Extensible analysis environment
+###### Rozszerzalne środowisko analiz
 Explore our diverse plugin ecosystem of third-party analysis tools for expanded capabilities.
 
 {{<column-end >}}
@@ -88,10 +89,10 @@ Explore our diverse plugin ecosystem of third-party analysis tools for expanded 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Industry-leading format support
+###### Wiodąca w branży obsługa formatów
 Conquer data integration challenges with support for a multitude of data sources and formats.
-###### Standards and interoperability
-Amplify your impact by exploring, utilizing, and creating web services based on industry standards.
+###### Standardy i interoperacyjność
+Zwiększ wpływ swojej pracy, poznając, wykorzystując i tworząc usługi sieciowe oparte na standardach branżowych.
 ###### Publikuj swoje prace
 Rozszerz QGIS do chmury i na urządzenia mobilne, dla szerszego dostępu
 
