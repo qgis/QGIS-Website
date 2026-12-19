@@ -3,11 +3,11 @@
   "prefix": "",
   "distribution": "debian_ubuntu",
   "source_folder": "debian",
-  "generated_at": "2026-12-19T11:03:07.350537+00:00",
+  "generated_at": "2026-12-19T12:04:05.342417+00:00",
   "statistics": {
-    "total_files": 12854,
-    "total_size": 380025732846,
-    "total_size_formatted": "353.93 GB",
+    "total_files": 12855,
+    "total_size": 383604545782,
+    "total_size_formatted": "357.26 GB",
     "by_category": {
       "other": {
         "count": 1176,
@@ -20,13 +20,13 @@
         "size_formatted": "45.49 GB"
       },
       "installer": {
-        "count": 11309,
-        "size": 305117926270,
-        "size_formatted": "284.16 GB"
+        "count": 11310,
+        "size": 308696739206,
+        "size_formatted": "287.50 GB"
       }
     },
     "by_extension": {
-      ".deb": 11309,
+      ".deb": 11310,
       ".ddeb": 680,
       ".gz": 316,
       ".dsc": 227,
@@ -37,7 +37,7 @@
       ".sh": 3,
       ".d71472c4": 1
     },
-    "last_updated": "2026-12-19T11:03:07.347617+00:00"
+    "last_updated": "2026-12-19T12:04:05.339246+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -78300,6 +78300,17 @@
                         "size_formatted": "3.33 GB",
                         "last_modified": "2026-11-21T11:09:12.270000+00:00",
                         "last_modified_timestamp": 1795259352,
+                        "extension": ".deb",
+                        "category": "installer"
+                      },
+                      {
+                        "key": "debian/pool/main/q/qgis/qgis-api-doc_4.4.1+99sid_all.deb",
+                        "name": "qgis-api-doc_4.4.1+99sid_all.deb",
+                        "path": "pool/main/q/qgis",
+                        "size": 3578812936,
+                        "size_formatted": "3.33 GB",
+                        "last_modified": "2026-12-19T11:08:55.579000+00:00",
+                        "last_modified_timestamp": 1797678535,
                         "extension": ".deb",
                         "category": "installer"
                       },
