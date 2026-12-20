@@ -5,7 +5,7 @@
     "how_to_update": "Run 'python scripts/update_individual_contributors.py --geojson-only' or with --token to update both files",
     "documentation": "See CONTRIBUTING.md section: Automated Content and Manual Edit Guidelines"
   },
-  "generated_at": "2026-12-19T09:25:37.505774+00:00",
+  "generated_at": "2026-12-20T03:32:30.095555+00:00",
   "type": "FeatureCollection",
   "features": [
     {
@@ -177,9 +177,9 @@
       "properties": {
         "login": "mhugent",
         "avatar_url": "https://avatars.githubusercontent.com/u/278939?v=4",
-        "total_contributions": 3241,
+        "total_contributions": 3240,
         "has_github_account": true,
-        "qgis_core": 3240,
+        "qgis_core": 3239,
         "documentation": 1,
         "web_sites": 0
       },
@@ -272,9 +272,9 @@
       "properties": {
         "login": "blazek",
         "avatar_url": "https://avatars.githubusercontent.com/u/649108?u=0c91e1180461d52dc8f961c791b0f64f6893e726&v=4",
-        "total_contributions": 1371,
+        "total_contributions": 1370,
         "has_github_account": true,
-        "qgis_core": 1365,
+        "qgis_core": 1364,
         "documentation": 6,
         "web_sites": 0
       },
@@ -418,9 +418,9 @@
       "properties": {
         "login": "ptitjano",
         "avatar_url": "https://avatars.githubusercontent.com/u/497207?v=4",
-        "total_contributions": 823,
+        "total_contributions": 824,
         "has_github_account": true,
-        "qgis_core": 820,
+        "qgis_core": 821,
         "documentation": 3,
         "web_sites": 0
       },
@@ -6013,19 +6013,6 @@
       "properties": {
         "login": "benhur07b",
         "avatar_url": "https://avatars.githubusercontent.com/u/22940966?u=4fc6e8284c10b060172870b656482079795dcc55&v=4",
-        "total_contributions": 3,
-        "has_github_account": true,
-        "qgis_core": 3,
-        "web_sites": 0,
-        "documentation": 0
-      },
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "properties": {
-        "login": "zy6p",
-        "avatar_url": "https://avatars.githubusercontent.com/u/55835958?u=d1d6b1767d72197ca86fa84a86bfa4e10898ea59&v=4",
         "total_contributions": 3,
         "has_github_account": true,
         "qgis_core": 3,
@@ -11710,6 +11697,19 @@
         "has_github_account": true,
         "web_sites": 1,
         "qgis_core": 0,
+        "documentation": 0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "login": "zy6p",
+        "avatar_url": "https://avatars.githubusercontent.com/u/55835958?u=d1d6b1767d72197ca86fa84a86bfa4e10898ea59&v=4",
+        "total_contributions": 0,
+        "has_github_account": true,
+        "qgis_core": 0,
+        "web_sites": 0,
         "documentation": 0
       },
       "geometry": null
