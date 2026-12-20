@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-19T23:03:51.467617+00:00",
+  "generated_at": "2026-12-20T00:07:32.784562+00:00",
   "statistics": {
-    "total_files": 208236,
-    "total_size": 6863395904908,
-    "total_size_formatted": "6.24 TB",
+    "total_files": 208273,
+    "total_size": 6869075049618,
+    "total_size_formatted": "6.25 TB",
     "by_category": {
       "installer": {
-        "count": 193482,
-        "size": 5772314254132,
+        "count": 193517,
+        "size": 5777761685372,
         "size_formatted": "5.25 TB"
       },
       "other": {
-        "count": 8933,
-        "size": 42739082831,
+        "count": 8934,
+        "size": 42739304645,
         "size_formatted": "39.80 GB"
       },
       "image": {
@@ -28,15 +28,15 @@
         "size_formatted": "99.34 KB"
       },
       "archive": {
-        "count": 5693,
-        "size": 1048307078624,
-        "size_formatted": "976.31 GB"
+        "count": 5694,
+        "size": 1048538570280,
+        "size_formatted": "976.53 GB"
       }
     },
     "by_extension": {
-      ".deb": 192605,
-      ".gz": 4829,
-      ".dsc": 3866,
+      ".deb": 192636,
+      ".gz": 4830,
+      ".dsc": 3867,
       "no extension": 2299,
       ".bz2": 861,
       ".ddeb": 680,
@@ -45,7 +45,7 @@
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-19T23:03:51.378083+00:00"
+    "last_updated": "2026-12-20T00:07:32.712172+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -29131,6 +29131,17 @@
         "category": "other"
       },
       {
+        "key": "QGIS-Grids-OSGeo4W-3.44.17-1.msi",
+        "name": "QGIS-Grids-OSGeo4W-3.44.17-1.msi",
+        "path": "",
+        "size": 1421307904,
+        "size_formatted": "1.32 GB",
+        "last_modified": "2026-12-19T23:04:55.502000+00:00",
+        "last_modified_timestamp": 1797721495,
+        "extension": ".msi",
+        "category": "installer"
+      },
+      {
         "key": "QGIS-Grids-OSGeo4W-3.44.17-1.sha256sum",
         "name": "QGIS-Grids-OSGeo4W-3.44.17-1.sha256sum",
         "path": "",
@@ -29360,6 +29371,17 @@
         "last_modified_timestamp": 1795226459,
         "extension": ".sha256sum",
         "category": "other"
+      },
+      {
+        "key": "QGIS-Grids-OSGeo4W-4.4.1-1.msi",
+        "name": "QGIS-Grids-OSGeo4W-4.4.1-1.msi",
+        "path": "",
+        "size": 1472045056,
+        "size_formatted": "1.37 GB",
+        "last_modified": "2026-12-19T23:05:01.579000+00:00",
+        "last_modified_timestamp": 1797721501,
+        "extension": ".msi",
+        "category": "installer"
       },
       {
         "key": "QGIS-Grids-OSGeo4W-4.4.1-1.sha256sum",
@@ -29989,6 +30011,17 @@
         "category": "other"
       },
       {
+        "key": "QGIS-OSGeo4W-3.44.17-1.msi",
+        "name": "QGIS-OSGeo4W-3.44.17-1.msi",
+        "path": "",
+        "size": 626913280,
+        "size_formatted": "597.87 MB",
+        "last_modified": "2026-12-19T23:02:25.266000+00:00",
+        "last_modified_timestamp": 1797721345,
+        "extension": ".msi",
+        "category": "installer"
+      },
+      {
         "key": "QGIS-OSGeo4W-3.44.17-1.sha256sum",
         "name": "QGIS-OSGeo4W-3.44.17-1.sha256sum",
         "path": "",
@@ -30394,6 +30427,17 @@
         "last_modified_timestamp": 1795226459,
         "extension": ".sha256sum",
         "category": "other"
+      },
+      {
+        "key": "QGIS-OSGeo4W-4.4.1-1.msi",
+        "name": "QGIS-OSGeo4W-4.4.1-1.msi",
+        "path": "",
+        "size": 676982784,
+        "size_formatted": "645.62 MB",
+        "last_modified": "2026-12-19T23:02:27.143000+00:00",
+        "last_modified_timestamp": 1797721347,
+        "extension": ".msi",
+        "category": "installer"
       },
       {
         "key": "QGIS-OSGeo4W-4.4.1-1.sha256sum",
