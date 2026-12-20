@@ -7,69 +7,69 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/suisse_solothurn1.png
-title: QGIS in the governmental FOSSGIS stack of the Canton of Solothurn in Switzerland
+title: QGIS w zestawie oprogramowania FOSSGIS administracji kantonu Solura w Szwajcarii
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS in the governmental FOSSGIS stack of the Canton of Solothurn in Switzerland
+# QGIS w zestawie oprogramowania FOSSGIS administracji kantonu Solura w Szwajcarii
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>May 01, 2009</span>
+  <span>01 maja 2009</span>
 </p>
 
 ![](../images/suisse_solothurn1.png)
 
-The Canton of Solothurn provides services and infrastructure to 250,000 Solothurn citizens. In the year 2001 the State Parliament decided to migrate from Windows to Linux. The motivations were to be independent from one particular vendor, to encourage free enterprise and reduce license costs. As a result SO!GIS department of the Canton of Solothurn started to deliver the GIS-requirements of more than 3500 employees with a FOSSGIS strategy.
+Kanton Solura zapewnia usługi i infrastrukturę 250,000 mieszkańców. W 2001 roku parlament kantonu zdecydował o przejściu z systemu Windows na Linux. Powodem była chęć uniezależnienia się od jednego dostawcy, wspierania wolnej przedsiębiorczości i obniżenia kosztów licencji. W rezultacie wydział SO!GIS kantonu Solura zaczął zaspokajać potrzeby ponad 3500 pracowników w zakresie GIS, stosując strategię FOSSGIS.
 
-The first step we took was the introduction of UMN MapServer and the creation of a SO!MAP client that offers an easy to use WebGIS client for all the 3500 employees. The second step was the migration of all our geospatial data from Shapefiles to the PostGIS spatial database engine. The introduction was very successful, but an easy to use desktop GIS was lacking.
+Pierwszym krokiem było wdrożenie UMN MapServer i stworzenie SO!MAP — łatwego w obsłudze klienta WebGIS dla wszystkich 3500 pracowników. Drugim krokiem było przeniesienie wszystkich naszych danych geoprzestrzennych z plików Shapefile do silnika przestrzennej bazy danych PostGIS. Wdrożenie było bardzo udane, ale brakowało łatwego w obsłudze desktopowego oprogramowania GIS.
 
-After an evaluation of different Desktop GIS we decided to use QGIS in conjunction with GRASS, replacing ESRI ArcInfo and ArcView3 in the 2006.
+Po ocenie różnych desktopowych programów GIS zdecydowaliśmy się w 2006 roku zastąpić ESRI ArcInfo i ArcView3 oprogramowaniem QGIS w połączeniu z GRASS.
 
-The decision was driven by the following aspects:
-- Due to our use of desktop GIS in a Linux Terminal Server environment, Java wasn\'t an option.
-- OSGeo Project-Organisation
-- GUI translated in German language
-- Documentation written in German language
-- An Active developer (Marco Hugentobler) near Solothurn in Switzerland.
-- We could contract Marco Hugentobler to implement missing / lacking features like Digitizing and Mapcomposing.
-- Application and Plugin developement with Python
-- Growing user community
-- Very active developer community
-- Independence from a single operating system
+O decyzji zadecydowały następujące czynniki:
+- Ponieważ korzystaliśmy z desktopowego oprogramowania GIS w środowisku serwera terminali Linux, Java nie wchodziła w grę.
+- Organizacja projektu w ramach OSGeo
+- Graficzny interfejs użytkownika przetłumaczony na język niemiecki
+- Dokumentacja napisana w języku niemieckim
+- Aktywny programista (Marco Hugentobler) w pobliżu Solothurn w Szwajcarii.
+- Mogliśmy zlecić Marcowi Hugentoblerowi zaimplementowanie brakujących funkcji, takich jak digitalizacja i tworzenie kompozycji map.
+- Tworzenie aplikacji i wtyczek w Pythonie
+- Rosnąca społeczność użytkowników
+- Bardzo aktywna społeczność programistów
+- Niezależność od jednego systemu operacyjnego
 
-## Where do we use QGIS
-In contrast to the interactive maps served by UMN MapServer, the desktop GIS has to offer a flexible view at the geospatial data of Solothurn. QGIS Desktop GIS is in use by more than 50 users for their daily work. But many of them are not GIS experts. They want to visualize and/or capture geospatial data with an intuitive user interface.
+## Gdzie używamy QGIS
+W przeciwieństwie do interaktywnych map udostępnianych przez UMN MapServer desktopowy system GIS musi zapewniać elastyczny wgląd w dane geoprzestrzenne kantonu Solothurn. Z QGIS Desktop korzysta w codziennej pracy ponad 50 użytkowników. Wielu z nich nie jest jednak ekspertami GIS. Chcą wizualizować i/lub pozyskiwać dane geoprzestrzenne za pomocą intuicyjnego interfejsu użytkownika.
 
-One of the most important Desktop GIS issues is the question: \"How do I get the information from the PostGIS geodata repository I need?\". Since our end users are unfamiliar with data models and the underlying structures of our spatial database, offering the users a raw connection to the PostGIS DB was not an option. We have a metadata database that stores the descriptions of all production data called \'SO!DATA\'.
+Jedną z najważniejszych kwestii związanych z desktopowym systemem GIS jest pytanie: \"Jak uzyskać potrzebne mi informacje z repozytorium geodanych PostGIS?\". Ponieważ nasi użytkownicy końcowi nie znają modeli danych ani struktur naszej przestrzennej bazy danych, udostępnienie im bezpośredniego połączenia z bazą danych PostGIS nie wchodziło w grę. Mamy bazę metadanych o nazwie \'SO!DATA\', która przechowuje opisy wszystkich danych produkcyjnych.
 
-SO!DATA contains a human readable inventory of the data models and the non-GIS-Expert user is able to use this database to discover the information they need.
+SO!DATA zawiera inwentaryzację modeli danych w formie czytelnej dla człowieka, a użytkownik niebędący ekspertem GIS może korzystać z tej bazy danych, aby znaleźć potrzebne informacje.
 
 <figure>
 <img src="../images/suisse_solothurn2.png" class="align-right" alt="suisse_solothurn2.png" />
-<figcaption>"SO!GIS Layer" plugin developed at the Canton of Solothurn</figcaption>
+<figcaption>Wtyczka "SO!GIS Layer" opracowana w kantonie Solothurn</figcaption>
 </figure>
 
-To remove the need for end users to interact directly with PostGIS connections and table selection dialogs, a plugin has been developed in python. The plugin is called \"SO!GIS Layer\" (see Figure 1). The plugin connects to the SO!GIS PostGIS repository, gets the information of all published geospatial data layers from SO!DATA and offers the user a GUI to find the data layers they need. With this infrastructure in place, our users are happy —— they can prepare for geoprocessing, editing and map composing in an individual way.
+Aby użytkownicy końcowi nie musieli bezpośrednio obsługiwać połączeń z PostGIS ani okien dialogowych wyboru tabel, opracowano wtyczkę w języku Python. Wtyczka nosi nazwę \"SO!GIS Layer\" (zob. rysunek 1). Łączy się z repozytorium PostGIS SO!GIS, pobiera z SO!DATA informacje o wszystkich opublikowanych warstwach danych geoprzestrzennych i udostępnia użytkownikowi graficzny interfejs do wyszukiwania potrzebnych warstw danych. Dzięki tej infrastrukturze nasi użytkownicy są zadowoleni —— mogą na swój sposób przygotować się do geoprzetwarzania, edycji i komponowania map.
 
 <figure>
 <img src="../images/suisse_solothurn3.png" class="align-right" alt="suisse_solothurn3.png" />
-<figcaption>"SO!GIS Suche" plugin developed at the Canton of Solothurn</figcaption>
+<figcaption>Wtyczka "SO!GIS Suche" opracowana w kantonie Solothurn</figcaption>
 </figure>
 
-Another required QGIS plugin we created is called \'SO!GIS Suche\'. This provides the possibility to search for locations like townships, addresses or cadastral parcels (see Figure 2). As a result the user is able to navigate very easily to an area of interest.
+Kolejna potrzebna nam wtyczka QGIS, którą stworzyliśmy, nosi nazwę \'SO!GIS Suche\'. Umożliwia wyszukiwanie lokalizacji, takich jak gminy, adresy czy działki ewidencyjne (zob. rysunek 2). Dzięki temu użytkownik może bardzo łatwo przejść do interesującego go obszaru.
 
-At the moment many other plugins are under development. These will support data manipulation, analysis or mapping for different projects. Our in-development plugins cover topics such as nature reserves, soil conservation, cadastral data verification, crisis management, abandoned sites and so on.
+Obecnie trwają prace nad wieloma innymi wtyczkami. Będą one wspierać przetwarzanie danych, analizy lub tworzenie map w różnych projektach. Opracowywane przez nas wtyczki obejmują takie zagadnienia jak rezerwaty przyrody, ochrona gleb, weryfikacja danych ewidencyjnych, zarządzanie kryzysowe, opuszczone tereny i tak dalej.
 ## Wnioski
-Today we can say that using QGIS was the right decision for us. QGIS offers most of the features requested by our users. The Canton of Solothurn subcontracts the creation of features that QGIS lacks to commercial support providers. With PyQgis and PyQt there are excellent options for easy in-house application development based on QGIS. One huge benefit is the unlimited number of installations. Everyone who needs to use QGIS can use it without any limitations. To push the development of QGIS the Canton of Solothurn has invested approximately \$30,000 into QGIS every year since 2007. This is much more efficient and target-oriented than the payment of support into the black box of our former software provider. Apart from using FOSSGIS, the Canton of Solothurn also provides public geodata free of charge via the SO!ONLINE web portal.
+Dziś możemy powiedzieć, że wybór QGIS był dla nas właściwą decyzją. QGIS oferuje większość funkcji, których potrzebują nasi użytkownicy. Kanton Solothurn zleca tworzenie brakujących funkcji QGIS firmom świadczącym komercyjne wsparcie. PyQgis i PyQt zapewniają doskonałe możliwości łatwego tworzenia własnych aplikacji opartych na QGIS. Ogromną zaletą jest nieograniczona liczba instalacji. Każdy, kto potrzebuje QGIS, może go używać bez żadnych ograniczeń. Aby wspierać rozwój QGIS, kanton Solothurn od 2007 roku inwestuje w niego co roku około \$30,000. Jest to znacznie bardziej efektywne i ukierunkowane na cel niż opłacanie wsparcia u naszego poprzedniego dostawcy oprogramowania, którego działania pozostawały dla nas czarną skrzynką. Oprócz korzystania z FOSSGIS kanton Solothurn udostępnia również bezpłatnie publiczne geodane za pośrednictwem portalu internetowego SO!ONLINE.
 ## Autor
 <figure>
 <img src="../images/suisse_solothurnaut.jpg" class="align-left" height="200" alt="suisse_solothurnaut.jpg" />
 <figcaption>Horst Düster</figcaption>
 </figure>
 
-This article was contributed in May 2009 by Dr. Horst Düster. He is GIS coordinator at the Department of Geoinformation in the Canton of Solothurn, Switzerland.
+Autorem artykułu, nadesłanego w maju 2009 roku, jest dr Horst Düster. Jest on koordynatorem GIS w Wydziale Geoinformacji kantonu Solura w Szwajcarii.
 
 {{<content-end >}}

@@ -16,26 +16,26 @@ Release date: 2022-02-18
 
 In Memorium: This release is named \'Tisler\' after a small Norwegian island that was a favourite visiting place of Håvard Tveite who passed away in May 2021. Håvard was a very active member of the QGIS community, providing valuable input to the documentation, developing numerous plugins, and taking care of the QGIS Resources Sharing Repository to name just a few of his contributions. The map on the QGIS 3.24 splash screen is an orienteering map that Håvard has created. He liked spending some time each year map-making at Tisler.
 
-We would also like to extend a big thank you to the developers, documenters, testers, and all the many folks out there who volunteer their time and effort (or fund people to do so) to make these releases possible. From the QGIS community, we hope you enjoy this release! If you wish to donate time, money, or otherwise get involved in making QGIS more awesome, please wander along to [QGIS.ORG](https://www.qgis.org/) and lend a hand!
+Chcielibyśmy również serdecznie podziękować programistom, autorom dokumentacji, testerom i wszystkim tak licznym osobom, które poświęcają swój czas i wysiłek (lub finansują pracę innych), aby te wydania mogły powstać. W imieniu społeczności QGIS mamy nadzieję, że to wydanie przypadnie wam do gustu! Jeśli chcecie poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc w dalszym ulepszaniu QGIS, zajrzyjcie na [QGIS.ORG](https://www.qgis.org/) i dołączcie do nas!
 
 For a whirlwind tour of all the new functionalities introduced, you can view the highlight reel video on youtube at <https://youtu.be/gVgR4Oxqtkk>
 
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%" src="https://www.youtube.com/embed/gVgR4Oxqtkk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe></div>
 
-QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://www.qgis.org/en/site/about/sustaining_members.html#list-of-donors). If you would like to become an official project sustaining member, please visit our [sustaining member page](https://www.qgis.org/en/site/getinvolved/governance/sustaining_members/sustaining_members.html#qgis-sustaining-memberships) for details. Sponsoring QGIS helps us to fund our regular developer meetings, maintain project infrastructure, and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+QGIS jest wspierany przez darczyńców i członków wspierających. Aktualną listę darczyńców, którzy przekazali na projekt duże i małe kwoty, można znaleźć na naszej [liście darczyńców](https://www.qgis.org/en/site/about/sustaining_members.html#list-of-donors). Jeśli chcesz zostać oficjalnym członkiem wspierającym projekt, szczegóły znajdziesz na naszej [stronie członkostwa wspierającego](https://www.qgis.org/en/site/getinvolved/governance/sustaining_members/sustaining_members.html#qgis-sustaining-memberships). Sponsorowanie QGIS pomaga nam finansować regularne spotkania programistów, utrzymywać infrastrukturę projektu i finansować prace nad poprawianiem błędów. Pełną listę aktualnych sponsorów zamieszczamy poniżej — wszystkim naszym sponsorom bardzo dziękujemy!
 
 {{<fund type="active" >}}
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact, we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision-making tools will result in a better society for all of humanity.
+QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za korzystanie z niego — wręcz przeciwnie, chcemy zachęcać ludzi na całym świecie do jego używania niezależnie od sytuacji finansowej czy statusu społecznego — wierzymy, że udostępnienie ludziom narzędzi wspomagających podejmowanie decyzji przestrzennych przyczyni się do budowy lepszego społeczeństwa dla całej ludzkości.
 
 {{<table-of-contents >}}
-## User Interface
+## Interfejs użytkownika
 ### Feature: Retrieve map extents directly from layout maps and bookmarks
 This is a handy time-saver! The extent widget in QGIS now allows you to directly retrieve and match the extent of maps from bookmarks and layouts in your project.
 
 ![image3](images/entries/2dc42086879501e4645c8f6b7bbaba0f90fa4164.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Easier creation of custom coordinate reference systems
 We\'ve added a new option when selecting a Coordinate Reference System (CRS) which allows you to just directly enter a custom CRS definition (from proj or WKT strings), instead of requiring you to specifically add these custom CRS to the projection database first.
 
@@ -43,7 +43,7 @@ It\'s much friendlier when you just want to define a custom projection for a sin
 
 ![image4](images/entries/c0053c5fd55a77bc13f8e92bbf9d27ecd57535e4.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Styl
 ### Feature: Marker/hash line: offsets along line by \"percent\" of line length (and negative offsets!)
 You can now specify the *offset along line* in percentage for both marker and hash line symbol layer types. (These offsets are treated as percentages of the overall line length).
@@ -56,7 +56,7 @@ Lastly, we also made it possible to specify a negative *offset along line* for a
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Control whether first/last vertex placements apply to every part of multi-part geometries
 This new symbology option for the Marker and Hash line symbol types allows you to control whether the First and Last Vertex placement options should apply to every part of a multi-part line (or polygon) individually, or only the very first and last vertex in the whole multi-part geometry.
 
@@ -64,7 +64,7 @@ This new symbology option for the Marker and Hash line symbol types allows you t
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Marker/hash line \"on vertices\" placement option replaced by \"on inner vertices\"
 The new *On Inner Vertices* mode places the symbols on all **inner** vertices only (i.e. all vertices except the first or last vertex).
 
@@ -74,15 +74,15 @@ Previously, the old \"Vertex\" mode put symbols on the first and last vertex as 
 
 ![image7](images/entries/4eaf67cc6d084f5f22f2dea6bdac9b62ab0ae25a.webp)
 
-This feature was funded by North Road, thanks to SLYR
+Tę funkcję sfinansowała firma North Road dzięki SLYR
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Placement options in marker and hash line symbol layers are now checkboxes instead of mutually exclusive buttons
 This improvement makes it considerably easier to create marker (or hash) lines with the markers on both the first **and** last vertex (amongst other useful combinations!)
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Control the color model used when interpolating gradient ramps
 When rendering a gradient ramp some combinations of gradient colors will cause the ramp to pass through murky grey mid-tones if the interpolation is performed using red/green/blue channels independently. An alternative approach is to instead interpolate colors via their hue/saturation/lightness or value channels. This approach can avoid these desaturated mid tones, resulting in more visually pleasing gradients.
 
@@ -92,7 +92,7 @@ This [video](https://user-images.githubusercontent.com/1829991/140872101-b6d7dd6
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Resizable thumbnails in the style manager dialog
 We\'ve added a new slider to control the size of thumbnails shown in the style manager dialog, because sometimes these thumbnail sizes are just too small to get a good representation of a symbol!
 
@@ -100,7 +100,7 @@ We\'ve added a new slider to control the size of thumbnails shown in the style m
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: \"Lineburst\" symbols
 We\'ve added a brand new \"Lineburst\" symbol layer type, which renders a gradient along the **width** of a line (as opposed to the Interpolated Line renderer, which renders a gradient along the **length** of a line). It\'s just like the Shapeburst fill symbol type, but for lines!
 
@@ -108,7 +108,7 @@ We\'ve added a brand new \"Lineburst\" symbol layer type, which renders a gradie
 
 This feature was funded by [North Road, thanks to SLYR!](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: \"Raster Line\" symbols
 We\'re super-excited to bring you this brand new line symbol type, which allows you to render a raster image following a line feature\'s shape. This symbol type opens a whole new realm of possibilities for QGIS symbology, and is especially useful when creating maps in a hand drawn or painted style.
 
@@ -122,7 +122,7 @@ Options are available to control:
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Choice of clipping behaviour for line pattern fills
 You can now control how lines in a line pattern fill symbol are clipped to polygon shapes. The available options include:
 - **Clip During Render Only**: lines are created covering the whole *bounding box* of the feature which are then clipped while drawing. The line extremities (beginning and end) will not be visible (this is same behaviour as older QGIS releases).
@@ -133,7 +133,7 @@ You can now control how lines in a line pattern fill symbol are clipped to polyg
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Improved rendering of line pattern fills
 When exporting to a vector format (e.g. PDF or SVG) or when a line subsymbol has dynamic (data defined) properties, we now automatically switch to a line-by-line based approach to render the fill. (Previously, a tiled pattern approach was always used, which often resulted in undesirable artefacts and visible seams in the pattern).
 
@@ -152,7 +152,7 @@ And even more excitingly, it opens the door for a range of new symbol styles, fo
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Rotation angle for point pattern fills
 Now you can specify an optional rotation angle for point pattern fills, which causes the entire point pattern to be angled. This can be extremely useful when overlaying multiple point pattern fills!
 
@@ -160,7 +160,7 @@ Now you can specify an optional rotation angle for point pattern fills, which ca
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Randomized point offsets for point pattern fills
 This (optional) setting allows each point in a point pattern fill to be randomly shifted up to the specified maximum distance in the x or y direction. You can specify the maximum offset in millimeters, points, map units, or even \"percentage\" units (where percentage is relative to the pattern width or height).
 
@@ -172,7 +172,7 @@ The main difference between this new setting and the existing *random marker fil
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Coordinate reference mode setting for line pattern and point pattern fill symbol layers
 Line pattern and point pattern fill symbol layers have a new coordinate reference mode setting to tweak the anchoring of the patterns. Practically speaking, this allows for patterns to nicely align across adjacent and overlapping features.
 
@@ -180,7 +180,7 @@ Line pattern and point pattern fill symbol layers have a new coordinate referenc
 
 ![image16](images/entries/afd8b9d9b32f494472a3787323764d9266f6f6ff.gif)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Control marker clipping for point pattern fills
 This new option gives you control over how markers are clipped in a point pattern fill. The available options include:
 - **Clip to shape**: markers will be clipped by the boundary of the shape, so \"cut off\" markers may be visible (same behaviour as previous QGIS versions)
@@ -192,7 +192,7 @@ This new option gives you control over how markers are clipped in a point patter
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Expression functions for creating triangular/square/curved waves
 We\'ve added some new expression functions which produce \"wavy lines\" along geometry boundaries. Multiple wave shapes are available, including:
 - Wave (sine-like)
@@ -207,7 +207,7 @@ When used with geometry generators, these expressions can be used for some very 
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Etykietowanie
 ### Feature: \"Percentage\" units for text buffer size, shadow offset and blur radius
 We now allow the sizes for text buffer, shadow offset and shadow blur radius to be set as a percentage of the font size. This is desirable as it allows the creation of text formats where the components nicely scale as the text size is changed, instead of having fixed buffer/shadow sizes that need to be independently adjusted when the text size changes.
@@ -216,7 +216,7 @@ We now allow the sizes for text buffer, shadow offset and shadow blur radius to 
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Data defined label positions by point geometries
 You can now set the data defined placement of labels to be bound to a point geometry field or expression. (Previous QGIS versions only allowed data defined placement to be set via two separate numeric x and y fields).
 
@@ -234,7 +234,7 @@ This improvement allows your text to be horizontally stretched or condensed by a
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Renderowanie
 ### Feature: Rendering layers as groups
 This is another exciting cartographic enhancement which opens up a whole new arena of symbology and map visualisation in QGIS!
@@ -249,20 +249,20 @@ Additionally, when a layer is contained in a group which has the new *Render as 
 
 This feature was funded by Andrew Fletcher.
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Support for \"Line pattern\" when converting Mapbox GL vector tile layer styles
 Making use of the brand new raster line symbol layer, QGIS 3.24 now properly renders Mapbox GL line pattern styling for newly-added vector tile layers.
 
 ![image22](images/entries/8a1550b27e8d8252b4b79267b0cef1c72ff10659.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Support background styles for Mapbox GL-styled vector tile layers
 We now correctly render any predefined background styling present in Mapbox GL-styled vector tile layers. This dramatically improves the appearance of vector tile layers with dark styles!
 
 ![image23](images/entries/38d362b08812fcb3d9129f2f8881d3bf02e77703.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
-## 3D Features
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
+## Funkcje 3D
 ### Feature: Respect Z ordering when rendering point clouds in 2D
 We\'ve added an option to render point clouds according to their Z-order in 2D map views. With the new *bottom-to-top* ordering option enabled, points with larger Z values will cover lower points \-- resulting in the appearance of a true orthographic photo. There\'s also an option for reverse sorting (*top-to-bottom*), where the scene appears as if viewed from below.
 
@@ -297,7 +297,7 @@ For more details, see [Fixing terrain and camera issues in 3D](https://github.co
 This feature was funded by QGIS.org grant (2021)
 
 This feature was developed by [Nedjima Belgacem (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Print Layouts
+## Układy wydruku
 ### Feature: Full text rendering capabilities for layout text labels
 In older QGIS releases you had to revert to hacky tricks like using HTML and CSS to add effects like drop shadows to text in your map layouts. Hack no more! In 3.24 we now allow you to use the familiar properties from the labeling text options for text on layouts too! This means you can now add shadows, text buffers, backgrounds, letter and word spacing, etc. all on the text items in your layouts.
 
@@ -305,8 +305,8 @@ In older QGIS releases you had to revert to hacky tricks like using HTML and CSS
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
-## Expressions
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
+## Wyrażenia
 ### Feature: geometry_type function
 The new `geometry_type` function returns the high-level type of a geometry (i.e. \'Point\', \'Line\' or \'Polygon\').
 
@@ -314,7 +314,7 @@ The new `geometry_type` function returns the high-level type of a geometry (i.e.
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Overlay intersects sort by intersection size
 We have added further enhancements to the `overlay_intersects` function. The change adds two new optional arguments to the existing function:
 - **return_details**: only valid when used with an expression, set this to true to return a list of maps containing (key names in quotes) the feature \'id\', the expression \'result\' and the \'overlap\' value, the \'radius\' of the maximum inscribed circle is also returned when the target layer is a polygon.
@@ -322,17 +322,17 @@ We have added further enhancements to the `overlay_intersects` function. The cha
 
 ![image29](images/entries/74ef8569e9142ace7235302fd562a6729821ee7e.webp)
 
-This feature was funded by [Kanton Solothurn, Amt für Geoinformation](https://geo.so.ch/)
+Tę funkcję sfinansował [Urząd Geoinformacji Kantonu Solura](https://geo.so.ch/)
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: Show all layer field names when building expressions
 As a handy time-saver, we now make a list of all field names from all layers in your project available directly in the expression builder. If you double-click any of these field names, they\'ll be added to your expression as string values (`'field_name'`).
 
 ![image30](images/entries/e08ee30c934aa44f05b3037531e9502fd0d1feee.webp)
 
-This feature was funded by ARPA Piemonte
+Tę funkcję sfinansowała ARPA Piemonte
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: represent_attributes function
 This new function returns a map with all attribute (field) names as the keys and the configured representation values as values. The representation value for the attributes depends on the configured widget type for each attribute.
 
@@ -345,7 +345,7 @@ The function can be used with zero, one, or more arguments:
 
 This feature was funded by Kanton Solothurn
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: Optional minimum overlap area and circle radius for overlay_intersection
 We have added two optional arguments to the `overlay_intersection()` expression function:
 - `min_overlap`: for polygons an optional minimum area in current feature squared units for the intersection (if the intersection results in multiple polygons the intersection will be returned if at least one of the polygons has an area greater or equal to the value), for lines an optional minimum length in current feature units (if the intersection results in multiple lines the intersection will be returned if at least one of the lines has a length greater or equal to the value)
@@ -355,7 +355,7 @@ We have added two optional arguments to the `overlay_intersection()` expression 
 
 This feature was funded by Kanton Solothurn
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: map_prefix_keys function
 In QGIS 3.24 we\'ve added a new `map_prefix_keys` function that takes a map and a prefix, the function returns a map with all keys prefixed by the prefix.
 
@@ -367,13 +367,13 @@ returns: `{ 'prefix-1': 'one', 'prefix-2': 'two' }`
 
 This feature was funded by Kanton Solothurn
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: densify_by_count and densify_by_distance functions
 This functionality, which was previously only available through the Processing toolbox, is now available for use in expressions!
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Rotate parts of multi-part geometries independently with \"rotate\" expression function
 The new \"per_part\" option for the \"rotate\" expression function allows you to rotate each part of a multi-part geometry around the center of each part (instead of the center of the geometry as a whole). This enhancement is designed to help out symbology when the rotate function is used as a cartographic tool as part of a geometry generator symbol layer.
 
@@ -381,7 +381,7 @@ The new \"per_part\" option for the \"rotate\" expression function allows you to
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: apply_dash_pattern function
 This exciting new expression function applies a dash pattern to a geometry, returning a MultiLineString geometry which is the input geometry stroked along each line (or ring) using a dashed line pattern.
 
@@ -393,7 +393,7 @@ You can also set an optional pattern offset to specify how far along the pattern
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: scale function
 This new expression function allows you to scale (resize) a geometry. Just like the \'rotate\' function, the function accepts an optional point position to apply the scaling from. If no anchor point is not specified then scaling is done from the center of the geometry\'s bounding box.
 
@@ -401,12 +401,12 @@ This new expression function allows you to scale (resize) a geometry. Just like 
 
 This feature was funded by [North Road, thanks to SLYR](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Filter by multiple attributes for get_feature function
 We extended the `get_feature` function to allow multi-attribute filtering, by adding an option to pass an array of filter values to the input.
 
 This feature was developed by [Alex](https://github.com/roya0045)
-## Data Management
+## Zarządzanie danymi
 ### Feature: Multiedit support for relation editor
 We\'ve added a new multi edit mode for the relation editor, which allows the rapid addition of child features to multiple parent features. This improves efficiency for data management operations, such as the ability to select multiple trees and adding a maintenance item to all of them in one click.
 
@@ -426,7 +426,7 @@ Adding this feature to QGIS is a huge win for easier search and will help both u
 ![image38](images/entries/5422b5fd0f6fce0bff486b0268a425f7498b1efc.webp)
 
 This feature was developed by [Tom Kralidis](https://github.com/tomkralidis)
-## Forms and Widgets
+## Formularze i widżety
 ### Feature: Form submit actions with HTTP POST
 In QGIS 3.24 we added two new HTTP POST actions, similar to the existing `Open` action which uses an HTTP GET request.
 
@@ -444,16 +444,16 @@ The response from the submitted URL is opened by delegating to the operating sys
 
 This feature was funded by Kanton Solothurn
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: New button to open attribute table on filtered features
 We\'ve added a new button to the attribute form (when in search mode) which enables you to open an attribute table filtered to only show the matching features.
 
 ![image40](images/entries/1dfb86fa1bec6a73056c703ae49504cc2b61fb7a.gif)
 
-This feature was funded by ARPA Piemonte
+Tę funkcję sfinansowała ARPA Piemonte
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-## Analysis Tools
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
+## Narzędzia analizy
 ### Feature: Add roundness method to curve polygon
 We added a \"roundness\" method to `QgsCurvePolygon`, allowing the calculation of the \"roundness\" of an area feature based on the formula `Roundness = (4 * pi * Area) / Perimeter^2`.
 
@@ -461,7 +461,7 @@ This includes the addition of a new expression and a processing tool for calcula
 
 ![image41](images/entries/0ebc31c2437a3f5595257edd778d3f2fcbca9486.webp)
 
-This feature was developed by [Antoine Facchini](https://github.com/Koyaani)
+Tę funkcję opracował [Antoine Facchini](https://github.com/Koyaani)
 ## Processing
 ### Feature: Extract labels algorithm
 For 3.24 we added a new tool to QGIS\' processing toolbox: \"Extract labels\". As its name hints at, this algorithm extracts label information from a rendered map at a specific extent and scale.
@@ -476,19 +476,19 @@ If a map theme is specified when extracting labels, the exported labels will mat
 
 This feature was funded by [TEKSI](https://www.teksi.ch/)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ### Feature: Optional output extent parameter for the GDAL Raster Calculator algorithm
 When running against GDAL 3.3 or newer, QGIS processing toolbox\'s GDAL Raster Calculator algorithm now allows you to specify an optional \"output extent\" parameter. This can be quite useful when working with large datasets, often avoiding the need to create an intermediary clipped raster prior to running the calculator algorithm.
 
 ![image43](images/entries/7ebbfa145decc6a81678410d53e4d96709d6b2c7.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Optional extent parameter for the GDAL clip raster by mask algorithm
 We added an optional extent parameter to the GDAL \"clip raster by mask\" algorithm, which can come in handy when working with large raster datasets.
 
 ![image44](images/entries/08731bc9d93110cb048f5ac8c9256c9b7556694d.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Processing history rework
 QGIS 3.24 includes a partial implementation of the framework described in [QEP 130](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/130), and ports the Processing history log over to this framework.
 
@@ -504,7 +504,7 @@ We\'ll be using this framework in future to further extend the Processing histor
 
 This feature was funded by the [Research Institute for Nature and Forest](https://www.inbo.be/en), Flemish Govt
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Advanced actions in Processing dialogs
 We have added new actions on the processing dialog including **copy as qgis_process command**, and **copy/paste as JSON**. Together these actions:
 - Allows for easy copying of the equivalent PyQGIS command to run the tool using the parameters defined in the dialog
@@ -516,13 +516,13 @@ We have added new actions on the processing dialog including **copy as qgis_proc
 
 This feature was funded by the [Research Institute for Nature and Forest](https://www.inbo.be/en), Flemish Govt
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Single file exports from Atlas to PDF algorithm
 You can now export an atlas layout to a single (collated) PDF file using the \"Export atlas layout as PDF\" processing algorithm.
 
 ![image47](images/entries/ced24ad63c3ff2bf6d47b975a965e6a0b9b28466.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Project Models are shown in the Project menu
 We added a new submenu to the \"Project\" menu, which will list any Processing models stored within the current project. This gives you a quick way to launch these project-specific models, in either a single or batch mode!
 
@@ -530,7 +530,7 @@ We added a new submenu to the \"Project\" menu, which will list any Processing m
 
 This feature was funded by Kanton Solothurn
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: Add point cloud destination parameter and output to Processing
 We have extended and improved point cloud support in Processing, namely by:
 - Fixing the filtering of point cloud layers in `QgsProcessingMapLayerComboBox`-based widget used for parameters
@@ -546,16 +546,16 @@ In QGIS 3.24, we\'ve made array field types first-class citizen in the Processin
 - Field calculator algorithm; and
 - Advanced (i.e. python) field calculator algorithm
 
-This feature was funded by [SwissTierras Colombia](https://www.swisstierrascolombia.com/)
+Tę funkcję sfinansowała firma [SwissTierras Colombia](https://www.swisstierrascolombia.com/)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ## Opcje projektu i programu
 ### Feature: qgis_process \--no-python argument
 This new, optional command line parameter for the qgis_process command-line tool allows you to skip launching Processing with Python support when it is not required. This can result in a significant improvement in qgis_process startup times!
 
-This feature was funded by [North Road](https://north-road.com)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Suppress \"bad layers\" handler on startup
 We\'ve added support for a new command line flag for the `qgis` executable, which allows you to disable the default dialog which shows when opening a project with missing/broken layers:
 
@@ -599,11 +599,11 @@ One big motivation behind this enhancement is to provide a way for the qgis_proc
 
 This feature was funded by the [Research Institute for Nature and Forest](https://www.inbo.be/en), Flemish Govt
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Run Python script algorithms directly via qgis_process
 The qgis_process command-line tool now supports running a Python script algorithm directly by specifying the path to the .py file, in place of an algorithm ID or model file path!
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Źródła danych
 ### Feature: Friendlier errors from XYZ raster tiles, WMS and vector tiles
 Server errors which occur during XYZ, vector tile or WMS network requests are now shown directly in the QGIS window via the message bar. We\'ve made these error messages much more descriptive and helpful, by including the original response error text wherever possible!
@@ -618,7 +618,7 @@ QGIS now sports built-in support for the Terrarium DEM format for WMS/XYZ layers
 
 ![image51](images/entries/68cfde8b146eb42d4e75fd089adb2fbe8e7e5012.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: HMAC SHA256 auth method for MapTiler
 We\'ve added a new authentication method specific for MapTiler which allows you to use a token encrypted with HMAC-SHA256.
 
@@ -657,13 +657,13 @@ You can now add array field types directly to newly created scratch layers. (Whi
 
 ![image54](images/entries/57bd4059d12ad5ef94acb42989824a746de92582.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: JSON field types for new GeoPackage layers
 We\'ve added support for creating JSON fields directly to newly created GeoPackage layers. (While JSON field types have previously been supported by GeoPackage layers, there was no way for users to add them when creating a new layer.)
 
 ![image55](images/entries/a96a3edb24bb7e7132fdb353b77ea1a1c98ed9ef.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
+Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Delimited text type overrides and other improvements
 We\'ve given some love to the delimited text data provider in 3.24, with several enhancements which include:
 
@@ -693,7 +693,7 @@ CoordX, CoordY, Point(X/Y), WKT are now recognized as specified in <https://gisw
 
 This feature was funded by Stadt Freiburg im Breisgau
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: New authentication method for HTTP header based authentication
 A new authentication method is available for network requests which that supports user defined HTTP header authentication. Multiple custom headers can be included in these requests.
 
@@ -729,7 +729,7 @@ This changes the behavior of existing projects.
 
 ![image58](images/entries/2f2169f6a9927916d3841b63333982a5417a3a0c.webp)
 
-This feature was funded by [OPENGIS.ch](https://www.opengis.ch)
+Tę funkcję sfinansowała firma [OPENGIS.ch](https://www.opengis.ch)
 
 This feature was developed by [Matthias Kuhn, OPENGIS.ch](https://github.com/m-kuhn)
 ## QGIS Server
@@ -740,43 +740,43 @@ New filters allow control of the call chain by implementing new filter callbacks
 - Handle flow control in `QgsFilterResponseDecorator::flush()`
 
 This feature was developed by [David Marteau](https://github.com/dmarteau)
-## Notable Fixes
-### Bug fixes by Alessandro Pasotti
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+## Ważniejsze poprawki
+### Poprawki błędów autorstwa Alessandra Pasottiego
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Wrong raster projection on HIDPI screens | [#46882](https://github.com/qgis/QGIS/issues/46882) | [PR #46931](https://github.com/qgis/QGIS/pull/46931) | TODO |
-| Data Source Manager title not translatable | [#46929](https://github.com/qgis/QGIS/issues/46929) | [PR #46932](https://github.com/qgis/QGIS/pull/46932) | TODO |
-| QGIS 3.22 - Identical map names in print composer | [#46927](https://github.com/qgis/QGIS/issues/46927) | Works for me |  |
-| Bold and italic attributes of labels that reinitialize | [#46896](https://github.com/qgis/QGIS/issues/46896) | Works for me |  |
+| Wrong raster projection on HIDPI screens | [#46882](https://github.com/qgis/QGIS/issues/46882) | [PR #46931](https://github.com/qgis/QGIS/pull/46931) | Do zrobienia |
+| Data Source Manager title not translatable | [#46929](https://github.com/qgis/QGIS/issues/46929) | [PR #46932](https://github.com/qgis/QGIS/pull/46932) | Do zrobienia |
+| QGIS 3.22 - Identical map names in print composer | [#46927](https://github.com/qgis/QGIS/issues/46927) | U mnie działa |  |
+| Bold and italic attributes of labels that reinitialize | [#46896](https://github.com/qgis/QGIS/issues/46896) | U mnie działa |  |
 | NameError: name \'QGISAPP\' is not defined when using stop_app() | [#46883](https://github.com/qgis/QGIS/issues/46883) | Works for me on Linux/master, might be windows only |  |
-| Virtual layer not loaded correctly after re-opening a project | [#46834](https://github.com/qgis/QGIS/issues/46834) | [PR #46938](https://github.com/qgis/QGIS/pull/46938) | TODO |
-| QGIS crashes while calling readLayerXml() | [#46741](https://github.com/qgis/QGIS/issues/46741) | Works for me |  |
-| Crash when changing orientation of page in layout | [#46575](https://github.com/qgis/QGIS/issues/46575) | [PR #46972](https://github.com/qgis/QGIS/pull/46972) | TODO |
-| \"sort\" funcionality of attributes table sort numeric fields as text | [#34935](https://github.com/qgis/QGIS/issues/34935) | [PR #47035](https://github.com/qgis/QGIS/pull/47035) | TODO |
-| OAPIF: api-key not included when requesting /collections endpoint | [#46535](https://github.com/qgis/QGIS/issues/46535) | [PR #47145](https://github.com/qgis/QGIS/pull/47145) | TODO |
-| XML notation if missing from tooltips in vector file writer dialog | [#46508](https://github.com/qgis/QGIS/issues/46508) | [PR #47148](https://github.com/qgis/QGIS/pull/47148) | TODO |
-| Ignore out of range option in interpolated symbol renderer creates artifacts if start value is out of range | [#46362](https://github.com/qgis/QGIS/issues/46362) | [PR #47174](https://github.com/qgis/QGIS/pull/47174) | TODO |
-| start width \> end width is ignored when using the \"exact\" color interpolation method | [#46371](https://github.com/qgis/QGIS/issues/46371) | [PR #47195](https://github.com/qgis/QGIS/pull/47195) | TODO |
+| Virtual layer not loaded correctly after re-opening a project | [#46834](https://github.com/qgis/QGIS/issues/46834) | [PR #46938](https://github.com/qgis/QGIS/pull/46938) | Do zrobienia |
+| QGIS crashes while calling readLayerXml() | [#46741](https://github.com/qgis/QGIS/issues/46741) | U mnie działa |  |
+| Crash when changing orientation of page in layout | [#46575](https://github.com/qgis/QGIS/issues/46575) | [PR #46972](https://github.com/qgis/QGIS/pull/46972) | Do zrobienia |
+| \"sort\" funcionality of attributes table sort numeric fields as text | [#34935](https://github.com/qgis/QGIS/issues/34935) | [PR #47035](https://github.com/qgis/QGIS/pull/47035) | Do zrobienia |
+| OAPIF: api-key not included when requesting /collections endpoint | [#46535](https://github.com/qgis/QGIS/issues/46535) | [PR #47145](https://github.com/qgis/QGIS/pull/47145) | Do zrobienia |
+| XML notation if missing from tooltips in vector file writer dialog | [#46508](https://github.com/qgis/QGIS/issues/46508) | [PR #47148](https://github.com/qgis/QGIS/pull/47148) | Do zrobienia |
+| Ignore out of range option in interpolated symbol renderer creates artifacts if start value is out of range | [#46362](https://github.com/qgis/QGIS/issues/46362) | [PR #47174](https://github.com/qgis/QGIS/pull/47174) | Do zrobienia |
+| start width \> end width is ignored when using the \"exact\" color interpolation method | [#46371](https://github.com/qgis/QGIS/issues/46371) | [PR #47195](https://github.com/qgis/QGIS/pull/47195) | Do zrobienia |
 | QGIS Layouts: using \"Data defined override\" for HTML Source URL not working | [#34395](https://github.com/qgis/QGIS/issues/34395) | works for me (closed - not a bug) |  |
-| (Un)force hide form in relation widget | [#47226](https://github.com/qgis/QGIS/issues/47226) | [PR #47245](https://github.com/qgis/QGIS/pull/47245) | TODO |
+| (Un)force hide form in relation widget | [#47226](https://github.com/qgis/QGIS/issues/47226) | [PR #47245](https://github.com/qgis/QGIS/pull/47245) | Do zrobienia |
 | Oauth2 authentication protocol does not honors the defined port number in redirect URL in QGIS 3.22.1 | [#46354](https://github.com/qgis/QGIS/issues/46354) | works for me (left open) |  |
-| HTML/String-ish QByteArray as result of expression function breaks expression preview display | [#46174](https://github.com/qgis/QGIS/issues/46174) | [PR #47229](https://github.com/qgis/QGIS/pull/47229) | TODO |
+| HTML/String-ish QByteArray as result of expression function breaks expression preview display | [#46174](https://github.com/qgis/QGIS/issues/46174) | [PR #47229](https://github.com/qgis/QGIS/pull/47229) | Do zrobienia |
 | Raster layer exported to GeoPackage with the character \'ß\' in the name is not immediately loaded in the project | [#45965](https://github.com/qgis/QGIS/issues/45965) | works for me (closed) |  |
-| Layout Attribute Table sorting does not work in Print Layouts when column name has spaces | [#43744](https://github.com/qgis/QGIS/issues/43744) | [PR #47249](https://github.com/qgis/QGIS/pull/47249) | TODO |
+| Layout Attribute Table sorting does not work in Print Layouts when column name has spaces | [#43744](https://github.com/qgis/QGIS/issues/43744) | [PR #47249](https://github.com/qgis/QGIS/pull/47249) | Do zrobienia |
 | Incorrect scale range legend after applying logarithmic graduated symbology to a vector layer | [#45454](https://github.com/qgis/QGIS/issues/45454) | [PR #47259](https://github.com/qgis/QGIS/pull/47259) | Risky? |
-| fix server crash | unreported | [PR #47271](https://github.com/qgis/QGIS/pull/47271) | TODO |
-| Load QGIS project from command line from a PostgreSQL project | [#47270](https://github.com/qgis/QGIS/issues/47270) | [PR #47272](https://github.com/qgis/QGIS/pull/47272) | TODO |
+| fix server crash | nie zgłoszono | [PR #47271](https://github.com/qgis/QGIS/pull/47271) | Do zrobienia |
+| Load QGIS project from command line from a PostgreSQL project | [#47270](https://github.com/qgis/QGIS/issues/47270) | [PR #47272](https://github.com/qgis/QGIS/pull/47272) | Do zrobienia |
 | Aggregate function with filter doesn\'t work in layout manager | [#45552](https://github.com/qgis/QGIS/issues/45552) | Works for me (closed) |  |
-| Value map widget: \"value\"/\"description\" inconsistency when table added to print layouts | [#41798](https://github.com/qgis/QGIS/issues/41798) | [PR #47300](https://github.com/qgis/QGIS/pull/47300) | TODO |
-| Missing entries in attributetable in layout with atlas at page break | [#44086](https://github.com/qgis/QGIS/issues/44086) | [PR #47303](https://github.com/qgis/QGIS/pull/47303) | TODO |
-| Server OAPIF: bbox filter isn\'t working if data source CRS is not EPSG:4326/WGS84 | [#47302](https://github.com/qgis/QGIS/issues/47302) | [PR #47318](https://github.com/qgis/QGIS/pull/47318) | TODO |
+| Value map widget: \"value\"/\"description\" inconsistency when table added to print layouts | [#41798](https://github.com/qgis/QGIS/issues/41798) | [PR #47300](https://github.com/qgis/QGIS/pull/47300) | Do zrobienia |
+| Missing entries in attributetable in layout with atlas at page break | [#44086](https://github.com/qgis/QGIS/issues/44086) | [PR #47303](https://github.com/qgis/QGIS/pull/47303) | Do zrobienia |
+| Server OAPIF: bbox filter isn\'t working if data source CRS is not EPSG:4326/WGS84 | [#47302](https://github.com/qgis/QGIS/issues/47302) | [PR #47318](https://github.com/qgis/QGIS/pull/47318) | Do zrobienia |
 | Drag & Drop designer control visibility by expression with field IS NOT NULL doesn\'t work if the field is configured with html | [#47363](https://github.com/qgis/QGIS/issues/47363) | [PR #47432](https://github.com/qgis/QGIS/pull/47432) | Risky? |
 
 These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 Bugs fixed by [Alessandro Pasotti](https://www.qcooperative.net/)
 ### Bug fixes by Sandro Santilli
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | DistanceWithin algorithm failing with PostgreSQL provider | [#45352](https://github.com/qgis/QGIS/issues/45352) | [PR #46971](https://github.com/qgis/QGIS/pull/46971) | [PR #47076](https://github.com/qgis/QGIS/pull/47076) |
 | GH_WORKSPACE -\> QGIS_WORKSPACE | [PR #47060](https://github.com/qgis/QGIS/pull/47060) |  |  |
@@ -789,8 +789,8 @@ Bugs fixed by [Alessandro Pasotti](https://www.qcooperative.net/)
 These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 Bugs fixed by [Sandro Santilli](https://strk.kbt.io/)
-### Bug fixes by Even Rouault
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+### Poprawki błędów autorstwa Evena Rouaulta
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | QGIS 3.21.0: preset transform required \"nehpgn.gsb\" but downloads \"nehpgn.tif\" which does not work | [#45470](https://github.com/qgis/QGIS/issues/45470) | [PR #46918](https://github.com/qgis/QGIS/pull/46918) | [PR #46952](https://github.com/qgis/QGIS/pull/46952) |
 | Raster layer misaligns when bbox bigger than projected raster layer | [#34518](https://github.com/qgis/QGIS/issues/34518) | [PR #46939](https://github.com/qgis/QGIS/pull/46939) | [PR #46956](https://github.com/qgis/QGIS/pull/46956) |
@@ -804,35 +804,35 @@ Bugs fixed by [Sandro Santilli](https://strk.kbt.io/)
 These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 Bugs fixed by [Even Rouault](https://www.spatialys.com/)
-### Bug fixes by Denis Rouzaud
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+### Poprawki błędów autorstwa Denisa Rouzauda
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Trying to add GPKG from data source manager crashes QGIS master | [#46463](https://github.com/qgis/QGIS/issues/46463) | [PR #46928](https://github.com/qgis/QGIS/pull/46928) | not relevant |
+| Trying to add GPKG from data source manager crashes QGIS master | [#46463](https://github.com/qgis/QGIS/issues/46463) | [PR #46928](https://github.com/qgis/QGIS/pull/46928) | nie dotyczy |
 | Display name in layer properties is not automatically filled | [#28353](https://github.com/qgis/QGIS/issues/28353) | [PR #47016](https://github.com/qgis/QGIS/pull/47016) |  |
-| Fixes to QgsGeometry::addPart + new test cases | unreported | [PR #47009](https://github.com/qgis/QGIS/pull/47009) |  |
+| Fixes to QgsGeometry::addPart + new test cases | nie zgłoszono | [PR #47009](https://github.com/qgis/QGIS/pull/47009) |  |
 
 These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 Bugs fixed by [Denis Rouzaud](http://www.opengis.ch/)
 ### Bug fixes by Alex Bruy
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | Layout picture: data-defined svg parameters should be disabled for incompatible pictures | [#26524](https://github.com/qgis/QGIS/issues/26524) | [PR #46976](https://github.com/qgis/QGIS/pull/46976) |  |
 | TypeError in MetaSearch when adding WFS data | [#46135](https://github.com/qgis/QGIS/issues/46135) | [PR #46993](https://github.com/qgis/QGIS/pull/46993) | [PR #47003](https://github.com/qgis/QGIS/pull/47003) |
 | Split Vector Layer algorithm does not export both null and empty values | [#38105](https://github.com/qgis/QGIS/issues/38105) | [PR #46997](https://github.com/qgis/QGIS/pull/46997) | [PR #47030](https://github.com/qgis/QGIS/pull/47030) |
 | data source manager not opening with correct sub menu for point cloud datasources | [#42881](https://github.com/qgis/QGIS/issues/42881) | [PR #46998](https://github.com/qgis/QGIS/pull/46998) | [PR #47002](https://github.com/qgis/QGIS/pull/47002) |
 | SLD import doesn\'t recognize html enconding in ttf font references | [#27263](https://github.com/qgis/QGIS/issues/27263) | [PR #46975](https://github.com/qgis/QGIS/pull/46975) | [PR #47040](https://github.com/qgis/QGIS/pull/47040) |
-| Error opening data loader dialog from MetaSearch | [#40490](https://github.com/qgis/QGIS/issues/40490) | Works for me |  |
+| Error opening data loader dialog from MetaSearch | [#40490](https://github.com/qgis/QGIS/issues/40490) | U mnie działa |  |
 | Display name in layer properties is not automatically filled | [#28353](https://github.com/qgis/QGIS/issues/28353) | [PR #46978](https://github.com/qgis/QGIS/pull/46978) |  |
 | No way to add mbtiles file-based MVT package except drag and drop | [#36449](https://github.com/qgis/QGIS/issues/36449) | [PR #47028](https://github.com/qgis/QGIS/pull/47028) | [PR #47068](https://github.com/qgis/QGIS/pull/47068) |
 | \"GDAL rasterize overwrite with attribute\" does not refresh/reload output | [#45729](https://github.com/qgis/QGIS/issues/45729) | [PR #47055](https://github.com/qgis/QGIS/pull/47055) | [PR #47105](https://github.com/qgis/QGIS/pull/47105) |
 | Delete Column in Matrix Parameter in Graphic Modeler not Working | [#45694](https://github.com/qgis/QGIS/issues/45694) | [PR #47064](https://github.com/qgis/QGIS/pull/47064) | [PR #47067](https://github.com/qgis/QGIS/pull/47067) |
-| Wrong signature of the QgsProcessingParameterMeshDatasetGroups when exporting to Python | unreported | [PR #47152](https://github.com/qgis/QGIS/pull/47152) | [PR #47156](https://github.com/qgis/QGIS/pull/47156) |
+| Wrong signature of the QgsProcessingParameterMeshDatasetGroups when exporting to Python | nie zgłoszono | [PR #47152](https://github.com/qgis/QGIS/pull/47152) | [PR #47156](https://github.com/qgis/QGIS/pull/47156) |
 | Error message when GRASS tools cannot be run is (now) wrong | [#46052](https://github.com/qgis/QGIS/issues/46052) | [PR #47163](https://github.com/qgis/QGIS/pull/47163) |  |
 | \"Ignore invalid input features\" processing setting location is misleading | [#42557](https://github.com/qgis/QGIS/issues/42557) | [PR #47163](https://github.com/qgis/QGIS/pull/47163) |  |
 | Inconsistent number of decimal places in Identify tool | [#27929](https://github.com/qgis/QGIS/issues/27929) | [PR #47173](https://github.com/qgis/QGIS/pull/47173) |  |
 | qgis_process is not showing algorithm providers installed via a python plugin | [#41120](https://github.com/qgis/QGIS/issues/41120) | [PR #47258](https://github.com/qgis/QGIS/pull/47258) | [PR #47263](https://github.com/qgis/QGIS/pull/47263) |
-| Unable to delete files .shp and .dbf using python code (removeMapLayers, deleteShapeFile) | [#39428](https://github.com/qgis/QGIS/issues/39428) | Works for me |  |
+| Unable to delete files .shp and .dbf using python code (removeMapLayers, deleteShapeFile) | [#39428](https://github.com/qgis/QGIS/issues/39428) | U mnie działa |  |
 | QgsProcessingParameterFile extension option | [#45633](https://github.com/qgis/QGIS/issues/45633) | Not a bug |  |
 | Make the labels \"edit rule\" widget a real dialog with buttons | [#36761](https://github.com/qgis/QGIS/issues/36761) | [PR #47305](https://github.com/qgis/QGIS/pull/47305) |  |
 | Edit form python editor tabs/spaces confusion | [#46988](https://github.com/qgis/QGIS/issues/46988) | [PR #47345](https://github.com/qgis/QGIS/pull/47345) | [PR #47352](https://github.com/qgis/QGIS/pull/47352) |
@@ -842,33 +842,33 @@ Bugs fixed by [Denis Rouzaud](http://www.opengis.ch/)
 These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 Bugs fixed by Alex Bruy
-### Bug fixes by Paul Blottiere
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+### Poprawki błędów autorstwa Paula Blottiere’a
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Fixes WFS EXP_FILTER parsing in GetFeature request | [mailing list](https://www.mail-archive.com/qgis-user@lists.osgeo.org/msg50029.html) | [PR #47029](https://github.com/qgis/QGIS/pull/47029) | Too risky |
-| Fix output filename when a raster is saved in a format without extension | unreported | [PR #46992](https://github.com/qgis/QGIS/pull/46992) | TODO |
-| WFS GetFeature document and exceptions | unreported | [PR #47198](https://github.com/qgis/QGIS/pull/47198) | TODO |
-| Exluding a print layout in project propteries -\> server do not avoid that a GetPrint request can be done for that layout | [#46140](https://github.com/qgis/QGIS/issues/46140) | [PR #47199](https://github.com/qgis/QGIS/pull/47199) | TODO |
-| Server: Can\'t enable WFS3 API update endpoint (PUT/PATCH) on layers without geometry | [#46119](https://github.com/qgis/QGIS/issues/46119) | Works for me |  |
+| Fixes WFS EXP_FILTER parsing in GetFeature request | [mailing list](https://www.mail-archive.com/qgis-user@lists.osgeo.org/msg50029.html) | [PR #47029](https://github.com/qgis/QGIS/pull/47029) | Zbyt ryzykowne |
+| Fix output filename when a raster is saved in a format without extension | nie zgłoszono | [PR #46992](https://github.com/qgis/QGIS/pull/46992) | Do zrobienia |
+| WFS GetFeature document and exceptions | nie zgłoszono | [PR #47198](https://github.com/qgis/QGIS/pull/47198) | Do zrobienia |
+| Exluding a print layout in project propteries -\> server do not avoid that a GetPrint request can be done for that layout | [#46140](https://github.com/qgis/QGIS/issues/46140) | [PR #47199](https://github.com/qgis/QGIS/pull/47199) | Do zrobienia |
+| Server: Can\'t enable WFS3 API update endpoint (PUT/PATCH) on layers without geometry | [#46119](https://github.com/qgis/QGIS/issues/46119) | U mnie działa |  |
 
 These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 Bugs fixed by [Pau Blottiere](https://hytech-imaging.fr/)
-### Bug fixes by Matthias Kuhn
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+### Poprawki błędów autorstwa Matthiasa Kuhna
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | Fix HTTP Post with MultiPart | [#46989](https://github.com/qgis/QGIS/issues/46989) | [PR #47006](https://github.com/qgis/QGIS/pull/47006) | not needed |
 
 These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 Bugs fixed by [Matthias Kuhn](https://www.opengis.ch/)
-### Bug fixes by Nyall Dawson
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+### Poprawki błędów autorstwa Nyalla Dawsona
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | Add .tsv extension to delimited text supported files filter | reported on youtube screencast | [PR #47181](https://github.com/qgis/QGIS/pull/47181) | pending |
-| Fix line anchor placements are reversed for labels which sit below lines | unreported | [PR #47181](https://github.com/qgis/QGIS/pull/47181) | [PR #47181](https://github.com/qgis/QGIS/pull/47181) |
-| Fix incorrect return code from QgsProcessingModelAlgorithm::fromFile when file does not exist | unreported | [PR #47161](https://github.com/qgis/QGIS/pull/47161) | [PR #47162](https://github.com/qgis/QGIS/pull/47162) |
-| Fix many georeferencer regressions | multiple | unreported | pending |
+| Fix line anchor placements are reversed for labels which sit below lines | nie zgłoszono | [PR #47181](https://github.com/qgis/QGIS/pull/47181) | [PR #47181](https://github.com/qgis/QGIS/pull/47181) |
+| Fix incorrect return code from QgsProcessingModelAlgorithm::fromFile when file does not exist | nie zgłoszono | [PR #47161](https://github.com/qgis/QGIS/pull/47161) | [PR #47162](https://github.com/qgis/QGIS/pull/47162) |
+| Fix many georeferencer regressions | multiple | nie zgłoszono | pending |
 | Avoid some unwanted \"unhandled exception\" message boxes which can pop up while moving the mouse | reported on youtube screencast | [PR #47138](https://github.com/qgis/QGIS/pull/47138) | [PR #47154](https://github.com/qgis/QGIS/pull/47154) |
 | Don\'t use custom palette in crash handler dialog, this results in unreadable text on dark themes | [#47065](https://github.com/qgis/QGIS/issues/47065) | [PR #47110](https://github.com/qgis/QGIS/pull/47110) | [PR #47136](https://github.com/qgis/QGIS/pull/47136) |
 | Don\'t slightly colorise the icons for selected items in lists | [#47065](https://github.com/qgis/QGIS/issues/47065) | [PR #47133](https://github.com/qgis/QGIS/pull/47133) | not suitable |
@@ -884,14 +884,14 @@ Bugs fixed by [Matthias Kuhn](https://www.opengis.ch/)
 | improve field handling when converting to rule-based | [#46459](https://github.com/qgis/QGIS/issues/46459) | [PR #47081](https://github.com/qgis/QGIS/pull/47081) | [PR #47104](https://github.com/qgis/QGIS/pull/47104) |
 | Fix \'Save all Styles/Save current Style\' only appears after close/reopen the layer properties window | [#46596](https://github.com/qgis/QGIS/issues/46596) | [PR #47080](https://github.com/qgis/QGIS/pull/47080) | not suitable |
 | Fix readability of text when using dark themes | [#47065](https://github.com/qgis/QGIS/issues/47065) | [PR #47071](https://github.com/qgis/QGIS/pull/47071) | [PR #47074](https://github.com/qgis/QGIS/pull/47074) |
-| Fix sqlite errors on startup caused by default style database import logic | unreported | [PR #47070](https://github.com/qgis/QGIS/pull/47070) | not suitable |
-| Fix color widgets incorrectly change colors when mouse is hovered over widget | unreported | [PR #47069](https://github.com/qgis/QGIS/pull/47069) | [PR #47077](https://github.com/qgis/QGIS/pull/47077) |
+| Fix sqlite errors on startup caused by default style database import logic | nie zgłoszono | [PR #47070](https://github.com/qgis/QGIS/pull/47070) | not suitable |
+| Fix color widgets incorrectly change colors when mouse is hovered over widget | nie zgłoszono | [PR #47069](https://github.com/qgis/QGIS/pull/47069) | [PR #47077](https://github.com/qgis/QGIS/pull/47077) |
 | Avoid crs definition errors when closing options dialog | [#47014](https://github.com/qgis/QGIS/issues/47014) | [PR #47061](https://github.com/qgis/QGIS/pull/47061) | n/a |
-| Fix duplicate shortcut registered warning on startup | unreported | [PR #46983](https://github.com/qgis/QGIS/pull/46983) | not suitable |
-| Fix scroll wheel events get \"stuck\" when scrolling to bottom of areas | unreported | [PR #46958](https://github.com/qgis/QGIS/pull/46958) | [PR #46987](https://github.com/qgis/QGIS/pull/46987) |
+| Fix duplicate shortcut registered warning on startup | nie zgłoszono | [PR #46983](https://github.com/qgis/QGIS/pull/46983) | not suitable |
+| Fix scroll wheel events get \"stuck\" when scrolling to bottom of areas | nie zgłoszono | [PR #46958](https://github.com/qgis/QGIS/pull/46958) | [PR #46987](https://github.com/qgis/QGIS/pull/46987) |
 | Flag a lot of situations where ballpark transforms are appropriate so warnings are not shown | [#45621](https://github.com/qgis/QGIS/issues/45621) | [PR #46957](https://github.com/qgis/QGIS/pull/46957) | [PR #46961](https://github.com/qgis/QGIS/pull/46961) |
 | Fix crashes when saving layer styles | [#46954](https://github.com/qgis/QGIS/issues/46954) | [PR #46955](https://github.com/qgis/QGIS/pull/46955) | not suitable |
-| Fix broken merge features tool | unreported | [PR #46924](https://github.com/qgis/QGIS/pull/46924) | n/a |
+| Fix broken merge features tool | nie zgłoszono | [PR #46924](https://github.com/qgis/QGIS/pull/46924) | n/a |
 | \[mssql\] Fix provider on case-sensitive database locales | [#46907](https://github.com/qgis/QGIS/issues/46907) | [PR #46923](https://github.com/qgis/QGIS/pull/46923) | [PR #46949](https://github.com/qgis/QGIS/pull/46949) |
 | \[mssql\] Fix inserting features when pk attribute name contains special chars | [#42290](https://github.com/qgis/QGIS/issues/42290) | [PR #46876](https://github.com/qgis/QGIS/pull/46876) | [PR #46903](https://github.com/qgis/QGIS/pull/46903) |
 
@@ -899,7 +899,7 @@ These bugfixes were funded by [QGIS.ORG (through donations and sustaining member
 
 Bugs fixed by [Nyall Dawson](https://north-road.com/)
 ### Bug fixes by Damiano Lombardi
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | Fix #47089 wrong rotation point for rotate label tool preview | [#47089](https://github.com/qgis/QGIS/issues/47089) | [PR #47124](https://github.com/qgis/QGIS/pull/47124) |  |
 

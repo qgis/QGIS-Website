@@ -12,29 +12,29 @@ og_image: img/project.jpg
 sidebar: true
 subtitle: Udostępniamy wszystkim możliwości wizualizacji przestrzennej i narzędzia
   wspomagające podejmowanie decyzji
-title: QGIS overview
+title: QGIS w skrócie
 type: page
 
 ---
 {{<content-start >}}
-## Key features
+## Najważniejsze funkcje
 {{<tabs tab1="Twórz mapy" tab2="Edytuj warstwy" tab3="Przetwarzaj i analizuj" tab4="Udostępniaj mapy" >}}
 
 {{<columns-start id="content-tab-1" >}}
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![Create map](../img/create.gif "Create maps")
+![Twórz mapę](../img/create.gif "Twórz mapy")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Kartografia najwyższej klasy
-Experience QGIS' extensive set of design options to bring your cartographic ideas to life.
+Wypróbuj bogaty zestaw ustawień projektowania w QGIS, aby zrealizować swoje pomysły kartograficzne.
 ###### Profesjonalne tworzenie map
-Use the intuitive layout design tool to produce high-quality, large-format print maps.
+Użyj intuicyjnego narzędzia do projektowania układów, aby tworzyć wysokiej jakości wielkoformatowe mapy do druku.
 ###### Zaawansowane narzędzia raportowania
-Create atlases and reports with maps, media and tabular content.
+Twórz atlasy i raporty z mapami, multimediami i treściami w formie tabel.
 
 {{<column-end >}}
 
@@ -44,13 +44,13 @@ Create atlases and reports with maps, media and tabular content.
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![Edit map](../img/edit.gif "Edit map")
+![Edytuj mapę](../img/edit.gif "Edytuj mapę")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Wyjątkowe możliwości digitalizacji
-Create and edit points, lines, polygons, and meshes with precision.
+Twórz i edytuj punkty, linie, poligony i siatki z dużą dokładnością.
 ###### Zaawansowane narzędzia konstrukcyjne
 Twórz geometrie za pomocą krzywych, narzędzi typu CAD i szerokiego zakresu transformacji geometrii.
 ###### Formularze o szerokich możliwościach dostosowania
@@ -64,17 +64,17 @@ Twórz formularze przyjazne dla użytkownika za pomocą naszego projektanta form
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![visualize map](../img/visualize.gif "visualize map")
+![wizualizuj mapę](../img/visualize.gif "wizualizuj mapę")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Wszechstronny zestaw narzędzi analizy
-Uncover insights from your data with our comprehensive array of hundreds of analysis tools.
+Wydobywaj wiedzę ze swoich danych dzięki naszemu wszechstronnemu zestawowi setek narzędzi analizy.
 ###### Zautomatyzowane procesy analityczne
-Visually combine analysis tools to create reproducible workflows easily.
+Łącz graficznie narzędzia analizy, aby łatwo tworzyć odtwarzalne procesy analityczne.
 ###### Rozszerzalne środowisko analiz
-Explore our diverse plugin ecosystem of third-party analysis tools for expanded capabilities.
+Przeglądaj nasz różnorodny ekosystem wtyczek z narzędziami analitycznymi innych twórców, aby zyskać dodatkowe możliwości.
 
 {{<column-end >}}
 
@@ -84,13 +84,13 @@ Explore our diverse plugin ecosystem of third-party analysis tools for expanded 
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![share map](../img/share.gif "share map")
+![Udostępnij mapę](../img/share.gif "Udostępnij mapę")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Wiodąca w branży obsługa formatów
-Conquer data integration challenges with support for a multitude of data sources and formats.
+Pokonaj trudności związane z integracją danych dzięki obsłudze wielu źródeł i formatów danych.
 ###### Standardy i interoperacyjność
 Zwiększ wpływ swojej pracy, poznając, wykorzystując i tworząc usługi sieciowe oparte na standardach branżowych.
 ###### Publikuj swoje prace
@@ -99,20 +99,20 @@ Rozszerz QGIS do chmury i na urządzenia mobilne, dla szerszego dostępu
 {{<column-end >}}
 
 {{<columns-end >}}
-## Level up with community resources
+## Rozwijaj umiejętności dzięki zasobom społeczności
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column rounded" >}}
 
-![Create map](../img/plugs.jpg "Create map")
+![Utwórz mapę](../img/plugs.jpg "Utwórz mapę")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### 2000+ plugins developed by community
-Enhance the functionality of QGIS application with thousands of free additional features.
+### 2000+ wtyczek opracowanych przez społeczność
+Rozszerz funkcjonalność aplikacji QGIS o tysiące bezpłatnych dodatkowych funkcji.
 
-[Go to plugins](https://plugins.qgis.org/)
+[Przejdź do wtyczek](https://plugins.qgis.org/)
 
 {{<column-end >}}
 
@@ -122,15 +122,15 @@ Enhance the functionality of QGIS application with thousands of free additional 
 
 {{<column-start class="is-flex-direction-column rounded" >}}
 
-![International conference](../img/meetings.jpg "International conference")
+![Międzynarodowa konferencja](../img/meetings.jpg "Międzynarodowa konferencja")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### Annual international conference
-Connect with professionals, enthusiasts, and QGIS users for networking and knowledge sharing at our annual international user conference.
+### Coroczna międzynarodowa konferencja
+Nawiązuj kontakty i dziel się wiedzą z profesjonalistami, pasjonatami i użytkownikami QGIS podczas naszej corocznej międzynarodowej konferencji użytkowników.
 
-[Community meetings]({{< ref "community/organisation/meetings/user_meetings.md" >}})
+[Spotkania społeczności]({{< ref "community/organisation/meetings/user_meetings.md" >}})
 
 {{<column-end >}}
 
@@ -140,22 +140,22 @@ Connect with professionals, enthusiasts, and QGIS users for networking and knowl
 
 {{<column-start class="is-flex-direction-column rounded mb-4" >}}
 
-![Local user groups](../img/groups.jpg "Local user groups")
+![Lokalne grupy użytkowników](../img/groups.jpg "Lokalne grupy użytkowników")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### Local user groups and support providers
-Join a community of like-minded individuals in your region.
+### Lokalne grupy użytkowników i dostawcy wsparcia
+Dołącz do społeczności osób o podobnych zainteresowaniach w swoim regionie.
 
-[Local groups list]({{< ref "community/groups.md" >}})
+[Lista lokalnych grup]({{< ref "community/groups.md" >}})
 
 {{<column-end >}}
 
 {{<columns-end >}}
 
-[Join the community]({{< ref "community/involve.md" >}} "is-size-5 mb-4")
-## Cross platform
+[Dołącz do społeczności]({{< ref "community/involve.md" >}} "is-size-5 mb-4")
+## Wieloplatformowość
 {{<columns-start >}}
 
 {{<column-start >}}
@@ -164,7 +164,7 @@ Join a community of like-minded individuals in your region.
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS Server
-Publish your QGIS projects and layers as OGC compatible WMS, WMTS, WFS and WCS services. Control which layers, attributes, layouts and coordinate systems are exported. QGIS server is considered as a reference implementation for WMS 1.3.
+Publikuj swoje projekty i warstwy QGIS jako usługi WMS, WMTS, WFS i WCS zgodne ze standardami OGC. Kontroluj, które warstwy, atrybuty, układy i układy współrzędnych są eksportowane. QGIS Server jest uznawany za implementację referencyjną WMS 1.3.
 
 {{<rich-content-end >}}
 
@@ -180,7 +180,7 @@ Publish your QGIS projects and layers as OGC compatible WMS, WMTS, WFS and WCS s
 ### QGIS Desktop
 Twórz, edytuj, wizualizuj, analizuj i publikuj informacje przestrzenne.
 
-[Download]({{< ref "download.md" >}}) for Windows, Mac, Linux, BSD and Android.
+[Pobierz]({{< ref "download.md" >}}) dla systemów Windows, Mac, Linux, BSD i Android.
 
 {{<rich-content-end >}}
 
@@ -198,9 +198,9 @@ Twórz, edytuj, wizualizuj, analizuj i publikuj informacje przestrzenne.
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS Web Client
-Publish your QGIS projects on the web with ease.
+Z łatwością publikuj swoje projekty QGIS w internecie.
 
-Benefit from the powerful symbology, labeling and blending features to impress the world with your maps.
+Wykorzystaj zaawansowane funkcje symbolizacji, etykietowania i mieszania, aby zachwycić świat swoimi mapami.
 
 [QGIS Web Client 2](https://github.com/qgis/qwc2)
 
@@ -215,10 +215,10 @@ Benefit from the powerful symbology, labeling and blending features to impress t
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
-### QGIS on mobiles and tablets
-The QGIS experience does not stop on the desktop. Various third-party touch optimized apps allow you to take QGIS out of the office.
+### QGIS na telefonach i tabletach
+Korzystanie z QGIS nie ogranicza się do komputera. Różne aplikacje zewnętrzne zoptymalizowane pod kątem obsługi dotykowej pozwalają zabrać QGIS poza biuro.
 * [QField]({{< ref "download.md" >}})
-* [Mergin Maps mobile app]({{< ref "download.md" >}})
+* [Aplikacja mobilna Mergin Maps]({{< ref "download.md" >}})
 * [IntraMaps Roam]({{< ref "download.md" >}})
 
 {{<rich-content-end >}}
@@ -233,9 +233,9 @@ The QGIS experience does not stop on the desktop. Various third-party touch opti
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Przykłady użycia
-We gather inspiring stories from our users that showcase the versatility and power of the QGIS project.
+Zbieramy inspirujące historie naszych użytkowników, które pokazują wszechstronność i możliwości projektu QGIS.
 
-[Find out more]({{< ref "project/case-studies.md" >}})
+[Dowiedz się więcej]({{< ref "project/case-studies.md" >}})
 
 {{<rich-content-end >}}
 
@@ -250,10 +250,10 @@ We gather inspiring stories from our users that showcase the versatility and pow
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-third mb-6" >}}
-## Maps showcase
-Demonstrations of our user's creativity, showcasing the powerful map creation capabilities of QGIS.
+## Galeria map
+Przykłady kreatywności naszych użytkowników, ukazujące rozbudowane możliwości tworzenia map w QGIS.
 
-[Go to maps showcase]({{< ref "project/overview/maps.md" >}})
+[Przejdź do galerii map]({{< ref "project/overview/maps.md" >}})
 
 {{<column-end >}}
 
@@ -268,10 +268,10 @@ Demonstrations of our user's creativity, showcasing the powerful map creation ca
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-third" >}}
-## Application screenshots
-Below are some screenshots from QGIS itself and a selection of maps which were created with QGIS.
+## Zrzuty ekranu aplikacji
+Poniżej znajdują się zrzuty ekranu samego QGIS oraz wybór map utworzonych w QGIS.
 
-[Go to screenshots]({{< ref "project/overview/screenshots.md" >}})
+[Przejdź do zrzutów ekranu]({{< ref "project/overview/screenshots.md" >}})
 
 {{<column-end >}}
 

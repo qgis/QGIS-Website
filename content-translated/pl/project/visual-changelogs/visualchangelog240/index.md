@@ -4,128 +4,128 @@ draft: false
 releaseDate: '2014-06-27'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 2.4
+title: Dziennik zmian QGIS 2.4
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.4{#changelog24 }
-Release date: 2014-06-27
+# Dziennik zmian QGIS 2.4{#changelog24 }
+Data wydania: 2014-06-27
 
-Change log for the next release of QGIS 2.4.0. The emphasis on this release has been very much on polish and performance - we have added many new features, tweaks and enhancements to make the user interface more consistent and professional looking (and hopefully easier to use). The composer (used for creating print ready maps) has had a lot of work done to it to make it a more viable platform for creating great cartographic outputs.
+Dziennik zmian kolejnego wydania QGIS 2.4.0. W tym wydaniu położyliśmy szczególny nacisk na dopracowanie szczegółów i wydajność - dodaliśmy wiele nowych funkcji, drobnych poprawek i ulepszeń, aby interfejs użytkownika był bardziej spójny i wyglądał bardziej profesjonalnie (a także, mamy nadzieję, był łatwiejszy w obsłudze). Wiele pracy poświęciliśmy kompozytorowi wydruków (służącemu do tworzenia map gotowych do druku), aby lepiej sprawdzał się jako narzędzie do tworzenia znakomitych opracowań kartograficznych.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+Dodawanie nowych funkcji do oprogramowania zawsze wiąże się z możliwością pojawienia się nowych błędów — jeśli napotkasz problemy z tym wydaniem, zgłoś je [w systemie śledzenia błędów QGIS](http://hub.qgis.org).
 
 Dziękujemy programistom, osobom piszącym dokumentację, testerom i wszystkim osobom, które  w ramach wolontariatu poświęcają swój czas i wysiłek (lub znajdują chętnych do pomocy).
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Jako społeczność QGIS mamy nadzieję, że to wydanie przypadnie Ci do gustu! Jeśli chcesz poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc ulepszać QGIS, zajrzyj na [qgis.org](https://qgis.org) i włącz się w prace!
 
 Dziękujemy również naszym oficjalnym sponsorom za nieocenione wsparcie finansowe, które przekazują na rzecz rozwoju projektu:
-- GOLD Sponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [G.A.I.A. mbH, Germany](http://www.gaia-mbh.de/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [www.eschenlaub.de, Germany](http://www.eschenlaub.de)
+- ZŁOTY Sponsor: [Asia Air Survey, Japonia](http://www.asiaairsurvey.com/)
+- SREBRNY Sponsor: [G.A.I.A. mbH, Niemcy](http://www.gaia-mbh.de/)
+- SREBRNY sponsor: [Kraj związkowy Vorarlberg, Austria](http://www.vorarlberg.at/)
+- BRĄZOWY sponsor: [www.molitec.it, Włochy](http://www.molitec.it/)
+- BRĄZOWY sponsor: [www.argusoft.de, Niemcy](http://www.argusoft.de)
+- BRĄZOWY sponsor: [www.openrunner.com, Francja](http://www.openrunner.com)
+- BRĄZOWY sponsor: [www.eschenlaub.de, Niemcy](http://www.eschenlaub.de)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
+Aktualny wykaz darczyńców, którzy wsparli projekt dużymi i małymi kwotami, można znaleźć na naszej [liście darczyńców](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
 
-If you would like to make a donation or sponsor our project, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. QGIS is Free software and you are under no obligation to do so. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Jeśli chcesz przekazać darowiznę lub sponsorować nasz projekt, odwiedź [naszą stronę poświęconą sponsoringowi](https://qgis.org/en/site/about/sponsorship.html#sponsorship), aby poznać szczegóły. QGIS jest wolnym oprogramowaniem i nie masz obowiązku wspierać go finansowo. Sponsorowanie QGIS pomaga nam finansować spotkania programistów odbywające się co sześć miesięcy, utrzymywać infrastrukturę projektu i finansować prace nad usuwaniem błędów.
 
 {{<table-of-contents >}}
 ## General
-### Feature: Generate band name with NetCDF EXTRA_DIM
-The NetCDF provided extra dimensional information. This information provides metadata on each band. These metadata can be used to explain the name of each band. For example, the bands of a NetCDF file represents the temperature at a given depth. For the user, it is easier to select a band with depth information, rather than only the band number.
+### Funkcja: Generowanie nazwy kanału z wykorzystaniem NetCDF EXTRA_DIM
+NetCDF dostarczał dodatkowych informacji o wymiarach. Informacje te stanowią metadane każdego kanału. Metadane te można wykorzystać do objaśnienia nazwy każdego kanału. Na przykład kanały pliku NetCDF reprezentują temperaturę na danej głębokości. Użytkownikowi łatwiej jest wybrać kanał na podstawie informacji o głębokości niż samego numeru kanału.
 
-![image1](images/entries/becafd815f152b53503b33048beb8bc95cdfdaf6.webp)
-### Feature: Applying scale and offset to raster data
-In some raster datasources, data are stored as interger with a scale and an offset in the metadata. The scale and offset can be used to get the right data. QGIS applies its to raster data to provider to users right information for legend, histogram and identify.
+![obraz1](images/entries/becafd815f152b53503b33048beb8bc95cdfdaf6.webp)
+### Funkcja: Stosowanie skali i przesunięcia do danych rastrowych
+W niektórych rastrowych źródłach danych dane są przechowywane jako liczby całkowite, a skala i przesunięcie są zapisane w metadanych. Skalę i przesunięcie można wykorzystać do uzyskania prawidłowych danych. QGIS stosuje je do danych rastrowych, aby dostarczać użytkownikom prawidłowe informacje w legendzie, histogramie i podczas identyfikacji.
 
-![image2](images/entries/9ec1681e4318f92a886405cf8215ec98068cf8ba.webp)
-### Feature: Quick field field calc bar in attribute table
-We have a great new feature for those working with calculated fields in vector attribute tables. The new quick calculation bar lets you update the values in a column in the attribute table quickly and easily.
+![obraz2](images/entries/9ec1681e4318f92a886405cf8215ec98068cf8ba.webp)
+### Funkcja: Pasek szybkiego kalkulatora pól w tabeli atrybutów
+Mamy świetną nową funkcję dla osób pracujących z polami obliczeniowymi w tabelach atrybutów danych wektorowych. Nowy pasek szybkich obliczeń pozwala szybko i łatwo aktualizować wartości w kolumnie tabeli atrybutów.
 
-![image3](images/entries/386f372e4b7be45426a62005813c8d58a9a2cb43.webp)
-### Feature: Colour preview modes in composer and map canvas
-A really innovative feature that has been added to 2.4 is support for grayscale and colour blindness previews. This allows you to visualise how people with colour blindness will perceive your cartography and map layout, or how your map will look if it\'s printed in grayscale. You can read more about this new feature [here](http://nyalldawson.net/2014/05/colour-blindness-and-grayscale-previews-in-qgis-2-4/).
+![obraz3](images/entries/386f372e4b7be45426a62005813c8d58a9a2cb43.webp)
+### Funkcja: Tryby podglądu kolorów w kompozytorze wydruków i widoku mapy
+Prawdziwie innowacyjną funkcją dodaną w wersji 2.4 jest obsługa podglądu w skali szarości i symulacji zaburzeń widzenia barw. Pozwala to zobaczyć, jak osoby z zaburzeniami widzenia barw będą postrzegać Twoje opracowanie kartograficzne i układ mapy lub jak Twoja mapa będzie wyglądać po wydrukowaniu w skali szarości. Więcej o tej nowej funkcji możesz przeczytać [tutaj](http://nyalldawson.net/2014/05/colour-blindness-and-grayscale-previews-in-qgis-2-4/).
 
-![image4](images/entries/d3d6193f1a37c8201c9be786ef798c5419eb4c79.webp)
-### Feature: QLR QGIS Layer files
-Added support for QGIS Layer Definition files or simply QLR (see <http://nathanw.net/2014/03/12/qgis-qlr/>). QLR file is a file that points to the data, contains all the styling, and other information. You can then just add this file and it will do all the other magic for you. QLR makes it easy to add same layer to multiple map documents, inheriting all of the properties which have been set and works with any layer supported in QGIS, expect special plugin layers.
-### Feature: New expression functions
-We have some new functions available in the expression builder.
-- bounding box (bounds)
-- bounding box width & height (bounds_width/bounds_height)
-- min/max x/y coordinates (xmin/xmax/ymin/ymax)
-- new wordwrap function that returns a string wrapped to a maximum/minimum number of characters
+![obraz4](images/entries/d3d6193f1a37c8201c9be786ef798c5419eb4c79.webp)
+### Funkcja: Pliki warstw QGIS — QLR
+Dodano obsługę plików definicji warstw QGIS, w skrócie QLR (zobacz <http://nathanw.net/2014/03/12/qgis-qlr/>). Plik QLR wskazuje dane, zawiera wszystkie ustawienia stylu oraz inne informacje. Wystarczy dodać ten plik, a on zrobi za Ciebie całą resztę. QLR ułatwia dodawanie tej samej warstwy do wielu dokumentów mapowych z zachowaniem wszystkich ustawionych właściwości i działa z każdą warstwą obsługiwaną przez QGIS, z wyjątkiem specjalnych warstw wtyczek.
+### Nowość: Nowe funkcje wyrażeń
+W kreatorze wyrażeń mamy kilka nowych funkcji.
+- prostokąt ograniczający (bounds)
+- szerokość & wysokość prostokąta ograniczającego (bounds_width/bounds_height)
+- minimalne/maksymalne współrzędne x/y (xmin/xmax/ymin/ymax)
+- nowa funkcja wordwrap, która zwraca ciąg znaków zawinięty do maksymalnej/minimalnej liczby znaków w wierszu
 
-![image5](images/entries/b8f4b0adf2c8f7ba8303f5aa6df8d2294a0b4c7b.webp)
-### Feature: Copy, paste and drag and drop colours
-You can now copy, paste, drag and drop colours between any colour input widget in QGIS. See this [article](http://nyalldawson.net/2014/05/colour-shortcuts-in-qgis-2-4/) for more information on how this new feature works. Hex color codes and rgb strings can also be pasted on to colour buttons to allow importing colours from outside of QGIS.
+![obraz5](images/entries/b8f4b0adf2c8f7ba8303f5aa6df8d2294a0b4c7b.webp)
+### Funkcja: Kopiowanie, wklejanie oraz przeciąganie i upuszczanie kolorów
+Możesz teraz kopiować, wklejać, przeciągać i upuszczać kolory między dowolnymi widżetami do wprowadzania kolorów w QGIS. Więcej informacji o działaniu tej nowej funkcji znajdziesz w tym [artykule](http://nyalldawson.net/2014/05/colour-shortcuts-in-qgis-2-4/). Na przyciski kolorów można również wklejać szesnastkowe kody kolorów i ciągi rgb, co umożliwia importowanie kolorów spoza QGIS.
 
-![image6](images/entries/d2e1cdce5ed643c88f1630fa36b667e53ec8e4de.webp)
-### Feature: Multi-threaded rendering
-This is one feature we simply cannot do justice to with a screenshot -QGIS now supports multi-threaded rendering! What this means is that when drawing the map, QGIS will split the drawing work between all of the cores in your CPU, making the process more efficient and responsive. By **responsive** we mean that you no longer need to wait for the map view to update before you can pan or zoom again. Also the map display updates incrementally allowing you to see if the map is positioned correctly early on in the drawing process. Take a look at [this article](http://www.lutraconsulting.co.uk/casestudies/qgis-multi-threaded-rendering) for a more detailed overview of the multi-threaded rendering system. You will find some options in the QGIS settings dialog that allow you to manage the behaviour of multi-threaded rendering.
+![obraz6](images/entries/d2e1cdce5ed643c88f1630fa36b667e53ec8e4de.webp)
+### Funkcja: Renderowanie wielowątkowe
+To jedna z tych funkcji, których po prostu nie da się należycie przedstawić na zrzucie ekranu — QGIS obsługuje teraz renderowanie wielowątkowe! Oznacza to, że podczas rysowania mapy QGIS rozdziela pracę między wszystkie rdzenie procesora, zwiększając wydajność i responsywność. Przez **responsywność** rozumiemy to, że nie musisz już czekać na aktualizację widoku mapy, aby ponownie ją przesunąć lub zmienić powiększenie. Ponadto widok mapy aktualizuje się stopniowo, dzięki czemu już na wczesnym etapie rysowania możesz sprawdzić, czy mapa jest prawidłowo ustawiona. W [tym artykule](http://www.lutraconsulting.co.uk/casestudies/qgis-multi-threaded-rendering) znajdziesz bardziej szczegółowy opis systemu renderowania wielowątkowego. W oknie dialogowym ustawień QGIS znajdziesz opcje pozwalające zarządzać działaniem renderowania wielowątkowego.
 
-![image7](images/entries/ebcacf7c2623f7ea3e87c929d77bfe4113c75549.webp)
+![obraz7](images/entries/ebcacf7c2623f7ea3e87c929d77bfe4113c75549.webp)
 ## Etykietowanie
-### Feature: Label features multiple times
-Long lines (such as contour lines or roads) can now be repeatedly labeled at regular intervals. One can choose between mm and map units for specifying the repetition interval. At the time of the release there is still an issue with \"merge connected lines to avoid duplicate\" setting.
+### Funkcja: Wielokrotne etykietowanie obiektów
+Długie linie (takie jak warstwice lub drogi) można teraz etykietować wielokrotnie w regularnych odstępach. Odstęp między powtórzeniami można określić w mm lub jednostkach mapy. W chwili wydania tej wersji nadal występuje problem z ustawieniem \"złącz połączone linie, aby uniknąć duplikatów\".
 
-![image8](images/entries/4b996cdf33f0d18a5266e6b6053ab88d4dca9372.webp)
+![obraz8](images/entries/4b996cdf33f0d18a5266e6b6053ab88d4dca9372.webp)
 ## Wydruki map
-### Feature: Improvements to composer picture items
-The image item in composer is now \'atlas friendly\' - you can use an **expression to define which image** should be shown for each atlas page. You can also now set the **resize mode** (zoom, clip, stretch etc.) for the image in relation to its frame size and dimensions. You can also specify the placement of the image relative to its frame using the new **placement** item property.
+### Funkcja: Ulepszenia elementów obrazu w kompozytorze wydruków
+Element obrazu w kompozytorze wydruków jest teraz \'przyjazny atlasom\' — możesz użyć **wyrażenia, aby określić, który obraz** ma być wyświetlany na każdej stronie atlasu. Możesz też teraz ustawić **tryb zmiany rozmiaru** (powiększanie, przycinanie, rozciąganie itp.) obrazu względem rozmiaru i wymiarów jego ramki. Możesz również określić położenie obrazu względem ramki za pomocą nowej właściwości elementu — **położenie**.
 
-![image9](images/entries/59c029be33ba4cbdf7fb48879350e699cf5f9897.webp)
-### Feature: Predefined scales mode for atlas maps
-When working with atlas map items, you can now specify a predefined scale mode for the map. It will use the best fitting option from the list of predefined scales in you your project properties settings (see Project -\> Project Properties -\> General -\> Project Scales to configure these predefined scales).
+![obraz9](images/entries/59c029be33ba4cbdf7fb48879350e699cf5f9897.webp)
+### Funkcja: Tryb predefiniowanych skal dla map atlasu
+Podczas pracy z elementami mapy atlasu możesz teraz wybrać dla mapy tryb predefiniowanych skal. W tym trybie użyta zostanie najlepiej dopasowana skala z listy predefiniowanych skal we właściwościach projektu (aby skonfigurować te skale, wybierz Projekt -\> Właściwości projektu -\> Ogólne -\> Skale projektu).
 
-![image10](images/entries/45aa708b7c1ba7dd42bd71e3ee293349262853f7.webp)
-### Feature: Improved attribute tables in composer
-We have made a number of improvements to the ability to display tables in your composer layouts:
-- Support has been added for reordering columns within a table
-- Added support for expression based columns
-- You can now set the alignment of individual table columns, and also specify the alignment for the table\'s header cells
-- Table contents can be filtered by an expression
+![obraz10](images/entries/45aa708b7c1ba7dd42bd71e3ee293349262853f7.webp)
+### Funkcja: Ulepszone tabele atrybutów w kompozytorze wydruków
+Wprowadziliśmy szereg ulepszeń w wyświetlaniu tabel w układach kompozytora wydruków:
+- Dodano możliwość zmiany kolejności kolumn w tabeli
+- Dodano obsługę kolumn opartych na wyrażeniach
+- Możesz teraz ustawić wyrównanie poszczególnych kolumn tabeli, a także określić wyrównanie komórek nagłówka tabeli
+- Zawartość tabeli można filtrować za pomocą wyrażenia
 
-![image11](images/entries/e39937a4b6533c14856b12d4a1064425eac52a31.webp)
-### Feature: General composer improvements
-There are a number of additions to the map composer to make life easier while working in map composition mode:
-- Added button to view current map item extent in main map canvas
-- Ability to export SVG images from composer with layers
-- Set line join and cap style for scalebars
-- Support for setting the line join style for item frames
+![obraz11](images/entries/e39937a4b6533c14856b12d4a1064425eac52a31.webp)
+### Funkcja: Ogólne usprawnienia kompozytora wydruków
+W kompozytorze wydruków wprowadzono szereg dodatków ułatwiających pracę w trybie kompozycji mapy:
+- Dodano przycisk do wyświetlania bieżącego zasięgu elementu mapy w głównym widoku mapy
+- Możliwość eksportowania z kompozytora wydruków obrazów SVG z warstwami
+- Ustaw styl połączenia i zakończenia linii podziałek
+- Możliwość ustawiania stylu połączenia linii ramek elementów
 
-![image12](images/entries/cff24f3259e286e405ca13c94fcf5e19dbe98c64.webp)
-### Feature: Improvements to HTML frames
-HTML Frames in the composer have been improved. There is a new **add frame** button which can be used to manually create multiple linked frames. We have also improved our page break logic making it less likely that you will get page breaks that cut through the middle of lines of text when paginating HTML frames.
+![obraz12](images/entries/cff24f3259e286e405ca13c94fcf5e19dbe98c64.webp)
+### Funkcja: Usprawnienia ramek HTML
+Usprawniono ramki HTML w kompozytorze wydruków. Nowy przycisk **dodaj ramkę** pozwala ręcznie tworzyć wiele połączonych ramek. Usprawniliśmy również mechanizm podziału stron, zmniejszając prawdopodobieństwo, że podczas dzielenia ramek HTML na strony podział strony przetnie wiersz tekstu w połowie.
 
-![image13](images/entries/792d6c3cfc682d2132caec8b6be0ce30c855e39f.webp)
+![obraz13](images/entries/792d6c3cfc682d2132caec8b6be0ce30c855e39f.webp)
 ## Wtyczki
-### Feature: MetaSearch Catalogue Client Plugin
-MetaSearch is a QGIS plugin to interact with metadata catalogue services, supporting the OGC Catalogue Service for the Web (CSW) standard. This plugin provides an easy and intuitive approach and user-friendly interface to searching metadata catalogues within QGIS and now ships by default with the QGIS core product.
+### Funkcja: MetaSearch — wtyczka klienta usług katalogowych
+MetaSearch to wtyczka QGIS do komunikacji z usługami katalogowymi metadanych, obsługująca standard OGC Catalogue Service for the Web (CSW). Wtyczka umożliwia łatwe i intuicyjne przeszukiwanie katalogów metadanych w QGIS za pomocą przyjaznego interfejsu i jest teraz domyślnie dołączana do podstawowego pakietu QGIS.
 
-![image14](images/entries/a80155cfd652a9e83c5f2564e371357a92ae115f.webp)
+![obraz14](images/entries/a80155cfd652a9e83c5f2564e371357a92ae115f.webp)
 ## Styl
-### Feature: Shapeburst fill style
-We have a great new render in QGIS 2.4. The shapeburst renderer will allow you to fill polygons with a gradient extending from the line edge towards the polygon interior. You can read more about **shapeburst** [here](http://nyalldawson.net/2014/06/shapeburst-fill-styles-in-qgis-2-4/?utm_source=rss&utm_medium=rss&utm_campaign=shapeburst-fill-styles-in-qgis-2-4).
+### Funkcja: Styl wypełnienia gradientem od krawędzi
+W QGIS 2.4 mamy świetny nowy mechanizm renderujący. Mechanizm wypełnienia gradientem od krawędzi pozwoli wypełniać poligony gradientem rozciągającym się od krawędzi w kierunku wnętrza poligonu. Więcej o **wypełnieniu gradientem od krawędzi** przeczytasz [tutaj](http://nyalldawson.net/2014/06/shapeburst-fill-styles-in-qgis-2-4/?utm_source=rss&utm_medium=rss&utm_campaign=shapeburst-fill-styles-in-qgis-2-4).
 
-![image15](images/entries/1d85daf70119e7a58d5ef18ae5a0ac2daf18ff4f.webp)
-### Feature: Option to shift marker line placement
-When using a marker line along a line or polygon edge, you can now specify an **offset** so that the marker line starts a set distance from the beginning of the line. If a marker line is set to \"first vertex\" or \"last vertex\" mode, than this offset will control how far along the line from the vertex the marker is placed.
+![obraz15](images/entries/1d85daf70119e7a58d5ef18ae5a0ac2daf18ff4f.webp)
+### Funkcja: Opcja przesunięcia położenia linii znaczników
+Korzystając z linii znaczników wzdłuż linii lub krawędzi poligonu, możesz teraz określić **przesunięcie**, tak aby linia znaczników zaczynała się w ustalonej odległości od początku linii. Jeśli linia znaczników działa w trybie \"pierwszy wierzchołek\" lub \"ostatni wierzchołek\", przesunięcie to określa, w jakiej odległości wzdłuż linii od wierzchołka zostanie umieszczony znacznik.
 
-![image16](images/entries/884f1735cee30abc7024f6fc21756b8609770173.webp)
-### Feature: New Inverted Polygon renderer
-A new renderer has been added for polygon features, allowing you to style everything **outside** your polygons. This can be useful for highlighting areas, or for creating cartographic masks. When used with new shapeburst style, you can now produce output as shown in the image for this entry.
+![obraz16](images/entries/884f1735cee30abc7024f6fc21756b8609770173.webp)
+### Funkcja: Nowy mechanizm renderujący odwrócone poligony
+Dodano nowy mechanizm renderujący obiekty poligonowe, który pozwala nadawać styl wszystkiemu **poza** poligonami. Może się to przydać do wyróżniania obszarów lub tworzenia masek kartograficznych. W połączeniu z nowym stylem wypełnienia gradientem od krawędzi pozwala teraz uzyskać efekt pokazany na ilustracji do tego wpisu.
 
-**Note:** The new version of plugin mask helps to easily create mask layers from the current selection, label features only in those areas, and generate an automatic mask in Atlas map generation.
+**Uwaga:** Nowa wersja wtyczki mask ułatwia tworzenie warstw masek na podstawie bieżącego zaznaczenia, etykietowanie obiektów tylko w tych obszarach oraz automatyczne generowanie maski podczas tworzenia map atlasu.
 
-![image17](images/entries/b58dd06d363524d112de7a40748f599730c4276e.webp)
-### Feature: Saving and recovering styles with Spatialite layers
-In the previous version was possible to save style with postgres layers, now will be possible for Spatialite layers too. This functions allow to embed different styles inside a spatialite container simplifying sharing data and their presentation. A video tutorial of this funcionality can be found here <http://pvanb.wordpress.com/2014/05/15/saving-layer-styles-to-your-spatialite-database/>
+![obraz17](images/entries/b58dd06d363524d112de7a40748f599730c4276e.webp)
+### Funkcja: Zapisywanie i przywracanie stylów warstw SpatiaLite
+W poprzedniej wersji można było zapisywać style warstw postgres, teraz będzie to możliwe również dla warstw SpatiaLite. Funkcje te pozwalają osadzać różne style w kontenerze SpatiaLite, co ułatwia udostępnianie danych i ich prezentację. Samouczek wideo dotyczący tej funkcji można znaleźć tutaj <http://pvanb.wordpress.com/2014/05/15/saving-layer-styles-to-your-spatialite-database/>
 
-![image18](images/entries/b52c9d3fab8a6281c0e8869702328521a2445994.webp)
+![obraz18](images/entries/b52c9d3fab8a6281c0e8869702328521a2445994.webp)
 
 {{<content-end >}}

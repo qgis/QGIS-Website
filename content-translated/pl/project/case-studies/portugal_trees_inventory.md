@@ -7,61 +7,61 @@ featured: true
 section: projekt
 sidebar: true
 thumbnail: images/portugal_trees_inventory3.webp
-title: Using QGIS and Mergin Maps for creating urban tree inventories in Portugal
+title: Wykorzystanie QGIS i Mergin Maps do inwentaryzacji drzew miejskich w Portugalii
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS and Mergin Maps for creating urban tree inventories in Portugal
+# Wykorzystanie QGIS i Mergin Maps do inwentaryzacji drzew miejskich w Portugalii
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>June 08, 2025</span>
+  <span>08 czerwca 2025</span>
 </p>
 
-NaturalGIS \[<https://www.naturalgis.pt>\] is a Portuguese company specializing in Geographic Information Systems (GIS), with a particular focus on QGIS and PostGIS technologies. Their core business encompasses providing technical support, training and development of custom GIS solutions including WebGIS platforms and QGIS plugins.
+NaturalGIS \[<https://www.naturalgis.pt>\] to portugalska firma specjalizująca się w systemach informacji geograficznej (GIS), ze szczególnym uwzględnieniem technologii QGIS i PostGIS. Jej główna działalność obejmuje wsparcie techniczne, szkolenia i tworzenie rozwiązań GIS na zamówienie, w tym platform WebGIS i wtyczek QGIS.
 
-Mergin Maps \[<https://merginmaps.com>\] is a geospatial data platform that enables field data collection and synchronization using QGIS. Its core business is providing tools for offline mobile mapping and collaborative GIS workflows. The service is widely used in environmental monitoring, telecommunications, agriculture or asset management.
+Mergin Maps \[<https://merginmaps.com>\] to platforma danych geoprzestrzennych, która umożliwia zbieranie danych w terenie i ich synchronizację przy użyciu QGIS. Jej głównym zadaniem jest dostarczanie narzędzi do mobilnego kartowania w trybie offline i zespołowej pracy z GIS. Usługa jest szeroko wykorzystywana w monitoringu środowiska, telekomunikacji, rolnictwie czy zarządzaniu majątkiem.
 
-In 2021, the Portuguese government passed a law governing the management of trees in urban areas that requires municipalities to publish an inventory of all trees on urban public land. NaturalGIS is using QGIS Mergin Maps to conduct surveys to create urban tree inventories in several Portuguese municipalities (i.e. Mação, Palmela, Lourinhã and Soure). The combination of QGIS and Mergin Maps allows the creation of a custom data structure to match the requirements of the regulations while providing a simplified mobile interface for non-technical users to collect accurate survey data.
+W 2021 roku rząd Portugalii przyjął ustawę regulującą zarządzanie drzewami na obszarach miejskich, która zobowiązuje gminy do publikowania inwentaryzacji wszystkich drzew na publicznych terenach miejskich. NaturalGIS wykorzystuje QGIS Mergin Maps do prowadzenia prac terenowych w celu inwentaryzacji drzew miejskich w kilku portugalskich gminach (tj. Mação, Palmela, Lourinhã i Soure). Połączenie QGIS i Mergin Maps pozwala stworzyć własną strukturę danych dopasowaną do wymogów przepisów, a jednocześnie zapewnia uproszczony interfejs mobilny, dzięki któremu użytkownicy nietechniczni mogą zbierać dokładne dane terenowe.
 
 <figure>
-  <img src="../images/portugal_trees_inventory1.webp" class="align-right" alt="Simple user interface makes Mergin Maps easy to use for non-technical users" />
-  <figcaption>Simple user interface makes Mergin Maps easy to use for non-technical users</figcaption>
+  <img src="../images/portugal_trees_inventory1.webp" class="align-right" alt="Prosty interfejs użytkownika sprawia, że Mergin Maps jest łatwy w obsłudze dla osób bez wiedzy technicznej" />
+  <figcaption>Prosty interfejs użytkownika sprawia, że Mergin Maps jest łatwy w obsłudze dla osób bez wiedzy technicznej</figcaption>
 </figure>
 
-## Designing a Regulatory-Compliant Tree Survey with QGIS
-The regulation dictates that the following information must be collected for each tree that is on municipal owned land:
-- Species or other special class
-- Dimensions (total height, diameter, etc.)
-- Approximate age
-- Health status
-- Geolocation
-- Reasons for protective status (if any)
+## Projektowanie zgodnej z przepisami inwentaryzacji drzew w QGIS
+Przepisy wymagają zebrania następujących informacji o każdym drzewie na gruncie należącym do gminy:
+- Gatunek lub inna szczególna klasa
+- Wymiary (całkowita wysokość, średnica itp.)
+- Przybliżony wiek
+- Stan zdrowotny
+- Geolokalizacja
+- Powody objęcia ochroną (jeśli dotyczy)
 
-In order to confirm proper identification of the trees, photographs are also taken of the trunk, stems, leaves and any fruit/cones. Additional details such as the type of soil where the tree is planted, irrigation system, canopy size, signs of disease/distress or defects and other information are also collected.
+Aby potwierdzić prawidłowe rozpoznanie drzew, wykonuje się również zdjęcia pnia, pędów, liści oraz ewentualnych owoców/szyszek. Zbiera się także dodatkowe dane, takie jak rodzaj gleby, w której posadzono drzewo, system nawadniania, wielkość korony, oznaki chorób/stresu lub uszkodzeń oraz inne informacje.
 
-The project was designed using QGIS and the data was hosted on their own server with a deployment of Mergin Maps Community Edition (CE), a version of Mergin Maps published under the GNU AGPL-3 license.
+Projekt opracowano w QGIS, a dane przechowywano na własnym serwerze z wdrożoną wersją Mergin Maps Community Edition (CE), opublikowaną na licencji GNU AGPL-3.
 
-The project setup used some conditional visibility and photo attachment widgets. Due to the large number of photos needed to collect for the project, a feature in Mergin Maps that restricts photo downloads for each device was used. To further save device storage, each day a script was run using the Mergin Maps CLI (Command Line Interface) tools to remove the photos from the project and store them on a web server. Then a link to the photo was stored in a dedicated field in the survey layer which allowed the photo to be previewed in the app.
+W konfiguracji projektu wykorzystano widoczność warunkową oraz widżety załączników fotograficznych. Ze względu na dużą liczbę zdjęć, które należało zebrać w ramach projektu, użyto funkcji Mergin Maps ograniczającej pobieranie zdjęć na poszczególne urządzenia. Aby dodatkowo oszczędzać miejsce na urządzeniach, codziennie uruchamiano skrypt korzystający z narzędzi Mergin Maps CLI (interfejsu wiersza poleceń), który usuwał zdjęcia z projektu i zapisywał je na serwerze internetowym. Następnie link do zdjęcia zapisywano w przeznaczonym do tego polu w warstwie inwentaryzacyjnej, co umożliwiało podgląd zdjęcia w aplikacji.
 
 <figure>
-  <img src="../images/portugal_trees_inventory2.webp" class="align-right" alt="Mobile forms were set up in QGIS project and transferred to Mergin Maps" />
-  <figcaption>Mobile forms were set up in QGIS project and transferred to Mergin Maps</figcaption>
+  <img src="../images/portugal_trees_inventory2.webp" class="align-right" alt="Formularze mobilne skonfigurowano w projekcie QGIS i przeniesiono do Mergin Maps" />
+  <figcaption>Formularze mobilne skonfigurowano w projekcie QGIS i przeniesiono do Mergin Maps</figcaption>
 </figure>
 
-## Data collection optimised for mobile use
-The data was collected by teams of 2-4 surveyors in each municipality. Typically they could collect data at a pace of about 150 trees per day on average. The mobile-optimised interface for Mergin Maps made it easy for non-technical users to learn the data collection methods quickly.
+## Zbieranie danych zoptymalizowane pod kątem urządzeń mobilnych
+W każdej gminie dane zbierały zespoły liczące 2-4 osoby prowadzące inwentaryzację. Zwykle mogły one zbierać dane o średnio około 150 drzewach dziennie. Interfejs Mergin Maps zoptymalizowany pod kątem urządzeń mobilnych ułatwiał użytkownikom bez przygotowania technicznego szybkie opanowanie metod zbierania danych.
 
-Once the initial inventory was collected by the team, they would carry out a handover process to train the local municipality team on how to manage the project in QGIS and update the data in the app as needed. The use of QGIS and Mergin Maps for this project ensured that the tree inventory could be collected accurately and in a timely manner.
+Po zebraniu danych do wstępnej inwentaryzacji zespół w ramach przekazywania projektu szkolił lokalny zespół gminny w zarządzaniu projektem w QGIS i aktualizowaniu danych w aplikacji w miarę potrzeb. Wykorzystanie QGIS i Mergin Maps w tym projekcie zapewniło możliwość dokładnego i terminowego zebrania danych do inwentaryzacji drzew.
 
 <figure>
-  <img src="../images/portugal_trees_inventory3.webp" class="align-right" alt="The QGIS project used for the inventory" />
-  <figcaption>The QGIS project used for the inventory</figcaption>
+  <img src="../images/portugal_trees_inventory3.webp" class="align-right" alt="Projekt QGIS wykorzystany do inwentaryzacji" />
+  <figcaption>Projekt QGIS wykorzystany do inwentaryzacji</figcaption>
 </figure>
 
 ## Autor
-Giovanni Manghi B.Sc. in Biology, is co-owner and CTO at NaturalGIS located in Évora, Portugal.
+Giovanni Manghi, licencjat biologii, jest współwłaścicielem i dyrektorem ds. technologii w firmie NaturalGIS z siedzibą w Évorze w Portugalii.
 
 {{<content-end >}}

@@ -7,65 +7,65 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/ukraine_spt1.png
-title: Ukrainian open initiative of creating tools for spatial planning in the QGIS
-  environment
+title: Ukraińska otwarta inicjatywa tworzenia narzędzi do planowania przestrzennego
+  w środowisku QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Ukrainian open initiative of creating tools for spatial planning in the QGIS environment
+# Ukraińska otwarta inicjatywa tworzenia narzędzi do planowania przestrzennego w środowisku QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2022</span>
+  <span>31 grudnia 2022</span>
 </p>
 
 ## Wprowadzenie
-Formed in 2018, Julie\'s Data is a Ukrainian consulting agency delivering open-source solutions to broad public use. We focus mainly on strategic environmental assessment with GIS, urban planning, creating and teaching QGIS courses, and running the crowdsourcing project described below.
+Założona w 2018 roku Julie\'s Data to ukraińska firma konsultingowa dostarczająca otwarte rozwiązania do powszechnego użytku. Skupiamy się głównie na strategicznej ocenie oddziaływania na środowisko z wykorzystaniem GIS, planowaniu urbanistycznym, opracowywaniu i prowadzeniu kursów QGIS oraz prowadzeniu opisanego poniżej projektu crowdsourcingowego.
 
-Working with local communities for the past few years, Julie\'s Data formed the concept of solving a particular array of public administration problems dictated by the lack of modern geodata management tools. One such problem - is the lack of high-quality, accessible, and legal local geospatial data from cadasters which enables communities to appear on the world investment map and allows them to form a healthy competition of proposals for sustainable development.
+Współpracując przez ostatnie kilka lat ze społecznościami lokalnymi, firma Julie\'s Data opracowała koncepcję rozwiązania określonego zestawu problemów administracji publicznej wynikających z braku nowoczesnych narzędzi do zarządzania geodanymi. Jednym z takich problemów jest brak wysokiej jakości, dostępnych i legalnych lokalnych danych geoprzestrzennych z katastrów, które umożliwiają społecznościom zaistnienie na światowej mapie inwestycyjnej i pozwalają im tworzyć warunki do zdrowej konkurencji między propozycjami zrównoważonego rozwoju.
 
-In February 2022, two days before the full-scale Russian aggression, the Ukrainian government adopted a decree defining the mandatory structure of spatial planning databases - the primary source of filling and running cadastral systems.
+W lutym 2022 roku, dwa dni przed rosyjską agresją na pełną skalę, ukraiński rząd przyjął dekret określający obowiązkową strukturę baz danych planowania przestrzennego — podstawowego źródła danych do zasilania i prowadzenia systemów katastralnych.
 
-Following its open source attitude, at the beginning of June, Julie\'s Data (<https://juliesdata.com/>) launched a crowdsourcing initiative aimed to implement the above mentioned structure with open source tools and called to join everyone to the development of GIS-applied tools for spatial planning using QGIS.
-## Bringing spatial planning tools into life
-The initiative received significant feedback from the community - more than 100 applications from those who willed to join from various regions of Ukraine, including Kherson, Zaporizhzhia, Kharkiv, Chernihiv, Kyiv, Lviv, Ivano-Frankivsk, Poltava, and Vinnytsia regions.
+Kierując się zasadami otwartego oprogramowania, na początku czerwca firma Julie\'s Data (<https://juliesdata.com/>) uruchomiła inicjatywę crowdsourcingową mającą na celu wdrożenie wspomnianej struktury za pomocą otwartych narzędzi i zaprosiła wszystkich do wspólnego tworzenia narzędzi GIS do planowania przestrzennego z wykorzystaniem QGIS.
+## Powoływanie do życia narzędzi planowania przestrzennego
+Inicjatywa spotkała się z dużym odzewem społeczności — wpłynęło ponad 100 zgłoszeń od osób chętnych do udziału z różnych regionów Ukrainy, w tym z obwodów chersońskiego, zaporoskiego, charkowskiego, czernihowskiego, kijowskiego, lwowskiego, iwanofrankiwskiego, połtawskiego i winnickiego.
 
-As a result, a group of 62 participants of various specialties was formed - architects, geodesists, surveyors, cartographers, GIS specialists, ecologists, scientists, representatives of local government, and others. The participants set a goal to create high-quality spatial planning tools (SPT for convenience) based on the approved geodatabase structure so that every interested person can use them freely and without unnecessary operational costs for solving their tasks - in professional urban planning, scientific, educational, or public activity. Therefore, it was decided to distribute future SPT under the terms of the CC BY-SA license.
+W rezultacie powstała grupa 62 uczestników różnych specjalności — architektów, geodetów, mierniczych, kartografów, specjalistów GIS, ekologów, naukowców, przedstawicieli samorządu lokalnego i innych. Uczestnicy postawili sobie za cel stworzenie wysokiej jakości narzędzi do planowania przestrzennego (dla wygody nazywanych SPT), opartych na zatwierdzonej strukturze geobazy, tak aby każda zainteresowana osoba mogła swobodnie i bez zbędnych kosztów eksploatacyjnych wykorzystywać je do realizacji swoich zadań — w zawodowej praktyce urbanistycznej, działalności naukowej, edukacyjnej lub publicznej. Dlatego postanowiono udostępniać przyszłe SPT na warunkach licencji CC BY-SA.
 
-For the SPT implementation, QGIS was chosen, as it satisfies the two main requirements of the participants: firstly - to ensure each participant has the opportunity to join the work without obstacles, and the second - to give everyone the ability to use the developed SPT without unnecessary barriers and costs. Most of the participants got acquainted with QGIS for the first time during the project and began to use QGIS in their professional work.
+Do realizacji SPT wybrano QGIS, ponieważ spełnia dwa główne wymagania uczestników: po pierwsze - zapewnia każdemu uczestnikowi możliwość włączenia się do pracy bez przeszkód, a po drugie - daje wszystkim możliwość korzystania z opracowanych SPT bez zbędnych barier i kosztów. Większość uczestników po raz pierwszy zetknęła się z QGIS podczas projektu i zaczęła go używać w pracy zawodowej.
 
-The initiative group was coordinated by its organizers, with regular meetings where tasks, proposals, questions, and problems that arose during the work were discussed. Most of the communication was in the messenger chat, where constructive discussions were held between the participants in search of the truth.
+Prace grupy inicjatywnej koordynowali jej organizatorzy, a podczas regularnych spotkań omawiano zadania, propozycje, pytania i problemy pojawiające się w toku prac. Komunikacja odbywała się głównie na czacie w komunikatorze, gdzie uczestnicy prowadzili konstruktywne dyskusje w poszukiwaniu prawdy.
 
-The working group successfully implemented the database in PostgreSQL and GeoPackage formats and created forms for the classes (layers), including the rules for data integrity approved by requirements for the geospatial database, which were set up in QGIS. The symbol library with the rule-based symbology for each class (layers) was set up in the .qgs project file. Layer style settings for each layer were tested and saved into the geospatial database of the SPT.
+Grupa robocza z powodzeniem wdrożyła bazę danych w formatach PostgreSQL i GeoPackage oraz utworzyła formularze dla klas (warstw), uwzględniając reguły integralności danych zatwierdzone w wymaganiach dotyczących geoprzestrzennej bazy danych i skonfigurowane w QGIS. W pliku projektu .qgs skonfigurowano bibliotekę symboli z symbolizacją opartą na regułach dla każdej klasy (warstwy). Ustawienia stylu każdej warstwy przetestowano i zapisano w geoprzestrzennej bazie danych SPT.
 
 <figure>
 <img src="../images/ukraine_spt1.png" class="align-left" alt="ukraine_spt1.png" />
-<figcaption><em>An example of the symbol library</em></figcaption>
+<figcaption><em>Przykład biblioteki symboli</em></figcaption>
 </figure>
 
-Current developments of the initiative group were presented on October 19, 2022, at the open webinar \"Free tools for the urban planning documentation development. Presentation of the first stage\", which gathered a broad audience of specialists and community representatives from all over Ukraine.
+Dotychczasowe rezultaty prac grupy inicjatywnej zaprezentowano 19 października 2022 r. podczas otwartego webinarium \"Wolne narzędzia do opracowywania dokumentacji urbanistycznej. Prezentacja pierwszego etapu\", które zgromadziło szerokie grono specjalistów i przedstawicieli społeczności z całej Ukrainy.
 
-During webinar project members shared their experience not only about participating in the project but also their own experience of using QGIS and their first achievements of urban planning documentation development with the help of created tools.
+Podczas webinarium uczestnicy projektu dzielili się nie tylko doświadczeniami z udziału w projekcie, lecz także własnymi doświadczeniami z korzystania z QGIS oraz pierwszymi osiągnięciami w opracowywaniu dokumentacji urbanistycznej za pomocą stworzonych narzędzi.
 
 <figure>
 <img src="../images/ukraine_spt2.png" class="align-left" alt="ukraine_spt2.png" />
-<figcaption><em>An example of urban plan created with SPT</em></figcaption>
+<figcaption><em>Przykład planu urbanistycznego utworzonego za pomocą SPT</em></figcaption>
 </figure>
 
-We understand that for the broad implementation of GIS into governance, Ukraine needs a solid open-source community. So, among other participants, we invited Anita Grazer, who shared her thoughts on how open-source solutions are used by the Austrian local governments and how they form a sustainable, resistant to challenges society.
+Rozumiemy, że do szerokiego wdrożenia GIS w zarządzaniu sprawami publicznymi Ukraina potrzebuje silnej społeczności skupionej wokół otwartego oprogramowania. Dlatego wśród innych uczestników zaprosiliśmy Anitę Grazer, która podzieliła się przemyśleniami na temat tego, jak austriackie samorządy wykorzystują rozwiązania o otwartym kodzie źródłowym i jak kształtują one zrównoważone społeczeństwo odporne na wyzwania.
 
-The opinions expressed at the webinar resonated with the listeners, as evidenced by more than 600 requests for obtaining an SPT from architects, land managers, representatives of local authorities, university teachers, and scientists. Anyone can get the current SPT by submitting a web form here: <https://juliesdata.com/form/zapit-na-otrimannya-bgd-mistobud>. The video recording of the webinar is available on YouTube (<https://youtu.be/ZRX1nI5Tkv0/>).
-## Conclusions
-Our initiative continues its life and we invite everyone who wants to join it. The most important questions for the next stage are relationships between classes of the geospatial database, tools for topology rules verification, which are required by law, and also to develop a minimum set of SPT functionality for effective work with spatial documentation for local communities.
+Opinie wyrażone podczas webinarium znalazły oddźwięk wśród słuchaczy, o czym świadczy ponad 600 próśb o udostępnienie SPT od architektów, specjalistów ds. gospodarowania gruntami, przedstawicieli władz lokalnych, nauczycieli akademickich i naukowców. Każdy może otrzymać aktualne SPT, przesyłając formularz internetowy dostępny tutaj: <https://juliesdata.com/form/zapit-na-otrimannya-bgd-mistobud>. Nagranie wideo z webinarium jest dostępne w serwisie YouTube (<https://youtu.be/ZRX1nI5Tkv0/>).
+## Wnioski
+Nasza inicjatywa nadal się rozwija i zapraszamy wszystkich, którzy chcą do niej dołączyć. Najważniejsze zagadnienia na kolejnym etapie to relacje między klasami geoprzestrzennej bazy danych, narzędzia do weryfikacji reguł topologii, które są wymagane prawem, a także opracowanie minimalnego zestawu funkcji SPT do efektywnej pracy z dokumentacją przestrzenną dla społeczności lokalnych.
 
-In these times of drastic changes, we see the fragility of societies built upon a centralized data infrastructure when the being of communities depends on the will of infrastructure owners.
+W tych czasach radykalnych zmian dostrzegamy kruchość społeczeństw opartych na scentralizowanej infrastrukturze danych, gdy byt społeczności zależy od woli właścicieli infrastruktury.
 
-We believe that our SPT will become one of the applied tools for freedom to explore, create spatial data, and be engaged in political decision-making.
+Wierzymy, że nasze SPT staną się jednym z praktycznych narzędzi zapewniających swobodę przeglądania i tworzenia danych przestrzennych oraz udziału w podejmowaniu decyzji politycznych.
 ## Autorzy
-Yuliia Maksymova, candidate of technical sciences, assistant at the geoinformatics and photogrammetry department of KNUBA, co-founder and GIS specialist in Julie\'s Data, facebook page <https://www.facebook.com/profile.php?id=100006853998055>. email: <office@juliesdata.com>
+Yuliia Maksymova, kandydatka nauk technicznych, asystentka w Katedrze Geoinformatyki i Fotogrametrii KNUBA, współzałożycielka i specjalistka GIS w Julie\'s Data, strona na Facebooku <https://www.facebook.com/profile.php?id=100006853998055>. e-mail: <office@juliesdata.com>
 
-Oleksii Boiko, GIS specialist, co-founder at Julie\'s Data, email: <contact@juliesdata.com>.
+Oleksii Boiko, specjalista GIS, współzałożyciel Julie\'s Data, e-mail: <contact@juliesdata.com>.
 
 {{<content-end >}}

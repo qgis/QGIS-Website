@@ -10,56 +10,56 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Wykaz zmian dla QGIS 2.12{#changelog212 }
-![image1](images/projects/3648539707d0789903fdfedac3705584f12fa6ac.png)
+![obraz1](images/projects/3648539707d0789903fdfedac3705584f12fa6ac.png)
 
-Release date: 2015-10-23
+Data wydania: 2015-10-23
 
-This is the change log for the next release of QGIS - version 2.12.0 \'Lyon\' - host city to our developer meet up in April 2012.
+Oto dziennik zmian kolejnego wydania QGIS — wersji 2.12.0 \'Lyon\', nazwanej na cześć miasta, w którym w kwietniu 2012 roku odbyło się nasze spotkanie programistów.
 
-**New Features in QGIS 2.12 \'Lyon\'**
+**Nowe funkcje w QGIS 2.12 \'Lyon\'**
 
-This is the next release in our 4-monthly release series. It gives you access to the new features we have been working on and represents the \'cutting edge\' of QGIS development.
+To kolejne wydanie w naszym czteromiesięcznym cyklu wydawniczym. Daje dostęp do nowych funkcji, nad którymi pracowaliśmy, i prezentuje najnowsze osiągnięcia w rozwoju QGIS.
 
-QGIS \'Lyon\' is jam-packed with awesome new features. Special highlights are support for rule based labelling, rule based styling of attribute tables, and advanced geometry checker, support for digitising curve based geometries, better authentication management and much, much more! QGIS 2.12 also has many bug fixes and memory leaks addressed. The features provided in QGIS 2.12 will be included in the next LTR release (slated for release in 2016), so using this release provides you with an excellent opportunity to test new features that will make their way into the next LTR.
+QGIS \'Lyon\' jest pełen świetnych nowych funkcji. Na szczególną uwagę zasługują etykietowanie oparte na regułach, stylizacja tabel atrybutów oparta na regułach, zaawansowane narzędzie do sprawdzania geometrii, obsługa digitalizacji geometrii opartych na krzywych, lepsze zarządzanie uwierzytelnianiem i wiele, wiele więcej! W QGIS 2.12 naprawiono także liczne błędy i wycieki pamięci. Funkcje udostępnione w QGIS 2.12 zostaną uwzględnione w kolejnym wydaniu LTR (planowanym na 2016 rok), więc korzystanie z tego wydania to doskonała okazja do przetestowania nowych funkcji, które trafią do następnego LTR.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org). If you are working in a production environment where you wish to be more conservative about rolling out new features to your users, we also provide a Long Term Release (LTR) version of QGIS. The current LTR is version 2.8.3 and is available at [download.qgis.org](http://download.qgis.org).
+Dodawanie nowych funkcji do oprogramowania zawsze wiąże się z możliwością pojawienia się nowych błędów — jeśli napotkasz jakiekolwiek problemy z tym wydaniem, zgłoś je [w systemie śledzenia błędów QGIS](http://hub.qgis.org). Jeśli pracujesz w środowisku produkcyjnym i chcesz ostrożniej wdrażać nowe funkcje dla swoich użytkowników, udostępniamy również wersję QGIS o długoterminowym wsparciu (LTR). Aktualna wersja LTR to 2.8.3 i jest dostępna na stronie [download.qgis.org](http://download.qgis.org).
 
 **Podziękowania**
 
 Dziękujemy programistom, osobom piszącym dokumentację, testerom i wszystkim osobom, które  w ramach wolontariatu poświęcają swój czas i wysiłek (lub znajdują chętnych do pomocy).
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Jako społeczność QGIS mamy nadzieję, że to wydanie przypadnie Ci do gustu! Jeśli chcesz poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc ulepszać QGIS, zajrzyj na [qgis.org](https://qgis.org) i włącz się w prace!
 
 Dziękujemy również naszym oficjalnym sponsorom za nieocenione wsparcie finansowe, które przekazują na rzecz rozwoju projektu:
-- **GOLD Sponsor:** [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- SILVER Sponsor: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [WhereGroup GmbH & Co. KG, Germany](http://wheregroup.com/)
-- BRONZE Sponsor: [Nicholas Pearson Associates, UK](http://www.npaconsult.co.uk/)
-- BRONZE Sponsor: [QGIS Poland, Poland](http://qgis-polska.org/)
-- BRONZE Sponsor: [www.terrelogiche.com, Italy](http://www.terrelogiche.com/)
-- BRONZE Sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
-- BRONZE Sponsor: [Gaia3D, South Korea](http://www.gaia3d.com/)
-- BRONZE Sponsor: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
-- BRONZE Sponsor: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
-- BRONZE Sponsor: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
-- BRONZE Sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
-- BRONZE Sponsor: [GIS-Support, Poland](http://www.gis-support.com/)
-- BRONZE Sponsor: [ADLARES GmbH, Germany](http://www.adlares.com/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
-- BRONZE Sponsor: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
-- BRONZE Sponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
-- BRONZE Sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
-- BRONZE Sponsor: [MappingGIS, Spain](http://www.mappinggis.com/)
-- BRONZE Sponsor: [GIS3W, italy](http://www.gis3w.it/)
+- **ZŁOTY sponsor:** [Asia Air Survey, Japonia](http://www.asiaairsurvey.com/)
+- SREBRNY sponsor: [Akademia Górniczo-Hutnicza, Kraków, Polska](http://www.agh.edu.pl/en)
+- SREBRNY sponsor: [Kraj związkowy Vorarlberg, Austria](http://www.vorarlberg.at/)
+- SREBRNY sponsor: [Urząd Robót Publicznych, Irlandia, Irlandia](http://www.opw.ie/)
+- SREBRNY sponsor: [Sourcepole AG, Szwajcaria](http://www.sourcepole.com/)
+- BRĄZOWY sponsor: [Lutra Consulting, Wielka Brytania](http://www.lutraconsulting.co.uk/)
+- BRĄZOWY sponsor: [WhereGroup GmbH & Co. KG, Niemcy](http://wheregroup.com/)
+- BRĄZOWY sponsor: [Nicholas Pearson Associates, Wielka Brytania](http://www.npaconsult.co.uk/)
+- BRĄZOWY sponsor: [QGIS Polska, Polska](http://qgis-polska.org/)
+- BRĄZOWY sponsor: [www.terrelogiche.com, Włochy](http://www.terrelogiche.com/)
+- BRĄZOWY sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
+- BRĄZOWY sponsor: [Gaia3D, Korea Południowa](http://www.gaia3d.com/)
+- BRĄZOWY sponsor: [Royal Borough of Windsor and Maidenhead, Wielka Brytania](http://www.rbwm.gov.uk/)
+- BRĄZOWY sponsor: [Chartwell Consultants Ltd, Kanada](http://www.chartwell-consultants.com/)
+- BRĄZOWY sponsor: [Trage Wegen vzw, Belgia](http://www.tragewegen.be/)
+- BRĄZOWY sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Niemcy](http://www.gfi-gis.de/)
+- BRĄZOWY sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Niemcy](http://www.gkg-kassel.de/)
+- BRĄZOWY sponsor: [GIS-Support, Polska](http://www.gis-support.com/)
+- BRĄZOWY sponsor: [ADLARES GmbH, Niemcy](http://www.adlares.com/)
+- BRĄZOWY sponsor: [www.molitec.it, Włochy](http://www.molitec.it/)
+- BRĄZOWY sponsor: [www.argusoft.de, Niemcy](http://www.argusoft.de)
+- BRĄZOWY sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
+- BRĄZOWY sponsor: [Avioportolano Italia, Włochy](http://www.avioportolano.it/)
+- BRĄZOWY sponsor: [Wydział Geologii, Geofizyki i Ochrony Środowiska Akademii Górniczo-Hutniczej, Polska](http://www.wggios.agh.edu.pl/en)
+- BRĄZOWY sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
+- BRĄZOWY sponsor: [MappingGIS, Hiszpania](http://www.mappinggis.com/)
+- BRĄZOWY sponsor: [GIS3W, Włochy](http://www.gis3w.it/)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Aktualną listę darczyńców, którzy wsparli projekt dużymi i małymi kwotami, można znaleźć na naszej [liście darczyńców](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Jeśli chcesz zostać oficjalnym sponsorem projektu, szczegóły znajdziesz na [naszej stronie poświęconej sponsoringowi](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Sponsorowanie QGIS pomaga nam finansować spotkania programistów odbywające się co sześć miesięcy, utrzymywać infrastrukturę projektu i finansować prace nad usuwaniem błędów.
 
 QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za jego używanie  - w rzeczywistości chcemy zachęcić ludzi aby go używano wszędzie,  niezależnie od statusu finansowego i społecznego - wierzymy, że wyposażanie ludzi w narzędzia do podejmowania decyzji przestrzennych doprowadzi do ulepszenia społeczeństwa dla całej ludzkości.
 
@@ -68,63 +68,63 @@ QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za jego używani
 ### Funkcjonalność: Nowy ekran powitalny
 Zamiast widoku pustego, białego płótna mapy, po otwarciu programu zobaczysz teraz listę ostatnich projektów wraz z ich miniaturami, aby łatwo i przyjemnie wrócić do pracy wykonywanej w ostatnich sesjach.
 
-**This feature was developed by:** Matthias Kuhn at [OPENGIS.ch](http://www.opengis.ch)
+**Tę funkcję opracował:** Matthias Kuhn z [OPENGIS.ch](http://www.opengis.ch)
 
-![image11](images/entries/30f2ab32f4ae0d135a26b6a6ddb6705f0f6dd74a.webp)
+![obraz11](images/entries/30f2ab32f4ae0d135a26b6a6ddb6705f0f6dd74a.webp)
 ### Funkcjonalność: Kolejne ulepszenia jakości kodu
-Through the use of the address sanitizer library, hundreds of memory leaks have been identified and fixed. Automated code scans using Coverity Scan have been regularly used to identify potential issues, and our Coverity defect density is now impressively low at just 0.02 defects per 1000 lines of code. The library of automated unit tests has also grown significantly during 2.12, resulting in more regressions being identified and fixed immediately. In 2.12 we also added continuous testing on OSX, so that every commit is tested against the unit test suite on both Linux and OSX platforms.
+Dzięki użyciu biblioteki AddressSanitizer wykryto i usunięto setki wycieków pamięci. Regularnie przeprowadzano automatyczne skanowanie kodu za pomocą Coverity Scan, aby wykrywać potencjalne problemy, a gęstość defektów wykrywanych przez Coverity jest teraz imponująco niska i wynosi zaledwie 0.02 defektu na 1000 linii kodu. Podczas prac nad wersją 2.12 znacznie rozrosła się także biblioteka automatycznych testów jednostkowych, dzięki czemu więcej regresji jest wykrywanych i natychmiast usuwanych. W wersji 2.12 dodaliśmy również ciągłe testowanie na OSX, dzięki czemu każde zatwierdzenie zmian jest sprawdzane za pomocą zestawu testów jednostkowych zarówno na platformie Linux, jak i OSX.
 
-![image12](images/entries/774d1839283f357009c64811bd000e2f8ad97c7a.webp)
+![obraz12](images/entries/774d1839283f357009c64811bd000e2f8ad97c7a.webp)
 ### Funkcjonalność: Edytor ustawień zaawansowanych
-A new panel has been added to the settings dialog that lets you edit any of the options already defined in your your profile. This is intended for power users only as you could experience unexpected behaviour in QGIS if you change these settings without fully understanding what you are doing.
+Do okna dialogowego ustawień dodano nowy panel, który pozwala edytować dowolne ustawienia już zdefiniowane w Twoim profilu. Jest on przeznaczony wyłącznie dla zaawansowanych użytkowników, ponieważ zmiana tych ustawień bez pełnego zrozumienia ich działania może spowodować nieoczekiwane zachowanie QGIS.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Tę funkcję opracował:** Matthias Kuhn z [OpenGIS](http://www.opengis.ch/)
 
-![image13](images/entries/6d59988bf11726192579915cff18f2b81e3f9c8f.webp)
+![obraz13](images/entries/6d59988bf11726192579915cff18f2b81e3f9c8f.webp)
 ### Funkcjonalność: Wzajemne wykluczanie się warstw w grupach na liście warstw
 Używając tej opcji możesz tworzyć grupy warstw, w których tylko jedna warstwa w grupie jest widoczna w tym samym czasie. Opcja jest uruchamiana indywidualnie dla grup w menu kontekstowym listy warstw.
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Tę funkcję opracował:** Martin Dobias z [Lutra Consulting](http://www.lutraconsulting.co.uk/) jako podwykonawca [Gis3W](http://www.gis3w.it/)
 
 **Ufundowane przez:** Region Toskanii (Włochy) - SITA (CIG: 63526840AE)
 
-![image14](images/entries/5c68a4deab4d6058d05d3129fec89c6f9abb8530.webp)
+![obraz14](images/entries/5c68a4deab4d6058d05d3129fec89c6f9abb8530.webp)
 ### Funkcjonalność: Filtrowanie wartości pól w oknie wyrażenia
-When creating an expression that uses values from a field, you can now filter the field values preview panel.
+Podczas tworzenia wyrażenia korzystającego z wartości pola możesz teraz filtrować zawartość panelu podglądu wartości tego pola.
 
 **Zaprogramował:** Salvatore Larosa
 
-![image15](images/entries/5d41174bdf2a059d41824590520857002a70a056.webp)
+![obraz15](images/entries/5d41174bdf2a059d41824590520857002a70a056.webp)
 ### Funkcjonalność: Możliwość zmiany skórki interfejsu użytkownika
-QGIS 2.12 now supports user interface theming support which you can use to customise the appearance of window backgrounds, buttons etc. By default we ship with two themes: **Default** and **Night mapping**. The latter is a dark theme which some people may prefer if they find that light themes cause eye strain. If you know a little CSS you can create your own custom themes fairly easily too\...
+QGIS 2.12 obsługuje teraz motywy interfejsu użytkownika, które pozwalają dostosować wygląd tła okien, przycisków itp. Domyślnie udostępniamy dwa motywy: **Domyślny** i **Mapowanie nocne**. Ten drugi to ciemny motyw, który mogą preferować osoby odczuwające zmęczenie oczu przy korzystaniu z jasnych motywów. Jeśli znasz trochę CSS, możesz też dość łatwo tworzyć własne motywy\...
 
-Find out more about theming support by reading [Nathan Woodrow\'s blog article](http://nathanw.net/2015/08/29/ui-theme-support-now-core-in-qgis/).
+Więcej o obsłudze motywów dowiesz się z [artykułu na blogu Nathana Woodrowa](http://nathanw.net/2015/08/29/ui-theme-support-now-core-in-qgis/).
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Tę funkcję opracował:** [Nathan Woodrow](http://nathanw.net/)
 
-![image16](images/entries/2ec302b12a3b0db8e7a66465afccb227bc543a3e.webp)
+![obraz16](images/entries/2ec302b12a3b0db8e7a66465afccb227bc543a3e.webp)
 ### Funkcjonalność: Nowe funkcje wyrażeń w 2.12
-A set of functions for \"fuzzy matching\" have been added. These include functions for finding the similarity of two strings and also for performing phonetic matching between strings, and allow you to perform filters for records which \"nearly match\" a specified string.
+Dodano zestaw funkcji do \"dopasowywania rozmytego\". Obejmują one funkcje określające podobieństwo dwóch ciągów znaków, a także dopasowujące ciągi znaków fonetycznie. Umożliwiają filtrowanie rekordów, które \"niemal pasują\" do podanego ciągu znaków.
 
-More geometry based functions have been added, including:
-- `num_points(geom)` for calculating the number of nodes in a geometry
-- `area(geom)`, `length(geom)` and `perimeter(geom)`, for calculating the area, length and perimeter of any geometry object. Previously only calculation of the area, length and perimeter of the current feature\'s geometry was possible.
-- `start_point(geom)`, `end_point(geom)`, `point_n(geom, n)`, for retrieving the first, last and numbered points from a geometry
-- `make_point(x,y)`, for manual creation of a point geometry
-- `x(geom)`, `y(geom)` functions which return the x and y coordinate for point geometries or the centroid x/y for non-point geometries
+Dodano więcej funkcji operujących na geometrii, w tym:
+- `num_points(geom)` do obliczania liczby węzłów geometrii
+- `area(geom)`, `length(geom)` i `perimeter(geom)` do obliczania pola powierzchni, długości i obwodu dowolnego obiektu geometrycznego. Wcześniej można było obliczać pole powierzchni, długość i obwód jedynie dla geometrii bieżącego obiektu.
+- `start_point(geom)`, `end_point(geom)`, `point_n(geom, n)` do pobierania z geometrii pierwszego i ostatniego punktu oraz punktu o podanym numerze
+- `make_point(x,y)` do ręcznego tworzenia geometrii punktowej
+- `x(geom)`, `y(geom)` — funkcje zwracające współrzędne x i y geometrii punktowych lub współrzędne x/y centroidu geometrii niepunktowych
 
-A new `project_color` function has been added, which allows you to retrieve a color from the project\'s color scheme by name. This lets you create \'linked colors\', where the color of symbol or labeling components can be bound to a color in the project\'s color scheme. Update the color in the scheme, and all the linked colors will be automatically refreshed to match!
+Dodano nową funkcję `project_color`, która umożliwia pobieranie koloru ze schematu kolorów projektu na podstawie nazwy. Pozwala to tworzyć \'powiązane kolory\', wiążąc kolor elementów symbolu lub etykietowania z kolorem w schemacie kolorów projektu. Zaktualizuj kolor w schemacie, a wszystkie powiązane kolory zostaną automatycznie odświeżone, aby odpowiadały nowemu kolorowi!
 
 Ponadto, kilka bardzo użytecznych wyrażeń zostało zaczerpniętych z wtyczki expressions+, włączając w to:
-- `color_part`: allows retreival of a specific color component (eg red, hue, alpha) from a color
-- `set_color_part`: allows a specific color component to be overridden, eg alter the alpha value (opacity) of a color
-- `day_of_week`: returns the day of week as a number from a date
+- `color_part`: umożliwia pobranie określonej składowej koloru (np. czerwieni, odcienia, alfy) z danego koloru
+- `set_color_part`: umożliwia nadpisanie określonej składowej koloru, np. zmianę wartości alfa (krycia) koloru
+- `day_of_week`: zwraca dzień tygodnia jako liczbę na podstawie daty
 
-Additionally, the context help for expression functions has been improved for better readability.
+Ponadto poprawiono czytelność pomocy kontekstowej dotyczącej funkcji wyrażeń.
 
-![image17](images/entries/b56f529af78b2d970f057c2c25ba89b87a85ce85.webp)
+![obraz17](images/entries/b56f529af78b2d970f057c2c25ba89b87a85ce85.webp)
 ### Funkcjonalność: Zmienne i wyrażenia
-You can now define custom variables for use in expressions. Variables can be defined at the application global level, project level, layer level and composition level. Just like CSS cascading rules, variables can be overwritten - eg, a project level variable will overwrite any application level variables set. You can use these variables to build text strings or other custom expressions. For example in composer creating a label with this content:
+Możesz teraz definiować własne zmienne do użycia w wyrażeniach. Zmienne można definiować globalnie na poziomie aplikacji, a także na poziomie projektu, warstwy i kompozycji wydruku. Podobnie jak w przypadku reguł kaskadowych CSS, zmienne mogą być nadpisywane - np. zmienna na poziomie projektu nadpisze każdą ustawioną zmienną o tej samej nazwie na poziomie aplikacji. Możesz używać tych zmiennych do tworzenia ciągów znaków lub innych własnych wyrażeń. Na przykład w kompozytorze wydruków, tworząc etykietę o takiej treści:
 
 `This map was made using QGIS [% @qgis_version %].` `The project file for this map is: [% @project_path %]`
 
@@ -132,282 +132,282 @@ Wyświetli etykietę w ten sposób:
 
 `This map was made using QGIS 2.12.` `The project file for this map is: /gis/qgis-user-conference-2015.qgs`
 
-You can manage global variables from the `Settings -> Options` menu, and project level variables from `Project properties` (including adding your own custom variables).
+Zmiennymi globalnymi możesz zarządzać z menu `Settings -> Options`, a zmiennymi na poziomie projektu z poziomu `Project properties` (w tym dodawać własne zmienne).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image18](images/entries/19aca1d680543a4013c53ba80406bdd5ebff88c5.webp)
+![obraz18](images/entries/19aca1d680543a4013c53ba80406bdd5ebff88c5.webp)
 ## Narzędzia analizy
-### Feature: Added number of vertices to derived fields in identify tool
-Using the identify tool on a line feature will now show the number of vertices in the feature as an additional derived attribute.
+### Nowość: Dodano liczbę wierzchołków do pól pochodnych w narzędziu identyfikacji
+Użycie narzędzia identyfikacji na obiekcie liniowym powoduje teraz wyświetlenie liczby jego wierzchołków jako dodatkowego atrybutu pochodnego.
 ### Funkcjonalność: Narzędzie wpasowywania rastrów
-This new tool in qgis_analysis library is able to take several rasters as input and:
+To nowe narzędzie w bibliotece qgis_analysis może przyjąć kilka rastrów jako dane wejściowe i:
 - przeprojektować do tego samego układu współrzędnych
 - przepróbkować do tego samego rozmiaru komórki i offsetu
 - przyciąć do obszaru zainteresowania
 - przeskalować wartości według potrzeb
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Kartoza](http://kartoza.com/)
+**Tę funkcję opracował:** Martin Dobias z [Lutra Consulting](http://www.lutraconsulting.co.uk/) w ramach podwykonawstwa dla [Kartoza](http://kartoza.com/)
 
-**This feature was funded by:** [DFAT](http://dfat.gov.au) for the [InaSAFE project](http://inasafe.org/)
+**Tę funkcję sfinansował:** [DFAT](http://dfat.gov.au) dla [projektu InaSAFE](http://inasafe.org/)
 
-![image2](images/entries/c613bb210ba0e85eb3b479ab79cd895827c22602.webp)
+![obraz2](images/entries/c613bb210ba0e85eb3b479ab79cd895827c22602.webp)
 ### Funkcje programu: Wtyczki sprawdzania i dociągania geometrii - Geometry Checker i Geometry Snapper
-Two new plugins (which you need to manually enable in the plugin manager) are available for validating and correcting geometries. The **Geometry Checker** plugin (pictured right) will check and correct your vector dataset for a number of different types of systematic errors and attempt to resolve them for you. After resolving an error, the error list is automatically updated so that if, for example, fixing one error also resolves other errors, all the errors are removed from the issue list.
+Dostępne są dwie nowe wtyczki do walidacji i poprawiania geometrii (trzeba je ręcznie włączyć w menedżerze wtyczek). Wtyczka **Geometry Checker** (na ilustracji po prawej) sprawdzi i skoryguje Twój zestaw danych wektorowych pod kątem różnych rodzajów błędów systematycznych oraz spróbuje je usunąć. Po naprawieniu błędu lista błędów jest automatycznie aktualizowana, dzięki czemu jeśli na przykład naprawienie jednego błędu usuwa również inne błędy, wszystkie te błędy znikają z listy problemów.
 
-With the **Geometry Snapper** tool you can align the edges and vertices of one vector layer to the edges and vertices of a second layer using a user defined tolerance.
+Za pomocą narzędzia **Geometry Snapper** możesz wyrównać krawędzie i wierzchołki jednej warstwy wektorowej do krawędzi i wierzchołków drugiej warstwy, stosując tolerancję określoną przez użytkownika.
 
-**This feature was developed by:** Sandro Mani at [Sourcepole AG](http://www.sourcepole.ch/)
+**Tę funkcję opracował:** Sandro Mani z [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Canton of Solothurn](http://www.sogis.so.ch/)
+**Tę funkcję sfinansował:** [Kanton Solura](http://www.sogis.so.ch/)
 
-![image3](images/entries/319136e65a51c7a8d76adac7aef89806db170c2e.webp)
+![obraz3](images/entries/319136e65a51c7a8d76adac7aef89806db170c2e.webp)
 ## Opcje projektu i programu
-### Feature: Encrypted password management
-QGIS 2.12 introduces a new authentication system (see [PR 2330, QEP 14](https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/qep-14-authentication-system.rst)). Here\'s what is included:
-- Master-password-encrypted authentication configurations stored in an SQLite database
-- Authentication method plugin architecture (like data providers)
-- Basic auth method plugin
-- Basic plugin integrated with PostGIS and OWS provider connections
-- Inline with current username/password setup (still fully functional)
-- SSL server connection configurations (save exceptions or custom configs for SSL connection errors)
+### Nowość: Zarządzanie szyfrowanymi hasłami
+QGIS 2.12 wprowadza nowy system uwierzytelniania (zob. [PR 2330, QEP 14](https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/qep-14-authentication-system.rst)). Obejmuje on:
+- Konfiguracje uwierzytelniania szyfrowane hasłem głównym i przechowywane w bazie danych SQLite
+- Architektura wtyczek metod uwierzytelniania (podobnie jak w przypadku dostawców danych)
+- Wtyczka metody uwierzytelniania Basic
+- Wtyczka Basic zintegrowana z połączeniami dostawców PostGIS i OWS
+- Zgodność z dotychczasową konfiguracją nazwy użytkownika i hasła (nadal w pełni funkcjonalną)
+- Konfiguracje połączeń SSL z serwerami (zapisywanie wyjątków lub własnych konfiguracji w przypadku błędów połączeń SSL)
 
-PKI authentication related:
-- Import extra Certificate Authorities, intermediate cert issuers and personal identity bundles
-- Manage certificate components like in Firefox
-- Authentication method plugins for PEM and PKCS#12 bundles on disk, and for stored personal identities
-- Integrated with OWS provider connections (PostGIS and other databases will take a bit more work)
+W zakresie uwierzytelniania PKI:
+- Importuj dodatkowe urzędy certyfikacji, pośrednich wystawców certyfikatów i pakiety tożsamości osobistej
+- Zarządzaj składnikami certyfikatów tak jak w Firefoksie
+- Wtyczki metod uwierzytelniania dla pakietów PEM i PKCS#12 na dysku oraz zapisanych tożsamości osobistych
+- Integracja z połączeniami dostawcy OWS (PostGIS i inne bazy danych będą wymagały nieco więcej pracy)
 
-For shared project scenarios, including a network drive setup, you can edit the authentication configuration (authcfg) ID to something that is shared across users.
+W przypadku współdzielonych projektów, także tych na dysku sieciowym, możesz zmienić ID konfiguracji uwierzytelniania (authcfg) na wspólne dla wszystkich użytkowników.
 
-Since the authcfg ID is embedded in the project file, each user just needs to make an auth config that has their specific credentials for that resource, then edit the ID (upon creation of config or after) to the same ID in the project file. Then, when the resource loads, the same configuration will be queried on everyone\'s QGIS, just with their respective credentials for the authentication method used.
+Ponieważ ID authcfg jest osadzone w pliku projektu, każdy użytkownik musi jedynie utworzyć konfigurację uwierzytelniania z własnymi danymi uwierzytelniającymi dla danego zasobu, a następnie zmienić jej ID (podczas tworzenia konfiguracji lub później) na takie samo jak w pliku projektu. Wówczas podczas wczytywania zasobu QGIS każdego użytkownika odwoła się do tej samej konfiguracji, ale z danymi uwierzytelniającymi danego użytkownika dla używanej metody uwierzytelniania.
 
-For the Handle Bad Layers dialog, users can Add/Edit/Remove auth configs within the dialog and have the data source URI updated to match. So, in the scenario of a shared project, the user could immediately add an appropriate new auth config (and see exactly what shared authcfg ID should be used) upon project loading .
+W oknie dialogowym „Obsługa nieprawidłowych warstw” użytkownicy mogą dodawać/edytować/usuwać konfiguracje uwierzytelniania, a URI źródła danych jest odpowiednio aktualizowany. Dzięki temu w przypadku współdzielonego projektu użytkownik może od razu dodać odpowiednią nową konfigurację uwierzytelniania (i zobaczyć dokładnie, jakiego wspólnego ID authcfg należy użyć) podczas wczytywania projektu .
 
-Currently, the master password auto-set can be set via Python, or by way of a custom C++ plugin, on launch setups using a call to `QgsAuthManager::instance()->setMasterPassword( "mypassword", true )`, or by QGIS_AUTH_PASSWORD_FILE environment variable to set the path to a file with the master password.
+Obecnie automatyczne ustawianie hasła głównego można skonfigurować podczas uruchamiania za pomocą Pythona lub własnej wtyczki C++, używając wywołania `QgsAuthManager::instance()->setMasterPassword( "mypassword", true )`, albo za pomocą zmiennej środowiskowej QGIS_AUTH_PASSWORD_FILE wskazującej ścieżkę do pliku z hasłem głównym.
 
-**Note:** for Server, you can also use QGIS_AUTH_DB_DIR_PATH to set the path to a qgis-auth.db directory and QGIS_AUTH_PASSWORD_FILE to set the path to a file with the master password on the server.
+**Uwaga:** w przypadku serwera możesz także użyć QGIS_AUTH_DB_DIR_PATH, aby ustawić ścieżkę do katalogu qgis-auth.db, oraz QGIS_AUTH_PASSWORD_FILE, aby ustawić ścieżkę do pliku z hasłem głównym na serwerze.
 
-PKI example docs: <https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/extras/auth-system/pkiuser.rst>
+Przykładowa dokumentacja PKI: <https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/extras/auth-system/pkiuser.rst>
 
 **Zaprogramował:** Larry Shaffer
 
-**This feature was funded by:** [Boundless Spatial, Inc.](http://boundlessgeo.com/)
+**Tę funkcję sfinansowała firma:** [Boundless Spatial, Inc.](http://boundlessgeo.com/)
 
-![image4](images/entries/d6c9305a8dcaea3a5a6c039dec40d50e0caf23ff.webp)
+![obraz4](images/entries/d6c9305a8dcaea3a5a6c039dec40d50e0caf23ff.webp)
 ## Przeglądarka
-### Feature: Improvements to PostGIS connections in browser
-The QGIS browser now supports additional functionality for PostGIS connections, including the ability to **create, rename and delete schemas**, **support for renaming and truncating layers** and to **copy tables from one schema to an other**.
+### Funkcja: Usprawnienia połączeń z PostGIS w przeglądarce
+Przeglądarka QGIS oferuje teraz dodatkowe funkcje dla połączeń z PostGIS, w tym możliwość **tworzenia, zmiany nazw i usuwania schematów**, **obsługę zmiany nazw i opróżniania warstw** oraz **kopiowania tabel z jednego schematu do innego**.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-**Table copying by:** Jürgen Fischer at [norBIT GmbH](http://www.norbit.de/)
+**Kopiowanie tabel opracował:** Jürgen Fischer z [norBIT GmbH](http://www.norbit.de/)
 
-![image5](images/entries/00820dbcf67c97b61154e7e1f41af0397009b548.webp)
+![obraz5](images/entries/00820dbcf67c97b61154e7e1f41af0397009b548.webp)
 ## Źródła danych
-### Feature: PostGIS provider improvements
-The following improvements were made to the PostGIS provider:
-- performance improvements for rule based renderer for PostGIS layers
-- added support for compound keys on views
+### Funkcja: Usprawnienia dostawcy danych PostGIS
+W dostawcy danych PostGIS wprowadzono następujące usprawnienia:
+- poprawiono wydajność mechanizmu renderującego opartego na regułach dla warstw PostGIS
+- dodano obsługę kluczy złożonych w widokach
 
-**Compound keys developed by:** Jürgen Fischer at [norBIT GmbH](http://www.norbit.de/)
+**Obsługę kluczy złożonych opracował:** Jürgen Fischer z [norBIT GmbH](http://www.norbit.de/)
 
-![image6](images/entries/bc56564581d97034137956cd27e945b3d3ceb3df.webp)
+![obraz6](images/entries/bc56564581d97034137956cd27e945b3d3ceb3df.webp)
 ## Zarządzanie danymi
 ### Funkcjonalność: Ulepszenia Menadżera baz danych
-There have been a number of improvements to the DB Manager tool:
-- In the DB Manager you can now export your data to any OGR supported data format instead of the Shapefile only that was available in the previous version.
-- Oracle Spatial is now supported in the DBManager
-- When importing data into a table you can use the new **import only selected features** option to restrict what will be imported.
-- New query windows are now created as tabs to reduce the number of dialogs
+W narzędziu DB Manager wprowadzono szereg usprawnień:
+- W narzędziu DB Manager możesz teraz eksportować dane do dowolnego formatu danych obsługiwanego przez OGR, a nie tylko do formatu Shapefile, który był jedyną opcją dostępną w poprzedniej wersji.
+- DBManager obsługuje teraz Oracle Spatial
+- Podczas importowania danych do tabeli możesz użyć nowej opcji **importuj tylko zaznaczone obiekty**, aby ograniczyć zakres importowanych danych.
+- Nowe okna zapytań są teraz tworzone jako zakładki, aby zmniejszyć liczbę okien dialogowych
 
-![image7](images/entries/daa22cc4517b58f2457d78781d4dbab12663ce9d.webp)
-### Feature: Conditional formatting for attribute table cells
-This is a major improvement to QGIS\'s attribute table rendering support. You can now style table cells according to rules. For example you can colour all cells with a population of less than 50 000 in red. The option is enabled via a new icon on the table toolbar at the top right of the attribute table window. You can read more about this feature on [Nathan Woodrow\'s blog article](http://nathanw.net/2015/08/20/mixing-a-bit-of-excel-into-qgis-conditional-formatted-table-cells/).
+![obraz7](images/entries/daa22cc4517b58f2457d78781d4dbab12663ce9d.webp)
+### Funkcja: Formatowanie warunkowe komórek tabeli atrybutów
+To znaczące usprawnienie wyświetlania tabeli atrybutów w QGIS. Możesz teraz nadawać komórkom tabeli styl zgodnie z regułami. Na przykład możesz pokolorować na czerwono wszystkie komórki z liczbą ludności mniejszą niż 50 000. Opcję włącza się za pomocą nowej ikony na pasku narzędzi tabeli, w prawym górnym rogu okna tabeli atrybutów. Więcej o tej funkcji przeczytasz w [artykule na blogu Nathana Woodrowa](http://nathanw.net/2015/08/20/mixing-a-bit-of-excel-into-qgis-conditional-formatted-table-cells/).
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Tę funkcję opracował:** [Nathan Woodrow](http://nathanw.net/)
 
-![image8](images/entries/ae9afefda043d31ef7718528d506d98e90e7a1f7.webp)
-### Feature: Support for relative paths in widgets
-For the following edit widget types:
+![obraz8](images/entries/ae9afefda043d31ef7718528d506d98e90e7a1f7.webp)
+### Funkcja: Obsługa ścieżek względnych w widżetach
+Dla następujących typów widżetów edycji:
 - Nazwa pliku
 - Zdjęcie
 - widok strony internetowej
 
-If the path which is selected with the file browser is located in the same directory as the .qgs project file or below, paths are converted to relative paths. This increases portability of a QGIS project with multimedia information attached.
+Jeśli ścieżka wybrana za pomocą przeglądarki plików wskazuje lokalizację w tym samym katalogu co plik projektu .qgs lub w jego podkatalogu, ścieżki są przekształcane w ścieżki względne. Ułatwia to przenoszenie projektu QGIS z dołączonymi informacjami multimedialnymi.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Tę funkcję opracował:** Matthias Kuhn z [OpenGIS](http://www.opengis.ch/)
 
-**This feature was funded by:** [Alta ehf](http://www.alta.is/)
+**Tę funkcję sfinansowała firma:** [Alta ehf](http://www.alta.is/)
 
-![image9](images/entries/fcf703990b5cb743ffa5cc7778cb151022ff2d20.webp)
+![obraz9](images/entries/fcf703990b5cb743ffa5cc7778cb151022ff2d20.webp)
 ## Wektoryzacja
 ### Funkcje programu: Usprawnienie wektoryzacji
-In QGIS 2.10 we mentioned that there is a new geometry architecture for QGIS but that not all features were supported in the digitising tools. With QGIS 2.12 we now have editing support for the **creation of curves / \'circular strings\`**. Note again that you need to be using a data provider (e.g. PostGIS, GML or WFS) that supports curves. These improvements to the digitising tools were also added in QGIS 2.12:
-- tool to add circular strings with two points and radius
-- tool to add circular strings with start point, curve point and end point
-- allow escape to cancel drawing new features
-- display a node table when editing using node tool, allowing you to manually enter the exact x and y coordinates for nodes, as well as the z and m values (depending on layer type)
+Przy okazji wydania QGIS 2.10 wspominaliśmy o nowej architekturze geometrii w QGIS, zaznaczając, że narzędzia digitalizacji nie obsługują jeszcze wszystkich funkcji. W QGIS 2.12 narzędzia edycji obsługują już **tworzenie krzywych / \'ciągów łuków kołowych\`**. Przypominamy, że trzeba korzystać z dostawcy danych (np. PostGIS, GML lub WFS), który obsługuje krzywe. W QGIS 2.12 dodano również następujące ulepszenia narzędzi digitalizacji:
+- narzędzie do dodawania ciągów łuków kołowych za pomocą dwóch punktów i promienia
+- narzędzie do dodawania ciągów łuków kołowych za pomocą punktu początkowego, punktu na krzywej i punktu końcowego
+- możliwość anulowania rysowania nowych obiektów klawiszem Escape
+- wyświetlanie tabeli węzłów podczas edycji narzędziem węzłów, co pozwala ręcznie wprowadzać dokładne współrzędne x i y węzłów, a także wartości z i m (w zależności od typu warstwy)
 
-Additionally, more of the geometry editing and modification tools were updated to work correctly with layers containing z or m dimensions.
+Ponadto zaktualizowano kolejne narzędzia edycji i modyfikacji geometrii, aby poprawnie działały z warstwami zawierającymi wymiary z lub m.
 
-**This feature was developed by:** Marco Hugentobler at [Sourcepole AG](http://www.sourcepole.ch/)
+**Tę funkcję opracował:** Marco Hugentobler z [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Canton of Solothurn](http://www.sogis.so.ch/)
+**Tę funkcję sfinansował:** [Kanton Solura](http://www.sogis.so.ch/)
 
-![image10](images/entries/215ead2dd5e43e394d47169a7fd82aa5cc08b6b6.webp)
+![obraz10](images/entries/215ead2dd5e43e394d47169a7fd82aa5cc08b6b6.webp)
 ## Etykietowanie
-### Feature: Data defined quadrant when in \"around point\" mode
-Its now possible to specify a data defined quadrant when a point label is set to the Around Point placement mode. This allows you to manually override the quadrant placement for a specific label while allowing the remaining labels to fall back to automatic placement.
+### Funkcja: Kwadrant definiowany przez dane w trybie \"wokół punktu\"
+Można teraz określić kwadrant definiowany przez dane, gdy dla etykiety punktu wybrano tryb rozmieszczenia Wokół punktu. Pozwala to ręcznie nadpisać położenie w kwadrancie dla konkretnej etykiety, pozostawiając automatyczne rozmieszczanie pozostałych etykiet.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Więcej szczegółów znajdziesz w [tym artykule](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image19](images/entries/27a58b65cf449505c92cc6c8470a93d1f09893a1.webp)
+![obraz19](images/entries/27a58b65cf449505c92cc6c8470a93d1f09893a1.webp)
 ### Funkcjonalność: Rysowanie etykiet, które zawierają się w poligonach
 Do warstw poligonowych została dodana opcja umożliwiająca rysowanie tylko tych etykiet, które całkowicie mieszczą się w obiektach poligonowych.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image20](images/entries/5c8461abe3aa5483c3243c0f145940b0d5fd1310.webp)
-### Feature: Control priority of labeling obstacles
-In 2.12 it\'s now possible to specify the priority for labeling obstacles. This allows you to make labels prefer to overlap features from certain layers rather than others. The priority can also be data defined so that certain features are more likely to be covered than others. You can also use data defined expressions or fields to control whether a specific feature in layer will act as an obstacle for labels.
+![obraz20](images/entries/5c8461abe3aa5483c3243c0f145940b0d5fd1310.webp)
+### Funkcja: Ustawianie priorytetu przeszkód dla etykiet
+W wersji 2.12 można teraz określać priorytet przeszkód dla etykiet. Pozwala to ustalić, by etykiety w pierwszej kolejności nakładały się na obiekty z wybranych warstw, a nie z innych. Priorytet można również określać na podstawie danych, tak aby niektóre obiekty były bardziej narażone na zasłonięcie niż inne. Za pomocą wyrażeń lub pól można też określać na podstawie danych, czy dany obiekt w warstwie będzie przeszkodą dla etykiet.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image21](images/entries/f07a082bd4e62f059788c18a9de353107b8bdc44.webp)
-### Feature: New options to control how polygon layers act as obstacles
-New options have been added to control how labels should be placed to avoid overlapping the features in polygon layers. The options are to either avoid placing labels over polygon interiors or avoid placing them over polygon boundaries. Avoiding placing labels over boundaries is useful for regional boundary layers, where the features cover an entire area. In this case it\'s impossible to avoid placing labels within these features and it looks much better to avoid placing them over the boundaries between features instead. The result is better cartographic placement of labels in this situation.
+![obraz21](images/entries/f07a082bd4e62f059788c18a9de353107b8bdc44.webp)
+### Funkcja: Nowe ustawienia określające, jak warstwy poligonowe działają jako przeszkody
+Dodano nowe ustawienia określające sposób rozmieszczania etykiet, aby unikać ich nakładania się na obiekty w warstwach poligonowych. Ustawienia pozwalają unikać umieszczania etykiet wewnątrz poligonów lub na ich granicach. Unikanie umieszczania etykiet na granicach jest przydatne w przypadku warstw granic regionów, w których obiekty pokrywają cały obszar. W takim przypadku nie da się uniknąć umieszczania etykiet wewnątrz tych obiektów, a znacznie lepszy efekt wizualny daje unikanie umieszczania ich na granicach między obiektami. Rezultatem jest lepsze pod względem kartograficznym rozmieszczenie etykiet w takiej sytuacji.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Więcej szczegółów znajdziesz w [tym artykule](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image22](images/entries/e37943c654080e33219acb5e519970cf748c87bf.webp)
-### Feature: Data defined control over label priority
-This often-requested feature allows users to set the priority for individual labels. In past releases QGIS allowed setting the label priority for an entire layer, but there was no option to control the priority of features within a layer. Now, you can use a data defined expression or field to prioritize labeling certain features over others within a layer!
+![obraz22](images/entries/e37943c654080e33219acb5e519970cf748c87bf.webp)
+### Funkcja: Ustawianie priorytetu etykiet na podstawie danych
+Ta często zgłaszana przez użytkowników funkcja pozwala ustawiać priorytet poszczególnych etykiet. W poprzednich wydaniach QGIS umożliwiał ustawianie priorytetu etykiet dla całej warstwy, ale nie pozwalał na ustawianie priorytetu obiektów w obrębie warstwy. Teraz za pomocą wyrażenia lub pola można na podstawie danych nadawać etykietowaniu wybranych obiektów wyższy priorytet niż pozostałym obiektom w tej samej warstwie!
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details
+Więcej szczegółów znajdziesz w [tym artykule](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image23](images/entries/bd185cde38420f50fb540d742d178768d28ac577.webp)
-### Feature: Option for obstacle-only layers
-This allows users to set a layer as just an obstacle for other layer\'s labels without rendering any labels of its own. It means that a non-labelled layer can act as an obstacle for the labels in other layers, so they will be discouraged from drawing labels over the features in the obstacle layer, and allows for improved automatic label placement by preventing overlap of labels and features from other layers.
+![obraz23](images/entries/bd185cde38420f50fb540d742d178768d28ac577.webp)
+### Funkcja: Możliwość ustawienia warstw wyłącznie jako przeszkód
+Pozwala to użytkownikom ustawić warstwę wyłącznie jako przeszkodę dla etykiet innych warstw, bez renderowania jej własnych etykiet. Oznacza to, że warstwa bez etykiet może stanowić przeszkodę dla etykiet innych warstw, tak aby unikały one obiektów w warstwie przeszkód. Usprawnia to automatyczne rozmieszczanie etykiet, zapobiegając nakładaniu się etykiet i obiektów z innych warstw.
 
-In the screenshot you can see that the Streets have the option \"Discourage other labels from covering features in this layer\" enabled. The red labels derived from polygon geometries are thus placed to avoid intersection with the street axis. You have to enable \"Horizontal\" or \"Free\" on the polygon layer in order to achieve proper results.
+Na zrzucie ekranu widać, że dla warstwy Streets włączono opcję \"Unikaj zasłaniania obiektów tej warstwy przez inne etykiety\". Czerwone etykiety pochodzące z geometrii poligonowych są więc rozmieszczane tak, aby nie przecinały osi ulic. Aby uzyskać poprawne wyniki, musisz włączyć opcję \"Poziomo\" lub \"Swobodnie\" dla warstwy poligonowej.
 
-Note, that it is also possible to both label a layer, but also act as obstacle layer, by enabling the checkbox \"Discourage labels from covering features\" in the \"rendering\" tab of the label settings.
+Pamiętaj, że warstwa może jednocześnie mieć etykiety i pełnić funkcję warstwy przeszkód. W tym celu zaznacz pole \"Unikaj zasłaniania obiektów przez etykiety\" na zakładce \"renderowanie\" w ustawieniach etykiet.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Więcej szczegółów znajdziesz w [tym artykule](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image24](images/entries/de1eae1359ce92045d51c6fa9bc3f014a3f3ae67.webp)
+![obraz24](images/entries/de1eae1359ce92045d51c6fa9bc3f014a3f3ae67.webp)
 ### Funkcjonalność: Etykietowanie przy użyciu reguł
-Labels on features can now be styled using rules to add even more control over placement and styling of labels. Just like the rule based cartographic rendering, label rules can be nested to allow for extremely flexible styling options. For example you can render labels differently based on the size of the feature they will be rendered into (as illustrated in the screenshot).
+Etykiety obiektów można teraz stylizować za pomocą reguł, co daje jeszcze większą kontrolę nad ich rozmieszczeniem i stylem. Podobnie jak w renderowaniu kartograficznym opartym na regułach, reguły etykietowania można zagnieżdżać, co zapewnia niezwykle elastyczne ustawienia stylu. Na przykład etykiety można renderować różnie w zależności od rozmiaru obiektu, wewnątrz którego będą wyświetlane (jak pokazano na zrzucie ekranu).
 
-See [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) for more details
+Więcej szczegółów znajdziesz we [wpisie na blogu](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/)
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Tę funkcję opracował:** Martin Dobias z [Lutra Consulting](http://www.lutraconsulting.co.uk/) jako podwykonawca [Gis3W](http://www.gis3w.it/)
 
 **Ufundowane przez:** Region Toskanii (Włochy) - SITA (CIG: 63526840AE)
 
-![image25](images/entries/8846f57f0395e7f6b2543a92a5c55b67e8b19923.webp)
+![obraz25](images/entries/8846f57f0395e7f6b2543a92a5c55b67e8b19923.webp)
 ## Wydruki map
 ### Funkcje programu: Poprawa nawigacji w Atlasie
-You can now set a field or expression as the \"page name\" for atlas compositions. A page number combobox has been added to the atlas toolbar, which shows both a list of available page numbers and names. This allows you to jump directly to a specific page within your atlas.
+Możesz teraz ustawić pole lub wyrażenie jako \"nazwę strony\" w kompozycjach atlasu. Do paska narzędzi atlasu dodano pole kombi z numerem strony, które wyświetla listę dostępnych numerów i nazw stron. Pozwala to przejść bezpośrednio do konkretnej strony atlasu.
 
-The page name can also be used within symbology and labeling expressions to allow advanced styling of atlas features based on their page name.
+Nazwy strony można też używać w wyrażeniach symbolizacji i etykietowania, co umożliwia zaawansowaną stylizację obiektów atlasu na podstawie nazwy ich strony.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image26](images/entries/bbf6147ef8be9d209fa188d6c524bce9d13d5ba8.webp)
-### Feature: Custom format for grid annotations
-Composer map grid annotations can now be formatted in custom formats, which are evaluated using the expression engine. Now you utilise whatever esoteric grid numbering format your maps require!
+![obraz26](images/entries/bbf6147ef8be9d209fa188d6c524bce9d13d5ba8.webp)
+### Funkcja: Własny format adnotacji siatki
+Adnotacje siatki mapy w kompozytorze można teraz formatować we własnych formatach, obliczanych przez silnik wyrażeń. Teraz możesz używać dowolnego, nawet najbardziej nietypowego formatu numeracji siatki, jakiego wymagają twoje mapy!
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image27](images/entries/a6cd03594ca802015ef4a5bf7806cc1ce291214b.webp)
-### Feature: Multiline text handling and automatic text wrapping in composer attribute tables
-Composer attribute tables now include full support for multi line strings. Control over the vertical alignment of text within a cell has also been added, along with options for wrapping text on certain characters or automatically calculating text wrapping to fit the size of columns. To enforce automatic text wrapping with automatic row heights, set the column width to a fixed size.
+![obraz27](images/entries/a6cd03594ca802015ef4a5bf7806cc1ce291214b.webp)
+### Funkcja: Obsługa tekstu wielowierszowego i automatyczne zawijanie tekstu w tabelach atrybutów kompozytora wydruków
+Tabele atrybutów w kompozytorze wydruków w pełni obsługują teraz wielowierszowe ciągi znaków. Dodano również możliwość ustawiania pionowego wyrównania tekstu w komórce oraz opcje zawijania tekstu na określonych znakach lub automatycznego dopasowywania zawijania tekstu do szerokości kolumn. Aby wymusić automatyczne zawijanie tekstu z automatycznym doborem wysokości wierszy, ustaw stałą szerokość kolumny.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Tę funkcję sfinansowało:** [Miasto Uster](http://gis.uster.ch/)
 
-![image28](images/entries/db66b56f79949779ea32126bd22f2f1c9d4b55e6.webp)
-### Feature: Advanced customisation of cell background color
-This change allows users to set differing colors for alternating rows and columns, first/last row/column and header row within composer attribute tables.
+![obraz28](images/entries/db66b56f79949779ea32126bd22f2f1c9d4b55e6.webp)
+### Funkcja: Zaawansowane dostosowywanie koloru tła komórek
+Ta zmiana pozwala użytkownikom ustawiać różne kolory dla naprzemiennych wierszy i kolumn, pierwszego/ostatniego wiersza i pierwszej/ostatniej kolumny oraz wiersza nagłówka w tabelach atrybutów kompozytora wydruków.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [Ville de Morges](http://www.morges.ch/)
+**Tę funkcję sfinansowało:** [Miasto Morges](http://www.morges.ch/)
 
-![image29](images/entries/68266f6b11599dfa226952455ca150448a5d082a.webp)
-### Feature: Add fit page to contents option and options for cropping exports to contents
-A new option has been added in the composition panel to resize a composition to its contents, with optional extra margins if required.
+![obraz29](images/entries/68266f6b11599dfa226952455ca150448a5d082a.webp)
+### Funkcja: Dodanie opcji dopasowania strony do zawartości i opcji przycinania eksportu do zawartości
+W panelu kompozycji dodano nową opcję dopasowania rozmiaru kompozycji do jej zawartości, w razie potrzeby z dodatkowymi marginesami.
 
-Composer exports can also be cropped to their contents. If selected, this option will make the images output by composer include only the area of the composition with content. There\'s also an option for margins to add around the item bounds if required.
+Eksport z kompozytora wydruków można również przyciąć do zawartości. Po zaznaczeniu tej opcji obrazy generowane przez kompozytor będą obejmować tylko obszar kompozycji zawierający treść. Dostępna jest również opcja dodania w razie potrzeby marginesów wokół granic elementów.
 
-If the composition includes a single page, then the output will be sized to include EVERYTHING on the composition. If it\'s a multi-page composition, then each page will be cropped to only include the area of that page with items.
+Jeśli kompozycja zawiera jedną stronę, rozmiar wyniku zostanie dopasowany tak, aby objąć WSZYSTKO, co znajduje się w kompozycji. Jeśli kompozycja jest wielostronicowa, każda strona zostanie przycięta tak, aby obejmowała tylko obszar tej strony zawierający elementy.
 
-A new image export options dialog has been added to facilitate this, which also includes handy shortcuts for overriding the print resolution or exported image dimensions.
+Aby to ułatwić, dodano nowe okno dialogowe ustawień eksportu obrazu, które zawiera również wygodne skróty umożliwiające zmianę rozdzielczości wydruku lub wymiarów eksportowanego obrazu.
 
-**Sponsored by:** [NIWA](https://www.niwa.co.nz/)
+**Sponsor:** [NIWA](https://www.niwa.co.nz/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image30](images/entries/38572cf4aa662cc4463c2a29f3d5ca38aa382632.webp)
-### Feature: Force vector layers to render as a raster images
-A new option has been added under the layer properties, rendering tab to force a vector layer to render as a raster. Extremely detailed layers (eg polygon layers with a huge number of nodes) can cause composer exports in PDF/SVG format to be huge as all nodes are included in the exported file. This can also make the resultant file very slow to work with or open in external programs. Now, you can force these layers to be rasterised on a layer-by-layer basis, so that the exported files won\'t have to include all the nodes contained in these layers. The end result is smaller file sizes and PDFs/SVGs which are faster to open.
+![obraz30](images/entries/38572cf4aa662cc4463c2a29f3d5ca38aa382632.webp)
+### Funkcja: Wymuszanie renderowania warstw wektorowych jako obrazów rastrowych
+We właściwościach warstwy, na zakładce renderowania, dodano nową opcję wymuszającą renderowanie warstwy wektorowej jako rastra. Niezwykle szczegółowe warstwy (np. warstwy poligonowe z ogromną liczbą węzłów) mogą powodować, że pliki eksportowane z kompozytora wydruków do formatu PDF/SVG są ogromne, ponieważ zawierają wszystkie węzły. Może to również znacznie spowalniać pracę z plikiem wynikowym lub jego otwieranie w programach zewnętrznych. Teraz można wymusić rasteryzację poszczególnych warstw, dzięki czemu eksportowane pliki nie będą musiały zawierać wszystkich węzłów tych warstw. W rezultacie pliki są mniejsze, a pliki PDF/SVG otwierają się szybciej.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image31](images/entries/0127fe10ecae31dbcd133492c93f33b0d569dcba.webp)
-### Feature: Data defined control over map layers and style presets
-A new data defined control has been added for the map layers and style presets to show in a composer map. The map layers data defined expression should result in a \| (pipe) delimited list of layer names which will be shown in the map, or the style preset data defined expression should result in the name of an existing style preset.
+![obraz31](images/entries/0127fe10ecae31dbcd133492c93f33b0d569dcba.webp)
+### Funkcja: Sterowanie warstwami mapy i zestawami stylów na podstawie danych
+Dodano nową możliwość sterowania na podstawie danych warstwami mapy i zestawami stylów wyświetlanymi na mapie w kompozytorze wydruków. Wyrażenie sterujące warstwami mapy powinno zwracać listę nazw warstw, które zostaną wyświetlone na mapie, rozdzielonych znakiem \| (pionową kreską), a wyrażenie sterujące zestawem stylów powinno zwracać nazwę istniejącego zestawu stylów.
 
-Using this control over map layers allows for \"layer-based\" atlases, where the map layers should change between atlas pages instead of or in combination with the map extent changing. An example could be an atlas looping over different administrative units and at the same time looping over several historic maps or aerial images.
+Takie sterowanie warstwami mapy umożliwia tworzenie atlasów \"opartych na warstwach\", w których między stronami atlasu mają zmieniać się warstwy mapy zamiast jej zasięgu lub jednocześnie z nim. Przykładem może być atlas przechodzący przez różne jednostki administracyjne, a jednocześnie przez kilka map historycznych lub zdjęć lotniczych.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Tę funkcję sfinansowało:** [Miasto Uster](http://gis.uster.ch/)
 
-![image32](images/entries/a8dc3b35df4020897e39c81bd22a469ab5ea6225.webp)
+![obraz32](images/entries/a8dc3b35df4020897e39c81bd22a469ab5ea6225.webp)
 ### Funkcjonalność: Opcja ukrycia stron z widoku/eksportu
-There\'s now an option to hide the display of pages while editing and exporting compositions. This option is useful for compositions which aren\'t intended for print and are not bound by any preset page sizes. You can hide the pages, then add and resize items in any way you desire without the visual distraction of page boundaries!
+Dostępna jest teraz opcja ukrywania stron podczas edycji i eksportowania kompozycji. Przydaje się ona w kompozycjach, które nie są przeznaczone do druku i nie są ograniczone żadnymi z góry ustalonymi rozmiarami stron. Możesz ukryć strony, a następnie dowolnie dodawać elementy i zmieniać ich rozmiary, nie rozpraszając się widocznymi granicami stron!
 
-**Sponsored by:** [NIWA](https://www.niwa.co.nz/)
+**Sponsor:** [NIWA](https://www.niwa.co.nz/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 ## Wtyczki
 ### Funkcje programu: Aktualizacja wtyczki GRASS
-The GRASS plugin was updated to enable support for GRASS 7. GRASS layers can be browsed and loaded from the QGIS browser or browser panel. GRASS vector data can be edited directly within QGIS. The project contains the following work packages:
-- Plugin library upgrade and multi version build
+Wtyczkę GRASS zaktualizowano, aby zapewnić obsługę GRASS 7. Warstwy GRASS można przeglądać i wczytywać z przeglądarki QGIS lub panelu przeglądarki. Dane wektorowe GRASS można edytować bezpośrednio w QGIS. Projekt obejmuje następujące pakiety prac:
+- Aktualizacja biblioteki wtyczki i kompilacja dla wielu wersji
 - Integracja przeglądarki QGIS z panelem przeglądania
 - Wsparcie mapsetów, modułów i powłoki shell umożliwiające analizę danych
 - edycja warstw wektorowych
 
-For both GRASS 6 and GRASS 7 users you will find that the integration between GRASS and QGIS is much more seamless. You can create GRASS layers directly in the QGIS Browser panel, style GRASS vector layers using standard QGIS styling tools and use familiar QGIS digitising tools to create new vector geometries in a GRASS mapset.
+Zarówno użytkownicy GRASS 6, jak i GRASS 7 zauważą, że integracja GRASS z QGIS działa znacznie płynniej. Możesz tworzyć warstwy GRASS bezpośrednio w panelu przeglądarki QGIS, nadawać style warstwom wektorowym GRASS za pomocą standardowych narzędzi QGIS do stylizacji oraz używać znanych narzędzi QGIS do digitalizacji, aby tworzyć nowe geometrie wektorowe w zestawie map GRASS.
 
-See also [QGIS GRASS Plugin Upgrade project page](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/) and [progress report](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/progress.html)
+Zobacz także [stronę projektu aktualizacji wtyczki GRASS dla QGIS](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/) oraz [raport z postępów prac](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/progress.html)
 
-**This feature was developed by:** [Radim Blazek](http://www.gissula.eu/)
+**Tę funkcję opracował:** [Radim Blazek](http://www.gissula.eu/)
 
-**This feature was funded by:** Crowd funding, see [project page](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/)
+**Finansowanie tej funkcji:** zbiórka społecznościowa, zobacz [stronę projektu](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/)
 
-![image33](images/entries/fb9ac25e9ca6c5e4030167e289435e995f5af8f5.webp)
-## Programmability
-### Feature: Map tools moved from app-\>gui
-This change allows reuse of map tools from within PyQGIS scripts and Python plugins.
+![obraz33](images/entries/fb9ac25e9ca6c5e4030167e289435e995f5af8f5.webp)
+## Programowalność
+### Funkcja: Przeniesienie narzędzi mapy (app-\>gui)
+Ta zmiana umożliwia ponowne wykorzystanie narzędzi mapy w skryptach PyQGIS i wtyczkach napisanych w Pythonie.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Tę funkcję opracował:** Matthias Kuhn z [OpenGIS](http://www.opengis.ch/)
 
-**This feature was funded by:** [SIGE](http://www.sige.ch/)
-### Feature: Editing layers via \`with edit(layer):\`
-Example:
+**Tę funkcję sfinansowano dzięki:** [SIGE](http://www.sige.ch/)
+### Funkcja: Edycja warstw za pomocą \`with edit(layer):\`
+Przykład:
 
     from qgis.core import edit
     
@@ -416,92 +416,92 @@ Example:
        f[0]=5
        layer.updateFeature(f)
     
-This will automatically call commitChanges() in the end. If any exception occurs, it will rollBack() all the changes.
+Spowoduje to automatyczne wywołanie commitChanges() na końcu. Jeśli wystąpi jakikolwiek wyjątek, wszystkie zmiany zostaną wycofane za pomocą rollBack().
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
-### Feature: New API for labeling engine (QgsLabelingEngineV2)
-The idea is to make the engine more flexible compared to QgsPalLabeling implementation:
-> - abstract dealing with text labels / diagrams from the engine itself
-> - allow multiple types of labels per layer
-> - support custom label providers (e.g. implemented by plugins)
-> - make the labeling engine independent from map rendering engine
-> - make it easier to auto-test the labeling engine and its components
+**Tę funkcję opracował:** Matthias Kuhn z [OpenGIS](http://www.opengis.ch/)
+### Funkcja: Nowe API silnika etykietowania (QgsLabelingEngineV2)
+Celem jest zwiększenie elastyczności silnika w porównaniu z implementacją QgsPalLabeling:
+> - oddzielić obsługę etykiet tekstowych / diagramów od samego silnika
+> - umożliwić stosowanie wielu typów etykiet na jednej warstwie
+> - obsługiwać niestandardowych dostawców etykiet (np. zaimplementowanych we wtyczkach)
+> - uniezależnić silnik etykietowania od silnika renderowania mapy
+> - ułatwić automatyczne testowanie silnika etykietowania i jego komponentów
 
-See [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) for more details
+Więcej szczegółów znajdziesz we [wpisie na blogu](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/)
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Tę funkcję opracował:** Martin Dobias z [Lutra Consulting](http://www.lutraconsulting.co.uk/) jako podwykonawca [Gis3W](http://www.gis3w.it/)
 
 **Ufundowane przez:** Region Toskanii (Włochy) - SITA (CIG: 63526840AE)
-### Feature: Open scripts in external editor
-Pythonistas rejoice - you can now open your scripts in an external editor using the new button added to the console.
+### Funkcja: Otwieranie skryptów w zewnętrznym edytorze
+Miłośnicy Pythona, radujcie się – możecie teraz otwierać swoje skrypty w zewnętrznym edytorze za pomocą nowego przycisku dodanego do konsoli.
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Tę funkcję opracował:** [Nathan Woodrow](http://nathanw.net/)
 
-![image34](images/entries/78acf0058f4306bf408a58df3762dff5986633a7.webp)
-### Feature: New classes for PyQGIS programs
-A new class QgsStringUtils has been added which allows PyQGIS scripts to utilise the new fuzzy matching algorithms added in 2.12. These include functions for finding the Levenshtein edit distance between two strings and for calculating the soundex phonetic representation of a string. These algorithms have been highly optimized for performance, so they are ready for you to start fuzzy matching across millions of strings!
+![obraz34](images/entries/78acf0058f4306bf408a58df3762dff5986633a7.webp)
+### Funkcja: Nowe klasy dla programów PyQGIS
+Dodano nową klasę QgsStringUtils, która umożliwia skryptom PyQGIS korzystanie z nowych algorytmów dopasowywania przybliżonego dodanych w wersji 2.12. Obejmują one funkcje wyznaczania odległości edycyjnej Levenshteina między dwoma ciągami znaków oraz obliczania reprezentacji fonetycznej ciągu znaków za pomocą algorytmu soundex. Algorytmy te zostały gruntownie zoptymalizowane pod kątem wydajności, więc możecie już rozpocząć dopasowywanie przybliżone wśród milionów ciągów znaków!
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 ## QGIS Server
-### Feature: QGIS Server Python API
-QGIS Server is now packed as a library with an initial (but growing) API and Python bindings. With the new API we have a set of Python tests for the server main component and for the server plugins. Invoking the server from Python is now as easy as:
+### Funkcja: API QGIS Server dla Pythona
+QGIS Server jest teraz udostępniany jako biblioteka z API w początkowej (ale rozwijanej) postaci i wiązaniami dla Pythona. Dzięki nowemu API mamy zestaw testów w Pythonie dla głównego komponentu serwera i jego wtyczek. Wywołanie serwera z Pythona jest teraz tak proste jak:
 
     from qgis.server import QgsServer
     headers, body =  QgsServer().handleRequest(my_query_string)
     
-For more information see [this article](http://www.itopen.it/qgis-server-binding-news/)
+Więcej informacji znajdziesz w [tym artykule](http://www.itopen.it/qgis-server-binding-news/)
 
-**This work has been developed and funded by**: Alessandro Pasotti at [ItOpen](http://www.itopen.it/)
+**Te prace wykonał i sfinansował**: Alessandro Pasotti z [ItOpen](http://www.itopen.it/)
 ### Funkcjonalność : getMap w formacie dxf 
-It is now possible to retrieve the result of a GetMap WMS request in DXF format. It supports the same features and options as available in QGIS desktop. With the same limitations.
+Można teraz pobrać wynik żądania WMS GetMap w formacie DXF. Obsługiwane są te same funkcje i ustawienia co w QGIS Desktop. Z tymi samymi ograniczeniami.
 
-| Sample URL: | `http://yourserver.org/cgi-bin/qgismapserver.fcgi?` | `map=/path/to/your/projectfile.qgs&` | `SERVICE=WMS&` | `VERSION=1.3.0&` | `REQUEST=GetMAP&` | `FORMAT=application/dxf&` | `FORMAT_OPTIONS=SCALE:500;MODE:SYMBOLLAYERSYMBOLOGY&` | `FILE_NAME=youroutputfilename.dxf&` | `CRS=EPSG:EPSG:21781&` | `BBOX=695558.73070825,244430.77224034,697158.88528251,245722.25976142&` | `WIDTH=1042&` | `HEIGHT=841&` | `LAYERS=yourdxfexportlayers`
+| Przykładowy URL: | `http://yourserver.org/cgi-bin/qgismapserver.fcgi?` | `map=/path/to/your/projectfile.qgs&` | `SERVICE=WMS&` | `VERSION=1.3.0&` | `REQUEST=GetMAP&` | `FORMAT=application/dxf&` | `FORMAT_OPTIONS=SCALE:500;MODE:SYMBOLLAYERSYMBOLOGY&` | `FILE_NAME=youroutputfilename.dxf&` | `CRS=EPSG:EPSG:21781&` | `BBOX=695558.73070825,244430.77224034,697158.88528251,245722.25976142&` | `WIDTH=1042&` | `HEIGHT=841&` | `LAYERS=yourdxfexportlayers`
 
-See also [QGIS as OGC data server](http://docs.qgis.org/2.18/en/docs/user_manual/working_with_ogc/ogc_server_support.html#dxf-export) for all the available options.
+Zobacz także [QGIS jako serwer danych OGC](http://docs.qgis.org/2.18/en/docs/user_manual/working_with_ogc/ogc_server_support.html#dxf-export), gdzie opisano wszystkie dostępne ustawienia.
 
-In the screenshot you see QGIS Web Client on the left with the DXF export functionality (utilizing QGIS server) and the same extent viewed in Autodesk TrueView on the right.
+Na zrzucie ekranu po lewej stronie widać QGIS Web Client z funkcją eksportu do DXF (wykorzystującą QGIS Server), a po prawej ten sam zasięg wyświetlony w Autodesk TrueView.
 
-**This feature was developed by:** Marco Hugentobler [Sourcepole AG](http://www.sourcepole.ch/)
+**Tę funkcję opracował:** Marco Hugentobler [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Tę funkcję sfinansowało:** [Miasto Uster](http://gis.uster.ch/)
 
-![image35](images/entries/beb2e9c00102c67ae703eac097ffba8866379609.webp)
+![obraz35](images/entries/beb2e9c00102c67ae703eac097ffba8866379609.webp)
 ## Styl
 ### Funkcjonalność: Eksport miniaturek z menadżera stylów
-Style manager now allows you to export selected style thumbnails as either SVG or PNG images.
+Menedżer stylów umożliwia teraz eksport wybranych miniaturek stylów jako obrazów SVG lub PNG.
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Tę funkcję opracował:** [Nathan Woodrow](http://nathanw.net/)
 
-![image36](images/entries/8861a040751804f6c2691ee4d93d410efd6d99ac.webp)
-### Feature: New option for limiting size in mm when using map unit sizes
-Previously only the option to limit the scale range of the map unit sizes was available. Now you can also choose to limit the corresponding rendered size in mm.
+![obraz36](images/entries/8861a040751804f6c2691ee4d93d410efd6d99ac.webp)
+### Funkcja: Nowa opcja ograniczania rozmiaru w mm przy użyciu rozmiarów w jednostkach mapy
+Wcześniej można było jedynie ograniczać zakres skal dla rozmiarów wyrażonych w jednostkach mapy. Teraz można również ograniczyć odpowiadający im rozmiar wyświetlany w mm.
 
-![image37](images/entries/b822235ddb09b4184b926bf2e0acc5c892147d0b.webp)
-### Feature: Improvements to displacement renderer
-- Allow tolerance in mm/pixels for displacement renderer
+![obraz37](images/entries/b822235ddb09b4184b926bf2e0acc5c892147d0b.webp)
+### Funkcja: Ulepszenia modułu renderującego z przesunięciem punktów
+- Można określać tolerancję w mm/pikselach dla modułu renderującego z przesunięciem punktów
 - Możliwość ustawienia przezroczystości kolorów
-- Concentric ring placement mode (allows for more compact display than only with rings)
+- Tryb rozmieszczania na współśrodkowych pierścieniach (umożliwia bardziej zwarte wyświetlanie niż przy użyciu samych pierścieni)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image38](images/entries/33b5f15429279a7ec75dd1f6a2e01b1a7df789ca.webp)
+![obraz38](images/entries/33b5f15429279a7ec75dd1f6a2e01b1a7df789ca.webp)
 ### Funkcjonalność: Wszystkie palety kolorów są teraz edytowalne
-In QGIS 2.12 \"edit\" buttons have been added next to every color ramp choice. This allows you to easily edit an existing color ramp without having to create a new ramp and overwrite the existing one.
+W QGIS 2.12 obok każdego pola wyboru palety kolorów dodano przyciski \"edytuj\". Pozwala to łatwo edytować istniejącą paletę kolorów bez konieczności tworzenia nowej i nadpisywania istniejącej.
 
-![image39](images/entries/6ca1426e6e9bfd5500b08fb2185ae50a77258892.webp)
-### Feature: Improved handling of SVG marker outlines
-QGIS 2.12 fixes a number of issues regarding the handling of outlines within SVG marker and SVG fill symbols.
+![obraz39](images/entries/6ca1426e6e9bfd5500b08fb2185ae50a77258892.webp)
+### Funkcja: Ulepszona obsługa obrysów znaczników SVG
+W QGIS 2.12 naprawiono szereg problemów z obsługą obrysów w symbolach znaczników SVG i wypełnień SVG.
 
-Previous versions of QGIS would render the outlines at a significantly smaller size than set, and drawing SVGs with outline sizes in map units was broken.
+Poprzednie wersje QGIS renderowały obrysy o grubości znacznie mniejszej niż ustawiona, a rysowanie SVG z grubością obrysu wyrażoną w jednostkach mapy nie działało poprawnie.
 
-These issues have been fixed in QGIS 2.12, but as a result you may need to update your project symbology if you\'ve previously set oversized outlines for your symbols to overcome these bugs. In the image you see QGIS 2.12 vs QGIS 2.10 SVG markers in the symbol layer dialogs.
+Problemy te naprawiono w QGIS 2.12, ale w rezultacie może być konieczna aktualizacja symbolizacji projektu, jeśli wcześniej ustawiono zbyt grube obrysy symboli, aby obejść te błędy. Na obrazie widać porównanie znaczników SVG w oknach dialogowych warstwy symbolu w QGIS 2.12 i QGIS 2.10.
 
-![image40](images/entries/a678d22393345b4fcc07b5bd023babe383151b46.webp)
+![obraz40](images/entries/a678d22393345b4fcc07b5bd023babe383151b46.webp)
 ### Funkcjonalność: Dodano piksele do wszystkich list wyboru opcji rozmiar symboli
-For all size input widgets there is now a third option \"pixel\", next to \"mm\" and \"map units\". This concerns symbol sizes, stroke widths, dash sizes, offsets, etc. This may help, if you design for screens and not for print output.
+We wszystkich widżetach służących do wprowadzania rozmiaru dostępna jest teraz trzecia opcja \"piksel\", obok \"mm\" i \"jednostek mapy\". Dotyczy to rozmiarów symboli, szerokości obrysów, rozmiarów kresek, przesunięć itp. Może to pomóc przy projektowaniu na potrzeby ekranów, a nie druku.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image41](images/entries/cbc683061bcc06764361ab79874f1020ccfe8eb7.webp)
+![obraz41](images/entries/cbc683061bcc06764361ab79874f1020ccfe8eb7.webp)
 
 {{<content-end >}}

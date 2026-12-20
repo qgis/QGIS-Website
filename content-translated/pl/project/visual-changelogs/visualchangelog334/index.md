@@ -22,7 +22,7 @@ For a whirlwind tour of all the new functionalities introduced, you can view the
 
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%" src="https://www.youtube.com/embed/LHFVo0edaXE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe></div>
 
-QGIS is a community effort, and we would like to extend a big thank you to the developers, documenters, testers, and the many folks out there who volunteer their time and effort (or fund people to do so) to make these releases possible. From the QGIS community, we hope you enjoy this release! If you wish to donate time, money, or otherwise contribute towards making QGIS more awesome, please wander along to [QGIS.ORG](https://qgis.org) and lend a hand!
+QGIS powstaje dzięki wspólnemu wysiłkowi społeczności. Chcielibyśmy serdecznie podziękować programistom, autorom dokumentacji, testerom i wszystkim osobom, które dobrowolnie poświęcają swój czas i siły (lub finansują pracę innych), aby te wydania mogły powstać. W imieniu społeczności QGIS wyrażamy nadzieję, że korzystanie z tego wydania sprawi Wam przyjemność! Jeśli chcesz poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc uczynić QGIS jeszcze wspanialszym, zajrzyj na [QGIS.ORG](https://qgis.org) i dołącz do pomocy!
 
 QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large or small to the project can be seen on our [list of donors](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). If you would like to become an official project sustaining member, please visit our [sustaining member page](https://qgis.org/en/site/about/sustaining_members.html) for more details. Sponsoring QGIS helps us to fund our regular developer meetings, maintain project infrastructure, and fund bug-fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
 
@@ -30,7 +30,7 @@ QGIS is supported by donors and sustaining members. A current list of donors who
 
 [Click here to see all of our sustaining members]({{< ref "/funding/membership/members.md" >}})
 
-QGIS is free software and you are under no obligation to pay anything to use it - in fact, we want to encourage people far and wide to use it regardless of their financial or social status - we believe that empowering people with spatial decision-making tools will result in a better society for all of humanity.
+QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za korzystanie z niego - wręcz przeciwnie, chcemy zachęcać ludzi na całym świecie do korzystania z niego niezależnie od ich sytuacji finansowej czy statusu społecznego - wierzymy, że udostępnianie ludziom narzędzi do podejmowania decyzji przestrzennych przyczyni się do stworzenia lepszego społeczeństwa dla całej ludzkości.
 ## Kafle 3D Cesium
 Thanks to an ecosystem grant from the [Cesium](https://www.cesium.com/) project, QGIS now has support for loading in 3D content in the Cesium 3D Tiles format! Tiles can be loaded from either local or remote datasources (including the Cesium ion platform and the Google Earth photorealistic tiles), and are visible in both 2D and 3D map views. In 2D views users can control the appearance of tile content by styling in either their original textures or in a wireframe view of the tile geometries, and users also have control over the desired level of detail in both 3D and 2D views.
 
@@ -53,7 +53,7 @@ This is useful when a identifying a raster which has sections of similar colored
 
 ![image2](images/entries/dc219caa150c9bbcb15aece90744f63e54ec25a1.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Show raster row/column of clicked point in identify results
 When using the identify tool on raster layers, the derived results will now include row and column number of the identified pixel.
 
@@ -73,7 +73,7 @@ This is useful in various scenarios, including instances where:
 
 ![image4](images/entries/c648e5905c6c69e7a1e7c1dc91e3a15de1c8d523.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Etykietowanie
 ### Feature: Toggle labels for Vector Tile Layers
 Users can now toggle labels for vector tile layers using the vector tile layer styling panel and the layer context menu in the table of contents of the layers pane, effectively replicating the label toggle capabilities for vector layers.
@@ -82,7 +82,7 @@ This functionality is enabled by the addition of new functions to the `QgsVector
 
 ![image5](images/entries/9e04c9c98886edf1d34eeb9750dc8f5c94946b51.gif)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ## Renderowanie
 ### Feature: \"Sticky\" Map Decorations
 Dynamic map decorations are now rendered to a transparent overlay, preventing re-rendering of decoration objects (such as title or scale bar) during navigation. The `QgsMapDecoration` now also includes `hasFixedMapPosition` to fix a decoration to a geographic location.
@@ -97,7 +97,7 @@ Through this tool, users are able to identify pain points in their map rendering
 
 ![image7](images/entries/50fd809522d42944942ca7a059807f59fdcec5d2.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add choice of two different modes for \"Refresh Layer at Interval\"
 When using \"Refresh Layer at Interval\" on vector layers, previous versions of QGIS would simply redraw the layer (for animations etc.), without refreshing data from the data source.
 
@@ -107,8 +107,8 @@ A new widget is provided which allows users to select the layer refresh options 
 
 ![image8](images/entries/e0b0d4561cf7963d9a16bef9f77ea8214fe15f7b.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
-## 3D Features
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
+## Funkcje 3D
 ### Feature: Allow GPU memory limit configuration
 Users are now able to configure the GPU memory limit configuration on each layer (previously fixed at 500MB per entity/ layer)
 
@@ -123,7 +123,7 @@ This feature was developed by [Martin Dobias](https://github.com/wonder-sk)
 Additional API methods for relevant geometry classes are now available for `boundingBox3D` and `calculateBoundingBox3D`, as well as extensions to `boundingBoxIntersects` methods which will now support checking intersections between 3D bounding boxes.
 
 This feature was developed by [Jean Felder](https://github.com/ptitjano)
-## Print Layouts
+## Układy wydruku
 ### Feature: Select multiple layout items
 New functionality is provided for handling the selection of multiple items simultaneously from the item list within print layouts.
 
@@ -146,7 +146,7 @@ The application used to open the file will use the configured default applicatio
 ![image12](images/entries/502d122401e26d6dca10146dbdb9ccd1b01e8bd3.webp)
 
 This feature was developed by [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-## Expressions
+## Wyrażenia
 ### Feature: Add bearing expression function
 A new `bearing` function has been added which computes the bearing angle (in radians) between two points.
 
@@ -171,8 +171,8 @@ This prevents the digitizing of \"sliver\" polygons and frustrations with improp
 
 ![image15](images/entries/e86392da95484a83eb7edbfd554526865d4195ff.gif)
 
-This feature was developed by [Matthias Kuhn](https://github.com/m-kuhn)
-## Data Management
+Tę funkcję opracował [Matthias Kuhn](https://github.com/m-kuhn)
+## Zarządzanie danymi
 ### Feature: Improve save vector features handling for pre-existing files
 When using the save vector features to file algorithm, QGIS will inform users of the default behavior for handling pre-existing files (file overwrite) and provide the abiltiy to select from a range of alternate behaviors (such as overwrite layer or append new features to existing layer)
 
@@ -180,14 +180,14 @@ This greatly improves the ability for users to manage data using flat file data 
 
 ![image16](images/entries/2eaef470fbd823689e50cfd9fde3a747b888bc83.webp)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ### Feature: Maintain relations for copied features
 New functionality ensures that copied features within the same layer will continue to respect project relationship(s) strength.
 
 When copying features within the same vector layer using the map, attribute table, or the copy/ move feature(s) tool, QGIS will now track any relationship within the opened project and duplicate features with the relations intact.
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-## Analysis Tools
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
+## Narzędzia analizy
 ### Feature: Support raster band description
 QGIS will now show band descriptions in the symbology tab for raster layers, in addition to the band number.
 
@@ -195,7 +195,7 @@ QGIS will now show band descriptions in the symbology tab for raster layers, in 
 
 This feature was funded by Summer is getting warmer and warmer.
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ## Processing
 ### Feature: Antialias setting for raster tile processing plugin
 A new \"Enable antialiasing\" parameter has been added to the \"Generate XYZ Tiles\" processing tool.
@@ -220,19 +220,19 @@ It avoids the need to use the same expression multiple times throughout a model 
 
 ![image20](images/entries/90b9d8da0ec1f13c638525cedd360a5c65d89c1a.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add algorithm to convert content from a GLTF/GLB file to standard vector layer features
 QGIS now allows the conversion of 3D tile content in GLTF and GLB formats into editable vector feature formats.
 
 ![image21](images/entries/6c95d6382b9e6abe72607df57dfefb8a4d9e8442.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Port SAGA \"DTM Filter (slope-based)\" tool to a native QGIS algorithm
 The SAGA [DTM Filter tool](https://saga-gis.sourceforge.io/saga_tool_doc/8.1.0/grid_filter_7.html) has been ported to a native QGIS algorithm.
 
 ![image22](images/entries/740fdd036b19e5e0d2c13493d66e785fca89b46a.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Opcje projektu i programu
 ### Feature: Clear recently opened project list
 A \"Clear Recently Opened\" action is now listed at the bottom of the `Project → Open Recent` menu, which will remove every unpinned project from the menu.
@@ -249,7 +249,7 @@ An implementation of Proof Key for Code Exchange (PKCE, [RFC 7636](http://tools.
 
 This feature was funded by Comune di Roma
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: Set processing defaults from QGIS configuration file
 QGIS now supports the capability to configure the default values for GUI tools within the QGIS Processing framework using parameters specified in the QGIS.ini settings file.
 
@@ -260,7 +260,7 @@ This allows for the configuration of user-specific or organization-wide default 
     
 When a user with this configuration opens the relevant toolbox to execute an algorithm, the default value will be specified for them automatically.
 
-This feature was developed by [mhugent](https://github.com/mhugent)
+Tę funkcję opracował [mhugent](https://github.com/mhugent)
 ## Profile Plots
 ### Feature: Add setting to control background color for elevation profile charts
 This option (available from the new Settings → Options → Elevation tab) allows users to set a specific color to use as the background color for elevation profiles.
@@ -271,7 +271,7 @@ This is an opt-in setting, and by default the elevation profiles will continue t
 
 ![image24](images/entries/e3bae5cc601894eca9775d5603cc3af6bd03c747.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Źródła danych
 ### Feature: Discover relations for Oracle provider
 QGIS now supports the automated discovery of relations for the Oracle data provider.
@@ -289,15 +289,15 @@ It is expected that the GRASS Processing Plugin will be given priority developme
 
 Further details on the specifics of this feature cleanup can be found on the feature [Pull Request](https://github.com/qgis/QGIS/pull/53597).
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
-## Programmability
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
+## Programowalność
 ### Feature: Function to export runtime profiler model content as text
 A new function has been added to allow for the export of the current runtime profiler (`QgsRuntimeProfiler`) model content as a multi-line text string.
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-## Notable Fixes
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
+## Ważniejsze poprawki
 ### Feature: Bug fixes by Alessandro Pasotti (itOpen / qcooperative)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.28 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.28 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | QGIS cannot connect to MySQL if user\'s password contains commas. | [#54493](https://github.com/qgis/QGIS/issues/54493) | [PR #54573](https://github.com/qgis/QGIS/pull/54573) | Nie |
 | QGIS WFS server will look for .qgz file in wrong place if \"map\" is in path | [#54533](https://github.com/qgis/QGIS/issues/54533) | [PR #54639](https://github.com/qgis/QGIS/pull/54639) | [PR #54855](https://github.com/qgis/QGIS/pull/54855) |
@@ -313,8 +313,8 @@ This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
 | Open project, then layer properties, close, close project: qgis thinks something has changed | [#54741](https://github.com/qgis/QGIS/issues/54741) | [PR #54757](https://github.com/qgis/QGIS/pull/54757) | N/A |
 | Width field of attribute tables in print layouts only uses locale when being edited | [#54204](https://github.com/qgis/QGIS/issues/54204) | [PR #54769](https://github.com/qgis/QGIS/pull/54769) | [PR #54781](https://github.com/qgis/QGIS/pull/54781) |
 | Data Source Manger - Browser: Close and Help buttons are missing | [#54171](https://github.com/qgis/QGIS/issues/54171) | [PR #54770](https://github.com/qgis/QGIS/pull/54770) | N/A |
-| 0 port in OAuth2 callback URI | [#54562](https://github.com/qgis/QGIS/issues/54562) | Cannot reproduce | N/A |
-| QGIS Crashes when editing multiple features simultaneously that have a Value Relation field | [#54164](https://github.com/qgis/QGIS/issues/54164) | [PR #54889](https://github.com/qgis/QGIS/pull/54889) | TODO |
+| 0 port in OAuth2 callback URI | [#54562](https://github.com/qgis/QGIS/issues/54562) | Nie można odtworzyć | N/A |
+| QGIS Crashes when editing multiple features simultaneously that have a Value Relation field | [#54164](https://github.com/qgis/QGIS/issues/54164) | [PR #54889](https://github.com/qgis/QGIS/pull/54889) | Do zrobienia |
 | Crash when playing with duplicated legends in layout | [#52268](https://github.com/qgis/QGIS/issues/52268) | [PR #54947](https://github.com/qgis/QGIS/pull/54947) |  |
 | QGIS fails to request more than one WMS-Layer | [#55042](https://github.com/qgis/QGIS/issues/55042) | [PR #55064](https://github.com/qgis/QGIS/pull/55064) | N/A |
 
@@ -322,13 +322,13 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Alessandro Pasotti (itOpen / qcooperative)](https://www.qcooperative.net/)
 ### Feature: Bug fixes by Even Rouault (Spatialys)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.28 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.28 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| qgsgeos.cpp: fix a -Wunused-variable warning | unreported | [PR #54612](https://github.com/qgis/QGIS/pull/54612) | N/A |
-| qgsvirtualpointcloudprovider.cpp: add a missing variable initialization | unreported | [PR #54613](https://github.com/qgis/QGIS/pull/54613) | N/A |
+| qgsgeos.cpp: fix a -Wunused-variable warning | nie zgłoszono | [PR #54612](https://github.com/qgis/QGIS/pull/54612) | N/A |
+| qgsvirtualpointcloudprovider.cpp: add a missing variable initialization | nie zgłoszono | [PR #54613](https://github.com/qgis/QGIS/pull/54613) | N/A |
 | OAPIF does not honour the view extent | [QGIS user mailing list](https://lists.osgeo.org/pipermail/qgis-user/2023-September/053400.html) | [PR #54617](https://github.com/qgis/QGIS/pull/54617) | [PR #54792](https://github.com/qgis/QGIS/pull/54792) |
 | Does QGIS require units \"m\" for the projection coordinate variables in a netCDF/CF file? | [QGIS user mailing list](https://lists.osgeo.org/pipermail/qgis-user/2023-September/053413.html) | [GDAL PR 8407](https://github.com/OSGeo/gdal/pull/8407) | N/A |
-| Syntactical error with the use of == instead of = for comparison in the WHERE clause | [#54608](https://github.com/qgis/QGIS/issues/54608) | Already fixed | Unable to write any additional layers to an existing FGDB |
+| Syntactical error with the use of == instead of = for comparison in the WHERE clause | [#54608](https://github.com/qgis/QGIS/issues/54608) | Już naprawiono | Unable to write any additional layers to an existing FGDB |
 | Add minimal CRS information to sqlite exports | [#54560](https://github.com/qgis/QGIS/issues/54560) | [PR #54630](https://github.com/qgis/QGIS/pull/54630) | [PR #54715](https://github.com/qgis/QGIS/pull/54715) |
 | Complex Attributes in OGC API Feature-Items have empty content | [#54275](https://github.com/qgis/QGIS/issues/54275) | [PR #54631](https://github.com/qgis/QGIS/pull/54631) | [PR #54679](https://github.com/qgis/QGIS/pull/54679) |
 | GPX Provider: missing element when importing gpx file | [#54119](https://github.com/qgis/QGIS/issues/54119) | [PR #54632](https://github.com/qgis/QGIS/pull/54632) | N/A |
@@ -345,9 +345,9 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Feature: Bug fixes by Paul Blottiere (Hytech-imaging)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.28 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.28 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Fix segfault in coordinate transform | unreported | [PR #54609](https://github.com/qgis/QGIS/pull/54609) | N/A |
+| Fix segfault in coordinate transform | nie zgłoszono | [PR #54609](https://github.com/qgis/QGIS/pull/54609) | N/A |
 | Wrong rendering for HIGHLIGHT_LABEL_ROTATION above 89° | [#54598](https://github.com/qgis/QGIS/issues/54598) | [PR #54667](https://github.com/qgis/QGIS/pull/54667) | N/A |
 | Database string connection visible in the message bar/QGIS logs | [#54437](https://github.com/qgis/QGIS/issues/54437) | [PR #54650](https://github.com/qgis/QGIS/pull/54650) | N/A |
 | PostGIS Connection\'s \"Session ROLE\" is not kept | [#54638](https://github.com/qgis/QGIS/issues/54638) | [PR #54681](https://github.com/qgis/QGIS/pull/54681) | N/A |
@@ -362,70 +362,70 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Paul Blottiere (Hytech-imaging)](https://hytech-imaging.fr/)
 ### Feature: Bug fixes by Sandro Santilli (strk)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.28 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.28 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Have QgsRectangle null rectangle printed as EMPTY in wkt | unreported | [PR #54831](https://github.com/qgis/QGIS/pull/54831) | N/A |
-| Fix aspect ratio computation in QgsLayoutItemMap::zoomToExtent | unreported | [PR #54827](https://github.com/qgis/QGIS/pull/54827) | N/A |
-| Do not include a BoundingBox tag in GetFeatureInfo responses, when it is null | unreported | [PR #54858](https://github.com/qgis/QGIS/pull/54858) | N/A |
-| Always run the spell and shell checkers if possible, print warning when not possible | unreported | [PR #54847](https://github.com/qgis/QGIS/pull/54847) | N/A |
-| Tweak Null rectangle handling | unreported | [PR #54872](https://github.com/qgis/QGIS/pull/54872) | N/A |
-| Run spellcheck only on changed files in prepare_commit.sh | unreported | [PR #54893](https://github.com/qgis/QGIS/pull/54893) | N/A |
-| Fix prepare_commit.sh | unreported | [PR #54918](https://github.com/qgis/QGIS/pull/54918) | N/A |
-| Fix extent computation in QgsSpatiaLiteProvider | unreported | [PR #54917](https://github.com/qgis/QGIS/pull/54917) | N/A |
+| Have QgsRectangle null rectangle printed as EMPTY in wkt | nie zgłoszono | [PR #54831](https://github.com/qgis/QGIS/pull/54831) | N/A |
+| Fix aspect ratio computation in QgsLayoutItemMap::zoomToExtent | nie zgłoszono | [PR #54827](https://github.com/qgis/QGIS/pull/54827) | N/A |
+| Do not include a BoundingBox tag in GetFeatureInfo responses, when it is null | nie zgłoszono | [PR #54858](https://github.com/qgis/QGIS/pull/54858) | N/A |
+| Always run the spell and shell checkers if possible, print warning when not possible | nie zgłoszono | [PR #54847](https://github.com/qgis/QGIS/pull/54847) | N/A |
+| Tweak Null rectangle handling | nie zgłoszono | [PR #54872](https://github.com/qgis/QGIS/pull/54872) | N/A |
+| Run spellcheck only on changed files in prepare_commit.sh | nie zgłoszono | [PR #54893](https://github.com/qgis/QGIS/pull/54893) | N/A |
+| Fix prepare_commit.sh | nie zgłoszono | [PR #54918](https://github.com/qgis/QGIS/pull/54918) | N/A |
+| Fix extent computation in QgsSpatiaLiteProvider | nie zgłoszono | [PR #54917](https://github.com/qgis/QGIS/pull/54917) | N/A |
 | Do not force verbose build in mingw build | [#54932](https://github.com/qgis/QGIS/issues/54932) | [PR #54924](https://github.com/qgis/QGIS/pull/54924) | N/A |
-| Make QgsBookmark string output more explicit about it being EMPTY | unreported | [PR #54923](https://github.com/qgis/QGIS/pull/54923) | N/A |
-| Fix extent computation in QgsAFSProvider | unreported | [PR #54944](https://github.com/qgis/QGIS/pull/54944) | N/A |
-| Add `tags` make target | unreported | [PR #54948](https://github.com/qgis/QGIS/pull/54948) | N/A |
-| Handle null rectangles in QgsExtentWidget::outputExtent | unreported | [PR #54953](https://github.com/qgis/QGIS/pull/54953) | N/A |
-| Handle null in QgsRectangle grow() and include() methods | unreported | [PR #54955](https://github.com/qgis/QGIS/pull/54955) | N/A |
-| Add QgsRectangle::setNull(), deprecating setMinimal() | unreported | [PR #54934](https://github.com/qgis/QGIS/pull/54934) | N/A |
-| Handle Null rectangle in QgsRectangle::buffered | unreported | [PR #54967](https://github.com/qgis/QGIS/pull/54967) | N/A |
-| Fix extent computation in QgsVirtualLayerProvider | unreported | [PR #54976](https://github.com/qgis/QGIS/pull/54976) | N/A |
-| Add a QgsRectangle::createNull() temporary static method | unreported | [PR #55008](https://github.com/qgis/QGIS/pull/55008) | N/A |
-| Fix testRegisterFeatureUnprojectible - Use valid extent in testRegisterFeatureUnprojectible | unreported | [PR #55011](https://github.com/qgis/QGIS/pull/55011) | N/A |
-| Have QgsGeometry::boundingBox return null rect for null geom | unreported | [PR #55012](https://github.com/qgis/QGIS/pull/55012) | N/A |
-| Have QgsGeometry::fromRect(NULL RECT) return null geometry | unreported | [PR #54954](https://github.com/qgis/QGIS/pull/54954) | N/A |
+| Make QgsBookmark string output more explicit about it being EMPTY | nie zgłoszono | [PR #54923](https://github.com/qgis/QGIS/pull/54923) | N/A |
+| Fix extent computation in QgsAFSProvider | nie zgłoszono | [PR #54944](https://github.com/qgis/QGIS/pull/54944) | N/A |
+| Add `tags` make target | nie zgłoszono | [PR #54948](https://github.com/qgis/QGIS/pull/54948) | N/A |
+| Handle null rectangles in QgsExtentWidget::outputExtent | nie zgłoszono | [PR #54953](https://github.com/qgis/QGIS/pull/54953) | N/A |
+| Handle null in QgsRectangle grow() and include() methods | nie zgłoszono | [PR #54955](https://github.com/qgis/QGIS/pull/54955) | N/A |
+| Add QgsRectangle::setNull(), deprecating setMinimal() | nie zgłoszono | [PR #54934](https://github.com/qgis/QGIS/pull/54934) | N/A |
+| Handle Null rectangle in QgsRectangle::buffered | nie zgłoszono | [PR #54967](https://github.com/qgis/QGIS/pull/54967) | N/A |
+| Fix extent computation in QgsVirtualLayerProvider | nie zgłoszono | [PR #54976](https://github.com/qgis/QGIS/pull/54976) | N/A |
+| Add a QgsRectangle::createNull() temporary static method | nie zgłoszono | [PR #55008](https://github.com/qgis/QGIS/pull/55008) | N/A |
+| Fix testRegisterFeatureUnprojectible - Use valid extent in testRegisterFeatureUnprojectible | nie zgłoszono | [PR #55011](https://github.com/qgis/QGIS/pull/55011) | N/A |
+| Have QgsGeometry::boundingBox return null rect for null geom | nie zgłoszono | [PR #55012](https://github.com/qgis/QGIS/pull/55012) | N/A |
+| Have QgsGeometry::fromRect(NULL RECT) return null geometry | nie zgłoszono | [PR #54954](https://github.com/qgis/QGIS/pull/54954) | N/A |
 | Stop considering Rectangle(0,0,0,0) null - while Rectangle(1,1,1,1) is not null | [#45563](https://github.com/qgis/QGIS/issues/45563) | [PR #54646](https://github.com/qgis/QGIS/pull/54646) | N/A |
-| Run doxygen layout checker in prepare-commit script, when possible | unreported | [PR #54936](https://github.com/qgis/QGIS/pull/54936) | N/A |
+| Run doxygen layout checker in prepare-commit script, when possible | nie zgłoszono | [PR #54936](https://github.com/qgis/QGIS/pull/54936) | N/A |
 
 This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 This feature was developed by [Sandro Santilli (strk)](http://strk.kbt.io/)
 ### Feature: Bug fixes by Jean Felder (Oslandia)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.28 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.28 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| qgs3daxissettings: Correctly read viewport ratio on a saved project | unreported | [PR #54870](https://github.com/qgis/QGIS/pull/54870) |  |
+| qgs3daxissettings: Correctly read viewport ratio on a saved project | nie zgłoszono | [PR #54870](https://github.com/qgis/QGIS/pull/54870) |  |
 
 This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 This feature was developed by [Jean Felder (Oslandia)](https://oslandia.com/)
 ### Feature: Bug fixes by Nyall Dawson (North Road)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.28 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.28 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | Don\'t show help for algorithms which can\'t be run in qgis_process | [#54914](https://github.com/qgis/QGIS/issues/54914) | [PR #54920](https://github.com/qgis/QGIS/pull/54920) | pending |
 | Fix crashes in layout designer | [#52079](https://github.com/qgis/QGIS/issues/52079) | [PR #54907](https://github.com/qgis/QGIS/pull/54907) | Too intrusive |
-| Fix layout label adjust size to text logic | unreported | [PR #54896](https://github.com/qgis/QGIS/pull/54896) | pending |
+| Fix layout label adjust size to text logic | nie zgłoszono | [PR #54896](https://github.com/qgis/QGIS/pull/54896) | pending |
 | Fix toggling visibility of group layers resets child layer mask blend modes | [#53088](https://github.com/qgis/QGIS/issues/53088) | [PR #54897](https://github.com/qgis/QGIS/pull/54897) | N/A |
 | Ensure identify highlight works for very transparent symbols | [#54830](https://github.com/qgis/QGIS/issues/54830) | [PR #54864](https://github.com/qgis/QGIS/pull/54864) | [PR #54883](https://github.com/qgis/QGIS/pull/54883) |
-| Fix layout maps force rasterisation of whole layout when map item has transparency set | unreported | [PR #54882](https://github.com/qgis/QGIS/pull/54882) | Too intrusive |
+| Fix layout maps force rasterisation of whole layout when map item has transparency set | nie zgłoszono | [PR #54882](https://github.com/qgis/QGIS/pull/54882) | Too intrusive |
 | Fix crash in merge features dialog when a field has a unique constraint set | [#54856](https://github.com/qgis/QGIS/issues/54856) | [PR #54862](https://github.com/qgis/QGIS/pull/54862) | [PR #54878](https://github.com/qgis/QGIS/pull/54878) |
 | Fix initial zoom level when opening layout designer windows | [#44421](https://github.com/qgis/QGIS/issues/44421) | [PR #54849](https://github.com/qgis/QGIS/pull/54849) | [PR #54880](https://github.com/qgis/QGIS/pull/54880) |
-| Fix hang when exporting 3d maps | [#50067](https://github.com/qgis/QGIS/issues/50067) | [PR #54845](https://github.com/qgis/QGIS/pull/54845) | Too risky |
-| Fix layout labels don\'t immediately react to changes when semi-transparent | unreported | [PR #54839](https://github.com/qgis/QGIS/pull/54839) | [PR #54863](https://github.com/qgis/QGIS/pull/54863) |
+| Fix hang when exporting 3d maps | [#50067](https://github.com/qgis/QGIS/issues/50067) | [PR #54845](https://github.com/qgis/QGIS/pull/54845) | Zbyt ryzykowne |
+| Fix layout labels don\'t immediately react to changes when semi-transparent | nie zgłoszono | [PR #54839](https://github.com/qgis/QGIS/pull/54839) | [PR #54863](https://github.com/qgis/QGIS/pull/54863) |
 | Fix crash when opening layer properties for raster layer with broken data source | [#49176](https://github.com/qgis/QGIS/issues/49176) | [PR #54812](https://github.com/qgis/QGIS/pull/54812) | [PR #54838](https://github.com/qgis/QGIS/pull/54838) |
 | Fix Execute SQL exeception | [#54833](https://github.com/qgis/QGIS/issues/54833) | [PR #54837](https://github.com/qgis/QGIS/pull/54837) | [PR #54842](https://github.com/qgis/QGIS/pull/54842) |
 | Cleanup all browser layer properties dialog before exiting | [#39094](https://github.com/qgis/QGIS/issues/39094) | [PR #54808](https://github.com/qgis/QGIS/pull/54808) | [PR #54822](https://github.com/qgis/QGIS/pull/54822) |
 | Avoid loss of attributes when calculating fields | [#47385](https://github.com/qgis/QGIS/issues/47385) | [PR #54815](https://github.com/qgis/QGIS/pull/54815) | [PR #54879](https://github.com/qgis/QGIS/pull/54879) |
 | Fix crash when changing layers between editable/non-editable layers | [#54802](https://github.com/qgis/QGIS/issues/54802) | [PR #54813](https://github.com/qgis/QGIS/pull/54813) | N/A |
-| Fix QgsField::ConfigurationFlag::None causes syntax error when starting PyQGIS | unreported | [PR #54809](https://github.com/qgis/QGIS/pull/54809) | N/A |
+| Fix QgsField::ConfigurationFlag::None causes syntax error when starting PyQGIS | nie zgłoszono | [PR #54809](https://github.com/qgis/QGIS/pull/54809) | N/A |
 | Handle sql=\'\' or sql=\"\" as empty sql strings instead of \'\' / \"\" literals | [#53736](https://github.com/qgis/QGIS/issues/53736) | [PR #54806](https://github.com/qgis/QGIS/pull/54806) | [PR #54826](https://github.com/qgis/QGIS/pull/54826) |
-| Fix crash when certain symbol pages are open in style dock and QGIS is closed or a new project opened | unreported | [PR #54749](https://github.com/qgis/QGIS/pull/54749) | Too intrusive |
+| Fix crash when certain symbol pages are open in style dock and QGIS is closed or a new project opened | nie zgłoszono | [PR #54749](https://github.com/qgis/QGIS/pull/54749) | Too intrusive |
 
 This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
 ### Feature: Bug fixes by Julien Cabieces (Oslandia)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.28 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.28 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | Masking with SVG symbol doesn\'t work | [#54926](https://github.com/qgis/QGIS/issues/54926) | [PR #54927](https://github.com/qgis/QGIS/pull/54927) |  |
 | Bug on graduated symbology on French QGis 3.28.10 | [#54549](https://github.com/qgis/QGIS/issues/54549) | [PR #54943](https://github.com/qgis/QGIS/pull/54943) | [PR #54963](https://github.com/qgis/QGIS/pull/54963) |

@@ -198,19 +198,19 @@ Członkostwo wspierające pomaga nam uniknąć konieczności stosowania „niepr
 
 {{<columns-end >}}
 
-The decision on how funds are spent will be made by the QGIS Project Steering Committee, proposed in a budget that will be approved or declined by the QGIS.ORG general assembly.
-## How become a sustaining member
+O sposobie wydatkowania środków zdecyduje Komitet Sterujący Projektu QGIS, przedstawiając propozycję w budżecie, który zostanie przyjęty lub odrzucony przez walne zgromadzenie QGIS.ORG.
+## Jak zostać członkiem wspierającym
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Initial Contact
+#### Pierwszy kontakt
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-You can reach out to the treasurer at finance@qgis.org or any other Project Steering Committee (PSC) member to express your interest in becoming a sustaining member.
+Możesz skontaktować się ze skarbnikiem pod adresem finance@qgis.org lub z dowolnym innym członkiem Komitetu Sterującego Projektu (PSC), aby wyrazić zainteresowanie członkostwem wspierającym.
 
-{{<button class="is-primary6" link="mailto:finance@qgis.org" text="Write to treasurer" >}}
+{{<button class="is-primary6" link="mailto:finance@qgis.org" text="Napisz do skarbnika" >}}
 
 {{<column-end >}}
 
@@ -219,12 +219,12 @@ You can reach out to the treasurer at finance@qgis.org or any other Project Stee
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Clarification and Invoice Issuance
+#### Ustalenie szczegółów i wystawienie faktury
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-The treasurer will gather necessary details (such as contact information, address, and permission to use the organization's logo on the QGIS sustaining membership page) and issue an invoice for the membership fee.
+Skarbnik zbierze niezbędne dane (takie jak dane kontaktowe, adres i zgoda na wykorzystanie logo organizacji na stronie członkostwa wspierającego QGIS) i wystawi fakturę za składkę członkowską.
 
 {{<column-end >}}
 
@@ -233,12 +233,12 @@ The treasurer will gather necessary details (such as contact information, addres
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Payment Verification
+#### Weryfikacja płatności
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-The treasurer verifies the receipt of the payment to officially recognize the organization as a sustaining member.
+Skarbnik sprawdza, czy wpłata wpłynęła, aby oficjalnie uznać organizację za członka wspierającego.
 
 {{<column-end >}}
 
@@ -247,14 +247,14 @@ The treasurer verifies the receipt of the payment to officially recognize the or
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Membership Management
+#### Zarządzanie członkostwem
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-We provide a website where sustaining members are listed, categorized by level and sorted by the date of introduction or renewal etc.
+Udostępniamy stronę internetową z listą członków wspierających, sklasyfikowanych według poziomu i uporządkowanych według daty przystąpienia lub odnowienia członkostwa itd.
 
-[Open Sustaining Members](https://members.qgis.org/)
+[Otwórz listę członków wspierających](https://members.qgis.org/)
 
 {{<column-end >}}
 
@@ -263,16 +263,16 @@ We provide a website where sustaining members are listed, categorized by level a
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Recognition and Promotion
+#### Wyróżnienie i promocja
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-**Recognition**: Sustaining members are acknowledged on the QGIS website, with logos of flagship, large, and medium members featured in the footer banner.
+**Wyróżnienie**: Członkowie wspierający są wymieniani na stronie internetowej QGIS, a logo członków flagowych, dużych i średnich są prezentowane na banerze w stopce.
 
-**Visibility**: Members are listed in the visual changelog of QGIS releases.
+**Widoczność**: Członkowie są wymieniani w wizualnym dzienniku zmian wydań QGIS.
 
-**Promotion**: When appropriate, QGIS will conduct social media promotion to highlight the support from sustaining members.
+**Promocja**: W stosownych przypadkach QGIS będzie prowadzić działania promocyjne w mediach społecznościowych, aby podkreślić wsparcie członków wspierających.
 
 {{<column-end >}}
 
@@ -281,12 +281,12 @@ We provide a website where sustaining members are listed, categorized by level a
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Ongoing Engagement
+#### Dalsze zaangażowanie
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-Past sustaining members are listed separately for a period of two years to acknowledge their previous contributions.
+Byli członkowie wspierający są wymieniani osobno przez dwa lata w uznaniu ich wcześniejszego wkładu.
 
 {{<column-end >}}
 
@@ -295,8 +295,8 @@ Past sustaining members are listed separately for a period of two years to ackno
 {{<rich-box-start icon="💡" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### One-time payments
-Donations can be of any amount, via direct transfers to our bank account (SEPA payment), credit card payment (through stripe.com) or Paypal (information available at [Donations]({{< ref "/funding/donate.md" >}}) page). Even a small donation can make a difference and help us to reach important project goals!
+##### Wpłaty jednorazowe
+Darowizny można przekazywać w dowolnej kwocie bezpośrednim przelewem na nasze konto bankowe (płatność SEPA), kartą kredytową (przez stripe.com) lub przez Paypal (informacje są dostępne na stronie [Darowizny]({{< ref "/funding/donate.md" >}})). Nawet niewielka darowizna może mieć znaczenie i pomóc nam osiągnąć ważne cele projektu!
 
 {{<rich-content-end >}}
 
@@ -305,8 +305,8 @@ Donations can be of any amount, via direct transfers to our bank account (SEPA p
 {{<rich-box-start icon="💁" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### About ‘earmarked’ funding
-We regret that we do not accept ‘earmarked’ funding as it creates many administrative issues. If you are interested in funding specific aspects of QGIS development, we encourage you to allocate additional human resources to the project, e.g. hiring a developer, or participating in our bug fixing initiative.
+##### O finansowaniu „celowym”
+Niestety nie przyjmujemy finansowania „celowego”, ponieważ powoduje ono wiele problemów administracyjnych. Jeśli chcesz finansować konkretne aspekty rozwoju QGIS, zachęcamy do przydzielenia projektowi dodatkowych zasobów ludzkich, np. poprzez zatrudnienie programisty lub udział w naszej inicjatywie naprawiania błędów.
 
 {{<rich-content-end >}}
 
@@ -316,7 +316,7 @@ We regret that we do not accept ‘earmarked’ funding as it creates many admin
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ##### Ostrzeżenie
-Acceptance of sustaining membership applications is at the discretion of the QGIS PSC. We reserve the right to decline offers of sustaining members if the membership organisation or party seems to be at odds with the ethos of our project. For example offers from marketing companies that have nothing to do with GIS / spatial services, or offers where we have reason to believe the presence of the sustaining member logo and marketing materials on our site and other materials will degrade the experience of our users will be declined.
+Przyjmowanie wniosków o członkostwo wspierające leży w gestii QGIS PSC. Zastrzegamy sobie prawo do odrzucania ofert członków wspierających, jeśli organizacja lub podmiot ubiegający się o członkostwo wydaje się działać w sprzeczności z etosem naszego projektu. Odrzucane będą na przykład oferty firm marketingowych, które nie mają nic wspólnego z GIS / usługami przestrzennymi, lub oferty, w przypadku których mamy powody sądzić, że obecność logo i materiałów marketingowych członka wspierającego na naszej stronie i w innych materiałach pogorszy doświadczenia naszych użytkowników.
 
 {{<rich-content-end >}}
 

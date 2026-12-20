@@ -4,1153 +4,1153 @@ draft: false
 releaseDate: '2018-02-23'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 3.0
+title: Dziennik zmian QGIS 3.0
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.0{#changelog30 }
-![image1](images/projects/8c7c6c5ded71fa7284d9e31144e2c0cdb02059ee.png)
+# Dziennik zmian QGIS 3.0{#changelog30 }
+![obraz1](images/projects/8c7c6c5ded71fa7284d9e31144e2c0cdb02059ee.png)
 
-Release date: 2018-02-23
+Data wydania: 2018-02-23
 
-The greatest QGIS release ever! QGIS 3.0 is a huge overhaul and cleanup of our beloved Open Source GIS. QGIS 3.0 brings a massive list of new changes - the highlights of which we will try to cover here. As always can we remind you that QGIS is an open source project and if you are able to, consider supporting our work through [donations](http://www.qgis.org/en/site/getinvolved/donations.html?highlight=donate), [sponsorship](http://www.qgis.org/en/site/getinvolved/governance/sponsorship/sponsorship.html) or contributions to the code documentation, web site and so on.
+Najwspanialsze wydanie QGIS w historii! QGIS 3.0 to gruntowna przebudowa i uporządkowanie naszego ukochanego otwartego oprogramowania GIS. QGIS 3.0 przynosi ogromną listę zmian — najważniejsze z nich postaramy się tutaj omówić. Jak zawsze przypominamy, że QGIS jest projektem otwartego oprogramowania. Jeśli możesz, rozważ wsparcie naszej pracy poprzez [darowizny](http://www.qgis.org/en/site/getinvolved/donations.html?highlight=donate), [sponsoring](http://www.qgis.org/en/site/getinvolved/governance/sponsorship/sponsorship.html) lub udział w pracach nad dokumentacją kodu, stroną internetową i tym podobnymi.
 
 **Podziękowania**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Chcielibyśmy podziękować programistom, autorom dokumentacji, testerom i wszystkim licznym osobom, które poświęcają swój czas i wysiłek w ramach wolontariatu (lub finansują pracę innych). W imieniu społeczności QGIS mamy nadzieję, że to wydanie przypadnie Wam do gustu! Jeśli chcesz poświęcić czas, przekazać pieniądze lub w inny sposób zaangażować się w ulepszanie QGIS, zajrzyj na [qgis.org](https://qgis.org) i pomóż nam!
 
-QGIS is supported by donors and sponsors. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+QGIS jest wspierany przez darczyńców i sponsorów. Aktualną listę darczyńców, którzy wsparli projekt większymi i mniejszymi kwotami, można znaleźć na naszej [liście darczyńców](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Jeśli chcesz zostać oficjalnym sponsorem projektu, szczegóły znajdziesz na [naszej stronie poświęconej sponsoringowi](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Sponsorowanie QGIS pomaga nam finansować odbywające się co pół roku spotkania programistów, utrzymywać infrastrukturę projektu i finansować prace nad poprawianiem błędów. Pełną listę aktualnych sponsorów zamieszczamy poniżej — serdecznie dziękujemy wszystkim naszym sponsorom!
 
 QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za jego używanie  - w rzeczywistości chcemy zachęcić ludzi aby go używano wszędzie,  niezależnie od statusu finansowego i społecznego - wierzymy, że wyposażanie ludzi w narzędzia do podejmowania decyzji przestrzennych doprowadzi do ulepszenia społeczeństwa dla całej ludzkości.
 
 {{<table-of-contents >}}
-## Sponsors for QGIS version 3.0
+## Sponsorzy QGIS w wersji 3.0
 {{<fund type="changelog" relativeImgPath=true >}}
-### Feature: Remove dxf2shp converter plugin
-This functionality is available in OGR and there is no longer a need for a dedicated QGIS plugin to do this task
-### Feature: Remove orphaned oracle raster plugin
-### Feature: remove TauDEM provider from core Processing
-TauDEM is quite specific set of tools and it requires installation of some additional tools. So we decide to turn it into separate provider, reducing core codebase size and maintenance efforts.
-### Feature: More help and possibility to configure location of the QGIS help files
-More Help buttons for algorithms and dialogs are added and now pointing to the online QGIS Documentation.
+### Funkcja: Usunięcie wtyczki konwertera dxf2shp
+Ta funkcja jest dostępna w OGR i nie potrzeba już osobnej wtyczki QGIS do wykonywania tego zadania
+### Funkcja: Usunięcie nieutrzymywanej wtyczki rastrowej Oracle
+### Funkcja: Usunięcie dostawcy TauDEM z rdzenia modułu Przetwarzanie
+TauDEM to dość specyficzny zestaw narzędzi, który wymaga instalacji dodatkowych narzędzi. Dlatego zdecydowaliśmy się przekształcić go w osobnego dostawcę, zmniejszając rozmiar kodu źródłowego rdzenia i nakład pracy związany z jego utrzymaniem.
+### Funkcja: Więcej pomocy i możliwość konfiguracji lokalizacji plików pomocy QGIS
+Dodano więcej przycisków pomocy dla algorytmów i okien dialogowych, które teraz prowadzą do dokumentacji QGIS online.
 
-Configuration allows to access context help stored online, in the organization network or on local computer. Also it is possible to combine different help sources.
+Konfiguracja umożliwia dostęp do pomocy kontekstowej przechowywanej online, w sieci organizacji lub na komputerze lokalnym. Można również łączyć różne źródła pomocy.
 
-![image112](images/entries/7c17e43c0c6738c9588f3bef149ca7f3d8a13948.png.400x300_q85_crop.webp)
+![obraz112](images/entries/7c17e43c0c6738c9588f3bef149ca7f3d8a13948.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: Migrate Photo, WebView and FileName widgets to Attachment
-![image113](images/entries/d2e949a9804de76d196af6e58996165d01350fec.jpeg.400x300_q85_crop.webp)
-### Feature: Removed otb and lidartools providers from processing
-The new logic will be to develop plugin providers that will be able to follow the external software lifecycle.
-## User Interface
-### Feature: Enable tabbed floating docks
-For qt \> 5.6 builds, it is possible to drop several floating docks in the same floating window where they appear as tabs <https://woboq.com/blog/qdockwidget-changes-in-56.html>
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Migracja widżetów „Zdjęcie”, „Widok strony internetowej” i „Nazwa pliku” do widżetu „Załącznik”
+![obraz113](images/entries/d2e949a9804de76d196af6e58996165d01350fec.jpeg.400x300_q85_crop.webp)
+### Funkcja: Usunięcie dostawców otb i lidartools z modułu przetwarzania
+Nowe podejście będzie polegać na rozwijaniu dostawców w postaci wtyczek, które będą mogły nadążać za cyklem życia zewnętrznego oprogramowania.
+## Interfejs użytkownika
+### Funkcja: Włączenie obsługi zakładek w pływających panelach
+W kompilacjach z qt \> 5.6 można upuścić kilka pływających paneli w tym samym pływającym oknie, gdzie pojawią się jako zakładki <https://woboq.com/blog/qdockwidget-changes-in-56.html>
 
-![image66](images/entries/02137f3073c3f8a32bc505bd4916a8df751db79f.gif)
-### Feature: Add support for fine-resolution mouse wheel zooming
-Some mouse / pointer devices (notably on mac) have finer resolutions. They send mouse wheel events at a high frequency but with smaller delta values. Zooming with such devices was unusable for fast zoom actions. This has been fixed in 3.0.
+![obraz66](images/entries/02137f3073c3f8a32bc505bd4916a8df751db79f.gif)
+### Funkcja: Dodanie obsługi zmiany powiększenia rolką myszy o wysokiej rozdzielczości
+Niektóre myszy / urządzenia wskazujące (zwłaszcza na komputerach Mac) mają wyższą rozdzielczość. Wysyłają zdarzenia rolki myszy z dużą częstotliwością, ale z mniejszymi wartościami przyrostu. Zmiana powiększenia za pomocą takich urządzeń nie nadawała się do szybkiego przybliżania i oddalania. Naprawiono to w wersji 3.0.
 
-This feature was developed by Matthias Kuhn
-### Feature: add search bar to the Configure Shortcuts dialog
-Supports search by action name and by shortcut
+Tę funkcję opracował Matthias Kuhn
+### Funkcja: Dodanie paska wyszukiwania do okna dialogowego konfiguracji skrótów
+Umożliwia wyszukiwanie według nazwy akcji i skrótu
 
-![image67](images/entries/5f9439417546fff26fe410b5a860a7680b07c53e.png.400x300_q85_crop.webp)
+![obraz67](images/entries/5f9439417546fff26fe410b5a860a7680b07c53e.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: Locator bar
-The Locator bar is a fast, always ready, generic and pluggable search facility in the Left Bottom corner of QGIS.
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Pasek lokalizatora
+Pasek lokalizatora to szybkie, zawsze gotowe do użycia, uniwersalne narzędzie wyszukiwania z możliwością rozszerzania za pomocą wtyczek, umieszczone w lewym dolnym narożniku okna QGIS.
 
-Currently it is able to search for algorithms, actions and layer names, but also to select a feature in current active layer by typing an attribute value.
+Obecnie umożliwia wyszukiwanie algorytmów, akcji i nazw warstw, a także zaznaczanie obiektu na aktualnie aktywnej warstwie przez wpisanie wartości atrybutu.
 
-It is \'easy\' extendable, so everybody can create a QgsLocatorFilter for his/her national geocoding service or other search online or database search facility.
+Można go \'łatwo\' rozszerzać, więc każdy może utworzyć QgsLocatorFilter dla usługi geokodowania w swoim kraju lub innego narzędzia do wyszukiwania w internecie lub bazie danych.
 
-![image68](images/entries/c5eba5f5e5a6745d1a81df88eb55f01a68fcc1ad.gif)
+![obraz68](images/entries/c5eba5f5e5a6745d1a81df88eb55f01a68fcc1ad.gif)
 
-This feature was developed by Nyall Dawson
-### Feature: More non-blocking, inline editing
-- map unit scaling
-- color brewer and limited random ramp editors
-- editing colors in a color list inline in the style panel
-- inline editing of colors and symbols in composer
+Tę funkcję opracował Nyall Dawson
+### Funkcja: Więcej możliwości edycji bezpośredniej bez blokowania interfejsu
+- skalowanie w jednostkach mapy
+- edytory ramp kolorów ColorBrewer i losowych ramp z ograniczeniami
+- edycja kolorów na liście kolorów bezpośrednio w panelu stylu
+- bezpośrednia edycja kolorów i symboli w kompozytorze wydruków
 
-now shown inline in style panel
-### Feature: Add an option to show user color schemes menus
-This adds the ability for users to set whether a user created color scheme should show up in the color button drop-down menus.
+teraz wyświetlane bezpośrednio w panelu stylu
+### Funkcja: Dodanie opcji wyświetlania schematów kolorów użytkownika w menu
+Użytkownicy mogą teraz określić, czy utworzony przez nich schemat kolorów ma się pojawiać w menu rozwijanych przycisków wyboru koloru.
 
-It\'s accessed through the color picker dialog, on the lists tab. Just add a new color scheme, then from the scheme menu tick the new \"show in buttons\" option.
+Opcja jest dostępna w oknie dialogowym próbnika kolorów, na zakładce list. Wystarczy dodać nowy schemat kolorów, a następnie w menu schematu zaznaczyć nową opcję \"pokaż w przyciskach\".
 
-This is handy if you have sets of common palettes and want them to be instantly available through the color menu.
+Przydaje się to, jeśli masz zestawy często używanych palet i chcesz mieć do nich natychmiastowy dostęp przez menu kolorów.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Color setting for map canvas north arrow decoration
-Color setting has been added for all map canvas north arrow decoration.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Ustawianie koloru ozdobnika strzałki północy w widoku mapy
+Dodano możliwość ustawiania koloru dla wszystkich ozdobników strzałki północy w widoku mapy.
 
-![image69](images/entries/6a3fa6fb065a02defaa42440f301847e8fbbeb75.jpg.400x300_q85_crop.webp)
+![obraz69](images/entries/6a3fa6fb065a02defaa42440f301847e8fbbeb75.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Improved map canvas\' save as image
-The map canvas\' save as image function has been expanded and now offers users the possibility to tweak the scale, resolution, and extent on-the-fly. Extents can be restricted to a height-width ratio. A save as PDF function was also added to quickly export the map canvas into a resolution-independent PDF.
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Ulepszony zapis widoku mapy jako obrazu
+Funkcja zapisu widoku mapy jako obrazu została rozbudowana i umożliwia teraz użytkownikom dostosowywanie skali, rozdzielczości i zasięgu na bieżąco. Zasięg można ograniczyć do określonego stosunku wysokości do szerokości. Dodano również funkcję zapisu jako PDF, która pozwala szybko wyeksportować widok mapy do pliku PDF niezależnego od rozdzielczości.
 
-![image70](images/entries/a2adf1e9930f23fa739e68a6e2c55e1b553867b9.png.400x300_q85_crop.webp)
+![obraz70](images/entries/a2adf1e9930f23fa739e68a6e2c55e1b553867b9.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann (partial funding)
+Tę funkcję sfinansował Andreas Neumann (częściowe finansowanie)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Toggle visibility of opened panels in main window
-Accessible via: - View menu \> Toggle Panels Visibility - **Ctrl+Tab** keyboard shortcut
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Przełączanie widoczności otwartych paneli w oknie głównym
+Dostępne przez: - menu Widok \> Przełącz widoczność paneli - skrót klawiszowy **Ctrl+Tab**
 
-![image71](images/entries/68249b50c2813f4b204cb0305587b2850e7cd61e.gif)
+![obraz71](images/entries/68249b50c2813f4b204cb0305587b2850e7cd61e.gif)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Improved consistency to the user interface
-This work sponsored by the QGIS grant program on \"adding consistency to UI controls\" is now complete and merged into master. The following tasks were done as part of this work:
-- All API regarding **transparency/opacity/alpha** was standardised to **setOpacity()** and **opacity()**. The methods take a double value between 0 (transparent) and 1 (opaque), keeping consistency with the Qt API.
-- A **new widget QgsOpacityWidget** was created, and is now used everywhere through the UI where opacity is set. This ensures consistent behavior and look for opacity controls everywhere.
-- **Rotation** has been standardised in the API and UI, so now rotation is always applied clockwise. All rotation widgets have been updated so they accept values from -360 to 360.
-- 2.x Projects with labeling using rotation and data defined rotation are transparently **upgraded** upon opening in 3.0
-- Scale APIs have been made consistent throughout the QGIS API. **The confusing mix of scale denominators vs real scales has been removed**, with everything now operating on scale denominators. The behaviour of all scale range calls is standardised with a common meaning for min/max scales (and explicit api documentation regarding this)
-- All scale controls now use the standard scale widgets for consistency across the UI
-- Labeling now uses the same definition for min/max scale as the rest of the UI, and existing projects are transparently upgraded on opening in 3.0.
-- Fixed most outstanding bugs relating to scale usage, including bugs breaking the rule based scale limits
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Większa spójność interfejsu użytkownika
+Prace nad \"ujednoliceniem kontrolek interfejsu użytkownika\", finansowane w ramach programu grantowego QGIS, zostały już zakończone, a zmiany włączono do gałęzi master. W ramach tych prac wykonano następujące zadania:
+- Całe API dotyczące **przezroczystości/krycia/alfy** ujednolicono, stosując metody **setOpacity()** i **opacity()**. Metody te przyjmują wartość typu double z zakresu od 0 (przezroczysty) do 1 (nieprzezroczysty), zachowując spójność z API Qt.
+- Utworzono **nowy widżet QgsOpacityWidget**, który jest teraz używany wszędzie w interfejsie użytkownika, gdzie ustawia się krycie. Zapewnia to spójne zachowanie i wygląd kontrolek krycia w całym interfejsie.
+- Ujednolicono **obrót** w API i interfejsie użytkownika, dzięki czemu jest on teraz zawsze wykonywany zgodnie z ruchem wskazówek zegara. Wszystkie widżety obrotu zaktualizowano tak, aby przyjmowały wartości od -360 do 360.
+- Projekty 2.x z etykietowaniem wykorzystującym obrót i obrót definiowany przez dane są automatycznie **aktualizowane** przy otwieraniu w wersji 3.0
+- Ujednolicono interfejsy obsługi skali w całym API QGIS. **Wyeliminowano mylące stosowanie na przemian mianowników skali i rzeczywistych wartości skali** — teraz wszystkie operacje wykorzystują mianowniki skali. Ujednolicono zachowanie wszystkich wywołań dotyczących zakresu skal, przyjmując wspólne znaczenie skali minimalnej i maksymalnej (i jednoznacznie opisując je w dokumentacji API)
+- Wszystkie kontrolki skali korzystają teraz ze standardowych widżetów skali, aby zapewnić spójność całego interfejsu użytkownika
+- Etykietowanie korzysta teraz z tej samej definicji skali minimalnej i maksymalnej co reszta interfejsu użytkownika, a istniejące projekty są automatycznie aktualizowane przy otwieraniu w wersji 3.0.
+- Naprawiono większość dotychczas nierozwiązanych błędów związanych z użyciem skali, w tym błędy zakłócające działanie ograniczeń skali opartych na regułach
 
-Thanks to the QGIS PSC and project donors for sponsoring this work and allowing it to proceed!
+Podziękowania dla Komitetu Sterującego Projektu QGIS (PSC) i darczyńców projektu za sfinansowanie tych prac i umożliwienie ich realizacji!
 
-This feature was funded by QGIS Sponsors and Donors
+Tę funkcję sfinansowali sponsorzy i darczyńcy QGIS
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: Open layers in a single group
-If you try to open many sublayers, you can now open them all within a same group in the legend.
+Tę funkcję opracował [Nyall Dawson](https://north-road.com)
+### Funkcja: Otwieranie warstw w jednej grupie
+Jeśli próbujesz otworzyć wiele warstw podrzędnych, możesz teraz otworzyć je wszystkie w tej samej grupie w legendzie.
 
-![image72](images/entries/a64155774fee81370dfb5a786cf7386bffb7a089.png.400x300_q85_crop.webp)
+![obraz72](images/entries/a64155774fee81370dfb5a786cf7386bffb7a089.png.400x300_q85_crop.webp)
 
-This feature was funded by [Kartoza](http://www.kartoza.com)
+Tę funkcję sfinansowała firma [Kartoza](http://www.kartoza.com)
 
-This feature was developed by [Etienne Trimaille](https://github.com/Gustry)
-## 3D Features
-### Feature: 3D map view and terrain generation
-We have a brand new native 3D map view in QGIS! The 3D map view displays 2D map (rendered from project layers) on top terrain. By default the terrain is a flat plane, but it is possible to use raster layers with digital elevation model as the source of height data.
+Tę funkcję opracował [Etienne Trimaille](https://github.com/Gustry)
+## Funkcje 3D
+### Funkcja: Widok mapy 3D i generowanie terenu
+Mamy w QGIS zupełnie nowy, natywny widok mapy 3D! Widok mapy 3D wyświetla mapę 2D (renderowaną z warstw projektu) na powierzchni terenu. Domyślnie teren jest płaską powierzchnią, ale jako źródła danych wysokościowych można użyć warstw rastrowych z numerycznym modelem terenu.
 
-Use menu View \> New 3D Map View to add a 3D view of the project. This will create a new dock widget with 3D map canvas. The 3D view uses the same controls like 2D map views to browse the map using mouse (drag map to move it around, mouse wheel to zoom) or keyboard arrow keys. In addition there are camera controls specific to 3D views: it is possible to rotate and tilt camera by one of the following ways:
-- by dragging the mouse with middle mouse button pressed
-- by pressing Shift and dragging the mouse with left mouse button pressed
-- by pressing Shift and using up/down/left/right keys
+Użyj menu Widok \> Nowy widok mapy 3D, aby dodać widok 3D projektu. Spowoduje to utworzenie nowego dokowalnego widżetu z obszarem mapy 3D. Widok 3D korzysta z tych samych elementów sterujących co widoki mapy 2D do przeglądania mapy za pomocą myszy (przeciąganie mapy, aby ją przesunąć, rolka myszy, aby zmienić powiększenie) lub klawiszy strzałek na klawiaturze. Ponadto dostępne są elementy sterowania kamerą właściwe dla widoków 3D: kamerę można obracać i pochylać na jeden z następujących sposobów:
+- przesuwając mysz z wciśniętym środkowym przyciskiem myszy
+- przytrzymując Shift i przesuwając mysz z wciśniętym lewym przyciskiem myszy
+- przytrzymując Shift i używając klawiszy strzałek w górę/w dół/w lewo/w prawo
 
-![image121](images/entries/86e6303419d84812266eada5327e74dbc6d507a4.jpg.400x300_q85_crop.webp)
+![obraz121](images/entries/86e6303419d84812266eada5327e74dbc6d507a4.jpg.400x300_q85_crop.webp)
 
-This feature was funded by [QGIS.ORG](https://qgis.org/)
+Tę funkcję sfinansowała organizacja [QGIS.ORG](https://qgis.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: 3D renderers for map layers
-In the default configuration, map layers are rendered into 2D map images on top of the terrain. It is however possible to make better use of the 3D world by configuring 3D renderers for some map layers. With 3D renderers, the data can be displayed in 3D views as true 3D objects - this is currently supported for vector layers (all geometry types - point, line or polygon). This enables much better visualization, for example:
-- polygons with building footprints may be extruded (possibly with data-defined height) to achieve 3D look
-- points with tree point locations can be rendered with 3D symbols of trees (simple geometric shapes or existing 3D models loaded from a supported file format)
+Tę funkcję opracował [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Funkcja: Moduły renderujące 3D dla warstw mapy
+W domyślnej konfiguracji warstwy mapy są renderowane jako obrazy mapy 2D na powierzchni terenu. Można jednak lepiej wykorzystać przestrzeń 3D, konfigurując moduły renderujące 3D dla niektórych warstw mapy. Dzięki modułom renderującym 3D dane można wyświetlać w widokach 3D jako rzeczywiste obiekty 3D - obecnie jest to obsługiwane dla warstw wektorowych (wszystkich typów geometrii - punktów, linii lub poligonów). Umożliwia to znacznie lepszą wizualizację, na przykład:
+- poligony przedstawiające obrysy budynków można wyciągać (ewentualnie z wysokością opartą na danych), aby uzyskać wygląd 3D
+- punkty wskazujące położenie drzew można renderować za pomocą symboli 3D drzew (prostych kształtów geometrycznych lub istniejących modeli 3D wczytanych z obsługiwanego formatu pliku)
 
-To configure 3D renderers, use layer styling dock widget or the vector layer properties dialog - there is a new tab for configuration of 3D renderers.
+Aby skonfigurować moduły renderujące 3D, użyj zadokowanego panelu stylizacji warstw lub okna dialogowego właściwości warstwy wektorowej - jest tam nowa zakładka do konfiguracji modułów renderujących 3D.
 
-![image122](images/entries/311f1b52d068ccca9ef74f9ea1dcba259c7ed674.png.400x300_q85_crop.webp)
+![obraz122](images/entries/311f1b52d068ccca9ef74f9ea1dcba259c7ed674.png.400x300_q85_crop.webp)
 
-This feature was funded by [QGIS.ORG](https://qgis.org/)
+Tę funkcję sfinansowała organizacja [QGIS.ORG](https://qgis.org/)
 
-This feature was developed by [Martin Dobias, Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Expressions
-### Feature: New expression variables
-Adds `@project_crs` and `@project_crs_definition` variables for retrieving the current project CRS
-### Feature: new global expression variable \@qgis_locale
-Returns current locale used by QGIS. By default this is current system locale. If user enabled locale override in QGIS settings overriden locale will be returned.
+Tę funkcję opracowali [Martin Dobias, Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+## Wyrażenia
+### Funkcja: Nowe zmienne wyrażeń
+Dodaje zmienne `@project_crs` i `@project_crs_definition` do pobierania układu współrzędnych bieżącego projektu
+### Funkcja: nowa globalna zmienna wyrażeń \@qgis_locale
+Zwraca bieżące ustawienia regionalne używane przez QGIS. Domyślnie są to bieżące ustawienia regionalne systemu. Jeśli użytkownik włączył zastępowanie ustawień regionalnych w ustawieniach QGIS, zwrócone zostaną ustawienia regionalne wybrane przez użytkownika.
 
-![image63](images/entries/23e0bd2bc2cd560dad2d2a873e7d9ab98c532fb0.png.400x300_q85_crop.webp)
+![obraz63](images/entries/23e0bd2bc2cd560dad2d2a873e7d9ab98c532fb0.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: New expression variables for map settings
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Nowe zmienne wyrażeń dla ustawień mapy
     - map_crs, map_crs_definition: retrieves crs details for map
     - map_units: retrieves units for map (eg 'meters','degrees')
     
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New expression functions
-**Atlas expressions**
-- **atlas_layerid** and **atlas_layername**: Returns layer ID and layer name of the current layer in the atlas.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Nowość: Nowe funkcje wyrażeń
+**Wyrażenia atlasu**
+- **atlas_layerid** i **atlas_layername**: Zwracają ID i nazwę bieżącej warstwy w atlasie.
 
-**Aggregate expressions**
-- **array_agg(expression, group_by, filter)**: Returns an array of aggregated values from a field or expression.
+**Wyrażenia agregujące**
+- **array_agg(expression, group_by, filter)**: Zwraca tablicę zagregowanych wartości z pola lub wyrażenia.
 
-**Array expressions**
+**Wyrażenia tablicowe**
 
-New group that contains expression functions for the creation and manipulation of arrays (also known as list data structures). The order of values within the array matters, in contrary to the \'map\' data structure, where the order of key-value pairs is irrelevant and values are identified by their keys.
-- **array(value1, value2, ...)** : Returns an array containing all the values passed as parameter.
-- **array_append(array, value)**: Returns an array with the given value added at the end.
-- **array_cat(array1, array2, ...)**: Returns an array containing all the given arrays concatenated.
-- **array_contains(array, value)**: Returns true if an array contains the given value.
-- **array_distinct(array)**: Returns an array containing distinct values of the given array.
-- **array_find(array, value)**: Returns the index (0 for the first one) of a value within an array. Returns -1 if the value is not found.
-- **array_first(array)**: Returns the first value of an array.
-- **array_get(array, index)**: Returns the Nth value (0 for the first one) of an array.
-- **array_insert(array, pos, value)**: Returns an array with the given value added at the given position.
-- **array_intersect(array1, array2)**: Returns true if any element of array1 exists in array2.
-- **array_last(array)**: Returns the last value of an array.
-- **array_length(array)**: Returns the number of elements of an array.
-- **array_prepend(array, value)**: Returns an array with the given value added at the beginning.
-- **array_remove_all(array, value)**: Returns an array with all the entries of the given value removed.
-- **array_remove_at(array, pos)**: Returns an array with the given index removed.
-- **array_reverse(array)**: Returns the given array with array values in reversed order.
-- **array_slice(array, start_pos, end_pos)**: Returns a portion of the array. The slice is defined by the start_pos and end_pos arguments.
-- **array_to_string(array, delimiter, empty_value)**: Concatenates array elements into a string separated by a delimiter using and optional string for empty values.
-- **regexp_matches(string, regex, empty_value)**: Returns an array of all strings captured by capturing groups, in the order the groups themselves appear in the supplied regular expression against a string.
-- **string_to_array(string, delimiter, empty_value)**: Splits string into an array using supplied delimiter and optional string for empty values.
+Nowa grupa zawierająca funkcje wyrażeń do tworzenia i modyfikowania tablic (znanych również jako struktury danych typu lista). Kolejność wartości w tablicy ma znaczenie, w przeciwieństwie do struktury danych \'map\', w której kolejność par klucz-wartość jest nieistotna, a wartości są identyfikowane przez ich klucze.
+- **array(value1, value2, ...)** : Zwraca tablicę zawierającą wszystkie wartości przekazane jako parametr.
+- **array_append(array, value)**: Zwraca tablicę z podaną wartością dodaną na końcu.
+- **array_cat(array1, array2, ...)**: Zwraca tablicę powstałą z połączenia wszystkich podanych tablic.
+- **array_contains(array, value)**: Zwraca true, jeśli tablica zawiera podaną wartość.
+- **array_distinct(array)**: Zwraca tablicę zawierającą różne wartości z podanej tablicy.
+- **array_find(array, value)**: Zwraca indeks wartości w tablicy (0 dla pierwszej wartości). Zwraca -1, jeśli nie znaleziono wartości.
+- **array_first(array)**: Zwraca pierwszą wartość tablicy.
+- **array_get(array, index)**: Zwraca N-tą wartość tablicy (0 oznacza pierwszą).
+- **array_insert(array, pos, value)**: Zwraca tablicę z podaną wartością dodaną na podanej pozycji.
+- **array_intersect(array1, array2)**: Zwraca true, jeśli dowolny element tablicy array1 występuje w tablicy array2.
+- **array_last(array)**: Zwraca ostatnią wartość tablicy.
+- **array_length(array)**: Zwraca liczbę elementów tablicy.
+- **array_prepend(array, value)**: Zwraca tablicę z podaną wartością dodaną na początku.
+- **array_remove_all(array, value)**: Zwraca tablicę z usuniętymi wszystkimi elementami o podanej wartości.
+- **array_remove_at(array, pos)**: Zwraca tablicę z usuniętym elementem o podanym indeksie.
+- **array_reverse(array)**: Zwraca podaną tablicę z wartościami w odwrotnej kolejności.
+- **array_slice(array, start_pos, end_pos)**: Zwraca fragment tablicy. Fragment jest określony przez argumenty start_pos i end_pos.
+- **array_to_string(array, delimiter, empty_value)**: Łączy elementy tablicy w ciąg znaków, rozdzielając je separatorem i używając opcjonalnego ciągu znaków dla pustych wartości.
+- **regexp_matches(string, regex, empty_value)**: Zwraca tablicę wszystkich ciągów znaków przechwyconych przez grupy przechwytujące, w kolejności występowania tych grup w podanym wyrażeniu regularnym dopasowywanym do ciągu znaków.
+- **string_to_array(string, delimiter, empty_value)**: Dzieli ciąg znaków na tablicę, używając podanego separatora i opcjonalnego ciągu znaków dla pustych wartości.
 
-**Color expressions**
-- **create_ramp(map, discrete)**: Returns a gradient ramp from a map of color strings and steps.
+**Wyrażenia dotyczące kolorów**
+- **create_ramp(map, discrete)**: Zwraca paletę gradientową na podstawie mapy ciągów znaków określających kolory i kroków.
 
-**Date and Time expressions**
-- **epoch(date)**: Return the interval in milliseconds between the unix epoch and a given date value.
+**Wyrażenia dotyczące daty i czasu**
+- **epoch(date)**: Zwraca odstęp w milisekundach między epoką Uniksa a podaną wartością daty.
 
-**General expressions**
-- **env(name)**: Gets an environment variable and returns its content as a string. If the variable is not found, NULL will be returned.
-- **raster_statistic(layer, band, property)**: Returns statistics from a raster layer. Properties: min/max/avg/range/stdev/sum
-- **with_variable(name, value, node)**: This function sets a variable for any expression code that will be provided as 3rd argument. This is only useful for complicated expressions, where the same calculated value needs to be used in different places.
+**Wyrażenia ogólne**
+- **env(name)**: Pobiera zmienną środowiskową i zwraca jej zawartość jako ciąg znaków. Jeśli zmienna nie zostanie znaleziona, zwrócona zostanie wartość NULL.
+- **raster_statistic(layer, band, property)**: Zwraca statystyki warstwy rastrowej. Właściwości: min/max/avg/range/stdev/sum
+- **with_variable(name, value, node)**: Ta funkcja ustawia zmienną dla dowolnego kodu wyrażenia przekazanego jako 3. argument. Jest to przydatne tylko w złożonych wyrażeniach, w których tę samą obliczoną wartość trzeba wykorzystać w różnych miejscach.
 
-**Geometry expressions**
-- **extend(geometry, start_distance, end_distance)**: Extends linestrings by a specified amount at the start and end of the line
-- **hausdorff_distance(geometry a, geometry b, densify_fraction)**: Returns the Hausdorff distance between two geometries. This is basically a measure of how similar or dissimilar 2 geometries are, with a lower distance indicating more similar geometries.
-- **inclination(inclination(point_a, point_b)**: Returns the inclination measured from the zenith (0) to the nadir (180) on point_a to point_b.
-- **make_circle(center, radius, segment)**: Creates a circular, segmentized, polygon.
-- **make_ellipse(center, semi_major_axis, semi_minor_axis, azimuth, segment)**: Creates an elliptical, segmentized, polygon.
-- **make_regular_polygon(center, radius, number_sides, circle)**: Creates a regular polygon.
-- **make_triangle()**: help still missing
-- **minimal_circle(geometry, segment)**: Returns the minimal enclosing circle of a geometry. It represents the minimum circle that encloses all geometries within the set.
-- **offset_curve(geometry, distance, segments, join, miter_limit)**: Returns a geometry formed by offsetting a linestring geometry to the side. Distances are in the Spatial Reference System of this geometry.
-- **oriented_bbox(geom)**: Returns a geometry which represents the minimal oriented bounding box of an input geometry.
-- **pole_of_inaccessibility(geometry, tolerance)**: Calculates the approximate pole of inaccessibility for a surface, which is the most distant internal point from the boundary of the surface. This function uses the \'polylabel\' algorithm (Vladimir Agafonkin, 2016), which is an iterative approach guaranteed to find the true pole of inaccessibility within a specified tolerance.
-- **simplify(geometry, tolerance)**: Simplifies a geometry by removing nodes using a distance based threshold (ie, the Douglas Peucker algorithm). The algorithm preserves large deviations in geometries and reduces the number of vertices in nearly straight segments.
-- **simplify_vw(geometry, tolerance)**: Simplifies a geometry by removing nodes using an area based threshold (the Visvalingam-Whyatt algorithm). The algorithm removes vertices which create small areas in geometries, e.g., narrow spikes or nearly straight segments.
-- **smooth(geometry, iterations, offset, min_length, max_angle)**: Smooths a geometry by adding extra nodes which round off corners in the geometry.
-- **single_sided_buffer(geometry, distance, segments, join, miter_limit)**: Returns a geometry formed by buffering out just one side of a linestring geometry. Distances are in the Spatial Reference System of this geometry.
+**Wyrażenia dotyczące geometrii**
+- **extend(geometry, start_distance, end_distance)**: Wydłuża linie o określoną odległość na początku i końcu linii
+- **hausdorff_distance(geometry a, geometry b, densify_fraction)**: Zwraca odległość Hausdorffa między dwiema geometriami. Jest to zasadniczo miara podobieństwa lub odmienności 2 geometrii — mniejsza odległość oznacza większe podobieństwo geometrii.
+- **inclination(inclination(point_a, point_b)**: Zwraca nachylenie od point_a do point_b, mierzone od zenitu (0) do nadiru (180).
+- **make_circle(center, radius, segment)**: Tworzy kolisty poligon złożony z odcinków.
+- **make_ellipse(center, semi_major_axis, semi_minor_axis, azimuth, segment)**: Tworzy eliptyczny poligon złożony z odcinków.
+- **make_regular_polygon(center, radius, number_sides, circle)**: Tworzy poligon foremny.
+- **make_triangle()**: nadal brak opisu pomocy
+- **minimal_circle(geometry, segment)**: Zwraca najmniejszy okrąg otaczający geometrię. Reprezentuje on najmniejszy okrąg, który otacza wszystkie geometrie w zbiorze.
+- **offset_curve(geometry, distance, segments, join, miter_limit)**: Zwraca geometrię utworzoną przez odsunięcie geometrii liniowej w bok. Odległości są wyrażone w jednostkach układu współrzędnych tej geometrii.
+- **oriented_bbox(geom)**: Zwraca geometrię reprezentującą najmniejszy zorientowany prostokąt ograniczający geometrię wejściową.
+- **pole_of_inaccessibility(geometry, tolerance)**: Oblicza przybliżone położenie bieguna niedostępności powierzchni, czyli punktu wewnętrznego najbardziej oddalonego od jej granicy. Funkcja ta wykorzystuje algorytm \'polylabel\' (Vladimir Agafonkin, 2016), który stosuje podejście iteracyjne gwarantujące znalezienie rzeczywistego bieguna niedostępności z zadaną tolerancją.
+- **simplify(geometry, tolerance)**: Upraszcza geometrię przez usuwanie węzłów z zastosowaniem progu opartego na odległości (tj. algorytmu Douglasa-Peuckera). Algorytm zachowuje duże odchylenia w geometriach i zmniejsza liczbę wierzchołków w niemal prostych segmentach.
+- **simplify_vw(geometry, tolerance)**: Upraszcza geometrię przez usuwanie węzłów z zastosowaniem progu opartego na polu powierzchni (algorytm Visvalingama-Whyatta). Algorytm usuwa wierzchołki, które tworzą w geometriach obszary o małym polu powierzchni, np. wąskie wypustki lub niemal proste segmenty.
+- **smooth(geometry, iterations, offset, min_length, max_angle)**: Wygładza geometrię przez dodanie węzłów, które zaokrąglają jej narożniki.
+- **single_sided_buffer(geometry, distance, segments, join, miter_limit)**: Zwraca geometrię utworzoną przez buforowanie tylko jednej strony geometrii liniowej. Odległości są wyrażone w układzie współrzędnych tej geometrii.
 
-**Layer Property**
-- **crs_description** returns the CRS description of the layer.
+**Właściwość warstwy**
+- **crs_description** zwraca opis układu współrzędnych warstwy.
 
-**Map Expressions**
+**Wyrażenia operujące na mapach**
 
-This group contains expression functions for the creation and manipulation of \'map\' data structures (also known as dictionary objects, key-value pairs, or associative arrays). One can assign values to given keys. The order of the key-value pairs in the map object is not relevant.
-- **map(key1, value1, key2, value2, , ...)**: Returns a map containing all the keys and values passed as pair of parameters.
-- **map_akeys(map)**: Returns all the keys of a map as an array.
-- **map_avals(map)**: Returns all the values of a map as an array.
-- **map_concat(map1, map2, ...)**: Returns a map containing all the entries of the given maps. If two maps contain the same key, the value of the second map is taken.
-- **map_delete(map, key)**: Returns a map with the given key and its corresponding value deleted.
-- **map_exist(map, key)**: Returns true if the given key exists in the map.
-- **map_get(map, key)**: Returns the value of a map, given it\'s key.
-- **map_insert(map, key, value)**: Returns a map with an added key/value.
+Ta grupa zawiera funkcje wyrażeń służące do tworzenia i przekształcania struktur danych typu \'mapa\' (znanych również jako obiekty słownikowe, pary klucz-wartość lub tablice asocjacyjne). Danym kluczom można przypisywać wartości. Kolejność par klucz-wartość w obiekcie mapy nie ma znaczenia.
+- **map(key1, value1, key2, value2, , ...)**: Zwraca mapę zawierającą wszystkie klucze i wartości przekazane jako pary parametrów.
+- **map_akeys(map)**: Zwraca wszystkie klucze mapy jako tablicę.
+- **map_avals(map)**: Zwraca wszystkie wartości mapy jako tablicę.
+- **map_concat(map1, map2, ...)**: Zwraca mapę zawierającą wszystkie wpisy z podanych map. Jeśli dwie mapy zawierają ten sam klucz, przyjmowana jest wartość z drugiej mapy.
+- **map_delete(map, key)**: Zwraca mapę z usuniętym podanym kluczem i odpowiadającą mu wartością.
+- **map_exist(map, key)**: Zwraca true, jeśli podany klucz istnieje w mapie.
+- **map_get(map, key)**: Zwraca wartość z mapy dla podanego klucza.
+- **map_insert(map, key, value)**: Zwraca mapę z dodaną parą klucz/wartość.
 
-**Map Layers**
+**Warstwy mapy**
 
-New group that contains a list of map layers available in the current project. Returns internal map layer ids. This is used in many other expression functions that reference map layers.
+Nowa grupa zawierająca listę warstw mapy dostępnych w bieżącym projekcie. Zwraca wewnętrzne identyfikatory warstw mapy. Są one używane w wielu innych funkcjach wyrażeń odwołujących się do warstw mapy.
 
-**Math expressions**
-- **inclination(point_a, point_b)**: Returns the inclination measured from the zenith (0) to the nadir (180) on point_a to point_b.
+**Wyrażenia matematyczne**
+- **inclination(point_a, point_b)**: Zwraca kąt nachylenia od point_a do point_b, mierzony od zenitu (0) do nadiru (180).
 
-**Operators**
-- **\~:** Performs a regular expression match on a string value.
+**Operatory**
+- **\~:** Dopasowuje wyrażenie regularne do ciągu znaków.
 
-**Record and Attributes Expressions**
+**Wyrażenia dotyczące rekordów i atrybutów**
 
-renamed from just \"Record\"
-- **get_feature_by_id(layer, feature_id)**: Returns the feature with an id on a layer.
-- **is_selected(feature, layer)**: Returns if a feature is selected. If called with no parameters checks the current feature.
-- **num_selected(layer)**: Returns the number of selected features on a given layer. By default works on the layer on which the expression is evaluated.
-- **represent_value(value, fieldName)**: Returns the configured representafftion value for a field value. It depends on the configured widget type. Often, this is useful for \'Value Map\' widgets.
-- **uuid()**: Generates a Universally Unique Identifier (UUID) for each row using the Qt QUuid::createUuid method. Each UUID is 38 characters long.
+zmieniono nazwę z samego \"Rekord\"
+- **get_feature_by_id(layer, feature_id)**: Zwraca obiekt o podanym ID z warstwy.
+- **is_selected(feature, layer)**: Zwraca informację, czy obiekt jest zaznaczony. Wywołana bez parametrów sprawdza bieżący obiekt.
+- **num_selected(layer)**: Zwraca liczbę zaznaczonych obiektów na danej warstwie. Domyślnie działa na warstwie, dla której obliczane jest wyrażenie.
+- **represent_value(value, fieldName)**: Zwraca skonfigurowaną reprezentację wartości pola. Zależy ona od skonfigurowanego typu widżetu. Jest to często przydatne w przypadku widżetów \'Mapa wartości\'.
+- **uuid()**: Generuje uniwersalny unikalny identyfikator (UUID) dla każdego wiersza za pomocą metody Qt QUuid::createUuid. Każdy UUID ma długość 38 znaków.
 
-**Relations**
+**Relacje**
 
-New group listing all available table relations in a project. Useful for relation_aggregate functions.
+Nowa grupa zawierająca wszystkie dostępne relacje między tabelami w projekcie. Przydatna przy korzystaniu z funkcji relation_aggregate.
 
-**Deprecated**
-- **\$scale**: old variable to get current map scale. Replaced by **maps_scale**
+**Niezalecane**
+- **\$scale**: dawna zmienna do pobierania bieżącej skali mapy. Zastąpiona przez **maps_scale**
 
-**Changes**
-- Change in **substr()** function
-  - support negative start value (e.g. substr(\'hello\',-2) returns \'lo\')
-  - support negative length value (e.g. substr(\'hello\',3,-1) returns \'ll\')
-  - length parameter now optional, defaults to end of string (e.g. substr(\'hello world\',7) returns \'world\')
-- **strpos()** now relies on a simple string within a string search
-- **regexp_match()** now returns pos of a matching regular expression
+**Zmiany**
+- Zmiana w funkcji **substr()**
+  - obsługa ujemnej wartości początkowej (np. substr(\'hello\',-2) zwraca \'lo\')
+  - obsługa ujemnej wartości długości (np. substr(\'hello\',3,-1) zwraca \'ll\')
+  - parametr długości jest teraz opcjonalny, domyślnie obejmuje tekst do końca ciągu znaków (np. substr(\'hello world\',7) zwraca \'world\')
+- **strpos()** opiera się teraz na prostym wyszukiwaniu ciągu znaków w innym ciągu znaków
+- **regexp_match()** zwraca teraz pozycję dopasowania wyrażenia regularnego
 
-This feature was developed by numerous developers
-### Feature: Expose \@parent variable in aggregate functions
-This makes it possible to access attributes and geometry from the parent feature when in the filter of the \"aggregate\" expression function. With this in place aggregates can be calculated per feature.
+Tę funkcję opracowało wielu programistów
+### Nowość: Udostępnienie zmiennej \@parent w funkcjach agregujących
+Umożliwia to dostęp do atrybutów i geometrii obiektu nadrzędnego w filtrze funkcji wyrażenia \"aggregate\". Dzięki temu można obliczać agregaty dla poszczególnych obiektów.
 
     E.g. max "measurement" for each point_station per polygon_research_area.
     
-Or a default attribute value when digitizing features:
+Lub domyślna wartość atrybutu podczas digitalizacji obiektów:
 
 `aggregate(layer:='countries', aggregate:='max', expression:=\"code\", filter:=intersects( $geometry, geometry(@parent) ) )`
 
-![image64](images/entries/7666e6f1fd7a95ec3e099c27c6bf9ef6b145c956.jpeg.400x300_q85_crop.webp)
+![obraz64](images/entries/7666e6f1fd7a95ec3e099c27c6bf9ef6b145c956.jpeg.400x300_q85_crop.webp)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://opengis.ch)
-### Feature: Item_variables expression function inside compositions
-This adds a new item_variables expression function when expressions are used inside a composition context.
+Tę funkcję opracował [Matthias Kuhn (OPENGIS.ch)](https://opengis.ch)
+### Nowość: Funkcja wyrażenia Item_variables w kompozycjach
+Dodano nową funkcję wyrażenia item_variables, dostępną przy używaniu wyrażeń w kontekście kompozycji.
 
-The function takes a single argument, the id for an item inside the composition, and returns a map of variable name to value for that item. This allows you to do things like insert text in a label fetching properties of another item in the composition, eg
+Funkcja przyjmuje jeden argument — ID elementu w kompozycji — i zwraca mapę przyporządkowującą nazwy zmiennych ich wartościom dla tego elementu. Pozwala to na przykład wstawić do etykiety tekst pobierający właściwości innego elementu kompozycji, np.
 
-Insert scale of map into a label:
+Wstaw skalę mapy do etykiety:
 
 `map_get( item_variables( 'map'),'map_scale')`
 
-Insert x coordinate of map center into a label:
+Wstaw współrzędną x środka mapy do etykiety:
 
 `x(map_get( item_variables( 'map'),'map_extent_center'))`
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
 ## Dokumentacja
-### Feature: Processing algorithms enhancements
-Processing algorithms have been reviewed and documented. Clicking the Help button will open the QGIS website and show the algorithm description with enhanced documentation and pictures.
+### Funkcja: Ulepszenia algorytmów przetwarzania
+Algorytmy przetwarzania zostały przejrzane i udokumentowane. Kliknięcie przycisku Pomoc otworzy stronę internetową QGIS i wyświetli opis algorytmu z ulepszoną dokumentacją i ilustracjami.
 
-![image65](images/entries/ca710bbcb3e67a83217d5894ccccfcb5103b1bf4.png.400x300_q85_crop.webp)
+![obraz65](images/entries/ca710bbcb3e67a83217d5894ccccfcb5103b1bf4.png.400x300_q85_crop.webp)
 
-This feature was funded by QGIS Grant Proposal
+Tę funkcję sfinansowano w ramach grantu QGIS
 
-This feature was developed by [Matteo Ghetta (Faunalia), Alexander Bruy](http://www.faunalia.eu/)
+Autorzy tej funkcji to [Matteo Ghetta (Faunalia), Alexander Bruy](http://www.faunalia.eu/)
 ## Styl
-### Feature: Data defined symbol layer visibility
-Adds a data defined override to control a symbol layer\'s visibility. Allows users to disable drawing certain symbol layers for matching features.
+### Funkcja: Widoczność warstwy symbolu określana na podstawie danych
+Dodaje możliwość nadpisywania widoczności warstwy symbolu na podstawie danych. Pozwala użytkownikom wyłączyć rysowanie określonych warstw symbolu dla pasujących obiektów.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: save and restore color ramp used for singleband pseudocolor rendering
-This feature was developed by Alexander Bruy
-### Feature: Add Points and Inches to available symbol units
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: zapisywanie i przywracanie palety kolorów używanej do renderowania pojedynczego kanału w pseudokolorze
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Dodanie punktów i cali do dostępnych jednostek symboli
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New color ramp button widget
-In QGIS 3.0, handling of color ramps has gotten much better via a newly introduced color ramp button widget. Improvements include: - custom color ramp settings are remembered when projects are re-opened - color ramp inversion is implemented within the widget, enabling this action across QGIS - quick access to \"favorite\" color ramps within the widget pop-up menu - interfacing with catalogs (cpt-city and ColorBrewer) is now much more pleasant
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy widżet przycisku palety kolorów
+W QGIS 3.0 obsługa palet kolorów znacznie się poprawiła dzięki nowemu widżetowi przycisku palety kolorów. Ulepszenia obejmują: - zapamiętywanie niestandardowych ustawień palet kolorów przy ponownym otwieraniu projektów - odwracanie palety kolorów bezpośrednio w widżecie, co umożliwia wykonywanie tej operacji w całym QGIS - szybki dostęp do \"ulubionych\" palet kolorów w menu podręcznym widżetu - znacznie wygodniejsze korzystanie z katalogów (cpt-city i ColorBrewer)
 
-![image73](images/entries/547ffa26f79435ff28198820bb0d95dc495b4f13.png.400x300_q85_crop.webp)
+![obraz73](images/entries/547ffa26f79435ff28198820bb0d95dc495b4f13.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Style management re-work and upgrade
-Style management has received a major upgrade. The improvements include:
-- A new favorite grouping system was added, which the symbols list widget defaults to
-- The selected tag / smartgroup in the symbols list widget now persists when switching layers (and across sessions)
-- The symbols list widget will update the tag / smartgroup combo box when users add / rename / remove categories
-- Users can now directly tag, as well as add to favorites, symbols while saving those to the style database
-- To streamline style management, groups have been removed and fully replaced by tags
-- Tags have been integrated into the import/export user interface
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Przebudowa i usprawnienie zarządzania stylami
+Znacznie usprawniono zarządzanie stylami. Ulepszenia obejmują:
+- Dodano nowy system grupowania ulubionych, z którego domyślnie korzysta widżet listy symboli
+- Wybrany znacznik / grupa inteligentna w widżecie listy symboli są teraz zachowywane przy przełączaniu warstw (a także między sesjami)
+- Widżet listy symboli aktualizuje pole kombi znaczników / grup inteligentnych, gdy użytkownicy dodają kategorie / zmieniają ich nazwy / usuwają je
+- Użytkownicy mogą teraz bezpośrednio przypisywać znaczniki do symboli, a także dodawać je do ulubionych podczas zapisywania ich w bazie danych stylów
+- Aby usprawnić zarządzanie stylami, usunięto grupy i całkowicie zastąpiono je znacznikami
+- Znaczniki zintegrowano z interfejsem użytkownika do importu/eksportu
 
-![image74](images/entries/bb43cc8a048018b0f54463674ebf2d11bb0abc21.png.400x300_q85_crop.webp)
+![obraz74](images/entries/bb43cc8a048018b0f54463674ebf2d11bb0abc21.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Support setting of color and transparency on multiple items for raster renderers
-It is now possible to change the color and transparency for multiple values at the same time for the singleband pseudocolor and the paletted renderers. Simply select values within the values\' list and right click to have a pop-up menu appear.
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Ustawianie koloru i przezroczystości wielu pozycji w modułach renderujących rastry
+Można teraz zmieniać kolor i przezroczystość wielu wartości jednocześnie w modułach renderujących opartych na jednokanałowym pseudokolorze i na palecie. Wystarczy zaznaczyć wartości na liście wartości i kliknąć prawym przyciskiem myszy, aby wyświetlić menu podręczne.
 
-![image75](images/entries/dc60a3f5fdc3a6568e8f3b9bf635066fcde9926d.png.400x300_q85_crop.webp)
+![obraz75](images/entries/dc60a3f5fdc3a6568e8f3b9bf635066fcde9926d.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Show an alpha slider in color button drop down menu
-Allows quick tweaks to the color alpha
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Suwak alfa w menu rozwijanym przycisku koloru
+Umożliwia szybką regulację wartości alfa koloru
 
-![image76](images/entries/669437f416c6ef5c18dd87ecdfc52772e0b597c7.png.400x300_q85_crop.webp)
+![obraz76](images/entries/669437f416c6ef5c18dd87ecdfc52772e0b597c7.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Raster stretch toolbar actions support for pseudocolor renderer
-This feature was developed by Mathieu Pellerin
-### Feature: Transparency support for paletted renderer
-In QGIS 3.0, it is now possible to change the transparency value for unique values for the paletted renderer.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Obsługa działań z paska narzędzi rozciągania rastra w module renderującym pseudokolor
+Tę funkcję opracował Mathieu Pellerin
+### Funkcja: Obsługa przezroczystości w paletowym module renderującym
+W QGIS 3.0 można teraz zmieniać przezroczystość unikalnych wartości w paletowym module renderującym.
 
-![image77](images/entries/603b73fbf8ad7db9cdb43689641eb70326c11bbf.png.400x300_q85_crop.webp)
+![obraz77](images/entries/603b73fbf8ad7db9cdb43689641eb70326c11bbf.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: raster auto-stretching when updating canvas
-see <https://lists.osgeo.org/pipermail/qgis-developer/2016-September/044393.html> follow up to raster pseudocolor updated extent auto classification.
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: automatyczne rozciąganie kontrastu rastra przy odświeżaniu widoku mapy
+zobacz <https://lists.osgeo.org/pipermail/qgis-developer/2016-September/044393.html> — kontynuacja prac nad automatyczną klasyfikacją rastra w pseudokolorze dla zaktualizowanego zasięgu.
 
-This feature was developed by Even Rouault
-### Feature: Control over annotation contents margins
-Allows setting left/top/right/bottom margins for the contents within an annotation.
+Tę funkcję opracował Even Rouault
+### Funkcja: kontrola marginesów treści adnotacji
+Umożliwia ustawienie lewego/górnego/prawego/dolnego marginesu treści wewnątrz adnotacji.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Annotations can be styled using fill symbol styles
-This changes the rendering of annotation frames to use QGIS\' symbology engine, which means that all the existing fill styles can now be used to style annotation frames.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: nadawanie stylu adnotacjom za pomocą stylów symboli wypełnienia
+Ta zmiana sprawia, że do renderowania ramek adnotacji używany jest mechanizm symbolizacji QGIS, co oznacza, że do nadawania stylu ramkom adnotacji można teraz używać wszystkich istniejących stylów wypełnienia.
 
-Also paint effects & data defined symbol parameters.
+Także efekty rysowania i parametry symboli definiowane danymi.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Point cluster renderer
-New symbol renderer that groups nearby points into a single rendered marker symbol. Optionally, a label displays the number of features that have been aggregated into the single symbol.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: mechanizm renderujący grupowanie punktów
+Nowy mechanizm renderujący symbole, który grupuje pobliskie punkty w jeden wyświetlany symbol znacznika. Opcjonalnie etykieta wyświetla liczbę obiektów połączonych w pojedynczy symbol.
 
-Additionally, some improvements have been made to the point displacement renderer, specifically:
-- points are now assigned to the group which is \"nearest\" them, rather then just assigning them first group within the search distance. In some cases this was assigning features to a more distant cluster, resulting in less predictable cluster patterns
-- individual points are now correctly shown in their own selection state
-- lots of code cleanup + documentation too.
+Dodatkowo wprowadzono pewne ulepszenia w mechanizmie renderującym przesunięcie punktów, a konkretnie:
+- punkty są teraz przypisywane do grupy, która jest im \"najbliższa\", zamiast po prostu do pierwszej grupy w zasięgu wyszukiwania. W niektórych przypadkach powodowało to przypisywanie obiektów do bardziej odległego skupiska, co prowadziło do mniej przewidywalnego układu skupisk
+- poszczególne punkty są teraz poprawnie wyświetlane zgodnie z własnym stanem zaznaczenia
+- sporo porządków w kodzie + także dokumentacja.
 
-For developers: QgsPointDisplacementRenderer has been split into a new pure virtual QgsPointDistanceRenderer base class which handles the detection of clusters and grouping of points. The new cluster renderer reuses this base class to avoid code duplication.
+Dla programistów: z klasy QgsPointDisplacementRenderer wydzielono nową czysto wirtualną klasę bazową QgsPointDistanceRenderer, która odpowiada za wykrywanie skupisk i grupowanie punktów. Nowy moduł renderujący skupiska korzysta z tej klasy bazowej, aby uniknąć powielania kodu.
 
-See the crowd [funding programme](https://north-road.com/qgis-cluster-renderer-crowdfunding/) for more details.
+Więcej szczegółów znajdziesz w [programie finansowania społecznościowego](https://north-road.com/qgis-cluster-renderer-crowdfunding/).
 
-![image78](images/entries/a9a26b2c7154f918f8b218c2e01f3b38f599436a.png.400x300_q85_crop.webp)
+![obraz78](images/entries/a9a26b2c7154f918f8b218c2e01f3b38f599436a.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann, Qtibia Engineering (Tudor Barascu), Karl-Magnus Jönsson, Geonesia (Nicolas Ponzo) & numerous additional anonymous backers whose generous contributions are also highly valued!
+Tę funkcję sfinansowali Andreas Neumann, Qtibia Engineering (Tudor Barascu), Karl-Magnus Jönsson, Geonesia (Nicolas Ponzo) oraz liczni inni anonimowi darczyńcy, których hojne wsparcie jest również bardzo cenione!
 
-This feature was developed by [Nyall Dawson](https://north-road.com/qgis-cluster-renderer-crowdfunding/)
-### Feature: NEW MAP COLORING ALGORITHMS IN QGIS 3.0
-see <http://nyalldawson.net/2017/02/new-map-coloring-algorithms-in-qgis-3-0/>
+Tę funkcję opracował [Nyall Dawson](https://north-road.com/qgis-cluster-renderer-crowdfunding/)
+### Funkcja: NOWE ALGORYTMY KOLOROWANIA MAP W QGIS 3.0
+zobacz <http://nyalldawson.net/2017/02/new-map-coloring-algorithms-in-qgis-3-0/>
 
-![image79](images/entries/1a507363f0c35065d8c2751e167531b96600d700.png.400x300_q85_crop.webp)
+![obraz79](images/entries/1a507363f0c35065d8c2751e167531b96600d700.png.400x300_q85_crop.webp)
 
-This feature was developed by Nyall Dawson
-### Feature: New \"preset\" colors color ramp option
-Allows use of a color ramp consisting of a list of selected colors. Currently there\'s no way in QGIS to classify a renderer using some list of colors you\'ve previously selected. So you can modify the colors manually after classifying, but that\'s a pain if you\'re regularly using the same color scheme. Basically, it\'s like the color brewer color ramp options but allowing users to pick their own preset list of colors to use (Because Cynthia Brewer isn\'t the only cartographic color expert!)
+Tę funkcję opracował Nyall Dawson
+### Funkcja: Nowa opcja palety kolorów: kolory \"predefiniowane\"
+Umożliwia korzystanie z palety kolorów składającej się z listy wybranych kolorów. Obecnie w QGIS nie można przeprowadzić klasyfikacji w module renderującym przy użyciu listy wcześniej wybranych kolorów. Możesz więc zmienić kolory ręcznie po klasyfikacji, ale jest to uciążliwe, jeśli regularnie korzystasz z tego samego schematu kolorów. Zasadniczo działa to podobnie do ustawień palet kolorów ColorBrewer, ale pozwala użytkownikom wybrać własną predefiniowaną listę kolorów do wykorzystania (bo Cynthia Brewer nie jest jedyną ekspertką od kolorów w kartografii!)
 
-![image80](images/entries/ea1e2fe7215ea888b9de00329e230f6b665610a6.png.400x300_q85_crop.webp)
+![obraz80](images/entries/ea1e2fe7215ea888b9de00329e230f6b665610a6.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Allow symbol layers to be temporarily disabled
-Adds a new checkbox at the bottom of each symbol layer\'s properties which allows you to control whether the layer is enabled or not. Disabled layers are not drawn, but are saved and can be enabled at a later stage. This makes it easier to tweak symbol appearance without having to totally delete a symbol layer.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Możliwość tymczasowego wyłączania warstw symbolu
+Dodano nowe pole wyboru u dołu właściwości każdej warstwy symbolu, które pozwala określić, czy warstwa jest włączona. Wyłączone warstwy nie są rysowane, ale są zapisywane i można je później włączyć. Ułatwia to dopracowywanie wyglądu symbolu bez konieczności całkowitego usuwania warstwy symbolu.
 
-![image81](images/entries/555204a38e13852e4717179a9981cb522244613a.png.400x300_q85_crop.webp)
+![obraz81](images/entries/555204a38e13852e4717179a9981cb522244613a.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Easy styling of discrete rasters
-In QGIS 3.0, the existing raster Paletted Renderer for rasters was adapted to allow for easy styling of discrete raster layers, such as landcover or boolean rasters. Now, users can select the renamed \"Paletted/Unique Values\" renderer and click the \"Add Unique Values\" button to load all unique raster values from the layer. These are automatically assigned a color using the selected color ramp.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Łatwe nadawanie stylu rastrom dyskretnym
+W QGIS 3.0 dotychczasowy mechanizm renderowania rastrów z paletą dostosowano tak, aby umożliwić łatwe nadawanie stylu dyskretnym warstwom rastrowym, takim jak rastry pokrycia terenu czy rastry logiczne. Teraz użytkownicy mogą wybrać mechanizm renderujący o zmienionej nazwie \"Paleta/unikalne wartości\" i kliknąć przycisk \"Dodaj unikalne wartości\", aby wczytać wszystkie unikalne wartości rastra z warstwy. Kolory są im przypisywane automatycznie na podstawie wybranej palety kolorów.
 
-The unique value calculation is performed in a background thread to keep the UI responsive for large (or remote) raster layers. Additionally, users can manually add individual new classes as desired, and edit the associated pixel value for any existing class. Deleting multiple classes at once is also supported, as well as changing the color, transparency and labels for multiple classes at once.
+Wyznaczanie unikalnych wartości odbywa się w wątku działającym w tle, dzięki czemu interfejs użytkownika pozostaje responsywny w przypadku dużych (lub zdalnych) warstw rastrowych. Ponadto użytkownicy mogą w razie potrzeby ręcznie dodawać pojedyncze nowe klasy i edytować wartość piksela powiązaną z dowolną istniejącą klasą. Można również usuwać wiele klas jednocześnie, a także jednocześnie zmieniać kolor, przezroczystość i etykiety wielu klas.
 
-Color palettes can be loaded from a text file, with ESRI clr/GDAL/GRASS color table formats supported. Color palettes can be saved to a clr text file for sharing.
+Palety kolorów można wczytywać z pliku tekstowego; obsługiwane są formaty tabel kolorów ESRI clr/GDAL/GRASS. Palety kolorów można zapisywać w pliku tekstowym clr, aby je udostępniać.
 
-![image82](images/entries/536a7bce4d526e2d5fbeeb3189de6f60b2d79256.png.400x300_q85_crop.webp)
+![obraz82](images/entries/536a7bce4d526e2d5fbeeb3189de6f60b2d79256.png.400x300_q85_crop.webp)
 
-This feature was funded by Stéphane Henriod, Satelligence (<http://satelligence.com/>), Bird\'s Eye View (<https://www.birdseyeviewgis.com/>), other anonymous backers
+Tę funkcję sfinansowali: Stéphane Henriod, Satelligence (<http://satelligence.com/>), Bird\'s Eye View (<https://www.birdseyeviewgis.com/>), inni anonimowi darczyńcy
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Tę funkcję opracował [Nyall Dawson (North Road)](http://north-road.com)
 ## Etykietowanie
-### Feature: Allow label font size in mm/pixels
-This feature was funded by [North Road](https://north-road.com/)
+### Nowość: Możliwość określania rozmiaru czcionki etykiet w mm/pikselach
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Custom labelling toolbar is now always enabled
-Thanks to the awesome **auxiliary data storage** and the editable joined table, the manual label customization is now always enabled. You do not need anymore to add dedicated fields in your datasource to change labels position, rotation, or any of the possible settings for labels to activate the toolbar. **No more copy of readonly datasources and so much faster labeling !** **Be warned**, labels are **only saved along with your project file** in a .qgd sqlite database, or inside the .qgz zipped project file if you chose that format. Don\'t forget to share that .qgd file if you want to share your project file.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Nowość: Pasek narzędzi dostosowywania etykiet jest teraz zawsze włączony
+Dzięki znakomitemu **przechowywaniu danych pomocniczych** i edytowalnej złączonej tabeli ręczne dostosowywanie etykiet jest teraz zawsze włączone. Nie musisz już dodawać do źródła danych specjalnych pól do zmiany położenia, obrotu ani innych dostępnych ustawień etykiet, aby aktywować pasek narzędzi. **Koniec z kopiowaniem źródeł danych tylko do odczytu i o wiele szybsze etykietowanie !** **Uwaga**, etykiety są **zapisywane tylko wraz z plikiem projektu** w bazie danych sqlite .qgd lub wewnątrz spakowanego pliku projektu .qgz, jeśli wybierzesz ten format. Nie zapomnij udostępnić pliku .qgd, jeśli chcesz udostępnić plik projektu.
 
-And for power users, the old way of having data defined fields in your datasource is still there. Just define them in the layer\'s properties as before!
+Zaawansowani użytkownicy nadal mogą korzystać z dotychczasowego sposobu definiowania ustawień za pomocą pól w źródle danych. Wystarczy zdefiniować je we właściwościach warstwy, tak jak wcześniej!
 
-![image83](images/entries/546a77b230bf9b0b28bf61bb231b78cbb6bd5b5f.png.400x300_q85_crop.webp)
+![obraz83](images/entries/546a77b230bf9b0b28bf61bb231b78cbb6bd5b5f.png.400x300_q85_crop.webp)
 
-This feature was funded by [French ministry of Ecology and Sustainable Developpement](https://www.ecologique-solidaire.gouv.fr/)
+Tę funkcję sfinansowało [francuskie Ministerstwo Ekologii i Zrównoważonego Rozwoju](https://www.ecologique-solidaire.gouv.fr/)
 
-This feature was developed by [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
+Tę funkcję opracował [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
 ## Kartodiagram
-### Feature: Data definable properties
-Add support for more data definable properties to diagrams:
+### Nowość: Właściwości definiowane danymi
+Dodano obsługę kolejnych właściwości diagramów definiowanych danymi:
 - odległość
 - Priorytet
-- ZIndex
-- IsObstacle
+- Indeks Z
+- Jest przeszkodą
 - Wyświetl
-- AlwaysShow
-- Diagram Start Angle
+- Zawsze pokazuj
+- Kąt początkowy diagramu
 
-This feature was funded by QGIS Grant Program
+Tę funkcję sfinansowano w ramach programu grantowego QGIS
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
 ## Renderowanie
-### Feature: Live layer support
-QGIS 3.0 now supports live layers. These layers get re-rendered automatically at a time interval that you determine, in a clean and flicker free way. Live layers are great for tracking continuously changing data like a fleet of cars, a flock of birds that you have telemetry data for and so on.
+### Funkcja: Obsługa warstw aktualizowanych na żywo
+QGIS 3.0 obsługuje teraz warstwy aktualizowane na żywo. Warstwy te są automatycznie renderowane ponownie w określonych przez ciebie odstępach czasu, płynnie i bez migotania. Warstwy aktualizowane na żywo świetnie nadają się do śledzenia stale zmieniających się danych, na przykład dotyczących floty samochodów czy stada ptaków, dla którego masz dane telemetryczne, i tak dalej.
 
-![image84](images/entries/5a9cd3df6f804b903fee30a08f7018887c1d8710.gif)
+![obraz84](images/entries/5a9cd3df6f804b903fee30a08f7018887c1d8710.gif)
 
-This feature was developed by Kartoza & North Road
-### Feature: Trigger layer refresh or layer actions from PostgreSQL NOTIFY signal
-Following the live layer effects, this allows to trigger actions or layer refresh in QGIS only when the database notifies QGIS it should do something. It will require less ressources than refreshing on interval, and you can even code a chat application in QGIS with that :)
+Tę funkcję opracowały firmy Kartoza i North Road
+### Funkcja: Wyzwalanie odświeżania warstwy lub akcji warstwy sygnałem NOTIFY z PostgreSQL
+Kolejna funkcja związana z warstwami aktualizowanymi na żywo pozwala wyzwalać akcje lub odświeżanie warstwy w QGIS tylko wtedy, gdy baza danych powiadomi QGIS, że powinien coś zrobić. Będzie to wymagało mniej zasobów niż odświeżanie w regularnych odstępach czasu, a dzięki temu możesz nawet napisać w QGIS aplikację do czatowania :)
 
-See <https://vimeo.com/236604742>
+Zobacz <https://vimeo.com/236604742>
 
 <http://oslandia.com/en/2017/10/07/refresh-your-maps-from-postgresql/>
 
-This feature was funded by [QGIS.org Grant application](https://qgis.org)
+Funkcję sfinansowano dzięki [wnioskowi o grant QGIS.org](https://qgis.org)
 
-This feature was developed by [OSLANDIA - Vincent Mora](https://github.com/vmora)
-### Feature: Cache labeling result to avoid unnecessary redraws when refreshing canvas
-This change allows the labeling results to be cached to an image following a map render. If the cached label result image can be reused for the next render then it will be, avoiding the need to redraw all layers participating in the labeling problem and resolving the labeling solution. Basically this means that **canvas refreshes as a result of changes to any NON-LABELED layer are much faster**. (Changing a layer which is part of the labeling solution still requires all labeled layers to be completely redrawn)
+Funkcję opracował [OSLANDIA - Vincent Mora](https://github.com/vmora)
+### Funkcja: Buforowanie wyników etykietowania w celu uniknięcia zbędnego przerysowywania podczas odświeżania widoku mapy
+Ta zmiana umożliwia buforowanie wyników etykietowania w postaci obrazu po wyrenderowaniu mapy. Jeśli zapisany w buforze obraz etykiet można wykorzystać przy kolejnym renderowaniu, zostanie on użyty ponownie, co pozwala uniknąć przerysowywania wszystkich warstw biorących udział w etykietowaniu i ponownego wyznaczania rozmieszczenia etykiet. W praktyce oznacza to, że **odświeżanie widoku mapy wskutek zmian w dowolnej warstwie BEZ ETYKIET jest znacznie szybsze**. (Zmiana warstwy biorącej udział w rozmieszczaniu etykiet nadal wymaga całkowitego przerysowania wszystkich etykietowanych warstw)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Grid renderer for points displacement
-Grid renderer for points displacement
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Siatkowy mechanizm renderowania przesunięcia punktów
+Siatkowy mechanizm renderowania przesunięcia punktów
 
-![image85](images/entries/0247dfa555b6a80139f399b69071a2cc9bd278b3.png.400x300_q85_crop.webp)
+![obraz85](images/entries/0247dfa555b6a80139f399b69071a2cc9bd278b3.png.400x300_q85_crop.webp)
 
-This feature was developed by [Muhammad Yarjuna Rohmat (Kartoza)](http://www.kartoza.com)
+Funkcję opracował [Muhammad Yarjuna Rohmat (Kartoza)](http://www.kartoza.com)
 ## Wektoryzacja
-### Feature: Range vertex selection in node tool
-That feature makes it possible to select a **range of vertices** from one feature.
+### Funkcja: Zaznaczanie zakresu wierzchołków w narzędziu węzłów
+Ta funkcja umożliwia zaznaczenie **zakresu wierzchołków** jednego obiektu.
 
-It can be activated by pressing **Shift+R** - afterwards one needs to click start and final point within a feature - this will selected all vertices between the two.
+Można ją włączyć, naciskając **Shift+R** - następnie należy kliknąć punkt początkowy i końcowy w obrębie obiektu - spowoduje to zaznaczenie wszystkich wierzchołków pomiędzy tymi punktami.
 
-The range selection can be cancelled anytime by right-click or by pressing Esc key.
+Zaznaczanie zakresu można anulować w dowolnym momencie, klikając prawym przyciskiem myszy lub naciskając klawisz Esc.
 
-For closed curves (polygons), it is possible to switch to the \"longer\" way around the ring by holding **Ctrl** while clicking the final point.
+W przypadku krzywych zamkniętych (poligonów) można przełączyć się na \"dłuższą\" drogę wokół pierścienia, przytrzymując **Ctrl** podczas klikania punktu końcowego.
 
-![image86](images/entries/b44524fe2864249a334cb7d21fd1a0c1d885ff15.gif)
+![obraz86](images/entries/b44524fe2864249a334cb7d21fd1a0c1d885ff15.gif)
 
-This feature was funded by [French ministry in charge of ecology](https://www.ecologique-solidaire.gouv.fr/)
+Tę funkcję sfinansowało [francuskie ministerstwo odpowiedzialne za ekologię](https://www.ecologique-solidaire.gouv.fr/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk)
-### Feature: Add default Z value option
-Create Geopackages/Shapefiles: Now with the option to have Z-values
+Tę funkcję opracował [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk)
+### Funkcja: Dodano opcję domyślnej wartości Z
+Tworzenie plików GeoPackage/Shapefile: teraz z opcją uwzględniania wartości Z
 
-![image87](images/entries/80e8c78a1b38dfde5120144fac7354e800b9daff.png.400x300_q85_crop.webp)
+![obraz87](images/entries/80e8c78a1b38dfde5120144fac7354e800b9daff.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Lisovenko / Paul Blottiere
-### Feature: Move feature now benefits from Advanced Digitizing
-Just move a feature using the new \"click - click ergonomy\" and use the advanced digitizing panel and shortcut to constraint angles, distances, exact XY.
+Tę funkcję opracowali Alexander Lisovenko / Paul Blottiere
+### Funkcja: Przesuwanie obiektów korzysta teraz z zaawansowanej digitalizacji
+Wystarczy przesunąć obiekt, korzystając z nowego sposobu obsługi \"kliknięcie - kliknięcie\", i użyć panelu zaawansowanej digitalizacji oraz skrótu klawiszowego, aby ustawić ograniczenia kątów, odległości i dokładnych współrzędnych XY.
 
-This feature was developed by Denis Rouzaud
-### Feature: Added functionality to copy/move feature to move feature map tool
-This allow to duplicate feature and move them in one move from a selected feature
+Tę funkcję opracował Denis Rouzaud
+### Funkcja: Dodano możliwość kopiowania/przesuwania obiektów w narzędziu przesuwania obiektów
+Pozwala to w jednej operacji zduplikować zaznaczony obiekt i przesunąć jego kopię
 
-![image88](images/entries/eea327329365ad80c7fc3363ad0fb455fc9d4335.png.400x300_q85_crop.webp)
+![obraz88](images/entries/eea327329365ad80c7fc3363ad0fb455fc9d4335.png.400x300_q85_crop.webp)
 
-This feature was developed by Denis Rouzaud
-### Feature: Tracing with offset
-You can now use the trace digitising tool with an offset as shown in the accompanying image.
+Tę funkcję opracował Denis Rouzaud
+### Funkcja: Trasowanie z odsunięciem
+Możesz teraz używać narzędzia digitalizacji przez trasowanie z odsunięciem, jak pokazano na załączonym obrazie.
 
-![image89](images/entries/974604dc8908668c2d727e12975707560cffb493.gif)
+![obraz89](images/entries/974604dc8908668c2d727e12975707560cffb493.gif)
 
-This feature was funded by [d.b.g. Datenbankgesellschaft mbH](http://www.datenbankgesellschaft.de/)
+Tę funkcję sfinansowała firma [d.b.g. Datenbankgesellschaft mbH](http://www.datenbankgesellschaft.de/)
 
-This feature was developed by [Martin Dobias](http://www.lutraconsulting.co.uk)
-### Feature: Overhaul of the Vertex tool
-The Node tool (now renamed to Vertex tool) has undergone a complete rework to make it more flexible. Some of the more important changes are:
-1. Instead of requiring users to first select a feature and then edit its vertices in the second step, the tool now capable of working with multiple features at the same time. It is therefore easy to select vertices from several features and move or delete them at once. If there is a need to constrain selection of vertices to just specific feature(s), it is possible to select the features with selection tool first - the vertex tool will only work with vertices from selected feature(s) in such cases.
-2. Instead of working just with the currently selected layer, the tool is now able to work with all layers that are in editing mode at the same time. Moving of features that logically belong together but are located in different layers has got much easier. Still, the current layer is respected if there are multiple choices when picking vertices.
-3. Features and their vertices get highlighted as the user moves the mouse pointer over them, giving better visual feedback.
-4. In QGIS 2.x the vertices would be moved by clicking a vertex, dragging it with the left mouse button still pressed and finally dropping them by releasing the mouse button. This behavior has been changed to \"click-click\" approach where user first clicks a vertex to pick it, then drag it without having any mouse buttons pressed and drop it by clicking again on the final destination. The arguments for this change were the following:
-5. it is easier to precisely place nodes (not having to apply force to the mouse button all the time)
-6. one does not move nodes inadvertently
-7. it is possible to cancel the operation
-8. it allows to pan the map by pressing space bar while the node is being moved
+Tę funkcję opracował [Martin Dobias](http://www.lutraconsulting.co.uk)
+### Funkcja: Gruntowna przebudowa narzędzia wierzchołków
+Narzędzie węzłów (obecnie przemianowane na narzędzie wierzchołków) zostało całkowicie przebudowane, aby zapewnić większą elastyczność. Oto niektóre z ważniejszych zmian:
+1. Zamiast wymagać od użytkownika najpierw zaznaczenia obiektu, a dopiero potem edycji jego wierzchołków, narzędzie pozwala teraz pracować z wieloma obiektami jednocześnie. Dzięki temu łatwo zaznaczyć wierzchołki kilku obiektów i przesunąć je lub usunąć za jednym razem. Jeśli trzeba ograniczyć zaznaczanie wierzchołków do konkretnych obiektów, można najpierw zaznaczyć te obiekty narzędziem zaznaczania — w takim przypadku narzędzie wierzchołków będzie działać tylko na wierzchołkach zaznaczonych obiektów.
+2. Zamiast działać tylko na aktualnie zaznaczonej warstwie, narzędzie może teraz pracować jednocześnie ze wszystkimi warstwami w trybie edycji. Przesuwanie obiektów, które są ze sobą logicznie powiązane, ale znajdują się na różnych warstwach, stało się znacznie łatwiejsze. Bieżąca warstwa jest jednak nadal uwzględniana, gdy podczas wskazywania wierzchołków istnieje kilka możliwości wyboru.
+3. Obiekty i ich wierzchołki są podświetlane, gdy użytkownik przesuwa nad nimi wskaźnik myszy, co zapewnia czytelniejszą informację wizualną.
+4. W QGIS 2.x wierzchołki przesuwało się przez kliknięcie wierzchołka, przeciągnięcie go z wciśniętym lewym przyciskiem myszy i upuszczenie przez zwolnienie przycisku. Ten sposób działania zmieniono na podejście \"kliknij-kliknij\", w którym użytkownik najpierw klika wierzchołek, aby go wskazać, następnie przeciąga go bez wciskania żadnego przycisku myszy i upuszcza, klikając ponownie w miejscu docelowym. Za tą zmianą przemawiały następujące argumenty:
+5. łatwiej jest precyzyjnie umieszczać węzły (bez konieczności ciągłego naciskania przycisku myszy)
+6. nie przesuwa się węzłów przypadkowo
+7. można anulować operację
+8. umożliwia przesuwanie mapy po naciśnięciu spacji podczas przesuwania węzła
 
-See <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/69> for more information.
+Więcej informacji: <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/69>.
 
-![image90](images/entries/c2761555d13be6b8a1893da2bd3240dd6343c9a6.gif)
+![obraz90](images/entries/c2761555d13be6b8a1893da2bd3240dd6343c9a6.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Tę funkcję sfinansował [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Vertex tool: mid-point markers to add vertices
-The improved vertex tool now also displays extra markers on the mid-point of line segments of features. Clicking such marker results in addition of a new vertex. The existing way of adding vertices by double-clicking segments has been kept.
+Tę funkcję opracował [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Funkcja: Narzędzie wierzchołków: znaczniki w środkach segmentów do dodawania wierzchołków
+Ulepszone narzędzie wierzchołków wyświetla teraz także dodatkowe znaczniki w środkach segmentów linii obiektów. Kliknięcie takiego znacznika dodaje nowy wierzchołek. Zachowano dotychczasowy sposób dodawania wierzchołków przez dwukrotne kliknięcie segmentu.
 
-![image91](images/entries/b47f105d5ea3ecf5176a8296cc386c65bce21da7.gif)
+![obraz91](images/entries/b47f105d5ea3ecf5176a8296cc386c65bce21da7.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Tę funkcję sfinansował [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Vertex tool: continue line
-When editing linestring geometries with the vertex tool, moving the mouse towards the first or the last vertex will display an extra marker just next to the endpoint. Clicking the marker will add a vertex at the end of the geometry.
+Tę funkcję opracował [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Nowość: Narzędzie edycji wierzchołków: kontynuowanie linii
+Podczas edycji geometrii liniowych narzędziem edycji wierzchołków zbliżenie kursora myszy do pierwszego lub ostatniego wierzchołka spowoduje wyświetlenie dodatkowego znacznika tuż obok punktu końcowego. Kliknięcie znacznika doda wierzchołek na końcu geometrii.
 
-![image92](images/entries/b355e0701d6b395d25a965cc7d31b9f8acce49d7.gif)
+![obraz92](images/entries/b355e0701d6b395d25a965cc7d31b9f8acce49d7.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Tę funkcję sfinansował [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Vertex tool: support for advanced digitizing panel
-The advanced digitizing panel now works also with the vertex tool - it is possible to enter coordinates of new or existing vertices in the panel just like in other digitizing map tools.
+Tę funkcję opracował [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Nowość: Narzędzie edycji wierzchołków: obsługa panelu zaawansowanej digitalizacji
+Panel zaawansowanej digitalizacji działa teraz również z narzędziem edycji wierzchołków – można w nim wprowadzać współrzędne nowych lub istniejących wierzchołków, tak jak w innych narzędziach digitalizacji na mapie.
 
-![image93](images/entries/297f18356a626066332b4c28e13ce4c94bb70166.gif)
+![obraz93](images/entries/297f18356a626066332b4c28e13ce4c94bb70166.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Tę funkcję sfinansował [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Data Management
-### Feature: Pan to current feature in attribute table
-![image94](images/entries/2f488f086cb64fb0394d1848b4a41f28f80a2adf.gif)
+Tę funkcję opracował [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+## Zarządzanie danymi
+### Nowość: Przesuwanie mapy do bieżącego obiektu w tabeli atrybutów
+![obraz94](images/entries/2f488f086cb64fb0394d1848b4a41f28f80a2adf.gif)
 
-This feature was developed by Marco Hugentobler
-### Feature: Map of CRS-extent in Project properties
-![image95](images/entries/d56d5d68aff5b7f10999751041490769b79e619d.png.400x300_q85_crop.webp)
-### Feature: Auxiliary Storage Support
-A new tab is available in vector layer properties to manage auxiliary storage :
+Tę funkcję opracował Marco Hugentobler
+### Nowość: Mapa zasięgu układu współrzędnych we właściwościach projektu
+![obraz95](images/entries/d56d5d68aff5b7f10999751041490769b79e619d.png.400x300_q85_crop.webp)
+### Nowość: Obsługa pamięci zewnętrznej
+We właściwościach warstwy wektorowej dostępna jest nowa zakładka do zarządzania pamięcią zewnętrzną :
 
-A new action *Store data in the project* is available in the data defined menu providing an easy way to manage auxiliary data for a property :
+W menu definiowania na podstawie danych dostępna jest nowa akcja *Przechowuj dane w projekcie*, która ułatwia zarządzanie danymi pomocniczymi dla danej właściwości :
 
-Auxiliary data is stored in a sqlite database and managed thanks to the OGR data provider (instead of the spatialite provider) to keep as small as possible the database file. This database file (with extension *.qgd*) is either saved just next to the project file or directly embedded within the new *.qgz* format.
+Dane pomocnicze są przechowywane w bazie danych sqlite i zarządzane za pomocą dostawcy danych OGR (zamiast dostawcy SpatiaLite), aby plik bazy danych był jak najmniejszy. Ten plik bazy danych (z rozszerzeniem *.qgd*) jest zapisywany tuż obok pliku projektu lub osadzany bezpośrednio w nowym formacie *.qgz*.
 
-See the original [pull request](https://github.com/qgis/QGIS/pull/5086) and this article [which explains more](http://oslandia.com/en/2017/10/17/auxiliary-storage-support-in-qgis-3/)
+Zobacz pierwotną [propozycję zmian](https://github.com/qgis/QGIS/pull/5086) oraz artykuł, [który wyjaśnia więcej](http://oslandia.com/en/2017/10/17/auxiliary-storage-support-in-qgis-3/)
 
-![image96](images/entries/f0fded6f5276d4b7e51b11834bad3d615e2b4f2d.png.400x300_q85_crop.webp)
+![obraz96](images/entries/f0fded6f5276d4b7e51b11834bad3d615e2b4f2d.png.400x300_q85_crop.webp)
 
-This feature was developed by [Paul Blottiere / Oslandia](http://oslandia.com/)
-### Feature: Metadata overhaul
-The metadata system in QGIS has been overhauled. In QGIS 3.0 we introduce our own internal, formalised metadata schema which is separate from the QGIS project file format. We introduce new API capabilities for reading and writing metadata for layers. We have separated the display of metatadata from the editing and have added a new metadata editing tool. Metadata are currently saved in the project file. It can also be saved as an XML file alongside file based layers or in a local sqlite database for remote layers (e.g. PostGIS).
+Tę funkcję opracował [Paul Blottiere / Oslandia](http://oslandia.com/)
+### Funkcja: Przebudowa systemu metadanych
+System metadanych w QGIS został przebudowany. W QGIS 3.0 wprowadzamy własny wewnętrzny, sformalizowany schemat metadanych, niezależny od formatu pliku projektu QGIS. Wprowadzamy nowe możliwości API w zakresie odczytu i zapisu metadanych warstw. Oddzieliliśmy wyświetlanie metadanych od ich edycji i dodaliśmy nowe narzędzie do edycji metadanych. Metadane są obecnie zapisywane w pliku projektu. Można je również zapisać w pliku XML obok warstw opartych na plikach lub w lokalnej bazie danych sqlite w przypadku warstw zdalnych (np. PostGIS).
 
-you can read more about the design considerations adopted in this work by referring to the QGIS Enhancement Proposal (QEP) - [QEP-92](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/91)
+więcej o założeniach projektowych przyjętych w tych pracach można przeczytać w propozycji udoskonalenia QGIS (QEP) – [QEP-92](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/91)
 
-Please note this is the first phase in the development of a complete and standards compliant metadata infrastructure for QGIS. We are seeking further funding to implement a more complete implementation for the metadata system - see [this document](https://docs.google.com/document/d/1twE8J345Sz1rk1z34672eqlEiL2mJT4bZbuF5oRTCoM/edit?usp=sharing) for details of future planned work packages that need funding.
+Należy pamiętać, że jest to pierwszy etap tworzenia kompletnej i zgodnej ze standardami infrastruktury metadanych dla QGIS. Poszukujemy dalszego finansowania, aby wdrożyć pełniejszy system metadanych – szczegóły planowanych pakietów prac, które wymagają finansowania, można znaleźć w [tym dokumencie](https://docs.google.com/document/d/1twE8J345Sz1rk1z34672eqlEiL2mJT4bZbuF5oRTCoM/edit?usp=sharing).
 
-The specification for the QGIS metadata schema is [here](https://github.com/qgis/QGIS/blob/master/resources/qgis-resource-metadata.xsd).
+Specyfikacja schematu metadanych QGIS jest dostępna [tutaj](https://github.com/qgis/QGIS/blob/master/resources/qgis-resource-metadata.xsd).
 
-The primary funder for this work was [The WorldBank/GFDRR](https://www.gfdrr.org) with supporting funding provided by [NINA](https://www.nina.no/english).
+Głównym podmiotem finansującym te prace był [Bank Światowy/GFDRR](https://www.gfdrr.org), a dodatkowe środki zapewniła [NINA](https://www.nina.no/english).
 
-![image97](images/entries/a26adc99ea62733e65222769095537e3be3fb29a.png.400x300_q85_crop.webp)
+![obraz97](images/entries/a26adc99ea62733e65222769095537e3be3fb29a.png.400x300_q85_crop.webp)
 
-This feature was funded by [WorldBank/GFDRR](http://gfdrr.org)
+Tę funkcję sfinansował [Bank Światowy/GFDRR](http://gfdrr.org)
 
-This feature was developed by [Kartoza and collaborators](http://kartoza.com)
-### Feature: Unified data source manager dialog
-A single unified dialog to handle data source management and layers loading.
+Tę funkcję opracowali [Kartoza i współpracownicy](http://kartoza.com)
+### Funkcja: Ujednolicone okno dialogowe menedżera źródeł danych
+Jedno ujednolicone okno dialogowe do zarządzania źródłami danych i wczytywania warstw.
 
-![image98](images/entries/3d6a40ee709ca4f18d8532291f3cbc97997f1932.gif)
+![obraz98](images/entries/3d6a40ee709ca4f18d8532291f3cbc97997f1932.gif)
 
-This feature was funded by Boundless
+Tę funkcję sfinansowała firma Boundless
 
-This feature was developed by [Alessandro Pasotti](https://www.itopen.it)
-### Feature: OSM Downloader tool removed
-We have removed the OSM downloader tool that was provided in 2.x releases of QGIS. We encourage you to rather use the QuickOSM plugin which has been ported to QGIS 3.0.
-## Forms and Widgets
-### Feature: Allow controlling labels for individual edit widgets
-In the drag and drop designer, a double click on an item will allow controlling if the label should be shown for each item individually.
+Tę funkcję opracował [Alessandro Pasotti](https://www.itopen.it)
+### Funkcja: Usunięcie narzędzia do pobierania danych OSM
+Usunęliśmy narzędzie do pobierania danych OSM dostępne w wydaniach QGIS 2.x. Zachęcamy do korzystania zamiast niego z wtyczki QuickOSM, którą dostosowano do QGIS 3.0.
+## Formularze i widżety
+### Funkcja: Sterowanie etykietami poszczególnych widżetów edycji
+W projektancie typu „przeciągnij i upuść” dwukrotne kliknięcie elementu pozwoli określić dla każdego elementu osobno, czy ma być wyświetlana jego etykieta.
 
-This feature was developed by Matthias Kuhn
-### Feature: Allow configuring link/unlink feature buttons on relation editor widget
-This feature was developed by Matthias Kuhn
-### Feature: conditional visibility for tabs and groupboxes
-This adds a new configuration option to conditionally show or hide tabs and groupboxes in drag and drop designer forms. Configuration is done via a double click in the designer tree in the fields configuration interface. An expression can be entered to control the visibility. The expression will be re-evaluated everytime values in the form change and the tab or groupbox shown/hidden accordingly.
+Tę funkcję opracował Matthias Kuhn
+### Funkcja: Możliwość konfigurowania przycisków łączenia i odłączania obiektów w widżecie edytora relacji
+Tę funkcję opracował Matthias Kuhn
+### Funkcja: Warunkowa widoczność zakładek i ramek grupujących
+Dodano nową opcję konfiguracji umożliwiającą warunkowe wyświetlanie lub ukrywanie zakładek i ramek grupujących w formularzach tworzonych metodą „przeciągnij i upuść”. Konfigurację otwiera się dwukrotnym kliknięciem w drzewie projektanta w interfejsie konfiguracji pól. Można wprowadzić wyrażenie sterujące widocznością. Wyrażenie będzie obliczane ponownie przy każdej zmianie wartości w formularzu, a zakładka lub ramka grupująca będzie odpowiednio wyświetlana lub ukrywana.
 
-This feature was developed by Matthias Kuhn
-### Feature: Smarter default edit widgets with plugins to pick them
-Now the widgets can give a score on how well they could handle the type of a field. Leading to better default widgets.
+Tę funkcję opracował Matthias Kuhn
+### Funkcja: Inteligentniejsze domyślne widżety edycji i wtyczki do ich wyboru
+Widżety mogą teraz określać punktowo, jak dobrze nadają się do obsługi danego typu pola. Pozwala to lepiej dobierać domyślne widżety.
 
-Additionally, plugins can be added to choose a widget type in function of external information. One of them uses a table in PostgreSQL, allowing to specify the widget type and configuration to use for each field.
+Dodatkowo można dodawać wtyczki wybierające typ widżetu na podstawie informacji zewnętrznych. Jedna z nich korzysta z tabeli w PostgreSQL, umożliwiając określenie typu i konfiguracji widżetu dla każdego pola.
 
-Automatically pick RelationReference widgets for foreign keys.
+Automatycznie wybieraj widżety RelationReference dla kluczy obcych.
 
-This feature was developed by Patrick Valsecchi
-### Feature: Field constraints can be enforced or not
-Non-enforced constraints just show a warning to the user, but do not prevent committing the feature. Enforced constraints block users from committing non compliant features. So we have soft warnings now! Any constraints detected by the provider are always enforced.
+Tę funkcję opracował Patrick Valsecchi
+### Funkcja: Ograniczenia pól mogą być wymuszane lub nie
+Niewymuszane ograniczenia jedynie wyświetlają użytkownikowi ostrzeżenie, ale nie uniemożliwiają zatwierdzenia obiektu. Wymuszane ograniczenia blokują zatwierdzanie obiektów, które ich nie spełniają. Mamy więc teraz ostrzeżenia nieblokujące! Wszelkie ograniczenia wykryte przez dostawcę danych są zawsze wymuszane.
 
-![image99](images/entries/da468dc209eb7e7da3696ee26850af6b9017312c.png.400x300_q85_crop.webp)
+![obraz99](images/entries/da468dc209eb7e7da3696ee26850af6b9017312c.png.400x300_q85_crop.webp)
 
-This feature was funded by OpenGIS.ch
+Tę funkcję sfinansowało OpenGIS.ch
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add layer scoped actions
-Within the attribute table, there is a new button to trigger actions which are not based on individual features but instead on the whole layer. Normally they will perform actions based on all features or the selection.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dodano akcje na poziomie warstwy
+W tabeli atrybutów pojawił się nowy przycisk do uruchamiania akcji, które nie dotyczą pojedynczych obiektów, lecz całej warstwy. Zazwyczaj akcje te będą wykonywane na wszystkich obiektach lub na zaznaczeniu.
 
-This feature was developed by Matthias Kuhn
-### Feature: Show field values in autocompleter in form filter mode
-The autocompleter is nicely updated in the background so that the gui remains nice and responsive, even if there\'s millions of records in the associated table.
+Tę funkcję opracował Matthias Kuhn
+### Funkcja: Wyświetlanie wartości pól w mechanizmie autouzupełniania w trybie filtrowania za pomocą formularza
+Mechanizm autouzupełniania jest sprawnie aktualizowany w tle, dzięki czemu interfejs działa płynnie i szybko reaguje, nawet jeśli powiązana tabela zawiera miliony rekordów.
 
-It\'s now used as a search widget for text fields, so can be seen in the browser window if you set the filter to a text field, or if you launch the form based select/filter by selecting a layer and pressing F3.
+Jest teraz używany jako widżet wyszukiwania dla pól tekstowych, więc pojawia się w oknie przeglądarki po ustawieniu filtra na pole tekstowe lub po uruchomieniu zaznaczania/filtrowania za pomocą formularza przez wybranie warstwy i naciśnięcie F3.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add zoom to features and flash features shortcuts in select by form dialog
-Allows very quick navigation and identification of features which match the criteria in the form
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dodanie skrótów do powiększania do obiektów i ich migania w oknie dialogowym zaznaczania za pomocą formularza
+Umożliwia bardzo szybkie przechodzenie do obiektów spełniających kryteria formularza i ich identyfikację
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add between/not between to numerical fields in select by form
-![image100](images/entries/4bfb34794edbff35e6336c165993278e9a515644.jpeg.400x300_q85_crop.webp)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dodanie operatorów „pomiędzy” i „nie pomiędzy” dla pól liczbowych przy zaznaczaniu za pomocą formularza
+![obraz100](images/entries/4bfb34794edbff35e6336c165993278e9a515644.jpeg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
 ## Legenda warstwy
-### Feature: Hide Deselected Layers action
-Allows you to quickly hide all deselected layers. This is very handy when you have a large project and want to quickly hide all except for a couple of layers
+### Funkcja: Akcja „Ukryj niezaznaczone warstwy”
+Pozwala szybko ukryć wszystkie niezaznaczone warstwy. Jest to bardzo przydatne, gdy masz duży projekt i chcesz szybko ukryć wszystkie warstwy poza kilkoma
 
-![image101](images/entries/a8419d6027de9351afa6f8a99700509b24cc7418.png.400x300_q85_crop.webp)
+![obraz101](images/entries/a8419d6027de9351afa6f8a99700509b24cc7418.png.400x300_q85_crop.webp)
 
-This feature was funded by [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
+Tę funkcję sfinansowała firma [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Change of ergonomy of the visibility of layers inside groups
-- Checking/unchecking a group doesn\'t change the check state of its children. A node is visible if and only if it is checked and all its parents too.
-- There is no more a semi-checked state for a group
-- **Ctrl-clic** on a unchecked group will check the group and all its descendants.
-- Clic on a unchecked layer will check the lager and all its parents.
-- Ctrl-clic on a checked group will uncheck the group and all its descendants.
-- Ctrl-clic on a checked layer will uncheck the layer and all its parents.
-- Those actions are available in contextual menu items in the tree view.
-- Invisible layers because they or their parent(s) is unchecked are greyed out.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Zmiana obsługi widoczności warstw w grupach
+- Zaznaczenie lub odznaczenie grupy nie zmienia stanu zaznaczenia jej elementów podrzędnych. Węzeł jest widoczny wtedy i tylko wtedy, gdy jest zaznaczony i wszystkie jego elementy nadrzędne również są zaznaczone.
+- Grupa nie ma już stanu częściowego zaznaczenia
+- **Kliknięcie z klawiszem Ctrl** niezaznaczonej grupy zaznaczy grupę i wszystkie jej elementy potomne.
+- Kliknięcie niezaznaczonej warstwy zaznaczy warstwę i wszystkie jej elementy nadrzędne.
+- Kliknięcie z klawiszem Ctrl zaznaczonej grupy odznaczy grupę i wszystkie jej elementy potomne.
+- Kliknięcie z klawiszem Ctrl zaznaczonej warstwy odznaczy warstwę i wszystkie jej elementy nadrzędne.
+- Te działania są dostępne w menu kontekstowym w widoku drzewa.
+- Warstwy niewidoczne z powodu niezaznaczenia ich samych lub ich elementów nadrzędnych są wyszarzone.
 
-This feature was developed by Even Rouault
+Tę funkcję opracował Even Rouault
 ## Wydruki map
-### Feature: Control over drawing of composer table grid horizontal & vertical lines
-It is now possible to independently control horizontal and vertical line rendering of composer table items. This added flexibility expends the styling possibilities of this item directly within QGIS.
+### Funkcja: Kontrola nad rysowaniem poziomych i pionowych linii siatki tabeli w układzie wydruku
+Można teraz niezależnie sterować renderowaniem poziomych i pionowych linii tabel w układzie wydruku. Ta dodatkowa elastyczność poszerza możliwości stylizacji tego elementu bezpośrednio w QGIS.
 
-![image102](images/entries/ac1b2079c9e6c19747322d246d666df7e3c4ac0d.jpg.400x300_q85_crop.webp)
+![obraz102](images/entries/ac1b2079c9e6c19747322d246d666df7e3c4ac0d.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Drag qpt to QGIS to create new composer from template
-This feature was funded by [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Przeciągnij qpt do QGIS, aby utworzyć nowy układ wydruku z szablonu
+Tę funkcję sfinansowała firma [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Allow customization of line spacing for composer legend item labels
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Allow choice of CRS for map items
-This allows the CRS for map items to differ from the canvas/project CRS. It also allows different map items to have different CRS, eg an overview map can be set to a different CRS to the main map.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dostosowywanie odstępów między wierszami etykiet legendy w kompozytorze wydruków
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Wybór układu współrzędnych dla elementów mapy
+Pozwala to ustawić dla elementów mapy układ współrzędnych inny niż układ widoku mapy/projektu. Umożliwia także przypisanie różnym elementom mapy różnych układów współrzędnych, np. mapa podglądu może mieć inny układ współrzędnych niż mapa główna.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Holding shift while drawing polyline/polygon constrains line angles
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Przytrzymanie klawisza Shift podczas rysowania polilinii/poligonu ogranicza kąty linii
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: More data definable controls
-Item **frame** and **background colors** Data defined **svg colors and outline width for composer picture items** (Especially useful when the picture is showing a north arrow!) Data defined **legend titles and column count** Data defined **scalebar colors and line width**
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Więcej ustawień definiowanych na podstawie danych
+Kolory **ramki** i **tła** elementu. Definiowane na podstawie danych **kolory SVG i szerokość obrysu elementów obrazu w kompozytorze wydruków** (szczególnie przydatne, gdy obraz przedstawia strzałkę północy!). Definiowane na podstawie danych **tytuły legendy i liczba kolumn**. Definiowane na podstawie danych **kolory podziałki i szerokość linii**.
 
-This feature was funded by QGIS Grant Program
+Tę funkcję sfinansowano w ramach programu grantowego QGIS
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Map Composer Overhaul
-This is a major rework to how compositions are managed in the code of QGIS.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Gruntowna przebudowa kompozytora wydruków
+To gruntowna przebudowa sposobu zarządzania układami wydruku w kodzie QGIS.
 
-Highlights are:
-- A new QgsLayoutManager class which is used for storage and serializing/deserializing of compositions. A QgsLayoutManager is attached to QgsProject. This allows core code to access the compositions attached to a project. All handling of compositions has been moved from app to core, making it easy for server (and other non-app based projects. QField/roam?) to access project compositions without resorting to fragile xml parsing.
-- Composer windows are created on demand and destroyed on close. This avoids the heavy requirement of creating all composer windows and widgets for every single composer item when loading projects. **It was the main reason loading projects with compositions were so slow previously**. Now, composer windows are created only when the window is opened and destroyed when the window is closed. Composer item configuration widgets are also only created on demand (when an item is selected) instead of precreating all widgets.
-- A side benefit of destroying composer windows on close is that **we now no longer suffer from a Qt bug** which blocked use of floating docks in composer windows. Now you can float the item/composition/etc panels! Much nicer for full screen working with compositions on multi-monitor setups.
-- **Reworked API for working with composers through iface**. Since composer windows don\'t exist unless they are currently open, all the iface methods for interacting with composers have been redone to make it clear that they only apply to open windows. Additionally, a simple composer interface which provides a stable API for plugins and scripts to work with composer windows has been added. Very basic for now, but in future we can extend with more hooks to allow plugins to interact with composer windows.
-- Lots of code cleanups and removal
+Najważniejsze zmiany:
+- Nowa klasa QgsLayoutManager służąca do przechowywania oraz serializacji/deserializacji układów wydruku. Obiekt QgsLayoutManager jest powiązany z QgsProject. Umożliwia to kodowi rdzenia dostęp do układów wydruku powiązanych z projektem. Całą obsługę układów wydruku przeniesiono z części aplikacyjnej do rdzenia, co ułatwia serwerowi (i innym projektom nieopartym na części aplikacyjnej — QField/roam?) dostęp do układów wydruku projektu bez uciekania się do podatnego na błędy parsowania XML.
+- Okna kompozytora wydruków są tworzone na żądanie i niszczone przy zamykaniu. Pozwala to uniknąć kosztownego tworzenia wszystkich okien kompozytora i widżetów dla każdego elementu układu wydruku podczas wczytywania projektów. **To był główny powód, dla którego wczytywanie projektów z układami wydruku trwało wcześniej tak długo**. Teraz okna kompozytora są tworzone dopiero przy otwieraniu i niszczone przy zamykaniu. Widżety konfiguracji elementów układu wydruku również są tworzone tylko na żądanie (po zaznaczeniu elementu), zamiast tworzenia wszystkich widżetów z wyprzedzeniem.
+- Dodatkową korzyścią z niszczenia okien kompozytora przy zamykaniu jest to, że **nie odczuwamy już skutków błędu Qt**, który uniemożliwiał korzystanie z odłączanych paneli w oknach kompozytora. Teraz możesz odłączać panele elementu, układu wydruku itd.! Dzięki temu praca z układami wydruku na pełnym ekranie w konfiguracjach wielomonitorowych jest znacznie wygodniejsza.
+- **Przebudowane API do pracy z kompozytorami wydruków za pośrednictwem iface**. Ponieważ okna kompozytora istnieją tylko wtedy, gdy są otwarte, wszystkie metody iface służące do interakcji z kompozytorami zostały przebudowane, aby jasno wskazywały, że dotyczą wyłącznie otwartych okien. Dodano też prosty interfejs kompozytora, który udostępnia stabilne API do pracy z jego oknami we wtyczkach i skryptach. Na razie jest bardzo podstawowy, ale w przyszłości możemy go rozszerzyć o kolejne punkty zaczepienia umożliwiające wtyczkom interakcję z oknami kompozytora.
+- Liczne porządki w kodzie i usunięcie wielu jego fragmentów
 
-More info at <https://north-road.com/qgis-layout-and-reporting-engine-campaign/>
+Więcej informacji na <https://north-road.com/qgis-layout-and-reporting-engine-campaign/>
 
-![image103](images/entries/fa298be4fea348f58b9bd2f4bea30f2e7f1c2ee5.png.400x300_q85_crop.webp)
+![obraz103](images/entries/fa298be4fea348f58b9bd2f4bea30f2e7f1c2ee5.png.400x300_q85_crop.webp)
 
-This feature was funded by The Swiss QGIS User Group and many more!
+Tę funkcję sfinansowała Szwajcarska Grupa Użytkowników QGIS oraz wielu innych darczyńców!
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Analysis Tools
-### Feature: Raster unique values count for processing
+Tę funkcję opracował [Nyall Dawson (North Road)](http://north-road.com)
+## Narzędzia analizy
+### Funkcja: Zliczanie unikalnych wartości rastra w narzędziach przetwarzania
 <http://imhere-asia.com/blog/post/qgis-raster-layer-unique-values-count>
 
-This feature was developed by <http://imhere-asia.com/>
+Autor tej funkcji: <http://imhere-asia.com/>
 ## Processing
-### Feature: New algorithm for offsetting lines
-This feature was funded by [North Road](https://north-road.com/)
+### Funkcja: Nowy algorytm przesuwania linii
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New algorithm for single sided buffers
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy algorytm tworzenia buforów jednostronnych
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add choice of simplification method to simplify
-This change allows users to choose which method to use when running the simplify geometries algorithm, with choices of the existing distance based (Douglas Peucker) algorithm, area based (Visvalingam) algorithm and snap-to-grid.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dodanie wyboru metody w algorytmie upraszczania
+Ta zmiana pozwala użytkownikom wybrać metodę podczas uruchamiania algorytmu upraszczania geometrii. Do wyboru są: dotychczasowy algorytm oparty na odległości (Douglas Peucker), algorytm oparty na powierzchni (Visvalingam) oraz przyciąganie do siatki.
 
-Visvaligam in particular usually results in more cartographically pleasing simplification over the standard distance based methods.
+W szczególności metoda Visvalingama zwykle daje uproszczenie korzystniejsze pod względem kartograficznym niż standardowe metody oparte na odległości.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: support for output geometry types in models
-Model child algorithm inputs are now filtered to only those which generate applicable geometry types for the input to another child algorithm
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Obsługa wyjściowych typów geometrii w modelach
+Dane wejściowe algorytmów potomnych w modelu są teraz filtrowane tak, aby uwzględniać tylko te, które generują typy geometrii odpowiednie jako dane wejściowe innego algorytmu potomnego
 
-This feature was developed by Alexander Bruy
-### Feature: Angle threshold for smooth algorithm
-Add option to QgsGeometry::smooth to not smooth segments shorter than a certain threshold or sharp corners with an angle exceeding a threshold
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Próg kąta w algorytmie wygładzania
+Dodaj do QgsGeometry::smooth opcję pomijania wygładzania segmentów krótszych niż określony próg lub ostrych narożników o kącie przekraczającym wartość progową
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Better support for Z/M dimensions and curved geometries
-Many more algorithms now respect Z/M values and do not discard this information, and additionally many algorithms now correctly maintain curved geometries without forced segmentization of these geometries.
-### Feature: Raster analysis algorithms added to Processing
-The following algorithms were added to Processing from the Raster Analysis plugin:
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Lepsza obsługa wymiarów Z/M i geometrii krzywych
+Znacznie więcej algorytmów uwzględnia teraz wartości Z/M i nie odrzuca tych informacji, a ponadto wiele algorytmów poprawnie zachowuje geometrie krzywoliniowe bez wymuszania ich segmentyzacji.
+### Funkcja: Algorytmy analizy rastrów dodane do modułu Processing
+Do modułu Processing dodano następujące algorytmy z wtyczki Analiza rastra:
 - Ekspozycja
 - Nachylenie
 - Szorstkość
 - Cieniowanie (hillshade)
 - Relief
 
-Now these algorithms can be used in scripts, models and for batch processing.
+Teraz można używać tych algorytmów w skryptach, modelach i do przetwarzania wsadowego.
 
-![image104](images/entries/f5980f4840b9c822e5a228ec03da59168cd9c5e9.png.400x300_q85_crop.webp)
+![obraz104](images/entries/f5980f4840b9c822e5a228ec03da59168cd9c5e9.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: New algorithm to extract specific nodes
-This algorithm allows you to extract specific nodes from geometries. Eg you can extract the first or last node in the geometry.
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Nowy algorytm wyodrębniania określonych węzłów
+Ten algorytm umożliwia wyodrębnianie określonych węzłów z geometrii. Można na przykład wyodrębnić pierwszy lub ostatni węzeł geometrii.
 
-The algorithm accepts a comma separated list of node indices to extract, eg 0 = first node, 1 = second node, etc. Negative indices can be used to extract nodes from the end of the geometry. Eg -1 = last node, -2 = second last node.
+Algorytm przyjmuje rozdzieloną przecinkami listę indeksów węzłów do wyodrębnienia, np. 0 = pierwszy węzeł, 1 = drugi węzeł itd. Indeksy ujemne pozwalają wyodrębniać węzły od końca geometrii. Na przykład -1 = ostatni węzeł, -2 = przedostatni węzeł.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Expose zonal statistics from Zonal statistics plugin in toolbox
-This feature was developed by Alexander Bruy
-### Feature: Add a spatialite execute SQL algorithm
-This feature was developed by Mathieu Pellerin
-### Feature: New algorithm to extend lines
-Allows extending linestrings by a set distance at the start and end of the line
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Udostępnienie statystyk strefowych z wtyczki Statystyki strefowe w panelu narzędzi
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Dodanie algorytmu wykonywania poleceń SQL w SpatiaLite
+Tę funkcję opracował Mathieu Pellerin
+### Funkcja: Nowy algorytm wydłużania linii
+Umożliwia wydłużanie linii o określoną odległość na ich początku i końcu
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New extract by expression algorithm
-Filters an input layer by expression
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy algorytm wyodrębniania według wyrażenia
+Filtruje warstwę wejściową według wyrażenia
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add import into spatialite algorithm
-This feature was developed by Mathieu Pellerin
-### Feature: Interpolation algorithms
-Expose IDW and TIN interpolation from Interpolation plugin in toolbox
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dodanie algorytmu importu do SpatiaLite
+Tę funkcję opracował Mathieu Pellerin
+### Funkcja: Algorytmy interpolacji
+Udostępniono interpolację IDW i TIN z wtyczki Interpolacja w panelu narzędzi
 
-Interpolation plugin has been removed as a result
+W związku z tym usunięto wtyczkę Interpolacja
 
-This feature was developed by Alexander Bruy
-### Feature: New algorithm to compute geometry by expression
-This algorithm updates existing geometries (or creates new geometries) for input features by use of a QGIS expression. This allows complex geometry modifications which can utilise all the flexibility of the QGIS expression engine to manipulate and create geometries for output features.
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Nowy algorytm obliczania geometrii na podstawie wyrażenia
+Ten algorytm aktualizuje istniejące geometrie (lub tworzy nowe geometrie) obiektów wejściowych za pomocą wyrażenia QGIS. Pozwala to na złożone modyfikacje geometrii, które mogą wykorzystywać pełną elastyczność silnika wyrażeń QGIS do modyfikowania i tworzenia geometrii obiektów wyjściowych.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Snap geometries to layer algorithm
-Port the Geometry Snapper plugin to processing
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Algorytm przyciągania geometrii do warstwy
+Przeniesiono wtyczkę Geometry Snapper do narzędzi przetwarzania
 
-Snap geometries algorithm allows snapping to other layer types, supports point/line layers
+Algorytm przyciągania geometrii umożliwia przyciąganie do innych typów warstw, obsługuje warstwy punktowe i liniowe
 
-Snap to layer algorithm accepts a mode parameter. With a new option to prefer to snap to closest point on geometry. The old behaviour was to prefer to snap to nodes, even if a node was further from the input geometry than a segment. The new option allows you to snap geometries to the closest point, regardless of whether it\'s a node or segment.
+Algorytm przyciągania do warstwy przyjmuje parametr trybu. Dostępna jest nowa opcja preferowania przyciągania do najbliższego punktu na geometrii. Wcześniej preferowane było przyciąganie do węzłów, nawet jeśli węzeł znajdował się dalej od geometrii wejściowej niż segment. Nowa opcja pozwala przyciągać geometrie do najbliższego punktu, niezależnie od tego, czy jest to węzeł, czy punkt na segmencie.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New input type for expressions
-This adds a new input type for expression inputs. Expression inputs can be linked to a parent layer so that the builder shows the correct fields and layer variables.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy typ wejścia dla wyrażeń
+Dodaje nowy typ wejścia przeznaczony do wprowadzania wyrażeń. Wejścia wyrażeń można powiązać z warstwą nadrzędną, aby kreator wyświetlał odpowiednie pola i zmienne warstwy.
 
-It\'s designed to be used when an algorithm specifically requires an expression, eg Select by Expression and Extract by Expression.
+Jest przeznaczony do stosowania wtedy, gdy algorytm wymaga właśnie wyrażenia, np. Zaznacz według wyrażenia i Wyodrębnij według wyrażenia.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: SplitWithLines
-Rename algorithm SplitLinesWithLines to SplitWithLines Accept polygon as input, too Use only selected lines to split with (if processing is set to use selection only) Issue log message if trying to split multi geometries Update help
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: SplitWithLines
+Zmień nazwę algorytmu SplitLinesWithLines na SplitWithLines. Przyjmuj również poligony jako dane wejściowe. Używaj do podziału tylko zaznaczonych linii (jeśli przetwarzanie jest ustawione na używanie wyłącznie zaznaczenia). Zapisuj komunikat w dzienniku przy próbie podziału geometrii wieloczęściowych. Zaktualizuj pomoc.
 
-This feature was developed by Bernhard Ströbl
-### Feature: Pole of inaccessibility algorithm
-Implements a processing algorithm to calculate the pole of inaccessibility for a surface, which is the most distant internal point from the boundary of the surface. This function uses the \'polylabel\' algorithm (Vladimir Agafonkin, 2016), which is an iterative approach guaranteed to find the true pole of inaccessibility within a specified tolerance. More precise tolerances require more iterations and will take longer to calculate.
+Tę funkcję opracował Bernhard Ströbl
+### Funkcja: Algorytm wyznaczania bieguna niedostępności
+Wprowadza algorytm przetwarzania do obliczania bieguna niedostępności powierzchni, czyli punktu w jej wnętrzu najbardziej oddalonego od jej granicy. Ta funkcja wykorzystuje algorytm \'polylabel\' (Vladimir Agafonkin, 2016), który stosuje podejście iteracyjne gwarantujące znalezienie rzeczywistego bieguna niedostępności w granicach określonej tolerancji. Mniejsze tolerancje wymagają większej liczby iteracji i wydłużają czas obliczeń.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Extract by attribute can extract for null/notnull values
-Adds support for filtering where an attribute value is null or not null
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Wyodrębnij według atrybutu umożliwia wyodrębnianie dla wartości null/notnull
+Dodaje obsługę filtrowania według tego, czy wartość atrybutu jest null, czy nie jest null
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Create attribute index algorithm
-Allows creation of an index on an attribute in a layer for faster attribute based filtering
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Algorytm tworzenia indeksu atrybutowego
+Umożliwia utworzenie indeksu dla atrybutu w warstwie w celu przyspieszenia filtrowania według atrybutów
 
-Support depends on the underlying data provider for the layer
+Obsługa zależy od dostawcy danych warstwy
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New \'drop geometries\' algorithm
-Simply removes any geometries from an input layer and returns the features with attributes only
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy algorytm \'usuń geometrie\'
+Po prostu usuwa wszystkie geometrie z warstwy wejściowej i zwraca obiekty zawierające wyłącznie atrybuty
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New universal \'basic stats for field\' algorithm
-Replaces the existing \'Basic Stats for Numeric Fields\' and \'Basic Stats for String Fields\' algorithms and adds support for date/time/datetime fields.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy uniwersalny algorytm \'podstawowe statystyki dla pola\'
+Zastępuje istniejące algorytmy \'Podstawowe statystyki dla pól liczbowych\' i \'Podstawowe statystyki dla pól tekstowych\' oraz dodaje obsługę pól daty/czasu/daty i czasu.
 
-Having a single unified algorithm allows more flexible models where a field type may not be known in advance.
+Jeden wspólny algorytm pozwala tworzyć bardziej elastyczne modele, w których typ pola może nie być z góry znany.
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Port heatmap plugin to processing algorithm
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Przekształcenie wtyczki mapy cieplnej w algorytm przetwarzania
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New algorithm to orthagonalize geometries
-Adds a new algorithm which tries to make angles in geometries either right angles or straight lines
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy algorytm ortogonalizacji geometrii
+Dodaje nowy algorytm, który próbuje tak zmienić kąty w geometriach, aby powstały kąty proste lub linie proste
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Network analysis algorithms
-add shortest path and service area algorithms to Processing
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Algorytmy analizy sieci
+dodano do modułu Przetwarzanie algorytmy najkrótszej drogi i obszaru obsługi
 
-also allow calculating shortest path from a point to all points in a layer, or from all points in a layer to an end point. And creating service areas for all points in a layer.
+umożliwiają również obliczanie najkrótszej drogi od punktu do wszystkich punktów w warstwie lub od wszystkich punktów w warstwie do punktu końcowego. A także tworzenie obszarów obsługi dla wszystkich punktów w warstwie.
 
-Roadgraph plugin has been removed as a result.
+W rezultacie usunięto wtyczkę Roadgraph.
 
-This feature was developed by Alexander Bruy
-### Feature: Export processing models as PDF/SVG
-In addition to exporting processing models as bitmap images, it is now possible to export processing models as resolution-independent PDFs and SVGs. This allows for high-resolution export of models which can be embedded into papers and books being published.
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Eksport modeli przetwarzania do formatów PDF/SVG
+Oprócz eksportowania modeli przetwarzania jako map bitowych można teraz eksportować je jako niezależne od rozdzielczości pliki PDF i SVG. Pozwala to eksportować modele w wysokiej rozdzielczości i osadzać je w publikowanych artykułach i książkach.
 
-![image105](images/entries/0ad81df99f01b91d2421263ad35fdc4430c483e0.jpg.400x300_q85_crop.webp)
+![obraz105](images/entries/0ad81df99f01b91d2421263ad35fdc4430c483e0.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: New algorithm to truncate tables
-Irretrievably deletes all features from a table\... use with caution!
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Nowy algorytm opróżniania tabel
+Nieodwracalnie usuwa wszystkie obiekty z tabeli\... używaj ostrożnie!
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Added 'invalid feature handling' option
-This feature was developed by Victor Olaya
-### Feature: Algorithm to fix invalid geometries using native makeValid() implementation
-This feature was developed by Alexander Bruy
-### Feature: Add search to Get Scripts and Models dialog
-This feature was developed by Alexander Bruy
-### Feature: Generic centroid algorithm
-Reworked centroid algorithm which handles non-polygon layers
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dodano opcję „obsługa nieprawidłowych obiektów”
+Tę funkcję opracował Victor Olaya
+### Funkcja: Algorytm naprawiania nieprawidłowych geometrii z użyciem natywnej implementacji makeValid()
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Dodano wyszukiwanie w oknie dialogowym „Pobierz skrypty i modele”
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Uniwersalny algorytm wyznaczania centroidów
+Przerobiony algorytm wyznaczania centroidów, który obsługuje warstwy inne niż poligonowe
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Improved Extract nodes algorithm
-Extract nodes algorithm now saves node index, distance along line and angle at node
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Ulepszony algorytm „Wyodrębnij węzły”
+Algorytm „Wyodrębnij węzły” zapisuje teraz indeks węzła, odległość wzdłuż linii i kąt w węźle
 
-This feature was funded by Andreas Neumann
+Tę funkcję sfinansował Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New algorithm for translating (moving) points
-Allows geometries to be shifted by a x/y displacement
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Nowy algorytm do translacji (przesuwania) punktów
+Umożliwia przesuwanie geometrii o zadane przesunięcie x/y
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Improved processing modeler window
-The processing modeler window has received a lot of attention for this release. Improvements include: - zoom controls in the window\'s toolbar - customization of inputs and algorithms panels\' location - panels can now float above the processing window
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Ulepszone okno projektanta modeli przetwarzania
+W tym wydaniu wiele uwagi poświęcono oknu projektanta modeli przetwarzania. Ulepszenia obejmują: - narzędzia zmiany powiększenia na pasku narzędzi okna - możliwość dostosowania położenia paneli wejść i algorytmów - panele mogą teraz unosić się nad oknem przetwarzania
 
-![image106](images/entries/d7d74d9113516f51289380755f1862324c83feb5.png.400x300_q85_crop.webp)
+![obraz106](images/entries/d7d74d9113516f51289380755f1862324c83feb5.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: New raster unique values report algorithm
-A new algorithm was added to processing which returns the count and area of each unique value within a given raster layer.
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Nowy algorytm tworzenia raportu unikalnych wartości rastra
+Do narzędzi przetwarzania dodano nowy algorytm, który zwraca liczbę wystąpień i powierzchnię każdej unikalnej wartości w danej warstwie rastrowej.
 
-![image107](images/entries/096af77b050265c85d7ee203c2ab4d974b8be126.jpg.400x300_q85_crop.webp)
+![obraz107](images/entries/096af77b050265c85d7ee203c2ab4d974b8be126.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Remove TauDEM provider from core Processing
-We have removed the TauDEM provider from processing.
+Tę funkcję opracował [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funkcja: Usunięcie dostawcy algorytmów TauDEM z podstawowego zestawu narzędzi przetwarzania
+Usunęliśmy dostawcę algorytmów TauDEM z narzędzi przetwarzania.
 
-![image108](images/entries/c48a25965a147b866502d10771bea3e831a4d28e.jpeg.400x300_q85_crop.webp)
-### Feature: Download a file from Processing
-Download a file from Processing. Query a remote API to get a geojson
+![obraz108](images/entries/c48a25965a147b866502d10771bea3e831a4d28e.jpeg.400x300_q85_crop.webp)
+### Funkcja: Pobieranie pliku z poziomu narzędzi przetwarzania
+Pobierz plik z poziomu narzędzi przetwarzania. Odpytaj zdalne API, aby uzyskać plik geojson
 
-This feature was developed by [Etienne Trimaille](https://github.com/Gustry)
-### Feature: Optimised points along geometry algorithm
-Supports also polygon geometries, handles null geometries, and records the original line angle along with the distance for each point.
+Tę funkcję opracował [Etienne Trimaille](https://github.com/Gustry)
+### Funkcja: Zoptymalizowany algorytm punktów wzdłuż geometrii
+Obsługuje również geometrie poligonowe i geometrie o wartości null, a dla każdego punktu zapisuje kąt linii źródłowej wraz z odległością.
 
-![image109](images/entries/9b24dc337e4896a8be9b0e651e32b3dc9cb11593.png.400x300_q85_crop.webp)
+![obraz109](images/entries/9b24dc337e4896a8be9b0e651e32b3dc9cb11593.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Tę funkcję sfinansował Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Sort by expression algorithm
-This feature was funded by [DFAT/DMI](http://dfat.gov.au/pages/default.aspx)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Algorytm sortowania według wyrażenia
+Ta funkcja została sfinansowana przez [DFAT/DMI](http://dfat.gov.au/pages/default.aspx)
 
-This feature was developed by [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
+Tę funkcję opracował [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
 ## Opcje projektu i programu
-### Feature: New zipped project file format .qgz
-A long time ago on the developper\'s mailing list, we discussed of a container storing the xml file and other ressources. This is now possible, though it remains optional. The auxiliary storage feature takes advantage of that by storing the associated .qgd sqlite database. We hope that in next versions land support for embedding other resources like SVG, color ramps, datasources, images, etc\...
+### Funkcja: Nowy format skompresowanego pliku projektu .qgz
+Dawno temu na liście dyskusyjnej programistów rozmawialiśmy o kontenerze przechowującym plik xml i inne zasoby. Teraz jest to możliwe, choć nadal pozostaje opcjonalne. Funkcja pamięci zewnętrznej korzysta z tej możliwości, zapisując powiązaną bazę danych sqlite .qgd. Mamy nadzieję, że w kolejnych wersjach pojawi się obsługa osadzania innych zasobów, takich jak SVG, palety kolorów, źródła danych, obrazy itp\...
 
-![image110](images/entries/b954811defffce51a7375ae24c640e0d1dcf88da.png.400x300_q85_crop.webp)
+![obraz110](images/entries/b954811defffce51a7375ae24c640e0d1dcf88da.png.400x300_q85_crop.webp)
 
-This feature was funded by [French ministry of Ecology and Sustainable Developpement](https://www.ecologique-solidaire.gouv.fr/)
+Tę funkcję sfinansowało [francuskie Ministerstwo Ekologii i Zrównoważonego Rozwoju](https://www.ecologique-solidaire.gouv.fr/)
 
-This feature was developed by [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
-### Feature: Add support for user profiles
-All user settings/plugins, etc are now loaded from the app data location for each platform and no longer .qgis3/2. Settings and plugins in each profile are now isolated from each other.
+Tę funkcję opracował [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
+### Funkcja: Dodanie obsługi profili użytkowników
+Wszystkie ustawienia użytkownika, wtyczki itp. są teraz wczytywane z lokalizacji danych aplikacji właściwej dla danej platformy, a nie z .qgis3/2. Ustawienia i wtyczki poszczególnych profili są teraz od siebie odizolowane.
 
-This allows for different runtime setups depending on what the user needs, e.g test, prod, demo, etc
+Pozwala to korzystać z różnych konfiguracji środowiska pracy zależnie od potrzeb użytkownika, np. testowej, produkcyjnej, demonstracyjnej itp.
 
-Profile menu allows for switching between profiles or creating new ones.
+Menu profili umożliwia przełączanie się między profilami lub tworzenie nowych.
 
-![image111](images/entries/82d90b2a02b84584279b5e2b75774631a0cd4a44.jpeg.400x300_q85_crop.webp)
+![obraz111](images/entries/82d90b2a02b84584279b5e2b75774631a0cd4a44.jpeg.400x300_q85_crop.webp)
 
-This feature was developed by [Nathan Woodrow](https://github.com/NathanW2)
+Tę funkcję opracował [Nathan Woodrow](https://github.com/NathanW2)
 ## Przeglądarka
-### Feature: Drag\'n\'drop layers from layer tree view to browser dock
-Makes it easy to e.g. store your temporary layers in PostGIS
+### Funkcja: Przeciąganie i upuszczanie warstw z widoku drzewa warstw do panelu przeglądarki
+Ułatwia to np. zapisywanie warstw tymczasowych w PostGIS
 
-This feature was developed by Martin Dobias
-### Feature: Standalone QGIS Browser application removed
-We have removed the standalone QGIS Browser application that shipped with QGIS 2.x. This application had poor user uptake and represented a maintenance overhead that we do not wish to continue with in the 3.0 code base.
+Autorem tej funkcji jest Martin Dobias
+### Funkcja: Usunięcie samodzielnej aplikacji Przeglądarka QGIS
+Usunęliśmy samodzielną aplikację Przeglądarka QGIS, która była dostarczana z QGIS 2.x. Niewielu użytkowników z niej korzystało, a jej utrzymanie wymagało dodatkowych nakładów, których nie chcemy ponosić w bazie kodu wersji 3.0.
 ## Źródła danych
-### Feature: New unified \'add layer\' dialog
-You can now use a single dialog to add a huge variety of data formats to QGIS.
+### Funkcja: Nowe ujednolicone okno dialogowe \'Dodaj warstwę\'
+Teraz możesz używać jednego okna dialogowego do dodawania do QGIS danych w bardzo wielu różnych formatach.
 
-![image114](images/entries/d81a5fba0df198b53ef60293ade556125499e5e8.png.400x300_q85_crop.webp)
+![obraz114](images/entries/d81a5fba0df198b53ef60293ade556125499e5e8.png.400x300_q85_crop.webp)
 
-This feature was developed by [Alessandro Pasotti](https://www.itopen.it)
-### Feature: GeoPackage
-- processing uses pkg by default
-- save as uses pkg by default
-- create new layer uses pkg by default
-- browser drag and drop import layers
+Tę funkcję opracował [Alessandro Pasotti](https://www.itopen.it)
+### Funkcja: GeoPackage
+- przetwarzanie domyślnie korzysta z pkg
+- zapisz jako domyślnie korzysta z pkg
+- tworzenie nowej warstwy domyślnie korzysta z pkg
+- importowanie warstw w przeglądarce metodą przeciągnij i upuść
 
-This feature was developed by Alessandro Pasotti
-### Feature: Support all GDAL writable raster formats for \'Save as\' dialog on raster layers
-This feature was developed by Nyall Dawson
-### Feature: Support for Z/M geometries in gpkg, spatialite and memory layer provider
-Support for Z dimension and M values was added to QGIS\' gpkg, spatialite and memory layer provider. the option to add Z and M dimensions has also been added to the \"create new layer\" dialogs
+Tę funkcję opracował Alessandro Pasotti
+### Funkcja: Obsługa wszystkich formatów rastrowych obsługiwanych przez GDAL w trybie zapisu w oknie dialogowym \'Zapisz jako\' dla warstw rastrowych
+Tę funkcję opracował Nyall Dawson
+### Funkcja: Obsługa geometrii Z/M u dostawców danych GPKG, SpatiaLite i warstw tymczasowych
+U dostawców danych GPKG, SpatiaLite i warstw tymczasowych w QGIS dodano obsługę wymiaru Z i wartości M. W oknach dialogowych \"Utwórz nową warstwę\" dodano również opcję dodawania wymiarów Z i M
 
-![image115](images/entries/63c518b689c749b106944c9d48826abba90887f0.jpg.400x300_q85_crop.webp)
+![obraz115](images/entries/63c518b689c749b106944c9d48826abba90887f0.jpg.400x300_q85_crop.webp)
 
-This feature was funded by [QWAT group, http://www.imhere-asia.com/](http://www.qwat.org)
+Tę funkcję sfinansowała [grupa QWAT, http://www.imhere-asia.com/](http://www.qwat.org)
 
-This feature was developed by Mathieu Pellerin, Alexander Bury, Paul Blottiere
-### Feature: Unique and not-null constraint handling
-Automatic detection of provider-side unique and not-null constraints implemented for postgres, spatialite, ogr provider
+Tę funkcję opracowali Mathieu Pellerin, Alexander Bury, Paul Blottiere
+### Funkcja: Obsługa ograniczeń unikalności i zakazu wartości NULL
+Zaimplementowano automatyczne wykrywanie ograniczeń unikalności i zakazu wartości NULL po stronie dostawców danych postgres, SpatiaLite i ogr
 
-Client side unique and not-null constraints can be set within QGIS.
+Ograniczenia unikalności i zakazu wartości NULL po stronie klienta można ustawić w QGIS.
 
-Unique constraints are enforced in attribute form
+W formularzu atrybutów wymuszane są ograniczenia unikalności
 
-This feature was funded by OpenGIS.ch
+Tę funkcję sfinansowało OpenGIS.ch
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: GeoNode integration
-[GeoNode](http://geonode.org) is an open source geospatial content management system that makes it easy to publish geospatial data on the web. QGIS 3.0 includes new functionality that will allow you to very easily add a GeoNode instance to the browser tree and add any layers from that site to your project as WMS, WFS or XYZ. There is no need to dig around trying to figure out WMS/WFS end points, QGIS will do everything for you. When using WMS and XYZ Tiled layers, the style of the published GeoNode layer will be used.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Integracja z GeoNode
+[GeoNode](http://geonode.org) to otwarty system zarządzania treścią geoprzestrzenną, który ułatwia publikowanie danych geoprzestrzennych w internecie. QGIS 3.0 zawiera nową funkcję, która pozwoli bardzo łatwo dodać instancję GeoNode do drzewa przeglądarki i dowolne warstwy z tej witryny do projektu jako WMS, WFS lub XYZ. Nie trzeba szukać adresów punktów końcowych WMS/WFS — QGIS zrobi wszystko za Ciebie. W przypadku warstw WMS i warstw kafelkowych XYZ zostanie użyty styl warstwy opublikowanej w GeoNode.
 
-If the GeoNode instance uses the QGIS Server backend rather than a GeoServer backed, you can copy and paste styles from the server and apply them to your local layer so that your WFS layer renders exactly as it does on the server (as shown in the animated GIF here).
+Jeśli instancja GeoNode korzysta z zaplecza QGIS Server zamiast GeoServer, możesz skopiować i wkleić style z serwera oraz zastosować je do lokalnej warstwy, aby warstwa WFS była renderowana dokładnie tak samo jak na serwerze (jak pokazano na zamieszczonej tu animacji GIF).
 
-There are also python bindings so that you can add GeoServer layers to QGIS from your plugins. If you are interested in running your own GeoNode with QGIS Server backend please see [this site](https://github.com/kartoza/kartoza-rancher-catalogue/blob/master/README.md) for details on how you can do that using docker and rancher.
+Dostępne są również wiązania Pythona, dzięki którym możesz dodawać warstwy GeoServer do QGIS ze swoich wtyczek. Jeśli chcesz uruchomić własną instancję GeoNode z zapleczem QGIS Server, zajrzyj na [tę stronę](https://github.com/kartoza/kartoza-rancher-catalogue/blob/master/README.md), gdzie znajdziesz szczegóły, jak to zrobić przy użyciu narzędzi docker i rancher.
 
-![image116](images/entries/8f23a63a25a4ad14c8a35ccf52029aa8f8c96379.gif)
+![obraz116](images/entries/8f23a63a25a4ad14c8a35ccf52029aa8f8c96379.gif)
 
-This feature was funded by [WorldBank/GFDRR](https://www.gfdrr.org)
+Tę funkcję sfinansował [Bank Światowy/GFDRR](https://www.gfdrr.org)
 
-This feature was developed by [Kartoza](http://kartoza.com)
-### Feature: Detect literal default values for spatialite provider
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję opracowała firma [Kartoza](http://kartoza.com)
+### Funkcja: Wykrywanie wartości domyślnych zapisanych jako literały dla dostawcy danych SpatiaLite
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Create attribute index support for spatialite provider
-Allows creation of attribute indexes for spatialite layers
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Obsługa tworzenia indeksów atrybutowych przez dostawcę danych SpatiaLite
+Umożliwia tworzenie indeksów atrybutowych dla warstw SpatiaLite
 
-This feature was funded by [North Road](https://north-road.com/)
+Tę funkcję sfinansowała firma [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add support for arrays
-Supported by postgres, spatialite
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Funkcja: Dodanie obsługi tablic
+Obsługiwane przez postgres i SpatiaLite
 
-This feature was developed by Patrick Valsecchi
-### Feature: Support for HStore in PostGIS data provider
-### Feature: Add auto-discovery of relations for PostgresQL
-This feature was developed by Patrick Valsecchi
-### Feature: Data dependencies between layers
-This allows to declare data dependencies between layers. A data dependency occurs when a data modification in a layer, not by direct user manipulation may modify data of other layers. This is the case for instance when geometry of a layer is updated by a database trigger after modification of another layer\'s geometry.
+Tę funkcję opracował Patrick Valsecchi
+### Funkcja: Obsługa HStore w dostawcy danych PostGIS
+### Funkcja: Dodanie automatycznego wykrywania relacji dla PostgresQL
+Tę funkcję opracował Patrick Valsecchi
+### Funkcja: Zależności danych między warstwami
+Umożliwia to deklarowanie zależności danych między warstwami. Zależność danych występuje wtedy, gdy zmiana danych w jednej warstwie może spowodować zmianę danych w innych warstwach bez bezpośredniej ingerencji użytkownika. Dzieje się tak na przykład wtedy, gdy geometria jednej warstwy jest aktualizowana przez wyzwalacz bazy danych po zmianie geometrii innej warstwy.
 
-This feature was developed by Hugo Mercier
-### Feature: dxf export: support reprojection
-This feature was developed by Juergen E. Fischer
-### Feature: Load/save style in database for GPKG and Spatialite
-This feature was developed by Even Rouault
-### Feature: Improved handling of defaults
-Improve handling of defaults (inc provider default clauses, literal defaults, and QGIS expression defaults) and automatically handle unique value constraints on layers
+Tę funkcję opracował Hugo Mercier
+### Funkcja: Eksport dxf: obsługa reprojekcji
+Tę funkcję opracował Juergen E. Fischer
+### Funkcja: Wczytywanie/zapisywanie stylu w bazie danych dla GPKG i SpatiaLite
+Tę funkcję opracował Even Rouault
+### Funkcja: Usprawniona obsługa wartości domyślnych
+Usprawnienie obsługi wartości domyślnych (w tym klauzul wartości domyślnych dostawcy danych, wartości domyślnych podanych jako literały oraz wartości domyślnych wyznaczanych przez wyrażenia QGIS) oraz automatyczna obsługa ograniczeń unikalności wartości w warstwach
 
-Any fields with unique value constraints will be guaranteed to have a value which is unique to the field.
+Wszystkie pola z ograniczeniem unikalności wartości będą miały zagwarantowaną wartość unikalną w obrębie danego pola.
 
-This also means that after certain editing operations (e.g. copy-paste, split features etc.) attributes will now be set to their default value, if applicable.
+Oznacza to również, że po niektórych operacjach edycji (np. kopiowaniu i wklejaniu, dzieleniu obiektów itp.) atrybuty będą teraz przyjmować swoje wartości domyślne, jeśli mają one zastosowanie.
 
-This feature was funded by Canton of Zug and the QGEP project
+Tę funkcję sfinansowali kanton Zug i projekt QGEP
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
 ## QGIS Server
-### Feature: QGIS Server overhaul
-As you may know, QGIS is jumping to a new major version (yes!). Doing so was made necessary because of the need to switch to python 3, QT5, but also because we needed to break the QGIS API in several places. (<http://blog.qgis.org/2016/02/10/qgis-3-0-plans/>)
+### Funkcja: Gruntowna przebudowa QGIS Server
+Jak być może wiecie, QGIS przechodzi na nową wersję główną (tak!). Było to konieczne ze względu na potrzebę przejścia na python 3 i QT5, ale także dlatego, że musieliśmy w kilku miejscach wprowadzić niezgodne wstecz zmiany w API QGIS. (<http://blog.qgis.org/2016/02/10/qgis-3-0-plans/>)
 
-A year ago, a tiny troll from switzerland rang a bell about the strong need for love server code base required. Indeed, the API was locked by some old methods of QGIS server. In short, QGIS server was reparsing the qgs project file in his own way, and created dependencies to part of QGIS we needed to drop.
+Rok temu mały troll ze Szwajcarii zaalarmował nas, że kod serwera pilnie potrzebuje troski. Rzeczywiście, niektóre stare metody QGIS Server blokowały zmiany w API. Krótko mówiąc, QGIS Server ponownie parsował plik projektu qgs na swój własny sposób, tworząc zależności od części QGIS, które musieliśmy usunąć.
 
-As outsourcing the server code base was not an option, so we had to refactor it. The involved parties decided to get engaged in a code sprint in the city of Lyon, France dedicated to sharing their vision, planning the work and finally making all the following happen:
+Ponieważ wydzielenie kodu serwera nie wchodziło w grę, musieliśmy poddać go refaktoryzacji. Zaangażowane strony postanowiły wziąć udział w sprincie programistycznym w Lyonie we Francji, aby podzielić się swoimi wizjami, zaplanować prace i ostatecznie zrealizować wszystkie poniższe zmiany:
 
-Higher level refactoring
+Refaktoryzacja na wyższym poziomie
 
-All services (WMS GetMap, WFS GetFeature, GetLegendGraphics, WCS, GetPrint etc..) have been rewritten. Some like WMS were entirely rewritten. Kudos to the devs!
+Wszystkie usługi (WMS GetMap, WFS GetFeature, GetLegendGraphics, WCS, GetPrint itd.) zostały przepisane. Niektóre, jak WMS, przepisano w całości. Brawa dla programistów!
 
-New features
-- Multi-thread rendering like in the desktop
-- A new option to trust layer metadata and thus speed up project loading
-- WFS 1.1 support <https://github.com/qgis/QGIS/pull/5297>
-- Full Python bindings for the server API
-- Server Services as plugins like providers
+Nowe funkcje
+- Wielowątkowe renderowanie, tak jak w wersji desktopowej
+- Nowa opcja pozwalająca zaufać metadanym warstw i dzięki temu przyspieszyć wczytywanie projektu
+- Obsługa WFS 1.1 <https://github.com/qgis/QGIS/pull/5297>
+- Pełne wiązania API serwera dla Pythona
+- Usługi serwera jako wtyczki, podobnie jak dostawcy
 
-Deep, complex and unrewarding tasks
-- Remove all singleton calls
-- Cut all the dependencies to the old QGIS project file parser
-- Minimize dependencies to GUI library. Since fonts are necessary to render maps, totally removing them was not feasable.
+Dogłębne, złożone i niewdzięczne zadania
+- Usuń wszystkie wywołania singletonów
+- Usuń wszystkie zależności od starego parsera plików projektu QGIS
+- Zminimalizuj zależności od biblioteki GUI. Ponieważ czcionki są niezbędne do renderowania map, całkowite usunięcie tych zależności nie było możliwe.
 
-Infrastructure tasks
-- Build a OGC compliancy platform and integrate it to a continuous integration platform. Conformity reports are now pushed to tests.qgis.org
-- Add unit tests \... and again more unit tests
-- Stress QGIS server against security leaks (SQL injections and other malicious attacks)
-- Start profiling and bench marking performances. This work still need some love - and funding - to be achieved
+Zadania związane z infrastrukturą
+- Zbuduj platformę do testowania zgodności ze standardami OGC i połącz ją z platformą ciągłej integracji. Raporty zgodności są teraz przesyłane do tests.qgis.org
+- Dodaj testy jednostkowe \... i jeszcze więcej testów jednostkowych
+- Poddaj QGIS Server testom obciążeniowym pod kątem luk w zabezpieczeniach (wstrzykiwania SQL i innych złośliwych ataków)
+- Rozpocznij profilowanie i testy porównawcze wydajności. Ukończenie tych prac nadal wymaga nieco uwagi - i finansowania
 
-A presentation was given at FOSS4G-EU in July.
+Prezentację przedstawiono w lipcu na FOSS4G-EU.
 
-This feature was funded by QGIS.ORG Donors
-### Feature: Possibility to segmentize feature info geometry in server
-Many web clients can\'t display circular arcs in geometries. To allow such clients to still display a feature\'s geometry (e.g. for highlighting the feature), a new per project QGIS server option was introduced (Menu \"Project\" -\> \"Project Properties\" -\> \"QGIS Server\") to segmentize the geometry before sending it to the client in a GetFeatureInfo response.
+Tę funkcję sfinansowali darczyńcy QGIS.ORG
+### Funkcja: Możliwość segmentacji geometrii w informacji o obiekcie na serwerze
+Wiele klientów internetowych nie potrafi wyświetlać łuków kołowych w geometriach. Aby umożliwić takim klientom wyświetlanie geometrii obiektu (np. w celu jego wyróżnienia), wprowadzono nową opcję QGIS Server ustawianą dla każdego projektu (menu \"Projekt\" -\> \"Właściwości projektu\" -\> \"QGIS Server\"), która pozwala aproksymować geometrię odcinkami przed wysłaniem jej do klienta w odpowiedzi GetFeatureInfo.
 
-![image117](images/entries/c6e36e36b5dc6fb0f5534ef11cb773781db4bf8c.png.400x300_q85_crop.webp)
+![obraz117](images/entries/c6e36e36b5dc6fb0f5534ef11cb773781db4bf8c.png.400x300_q85_crop.webp)
 
-This feature was funded by [Kanton of Zug](https://geo.zg.ch/)
+Tę funkcję sfinansował [kanton Zug](https://geo.zg.ch/)
 
-This feature was developed by [Marco Hugentobler](https://www.sourcepole.ch/)
+Tę funkcję opracował [Marco Hugentobler](https://www.sourcepole.ch/)
 ## Wtyczki
-### Feature: Remove trusted status from Plugin Manager
+### Funkcja: Usunięcie statusu „zaufana” z menedżera wtyczek
 <https://github.com/qgis/QGIS/pull/5272>
-### Feature: Offline editing: Add flag to only copy selected features
-This extends the offline editing possibilities to only work on subset of large layers
+### Funkcja: Edycja offline: Dodanie flagi umożliwiającej kopiowanie tylko zaznaczonych obiektów
+Rozszerza to możliwości edycji offline o pracę wyłącznie na podzbiorze obiektów dużych warstw
 
-This feature was funded by DB Fahrwegdienste GmbH
+Tę funkcję sfinansowała firma DB Fahrwegdienste GmbH
 
-This feature was developed by Matthias Kuhn
-### Feature: GDALTools moved to Processing
-GDALTools plugin has been removed.
+Tę funkcję opracował Matthias Kuhn
+### Funkcja: Przeniesienie GDALTools do modułu Przetwarzanie
+Wtyczka GDALTools została usunięta.
 
-All functions previously available through the GDALTools plugin were moved to the QGIS Processing framework, allowing to use these tools in scripts, models and execute them in batch processes. Additionaly we updated the algorithms with new parameters, introduced in latest GDAL versions and improved overall UI/UX by exposing some advanced parameters like creation options, NODATA value settings etc.
+Wszystkie funkcje dostępne wcześniej we wtyczce GDALTools przeniesiono do modułu Przetwarzanie QGIS, co pozwala używać tych narzędzi w skryptach i modelach oraz uruchamiać je w trybie wsadowym. Ponadto dodaliśmy do algorytmów nowe parametry wprowadzone w najnowszych wersjach GDAL i ogólnie poprawiliśmy interfejs oraz wygodę obsługi, udostępniając niektóre zaawansowane parametry, takie jak ustawienia tworzenia, ustawienia wartości NODATA itp.
 
-![image118](images/entries/ee1c51737225b6dac80a044f272319534fee2832.png.400x300_q85_crop.webp)
+![obraz118](images/entries/ee1c51737225b6dac80a044f272319534fee2832.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: allow installing plugins from local ZIP packages
-It is now more easy to install plugins manually without having to unzip them in the user profile directory by hand.
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Możliwość instalowania wtyczek z lokalnych pakietów ZIP
+Teraz łatwiej jest instalować wtyczki ręcznie, bez konieczności samodzielnego rozpakowywania ich w katalogu profilu użytkownika.
 
-![image119](images/entries/b0311613cf73564f4dc104772abfab551c391dad.jpg.400x300_q85_crop.webp)
+![obraz119](images/entries/b0311613cf73564f4dc104772abfab551c391dad.jpg.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: Plugins can provide a custom help in Expression window
-Plugins which are providing expressions can add a custom help made with HTML strings.
+Tę funkcję opracował Alexander Bruy
+### Funkcja: Wtyczki mogą udostępniać własną pomoc w oknie wyrażeń
+Wtyczki udostępniające wyrażenia mogą dodawać własną pomoc utworzoną z ciągów znaków HTML.
 
-![image120](images/entries/ef610ef1efd507e9bf0ee905d8f8d24a40c753e5.png.400x300_q85_crop.webp)
+![obraz120](images/entries/ef610ef1efd507e9bf0ee905d8f8d24a40c753e5.png.400x300_q85_crop.webp)
 
-This feature was funded by [DFAT/DMI](http://dfat.gov.au)
+Tę funkcję sfinansowało [DFAT/DMI](http://dfat.gov.au)
 
-This feature was developed by [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
-## Programmability
-### Feature: Geometry class updates
-There has been a major overhaul of the geometry classes in QGIS. The old classes have been renamed (as per the table below). New geometry classes will properly preserve Z and M attributes if present.
+Tę funkcję opracował [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
+## Programowalność
+### Funkcja: Aktualizacje klas geometrii
+Klasy geometrii w QGIS zostały gruntownie przebudowane. Zmieniono nazwy starych klas (zgodnie z poniższą tabelą). Nowe klasy geometrii będą poprawnie zachowywać atrybuty Z i M, jeśli są obecne.
 
-References [https://github.com/qgis/qgis3.0\\\_api/issues/11](https://github.com/qgis/qgis3.0\_api/issues/11)
+Odsyłacze [https://github.com/qgis/qgis3.0\\\_api/issues/11](https://github.com/qgis/qgis3.0\_api/issues/11)
 
-This finally brings back a consistent state in naming within the geometry API
-### Renames
+Przywraca to wreszcie spójność nazewnictwa w API geometrii
+### Zmiany nazw
 | QGIS 2 | QGIS 3 |
 | --- | --- |
 | QgsPolygon | QgsPolygonXY |
@@ -1162,42 +1162,42 @@ This finally brings back a consistent state in naming within the geometry API
 | QgsMultiPolylineV2 | QgsMultiPolyline |
 | QgsMultiPolygonV2 | QgsMultiPolygon |
 
-See also <https://github.com/qgis/QGIS/pull/5491>
+Zobacz także <https://github.com/qgis/QGIS/pull/5491>
 
-This feature was developed by Matthias, Nyall and others
-### Feature: Task manager
-Introduces a framework for creating background tasks, which are interacted with through a centralised manager
+Tę funkcję opracowali Matthias, Nyall i inni
+### Funkcja: Menedżer zadań
+Wprowadzono infrastrukturę do tworzenia zadań działających w tle, obsługiwanych za pośrednictwem centralnego menedżera
 
-Adds new classes: - QgsTask. An interface for long-running background tasks - QgsTaskManager. Handles groups of tasks - also available as a QgsApplication member for tracking application wide tasks
+Dodano nowe klasy: - QgsTask. Interfejs dla długotrwałych zadań działających w tle - QgsTaskManager. Obsługuje grupy zadań - dostępny również jako składowa QgsApplication do śledzenia zadań w całej aplikacji
 
-Add simple python method QgsTask.fromFunction for creation of tasks from a function without having to create a QgsTask subclass
+Dodano prostą metodę Pythona QgsTask.fromFunction do tworzenia zadań na podstawie funkcji bez konieczności tworzenia podklasy QgsTask
 
-Support for dependent tasks
+Obsługa zadań zależnych
 
-Cancelling a task on which others depend leads to all these other tasks getting cancelled as well.
+Anulowanie zadania, od którego zależą inne zadania, powoduje również anulowanie wszystkich tych zadań.
 
-Add handling of dependent layers to task manager
+Dodano w menedżerze zadań obsługę warstw, od których zależą zadania
 
-If a task has dependent layers which are about to be removed, the task will automatically be cancelled
+Jeśli warstwy, od których zależy zadanie, mają zostać usunięte, zadanie zostanie automatycznie anulowane
 
-QgsTasks can have subtasks
+Zadania QgsTask mogą mieć podzadania
 
-Now, a QgsTask can have subtask QgsTasks set by calling QgsTask::addSubTask. Sub tasks can have their own set of dependent tasks.
+Zadanie QgsTask może teraz mieć podzadania QgsTask przypisane przez wywołanie QgsTask::addSubTask. Podzadania mogą mieć własny zestaw zadań zależnych.
 
-Subtasks are not visible to users, and users only see the overall progress and status of the parent task.
+Podzadania nie są widoczne dla użytkowników, którzy widzą jedynie ogólny postęp i stan zadania nadrzędnego.
 
-This allows creation of tasks which are themselves built off many smaller component tasks. The task manager will still handle firing up and scheduling the subtasks, so eg subtasks can run in parallel (if their dependancies allow this).
+Umożliwia to tworzenie zadań złożonych z wielu mniejszych zadań składowych. Menedżer zadań nadal będzie obsługiwał uruchamianie i planowanie podzadań, dzięki czemu na przykład podzadania mogą być wykonywane równolegle (jeśli pozwalają na to ich zależności).
 
-Subtasks can themselves have subtasks.
+Podzadania mogą mieć własne podzadania.
 
-This change is designed to allow the processing concept of algorithms and modeller algorithms to be translatable directly to the task manager architecture.
+Ta zmiana ma umożliwić bezpośrednie odwzorowanie koncepcji algorytmów i algorytmów modelarza stosowanej w przetwarzaniu w architekturze menedżera zadań.
 
-This feature was funded by QGIS Grant Program
+Tę funkcję sfinansowano w ramach programu grantowego QGIS
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: API to allow drag\'n\'drop of custom browser items
-QgsDataItem implementations may provide hasDragEnabled(), mimeUri() and QgsCustomDropHandler implementation to deal with drop of custom items.
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
+### Nowość: API umożliwiające przeciąganie i upuszczanie niestandardowych elementów przeglądarki
+Implementacje QgsDataItem mogą udostępniać hasDragEnabled(), mimeUri() oraz implementację QgsCustomDropHandler do obsługi upuszczania niestandardowych elementów.
 
-This feature was developed by Martin Dobias
+Autorem tej funkcji jest Martin Dobias
 
 {{<content-end >}}

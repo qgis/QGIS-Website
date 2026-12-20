@@ -4,177 +4,177 @@ draft: false
 releaseDate: '2014-02-22'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 2.2
+title: Dziennik zmian QGIS 2.2
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.2{#changelog22 }
-Release date: 2014-02-22
+# Dziennik zmian QGIS 2.2{#changelog22 }
+Data wydania: 2014-02-22
 
-Change log for the next release of QGIS 2.2.0. The emphasis on this release has been very much on polish and performance - we have added many new features, tweaks and enhancements to make the user interface more consistent and professional looking (and hopefully easier to use). The composer (used for creating print ready maps) has had a lot of work done to it to make it a more viable platform for creating great cartographic outputs.
+Dziennik zmian kolejnego wydania QGIS 2.2.0. W tym wydaniu położyliśmy szczególny nacisk na dopracowanie i wydajność - dodaliśmy wiele nowych funkcji, drobnych zmian i ulepszeń, aby interfejs użytkownika był bardziej spójny i wyglądał bardziej profesjonalnie (i, mamy nadzieję, był łatwiejszy w obsłudze). Dużo pracy włożono w kompozytor wydruków (służący do tworzenia map gotowych do druku), aby lepiej nadawał się do tworzenia znakomitych opracowań kartograficznych.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+Dodawanie nowych funkcji do oprogramowania zawsze wiąże się z możliwością pojawienia się nowych błędów — jeśli napotkasz problemy z tym wydaniem, zgłoś je [w systemie śledzenia błędów QGIS](http://hub.qgis.org).
 
 Dziękujemy programistom, osobom piszącym dokumentację, testerom i wszystkim osobom, które  w ramach wolontariatu poświęcają swój czas i wysiłek (lub znajdują chętnych do pomocy).
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Jako społeczność QGIS mamy nadzieję, że to wydanie przypadnie Ci do gustu! Jeśli chcesz poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc ulepszać QGIS, zajrzyj na [qgis.org](https://qgis.org) i włącz się w prace!
 
 Dziękujemy również naszym oficjalnym sponsorom za nieocenione wsparcie finansowe, które przekazują na rzecz rozwoju projektu:
-- GOLD Sponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [G.A.I.A. mbH, Germany](http://www.gaia-mbh.de/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
+- ZŁOTY Sponsor: [Asia Air Survey, Japonia](http://www.asiaairsurvey.com/)
+- SREBRNY Sponsor: [G.A.I.A. mbH, Niemcy](http://www.gaia-mbh.de/)
+- SREBRNY sponsor: [Kraj związkowy Vorarlberg, Austria](http://www.vorarlberg.at/)
+- BRĄZOWY sponsor: [www.molitec.it, Włochy](http://www.molitec.it/)
+- BRĄZOWY sponsor: [www.argusoft.de, Niemcy](http://www.argusoft.de)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
+Aktualny wykaz darczyńców, którzy wsparli projekt dużymi i małymi kwotami, można znaleźć na naszej [liście darczyńców](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
 
-If you would like to make a donation or sponsor our project, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. QGIS is Free software and you are under no obligation to do so. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Jeśli chcesz przekazać darowiznę lub sponsorować nasz projekt, odwiedź [naszą stronę poświęconą sponsoringowi](https://qgis.org/en/site/about/sponsorship.html#sponsorship), aby poznać szczegóły. QGIS jest wolnym oprogramowaniem i nie masz obowiązku wspierać go finansowo. Sponsorowanie QGIS pomaga nam finansować spotkania programistów odbywające się co sześć miesięcy, utrzymywać infrastrukturę projektu i finansować prace nad usuwaniem błędów.
 
 {{<table-of-contents >}}
 ## Opcje projektu i programu
-### Feature: Support for measurement in Nautical Miles
-For you seafaring folks out there, you can now measure distances using nautical miles. To enable this, use the `Settings -> Options -> Map Tools` option panel.
+### Funkcja: Obsługa pomiarów w milach morskich
+Żeglarze, możecie teraz mierzyć odległości w milach morskich. Aby włączyć tę możliwość, użyjcie panelu ustawień `Settings -> Options -> Map Tools`.
 
-![image1](images/entries/e1115ca7d43ec24fceaee93f976848583148724f.webp)
+![obraz1](images/entries/e1115ca7d43ec24fceaee93f976848583148724f.webp)
 ## Źródła danych
-### Feature: One to many relations support
-This release sports the ability to define 1:n relations. The relations are defined in the project properties dialog. Once relations exist for a layer, a new user interface element in the form view (e.g. when identifying a feature and opening its form) will list the related entities. This provides a powerful way to express e.g. the inspection history on a length of pipeline or road segment. You can find out more about relations support [here](http://blog.vitu.ch/10112013-1201/qgis-relations).
+### Funkcja: Obsługa relacji jeden do wielu
+To wydanie umożliwia definiowanie relacji 1:n. Relacje definiuje się w oknie dialogowym właściwości projektu. Po zdefiniowaniu relacji dla warstwy nowy element interfejsu użytkownika w widoku formularza (np. podczas identyfikowania obiektu i otwierania jego formularza) wyświetli listę powiązanych obiektów. Daje to duże możliwości przedstawiania np. historii przeglądów odcinka rurociągu lub drogi. Więcej o obsłudze relacji dowiesz się [tutaj](http://blog.vitu.ch/10112013-1201/qgis-relations).
 
-![image2](images/entries/0e5e0d1b9dfafe9d64dd5b79866877980f03d099.webp)
-### Feature: DXF Export tool
-A new tool for exporting DXF\'s has been added to the `Project` menu
+![obraz2](images/entries/0e5e0d1b9dfafe9d64dd5b79866877980f03d099.webp)
+### Funkcja: Narzędzie eksportu do DXF
+Do menu `Project` dodano nowe narzędzie do eksportowania plików DXF
 
-![image3](images/entries/452e7692b5b8d2704b4d31067265eb71986d969f.webp)
-### Feature: Paste as new vector layer
-It is a common activity in a GIS to create a sub-selection and then to create a new layer from the selection. In QGIS you can already do `save selection as` to save a layer from your selection, and now offers functionality that allows you to create a new file or memory layer from whatever is in your clipboard. Simply select some features, copy them to your clipboard and then do `Edit -> Paste features as` and choose either `New vector layer` or `New memory layer` from the submenu. The best part of this new feature is that if you have some Well Known Text (WKT) features in your clipboard from another app, you can simply paste them into QGIS as a new layer now.
+![obraz3](images/entries/452e7692b5b8d2704b4d31067265eb71986d969f.webp)
+### Funkcja: Wklej jako nową warstwę wektorową
+Częstą czynnością w GIS jest tworzenie zaznaczenia podrzędnego, a następnie nowej warstwy na podstawie tego zaznaczenia. W QGIS można już użyć polecenia `save selection as`, aby zapisać zaznaczenie jako warstwę, a teraz program oferuje także funkcję tworzenia nowej warstwy w pliku lub warstwy tymczasowej z zawartości schowka. Wystarczy zaznaczyć kilka obiektów, skopiować je do schowka, a następnie wybrać `Edit -> Paste features as` i wskazać w podmenu `New vector layer` lub `New memory layer`. Najlepsze w tej nowej funkcji jest to, że jeśli w schowku znajdują się obiekty w formacie Well Known Text (WKT) z innej aplikacji, można je teraz po prostu wkleić do QGIS jako nową warstwę.
 
-![image4](images/entries/636db14446809f9e284013113a7b881868591ed3.webp)
-### Feature: WMS legend graphic in table of contents and composer
-Prior to QGIS 2.2 the WMS data provider was not able to display a legend in the table of contents\' layer list. Similarly no legend could be displayed in the map composer. QGIS 2.2 addresses both of these issues.
+![obraz4](images/entries/636db14446809f9e284013113a7b881868591ed3.webp)
+### Funkcja: Grafika legendy WMS w drzewie warstw i kompozytorze wydruków
+Przed wersją QGIS 2.2 dostawca danych WMS nie mógł wyświetlać legendy na liście warstw w drzewie warstw. Podobnie nie można było wyświetlać legendy w kompozytorze wydruków. QGIS 2.2 rozwiązuje oba te problemy.
 
-Clicking on the layer\'s legend will open a frame with the legend at full resolution. The legend will display contextual information based on your current scale. The WMS legend will be shown only if the WMS server has GetLegendGraphic capability. Legend resolution can be modified changing Canvas & Legend options.
+Kliknięcie legendy warstwy otworzy ramkę z legendą w pełnej rozdzielczości. Legenda będzie wyświetlać informacje kontekstowe na podstawie bieżącej skali. Legenda WMS będzie widoczna tylko wtedy, gdy serwer WMS obsługuje GetLegendGraphic. Rozdzielczość legendy można zmienić w ustawieniach „Obszar mapy i legenda”.
 
-![image5](images/entries/6e7cd4849824a802558c0e029f605145d5c885aa.webp)
+![obraz5](images/entries/6e7cd4849824a802558c0e029f605145d5c885aa.webp)
 ## Wektoryzacja
-### Feature: Fill ring digitizing tool
-This new tool is used to cut holes in polygons and automatically fill them with new features. If you hold down `Ctrl` when finalising the feature, the attributes will be taken from parent feature.
+### Funkcja: Narzędzie digitalizacji „Wypełnij pierścień”
+To nowe narzędzie służy do wycinania dziur w poligonach i automatycznego wypełniania ich nowymi obiektami. Jeśli podczas kończenia tworzenia obiektu przytrzymasz `Ctrl`, atrybuty zostaną pobrane z obiektu nadrzędnego.
 
-![image6](images/entries/a8c671765578b660cb5d33cca51efa66ecdb17a4.webp)
+![obraz6](images/entries/a8c671765578b660cb5d33cca51efa66ecdb17a4.webp)
 ## General
-### Feature: Recent expressions saved
-The expression builder will now remember the last 20 used expressions.
+### Funkcja: Zapisywanie ostatnio używanych wyrażeń
+Kreator wyrażeń będzie teraz zapamiętywać 20 ostatnio używanych wyrażeń.
 
-![image7](images/entries/90a6b4d181fb2dc7699402d17c1f31522c4f3409.webp)
-### Feature: Paste WKT from clipboard
-QGIS can now paste and create a new feature based on WKT that is found in the clipboard. Simply copy some WKT and paste into a editable layer. You can also create a new layer by selecting `Edit -> Paste As -> New Memory Layer`
+![obraz7](images/entries/90a6b4d181fb2dc7699402d17c1f31522c4f3409.webp)
+### Funkcja: Wklejanie WKT ze schowka
+QGIS może teraz wklejać dane WKT ze schowka i tworzyć na ich podstawie nowy obiekt. Wystarczy skopiować dane WKT i wkleić je do warstwy w trybie edycji. Możesz też utworzyć nową warstwę, wybierając `Edit -> Paste As -> New Memory Layer`
 ## Wydruki map
-### Feature: Zebra map border improvements
-You can now set the colours of the `Zebra` border on the map element in the map composer.
+### Nowość: Ulepszenia ramki mapy w stylu zebry
+Możesz teraz ustawiać kolory ramki `Zebra` elementu mapy w kompozytorze wydruków.
 
-![image8](images/entries/682c36e3ac96b491e2e0a99a7ff9d94b9e0dc4e5.webp)
-### Feature: Element rotation support
-Every type of element in the composer can now be rotated, including scale bars, tables and legends. For example you can rotate a label on the composition so that it fits into your page layout better (as illustrated). Resizing of rotated elements has also been improved.
+![obraz8](images/entries/682c36e3ac96b491e2e0a99a7ff9d94b9e0dc4e5.webp)
+### Nowość: Obsługa obrotu elementów
+W kompozytorze wydruków można teraz obracać elementy każdego typu, w tym podziałki, tabele i legendy. Możesz na przykład obrócić etykietę w kompozycji, aby lepiej pasowała do układu strony (jak na ilustracji). Ulepszono również zmianę rozmiaru obróconych elementów.
 
-![image9](images/entries/700e0999552bc2e2bb2cef86ed14240b05f1da4e.webp)
-### Feature: Composer scale added and ruler improvements
-The appearance of rulers has been improved by adjusting the scale logic and by adding smaller ruler divisions, and by making vertical rulers use rotated text. There is also a new composer action for hiding/showing rulers. You can now quickly zoom to 100% page scale using the new `Zoom to 100%` tool on the toolbar. The composer window now lets you quickly switch the page scaling via a new scale combobox in the status bar. In addition a new indicator has been added to show you the precise pixel position of your cursor. The `Close` and `Help` buttons have been removed from the bottom of the composer window to give you the maximum amount of screen space for working with your compositions.
+![obraz9](images/entries/700e0999552bc2e2bb2cef86ed14240b05f1da4e.webp)
+### Nowość: Dodanie skali w kompozytorze wydruków i ulepszenia linijek
+Ulepszono wygląd linijek, dostosowując sposób skalowania, dodając drobniejsze podziałki i obracając tekst na pionowych linijkach. Dodano także nową funkcję kompozytora do ukrywania i wyświetlania linijek. Nowe narzędzie `Zoom to 100%` na pasku narzędzi pozwala szybko ustawić skalę strony na 100%. W oknie kompozytora można teraz szybko zmieniać skalę strony za pomocą nowej listy rozwijanej skali na pasku stanu. Dodano również wskaźnik pokazujący dokładną pozycję kursora w pikselach. Przyciski `Close` i `Help` usunięto z dolnej części okna kompozytora, aby zapewnić jak najwięcej miejsca na pracę z kompozycjami.
 
-![image10](images/entries/8b148acf4ef24204b42f14ee7cec43d57c87911a.webp)
-### Feature: World file generation
-In the composer you can now create georefenced maps! Simply ensure that you choose the correct map element in the `Composition tab` and then export your map as a PNG file. An accompanying world file will be written, allowing you to load your exported composition in QGIS as a raster layer.
+![obraz10](images/entries/8b148acf4ef24204b42f14ee7cec43d57c87911a.webp)
+### Nowość: Generowanie pliku georeferencji
+W kompozytorze wydruków możesz teraz tworzyć mapy z georeferencją! Wystarczy upewnić się, że w `Composition tab` wybrano właściwy element mapy, a następnie wyeksportować mapę do pliku PNG. Zostanie zapisany towarzyszący plik georeferencji, który pozwoli wczytać wyeksportowaną kompozycję do QGIS jako warstwę rastrową.
 
-![image11](images/entries/d5887511afbe8379f9e240c3763f6b68766cac88.webp)
-### Feature: Working with multiple items
-Support has been added for moving and resizing multiple items simultaneously. You can now hold shift while resizing to maintain an item\'s ratio while resizing, or hold control to resize from the item\'s centre. Shortcut key also apply to moving items, so holding shift while moving an item constrains the movement to horizontal or vertical movement, and holding control temporarily disables item snapping. You can also hold shift while pressing a cursor key to shift all selected items by a larger amount.
-### Feature: Atlas enhancements
-You can now preview the individual pages of the map atlas that will be generated in composer. While in atlas preview mode you can output the current page without outputting the entire atlas. You can also tweak the map extent or scale for each feature while previewing the atlas page. Atlas map settings have been moved from the atlas panel to the map properties panel, so now more than one map can be controlled by the atlas generation. There\'s a new option to automatically centre an overview map, which comes in handy when creating atlas based maps. More context information is now available so that you can adjust your symbology based on whether the feature is the current atlas feature or not. See [this article for more info](http://nathanw.net/2013/12/02/waiting-for-qgis-22-highlighting-current-atlas-feature/).
+![obraz11](images/entries/d5887511afbe8379f9e240c3763f6b68766cac88.webp)
+### Funkcja: Praca z wieloma elementami
+Dodano możliwość jednoczesnego przesuwania i zmiany rozmiaru wielu elementów. Możesz teraz przytrzymać Shift podczas zmiany rozmiaru, aby zachować proporcje elementu, lub Ctrl, aby zmieniać rozmiar względem jego środka. Skróty klawiszowe działają także podczas przesuwania elementów: przytrzymanie Shift ogranicza ruch do poziomu lub pionu, a przytrzymanie Ctrl tymczasowo wyłącza przyciąganie elementów. Możesz również przytrzymać Shift podczas naciskania klawisza strzałki, aby przesunąć wszystkie zaznaczone elementy o większą odległość.
+### Funkcja: Ulepszenia atlasu
+Możesz teraz przeglądać poszczególne strony atlasu map, który zostanie wygenerowany w kompozytorze wydruków. W trybie podglądu atlasu możesz wygenerować bieżącą stronę bez generowania całego atlasu. Podczas podglądu strony atlasu możesz też dostosować zasięg lub skalę mapy dla każdego obiektu. Ustawienia mapy atlasu przeniesiono z panelu atlasu do panelu właściwości mapy, dzięki czemu generowanie atlasu może teraz sterować więcej niż jedną mapą. Dostępna jest nowa opcja automatycznego centrowania mapy podglądu, przydatna przy tworzeniu map opartych na atlasie. Dostępnych jest teraz więcej informacji kontekstowych, dzięki którym możesz dostosować symbolizację w zależności od tego, czy dany obiekt jest bieżącym obiektem atlasu. Więcej informacji znajdziesz w [tym artykule](http://nathanw.net/2013/12/02/waiting-for-qgis-22-highlighting-current-atlas-feature/).
 
-![image12](images/entries/fe668e5f257efec81db855a91fc7d6febc221261.webp)
-### Feature: Improved item selection
-You can now select more then one item by clicking and dragging a box to select them, and there\'s shortcuts for adding to a selection (holding shift while dragging), subtracting from a selection (hold control while dragging) and switching to \"within\" selection mode (hold alt while dragging). Shift clicking an already selected item will remove it from the selection. There\'s also shortcuts and menu items for selecting all items, clearing a selection, and inverting a selection. It\'s also possible now to select items which are hidden below other items by control-clicking an item, or by using \"Select next item above/below\" in the new composer Edit menu.
-### Feature: Better navigation of compositions
-QGIS 2.2 includes many improvements to help you navigate your compositions. You can now zoom in or out from a composition by using the mouse scroll wheel. A dedicated pan tool has been added which allows you to drag the composition around, and you can also switch immediately to pan mode by holding the space bar or the by holding the mouse scroll wheel. There\'s also a new zoom tool which allows you to precisely zoom to a specific area of your composition. You can also switch to zoom mode at any time by pressing and holding control-space and drawing a zoom region on the composition.
-### Feature: Improved styling of pages and shapes
-You can now control the style of the composition background using the full range of QGIS\' symbology options. It\'s now possible to export compositions with a transparent (or semi-transparent) background. Shape items (rectangles, triangles and ellipses) can also be styled using the same options as polygon map layers. You can even style the page background or shapes by using data defined settings based on the current atlas feature! There\'s also a new option for rounding the corners of rectangle shapes.
+![obraz12](images/entries/fe668e5f257efec81db855a91fc7d6febc221261.webp)
+### Funkcja: Ulepszone zaznaczanie elementów
+Możesz teraz zaznaczyć więcej niż jeden element, klikając i przeciągając ramkę zaznaczenia. Dostępne są też skróty do dodawania do zaznaczenia (przytrzymanie Shift podczas przeciągania), odejmowania od zaznaczenia (przytrzymanie Ctrl podczas przeciągania) i przełączania na tryb zaznaczania „wewnątrz” (przytrzymanie Alt podczas przeciągania). Kliknięcie już zaznaczonego elementu z przytrzymanym Shift usunie go z zaznaczenia. Dostępne są także skróty i pozycje menu do zaznaczania wszystkich elementów, czyszczenia zaznaczenia i odwracania zaznaczenia. Można teraz również zaznaczać elementy ukryte pod innymi elementami, klikając element z przytrzymanym Ctrl lub korzystając z polecenia „Zaznacz następny element powyżej/poniżej” w nowym menu Edycja kompozytora wydruków.
+### Funkcja: Lepsza nawigacja w kompozycjach
+QGIS 2.2 zawiera wiele ulepszeń ułatwiających nawigację w kompozycjach. Możesz teraz przybliżać lub oddalać widok kompozycji za pomocą rolki myszy. Dodano osobne narzędzie przesuwania, które umożliwia przeciąganie widoku kompozycji. Możesz też natychmiast przełączyć się na tryb przesuwania, przytrzymując spację lub rolkę myszy. Dostępne jest także nowe narzędzie powiększania, które pozwala precyzyjnie przybliżyć wybrany obszar kompozycji. Możesz również w dowolnej chwili przełączyć się na tryb powiększania, przytrzymując Ctrl i spację oraz rysując w kompozycji obszar do powiększenia.
+### Funkcja: Ulepszone nadawanie stylu stronom i kształtom
+Możesz teraz określać styl tła kompozycji, korzystając z pełnego zakresu ustawień symbolizacji QGIS. Możliwy jest teraz eksport kompozycji z przezroczystym (lub półprzezroczystym) tłem. Elementom w postaci kształtów (prostokątom, trójkątom i elipsom) można również nadawać styl za pomocą tych samych ustawień co poligonowym warstwom mapy. Możesz nawet nadawać styl tłu strony lub kształtom za pomocą ustawień definiowanych danymi bieżącego obiektu atlasu! Dostępna jest także nowa opcja zaokrąglania narożników prostokątów.
 ## QGIS Server
-### Feature: WCS Support added to QGIS Server
-QGIS-Server already supports standards : Web Map Service (WMS version 1.3.0 and 1.1.1) and Web Feature Service (WFS version 1.0.0) and Web Feature Service with Transaction (WFS-T). With this new release of QGIS, you can now serve raster layers using the Web Coverage Service (WCS version 1.0.0)) standard.
+### Nowość: Dodano obsługę WCS w QGIS Server
+QGIS Server obsługuje już standardy: Web Map Service (WMS w wersjach 1.3.0 i 1.1.1), Web Feature Service (WFS w wersji 1.0.0) oraz Web Feature Service with Transaction (WFS-T). W nowym wydaniu QGIS możesz teraz udostępniać warstwy rastrowe przy użyciu standardu Web Coverage Service (WCS w wersji 1.0.0)).
 
-![image13](images/entries/b93abbe00e7a32ffb06144ac839619ab50521e5c.webp)
+![obraz13](images/entries/b93abbe00e7a32ffb06144ac839619ab50521e5c.webp)
 ## Styl
-### Feature: Gradient fill support
-The new gradient fill feature lets you create even better cartography than ever before. The feature has numerous options providing for great flexibility in how you apply gradients to your features. These include:
-- Two colour or ramp based fills
-- Canvas or object based origin for your gradients
-- Gradients originating from the centroid of a feature
-- Conical, linear and radial gradient types
-- Data defined options (to use an expression or a table column) for all gradient properties.
+### Nowość: Obsługa wypełnienia gradientowego
+Nowa funkcja wypełnienia gradientowego pozwala tworzyć jeszcze lepsze mapy niż dotychczas. Funkcja ta oferuje liczne ustawienia, które dają dużą swobodę w stosowaniu gradientów do obiektów. Obejmują one:
+- Wypełnienia oparte na dwóch kolorach lub na rampie kolorów
+- Początek gradientów określany względem widoku mapy lub obiektu
+- Gradienty rozpoczynające się w centroidzie obiektu
+- Gradienty stożkowe, liniowe i radialne
+- Ustawienia zależne od danych (wykorzystujące wyrażenie lub kolumnę tabeli) dla wszystkich właściwości gradientu.
 
-Read more about how to use gradient fills [here](http://nyalldawson.net/2014/01/waiting-for-qgis-2-2-gradient-fills/).
+Więcej o korzystaniu z wypełnień gradientowych przeczytasz [tutaj](http://nyalldawson.net/2014/01/waiting-for-qgis-2-2-gradient-fills/).
 
-![image14](images/entries/7c4cb6c7ce981ca88b27cd2ae55bc4e503a1234f.webp)
-### Feature: Label support for palleted rasters
-Rasters that use a fixed colour pallette (typical for e.g. a land cover map) can now have category labels assigned which will be shown in the map legend and in the composer legend.
+![obraz14](images/entries/7c4cb6c7ce981ca88b27cd2ae55bc4e503a1234f.webp)
+### Funkcja: Obsługa etykiet dla rastrów z paletą kolorów
+Rastrom korzystającym ze stałej palety kolorów (typowej np. dla map pokrycia terenu) można teraz przypisywać etykiety kategorii, które będą wyświetlane w legendzie mapy i w legendzie w kompozytorze wydruków.
 
-![image15](images/entries/232d60f2aa3accb19eb4da3a08b75ad4c15d068a.webp)
-### Feature: Colour ramps can be inverted
-A new option has been added to symbology dialogs that deal with colour ramps to allow you to invert the colour ramp when it is created.
+![obraz15](images/entries/232d60f2aa3accb19eb4da3a08b75ad4c15d068a.webp)
+### Funkcja: Możliwość odwracania palet kolorów
+W oknach dialogowych symbolizacji dotyczących palet kolorów dodano nową opcję umożliwiającą odwrócenie palety kolorów podczas jej tworzenia.
 
-![image16](images/entries/3b1e65705f751bb468cc6495267633d613edbe34.webp)
-### Feature: Copy and Paste in Rule based renderer
-In the rule based renderer, you can now right click on a rule and then copy and paste the rule as a new rule.
+![obraz16](images/entries/3b1e65705f751bb468cc6495267633d613edbe34.webp)
+### Funkcja: Kopiowanie i wklejanie w module renderującym opartym na regułach
+W module renderującym opartym na regułach możesz teraz kliknąć regułę prawym przyciskiem myszy, a następnie skopiować ją i wkleić jako nową regułę.
 
-![image17](images/entries/8e69ef57ed6ae838e813d798312d7d1e39913749.webp)
-### Feature: On the fly feature generalisation
-QGIS 2.2 introduces support for on the fly feature generalisation. This can improve rendering times when drawing many complex features at small scales. This feature can be enabled or disabled in the layer settings. There is also a new global setting that enables generalisation by default for newly added layers. **Note:** Feature generalisation may introduce artefacts into your rendered output in some cases. These may include slivers between polygons and inaccurate rendering when using offset based symbol layers.
+![obraz17](images/entries/8e69ef57ed6ae838e813d798312d7d1e39913749.webp)
+### Funkcja: Generalizacja obiektów w locie
+QGIS 2.2 wprowadza obsługę generalizacji obiektów w locie. Może to skrócić czas renderowania podczas rysowania wielu złożonych obiektów w małych skalach. Funkcję tę można włączyć lub wyłączyć w ustawieniach warstwy. Dostępne jest też nowe ustawienie globalne, które domyślnie włącza generalizację dla nowo dodawanych warstw. **Uwaga:** Generalizacja obiektów może w niektórych przypadkach powodować artefakty w renderowanym obrazie. Mogą to być skrawki między poligonami oraz niedokładności renderowania przy użyciu warstw symbolu z przesunięciem.
 
-![image18](images/entries/baa801841f58883d93d0ea6ecb5363da963e4ee2.webp)
-### Feature: Anchor points can be set for marker layers
-When defining symbology with marker layers (e.g. a point layer symbolized with SVG markers) you can now specify what part of the image should correspond to the \'anchor point\'. For example you can indicate that the bottom-left corner of the image should coincide with the position of the feature. You can also use the `data defined properties` to have this property set at render time based on an attribute in the data table for that layer (or an arbitrary expression).
+![obraz18](images/entries/baa801841f58883d93d0ea6ecb5363da963e4ee2.webp)
+### Funkcja: Możliwość ustawiania punktów zaczepienia dla warstw znaczników
+Definiując symbolizację z użyciem warstw znaczników (np. warstwy punktowej symbolizowanej znacznikami SVG), możesz teraz określić, która część obrazu ma odpowiadać \'punktowi zaczepienia\'. Możesz na przykład wskazać, że lewy dolny narożnik obrazu ma pokrywać się z położeniem obiektu. Możesz też użyć `data defined properties`, aby ta właściwość była ustawiana podczas renderowania na podstawie atrybutu w tabeli danych tej warstwy (lub dowolnego wyrażenia).
 
-![image19](images/entries/ecac63dad2e0da0702b2fe5bc361d68f0c0c6a0f.webp)
-### Feature: Thematic maps based on expressions
-Categorized and Graduated thematic maps can now be created using the result of an expression. In the properties dialog for vector layers the attribute chooser has been augmented with an expression builder. So now you no longer need to write the classification attribute to a new column in your attribute table if you want the classification attribute to be a composite of multiple fields, or a formula of some sort.
+![obraz19](images/entries/ecac63dad2e0da0702b2fe5bc361d68f0c0c6a0f.webp)
+### Funkcja: Mapy tematyczne oparte na wyrażeniach
+Mapy tematyczne z symbolami sklasyfikowanymi i stopniowanymi można teraz tworzyć na podstawie wyniku wyrażenia. W oknie dialogowym właściwości warstw wektorowych narzędzie wyboru atrybutu zostało rozszerzone o kreator wyrażeń. Nie musisz więc już zapisywać atrybutu klasyfikacji w nowej kolumnie tabeli atrybutów, jeśli chcesz, aby był on połączeniem wielu pól lub pewnego rodzaju formułą.
 
-![image20](images/entries/cc5cad88da77d1868e394a115606f4b1e6ee8c29.webp)
-### Feature: Expression support in symbol diagrams for size and attributes
-You can now use an expression to define the size and attributes when using the diagramming capabilities of QGIS. For more info see the Pull Request here [Pull 1039](https://github.com/qgis/QGIS/pull/1039)
+![obraz20](images/entries/cc5cad88da77d1868e394a115606f4b1e6ee8c29.webp)
+### Funkcja: Obsługa wyrażeń określających rozmiar i atrybuty diagramów symbolowych
+Korzystając z możliwości tworzenia diagramów w QGIS, możesz teraz używać wyrażeń do określania rozmiaru i atrybutów. Więcej informacji znajdziesz w propozycji zmian [Propozycja zmian 1039](https://github.com/qgis/QGIS/pull/1039)
 
-![image21](images/entries/547b5058efeca906c00ee65ee2504f2669ff52f9.webp)
-### Feature: Else rule in rule based renderer
-The Rule based renderer now supports a ELSE rule that will be run if none of the other rules on that level match. Else rules can be nested just like any other rules.
+![obraz21](images/entries/547b5058efeca906c00ee65ee2504f2669ff52f9.webp)
+### Funkcja: Reguła ELSE w mechanizmie renderującym opartym na regułach
+Mechanizm renderujący oparty na regułach obsługuje teraz regułę ELSE, która zostanie wykonana, jeśli żadna z pozostałych reguł na danym poziomie nie zostanie dopasowana. Reguły ELSE można zagnieżdżać tak jak wszystkie inne reguły.
 
-An example might be:
+Przykład może wyglądać tak:
 
 | `type = 'water' (style grey)` | `ELSE (style red)`
 
-![image22](images/entries/4c38bdd63e64274d22e6a57a6541920ed47bc4be.webp)
-### Feature: Inner stroke support for polygons
-Support has been added for polygon strokes to be limited to the interior of the polygon (so that it does not overflow into a neighbouring polygon).
+![obraz22](images/entries/4c38bdd63e64274d22e6a57a6541920ed47bc4be.webp)
+### Funkcja: Obsługa wewnętrznego obrysu poligonów
+Dodano możliwość ograniczenia obrysu poligonu do jego wnętrza (tak aby nie wychodził na sąsiedni poligon).
 
-More information on this feature can be found on the [second part of this article](http://nyalldawson.net/2014/01/qgis-two-neat-features-in-2-2/).
+Więcej informacji o tej funkcji znajdziesz w [drugiej części tego artykułu](http://nyalldawson.net/2014/01/qgis-two-neat-features-in-2-2/).
 
-![image23](images/entries/81597f0bc2b848fe39e078a2684c57d44fbda79d.webp)
-## User Interface
-### Feature: Improved properties dialogs
-All our properties dialogs have had their main property menus updated so they look slicker with a inverse coloured side bar. This is purely cosmetic but should make it easier to know what your current context is in a dialog.
+![obraz23](images/entries/81597f0bc2b848fe39e078a2684c57d44fbda79d.webp)
+## Interfejs użytkownika
+### Funkcja: Ulepszone okna dialogowe właściwości
+We wszystkich oknach dialogowych właściwości zaktualizowaliśmy główne menu właściwości, nadając im bardziej elegancki wygląd dzięki paskowi bocznemu o odwróconej kolorystyce. To zmiana czysto kosmetyczna, ale powinna ułatwić rozpoznanie bieżącego kontekstu w oknie dialogowym.
 
-![image24](images/entries/9d817847f89a3ea7836f86ddff3317040543a78f.webp)
-### Feature: Expression dialog improvements
-We have made some tweaks to the expression dialog - power users can now hide the operator buttons. There are also now splitters between the function list and function help areas, and between the expression and function list area. See the [original pull request](https://github.com/qgis/QGIS/pull/1073) for details.
+![obraz24](images/entries/9d817847f89a3ea7836f86ddff3317040543a78f.webp)
+### Funkcja: Ulepszenia okna dialogowego wyrażeń
+Wprowadziliśmy kilka drobnych zmian w oknie dialogowym wyrażeń - zaawansowani użytkownicy mogą teraz ukrywać przyciski operatorów. Dodaliśmy też separatory między listą funkcji a obszarem pomocy dotyczącej funkcji oraz między obszarem wyrażenia a listą funkcji. Szczegóły znajdziesz w [pierwotnym pull requeście](https://github.com/qgis/QGIS/pull/1073).
 
-![image25](images/entries/150ae30a6d905e008131c28e4befe862f1bf8ed6.webp)
-### Feature: New keybindings
-We have updated the keyboard shortcuts in QGIS to make it more efficient to carry out repetitive tasks.
-- `ctrl-d` - Remove selected layers in table of contents
-- `>` - Select next vertex when using the node tool
-- `<` - Select previous vertex when using the node tool
-- `Delete` or `Backspace` - delete the selected features (you can undo these actions), or a node when using the nodetool.
-- `F5` updates the canvas (instead of ctrl-r)
+![obraz25](images/entries/150ae30a6d905e008131c28e4befe862f1bf8ed6.webp)
+### Funkcja: Nowe skróty klawiszowe
+Zaktualizowaliśmy skróty klawiszowe w QGIS, aby usprawnić wykonywanie powtarzalnych zadań.
+- `ctrl-d` - Usuń zaznaczone warstwy z drzewa warstw
+- `>` - Zaznacz następny wierzchołek podczas korzystania z narzędzia węzłów
+- `<` - Zaznacz poprzedni wierzchołek podczas korzystania z narzędzia węzłów
+- `Delete` lub `Backspace` - usuń zaznaczone obiekty (możesz cofnąć te działania) lub węzeł podczas korzystania z narzędzia węzłów.
+- `F5` aktualizuje widok mapy (zamiast ctrl-r)
 
-See also [Issue 9094](http://hub.qgis.org/issues/9094) and [Pull Request 1010](https://github.com/qgis/QGIS/pull/1010) for more details.
+Więcej szczegółów znajdziesz także w [zgłoszeniu 9094](http://hub.qgis.org/issues/9094) i [propozycji zmian 1010](https://github.com/qgis/QGIS/pull/1010).
 
-![image26](images/entries/e8766bfccf2da60b09acde28f5d766eb3d76cec9.webp)
+![obraz26](images/entries/e8766bfccf2da60b09acde28f5d766eb3d76cec9.webp)
 
 {{<content-end >}}

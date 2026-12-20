@@ -24,7 +24,7 @@ For a whirlwind tour of all the new functionalities introduced, you can view the
 
 [![](https://img.youtube.com/vi/oktjj7xBZ54/0.jpg)](https://www.youtube.com/watch?v=oktjj7xBZ54)
 
-QGIS is a community effort, and we would like to extend a big thank you to the developers, documenters, testers, and the many folks out there who volunteer their time and effort (or fund people to do so) to make these releases possible. From the QGIS community, we hope you enjoy this release! If you wish to donate time, money, or otherwise contribute towards making QGIS more awesome, please wander along to [QGIS.ORG](https://qgis.org) and lend a hand!
+QGIS powstaje dzięki wspólnemu wysiłkowi społeczności. Chcielibyśmy serdecznie podziękować programistom, autorom dokumentacji, testerom i wszystkim osobom, które dobrowolnie poświęcają swój czas i siły (lub finansują pracę innych), aby te wydania mogły powstać. W imieniu społeczności QGIS wyrażamy nadzieję, że korzystanie z tego wydania sprawi Wam przyjemność! Jeśli chcesz poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc uczynić QGIS jeszcze wspanialszym, zajrzyj na [QGIS.ORG](https://qgis.org) i dołącz do pomocy!
 
 QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large or small to the project can be seen on our [list of donors](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). If you would like to become an official project sustaining member, please visit our [sustaining member page](https://qgis.org/en/site/about/sustaining_members.html) for more details. Sponsoring QGIS helps us to fund our regular developer meetings, maintain project infrastructure, and fund bug-fixing efforts. A complete list of current sponsors is provided below - our very thank you to all of our sponsors!
 
@@ -32,7 +32,7 @@ QGIS is supported by donors and sustaining members. A current list of donors who
 
 [Click here to see all of our sustaining members]({{< ref "/funding/membership/members.md" >}})
 
-QGIS is free software and you are under no obligation to pay anything to use it - in fact, we want to encourage people far and wide to use it regardless of their financial or social status - we believe that empowering people with spatial decision-making tools will result in a better society for all of humanity.
+QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za korzystanie z niego - wręcz przeciwnie, chcemy zachęcać ludzi na całym świecie do korzystania z niego niezależnie od ich sytuacji finansowej czy statusu społecznego - wierzymy, że udostępnianie ludziom narzędzi do podejmowania decyzji przestrzennych przyczyni się do stworzenia lepszego społeczeństwa dla całej ludzkości.
 ## Czas
 ### Feature: New temporal mode: pixel value as temporal datetime
 A new temporal mode for raster layers is provided that interprets each pixel as a datetime value.
@@ -46,7 +46,7 @@ Examples of some interesting temporal use cases include:
 
 ![](images/entries/e9349bf2255cb4e027d1f91460eb4fea9710c4c1.webp)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ## Narzędzia mapy
 ### Feature: Add Elevation Controller for filtering vertical data in 2d maps
 A new Elevation Controller provides users with the ability to filter vertical data in 2D maps, providing the equivalent experience of the temporal controller for elevation z-range slicing of data in line with [QEP 201](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/201).
@@ -57,11 +57,11 @@ The controller shows as a range slider on the left of the map. There's a configu
 
 ![](images/entries/09e8196d117fbd9dc521e59ed5e206ced16e14ab.gif)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add Z range support to map canvas / map settings items
 Elevation filtering is now supported in map canvases
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ### Feature: Add option to set a fixed elevation slice width for elevation controller
 A new option is provided on the configuration menu of the elevation controller, which allows for setting a fixed elevation slice width.
 
@@ -69,14 +69,14 @@ It can be used when a specific elevation range width is desired, or when the ran
 
 ![](images/entries/89ac87d5ec596dbd04f45be17dac9532d4a120b4.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
-## User Interface
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
+## Interfejs użytkownika
 ### Feature: Add search option for regular expression based searching
 A new optional regex mode has been exposed for advanced search options, as implemented in the updated search functionality for the code editor.
 
 ![](images/entries/2ab6a0a0e6837a51cf7e50a7104359fc063ced7e.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Data defined override: use middle-click to open the Expression Builder dialog window
 ## Opis
 The middle-click on the Data defined override icon makes the Expression Builder dialog window open, as a convenient shortcut for right-clicking and then left-clicking on the Edit menu item.
@@ -90,7 +90,7 @@ A new single-color symbology has been added for raster layers. This allows for a
 
 ![](images/entries/73049b50b1c9d2e2c0c22fbfdd00db58d4ffc5c0.webp)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ### Feature: Add support for Wind Barb rendering for mesh vector datasets
 Wind Barbs are a common way to display wind strength and direction on maps, and the new Wind Barb symbology type makes it easy for users to use this powerful visualization style for their mesh vector datasets.
 
@@ -98,7 +98,7 @@ Wind barbs encode the wind speed in knots (nautical miles per hour) so users mus
 
 ![](images/entries/1f5b158227f114192f411835adfb8dd40d0a8900.webp)
 
-This feature was developed by [Stefanos Natsis](https://github.com/uclaros)
+Tę funkcję opracował [Stefanos Natsis](https://github.com/uclaros)
 ## Etykietowanie
 ### Feature: Add maximum distance setting for point labels
 A new optional setting has been added for the "Around point" and "Cartographic" placement modes to specify the maximum distance of the labels from the feature. It's used together with the existing distance setting to define a range of distances at which labels may be placed from their corresponding point features.
@@ -113,7 +113,7 @@ When the layer is set to the "cartographic" mode, then the default behavior is a
 
 This feature was funded by Rubicon Concierge Real Estate Services
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add 'over point' placement option for cartographic label mode
 A new option for label placement has been added for "O" = "over point" when the label placement mode is set to the "cartographic" mode.
 
@@ -123,7 +123,7 @@ When a feature's data-defined placement priorities include this new 'O' option, 
 
 This feature was funded by Rubicon Concierge Real Estate Services
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Renderowanie
 ### Feature: Add data defined control over heatmap radius and maximum value
 This allows users to define the radius and maximum as a value that makes sense for the current situation, e.g. the current map scale, current print atlas feature, or current temporal range.
@@ -132,14 +132,14 @@ This additionally includes the base changes required for data-defined properties
 
 This feature was funded by Rubicon Concierge Real Estate Services
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
-## Print Layouts
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
+## Układy wydruku
 ### Feature: Tab character support for QgsTextFormat and QgsTextRenderer
 A [regression](https://github.com/qgis/QGIS/issues/56981) resulted in QGIS stripping tab characters and limiting the ability to use tab characters in certain contexts, such as performing character alignment in legends.
 
 ![](images/entries/b8934ab8ad907adbc628a9e168fcbd9c88af83ee.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Copy composer grids
 A button to copy (duplicate) the selected grid has been added to the print composer.
 
@@ -159,21 +159,21 @@ Additionally, the range for z-filtering can be data-defined, allowing different 
 
 ![](images/entries/c7f2cc35cfaf4a101ee2be654688142fb83ac055.gif)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add buttons to expand or collapse layout legend tree
 New buttons have been added to allow users to easily expand or collapse the legend trees within print layouts.
 
 ![](images/entries/e3ada0021b7137123133b645093168bd483530a7.webp)
 
 This feature was developed by [Harrissou Sant-anna](https://github.com/DelazJ)
-## Expressions
+## Wyrażenia
 ### Feature: Add @map\_z\_range variables reflecting the map's z range values
 New variables for retrieving the current `@map_z_range_lower` and `@map_z_range_upper` values have been added to QGIS Expressions that reflect the map canvas' z range value.
 
 ![](images/entries/ab7a53d114337665cded7fd178658144222d1962.gif)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-## Data Management
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
+## Zarządzanie danymi
 ### Feature: Duplicate policy on fields when duplicating features
 When duplicating a feature (and its children) a new duplication policy will be available on QgsField objects.
 
@@ -194,7 +194,7 @@ The user can either manually populate a table with begin/end dates for each band
 
 ![](images/entries/7075b0b60ec0f0d4e5901e4d94452fa187b9a787.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Introduce fixed elevation range for raster layers
 A new option has been introduced for specifying how elevation is associated with raster layers. It permits a fixed elevation range to be set for the layer and can be used when the layer has a single fixed elevation or a range (slice) of elevation values.
 
@@ -204,7 +204,7 @@ When enabled, the layer will only be visible in 2D maps with elevation filtering
 
 ![](images/entries/64a2386154517472b58a41f2551b0d8d30951770.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Introduce fixed elevation range for mesh layers
 A new fixed elevation range mode is available for mesh layers, equivalent to the fixed elevation range mode for raster layers which provides a new option for specifying how mesh layers have associated elevation. It permits a fixed elevation range to be set for the layer. It can be used when the layer has a single fixed elevation or a range (slice) of elevation values.
 
@@ -214,7 +214,7 @@ When enabled, the layer will only be visible in 2D maps with elevation filtering
 
 ![](images/entries/88a53a76a505418c2ed776f70fb56cd5bd85031b.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add a "fixed range per band" elevation mode for rasters
 In this new mode, each band in the raster can have a fixed elevation range associated with it.
 
@@ -228,13 +228,13 @@ Expression-based value definitions will allow users to design expressions capabl
 
 ![](images/entries/9622032fd646ac79cc63e48ed30eca1841c9993b.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add "dynamic elevation range per band" mode for rasters
 A new dynamic mode for configuration raster elevation is provided where the elevation range for raster bands is calculated using a pair of QGIS Expressions for the lower and the upper limits of the elevation range for the layer.
 
 In this mode, the user can specify a QGIS expression for the lower and upper value corresponding to raster bands, using variables like @band, @band\_name, and @band\_description alongside standard QGIS Expression values, globals, and project variables.
 
-For example:
+Na przykład:
 
     @band * 100
     
@@ -246,11 +246,11 @@ This differs from the"Fixed Elevation Range Per Band" mode which requires users 
 
 ![](images/entries/d40450a1bcc9d3d2d3c5565681228b1d52256b69.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add fixed elevation range per dataset group mode for mesh layers
 Additional functionality to set a fixed elevation range per dataset group on mesh layers mimics the new "fixed range per band" mode raster layers but allows a per-dataset group elevation range to be set for mesh layers.
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add option to export all lines with minimal width in dxf exports
 An optional setting has been added to dxf exports that will allow users to write all lines with minimal width 0 (hairline).
 
@@ -260,7 +260,7 @@ Lines within DXF files having zero width typically remain minimal in the CAD reg
 
 This feature was funded by [Stadtwerke München](http://www.swm.de/)
 
-This feature was developed by [mhugent](https://github.com/mhugent)
+Tę funkcję opracował [mhugent](https://github.com/mhugent)
 ### Feature: Allow users to override the layer names exported to DXF
 It is now possible to override the output name of individual layers exported, with new configuration options added to the DXF export dialogs for project exports, layer exports, and the Export layers to DXF Processing algorithm.
 
@@ -268,7 +268,7 @@ It is now possible to override the output name of individual layers exported, wi
 
 This feature was funded by [the QGIS user group Switzerland](https://qgis.ch/)
 
-This feature was developed by [Germán Carrillo](https://github.com/gacarrillor)
+Tę funkcję opracował [Germán Carrillo](https://github.com/gacarrillor)
 ### Feature: Create DXF blocks for point symbols with data defined properties
 Additional enhancements have been added to the capability of utilizing references within a DXF, especially for complex data-defined properties, providing much smaller DXF outputs for complex layers that include repeated point symbols.
 
@@ -278,7 +278,7 @@ A process of attribute hashing is utilized to optimize the performance and accou
 
 This feature was funded by [Stadtwerke München](http://www.swm.de)
 
-This feature was developed by [mhugent](https://github.com/mhugent)
+Tę funkcję opracował [mhugent](https://github.com/mhugent)
 ### Feature: Add option 'Use only selected features' to DXF export
 A new option has been added to DXF export dialogs that will allow users to export only the features active in the current selection.
 
@@ -288,7 +288,7 @@ By default, this setting will be set to false.
 
 This feature was funded by [the QGIS user group Switzerland](https://www.qgis.ch/)
 
-This feature was developed by [Germán Carrillo](https://github.com/gacarrillor)
+Tę funkcję opracował [Germán Carrillo](https://github.com/gacarrillor)
 ### Feature: Import/ Export 'DXF Export' dialog settings
 Users to save and restore GUI settings for the DXF Export dialog, making it possible to export any number of configurations for improved reusability or to share them with colleagues for enhanced collaboration.
 
@@ -298,8 +298,8 @@ Settings are exported to an XML file which can be loaded into the DXF Export con
 
 This feature was funded by [the QGIS user group Switzerland](https://qgis.ch/)
 
-This feature was developed by [Germán Carrillo](https://github.com/gacarrillor)
-## Forms and Widgets
+Tę funkcję opracował [Germán Carrillo](https://github.com/gacarrillor)
+## Formularze i widżety
 ### Feature: Add CMYK support for Color Widget
 CMYK color support has been added for the color widget in line with the [CMYK QEP](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/283).
 
@@ -307,7 +307,7 @@ CMYK color support has been added for the color widget in line with the [CMYK QE
 
 This feature was funded by Métropôle de Bordeaux
 
-This feature was developed by [Julien Cabieces](https://github.com/troopa81)
+Tę funkcję opracował [Julien Cabieces](https://github.com/troopa81)
 ### Feature: Add parent feature scope when adding/editing a child feature through the relation editor widget
 A current\_parent\_\* scope is now provided when adding and editing child features through the attribute form's relation editor widget.
 
@@ -315,7 +315,7 @@ This is very useful in contexts where a captured feature or value may rely on th
 
 This feature was funded by [Hansestadt Herford](https://www.herford.de/)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ### Feature: Add "match contains" to autocompleter in value relation widget
 Previously, the autocomplete function would match from the beginning of the string only, but a new checkbox option allows users to match contained values within the entire string.
 
@@ -323,13 +323,13 @@ The old behavior is still the default for autocomplete, making this setting an o
 
 ![](images/entries/3834e0b22600cce776ac149910fd9246bda6bd9c.webp)
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: Implement value relation's grouping functionality
 Grouping functionality has been added for the value relation editor widget, allowing users to regroup items into buckets of values. Users are also given the option to show the group value as a group header name in the combo box and table widgets.
 
 ![](images/entries/3ef4fa48ee89cc91babb736dd477a1db6b66bcbc.webp)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ## Legenda warstwy
 ### Feature: Show a color ramp legend for vector heatmap layers
 Instead of showing no legend for these layers, QGIS will now show the color ramp as a gradient bar.
@@ -342,13 +342,13 @@ This update also introduced changes to the internal API for vector renderers so 
 
 This feature was funded by Rubicon Concierge Real Estate Services
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add layer tree filter for "Show Broken Layers Only"
 When checked, only layers with broken sources will be shown in the tree.
 
 This allows users to easily find broken layers in large complex projects, where they may otherwise escape notice!
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Processing
 ### Feature: Show more detail in history dialog
 A new tree display is provided for review of processing history entries, where the root item for each entry shows the full algorithm log when clicked and the respective python or qgis\_process commands are displayed as child items.
@@ -357,7 +357,7 @@ This provides more useful information for users browsing the history, while stil
 
 ![](images/entries/34df4b46463545d3d9fc20168d386ffc04d9341d.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add "Run Selected Steps" option to model designer
 A new action will allow users to run only the selected steps in a model, effectively allowing users to run a subset of a model.
 
@@ -365,9 +365,9 @@ The initial state will be taken from any previous executions of the model throug
 
 This makes it possible for a user to fix parts of a large model, without having to constantly run the entire model to test. Especially<br />useful when earlier steps in the model are time-consuming!
 
-This feature was funded by City of Canning
+Tę funkcję sfinansowało miasto Canning
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add "View Output Layers" option for model child algorithms
 When editing a model through the designer, a new right-click context option has been added for "View Output Layers" on any child step in the model<br />that has been run. Selecting this option will add the output layers from that step as new layers in the current QGIS project.
 
@@ -379,9 +379,9 @@ An additional "View Log" action has also been provided so that users can see the
 
 ![](images/entries/f4357f5df60617753cb9fc215f4cce96f34139b2.webp)
 
-This feature was funded by City of Canning
+Tę funkcję sfinansowało miasto Canning
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Endpoint distance threshold for network analysis
 An optional end-point distance threshold parameter has been added to the network analysis tools.
 
@@ -395,13 +395,13 @@ The behavior of the threshold depends on the algorithm:
 - An error will be raised if the **point** is too far from the network.
 - A new optional output was added for “non-routable features”. This output will contain any features that were deemed too far from the network. All other features that are within tolerance distance to the network will be stored in the standard output from the tool.
 
-This feature was funded by City of Canning
+Tę funkcję sfinansowało miasto Canning
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add support for pure date and time decorators
 QGIS Processing previously provided support for generating and processing datetime values as an explicit datetime type, but this release will support the definition of datetime, time, and date objects as discrete data types.
 
-This feature was funded by Ifremer
+Tę funkcję sfinansował Ifremer
 
 This feature was developed by [Jean Felder](https://github.com/ptitjano)
 ## Opcje projektu i programu
@@ -423,7 +423,7 @@ The API for project objects has also been extended to support this functionality
 
 ![](images/entries/83cc370834aa045a61e3021da640753f406f4a23.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add elevation range to project properties
 This setting allows users to specify the upper and lower elevation limits associated with the project in line with [QEP 201](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/201), providing an equivalent user experience for filtering elevation range as users may already be familiar with for configuring the temporal range settings within projects.
 
@@ -431,7 +431,7 @@ This can be specified through the Elevation tab (renamed from "Terrain") in the 
 
 ![](images/entries/c9f0765306562047cdba7a675587d484d5a7ce51.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Sensory
 ### Feature: Support feature expansion
 This change allows SensorThings entities to be expanded to contain their related child feature attributes, exposing the relational SensorThings model as a traditional "flat" GIS-friendly table structure.
@@ -446,7 +446,7 @@ An option to limit the number of child features returned when expanding is provi
 
 This feature was funded by [BRGM](https://www.brgm.fr/en) and [Water4All Partnership](https://www.water4all-partnership.eu)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Add support for SensorThings Multidatastreams
 This adds support for the Multidatastream entity type, as implemented in the SensorThings version 1.1 "MultiDatastream extension".
 
@@ -454,7 +454,7 @@ While the specification mandates that MultiDatastreams have an optional polygon 
 
 This feature was funded by [BRGM](https://www.brgm.fr/en) and [Water4All Partnership](https://www.water4all-partnership.eu)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Serial port sensor's data frame delimiter
 A new data frame delimiter option has been added to the serial port sensor configuration.
 
@@ -462,11 +462,11 @@ In cases where multiple data frames are found in the last chunk of data pushed b
 
 ![](images/entries/6cc5c72f2a9ff329f8a507e63e28d3771b26c0d3.webp)
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
+Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
 ### Feature: Add an optional feature limit setting
 Allows setting a maximum number of features to request from the service, avoiding overloading services with too many requests
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Implement subset string support for SensorThings
 This allows setting custom filters on the layer, using the SensorThings filter syntax.
 
@@ -474,7 +474,7 @@ A custom layer filter GUI is provided for SensorThings layer filters, making it 
 
 This feature was funded by [BRGM](https://www.brgm.fr/en) and [Water4All Partnership](https://www.water4all-partnership.eu)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Profile Plots
 ### Feature: Add tolerance for lines and polygons
 The elevation profile tool has been improved by adding tolerance support for lines and polygons (2D/ 3D), as illustrated using drillhole representations (from the [OpenLog plugin](https://plugins.qgis.org/plugins/openlog/)).
@@ -494,7 +494,7 @@ The extent can be set using the data source manager before initially adding the 
 
 This feature was funded by [BRGM](https://www.brgm.fr/en) and [Water4All Partnership](https://www.water4all-partnership.eu)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Web proxy prefix support for ArcGIS URLs
 A new prefix field is provided in ArcGIS settings dialogs that allows users to define the URL prefix of a web proxy used to access ArcGIS Services which will be prepended to all requests.
 
@@ -521,14 +521,14 @@ The default user experience has not changed when adding layers from the data sou
 
 This feature was funded by [QGIS user group Germany (QGIS Anwendergruppe Deutschland e.V.)](https://qgis.de/)
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ### Feature: Add crs information in WMS GetFeatureInfo output when it differs from WGS84
 GeoJSON explicitly requires the use of OGC:CRS84, but when a GetFeatureInfo request that explicitly requests a CRS that is not WGS84 is sent to a QGIS Server WMS, the output will now include the CRS definition in a manner compatible with the older [GeoJSON specification format](http://wiki.geojson.org/GeoJSON_draft_version_6#Specification) that included support for multiple Coordinate Reference Systems.
 
 This feature was funded by Eurométropole de Strasbourg
 
-This feature was developed by [Julien Cabieces](https://github.com/troopa81)
-## Programmability
+Tę funkcję opracował [Julien Cabieces](https://github.com/troopa81)
+## Programowalność
 ### Feature: Add replace/ replace all functionality to QgsCodeEditorWidget
 The new replace functionality allows replacing matching text. If the regex find option is enabled, then captured groups from the regular expression pattern are available for use in the replacement string using the numeric identifier of the group (e.g. via `\1`).
 
@@ -536,7 +536,7 @@ In addition, the processing script editor has been ported to leverage the `QgsCo
 
 ![](images/entries/286b7da77b39735f963327f8c0c373a4530023fc.webp)
 
-This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
+Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Register custom elevation profile sources
 We've added a new `QgsProfileSourceRegistry` class to allow both core and plugin developers to register profile sources other than map layers (e.g., based on profile web services).
 
@@ -550,16 +550,16 @@ Like other QGIS registries, the profile source registry is available from the `Q
 
 This feature was funded by [the QGIS user group Switzerland](https://www.qgis.ch/)
 
-This feature was developed by [Germán Carrillo](https://github.com/gacarrillor)
-## Notable Fixes
+Tę funkcję opracował [Germán Carrillo](https://github.com/gacarrillor)
+## Ważniejsze poprawki
 ### Feature: Bug fixes by Even Rouault (Spatialys)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | QGIS cannot load feature classes from a .gdb with a 64bit ObjectID | [#57471](https://github.com/qgis/QGIS/issues/57471) | Probably no longer a bug with GDAL 3.9 |  |
-| QGIS crashes while Export Data from a WFS-Service as DXF-File | [#57139](https://github.com/qgis/QGIS/issues/57139) | Cannot reproduce |  |
+| QGIS crashes while Export Data from a WFS-Service as DXF-File | [#57139](https://github.com/qgis/QGIS/issues/57139) | Nie można odtworzyć |  |
 | WFS connection problems after QGIS Update from LTR 3.28.2 to LTR 3.34.4 | [#56931](https://github.com/qgis/QGIS/issues/56931) | Not a QGIS bug |  |
 | [GML] asGml3() creates invalid GML for CurvePolygon | [#57355](https://github.com/qgis/QGIS/issues/57355) | [PR #57476](https://github.com/qgis/QGIS/pull/57476) | [PR #57485](https://github.com/qgis/QGIS/pull/57485) |
-| GDAL processing provider: "FutureWarning: Neither ogr.UseExceptions() nor ogr.DontUseExceptions() has been explicitly called" warning | [#57344](https://github.com/qgis/QGIS/issues/57344) | [PR #57477](https://github.com/qgis/QGIS/pull/57477) | Not appropriate |
+| GDAL processing provider: "FutureWarning: Neither ogr.UseExceptions() nor ogr.DontUseExceptions() has been explicitly called" warning | [#57344](https://github.com/qgis/QGIS/issues/57344) | [PR #57477](https://github.com/qgis/QGIS/pull/57477) | Niewskazane |
 | QGIS can't create conformant geopackage files with UTC "Z" timestamps | [#57262](https://github.com/qgis/QGIS/issues/57262) | [PR #57483](https://github.com/qgis/QGIS/pull/57483) | [PR #57548](https://github.com/qgis/QGIS/pull/57548) |
 | QGIS cannot load feature classes from a .gdb with a 64bit ObjectID | [#57471](https://github.com/qgis/QGIS/issues/57471) | [GDAL PR 9980](https://github.com/OSGeo/gdal/pull/9980) | N/A |
 | [OAPIF] Server defined fields are not fetched when creating a new feature | [#57486](https://github.com/qgis/QGIS/issues/57486) | [PR #57547](https://github.com/qgis/QGIS/pull/57547) | [PR #57549](https://github.com/qgis/QGIS/pull/57549) |
@@ -569,11 +569,11 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Feature: Bug fixes by Alessandro Pasotti (itOpen / qcooperative)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | QGIS Server GetFeatureInfo issue on WMTS layer | [#57441](https://github.com/qgis/QGIS/issues/57441) | [PR #57491](https://github.com/qgis/QGIS/pull/57491) | queued |
-| Cannot connect to SQL Server on QGis 3.34.3 | [#56136](https://github.com/qgis/QGIS/issues/56136) | Cannot reproduce |  |
-| Balloon annotations fails to adopt text formatting | [#57423](https://github.com/qgis/QGIS/issues/57423) | Cannot reproduce |  |
+| Cannot connect to SQL Server on QGis 3.34.3 | [#56136](https://github.com/qgis/QGIS/issues/56136) | Nie można odtworzyć |  |
+| Balloon annotations fails to adopt text formatting | [#57423](https://github.com/qgis/QGIS/issues/57423) | Nie można odtworzyć |  |
 | Generate XYZ tiles' does not render labels from ArcGIS Vector Tile Service layers | [#57443](https://github.com/qgis/QGIS/issues/57443) | [PR #57517](https://github.com/qgis/QGIS/pull/57517) | queued |
 | Empty space after host name in SQL server, cause inconsistent error | [#57358](https://github.com/qgis/QGIS/issues/57358) | [PR #57518](https://github.com/qgis/QGIS/pull/57518) | queued |
 | GDAL/OGR processing algorithms may silently output incorrect result if an input is a vector "memory" layer with a "fid" column | [#57343](https://github.com/qgis/QGIS/issues/57343) | [PR #57522](https://github.com/qgis/QGIS/pull/57522) | queued |
@@ -584,7 +584,7 @@ This feature was developed by [Even Rouault (Spatialys)](https://www.spatialys.c
 | setting labeling font size to less than 0.3 freezes qgis with meters units | [#57336](https://github.com/qgis/QGIS/issues/57336) | [PR #57560](https://github.com/qgis/QGIS/pull/57560) |  |
 | Server: OAPIF/WFS3 service collection id missmatch | [#57556](https://github.com/qgis/QGIS/issues/57556) | [PR #57561](https://github.com/qgis/QGIS/pull/57561) | queued |
 | [Layout manager] The wordwrap expression function fails if the legend item is set to hidden | [#57589](https://github.com/qgis/QGIS/issues/57589) | Cannot reproduce (on master) - closed by OP |  |
-| [ux][layouts] Fix legend item style mutex | unreported | [PR #57605](https://github.com/qgis/QGIS/pull/57605) | N/A |
+| [ux][layouts] Fix legend item style mutex | nie zgłoszono | [PR #57605](https://github.com/qgis/QGIS/pull/57605) | N/A |
 | Expression output won't show until you open the attribute table (PostGIS layers) | [#57578](https://github.com/qgis/QGIS/issues/57578) | Cannot reproduce (on master and 3.36) |  |
 | QGIS Server wrongly positions the map objects in the output when there's more than one map | [#57631](https://github.com/qgis/QGIS/issues/57631) | Not a bug |  |
 | Current selected feature still marked as "dirty" after save in attribute table's form view | [#57644](https://github.com/qgis/QGIS/issues/57644) | [PR #57674](https://github.com/qgis/QGIS/pull/57674) |  |
@@ -597,19 +597,19 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Alessandro Pasotti (itOpen / qcooperative)](https://www.qcooperative.net/)
 ### Feature: Bug fixes by David Signer (OPENGIS)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Wrongly displayed action widget | [#33464](https://github.com/qgis/QGIS/issues/33464), [#57398](https://github.com/qgis/QGIS/issues/57398), [#56966](https://github.com/qgis/QGIS/issues/56966) | [PR #57475](https://github.com/qgis/QGIS/pull/57475) | Not appropriate |
-| Custom properties variableNames and variableValues are cleared when more than one layer custom variable exist | [#57334](https://github.com/qgis/QGIS/issues/57334) | [PR #57490](https://github.com/qgis/QGIS/pull/57490) | Not appropriate |
-| Default values depending on other fields are not correctly applied when field not part of form made by Drag and Drop Designer | [#57411](https://github.com/qgis/QGIS/issues/57411) | [PR #57527](https://github.com/qgis/QGIS/pull/57527) | Not appropriate |
+| Wrongly displayed action widget | [#33464](https://github.com/qgis/QGIS/issues/33464), [#57398](https://github.com/qgis/QGIS/issues/57398), [#56966](https://github.com/qgis/QGIS/issues/56966) | [PR #57475](https://github.com/qgis/QGIS/pull/57475) | Niewskazane |
+| Custom properties variableNames and variableValues are cleared when more than one layer custom variable exist | [#57334](https://github.com/qgis/QGIS/issues/57334) | [PR #57490](https://github.com/qgis/QGIS/pull/57490) | Niewskazane |
+| Default values depending on other fields are not correctly applied when field not part of form made by Drag and Drop Designer | [#57411](https://github.com/qgis/QGIS/issues/57411) | [PR #57527](https://github.com/qgis/QGIS/pull/57527) | Niewskazane |
 
 This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 This feature was developed by [David Signer (OPENGIS)](https://www.opengis.ch/)
 ### Feature: Bug fixes by Sandro Santilli (strk)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Source-tree documentation improvements | unreported | [PR #57594](https://github.com/qgis/QGIS/pull/57594) |  |
+| Source-tree documentation improvements | nie zgłoszono | [PR #57594](https://github.com/qgis/QGIS/pull/57594) |  |
 | QGIS DB manager lowercase conversion is broken | [#52898](https://github.com/qgis/QGIS/issues/52898) | [PR #57645](https://github.com/qgis/QGIS/pull/57645) |  |
 | "money" type (postgresql) interpreted as string | [#25529](https://github.com/qgis/QGIS/issues/25529) | [PR #57513](https://github.com/qgis/QGIS/pull/57513) |  |
 | Fix podman run of container-based testing | [#57724](https://github.com/qgis/QGIS/issues/57724) | [PR #57688](https://github.com/qgis/QGIS/pull/57688) |  |
@@ -625,12 +625,12 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Sandro Santilli (strk)](https://strk.kbt.io/)
 ### Feature: Bug fixes by Julien Cabieces (Oslandia)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| Avoid crash on summary when error list is empty | unreported | [PR #57658](https://github.com/qgis/QGIS/pull/57658) | [PR #57661](https://github.com/qgis/QGIS/pull/57661) |
+| Avoid crash on summary when error list is empty | nie zgłoszono | [PR #57658](https://github.com/qgis/QGIS/pull/57658) | [PR #57661](https://github.com/qgis/QGIS/pull/57661) |
 | Masking symbol of current layer not listed in style panel | [#57248](https://github.com/qgis/QGIS/issues/57248) | [PR #57679](https://github.com/qgis/QGIS/pull/57679) | [PR #57783](https://github.com/qgis/QGIS/pull/57783) |
 | Marker Line masking not working for layout prints or PDF exports | [#57564](https://github.com/qgis/QGIS/issues/57564) | [PR #57694](https://github.com/qgis/QGIS/pull/57694) |  |
-| Qgis crashes while digitising lines | [#57617](https://github.com/qgis/QGIS/issues/57617) | Cannot reproduce |  |
+| Qgis crashes while digitising lines | [#57617](https://github.com/qgis/QGIS/issues/57617) | Nie można odtworzyć |  |
 | Crash when running Topology Checker to validate corrective edits. | [#53425](https://github.com/qgis/QGIS/issues/53425) | [PR #57695](https://github.com/qgis/QGIS/pull/57695) | [PR #57712](https://github.com/qgis/QGIS/pull/57712) |
 | Topology Checker crashes | [#57627](https://github.com/qgis/QGIS/issues/57627) | [PR #57695](https://github.com/qgis/QGIS/pull/57695) | [PR #57712](https://github.com/qgis/QGIS/pull/57712) |
 | Debian sid Qt6 compile fails on sip build, python bindings | [#57760](https://github.com/qgis/QGIS/issues/57760) | upstream issue, wait for PyQt/sip mailing list answer |  |
@@ -639,7 +639,7 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Julien Cabieces (Oslandia)](https://oslandia.com/)
 ### Feature: Bug fixes by Jacky Volpes (Oslandia)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | copy/paste feature tool sets integer/decimal fields of destination feature to 0 if the source feature fields are NULL | [#57710](https://github.com/qgis/QGIS/issues/57710) | [PR #57851](https://github.com/qgis/QGIS/pull/57851) | [PR #57855](https://github.com/qgis/QGIS/pull/57855) |
 | Postgres layer with multi geometry columns fails to export | [#57757](https://github.com/qgis/QGIS/issues/57757) | Not a bug |  |
@@ -649,50 +649,50 @@ This feature was funded by [QGIS.ORG (through donations and sustaining membershi
 
 This feature was developed by [Jacky Volpes (Oslandia)](https://oslandia.com/)
 ### Feature: Bug fixes by Jean Felder (Oslandia)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
-| qgsabstractmaterialsettings: Handle selection in addParametersToEffect | unreported | [PR #57803](https://github.com/qgis/QGIS/pull/57803) | not backported |
-| qgs3daxis: Fix cube face picking | unreported | [PR #57848](https://github.com/qgis/QGIS/pull/57848) |  |
+| qgsabstractmaterialsettings: Handle selection in addParametersToEffect | nie zgłoszono | [PR #57803](https://github.com/qgis/QGIS/pull/57803) | not backported |
+| qgs3daxis: Fix cube face picking | nie zgłoszono | [PR #57848](https://github.com/qgis/QGIS/pull/57848) |  |
 
 This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
 This feature was developed by [Jean Felder (Oslandia)](https://oslandia.com/)
 ### Feature: Bug fixes by Nyall Dawson (North Road)
-| Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.34 backport commit (GitHub) |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | 3.34 backport commit (GitHub) |
 | --- | --- | --- | --- |
 | Fix bugs relating to selective masking vector exports | [#50734](https://github.com/qgis/QGIS/issues/50734) | [PR #57843](https://github.com/qgis/QGIS/pull/57843) | Too intrusive |
 | Fix bugs relating to selective masking vector exports | [#54788](https://github.com/qgis/QGIS/issues/54788) | [PR #57703](https://github.com/qgis/QGIS/pull/57703) | Too intrusive |
 | Fix bugs relating to selective masking vector exports | [PR #57623](https://github.com/qgis/QGIS/pull/57623) | Too intrusive |  |
 | Fix bugs relating to selective masking vector exports | [PR #57498](https://github.com/qgis/QGIS/pull/57498) | Too intrusive |  |
 | Pressing escape should clear current identify results | [#47984](https://github.com/qgis/QGIS/issues/47984) | [PR #57774](https://github.com/qgis/QGIS/pull/57774) | N/A |
-| Fix some grass vectors incorrectly show as datasets | unreported | [PR #57780](https://github.com/qgis/QGIS/pull/57780) | [PR #57786](https://github.com/qgis/QGIS/pull/57786) |
+| Fix some grass vectors incorrectly show as datasets | nie zgłoszono | [PR #57780](https://github.com/qgis/QGIS/pull/57780) | [PR #57786](https://github.com/qgis/QGIS/pull/57786) |
 | Don't try to load extent strings as layers | [#57758](https://github.com/qgis/QGIS/issues/57758) | [PR #57772](https://github.com/qgis/QGIS/pull/57772) | [PR #57787](https://github.com/qgis/QGIS/pull/57787) |
-| Limit fixed interval classification to generate at most 999 classes | [PR #50290](https://github.com/qgis/QGIS/pull/50290) | [PR #57722](https://github.com/qgis/QGIS/pull/57722) | Not appropriate |
-| Don't try to connect widget to null vector tile layers | unreported | [PR #57721](https://github.com/qgis/QGIS/pull/57721) | N/A |
-| Don't show invalid "Style not found in database" warning when adding vector tile layers | unreported | [PR #57714](https://github.com/qgis/QGIS/pull/57714) | Not appropriate |
-| Replace processing default extension setting with string based setting | [#57676](https://github.com/qgis/QGIS/issues/57676) | [PR #57702](https://github.com/qgis/QGIS/pull/57702) | Not appropriate |
+| Limit fixed interval classification to generate at most 999 classes | [PR #50290](https://github.com/qgis/QGIS/pull/50290) | [PR #57722](https://github.com/qgis/QGIS/pull/57722) | Niewskazane |
+| Don't try to connect widget to null vector tile layers | nie zgłoszono | [PR #57721](https://github.com/qgis/QGIS/pull/57721) | N/A |
+| Don't show invalid "Style not found in database" warning when adding vector tile layers | nie zgłoszono | [PR #57714](https://github.com/qgis/QGIS/pull/57714) | Niewskazane |
+| Replace processing default extension setting with string based setting | [#57676](https://github.com/qgis/QGIS/issues/57676) | [PR #57702](https://github.com/qgis/QGIS/pull/57702) | Niewskazane |
 | Fix incorrect attempts to load outputs from models to projects | [#57698](https://github.com/qgis/QGIS/issues/57698) | [PR #57701](https://github.com/qgis/QGIS/pull/57701) | [PR #57715](https://github.com/qgis/QGIS/pull/57715) |
-| Fix add feature dialog does not restore position when shown modally | unreported | [PR #57686](https://github.com/qgis/QGIS/pull/57686) | [PR #57700](https://github.com/qgis/QGIS/pull/57700) |
-| Fix python script editor "open in external editor" action | unreported | [PR #57682](https://github.com/qgis/QGIS/pull/57682) | Not appropriate |
-| Fix broken prefetch capabilities for raster layers | unreported | [PR #57663](https://github.com/qgis/QGIS/pull/57663) | [PR #57667](https://github.com/qgis/QGIS/pull/57667) |
-| Fix missing field type information in eg the horizontal header tooltips in attribute table | unreported | [PR #57621](https://github.com/qgis/QGIS/pull/57621) | Not appropriate |
-| Don't try to paint to indexed image | unreported | [PR #57601](https://github.com/qgis/QGIS/pull/57601) |  |
-| Clamp values for set_color_part function to avoid qt warnings when out of range values are specified | unreported | [PR #57600](https://github.com/qgis/QGIS/pull/57600) |  |
+| Fix add feature dialog does not restore position when shown modally | nie zgłoszono | [PR #57686](https://github.com/qgis/QGIS/pull/57686) | [PR #57700](https://github.com/qgis/QGIS/pull/57700) |
+| Fix python script editor "open in external editor" action | nie zgłoszono | [PR #57682](https://github.com/qgis/QGIS/pull/57682) | Niewskazane |
+| Fix broken prefetch capabilities for raster layers | nie zgłoszono | [PR #57663](https://github.com/qgis/QGIS/pull/57663) | [PR #57667](https://github.com/qgis/QGIS/pull/57667) |
+| Fix missing field type information in eg the horizontal header tooltips in attribute table | nie zgłoszono | [PR #57621](https://github.com/qgis/QGIS/pull/57621) | Niewskazane |
+| Don't try to paint to indexed image | nie zgłoszono | [PR #57601](https://github.com/qgis/QGIS/pull/57601) |  |
+| Clamp values for set_color_part function to avoid qt warnings when out of range values are specified | nie zgłoszono | [PR #57600](https://github.com/qgis/QGIS/pull/57600) |  |
 | Add some tests for rendering text with RTL markers | [PR #57586](https://github.com/qgis/QGIS/pull/57586) |  |  |
-| Fix rotation based orientation when html labeling enabled | unreported | [PR #57582](https://github.com/qgis/QGIS/pull/57582) | Too intrusive |
-| Fix data defined font size is ignored when HTML labeling is active | unreported | [PR #57582](https://github.com/qgis/QGIS/pull/57582) | Too intrusive |
-| Don't set @value to line height when evaluating multi line alignment | unreported | [PR #57582](https://github.com/qgis/QGIS/pull/57582) | Too intrusive |
+| Fix rotation based orientation when html labeling enabled | nie zgłoszono | [PR #57582](https://github.com/qgis/QGIS/pull/57582) | Too intrusive |
+| Fix data defined font size is ignored when HTML labeling is active | nie zgłoszono | [PR #57582](https://github.com/qgis/QGIS/pull/57582) | Too intrusive |
+| Don't set @value to line height when evaluating multi line alignment | nie zgłoszono | [PR #57582](https://github.com/qgis/QGIS/pull/57582) | Too intrusive |
 | Don't try to load CRS strings as map layers | [#57494](https://github.com/qgis/QGIS/issues/57494) | [PR #57508](https://github.com/qgis/QGIS/pull/57508) | [PR #57541](https://github.com/qgis/QGIS/pull/57541) |
 | Don't try to load CRS strings as map layers | [#57494](https://github.com/qgis/QGIS/issues/57494) | [PR #57576](https://github.com/qgis/QGIS/pull/57576) | [PR #57579](https://github.com/qgis/QGIS/pull/57579) |
 | Fix line extension tool when layer crs != map crs | [#49267](https://github.com/qgis/QGIS/issues/49267) | [PR #57575](https://github.com/qgis/QGIS/pull/57575) |  |
-| Fix incorrect buffers drawn for html label item | unreported | [PR #57551](https://github.com/qgis/QGIS/pull/57551) | [PR #57571](https://github.com/qgis/QGIS/pull/57571) |
-| Fix label mask sizes get reset to 0 | unreported | [PR #57555](https://github.com/qgis/QGIS/pull/57555) | [PR #57569](https://github.com/qgis/QGIS/pull/57569) |
+| Fix incorrect buffers drawn for html label item | nie zgłoszono | [PR #57551](https://github.com/qgis/QGIS/pull/57551) | [PR #57571](https://github.com/qgis/QGIS/pull/57571) |
+| Fix label mask sizes get reset to 0 | nie zgłoszono | [PR #57555](https://github.com/qgis/QGIS/pull/57555) | [PR #57569](https://github.com/qgis/QGIS/pull/57569) |
 | Fix tab stops in legend text | [#56981](https://github.com/qgis/QGIS/issues/56981) | [PR #57554](https://github.com/qgis/QGIS/pull/57554) | N/A |
 | Fix colors for new diagram categories are not randomly picked | [#56862](https://github.com/qgis/QGIS/issues/56862) | [PR #57532](https://github.com/qgis/QGIS/pull/57532) | [PR #57539](https://github.com/qgis/QGIS/pull/57539) |
-| Make brush and stroke style combo box icons visible on dark themes | unreported | [PR #57506](https://github.com/qgis/QGIS/pull/57506) | [PR #57510](https://github.com/qgis/QGIS/pull/57510) |
+| Make brush and stroke style combo box icons visible on dark themes | nie zgłoszono | [PR #57506](https://github.com/qgis/QGIS/pull/57506) | [PR #57510](https://github.com/qgis/QGIS/pull/57510) |
 
 This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
 
 {{<content-end >}}

@@ -7,55 +7,56 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/nigeria_jos1.jpg
-title: Amurum forest reserve habitat and avifauna mapping with QGIS in Nigeria
+title: Kartowanie siedlisk i awifauny rezerwatu leśnego Amurum w Nigerii za pomocą
+  QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Amurum forest reserve habitat and avifauna mapping with QGIS in Nigeria
+# Kartowanie siedlisk i awifauny rezerwatu leśnego Amurum w Nigerii za pomocą QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2011</span>
+  <span>31 grudnia 2011</span>
 </p>
 
-Amurum forest reserve is located near the city of Jos, Plateau state, Nigeria. It was established in conjunction with the initiation of the A.P. Leventis Ornithological Research Institute (APLORI) for the purpose of natural conservation, education and research. APLORI is hosted by the Department of Zoology at the University of Jos. Yearly a group of approximately eight highly motivated students from all over Nigeria obtain training in conservation biology, statistics (with R) and as of 2011 GIS as well. During two weeks in December 2011 we studied basic GIS concepts and applied those with QGIS for various conservation purposes. In this article we describe the way in which we used QGIS to map the habitats and its determinants of Amurum reserve and how the basic habitat maps were used to obtain strata for the purpose of efficiently determining the spatial distribution of the avifauna including the biodiversity.
+Rezerwat leśny Amurum znajduje się w pobliżu miasta Jos w stanie Plateau w Nigerii. Utworzono go wraz z uruchomieniem Instytutu Badań Ornitologicznych im. A.P. Leventisa (APLORI) w celu ochrony przyrody, edukacji i prowadzenia badań. APLORI działa przy Katedrze Zoologii Uniwersytetu w Jos. Co roku grupa około ośmiu silnie zmotywowanych studentów z całej Nigerii kształci się w zakresie biologii konserwatorskiej, statystyki (z wykorzystaniem R), a od 2011 roku także GIS. Przez dwa tygodnie w grudniu 2011 roku poznawaliśmy podstawowe pojęcia GIS i stosowaliśmy je w QGIS do różnych zadań związanych z ochroną przyrody. W tym artykule opisujemy, jak wykorzystaliśmy QGIS do kartowania siedlisk rezerwatu Amurum i czynników je warunkujących oraz jak podstawowe mapy siedlisk posłużyły do wydzielenia warstw w celu sprawnego określenia przestrzennego rozmieszczenia awifauny, w tym jej różnorodności biologicznej.
 
 <figure>
 <img src="../images/nigeria_jos1.jpg" class="align-right" alt="nigeria_jos1.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Grupa szkoleniowa</figcaption>
 </figure>
 
-## Mapping elevation, hill shade, slope and habitats
-1) Mapping elevation and groundtruthing: We downloaded (free) elevation data originating from the NASA Shuttle Radar Topographic Mission (SRTM) for the area in which Amurum is located. (Information about the global elevation data set can be found here: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>).
-2) The GdalTools were used to merge original data sets and to clip a smaller area containing the reserve so that the raster data sets remained relatively small. By means of GPS we collected elevations at various locations in the reserve.
-3) Overall, the elevations of the SRTM data set corresponded well to the gps-collected elevations. Terrain models in GdalTools were used to calculate hills hades and slopes for the area. These variables are important from an ecological point of view because they are strongly associated with the type of habitat.
+## Kartowanie wysokości, cieniowania rzeźby terenu, nachylenia i siedlisk
+1) Kartowanie wysokości i weryfikacja terenowa: Pobraliśmy (bezpłatne) dane wysokościowe pochodzące z misji NASA Shuttle Radar Topographic Mission (SRTM) dla obszaru, na którym znajduje się Amurum. (Informacje o globalnym zbiorze danych wysokościowych można znaleźć tutaj: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>).
+2) Za pomocą GDALTools połączyliśmy źródłowe zbiory danych i przycięliśmy je do mniejszego obszaru obejmującego rezerwat, aby rastrowe zbiory danych pozostały stosunkowo niewielkie. Za pomocą GPS zmierzyliśmy wysokości w różnych miejscach rezerwatu.
+3) Ogólnie wysokości ze zbioru danych SRTM były zgodne z wysokościami zmierzonymi za pomocą GPS. Modele terenu w GDALTools posłużyły do obliczenia cieniowania rzeźby terenu i nachylenia dla tego obszaru. Zmienne te są ważne z ekologicznego punktu widzenia, ponieważ są silnie związane z typem siedliska.
 
 <figure>
 <img src="../images/nigeria_jos2.jpg" class="align-right" alt="nigeria_jos2.jpg" />
-<figcaption>QGIS screenshot</figcaption>
+<figcaption>Zrzut ekranu QGIS</figcaption>
 </figure>
 
-4) Since we intended to develop a good-looking map, we interpolated the original (clipped) elevation map to obtain a higher resolution map. We used the warp tool in GdalTools. By means of the contour tool we obtained smooth contour lines.
-5) Coordinates of the boundary of the reserve were obtained by walking along the boundaries of the reserve with a GPS. The waypoints and tracks stored in the GPS were smoothly imported using the GPS Tools. The imported waypoints and tracks were used to construct a polygon shapefile. The tracks inside the reserve were mapped in a similar fashion.
-6) We were able to quickly and precisely construct a habitat map of Amurum using a Google satellite image which we got into the workspace with the Openlayers plugin. The reserve has three types of distinct habitat: Savannah, Gallery forest and Rocky outcrop. On the basis of the satellite image we used the editor to draw polygons demarcating the three habitats. Setting the snapping options correctly allowed the construction of non-overlapping polygons.
+4) Ponieważ chcieliśmy opracować estetyczną mapę, poddaliśmy interpolacji oryginalną (przyciętą) mapę wysokościową, aby uzyskać mapę o wyższej rozdzielczości. Użyliśmy narzędzia warp w GDALTools. Za pomocą narzędzia do tworzenia warstwic uzyskaliśmy gładkie warstwice.
+5) Współrzędne granicy rezerwatu zebrano, idąc wzdłuż jego granic z odbiornikiem GPS. Punkty nawigacyjne i ślady zapisane w odbiorniku GPS bez problemu zaimportowano za pomocą Narzędzi GPS. Zaimportowane punkty nawigacyjne i ślady posłużyły do utworzenia poligonowego pliku Shapefile. W podobny sposób zmapowano ścieżki wewnątrz rezerwatu.
+6) Udało nam się szybko i precyzyjnie opracować mapę siedlisk Amurum na podstawie obrazu satelitarnego Google, który wczytaliśmy do obszaru roboczego za pomocą wtyczki Openlayers. W rezerwacie występują trzy odrębne typy siedlisk: sawanna, las galeriowy i wychodnie skalne. Na podstawie obrazu satelitarnego narysowaliśmy w edytorze poligony wyznaczające te trzy siedliska. Prawidłowe skonfigurowanie ustawień przyciągania pozwoliło utworzyć poligony, które nie nakładały się na siebie.
 
-## Mapping bird distributions and diversity
-The habitat maps were used to generate random locations. The area of the various types of habitat were used to generate a number of locations proportional to the surface of each habitat type (stratification).
+## Mapowanie rozmieszczenia i różnorodności ptaków
+Mapy siedlisk posłużyły do wygenerowania losowych lokalizacji. Na podstawie powierzchni poszczególnych typów siedlisk wygenerowano liczbę lokalizacji proporcjonalną do powierzchni każdego typu siedliska (stratyfikacja).
 
 <figure>
 <img src="../images/nigeria_jos3.jpg" class="align-right" alt="nigeria_jos3.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Grupa uczestników szkolenia</figcaption>
 </figure>
 
-The random points in fTools were used for this purpose. All the locations were visited during two mornings by four groups of students (2 per group) giving a total of 38 random locations dispersed throughout the reserve. The observation data were entered in a spreadsheet and analyzed using R. In addition, the Shannon-Wiener diversity index was calculated using R. After merging the location file with the resulting observation data it was exported as a csv file which was loaded into QGIS using the "Add delimited text layer" tool. On the basis of the above mentioned layers a map was constructed presenting some of the most important landscape features and avian diversity of the Amurum reserve.
+W tym celu użyto narzędzia do generowania losowych punktów w fTools. Wszystkie lokalizacje odwiedziły w ciągu dwóch poranków cztery grupy studentów (po 2 osoby w grupie), co dało łącznie 38 losowych lokalizacji rozproszonych po całym rezerwacie. Dane z obserwacji wprowadzono do arkusza kalkulacyjnego i przeanalizowano w R. Dodatkowo w R obliczono wskaźnik różnorodności Shannona-Wienera. Po połączeniu pliku lokalizacji z uzyskanymi danymi z obserwacji wyeksportowano go jako plik csv, który następnie wczytano do QGIS za pomocą narzędzia „Dodaj warstwę tekstową rozdzielaną separatorami”. Na podstawie wymienionych wyżej warstw opracowano mapę przedstawiającą niektóre z najważniejszych obiektów krajobrazu oraz różnorodność ptaków rezerwatu Amurum.
 ## Wnioski
-Overall, the course was a great success. We - a group of students with no previous GIS experience —— enjoyed working with QGIS a lot. Within just two weeks time we were able to develop an extremely useful map of the reserve. Amongst others, the extents of the various habitats were determined which allows for stratification and thus for better estimates of abundances of various kinds of organisms. Basically we are now able to do better ecological research using QGIS as an open source platform.
+Ogólnie rzecz biorąc, kurs okazał się dużym sukcesem. Nam — grupie studentów bez wcześniejszego doświadczenia w GIS — praca z QGIS sprawiła wiele przyjemności. W ciągu zaledwie dwóch tygodni udało nam się opracować niezwykle przydatną mapę rezerwatu. Między innymi określono zasięgi poszczególnych siedlisk, co pozwala na stratyfikację, a tym samym na lepsze oszacowanie liczebności różnych grup organizmów. Możemy teraz prowadzić lepsze badania ekologiczne, wykorzystując QGIS jako platformę opartą na otwartym oprogramowaniu.
 
 <figure>
 <img src="../images/nigeria_jos4.png" class="align-right" alt="nigeria_jos4.png" />
-<figcaption>QGIS map: Diversity of Amurum Forest Reserve</figcaption>
+<figcaption>Mapa QGIS: Różnorodność rezerwatu leśnego Amurum</figcaption>
 </figure>
 
 ## Autorzy

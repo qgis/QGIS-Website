@@ -7,43 +7,43 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/suisse_basel1.jpg
-title: QGIS —— an interesting instrument for forestry planning concepts at local and
-  regional level
+title: QGIS —— interesujące narzędzie do opracowywania koncepcji planowania leśnego
+  na poziomie lokalnym i regionalnym
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS —— an interesting instrument for forestry planning concepts at local and regional level
+# QGIS —— interesujące narzędzie do opracowywania koncepcji planowania leśnego na poziomie lokalnym i regionalnym
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>June 01, 2010</span>
+  <span>01 czerwca 2010</span>
 </p>
 
-Almost 35% of Switzerland\'s surface is covered by forests. Changing demands upon the forest and the poor financial situation of forest enterprises in Switzerland led to the development of a new forestry planning concept about fifteen years ago. This concept introduced a clear distinction between planning at the level of the authorities and planning at the level of the owners1. As a new forestry planning office, guaraci works primarily in the region of Basel (Switzerland) on both mentioned planning levels. This case study discusses the use of QGIS at the forest owner level. On this level, a simple, dynamic and compatible geographic information system is required for the establishment of a forest management plan. This plan covers about 1000 ha of forests, will be valid for about 20 years and is implemented by the local forest manager. The area is situated in the region of Basel (see google maps).
-## How QGIS was used
-Within the whole planning process QGIS was used for the following four tasks:
-- Import of existing data. The data includes geo-referenced background maps (\*.tif) along with polygon, line and point shape files. For the forest manager, the visualization of existing thematic data (for example ground- and drinking water resources, nature protection zones) are important for his daily work.
-- Digitizing. The forestry measurements planned by the forest manager had been digitized. The QGIS digitizing tools with the advanced snapping options are very useful and user friendly. The „delimited text" plugin enabled the import of additional data tables.
-- Analysis. The areas of the different measurement categories had been calculated. Starting from certain line features such as train tracks or roads, corresponding protection forests were determined with the help of a buffer.
-- Print and export. The print composer supported the map layout creation. The map was exported as PDF and image files.
+Lasy pokrywają niemal 35% powierzchni Szwajcarii. Zmieniające się wymagania wobec lasów i zła sytuacja finansowa przedsiębiorstw leśnych w Szwajcarii doprowadziły około piętnastu lat temu do opracowania nowej koncepcji planowania leśnego. Koncepcja ta wprowadziła wyraźne rozróżnienie między planowaniem na poziomie władz a planowaniem na poziomie właścicieli1. Jako nowe biuro planowania leśnego guaraci działa przede wszystkim w regionie Bazylei (Szwajcaria) na obu wspomnianych poziomach planowania. Niniejsze studium przypadku omawia wykorzystanie QGIS na poziomie właściciela lasu. Na tym poziomie do opracowania planu urządzenia lasu wymagany jest prosty, dynamiczny i kompatybilny system informacji geograficznej. Plan ten obejmuje około 1000 ha lasów, będzie obowiązywał przez około 20 lat i jest wdrażany przez lokalnego zarządcę lasu. Obszar znajduje się w regionie Bazylei (zob. Mapy Google).
+## Jak wykorzystano QGIS
+W całym procesie planowania QGIS wykorzystano do następujących czterech zadań:
+- Import istniejących danych. Dane obejmują mapy podkładowe z georeferencją (\*.tif) oraz pliki Shapefile z poligonami, liniami i punktami. Wizualizacja istniejących danych tematycznych (na przykład zasobów wód podziemnych i wody pitnej, stref ochrony przyrody) jest ważna w codziennej pracy zarządcy lasu.
+- Digitalizacja. Zabiegi leśne zaplanowane przez zarządcę lasu zostały zdigitalizowane. Narzędzia digitalizacji w QGIS z zaawansowanymi ustawieniami przyciągania są bardzo przydatne i przyjazne dla użytkownika. Wtyczka „Tekst rozdzielany” umożliwiła import dodatkowych tabel danych.
+- Analiza. Obliczono powierzchnie poszczególnych kategorii zabiegów. Na podstawie wybranych obiektów liniowych, takich jak tory kolejowe czy drogi, wyznaczono za pomocą bufora odpowiednie lasy ochronne.
+- Drukowanie i eksport. Kompozytor wydruków posłużył do przygotowania układu mapy. Mapę wyeksportowano do plików PDF i plików graficznych.
 
 <figure>
 <img src="../images/suisse_basel1.jpg" class="align-right" alt="suisse_basel1.jpg" />
-<figcaption>Extract of the forestry measurements map</figcaption>
+<figcaption>Fragment mapy zabiegów leśnych</figcaption>
 </figure>
 
 ## Wnioski
-QGIS is an interesting tool for small planning offices, such as guaraci, as well as for the forest managers and owners. It can be used in a professional context and the presented output result was appreciated by all parties involved. For the mentioned tasks the present QGIS version 1.4 "Enceladus" offers all necessary GIS tools. The most important qualities of QGIS are the intuitive user interface and the compatibility with different file formats. It is an ideal tool for projects that are on one hand based on existing geographic data and on the other hand require the acquisition of new data. The user-manual is helpful and easy to understand. Both from the technical as well as the financial perspective QGIS is an interesting alternative to other GIS software.
-## Perspective
-The core tasks of a forestry planning concept can be worked out with the mentioned basic GIS tools. Guaraci will continue to use QGIS for forestry planning at the forest owner level. Based on the experiences with the presented project, QGIS can also be recommended for forestry concepts at the level of local authorities. Larger, and more complex projects with detailed analysis requirements could be handled by the combination of QGIS with the Postgis spatial database server. New logging zones as well as forest reservates and protection zones can be easily digitized. Hopefully, forest owners and managers will increasingly use the potential of QGIS also for their yearly planning as well as the documentation of their forest activities.
+QGIS jest interesującym narzędziem zarówno dla małych biur planistycznych, takich jak guaraci, jak i dla zarządców oraz właścicieli lasów. Można go wykorzystywać w pracy zawodowej, a przedstawiony wynik doceniły wszystkie zaangażowane strony. Do wspomnianych zadań obecna wersja QGIS 1.4 „Enceladus” oferuje wszystkie niezbędne narzędzia GIS. Najważniejszymi zaletami QGIS są intuicyjny interfejs użytkownika i zgodność z różnymi formatami plików. Jest to idealne narzędzie do projektów, które z jednej strony opierają się na istniejących danych geograficznych, a z drugiej wymagają pozyskiwania nowych danych. Podręcznik użytkownika jest pomocny i łatwy do zrozumienia. Zarówno pod względem technicznym, jak i finansowym QGIS jest interesującą alternatywą dla innego oprogramowania GIS.
+## Perspektywy
+Podstawowe zadania związane z opracowaniem koncepcji zagospodarowania lasu można wykonać za pomocą wspomnianych podstawowych narzędzi GIS. Guaraci będzie nadal korzystać z QGIS do planowania gospodarki leśnej na poziomie właściciela lasu. Na podstawie doświadczeń z przedstawionego projektu QGIS można również polecić do opracowywania koncepcji zagospodarowania lasu na poziomie władz lokalnych. Większe i bardziej złożone projekty, wymagające szczegółowych analiz, można by realizować, łącząc QGIS z serwerem przestrzennej bazy danych PostGIS. Nowe obszary pozyskiwania drewna, a także rezerwaty leśne i strefy ochronne można łatwo digitalizować. Miejmy nadzieję, że właściciele i zarządcy lasów będą coraz częściej wykorzystywać potencjał QGIS również do corocznego planowania oraz dokumentowania swoich działań w lasach.
 ## Autor
 <figure>
 <img src="../images/suisse_baselaut.jpg" class="align-left" height="200" alt="suisse_baselaut.jpg" />
 <figcaption>Raphael Häner</figcaption>
 </figure>
 
-This article was contributed in June 2010 by Raphael Häner. He is Dipl. Forst Ing. at ETH Zürich, Switzerland and founded his one-man company guaraci in 2009.
+Artykuł nadesłał w czerwcu 2010 roku Raphael Häner. Jest dyplomowanym inżynierem leśnictwa ETH Zürich w Szwajcarii, a w 2009 roku założył jednoosobową firmę guaraci.
 
 {{<content-end >}}

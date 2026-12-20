@@ -9,28 +9,28 @@ type: page
 ---
 {{<content-start >}}
 # Przykłady użycia
-> **Want to showcase your QGIS project?** [Submit your case study](#submit-your-case-study) and inspire the community with your success story.
+> **Chcesz zaprezentować swój projekt QGIS?** [Prześlij swoje studium przypadku](#submit-your-case-study) i zainspiruj społeczność historią swojego sukcesu.
 
 {{<usecases >}}
 _______
 {{<rich-box-start icon="🙋" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Submit Your Case Study
-Share your QGIS success story with the community! We welcome case study submissions that showcase real-world applications and inspire other users.
-### Option 1: Direct Contribution
-1. **Create your case study** - Add a new markdown file under `content/project/case-studies/` in the [QGIS Website repository](https://github.com/qgis/QGIS-Website/)
-2. **Follow the template** - Use existing case studies as a structural guide
-3. **Optimize images** - Add visuals to the `images/` folder in `.webp` format for optimal performance
-4. **Submit via PR** - Create a pull request with your contribution
+## Prześlij swoje studium przypadku
+Podziel się ze społecznością historią swojego sukcesu z QGIS! Zapraszamy do przesyłania studiów przypadków, które pokazują praktyczne zastosowania i inspirują innych użytkowników.
+### Opcja 1: Bezpośrednie dodanie treści
+1. **Utwórz swoje studium przypadku** - Dodaj nowy plik Markdown w katalogu `content/project/case-studies/` w [repozytorium strony internetowej QGIS](https://github.com/qgis/QGIS-Website/)
+2. **Kieruj się szablonem** - Użyj istniejących studiów przypadków jako wzoru struktury
+3. **Zoptymalizuj obrazy** - Dodaj materiały graficzne do katalogu `images/` w formacie `.webp`, aby zapewnić optymalną wydajność
+4. **Prześlij przez PR** - Utwórz pull request ze swoimi zmianami
 
-### Option 2: Submit via Issue
-1. **Open an issue** - Create a new issue in the [QGIS Website repository](https://github.com/qgis/QGIS-Website/issues)
-2. **Share your story** - Write your case study text directly in the issue description
-3. **Attach media** - Upload images, screenshots, or other relevant files to the issue
-4. **Let us handle the rest** - Our team will format and integrate your submission
+### Opcja 2: Przesłanie w zgłoszeniu
+1. **Otwórz zgłoszenie** - Utwórz nowe zgłoszenie w [repozytorium strony internetowej QGIS](https://github.com/qgis/QGIS-Website/issues)
+2. **Podziel się swoją historią** - Napisz tekst swojego studium przypadku bezpośrednio w opisie zgłoszenia
+3. **Załącz multimedia** - Dodaj do zgłoszenia obrazy, zrzuty ekranu lub inne powiązane pliki
+4. **Resztę zostaw nam** - Nasz zespół sformatuje i zamieści przesłane materiały
 
-Your case study demonstrates QGIS capabilities and helps grow our community knowledge base.
+Twoje studium przypadku pokazuje możliwości QGIS i pomaga rozwijać bazę wiedzy naszej społeczności.
 
 {{<rich-content-end >}}
 

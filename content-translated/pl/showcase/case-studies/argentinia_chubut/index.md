@@ -21,46 +21,46 @@ type: showcase/case-studies
 ---
 {{<content-start classes="notification is-light" >}}
 ## Wprowadzenie
-In our region, Argentinean Patagonia, we have very few references about the application of GIS in High School for the construction of geographical knowledge as a mean to face territorial and environmental issues. The case of the urban green spaces in Rada Tilly coastal town analyzed by QGIS, tends to demonstrate a methodology of an academic exercise that can project, with important reaches, as formative instances related to the geographical reasoning in students of 12th grade of the Abraham Lincoln School.
+W naszym regionie, argentyńskiej Patagonii, mamy bardzo niewiele informacji o zastosowaniu GIS w szkole średniej do budowania wiedzy geograficznej jako sposobu radzenia sobie z problemami przestrzennymi i środowiskowymi. Analiza miejskich terenów zieleni w nadmorskiej miejscowości Rada Tilly przeprowadzona w QGIS ma pokazać metodykę ćwiczenia szkolnego, które może znaleźć szerokie zastosowanie w kształtowaniu myślenia geograficznego uczniów klasy 12. szkoły im. Abrahama Lincolna.
 
-We started by the observation (inventory), digitizing the cadastral blocks and the green areas (tree´s canopy) using Google Earth satellite images. As a conceptual framework, we lectured about cartographic design, satellite images reading and interpretation, and specially, location analysis to contrast the situation (in m^2^) of the urban green spaces by inhabitant in Rada Villa coastal town, with values suggested by the World Health Organization, WHO (a minimum of 9 m^2^ of green areas, by person, in urban areas).
+Zaczęliśmy od obserwacji (inwentaryzacji), digitalizując bloki katastralne i tereny zieleni (korony drzew) na podstawie obrazów satelitarnych z Google Earth. W ramach wprowadzenia teoretycznego prowadziliśmy wykłady o projektowaniu kartograficznym, odczytywaniu i interpretacji obrazów satelitarnych, a zwłaszcza o analizie lokalizacji, aby porównać powierzchnię miejskich terenów zieleni przypadającą na mieszkańca nadmorskiej miejscowości Rada Villa (w m^2^) z wartościami sugerowanymi przez Światową Organizację Zdrowia, WHO (minimum 9 m^2^ terenów zieleni na osobę na obszarach miejskich).
 ## O projekcie
-The main objective of the experience was to lecture the 12th grade students, in the implementation of a GIS as tool to optimize and enhance the management of spatial information, and to provide a support to the decision making process.
+Głównym celem przedsięwzięcia było zapoznanie uczniów klasy 12. z implementacją GIS jako narzędzia służącego optymalizacji i usprawnieniu zarządzania informacją przestrzenną oraz wspieraniu procesu podejmowania decyzji.
 
-**Specific objectives:**
-- Student´s appropriation of a local issue (the Rada Tilly´s green areas related the 9 m^2^ by inhabitant proposed by WHO) from a geographical perspective through GIS tools.
-- Usage of GIS as a technical tool to validate of socio-spatial hypothesis.
-- Verification of the viability of capture, processing, storage, analysis, recovery and updating of spatial data using a FOSS QGIS.
+**Cele szczegółowe:**
+- Zgłębienie przez uczniów lokalnego problemu (terenów zieleni w Rada Tilly w odniesieniu do proponowanych przez WHO 9 m^2^ na mieszkańca) z perspektywy geograficznej za pomocą narzędzi GIS.
+- Wykorzystanie GIS jako narzędzia technicznego do weryfikacji hipotez społeczno-przestrzennych.
+- Sprawdzenie możliwości pozyskiwania, przetwarzania, przechowywania, analizy, odzyskiwania i aktualizacji danych przestrzennych za pomocą wolnego i otwartego oprogramowania QGIS.
 
-**Methodology:**
+**Metodyka:**
 
-To generate the project we continue the following methodology:
-- Practical and theoretical lectures; mainly about the usage of QGIS and the benefits of urban green spaces and its territorial implications.
-- Cartographic modeling, vector layers definition, development of GIS databases.
-- Field work (trees data records and GPS locations).
-- Vector digitizing of urban cadastral blocks and the tree´s canopies, using a Google Earth (GeoEye) image. In order to consider the amount inhabitants by cadastral block, we assigned an average value of 4 inhabitants by plot.
-- Results presentation through thematic cartography.
+Przy realizacji projektu stosowaliśmy następującą metodykę:
+- Zajęcia praktyczne i teoretyczne; głównie na temat korzystania z QGIS oraz korzyści płynących z miejskich terenów zieleni i ich znaczenia dla przestrzeni.
+- Modelowanie kartograficzne, definiowanie warstw wektorowych, tworzenie baz danych GIS.
+- Prace terenowe (rejestracja danych o drzewach i ich lokalizacji GPS).
+- Wektoryzacja miejskich kwartałów ewidencyjnych i koron drzew na podstawie obrazu z Google Earth (GeoEye). Aby uwzględnić liczbę mieszkańców w poszczególnych kwartałach ewidencyjnych, przyjęliśmy średnio 4 mieszkańców na działkę.
+- Prezentacja wyników za pomocą map tematycznych.
 
 ![Attribute table of "blocks" vector layer](argentinia_chubut1.png)
 ## Wnioski
-Based in the projection of an average value of 4 inhabitants by cadastral plot, we estimated that the current (2010) urban population Rada Tilly would go up to around 9.600 inhabitants. These people reside in 209 blocks and they represent 157.6 hectares. The average population density would be of 61 inhabitants by hectare.
+Przyjmując średnio 4 mieszkańców na działkę ewidencyjną, oszacowaliśmy, że obecna (2010) liczba ludności miejskiej Rada Tilly sięgałaby około 9.600 mieszkańców. Osoby te mieszkają w 209 kwartałach zajmujących 157.6 hektarów. Średnia gęstość zaludnienia wynosiłaby 61 mieszkańców na hektar.
 
-The total inventoried green areas grow up to 150.736 m^2^ (15 hectares). Reason why we can consider that the green area by inhabitant in the study area is 15.7 m^2^ (the WHO suggested value is 9 m^2^ of green area by inhabitant). This value proves a very favorable situation, as far as the environmental benefits, that trees offer to the inhabitants in this marine coastal town.
+Łączna powierzchnia zinwentaryzowanych terenów zieleni sięga 150.736 m^2^ (15 hektarów). Możemy zatem uznać, że powierzchnia zieleni przypadająca na mieszkańca na badanym obszarze wynosi 15.7 m^2^ (wartość sugerowana przez WHO to 9 m^2^ zieleni na mieszkańca). Wartość ta świadczy o bardzo korzystnej sytuacji pod względem korzyści środowiskowych, jakie drzewa zapewniają mieszkańcom tego nadmorskiego miasta.
 
 ![Distribution of urban green spaces (green) and population density by blocks (white to brown) at Rada Tilly coastal town, Chubut Provinc, Argentina.](./images/argentinia_chubut2.png){.align-right}
 
-Although the project was an academic exercise of High School, we deeply value the inventory´s results obtained by QGIS. Students worked with all academic rigor and seriousness, showing appropriation of the thematic (urban green spaces) and also of the tool (QGIS). It was a very enriching experience for them and also for the educational staff involved.
+Choć projekt był ćwiczeniem dydaktycznym w szkole średniej, bardzo cenimy wyniki inwentaryzacji uzyskane za pomocą QGIS. Uczniowie pracowali z pełną naukową rzetelnością i powagą, wykazując się opanowaniem zarówno tematyki (miejskie tereny zieleni), jak i narzędzia (QGIS). Było to bardzo wzbogacające doświadczenie dla nich, a także dla zaangażowanej kadry nauczycielskiej.
 
-After the project experience we can assure that the FOSS QGIS is an extremely recommendable alternative for capture, processing, storage, analysis, recovery and updating of spatial data, in fast and efficient form. We have such a positive impression of the software that we will start the use of QGIS in our university courses, replacing GIS Proprietary software that we have being using.
+Po doświadczeniach z projektu możemy zapewnić, że QGIS, będący wolnym i otwartym oprogramowaniem, jest szczególnie godną polecenia alternatywą do szybkiego i sprawnego pozyskiwania, przetwarzania, przechowywania, analizy, odzyskiwania i aktualizacji danych przestrzennych. Oprogramowanie wywarło na nas tak pozytywne wrażenie, że zaczniemy używać QGIS na naszych zajęciach uniwersyteckich, zastępując dotychczas używane własnościowe oprogramowanie GIS.
 ## Autorzy
-This article was contributed in September 2011 by Mauro Novara and Alberto Vázquez from Argentina.
+Artykuł nadesłali we wrześniu 2011 roku Mauro Novara i Alberto Vázquez z Argentyny.
 
 ![Mauro Novara](argentinia_chubutaut1.png)
 
-Mauro Novara is Professor of Territorial Information Systems course. Lecturer and researcher of National University of Patagonia San Juan Bosco, Faculty of Humanities and Social Sciences. Geography Department. Comodoro Rivadavia, Chubut Province, Argentina.
+Mauro Novara jest profesorem prowadzącym kurs systemów informacji o terenie. Wykładowca i badacz na Narodowym Uniwersytecie Patagonii San Juan Bosco, na Wydziale Nauk Humanistycznych i Społecznych, w Katedrze Geografii. Comodoro Rivadavia, prowincja Chubut, Argentyna.
 
 ![Alberto Vázquez](argentinia_chubutaut2.png)
 
-Prof. Alberto Vázquez is a graduate teaching assistant of Territorial Information Systems course. National University of Patagonia San Juan Bosco, Faculty of Humanities and Social Sciences. Geography Department. Comodoro Rivadavia, Chubut Province, Argentina.
+Prof. Alberto Vázquez jest asystentem dydaktycznym na kursie systemów informacji o terenie. Narodowy Uniwersytet Patagonii San Juan Bosco, Wydział Nauk Humanistycznych i Społecznych. Katedra Geografii. Comodoro Rivadavia, prowincja Chubut, Argentyna.
 
 {{<content-end >}}

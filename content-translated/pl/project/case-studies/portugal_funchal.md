@@ -7,47 +7,47 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_funchal1.jpg
-title: 'Using a free GIS at Jaime Moniz Secondary School: QGIS'
+title: 'Wykorzystanie wolnego oprogramowania GIS w szkole średniej Jaime Moniz: QGIS'
 type: case-study
 
 ---
 {{<content-start >}}
-# Using a free GIS at Jaime Moniz Secondary School: QGIS
+# Wykorzystanie wolnego oprogramowania GIS w szkole średniej Jaime Moniz: QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2011</span>
+  <span>01 marca 2011</span>
 </p>
 
-There will be democratic teaching in our schools or education communities when we generalize the use of Open Source software. This demands not only a change in people\'s way of thinking (sometimes molded by advertising), but also a sustainable management of expenses and, indirectly, fighting against software piracy. These advantages which are inherent to the philosophy of the Open Source software will be the model to follow if we want a quality education without boundaries or dependencies of any kind. From this perspective, class 35 of the 12th grade belonging to the technological course of territory and environment at Jaime Moniz Secondary School, uses QGIS to develop activities proposed in Geographical Information Systems, Applied Information Systems and during their training period. Within the range of options of free GIS, there were three underlying reasons for the choice of Open Source selection: the user friendly and intuitive approach, supported by online information provided by forums; the several software plug-ins and the quality of the product in its final stage. (One should bear in mind that these academic works were done by students who belong to a very young age group.)
-## The Project —— Expectation
-Expectation was the most dominating feeling in the firth lessons! The group of students had only a theoretical and somewhat vague knowledge about the issue of GIS. It was, therefore, necessary to link practical activities to that theoretical knowledge - at first, through the gathering of geographical information by using a support map, within the school\'s perimeter, and later, by using a GPS, concerning the area surrounding the school. In figures 1 and 2 it is possible to view some of the activities developed in class.
+Nauczanie w naszych szkołach i społecznościach edukacyjnych stanie się demokratyczne, gdy upowszechnimy korzystanie z otwartego oprogramowania. Wymaga to nie tylko zmiany sposobu myślenia ludzi (czasem kształtowanego przez reklamę), lecz także zrównoważonego zarządzania wydatkami, a pośrednio — walki z piractwem komputerowym. Te zalety, nieodłącznie związane z filozofią otwartego oprogramowania, będą wzorem do naśladowania, jeśli chcemy edukacji wysokiej jakości, bez granic i jakichkolwiek zależności. W tym duchu uczniowie oddziału 35 klasy 12. na kierunku technologicznym dotyczącym terytorium i środowiska w szkole średniej Jaime Moniz korzystają z QGIS do realizacji zadań z przedmiotów Systemy Informacji Geograficznej i Stosowane Systemy Informacyjne oraz podczas praktyk. Spośród dostępnych wolnych programów GIS to otwarte rozwiązanie wybrano z trzech zasadniczych powodów: przyjaznej i intuicyjnej obsługi, wspartej informacjami dostępnymi na forach internetowych; licznych wtyczek oraz jakości produktu końcowego. (Należy pamiętać, że te prace szkolne wykonali bardzo młodzi uczniowie.)
+## Projekt —— Oczekiwanie
+Na pierwszych lekcjach dominowało oczekiwanie! Grupa uczniów miała jedynie teoretyczną i dość mglistą wiedzę o GIS. Konieczne było więc powiązanie zajęć praktycznych z tą wiedzą teoretyczną — najpierw poprzez zbieranie informacji geograficznych na terenie szkoły z wykorzystaniem mapy pomocniczej, a później, przy użyciu GPS, w okolicy szkoły. Na rysunkach 1 i 2 można zobaczyć niektóre z zadań realizowanych podczas zajęć.
 
 <figure>
 <img src="../images/portugal_funchal1.jpg" class="align-right" alt="portugal_funchal1.jpg" />
-<figcaption>Distribution of dustbins (green) and garden benches (yellow) at Jaime Moniz Secondary School</figcaption>
+<figcaption>Rozmieszczenie koszy na śmieci (kolor zielony) i ławek ogrodowych (kolor żółty) na terenie szkoły średniej Jaime Moniz</figcaption>
 </figure>
 
-At present, some students are still using the QGIS to make different work plans during their training period. In figure 3, a student\'s work stands out: it is related to the distribution regarding the number of the inhabitants of Santo António, including a placement proposal for recycle containers, in a parish of Funchal.
+Obecnie niektórzy uczniowie nadal korzystają z QGIS do opracowywania różnych planów podczas praktyk. Na rysunku 3 wyróżnia się praca jednego z uczniów: dotyczy przestrzennego rozkładu liczby mieszkańców Santo António, jednostki administracyjnej Funchal, i zawiera propozycję rozmieszczenia pojemników do selektywnej zbiórki odpadów.
 
 <figure>
 <img src="../images/portugal_funchal2.jpg" class="align-right" alt="portugal_funchal2.jpg" />
-<figcaption>Functional map of an area in the old part of the town of Funchal, surrounding Jaime Moniz Secondary School</figcaption>
+<figcaption>Mapa funkcjonalna obszaru w starej części miasta Funchal, otaczającego szkołę średnią Jaime Moniz</figcaption>
 </figure>
 
-## Decision for QGIS
-Generally speaking, QGIS allured the students: "to accomplish basic functions of GIS through exercise associations of graphic and non-graphic elements"; "to upload alphanumeric data"; "use functions of spacial analysis"; "to make thematic maps"; "to make a Digital Elevation Model" and, last but not least, "to recognize the relevance of a free GIS for the analysis of geographical information, as well for the sustainable management of the territory". These theoretical and practical purposes are achieved together along with other goals, extremely important in the education context, such as: "creating a diversified educational experience"; "being in contact with local reality" and "developing a constructive, positive and critical mind".
-## From the class room to the education community
-The idea of creating a website: <http://www.sig-na-jaime-moniz.webnode.pt> implied two main purposes: "spreading the word about project works done by the students" and, simultaneously, "show the importance of Open Source QGIS for the accomplishment of these school works". At present, the website is a motivation source for the follow up of the whole teaching process.
+## Wybór QGIS
+Ogólnie rzecz biorąc, QGIS zachęcił uczniów do „wykonywania podstawowych funkcji GIS poprzez ćwiczenia polegające na łączeniu elementów graficznych i niegraficznych”; „wczytywania danych alfanumerycznych”; „korzystania z funkcji analizy przestrzennej”; „tworzenia map tematycznych”; „tworzenia numerycznego modelu terenu” i, co nie mniej ważne, „dostrzegania znaczenia wolnego oprogramowania GIS dla analizy informacji geograficznej, a także dla zrównoważonego zarządzania terytorium”. Te cele teoretyczne i praktyczne są osiągane równolegle z innymi celami, niezwykle ważnymi w kontekście edukacji, takimi jak: „tworzenie różnorodnych doświadczeń edukacyjnych”; „kontakt z lokalną rzeczywistością” oraz „rozwijanie konstruktywnego, pozytywnego i krytycznego sposobu myślenia”.
+## Od sali lekcyjnej do społeczności edukacyjnej
+Pomysł stworzenia strony internetowej: <http://www.sig-na-jaime-moniz.webnode.pt> miał dwa główne cele: „upowszechnianie informacji o pracach projektowych wykonanych przez uczniów” i jednocześnie „pokazanie znaczenia otwartego oprogramowania QGIS w realizacji tych prac szkolnych”. Obecnie strona internetowa jest źródłem motywacji do kontynuowania całego procesu nauczania.
 
 <figure>
 <img src="../images/portugal_funchal3.jpg" class="align-right" alt="portugal_funchal3.jpg" />
-<figcaption>Placement proposal for recycle containers in the parish of Santo António</figcaption>
+<figcaption>Propozycja rozmieszczenia pojemników do selektywnej zbiórki odpadów w parafii Santo António</figcaption>
 </figure>
 
 ## Wnioski
-In a flashback analysis of the whole process, I feel that the idea of using QGIS, as a tool, to accomplish some teaching purposes, was an excellent choice. At first, its use involved a lot of expectation. I had never used GIS before and, therefore, I was learning and teaching at the same time. The fact that the GIS turned out to be extremely user friendly together, with the information available online, was a blessing for me. Moreover, the school did not have to pay for another software license nor it was dependent on license renewals, which substantially improved the teaching quality, without any extra expenses. At present, students use QGIS almost on their own to accomplish their different work plans. I hope the final result shows the amount of effort involved in the whole learning process.
+Patrząc wstecz na cały proces, uważam, że pomysł wykorzystania QGIS jako narzędzia do realizacji niektórych celów dydaktycznych był doskonałym wyborem. Początkowo z jego użyciem wiązały się duże oczekiwania. Nigdy wcześniej nie korzystałam z GIS, dlatego jednocześnie uczyłam się i nauczałam. To, że ten GIS okazał się niezwykle przyjazny dla użytkownika, wraz z informacjami dostępnymi w internecie, było dla mnie prawdziwym wybawieniem. Ponadto szkoła nie musiała płacić za kolejną licencję na oprogramowanie ani nie była uzależniona od odnawiania licencji, co znacznie poprawiło jakość nauczania bez dodatkowych wydatków. Obecnie uczniowie niemal samodzielnie korzystają z QGIS, realizując swoje różne plany pracy. Mam nadzieję, że końcowy wynik pokaże, jak wiele wysiłku włożono w cały proces uczenia się.
 ## Odniesienia
 - <http://sitio.dgidc.min-edu.pt>
 - <http://www.sres.pt/?page=drgc_loc_atend&separador=6&buttons=1>
@@ -59,6 +59,6 @@ In a flashback analysis of the whole process, I feel that the idea of using QGIS
 <figcaption>Fátima Vale</figcaption>
 </figure>
 
-This article was elaborated in March 2011 by Fátima Vale with the support of Luís Antunes (supervisor of the students in the DRIGOT). In that moment, she is teacher in the Jaime Moniz Secondary School and supervisor teacher during the training period of students in the different Institutions.
+Artykuł opracowała w marcu 2011 roku Fátima Vale przy wsparciu Luísa Antunesa (opiekuna uczniów w DRIGOT). W tym czasie była nauczycielką w szkole średniej Jaime Moniz oraz opiekunką uczniów odbywających praktyki w różnych instytucjach.
 
 {{<content-end >}}

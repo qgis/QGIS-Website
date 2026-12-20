@@ -1,0 +1,40 @@
+---
+draft: 'true'
+
+---
+# Historyczny słownik geograficzny Krymu
+Every day, Ottomanists around the world generate valuable materials as components of their scholarly research, but these materials may not be readily available to scholars with similar interests. The purpose of the OpenOttoman (Amy Singer, OpenOttoman: A Collaborative Platform for Digital Scholarship, <https://networks.hnet.org/node/11419/discussions/166360/openottoman-collaborative-platform-digital-scholarship>, 2017) is to stimulate generation of such materials and provide open and convenient access to these materials. The OpenOttoman Portal (<http://> www.openottoman.org) (OOP) is one vehicle for accessing these materials. Materials made available through the OOP include databases, with a prime example being gazetteers of Ottoman world places. Here, we describe the Historical Gazetteer of the Crimea (HGC), a prototype OOP gazetteer that includes populated places, districts, and provinces of Crimea in existence at the end of the Crimean Khanate.
+
+Głównym źródłem danych dla baz HGC jest słownik Jankowskiego poświęcony miejscowościom Krymu z okresu przed panowaniem rosyjskim (Henryk Jankowski, Historical-Etymological Dictionary of Pre-Russian Habitation Names of the Crimea, Brill, Leiden, 2006). Źródło to zawiera mapę przedstawiającą położenie 137 miejscowości, z których 99 powiązano z istniejącymi miejscowościami ujętymi w bazie danych GeoNames. To one stanowią wpisy dotyczące miejscowości w HGC, a ich szerokość i długość geograficzną zaczerpnięto z bazy danych GeoNames.
+
+Mapa Jankowskiego przedstawia również granice sześciu prowincji i 43 okręgów. Położenie tych obiektów w HGC określono jako centroidy regionów, wyznaczone w przybliżeniu na podstawie granic przedstawionych na mapie Jankowskiego. HGC zawiera wpisy dotyczące 14 z 16 rzek przedstawionych na mapie Jankowskiego oraz 61 dodatkowych rzek uwzględnionych, aby ułatwić ustalanie położenia miejscowości oraz granic okręgów i prowincji.
+
+Dane o wysokości terenu (dane Shuttle Radar Topography Mission (SRTM), dostępne pod adresem <https://lta.cr.usgs.gov/SRTM1Arc>) włączono do mapy podkładowej regionu objętego mapą Jankowskiego. Granice okręgów i prowincji wyznaczono w przybliżeniu na podstawie mapy Jankowskiego, a tam, gdzie trudno było prześledzić ich przebieg na tej mapie, posłużono się również elementami terenu, takimi jak rzeki, linie grzbietowe i doliny. Położenie rzek w słowniku geograficznym określają szerokość i długość geograficzna ich ujść, zaczerpnięte z bazy danych GeoNames. Zgodnie z tabelą 1 HGC obejmuje trzy odrębne zestawy baz danych, które są dostępne pod adresem <http://epublications.marquette.edu/ottoman_crimea/>. Ta strona internetowa zapewnia również dostęp do projektu o nazwie HGC-QGIS-Project.qgs. Otwarcie projektu w QGIS daje wynik przedstawiony na rysunku 1. Na potrzeby baz danych rzek w formatach KML i Shapefile rzeki zwektoryzowano w QGIS na podstawie mapy fizycznej Google Maps.
+
+![Table 1: Gazetteer databases](./images/usa_polczynski_table1.png){.align-right}
+
+Otwarcie projektu w QGIS daje wynik pokazany na rysunku 1. Na potrzeby baz danych rzek w formatach KML i Shapefile przebieg rzek zdigitalizowano w QGIS na podstawie mapy fizycznej Google Maps.
+
+![Figure 1: HGC-QGIS-Project.qgs opened in QGIS.](./images/usa_polczynski_figure1.png){.align-right}
+
+Tabela 2 przedstawia pola bazy danych HGC. Warto zwrócić uwagę na sposób przypisywania unikalnego ID każdemu miejscu w bazie danych. Ponieważ każde miejsce ze słownika Jankowskiego jest powiązane z miejscem w bazie danych GeoNames, a każde miejsce w bazie GeoNames ma unikalne ID w postaci adresu URL, adres URL tego miejsca w GeoNames służy jako unikalny identyfikator miejsca w HGC.
+
+![Table 2: HGC database fields.](./images/usa_polczynski_table2.png){.align-right}
+
+Warto zauważyć, że ID można otworzyć w przeglądarce internetowej, co powoduje automatyczne wyświetlenie mapy GeoNames z miejscowością w jej centrum, jak pokazano na rysunku 2.
+
+![Figure 2: Opening the URL ID for Qarağy in a web browser.](./images/usa_polczynski_figure2.png){.align-right}
+
+Jak pokazano w tabeli 2, pola w bazach danych okręgów, prowincji i rzek są takie same jak pola dotyczące miejscowości, z tą różnicą, że pole Strona pozostaje puste, ponieważ okręgi, prowincje i rzeki nie występują jako hasła w słowniku Jankowskiego. Okręgom, prowincjom i rzekom przypisuje się identyfikatory URL w taki sam sposób jak miejscowościom. Zatem w tabeli 2 pole Część dla miejscowości Qarağy zawiera adres URL w GeoNames dla Tarɣan — okręgu, w którym ta miejscowość się znajduje. W polach Kod i Klasa stosuje się nazewnictwo używane w bazie danych GeoNames. W podanym przykładzie kod P odnosi się ogólnie do miejscowości, a klasa PPLH (podkod) — do miejscowości historycznych, które już nie istnieją.
+
+Pole Wiarygodność odzwierciedla poziom wiarygodności danych zapisanych w danym rekordzie bazy danych. Ponieważ wszystkie miejscowości w HGC można powiązać z istniejącymi miejscami w bazie danych GeoNames, przypisano im poziom wiarygodności 1. Rzekom również przypisano poziom wiarygodności 1, ponieważ ich przebieg zdigitalizowano bezpośrednio na podstawie Google Maps.
+
+HGC jest użytecznym słownikiem geograficznym, ale jednym z głównych celów jego powstania było stworzenie środowiska testowego i przykładu zastosowania pokazującego, jak inne słowniki geograficzne świata osmańskiego można włączyć do OOP. Na podstawie doświadczeń zdobytych w tym projekcie rozpoczęto nowy projekt, którego celem jest ustalenie lokalizacji około 3,000 miejscowości, rzek, brodów rzecznych, bystrzy, wysp, lasów, gór i dolin przedstawionych na zbiorze map Ukrainy z 17. wieku, opracowanych przez Guillaume’a Le Vasseura, sieur de Beauplan. Projekt ten bezpośrednio wspiera badania jednego z głównych badaczy nad pograniczem Rzeczypospolitej Obojga Narodów i Imperium Osmańskiego. W szerszym ujęciu praca ta odpowiada na potrzebę tworzenia słowników geograficznych świata osmańskiego, wyrażoną przez inicjatywę OpenOttoman (<http://openottoman.org>).
+## Autorzy
+Rysunek 3: Michael i Mark Polczynski
+
+![Michael and Mark Polczynski](./images/usa_polczynski_authors.jpg){.align-left}
+
+Michael Polczynski (<Michael.Polczynski@georgetown.edu>) wykłada na Uniwersytecie Georgetown, gdzie zajmuje się wczesnonowożytną historią Imperium Osmańskiego i Europy Wschodniej oraz Środkowej, historią pograniczy, geografią historyczną, dyplomacją i historią intelektualną. Michael bada również późnośredniowieczną historię Eurazji oraz europejskich emigrantów w Imperium Osmańskim w 19. wieku, a także szeroko wykorzystuje GIS historyczny i zarządza kilkoma internetowymi społecznościami akademickimi.
+
+Mark Polczynski (<mark.polczynski@marquette.edu>) jest emerytowanym pracownikiem Wydziału Inżynierii Uniwersytetu Marquette, a obecnie zapewnia wsparcie techniczne OpenOttoman (openottoman.org), rozwijającej się ponadnarodowej inicjatywie współpracy w środowisku cyfrowym, skupionej na badaniach naukowych i historii publicznej świata osmańskiego.

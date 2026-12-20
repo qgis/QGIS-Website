@@ -7,60 +7,60 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/canada_brunswick1.jpg
-title: Creating the Fundy Footpath Trail Map with QGIS
+title: Tworzenie mapy szlaku Fundy Footpath w QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Creating the Fundy Footpath Trail Map with QGIS
+# Tworzenie mapy szlaku Fundy Footpath w QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2013</span>
+  <span>01 stycznia 2013</span>
 </p>
 
 ![](../images/canada_brunswick1.jpg)
 
-The Fundy Footpath is a wilderness hiking trail located along the Fundy coast of New Brunswick, Canada. It is a charter member of the [UNESCO Fundy Biosphere Reserve](http://fundy-biosphere.ca/en/about-us/the-reserve) and affiliated with the [NB Trails Council Inc.](http://www.sentiernbtrail.com/) and the Trans Canada Trail. The Footpath takes hikers through the coastal Acadian Forest, home to the world's highest tides, old growth forests, and several rare and unique types of flora and fauna.
+Fundy Footpath to pieszy szlak turystyczny biegnący przez dzikie tereny wzdłuż wybrzeża zatoki Fundy w kanadyjskiej prowincji Nowy Brunszwik. Jest członkiem założycielem [Rezerwatu Biosfery UNESCO Fundy](http://fundy-biosphere.ca/en/about-us/the-reserve) i jest powiązany z [NB Trails Council Inc.](http://www.sentiernbtrail.com/) oraz szlakiem Trans Canada Trail. Szlak prowadzi wędrowców przez nadmorski las akadyjski — obszar o najwyższych pływach na świecie, ze starodrzewami oraz szeregiem rzadkich i unikalnych gatunków flory i fauny.
 
-The trail was created, is maintained, and promoted by a group of volunteers known as the Fundy Hiking Trail Association Inc. (FHTA)(1975). As a non-profit organization the FHTA raises funds for its activities through the sale of guidebooks that include a trail map. In 2011 I approached the FHTA to volunteer to update the official trail map. As a volunteer creating a map for a non-profit organization QGIS fit the bill as both a tool for editing data and for final map layout. Through the efforts of myself and members of the FHTA the new official map of the Fundy Footpath included with the guidebook was created from start to finish with QGIS.
+Szlak został utworzony przez grupę wolontariuszy znaną jako Fundy Hiking Trail Association Inc. (FHTA)(1975), która zajmuje się jego utrzymaniem i promocją. Jako organizacja non-profit FHTA pozyskuje fundusze na swoją działalność ze sprzedaży przewodników zawierających mapę szlaku. W 2011 roku zgłosiłem się do FHTA z propozycją aktualizacji oficjalnej mapy szlaku w ramach wolontariatu. Gdy jako wolontariusz tworzyłem mapę dla organizacji non-profit, QGIS spełnił moje potrzeby zarówno jako narzędzie do edycji danych, jak i do przygotowania końcowego układu mapy. Dzięki moim wysiłkom oraz pracy członków FHTA nowa oficjalna mapa szlaku Fundy Footpath, dołączana do przewodnika, powstała od początku do końca w QGIS.
 
 <figure>
 <img src="../images/canada_brunswick2.jpg" class="align-right" alt="canada_brunswick2.jpg" />
-<figcaption>QGIS GPS Tools Plugin for data collection</figcaption>
+<figcaption>Wtyczka Narzędzia GPS w QGIS do zbierania danych</figcaption>
 </figure>
 
 ## Projekt
-The process of creating the new Fundy Footpath map with QGIS can be broken down into three different parts:
-- Data collection.
-- Data editing and preparation.
-- Map production.
+Proces tworzenia nowej mapy szlaku Fundy Footpath w QGIS można podzielić na trzy odrębne części:
+- Zbieranie danych.
+- Edycja i przygotowanie danych.
+- Opracowanie mapy.
 
-Data was collected both with handheld GPS units and from various free data sources. Trail data (e.g. trail centerline, campsite locations, and tidal crossings) was collected with a Garmin GPSMap 60CSX. This data was then transferred from the GPS and to shapefile format in QGIS using the GPS plugin. Free data in vector formats was then obtained from the [Natural Resources Canada (NRCan) CanVec](http://geogratis.cgdi.gc.ca/geogratis/en/product/search.do?id=5460AA9D-54CD-8349-C95E-1A4D03172FDF) website and from [Service New Brunswick (SNB) online](http://www.snb.ca/gdam-igec/e/2900e_1.asp).
+Dane zbierano zarówno za pomocą ręcznych odbiorników GPS, jak i z różnych bezpłatnych źródeł danych. Dane dotyczące szlaku (np. jego oś, lokalizacje miejsc biwakowych i przejścia przez obszary pływowe) zebrano za pomocą odbiornika Garmin GPSMap 60CSX. Następnie przeniesiono te dane z odbiornika GPS do formatu Shapefile w QGIS za pomocą wtyczki GPS. Bezpłatne dane w formatach wektorowych pozyskano następnie ze strony internetowej [Natural Resources Canada (NRCan) CanVec](http://geogratis.cgdi.gc.ca/geogratis/en/product/search.do?id=5460AA9D-54CD-8349-C95E-1A4D03172FDF) oraz z [serwisu internetowego Service New Brunswick (SNB)](http://www.snb.ca/gdam-igec/e/2900e_1.asp).
 
 <figure>
 <img src="../images/canada_brunswick3.jpg" class="align-right" alt="canada_brunswick3.jpg" />
-<figcaption>Creation of the footpath map in QGIS</figcaption>
+<figcaption>Tworzenie mapy szlaku pieszego w QGIS</figcaption>
 </figure>
 
-To prepare the data for use in the final map product the following tools within QGIS were used to accomplish specific tasks:
-- The data collected with GPS was cleaned using the editing toolbar.
-- The vector data obtained from NRCan and SNB was merged together, queried, and clipped for the final map area using the vector tools.
-- A comma-separated file obtained from SNB was imported to QGIS as a point layer using the Add Delimited Text Layer plugin, the Interpolation plugin was used to create an elevation raster that was then used to create a hillshade raster and elevation contour layer with the GDAL raster tools plugin.
+Aby przygotować dane do wykorzystania na docelowej mapie, do wykonania poszczególnych zadań użyto następujących narzędzi QGIS:
+- Dane zebrane za pomocą GPS oczyszczono przy użyciu paska narzędzi edycji.
+- Dane wektorowe pozyskane z NRCan i SNB scalono, poddano zapytaniom i przycięto do obszaru docelowej mapy za pomocą narzędzi wektorowych.
+- Plik z danymi rozdzielanymi przecinkami, pozyskany z SNB, zaimportowano do QGIS jako warstwę punktową za pomocą wtyczki Dodaj warstwę tekstową z separatorami. Wtyczki Interpolacja użyto do utworzenia rastra wysokościowego, na podstawie którego następnie utworzono raster cieniowania i warstwę warstwic za pomocą wtyczki narzędzi rastrowych GDAL.
 
 <figure>
 <img src="../images/canada_brunswick4.jpg" class="align-right" alt="canada_brunswick4.jpg" />
-<figcaption>Footpath map in the Print Composer</figcaption>
+<figcaption>Mapa szlaku pieszego w kompozytorze wydruków</figcaption>
 </figure>
 
-Once the data required to create the map was assembled and in a usable format the creation of the final map was started. To create the hiking map data was symbolized and labeled with the symbolization properties dialog and labeled with QGIS's very functional label engine. Once labels and symbolization were in place the map composer tool was run to create the layout. It was very easy to add useful map elements such as a custom north arrow and elevation profile in the print composer. Two layouts were created since it was to be a double-sided map. Once both layouts were created they were exported as PDF files and sent to the printers.
+Po zebraniu danych wymaganych do utworzenia mapy i przygotowaniu ich w użytecznym formacie rozpoczęto tworzenie ostatecznej mapy. Aby utworzyć mapę turystyczną, nadano danym symbolikę i etykiety za pomocą okna dialogowego właściwości symboliki, a do etykietowania wykorzystano bardzo funkcjonalny mechanizm etykietowania QGIS. Po przygotowaniu etykiet i symboliki uruchomiono kompozytor map, aby utworzyć układ. Dodanie w kompozytorze wydruków przydatnych elementów mapy, takich jak własna strzałka północy i przekrój wysokościowy, było bardzo łatwe. Utworzono dwa układy, ponieważ mapa miała być dwustronna. Po utworzeniu obu układów wyeksportowano je do plików PDF i wysłano do drukarni.
 ## Wnioski
-The hiking map was printed on heavy-duty waterproof paper, folded and inserted in the back of the new edition of the Fundy Footpath Hiker's Guide Book. QGIS was the best and most functional choice for the creation of this map. Being free software the price was right for a volunteer creating a map for a non-profit organization. But the real advantage of QGIS was that it had all of the functionality and tools required to create a highly useful and detailed hiking map from start to finish. I would highly recommend QGIS to both experienced and beginning GIS users alike.
+Mapę turystyczną wydrukowano na wytrzymałym, wodoodpornym papierze, złożono i umieszczono z tyłu nowego wydania przewodnika Fundy Footpath Hiker's Guide Book. QGIS był najlepszym i najbardziej funkcjonalnym wyborem do utworzenia tej mapy. Ponieważ jest wolnym oprogramowaniem, jego cena była odpowiednia dla wolontariusza tworzącego mapę dla organizacji non-profit. Jednak prawdziwą zaletą QGIS było to, że oferował wszystkie funkcje i narzędzia wymagane do stworzenia od początku do końca bardzo użytecznej i szczegółowej mapy turystycznej. Zdecydowanie polecam QGIS zarówno doświadczonym, jak i początkującym użytkownikom GIS.
 
 <figure>
 <img src="../images/canada_brunswick5.jpg" class="align-right" alt="canada_brunswick5.jpg" />
-<figcaption>The final Fundy Footpath map with accompanying guidebook</figcaption>
+<figcaption>Ostateczna mapa szlaku Fundy Footpath wraz z przewodnikiem</figcaption>
 </figure>
 
 ## Linki
@@ -74,6 +74,6 @@ The hiking map was printed on heavy-duty waterproof paper, folded and inserted i
 <figcaption>Jarrett Totton</figcaption>
 </figure>
 
-This article was contributed by Jarrett Totton in January 2013. Jarrett is a GIS Technologist living in Alberta, Canada.
+Artykuł nadesłał Jarrett Totton w styczniu 2013 roku. Jarrett jest specjalistą ds. technologii GIS i mieszka w Albercie w Kanadzie.
 
 {{<content-end >}}

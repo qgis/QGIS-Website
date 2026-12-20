@@ -4,88 +4,88 @@ draft: false
 releaseDate: '2015-06-26'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 2.10
+title: Dziennik zmian QGIS 2.10
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.10{#changelog210 }
-Release date: 2015-06-26
+# Dziennik zmian QGIS 2.10{#changelog210 }
+Data wydania: 2015-06-26
 
-This is the change log for the next release of QGIS - version 2.10.0 \' Pisa\' - host city to our developer meet up in March 2010.
+Oto dziennik zmian kolejnego wydania QGIS — wersji 2.10.0 \' Pisa\' — nazwanego na cześć miasta, które gościło nasze spotkanie programistów w marcu 2010 roku.
 
 **Najnowsze wydanie**
 
-This is the next release in our 4-monthly release series. It gives you early access to the new features we have been working on and represents the \'cutting edge\' of QGIS development. If you are working in a production environment where you wish to be more conservative about rolling out new features to your users, we also provide a Long Term Release (LTR) version of QGIS. The current LTR is version 2.8.2 and is available at [download.qgis.org](http://download.qgis.org). LTR releases will be supported with backported bug fixes for one year, and will be in permanent feature freeze (i.e. no new features will be added, only bug fixes and trivial updates). The features provided in QGIS 2.10 \'Pisa\' will be included in the next LTR release (slated for release in 2016), so using this release provides you with an excellent opportunity to test new features that will make their way into the next LTR.
+To kolejne wydanie w naszym czteromiesięcznym cyklu wydawniczym. Zapewnia wczesny dostęp do nowych funkcji, nad którymi pracowaliśmy, i reprezentuje \'najnowsze osiągnięcia\' w rozwoju QGIS. Jeśli pracujesz w środowisku produkcyjnym i chcesz ostrożniej wprowadzać nowe funkcje dla swoich użytkowników, udostępniamy również wersję QGIS z długoterminowym wsparciem (LTR). Aktualna wersja LTR to 2.8.2, dostępna pod adresem [download.qgis.org](http://download.qgis.org). Wydania LTR będą przez rok otrzymywać poprawki błędów przenoszone z nowszych wersji, a ich zestaw funkcji pozostanie niezmienny (tj. nie będą dodawane żadne nowe funkcje, a jedynie poprawki błędów i drobne aktualizacje). Funkcje udostępnione w QGIS 2.10 \'Pisa\' znajdą się w kolejnym wydaniu LTR (planowanym na 2016 rok), więc korzystanie z tego wydania to doskonała okazja do przetestowania nowych funkcji, które trafią do następnej wersji LTR.
 
-**New Features in QGIS 2.10 \'Pisa\'**
+**Nowe funkcje w QGIS 2.10 \'Pisa\'**
 
-QGIS 2.10.0 includes many great new features, tweaks and enhancements to make the most popular Free desktop GIS even more feature filled and useful. Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+QGIS 2.10.0 zawiera wiele świetnych nowych funkcji, drobnych zmian i ulepszeń, dzięki którym najpopularniejszy wolny desktopowy GIS jest jeszcze bogatszy w funkcje i bardziej użyteczny. Dodawanie nowych funkcji do oprogramowania zawsze wiąże się z możliwością pojawienia się nowych błędów — jeśli napotkasz jakiekolwiek problemy z tym wydaniem, zgłoś je [w systemie śledzenia błędów QGIS](http://hub.qgis.org).
 
 **Podziękowania**
 
 Dziękujemy programistom, osobom piszącym dokumentację, testerom i wszystkim osobom, które  w ramach wolontariatu poświęcają swój czas i wysiłek (lub znajdują chętnych do pomocy).
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Jako społeczność QGIS mamy nadzieję, że to wydanie przypadnie Ci do gustu! Jeśli chcesz poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc ulepszać QGIS, zajrzyj na [qgis.org](https://qgis.org) i włącz się w prace!
 
 Dziękujemy również naszym oficjalnym sponsorom za nieocenione wsparcie finansowe, które przekazują na rzecz rozwoju projektu:
-- **GOLD Sponsor:** [Asia Air Survey, Japan,](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- SILVER Sponsor: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
-- SILVER Sponsor: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
-- BRONZE Sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
-- BRONZE Sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
-- BRONZE Sponsor: [MappingGIS, Spain](http://www.mappinggis.com/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [ADLARES GmbH, Germany](http://www.adlares.com/)
-- BRONZE Sponsor: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
-- BRONZE Sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
-- BRONZE Sponsor: [Gaia3D, South Korea](http://www.gaia3d.com/)
-- BRONZE Sponsor: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
-- BRONZE Sponsor: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
-- BRONZE Sponsor: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
-- BRONZE Sponsor: [GIS-Support, Poland](http://www.gis-support.com/)
-- BRONZE Sponsor: [GIS3W, italy](http://www.gis3w.it/)
-- BRONZE Sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
-- BRONZE Sponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
+- **ZŁOTY sponsor:** [Asia Air Survey, Japonia,](http://www.asiaairsurvey.com/)
+- SREBRNY sponsor: [Sourcepole AG, Szwajcaria](http://www.sourcepole.com/)
+- SREBRNY sponsor: [Kraj związkowy Vorarlberg, Austria](http://www.vorarlberg.at/)
+- SREBRNY sponsor: [Urząd Robót Publicznych, Irlandia, Irlandia](http://www.opw.ie/)
+- SREBRNY sponsor: [Akademia Górniczo-Hutnicza, Kraków, Polska](http://www.agh.edu.pl/en)
+- BRĄZOWY sponsor: [www.molitec.it, Włochy](http://www.molitec.it/)
+- BRĄZOWY sponsor: [www.argusoft.de, Niemcy](http://www.argusoft.de)
+- BRĄZOWY sponsor: [www.openrunner.com, Francja](http://www.openrunner.com)
+- BRĄZOWY sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Niemcy](http://www.gkg-kassel.de/)
+- BRĄZOWY sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
+- BRĄZOWY sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
+- BRĄZOWY sponsor: [MappingGIS, Hiszpania](http://www.mappinggis.com/)
+- BRĄZOWY sponsor: [Lutra Consulting, Wielka Brytania](http://www.lutraconsulting.co.uk/)
+- BRĄZOWY sponsor: [ADLARES GmbH, Niemcy](http://www.adlares.com/)
+- BRĄZOWY sponsor: [Avioportolano Italia, Włochy](http://www.avioportolano.it/)
+- BRĄZOWY sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
+- BRĄZOWY sponsor: [Gaia3D, Korea Południowa](http://www.gaia3d.com/)
+- BRĄZOWY sponsor: [Royal Borough of Windsor and Maidenhead, Wielka Brytania](http://www.rbwm.gov.uk/)
+- BRĄZOWY sponsor: [Chartwell Consultants Ltd, Kanada](http://www.chartwell-consultants.com/)
+- BRĄZOWY sponsor: [Trage Wegen vzw, Belgia](http://www.tragewegen.be/)
+- BRĄZOWY sponsor: [GIS-Support, Polska](http://www.gis-support.com/)
+- BRĄZOWY sponsor: [GIS3W, Włochy](http://www.gis3w.it/)
+- BRĄZOWY sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Niemcy](http://www.gfi-gis.de/)
+- BRĄZOWY sponsor: [Wydział Geologii, Geofizyki i Ochrony Środowiska Akademii Górniczo-Hutniczej, Polska](http://www.wggios.agh.edu.pl/en)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Aktualną listę darczyńców, którzy wsparli projekt dużymi i małymi kwotami, można znaleźć na naszej [liście darczyńców](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Jeśli chcesz zostać oficjalnym sponsorem projektu, szczegóły znajdziesz na [naszej stronie poświęconej sponsoringowi](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Sponsorowanie QGIS pomaga nam finansować spotkania programistów odbywające się co sześć miesięcy, utrzymywać infrastrukturę projektu i finansować prace nad usuwaniem błędów.
 
 QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za jego używanie  - w rzeczywistości chcemy zachęcić ludzi aby go używano wszędzie,  niezależnie od statusu finansowego i społecznego - wierzymy, że wyposażanie ludzi w narzędzia do podejmowania decyzji przestrzennych doprowadzi do ulepszenia społeczeństwa dla całej ludzkości.
 
 {{<table-of-contents >}}
 ## General
-### Feature: Join parameters can now be edited
-It is now possible to edit join parameters (such as join prefix or columns to join) after a join has been created. Prior to this change one had to delete and recreate the whole join.
+### Funkcja: Możliwość edycji parametrów złączenia
+Można teraz edytować parametry złączenia (takie jak przedrostek złączenia lub kolumny do złączenia) po jego utworzeniu. Przed tą zmianą trzeba było usunąć całe złączenie i utworzyć je ponownie.
 
-![image14](images/entries/bb09241b7b997dfa07942ee5172ad466ebb777f7.webp)
-### Feature: Layers with joins can now be filtered
-Prior to version 2.10 a layer couldn\'t be filtered if it had at least one join. Now it is still filterable, but only using columns of the original master table.
+![obraz14](images/entries/bb09241b7b997dfa07942ee5172ad466ebb777f7.webp)
+### Funkcja: Możliwość filtrowania warstw ze złączeniami
+Przed wersją 2.10 nie można było filtrować warstwy, jeśli miała co najmniej jedno złączenie. Teraz można ją filtrować również w takim przypadku, ale tylko przy użyciu kolumn z oryginalnej tabeli głównej.
 
-![image15](images/entries/a2a93d4e621c1a2cfd976f3b0ec9673739aafda3.webp)
-### Feature: General improvements
-As well as the numerous items listed below, the following improvements have been made:
-- Support for Pointcloud layers in PostGIS
-- Improved icon bars and icons in dockable widgets to occupy less screen real estate and for improved OSX appearance
-- Improvements to the GRASS plugin / provider
-- Support for non-latin scripts for curved labels
-- Greatly improved and more robust raster calculator and georeferencer tools
-- Improved UI and workflow for the data defined label properties window
+![obraz15](images/entries/a2a93d4e621c1a2cfd976f3b0ec9673739aafda3.webp)
+### Funkcja: Ogólne ulepszenia
+Oprócz licznych zmian wymienionych poniżej wprowadzono następujące ulepszenia:
+- Obsługa warstw chmur punktów w PostGIS
+- Ulepszone paski ikon i ikony w dokowalnych widżetach, aby zajmowały mniej miejsca na ekranie i lepiej wyglądały w OSX
+- Ulepszenia wtyczki / dostawcy danych GRASS
+- Obsługa pism niełacińskich w etykietach zakrzywionych
+- Znacząco poprawione i bardziej niezawodne narzędzia kalkulatora rastrów i georeferencji
+- Ulepszony interfejs i usprawniona praca w oknie właściwości etykiet definiowanych przez dane
 
-![image16](images/entries/db0cb94196fd524d93236131418f6e5f3bbf6f25.webp)
-### Feature: Improved handling of potential project file overwrites
-QGIS 2.10 will now warn you when attempting to save you project if last modification date of a loaded project has changed. This is useful if more than one user or session has the same project file open and are both attempting to save edits to the project file.
+![obraz16](images/entries/db0cb94196fd524d93236131418f6e5f3bbf6f25.webp)
+### Funkcja: Lepsza obsługa potencjalnego nadpisania pliku projektu
+QGIS 2.10 ostrzeże teraz przy próbie zapisania projektu, jeśli data ostatniej modyfikacji wczytanego projektu uległa zmianie. Jest to przydatne, gdy ten sam plik projektu jest otwarty przez więcej niż jednego użytkownika lub w więcej niż jednej sesji i podejmowane są w nich próby zapisania zmian w pliku projektu.
 
-**This feature was developed by:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
+**Tę funkcję opracował:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
 
-![image17](images/entries/c30c07afc9123db564b766339daefe53af3cd348.webp)
-### Feature: New geometry engine
-QGIS 2.10 has a new geometry engine. In general you won\'t see many differences on the user interface yet, but this lays the foundation for a much richer set of geospatial capabilities that we will be able to support in the future. The new implementation supports curved geometry types (so for example you can represent a traffic roundabout as a circle rather than a segmented polygon made to look like a circle) and has backend support for z/m values in geometries. To use curves in QGIS you will need to use PostGIS or a similar datastore that is able to express curvilinear geometries. If you want to have a play you can try a simple exercise like this in your PostGIS database:
+![obraz17](images/entries/c30c07afc9123db564b766339daefe53af3cd348.webp)
+### Funkcja: Nowy silnik geometrii
+QGIS 2.10 ma nowy silnik geometrii. Ogólnie w interfejsie użytkownika nie zobaczysz jeszcze wielu różnic, ale stanowi to podstawę znacznie bogatszego zestawu możliwości geoprzestrzennych, które będziemy mogli obsługiwać w przyszłości. Nowa implementacja obsługuje krzywoliniowe typy geometrii (dzięki czemu na przykład można przedstawić rondo jako okrąg zamiast poligonu złożonego z odcinków, który ma przypominać okrąg) i zapewnia obsługę wartości z/m w geometriach na poziomie zaplecza. Aby korzystać z krzywych w QGIS, musisz użyć PostGIS lub podobnego magazynu danych, który potrafi zapisywać geometrie krzywoliniowe. Jeśli chcesz poeksperymentować, możesz wypróbować takie proste ćwiczenie w swojej bazie danych PostGIS:
 
     -- Table: curves DROP TABLE curves;
     CREATE TABLE curves (
@@ -98,55 +98,55 @@ QGIS 2.10 has a new geometry engine. In general you won\'t see many differences 
     INSERT INTO curves VALUES ( 1, st_geomfromtext(
        'CURVEPOLYGON(CIRCULARSTRING(1 1,1 2, 2 2, 2 1, 1 1))', 4326), 'test');
     
-Then add the layer `curves` to your project.
+Następnie dodaj warstwę `curves` do swojego projektu.
 
-**This feature was developed by:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
+**Tę funkcję opracował:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [KantonSolothurn, Switzerland](http://www.sogis.ch/)
+**Tę funkcję sfinansował:** [Kanton Solothurn, Szwajcaria](http://www.sogis.ch/)
 
-![image18](images/entries/4f070e4075b4703edb40d8cb91d5fb527d1d3a93.webp)
+![obraz18](images/entries/4f070e4075b4703edb40d8cb91d5fb527d1d3a93.webp)
 ## Narzędzia analizy
-### Feature: New statistical summary dock widget
-Can display summary statistics (e.g. mean, standard deviation, \...) for a field or expression from a vector layer or selection. This is provided by means of a new dock panel that you can activate from the `View -> Panels -> Statistics` menu. Please note that you will only be able to generate statistics on **vector layers** that have a **numeric column**.
+### Funkcja: Nowy dokowalny widżet podsumowania statystycznego
+Umożliwia wyświetlanie statystyk podsumowujących (np. średniej, odchylenia standardowego, \...) dla pola lub wyrażenia z warstwy wektorowej lub zaznaczenia. Służy do tego nowy dokowalny panel, który można aktywować z menu `View -> Panels -> Statistics`. Pamiętaj, że statystyki można generować tylko dla **warstw wektorowych**, które mają **kolumnę numeryczną**.
 
-![image1](images/entries/7d52fdffac5546ea3f39ee4dac5dbe19f961703a.webp)
-### Feature: Use logarithmic functions in the raster calculator
-The raster calculator (`Raster -> Raster Calculator` in the QGIS menu) is a tool that allows you to perform matrix operations on one or more raster layers. With QGIS 2.10 you can now use `LN` and `LOG10` functions in the raster calculator.
+![obraz1](images/entries/7d52fdffac5546ea3f39ee4dac5dbe19f961703a.webp)
+### Funkcja: Używaj funkcji logarytmicznych w kalkulatorze rastra
+Kalkulator rastra (`Raster -> Raster Calculator` w menu QGIS) to narzędzie, które umożliwia wykonywanie operacji macierzowych na jednej lub większej liczbie warstw rastrowych. W QGIS 2.10 można teraz używać funkcji `LN` i `LOG10` w kalkulatorze rastra.
 
-![image2](images/entries/13c65100ab57ed8f97fa23b08704ca726a7c33da.webp)
-### Feature: New zonal statistics features
-Zonal statistics provide a way to extract aggregate values for the pixels underlying a polygon. The following new features have been added to our zonal statistics tool:
-- you can now select which statistics to calculate
-- extra statistics have been added (median, standard dev, min, max, range, minority, majority and variety)
-- ability to select the raster band to use for statistics extraction
+![obraz2](images/entries/13c65100ab57ed8f97fa23b08704ca726a7c33da.webp)
+### Funkcja: Nowe możliwości statystyk strefowych
+Statystyki strefowe umożliwiają wyodrębnianie zagregowanych wartości dla pikseli znajdujących się pod poligonem. Do naszego narzędzia statystyk strefowych dodano następujące nowe funkcje:
+- możesz teraz wybrać statystyki do obliczenia
+- dodano kolejne statystyki (mediana, odchylenie standardowe, min, max, zakres, mniejszość, większość i różnorodność)
+- możliwość wyboru kanału rastra do obliczania statystyk
 
-Note that zonal stats is a \'core plugin\' (a plugin that ships with your QGIS installer), but is disabled by default. You need to enable it in the plugin manager and then a menu entry for zonal statistics will appear in the `Raster` menu.
+Pamiętaj, że Statystyki strefowe to \'wtyczka podstawowa\' (wtyczka dostarczana z instalatorem QGIS), ale domyślnie jest wyłączona. Musisz ją włączyć w menedżerze wtyczek, a wtedy w menu `Raster` pojawi się pozycja statystyk strefowych.
 
-![image3](images/entries/d86b8eb8a72d26a0fcb0bf043c9189e14a4ae125.webp)
+![obraz3](images/entries/d86b8eb8a72d26a0fcb0bf043c9189e14a4ae125.webp)
 ## Przeglądarka
-### Feature: New browser properties widget
-When using the QGIS Browser dock panels (`View -> Panels -> Browser`), you and now enable a properties widget at the bottom of the file system tree. Any data source that you click on will have its properties shown in this panel. This makes it quick and convenient to see basic information about the dataset you have selected. To toggle the properties view, you should use the `i` icon at the top of the browser panel.
+### Funkcja: Nowy widżet właściwości w przeglądarce
+Korzystając z paneli przeglądarki QGIS (`View -> Panels -> Browser`), możesz teraz włączyć widżet właściwości u dołu drzewa systemu plików. W tym panelu będą wyświetlane właściwości każdego źródła danych, które klikniesz. Pozwala to szybko i wygodnie sprawdzić podstawowe informacje o wybranym zestawie danych. Aby włączyć lub wyłączyć widok właściwości, użyj ikony `i` u góry panelu przeglądarki.
 
-![image4](images/entries/2f3fed9a32d761418704da2a7da378ba172164da.webp)
-### Feature: New browser icon
-The QGIS Browser is a separate, standalone application that allows you to browse and view the GIS datasets available to you (from your file system, database connections, web service connections etc.) In previous releases of QGIS we used a very similar icon to the QGIS application itself which has been the source of confusion for many users. In order to reduce the likeliness of opening the wrong application, we have created a new icon for QGIS Browser.
+![obraz4](images/entries/2f3fed9a32d761418704da2a7da378ba172164da.webp)
+### Funkcja: Nowa ikona przeglądarki
+Przeglądarka QGIS to oddzielna, samodzielna aplikacja, która pozwala przeglądać i wyświetlać dostępne zestawy danych GIS (z systemu plików, połączeń z bazami danych, połączeń z usługami internetowymi itp.). W poprzednich wydaniach QGIS używaliśmy ikony bardzo podobnej do ikony samej aplikacji QGIS, co było źródłem nieporozumień dla wielu użytkowników. Aby zmniejszyć prawdopodobieństwo otwarcia niewłaściwej aplikacji, stworzyliśmy nową ikonę przeglądarki QGIS.
 
-![image5](images/entries/e76e98dffc99404f3cad540c42baebb434a696fe.webp)
+![obraz5](images/entries/e76e98dffc99404f3cad540c42baebb434a696fe.webp)
 ## Źródła danych
-### Feature: DXF Export Improvements
-The DXF export was continuously improved in the last three QGIS versions. This version introduces an improved SVG or simple marker to DXF block conversion, fixes a few bugs and issues that resulted in incomplete (unreadable) DXF files. In the Screenshot you can see the original view in QGIS on the left and the rendering of the exported DXF file in Autodesk TrueView on the right.
+### Funkcja: Usprawnienia eksportu do DXF
+W trzech ostatnich wersjach QGIS stale ulepszano eksport do DXF. W tej wersji ulepszono konwersję znaczników SVG lub prostych znaczników na bloki DXF oraz naprawiono kilka błędów i problemów, które prowadziły do powstawania niekompletnych (nieczytelnych) plików DXF. Na zrzucie ekranu po lewej stronie widać oryginalny widok w QGIS, a po prawej — wyeksportowany plik DXF wyrenderowany w Autodesk TrueView.
 
-See also [this article on qgis.ch](http://www.qgis.ch/en/projects/dxf-export) explaining what is supported and what not.
+Zobacz też [ten artykuł na qgis.ch](http://www.qgis.ch/en/projects/dxf-export), który wyjaśnia, co jest obsługiwane, a co nie.
 
-**This feature was developed by:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
+**Tę funkcję opracował:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
 
-**This feature was funded by:** Communities of Morges, Uster, Vevey and SIGE
+**Tę funkcję sfinansowały:** gminy Morges, Uster i Vevey oraz SIGE
 
-![image6](images/entries/b5ee8bd7a3412e429782a5e56954dabee05c36ff.webp)
-### Feature: PostGIS provider side expression filters
-In QGIS 2.10 you can now filter features on the database server side. Only supported expressions will be sent to the database. Expressions using unsupported operators or functions will gracefully fallback to local evaluation.
+![obraz6](images/entries/b5ee8bd7a3412e429782a5e56954dabee05c36ff.webp)
+### Nowość: Filtry wyrażeń po stronie dostawcy PostGIS
+W QGIS 2.10 można teraz filtrować obiekty po stronie serwera bazy danych. Do bazy danych będą wysyłane tylko obsługiwane wyrażenia. Wyrażenia używające nieobsługiwanych operatorów lub funkcji będą automatycznie obliczane lokalnie.
 
-To make use of this feature you need to enable it in `Settings -> Options -> data sources`. If your filter expression is PostgreSQL compliant it will automatically be run on the server side. You can also make use of this feature when using the python API for example when using these calls.
+Aby korzystać z tej funkcji, musisz ją włączyć w `Settings -> Options -> data sources`. Jeśli wyrażenie filtra jest zgodne z PostgreSQL, zostanie automatycznie wykonane po stronie serwera. Z tej funkcji możesz też korzystać poprzez API Pythona, na przykład za pomocą poniższych wywołań.
 
 `QgsFeatureRequest().setFilterExpression( expression )`
 
@@ -154,159 +154,159 @@ lub
 
 `QgsVectorLayer::getFeatures( expression )`
 
-![image7](images/entries/4d4076579ecc0b5aace30fa2743f616a9b691a02.webp)
+![obraz7](images/entries/4d4076579ecc0b5aace30fa2743f616a9b691a02.webp)
 ## Zarządzanie danymi
-### Feature: Virtual fields are now updatable
-Prior to version 2.8 you had to delete and recreate virtual fields if you wanted to change the expression for calculating the virtual field. In 2.10 you can now go to the `Fields` tab and press the small `Expression` button to open the expression editor and update the expression used for the virtual field.
+### Nowość: Pola wirtualne można teraz aktualizować
+Przed wersją 2.8 zmiana wyrażenia służącego do obliczania wartości pola wirtualnego wymagała usunięcia i ponownego utworzenia pól wirtualnych. W wersji 2.10 można teraz przejść do zakładki `Fields` i nacisnąć mały przycisk `Expression`, aby otworzyć edytor wyrażeń i zaktualizować wyrażenie używane dla pola wirtualnego.
 
-**This feature was developed by:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
+**Tę funkcję opracował:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
 
-**This feature was funded by:** [City of Uster, Switzerland](http://gis.uster.ch/)
+**Tę funkcję sfinansowało:** [Miasto Uster, Szwajcaria](http://gis.uster.ch/)
 
-![image8](images/entries/f45d5a4447f28d96a2c5c4cc6c27b84285096a02.webp)
-### Feature: Line edit with auto-completer for ValueRelation edit widget
-The value relation edit widget for vector layers (`Layer -> Properties -> Fields -> Edit Widget -> Value Relation`) can now be set to autocomplete as you start typing in the input box it creates on the feature form.
+![obraz8](images/entries/f45d5a4447f28d96a2c5c4cc6c27b84285096a02.webp)
+### Funkcja: Pole tekstowe z autouzupełnianiem w widżecie edycji „Relacja wartości”
+Widżet edycji „Relacja wartości” dla warstw wektorowych (`Layer -> Properties -> Fields -> Edit Widget -> Value Relation`) można teraz skonfigurować tak, aby automatycznie uzupełniał tekst po rozpoczęciu wpisywania w polu, które tworzy w formularzu obiektu.
 
-![image9](images/entries/4610dc0ab64a85ae020aeb22b4cbfcc8d45d0df3.webp)
-### Feature: Improvements to DB Manager
-There are two new features in the DB Manager :
+![obraz9](images/entries/4610dc0ab64a85ae020aeb22b4cbfcc8d45d0df3.webp)
+### Funkcja: Usprawnienia w DB Manager
+W DB Manager są dwie nowe funkcje :
 
-**Query as layer does not need a unique integer column anymore**
+**Zapytanie jako warstwa nie wymaga już kolumny z unikalnymi liczbami całkowitymi**
 
-A column with unique integer column is not needed anymore to load an SQL query as a QGIS layer. An auto-incremented value will be used in place.
+Wczytanie zapytania SQL jako warstwy QGIS nie wymaga już kolumny z unikalnymi liczbami całkowitymi. Zamiast niej używana będzie automatycznie zwiększana wartość.
 
-**Integration of an SQL query builder**
+**Integracja kreatora zapytań SQL**
 
-A new window in DB Manager helps the creation of SQL queries by means of widgets where table names, column names and functions can be selected by the user. It has been ported from the QSpatialite plugin and works for PostGIS and Spatialite providers.
+Nowe okno w DB Manager ułatwia tworzenie zapytań SQL za pomocą widżetów, w których użytkownik może wybierać nazwy tabel, nazwy kolumn i funkcje. Zostało ono przeniesione z wtyczki QSpatialite i działa z dostawcami danych PostGIS i SpatiaLite.
 
-**These features were funded by**: MEDDE (French Ministry of Sustainable Development)
+**Te funkcje sfinansowało**: MEDDE (francuskie Ministerstwo Zrównoważonego Rozwoju)
 
-**These features were developed by**: Hugo Mercier / Oslandia
+**Te funkcje opracowali**: Hugo Mercier / Oslandia
 
-![image10](images/entries/f5ad9f81ac37ff4dcfa754f83d23c2700ad4c9f8.webp)
-### Feature: Filter chaining for relation reference widget
-To select linked entries from other tables one can use the relation reference widgets. One can either select elements graphically by selecting them in the map, if the linked feature has a geometry attached or choose an element by the linked id. To facilitate the non-spatial selection it is now possible to narrow the available options with filters (chained or unchained). If the filters are unchained their choices are combined with \"AND\" to define the available options. If chained is checked, a drill-down mode for the filters is activated so each filter only shows the entries which correspond to the previous filter. This is useful for selecting from hierarchical data like City -\> Street -\> Number.
+![obraz10](images/entries/f5ad9f81ac37ff4dcfa754f83d23c2700ad4c9f8.webp)
+### Funkcja: Łączenie filtrów w łańcuch w widżecie odwołania do relacji
+Do wybierania powiązanych wpisów z innych tabel można używać widżetów odwołania do relacji. Elementy można wybierać graficznie, zaznaczając je na mapie, jeśli powiązany obiekt ma geometrię, lub wybrać element na podstawie powiązanego ID. Aby ułatwić wybór nieprzestrzenny, można teraz zawęzić dostępne opcje za pomocą filtrów (połączonych w łańcuch lub niezależnych). Jeśli filtry są niezależne, wybrane w nich wartości są łączone operatorem \"AND\", aby określić dostępne opcje. Jeśli zaznaczono łączenie w łańcuch, włączany jest tryb stopniowego zawężania wyników, w którym każdy filtr pokazuje tylko wpisy odpowiadające poprzedniemu filtrowi. Jest to przydatne przy wybieraniu z danych hierarchicznych, takich jak Miasto -\> Ulica -\> Numer.
 
-**This feature was developed by:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
+**Tę funkcję opracował:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
 
-**This feature was funded by:** [SIGE](http://www.sige.ch/)
+**Tę funkcję sfinansowano dzięki:** [SIGE](http://www.sige.ch/)
 
-![image11](images/entries/fd0d2e726135033e8e5a61b8a718535074a2ac0c.webp)
+![obraz11](images/entries/fd0d2e726135033e8e5a61b8a718535074a2ac0c.webp)
 ## Kartodiagram
-### Feature: Diagram improvements
-The diagram functionality in QGIS allows you to overlay small pie charts or histograms over features on the map. In this release we have made the following improvements to diagramming support:
-- Diagrams can be disabled without losing settings
-- Add checkbox to always show diagrams for a layer
-- Diagrams user interface has been refreshed to simplify the dialog and make it more user friendly
-- Diagram classes are now shown in the layer\'s legend
+### Funkcja: Ulepszenia diagramów
+Funkcja diagramów w QGIS pozwala nakładać małe wykresy kołowe lub histogramy na obiekty na mapie. W tym wydaniu wprowadziliśmy następujące ulepszenia obsługi diagramów:
+- Diagramy można wyłączać bez utraty ustawień
+- Dodano pole wyboru umożliwiające stałe wyświetlanie diagramów dla warstwy
+- Odświeżono interfejs diagramów, aby uprościć okno dialogowe i ułatwić jego obsługę
+- Klasy diagramów są teraz wyświetlane w legendzie warstwy
 
-![image12](images/entries/cc5753de0538c89e3231f18c7ce62c7bc0afa5e8.webp)
+![obraz12](images/entries/cc5753de0538c89e3231f18c7ce62c7bc0afa5e8.webp)
 ## Wektoryzacja
-### Feature: Improved geometry rotation tool
-The geometry rotation tool is an advanced digitising tool that allows you to arbitrarily rotate a feature\'s geometry. The following improvements have been made to the rotation tool:
-- you can now use numerical input in rotation map tool
-- you can use a combo box to set the angles
-- added support for snapping to angles (directly enabled when `using`shift + click\`\`)
-- rotation anchor is defined on `CTRL+click` and not on mouse move
+### Funkcja: Ulepszone narzędzie obrotu geometrii
+Narzędzie obrotu geometrii to zaawansowane narzędzie digitalizacji, które umożliwia dowolne obracanie geometrii obiektu. W narzędziu obrotu wprowadzono następujące ulepszenia:
+- w narzędziu obrotu na mapie można teraz wprowadzać wartości liczbowe
+- można ustawiać kąty za pomocą pola kombi
+- dodano obsługę przyciągania do kątów (włączanego bezpośrednio przez `using`shift + click\`\`)
+- punkt obrotu jest wyznaczany przez `CTRL+click`, a nie przez ruch myszy
 
-![image13](images/entries/7ff32dd8c7ead358f9ffab4576dff33503154eb2.webp)
+![obraz13](images/entries/7ff32dd8c7ead358f9ffab4576dff33503154eb2.webp)
 ## Etykietowanie
-### Feature: \"Follow point\" alignment for multiline labels
-When set to this mode, text alignment for labels are dependent on the final placement of the label relative to the point. Eg, if the label is placed to the left of the point then the label will be right aligned, and if it is placed to the right of the point then the label will be left aligned. This greatly improves the appearance of multiline labels for point layers.
+### Funkcja: wyrównanie \"Podążaj za punktem\" dla etykiet wielowierszowych
+W tym trybie wyrównanie tekstu etykiety zależy od jej ostatecznego położenia względem punktu. Na przykład jeśli etykieta zostanie umieszczona po lewej stronie punktu, jej tekst będzie wyrównany do prawej, a jeśli po prawej stronie punktu — do lewej. Znacznie poprawia to wygląd etykiet wielowierszowych w warstwach punktowych.
 
-![image19](images/entries/851e7234a9509e2452dee69939d9de933a8bb90a.webp)
+![obraz19](images/entries/851e7234a9509e2452dee69939d9de933a8bb90a.webp)
 ## Wydruki map
-### Feature: Add scalebar sizing mode to fit a desired scalebar width
-In previous QGISversions it was hard to use graphical scalebars when the range of potential scales was big. The scalebar would either be quickly too wide or too narrow and one had to manually adapt the segment sizes (units per segment) after each scale change. It also meant that graphical scalebars couldn\'t be really used in Atlas serial printing or with QGISserver when the final map scale was unknown. With QGIS2.10 one can now set min/max sizes for one segment length in mm and QGISwould automatically adapt the units per segment while still keeping round values.
+### Funkcja: dodanie trybu dopasowywania rozmiaru podziałki do żądanej szerokości
+W poprzednich wersjach QGIS korzystanie z podziałek graficznych było trudne, gdy zakres możliwych skal był duży. Podziałka szybko stawała się zbyt szeroka lub zbyt wąska i po każdej zmianie skali trzeba było ręcznie dostosowywać rozmiary segmentów (liczbę jednostek na segment). Oznaczało to również, że podziałek graficznych nie dało się w praktyce używać przy seryjnym drukowaniu atlasu ani w QGIS Server, gdy końcowa skala mapy była nieznana. W QGIS 2.10 można teraz ustawić minimalną i maksymalną długość pojedynczego segmentu w mm, a QGIS automatycznie dostosuje liczbę jednostek na segment, zachowując przy tym okrągłe wartości.
 
-Don\'t forget to also set the alignment of the scalebar, esp. if you want it to be centered or right-aligned!
+Pamiętaj też o ustawieniu wyrównania podziałki, zwłaszcza jeśli chcesz ją wyśrodkować lub wyrównać do prawej!
 
-**This feature was developed by:** [Sandro Mani (Sourcepole AG)](http://www.sourcepole.ch/)
+**Tę funkcję opracował:** [Sandro Mani (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Kanton Glarus, Switzerland](http://geo.gl.ch/)
+**Tę funkcję sfinansował:** [kanton Glarus, Szwajcaria](http://geo.gl.ch/)
 
-![image20](images/entries/d435d4f94cf3d70a97c8d373aa08c28f8685defd.webp)
-## Programmability
-### Feature: Improvements for programmers
-We have made a number of changes and improvements that will be of interest to developers:
-- We have upped the minimum requirement for Qt4 to version 4.8. Qt4 is one of the main C++ toolkits / libraries we use to create QGIS.
-- New `QgsStatisticalSummary` class for calculating statistics from a list of numbers.
-- Allow changing vector layer data source.
-- Implicit sharing of classes : `QgsField`, `QgsFields`, `QgsDataDefined`, `QgsFeature`, `QgsGeometry`.
-- Plugins can now create their own entries in the browser widget with two new classes : `QgsDataItemProvider` and `QgsDataItemProviderRegistry`.
+![obraz20](images/entries/d435d4f94cf3d70a97c8d373aa08c28f8685defd.webp)
+## Programowalność
+### Funkcja: Usprawnienia dla programistów
+Wprowadziliśmy szereg zmian i usprawnień, które zainteresują programistów:
+- Podnieśliśmy minimalną wymaganą wersję Qt4 do 4.8. Qt4 to jeden z głównych zestawów narzędzi / bibliotek C++, których używamy do tworzenia QGIS.
+- Nowa klasa `QgsStatisticalSummary` do obliczania statystyk na podstawie listy liczb.
+- Możliwość zmiany źródła danych warstwy wektorowej.
+- Niejawne współdzielenie klas : `QgsField`, `QgsFields`, `QgsDataDefined`, `QgsFeature`, `QgsGeometry`.
+- Wtyczki mogą teraz tworzyć własne wpisy w widżecie przeglądarki dzięki dwóm nowym klasom : `QgsDataItemProvider` i `QgsDataItemProviderRegistry`.
 
-![image21](images/entries/c702d89260cbab35323c052a15ab5c5728fc7115.webp)
+![obraz21](images/entries/c702d89260cbab35323c052a15ab5c5728fc7115.webp)
 ## QGIS Server
-### Feature: Support for tolerance parameter in WMS GetFeatureInfo requests
-When using WMS layers served by QGIS Server, you can now specify the tolerance for how far from the click origin GetFeatureInfo requests should be considered. This is important for mobile devices where it is harder to exactly point to features. Before this new feature, it was practically impossible to identify point or line features on a mobile device with QGIS server. You can add the following parameters to your GetFeatureInfo requests:
+### Funkcja: Obsługa parametru tolerancji w żądaniach WMS GetFeatureInfo
+Korzystając z warstw WMS udostępnianych przez QGIS Server, możesz teraz określić tolerancję wskazującą, w jakiej odległości od miejsca kliknięcia obiekty mają być uwzględniane w żądaniach GetFeatureInfo. Jest to ważne na urządzeniach mobilnych, na których trudniej precyzyjnie wskazać obiekty. Przed wprowadzeniem tej funkcji identyfikowanie obiektów punktowych lub liniowych na urządzeniu mobilnym korzystającym z QGIS Server było praktycznie niemożliwe. Do żądań GetFeatureInfo możesz dodać następujące parametry:
 
 FI_POINT_TOLERANCE=16&FI_LINE_TOLERANCE=8&FI_POLYGON_TOLERANCE=4
 
-and change the tolerance values (in pixels) to suit your needs.
+i dostosować wartości tolerancji (w pikselach) do swoich potrzeb.
 
-**This feature was developed by:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
+**Tę funkcję opracował:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [City of Uster, Switzerland](http://gis.uster.ch/)
+**Tę funkcję sfinansowało:** [Miasto Uster, Szwajcaria](http://gis.uster.ch/)
 
-![image22](images/entries/29470cc51906dffe3a96d3e17a7e8c83b4504a18.webp)
+![obraz22](images/entries/29470cc51906dffe3a96d3e17a7e8c83b4504a18.webp)
 ## Styl
-### Feature: Match categories to existing styles
-Add options under categorised renderer advanced menu to set categories to symbols with a matching name from the style library or an XML style file.
+### Funkcja: Dopasowywanie kategorii do istniejących stylów
+Dodano ustawienia w menu zaawansowanym mechanizmu renderującego według kategorii, które pozwalają przypisać kategoriom symbole o pasujących nazwach z biblioteki stylów lub pliku stylów XML.
 
-![image23](images/entries/c3fe0d0389c267271cbd47b8c44f52ac079961d7.webp)
-### Feature: Vary symbol sizes using the graduated renderer
-Renderers are the subsystem of QGIS that allow you to create rich cartographical representations of your data. A graduated renderer varies the symbology based on a continuously changing value in a vector layer. In previous versions of QGIS you could only vary the colour (e.g. by using a colour along a colour ramp). In QGIS 2.10, the graduated symbol renderer now allows you to to vary size *or* the colour. For point layers you can vary the point size, for lines you can vary the line width. Polygon layers retain only the ability to vary by colour, line width is not yet supported.
+![obraz23](images/entries/c3fe0d0389c267271cbd47b8c44f52ac079961d7.webp)
+### Funkcja: Różnicowanie rozmiarów symboli za pomocą mechanizmu renderującego z symbolami stopniowanymi
+Mechanizmy renderujące to podsystem QGIS umożliwiający tworzenie bogatych prezentacji kartograficznych danych. Mechanizm renderujący z symbolami stopniowanymi różnicuje symbolizację na podstawie wartości zmieniającej się w sposób ciągły w warstwie wektorowej. W poprzednich wersjach QGIS można było różnicować tylko kolor (np. używając koloru z palety kolorów). W QGIS 2.10 mechanizm renderujący z symbolami stopniowanymi pozwala teraz różnicować rozmiar *lub* kolor. W przypadku warstw punktowych można różnicować rozmiar punktów, a w przypadku linii — ich szerokość. Warstwy poligonowe nadal można różnicować jedynie według koloru; różnicowanie szerokości linii nie jest jeszcze obsługiwane.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Tę funkcję opracował:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Tę funkcję sfinansowała:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
-![image24](images/entries/1d170efe9ca0c76e971cfe0f1d0adb7c4e14f08f.webp)
-### Feature: New option for preventing the automatic clipping of features to the map extent
-This option (located under the symbol advanced menu) disables the automatic clipping of lines/polygons to the canvas extent. In some cases this clipping results in unfavourable symbology (eg centroid fills where the centroid must always be the actual feature\'s centroid).
+![obraz24](images/entries/1d170efe9ca0c76e971cfe0f1d0adb7c4e14f08f.webp)
+### Funkcja: Nowa opcja zapobiegająca automatycznemu przycinaniu obiektów do zasięgu mapy
+Ta opcja (dostępna w menu zaawansowanym symbolu) wyłącza automatyczne przycinanie linii/poligonów do zasięgu widoku mapy. W niektórych przypadkach przycinanie to daje niepożądane efekty symbolizacji (np. przy wypełnieniach centroidem, gdy centroid musi zawsze być rzeczywistym centroidem obiektu).
 
-![image25](images/entries/ecd30b6893fd93d65c95df8f069cc3c3e0fff7be.webp)
-### Feature: Size scale and rotation have been removed from the advanced menu
-We have removed `SizeScale` and `Rotation` from `` `Layer -> Properties -> Symbology tab -> Advanced Menu ``. You should rather set rotation on a *per-symbol layer basis* using an expression or field. The expressions used in old projects are converted to symbol level **data defined size and angle** properties.
+![obraz25](images/entries/ecd30b6893fd93d65c95df8f069cc3c3e0fff7be.webp)
+### Funkcja: Skala rozmiaru i obrót zostały usunięte z menu zaawansowanego
+Usunęliśmy `SizeScale` i `Rotation` z `` `Layer -> Properties -> Symbology tab -> Advanced Menu ``. Zamiast tego należy ustawiać obrót *osobno dla każdej warstwy symbolu*, używając wyrażenia lub pola. Wyrażenia używane w starych projektach są przekształcane we właściwości **rozmiaru i kąta definiowane na podstawie danych** na poziomie symbolu.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Tę funkcję opracował:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Tę funkcję sfinansowała:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
-![image26](images/entries/2e02fb11f0f967b1ea17331d9af3d5a22a63fed1.webp)
-### Feature: Data defined properties for font marker
-Most properties of the font marker can now be data defined, including marker size, rotation and character.
+![obraz26](images/entries/2e02fb11f0f967b1ea17331d9af3d5a22a63fed1.webp)
+### Funkcja: Właściwości znacznika czcionkowego definiowane na podstawie danych
+Większość właściwości znacznika czcionkowego można teraz definiować na podstawie danych, w tym rozmiar znacznika, obrót i znak.
 
-![image27](images/entries/9ffd9d3284adcc85d6434f0b97f2db8974a7f647.webp)
-### Feature: Visualise and modify the graduated renderer using a histogram
-A new histogram tab has been added to the graduated renderer, which shows an interactive histogram of the values from the assigned field or expression. Class breaks can be moved or added using the histogram.
+![obraz27](images/entries/9ffd9d3284adcc85d6434f0b97f2db8974a7f647.webp)
+### Funkcja: Wizualizacja i modyfikacja mechanizmu renderowania stopniowanego za pomocą histogramu
+Do mechanizmu renderowania stopniowanego dodano nową zakładkę histogramu, która wyświetla interaktywny histogram wartości z przypisanego pola lub wyrażenia. Za pomocą histogramu można przesuwać lub dodawać granice klas.
 
-**This feature was funded by:** [ADUGA](http://www.aduga.org)
+**Tę funkcję sfinansowała:** [ADUGA](http://www.aduga.org)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image28](images/entries/b519e61b5b50de563203adf8ef35a7c037536332.webp)
-### Feature: Size, rotation and stroke-width expressions at the symbollist level
-Size and Rotation can be defined by an expression for all symbol levels composing a marker. Width can be defined by an expression for all symbols composing a line.
+![obraz28](images/entries/b519e61b5b50de563203adf8ef35a7c037536332.webp)
+### Funkcja: Wyrażenia określające rozmiar, obrót i szerokość obrysu na poziomie listy symboli
+Rozmiar i obrót można zdefiniować za pomocą wyrażenia dla wszystkich poziomów symbolu tworzących znacznik. Szerokość można zdefiniować za pomocą wyrażenia dla wszystkich symboli tworzących linię.
 
-For symbols, a legend is generated for varying sizes. This allows multivariate analysis legend in the case of classified/graduated colors.
+Dla symboli generowana jest legenda uwzględniająca różne rozmiary. Umożliwia to tworzenie legendy do analizy wielowymiarowej w przypadku sklasyfikowanych/stopniowanych kolorów.
 
-An assistant, with preview, is accessible through the data defined button to help the user define the size expression. Three methods are available: Flannery, Area and Radius.
+Pod przyciskiem definiowania na podstawie danych dostępny jest asystent z podglądem, który pomaga użytkownikowi zdefiniować wyrażenie określające rozmiar. Dostępne są trzy metody: Flannery, powierzchnia i promień.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Tę funkcję opracował:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Tę funkcję sfinansowała:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
-![image29](images/entries/30f4392583400a0ed2fbdae3468265b91f39e675.webp)
-### Feature: Live layer effects for layers and symbol layers
-Live layer effects add to the already extensive cartographic capabilities of QGIS by adding the ability to add various render effects into the render chain. With live effects you can do things like placing drop shadows under your symbol, skewing and shearing the rendered symbol. You can also layer these effects one on top of each other and set whether the effect should be progressive (i.e. apply itself to the rendered state thus far) or discrete (by re-injecting the source geometry back into the render chain).
+![obraz29](images/entries/30f4392583400a0ed2fbdae3468265b91f39e675.webp)
+### Funkcja: Efekty w czasie rzeczywistym dla warstw i warstw symboli
+Efekty warstw w czasie rzeczywistym rozszerzają i tak już bogate możliwości kartograficzne QGIS, pozwalając dodawać różne efekty renderowania do łańcucha renderowania. Dzięki efektom w czasie rzeczywistym można między innymi umieszczać cienie pod symbolem oraz pochylać i ścinać renderowany symbol. Można również nakładać te efekty na siebie i określać, czy efekt ma działać narastająco (tj. być stosowany do dotychczasowego wyniku renderowania), czy niezależnie (przez ponowne wprowadzenie geometrii źródłowej do łańcucha renderowania).
 
-**Note**: This is functionality for advanced users and we should note that overuse of this feature can significantly slow down render times, so you may want to consider having different symbology profiles for your layer - one for generation of production quality maps and one for draft mode.
+**Uwaga**: Jest to funkcja dla zaawansowanych użytkowników. Należy zaznaczyć, że jej nadużywanie może znacznie wydłużyć czas renderowania, warto więc rozważyć przygotowanie różnych profili symbolizacji warstwy - jednego do tworzenia map w jakości końcowej i drugiego do trybu roboczego.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Tę funkcję opracował:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [a crowd-funding initiative](https://www.kickstarter.com/projects/41633306/a-christmas-gift-for-qgis-live-layer-effects-for-q)
+**Tę funkcję sfinansowano dzięki:** [zbiórce społecznościowej](https://www.kickstarter.com/projects/41633306/a-christmas-gift-for-qgis-live-layer-effects-for-q)
 
-![image30](images/entries/2ce331bd884c14764989c1bc5e3c4d1f80ec588c.webp)
+![obraz30](images/entries/2ce331bd884c14764989c1bc5e3c4d1f80ec588c.webp)
 
 {{<content-end >}}

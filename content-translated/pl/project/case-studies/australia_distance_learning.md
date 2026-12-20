@@ -7,66 +7,66 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/australia_distance_learning1.png
-title: QGIS for distance learning and teaching GIS at Universities
+title: QGIS w kształceniu na odległość i nauczaniu GIS na uczelniach
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS for distance learning and teaching GIS at Universities
+# QGIS w kształceniu na odległość i nauczaniu GIS na uczelniach
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2015</span>
+  <span>01 stycznia 2015</span>
 </p>
 
 ## Wprowadzenie
-The University of Southern Queensland (USQ) is a regional university located in south-east Queensland, Australia. It has 28,000 students studying both on and off campus. The access of off-campus students to modern technologies such as Internet services varies widely. They also use different types of computers (e.g. Notebook, Desktop etc.) with different operating systems (e.g. Windows, MacOS, and Linux).
+Uniwersytet Południowego Queensland (USQ) to regionalna uczelnia położona w południowo-wschodniej części stanu Queensland w Australii. Kształci 28,000 studentów, zarówno na kampusie, jak i na odległość. Dostęp studentów uczących się na odległość do nowoczesnych technologii, takich jak usługi internetowe, jest bardzo zróżnicowany. Korzystają oni również z różnych rodzajów komputerów (np. laptopów, komputerów stacjonarnych itp.) z różnymi systemami operacyjnymi (np. Windows, MacOS i Linux).
 
-Providing education in both an On-campus and Off-campus mode has many technological challenges. Teaching a GIS course requires overcoming these challenges. On average, 300-350 students enrol in the basic GIS course every year. About 80% of them study in the off-campus mode.
+Prowadzenie kształcenia zarówno na kampusie, jak i na odległość wiąże się z wieloma wyzwaniami technologicznymi. Prowadzenie kursu GIS wymaga ich przezwyciężenia. Co roku na podstawowy kurs GIS zapisuje się średnio 300-350 studentów. Około 80% z nich studiuje na odległość.
 
 <figure>
 <img src="../images/australia_distance_learning1.png" class="align-center" alt="australia_distance_learning1.png" />
-<figcaption>USQ Main Campus Map created using QGIS</figcaption>
+<figcaption>Mapa głównego kampusu USQ utworzona w QGIS</figcaption>
 </figure>
 
-## QGIS at the University of Southern Queensland
-GIS education is incomplete without hands-on processing skills. However, providing hands-on GIS skills to off-campus students is not easy because of issues of internet access, cost of software licenses and compatibility with different computer Operating Systems.
+## QGIS na Uniwersytecie Południowego Queensland
+Kształcenie w zakresie GIS jest niepełne bez praktycznych umiejętności przetwarzania danych. Jednak nauczenie praktycznych umiejętności GIS studentów uczących się na odległość nie jest łatwe ze względu na problemy z dostępem do internetu, koszty licencji na oprogramowanie i zgodność z różnymi systemami operacyjnymi komputerów.
 
-The traditional GIS education program at USQ was originally designed to provide different levels of access to GIS learning resources. On-campus students received simultaneous hands-on GIS instruction while the Off-campus students attended a residential school at USQ's main campus later on to receive hands-on GIS instruction. Providing different levels of instruction to different groups of students enrolled in the same course at the same time wasn't considered fair to the students. Removing this inequity became a priority.
+Tradycyjny program kształcenia w zakresie GIS na USQ pierwotnie zakładał różne poziomy dostępu do materiałów do nauki GIS. Studenci uczący się na kampusie równocześnie uczestniczyli w praktycznych zajęciach z GIS, natomiast studenci uczący się na odległość brali udział w takich zajęciach później, podczas zjazdu stacjonarnego na głównym kampusie USQ. Różnicowanie poziomu nauczania między grupami studentów uczestniczących w tym samym kursie w tym samym czasie uznano za niesprawiedliwe wobec studentów. Usunięcie tej nierówności stało się priorytetem.
 
-Different open access geospatial software programs were evaluated for our needs. QGIS was found to be the most suitable to overcome almost all of the challenges we faced. The particular advantages included its free availability, user-friendliness, adaptability and platform independency. We adopted it and enriched it with additional learning resources developed at USQ.
+Pod kątem naszych potrzeb oceniono różne ogólnodostępne programy geoprzestrzenne. QGIS uznano za najbardziej odpowiedni do przezwyciężenia niemal wszystkich wyzwań, przed którymi stanęliśmy. Do jego szczególnych zalet należały bezpłatna dostępność, łatwość obsługi, możliwość dostosowania i niezależność od platformy. Wdrożyliśmy go i wzbogaciliśmy o dodatkowe materiały dydaktyczne opracowane na USQ.
 
-The traditional 'cook-book' tutorial method of teaching was replaced with contemporary audio-visual demonstration presentations followed by problem-based hands-on learning exercises. The course assessments (assignments) were rewritten to require use of GIS software. Students completed more than 24 QGIS based hands-on exercises and an assignment during the semester.
+Tradycyjną metodę nauczania opartą na instrukcjach „krok po kroku” zastąpiono nowoczesnymi prezentacjami audiowizualnymi, po których następowały ćwiczenia praktyczne oparte na rozwiązywaniu problemów. Zadania oceniane w ramach kursu (prace zaliczeniowe) przeredagowano tak, aby wymagały użycia oprogramowania GIS. W ciągu semestru studenci wykonali ponad 24 ćwiczenia praktyczne z wykorzystaniem QGIS oraz pracę zaliczeniową.
 
-On average, 93% of the students in the course used QGIS software and the instructional resources. Voluntary feedback was received from 51% of the QGIS users. The results (Figure 2) show the majority (82%) of the students rated QGIS software and the hands-on learning resources as, 'helpful' to 'very helpful' in learning GIS. Most others rated it as 'reasonable'.
+Średnio 93% studentów uczestniczących w kursie korzystało z oprogramowania QGIS i materiałów dydaktycznych. Dobrowolne opinie przekazało 51% użytkowników QGIS. Wyniki (rysunek 2) pokazują, że większość (82%) studentów oceniła oprogramowanie QGIS i materiały do ćwiczeń praktycznych jako od „pomocnych” do „bardzo pomocnych” w nauce GIS. Większość pozostałych uznała je za „zadowalające”.
 
 <figure>
 <img src="../images/australia_distance_learning2.png" class="align-center" alt="australia_distance_learning2.png" />
-<figcaption>Students response graph</figcaption>
+<figcaption>Wykres odpowiedzi studentów</figcaption>
 </figure>
 
-Feedback comments to the question, *\"what were the best aspects of this course\"* included:
-- *The detail in the recorded QGIS audio-visuals.*
-- *Using and learning QGIS software*
-- *The QGIS software was interesting*
-- *I liked the course especially using QGIS*
-- *Good choice to use open source software*
-- *Videos to help navigate QGIS were fantastic*
-- *The practical activities and teaching of QGIS*
-- *Having hands on use of programmes through QGIS*
-- *QGIS was great to get experience using GIS software*
-- *The QGIS training videos helped to learn the basics of a GIS package*
-- *The lectures helped with the QGIS by showing you exactly how to use the program*
-- *The use of QGIS helped break apart and understand theory delivered in this course*
-- *The QGIS exercises are well designed and take students step by step through the process of using a GIS*
+Wśród odpowiedzi na pytanie *\"jakie były najlepsze aspekty tego kursu\"* znalazły się:
+- *Szczegółowość nagranych materiałów audiowizualnych dotyczących QGIS.*
+- *Korzystanie z oprogramowania QGIS i nauka jego obsługi*
+- *Program QGIS był interesujący*
+- *Kurs mi się podobał, zwłaszcza korzystanie z QGIS*
+- *Wybór otwartego oprogramowania był dobrą decyzją*
+- *Filmy pomagające poruszać się po QGIS były fantastyczne*
+- *Ćwiczenia praktyczne i nauka obsługi QGIS*
+- *Praktyczna praca z programami za pośrednictwem QGIS*
+- *QGIS świetnie się sprawdził w zdobywaniu doświadczenia w pracy z oprogramowaniem GIS*
+- *Filmy szkoleniowe QGIS pomogły poznać podstawy obsługi pakietu GIS*
+- *Wykłady pomogły w obsłudze QGIS, pokazując dokładnie, jak korzystać z programu*
+- *Korzystanie z QGIS pomogło przeanalizować i zrozumieć teorię przedstawioną na tym kursie*
+- *Ćwiczenia z QGIS są dobrze opracowane i prowadzą studentów krok po kroku przez proces korzystania z GIS*
 
-It is clear that student's benefited substantially from the use of QGIS. QGIS provided the same learning opportunity for each student enrolled in the course irrespective of where they were or how they accessed the material
+Wyraźnie widać, że korzystanie z QGIS przyniosło studentom znaczne korzyści. QGIS zapewnił każdemu studentowi zapisanemu na kurs takie same możliwości nauki, niezależnie od miejsca pobytu i sposobu dostępu do materiałów
 ## Wnioski
-In conclusion, using QGIS software in teaching GIS courses at educational institutions with an online learning environment offers large benefits to both the students and the university. However, there are two important aspects to successfully using QGIS for learning and teaching. Firstly, there is a need to develop customised hands-on learning resources suitable for local environment and secondly, the assessment procedure should require use of the software.
+Podsumowując, wykorzystanie oprogramowania QGIS na kursach GIS w instytucjach edukacyjnych oferujących naukę online przynosi duże korzyści zarówno studentom, jak i uczelni. Skuteczne wykorzystanie QGIS do nauki i nauczania zależy jednak od dwóch ważnych kwestii. Po pierwsze, trzeba opracować praktyczne materiały dydaktyczne dostosowane do lokalnych warunków, a po drugie, sposób oceniania powinien wymagać korzystania z oprogramowania.
 ## Autorzy
-Dr Badri Basnet (<basnetb@usq.edu.au>) is a Senior Lecturer at the University of Southern Queensland (USQ), where he teaches Geographic Information Systems (GIS) and other related courses. Badri has extensive teaching experiences in higher education institutions in and outside Australia. He is heavily involved in scholarship of learning and teaching of GIS courses in an online (or distance) education environment. His learning and teaching research focus is in the development and use of open educational resources in GIS education.
+Dr Badri Basnet (<basnetb@usq.edu.au>) jest starszym wykładowcą na Uniwersytecie Południowego Queensland (USQ), gdzie prowadzi zajęcia z systemów informacji geograficznej (GIS) i innych pokrewnych przedmiotów. Badri ma bogate doświadczenie dydaktyczne zdobyte w instytucjach szkolnictwa wyższego w Australii i poza nią. Intensywnie angażuje się w badania nad uczeniem się i nauczaniem na kursach GIS prowadzonych online (lub na odległość). Jego badania w zakresie uczenia się i nauczania koncentrują się na opracowywaniu i wykorzystywaniu otwartych zasobów edukacyjnych w kształceniu w zakresie GIS.
 
-Dr Ernest Dunwoody (<edunwoody1@gmail.com>) specialises in GIS and remote sensing image analysis applications. This includes ecosystem analysis, sustainable development plans for natural areas, soils mapping, and precision agriculture applications. He has found the wide range of embedded functions, Plugins, and processing tools available through QGIS give it unparalleled flexibility in processing. This familiarity allows him to develop instructional QGIS videos based on Australian spatial data sets.
+Dr Ernest Dunwoody (<edunwoody1@gmail.com>) specjalizuje się w zastosowaniach GIS i analizy obrazów teledetekcyjnych. Obejmują one analizę ekosystemów, plany zrównoważonego rozwoju obszarów przyrodniczych, kartowanie gleb i zastosowania w rolnictwie precyzyjnym. Z jego doświadczenia wynika, że szeroki zakres wbudowanych funkcji, wtyczek i narzędzi przetwarzania dostępnych w QGIS zapewnia temu oprogramowaniu niezrównaną elastyczność przetwarzania. Ta znajomość programu pozwala mu tworzyć filmy instruktażowe QGIS oparte na australijskich zbiorach danych przestrzennych.
 
 {{<content-end >}}

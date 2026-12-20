@@ -7,47 +7,47 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_torres1.jpg
-title: QGIS and GRASS applied to paleontological survey in Western Portugal
+title: QGIS i GRASS w badaniach paleontologicznych w zachodniej Portugalii
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS applied to paleontological survey in Western Portugal
+# QGIS i GRASS w badaniach paleontologicznych w zachodniej Portugalii
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>November 01, 2010</span>
+  <span>01 listopada 2010</span>
 </p>
 
-The Associação Leonel Trindade -- Sociedade de História Natural (ALT-SHN) is a non profit institution headquarted in Torres Vedras, Portugal, specialized in paleontology. The institution manages a large fossil collection, mainly from Upper Jurassic. One of the key issues in paleontological management is to assess spatial context of the sites from where the fossils are retrieved -- hundreds of sites representing thousands of different specimens.
+Associação Leonel Trindade -- Sociedade de História Natural (ALT-SHN) to instytucja non profit z siedzibą w Torres Vedras w Portugalii, specjalizująca się w paleontologii. Instytucja zarządza dużą kolekcją skamieniałości, głównie z górnej jury. Jednym z kluczowych zagadnień w zarządzaniu dziedzictwem paleontologicznym jest ocena kontekstu przestrzennego stanowisk, z których pozyskuje się skamieniałości -- setek stanowisk, z których pochodzą tysiące różnych okazów.
 ## Projekt
 ![](../images/portugal_torres1.jpg)
 
-Back in 2008, we came up with the idea of exploring GIS technologies to support the investigation and get a more holistic perspective on the heritage we were dealing. This idea boosted SIGAP Project (GIS applied to paleontology) \[2\]. The project, supported by public and private entities -- mainly the Municipalty, Digiterra.hu and the Army\'s Geographic Institute (IGeoE), aimed three goals:
-- Field Survey with Differencial GPS to gather the coordinates of the sites;
-- Build a Risk Model to identify hazards towards paleontological heritage and thus prevent them through regular field surveys;
-- Build a Geographic Database to handle all the information and start the collection inventory.
+W 2008 roku wpadliśmy na pomysł wykorzystania technologii GIS do wsparcia badań i uzyskania bardziej całościowego obrazu dziedzictwa, którym się zajmowaliśmy. Pomysł ten dał impuls projektowi SIGAP (GIS w paleontologii) \[2\]. Projekt, wspierany przez podmioty publiczne i prywatne -- głównie władze miejskie, Digiterra.hu oraz Wojskowy Instytut Geograficzny (IGeoE), miał trzy cele:
+- Przeprowadzenie pomiarów terenowych z użyciem różnicowego GPS w celu zebrania współrzędnych stanowisk;
+- Zbudowanie modelu ryzyka w celu identyfikacji zagrożeń dla dziedzictwa paleontologicznego i zapobiegania im poprzez regularne badania terenowe;
+- Stworzyć przestrzenną bazę danych do zarządzania wszystkimi informacjami i rozpocząć inwentaryzację zbiorów.
 
-## Software we used
-QGIS was the mainframe of all the project. Data was dumped directly to QGIS, and then edited and manipulated in order to achieve the desired outputs. The GRASS interface provided by QGIS allowed us to conduct complex spatial analyis on rasters in order to obtain the risk model we needed to plan our field work and future prospection. Furthermore it allowed us to import PostGIS layers and visualize them on QGIS.
+## Oprogramowanie, z którego korzystaliśmy
+QGIS stanowił podstawę całego projektu. Dane wczytywano bezpośrednio do QGIS, a następnie edytowano i przetwarzano, aby uzyskać pożądane wyniki. Interfejs GRASS dostępny w QGIS pozwolił nam przeprowadzić złożone analizy przestrzenne rastrów, aby uzyskać model ryzyka potrzebny do planowania prac terenowych i przyszłych poszukiwań. Ponadto umożliwił nam importowanie warstw PostGIS i ich wizualizację w QGIS.
 
 <figure>
 <img src="../images/portugal_torres2.jpg" class="align-right" alt="portugal_torres2.jpg" />
-<figcaption>Vector point data editing and visualization</figcaption>
+<figcaption>Edycja i wizualizacja wektorowych danych punktowych</figcaption>
 </figure>
 
-The choice for QGIS was also encouraged by the multi platform support. The institution has three distinct facilities, and each of those facilities has different systems — we have Mac, Windows PC and Linux PC, therefore it\'s of extreme importance that we have the freedom to install the software on any machine we want so we don\'t get stuck to a particular computer.
+Do wyboru QGIS zachęciła nas również jego wieloplatformowość. Instytucja ma trzy odrębne placówki, a w każdej z nich działają inne systemy — mamy komputery Mac oraz komputery PC z systemami Windows i Linux, dlatego niezwykle ważna jest dla nas swoboda instalowania oprogramowania na dowolnym komputerze, aby nie być przywiązanym do jednej konkretnej maszyny.
 
 <figure>
 <img src="../images/portugal_torres3.jpg" class="align-right" alt="portugal_torres3.jpg" />
-<figcaption>Paleontological Risk Map</figcaption>
+<figcaption>Mapa ryzyka paleontologicznego</figcaption>
 </figure>
 
 ## Wnioski
-The overall experience with QGIS can only be rated has being very good and recommendable. From our point of view, the main advantage of QGIS is that it\'s not just a GIS software — it\'s a productivity suite for spatial data. It allowed us to take advantage of other powerful tools within a single work environment. From QGIS you can work with GRASS, with PostGIS, with GPS data, with webservices and with tens of useful plug-ins developed by users worldwide. The user friendly interface is also a big advantage, especially if you have to train first time users has we\'ve done. The easyness of the interface makes production of maps an everyday task and brought people closer to spatial approaches \[3\].
+Nasze ogólne doświadczenia z QGIS możemy ocenić jedynie jako bardzo dobre, a sam program jako godny polecenia. Z naszego punktu widzenia główną zaletą QGIS jest to, że nie jest to tylko oprogramowanie GIS — to pakiet narzędzi do wydajnej pracy z danymi przestrzennymi. Pozwolił nam korzystać z innych zaawansowanych narzędzi w jednym środowisku pracy. Z poziomu QGIS można pracować z GRASS, PostGIS, danymi GPS, usługami sieciowymi i dziesiątkami przydatnych wtyczek tworzonych przez użytkowników z całego świata. Przyjazny interfejs to również duża zaleta, zwłaszcza gdy trzeba szkolić początkujących użytkowników, tak jak my to robiliśmy. Prostota interfejsu sprawia, że tworzenie map staje się codziennym zadaniem, i przybliżyła ludziom metody przestrzenne \[3\].
 ## Odniesienia
-- \[1\] www.alt-shn.org (portuguese only)
+- \[1\] www.alt-shn.org (tylko w języku portugalskim)
 - \[2\] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.
 - \[3\] Mano, André. (2010) -- Projecto SIGAP, Trabalho de Projecto apresentado como requisito parcial para a obtenção do grau de Mestre em Ciência e Sistemas de Informação Geográfica. ISEGI -- UNL, Lisboa, 2010
 
@@ -57,6 +57,6 @@ The overall experience with QGIS can only be rated has being very good and recom
 <figcaption>André Mano</figcaption>
 </figure>
 
-This article was contributed in November 2010 by André Mano. He is responsible for the Geopraphic Department of Associação Leonel Trindade -- Sociedade de História Natural. His area of interest is focused on geotechnology applications to the fields of paleontology, archeology and cultural heritage.
+Artykuł ten nadesłał w listopadzie 2010 roku André Mano. Odpowiada on za Dział Geograficzny w Associação Leonel Trindade -- Sociedade de História Natural. Jego zainteresowania skupiają się na zastosowaniach geotechnologii w paleontologii, archeologii i dziedzictwie kulturowym.
 
 {{<content-end >}}

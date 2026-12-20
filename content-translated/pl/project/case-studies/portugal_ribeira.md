@@ -7,59 +7,59 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_ribeira1.png
-title: QGIS and GRASS for modelling ecological corridors for wolves in North Portugal
+title: QGIS i GRASS w modelowaniu korytarzy ekologicznych dla wilków w północnej Portugalii
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS for modelling ecological corridors for wolves in North Portugal
+# QGIS i GRASS w modelowaniu korytarzy ekologicznych dla wilków w północnej Portugalii
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2012</span>
+  <span>01 lipca 2012</span>
 </p>
 
-The Iberian wolf is a sub-species of the gray wolf that exists only in north of Portugal and Spain, with small isolated groups in the south of Douro river. During the last century, it suffered a high regression, being a "vulnerable" species in Spain and "endangered" in Portugal. Nowadays, there are only around 300 wolves in Portugal, due to the high persecution, destruction and fragmentation of the habitat.
+Wilk iberyjski jest podgatunkiem wilka szarego występującym wyłącznie na północy Portugalii i Hiszpanii, z niewielkimi, odizolowanymi grupami na południe od rzeki Duero. W ciągu ostatniego stulecia jego populacja znacznie się zmniejszyła; w Hiszpanii ma status „narażonego”, a w Portugalii — „zagrożonego”. Obecnie w Portugalii żyje jedynie około 300 wilków, co jest skutkiem intensywnego tępienia oraz niszczenia i fragmentacji siedlisk.
 
 <figure>
 <img src="../images/portugal_ribeira1.png" class="align-right" alt="portugal_ribeira1.png" />
-<figcaption>Study area in Portugal</figcaption>
+<figcaption>Obszar badań w Portugalii</figcaption>
 </figure>
 
-Ribeira de Pena is a municipality in the Vila Real district in the north of Portugal. It is a rural municipality, characterized by agriculture, grazing livestock, forest, mountains, valleys and diverse fauna, along with low human density, that provides shelter and food for wolves. Located in a zone of transition between the harsh and mountainous Trás-os-Montes and the verdant Minho, Ribeira de Pena is one of the municipalities that can work like an ecological corridor between areas with higher wolf concentration in the north with lower concentration in the south.
+Ribeira de Pena to gmina w dystrykcie Vila Real na północy Portugalii. Jest to gmina wiejska, którą charakteryzują rolnictwo, wypas zwierząt gospodarskich, lasy, góry, doliny i zróżnicowana fauna, a także niewielka gęstość zaludnienia. Warunki te zapewniają wilkom schronienie i pożywienie. Położona w strefie przejściowej między surowym, górzystym Trás-os-Montes a zielonym Minho, Ribeira de Pena jest jedną z gmin, które mogą pełnić funkcję korytarza ekologicznego między obszarami o większym zagęszczeniu wilków na północy a obszarami o mniejszym zagęszczeniu na południu.
 
-I started using GIS software during my biology course, and more often during my master thesis. At that time I used mainly proprietary software. After I finished my master degree, I lost access to the proprietary software.
+Zacząłem korzystać z oprogramowania GIS podczas studiów biologicznych, a częściej sięgałem po nie w trakcie pisania pracy magisterskiej. W tamtym czasie używałem głównie oprogramowania własnościowego. Po ukończeniu studiów magisterskich straciłem do niego dostęp.
 
-Meanwhile, I entered in the new world of Linux. After that I was contacted to help some researchers to model ecological corridors for wolves in Ribeira de Pena, using GIS, since they never worked with this kind of software. Because I was already using Linux instead of windows, my first problem was which software to use. Then I heard about QGIS and decided to give it a try, although it seemed very simplistic and incomplete, when compared to what I already knew. I quickly realized how mistaken I was, and got really enthusiastic with the analytical capabilities QGIS provided, specially with GRASS integration.
+W międzyczasie wkroczyłem w nowy dla mnie świat Linuksa. Potem zwrócono się do mnie o pomoc badaczom w modelowaniu korytarzy ekologicznych dla wilków w Ribeira de Pena z wykorzystaniem GIS, ponieważ nigdy wcześniej nie pracowali z tego rodzaju oprogramowaniem. Ponieważ używałem już Linuksa zamiast Windows, moim pierwszym problemem był wybór oprogramowania. Wtedy usłyszałem o QGIS i postanowiłem go wypróbować, choć w porównaniu z tym, co już znałem, wydawał mi się bardzo uproszczony i niekompletny. Szybko zdałem sobie sprawę, jak bardzo się myliłem, i z prawdziwym entuzjazmem odkrywałem możliwości analityczne QGIS, zwłaszcza dzięki integracji z GRASS.
 
-To model the ecological corridors, we used the QGIS along with the GRASS plugin. We used several geographic information along with presence data of the species to model the ecological corridors. Here are some of the functions of both QGIS and GRASS used in this case, just to name a few:
-- plugin Interpolation in QGIS: to create a Digital Elevation Model
-- r.watershed in GRASS: to create water streams from DEM
-- r.grow.distance in GRASS: generates a raster map layer of distance to features in input layer
-- r.reclass in GRASS: to reclassify map layers
-- r.slope.aspect.slope in GRASS: to calculate the slope from the DEM
-- r.mapcalculator in GRASS: to calculate some simple map algebra
-- r.cost.coord in GRASS: creates a raster map showing the cumulative cost of moving between different geographic locations on an input raster map whose cell category values represent cost
-- r.drain in GRASS: Traces a flow through an elevation model on a raster map — the one used to create the corridors
+Do modelowania korytarzy ekologicznych użyliśmy QGIS wraz z wtyczką GRASS. Wykorzystaliśmy różne informacje geograficzne oraz dane o występowaniu gatunku. Oto zaledwie kilka funkcji QGIS i GRASS, z których korzystaliśmy w tym przypadku:
+- wtyczka Interpolacja w QGIS: do tworzenia numerycznego modelu terenu
+- r.watershed w GRASS: do tworzenia cieków wodnych na podstawie NMT
+- r.grow.distance w GRASS: generuje rastrową warstwę mapy przedstawiającą odległości do obiektów w warstwie wejściowej
+- r.reclass w GRASS: do reklasyfikacji warstw mapy
+- r.slope.aspect.slope w GRASS: do obliczania nachylenia na podstawie NMT
+- r.mapcalculator w GRASS: do wykonywania prostych działań algebry map
+- r.cost.coord w GRASS: tworzy mapę rastrową przedstawiającą skumulowany koszt przemieszczania się między różnymi lokalizacjami geograficznymi na wejściowej mapie rastrowej, w której wartości kategorii komórek reprezentują koszt
+- r.drain w GRASS: Wyznacza ścieżkę spływu przez model wysokościowy na mapie rastrowej — to narzędzie wykorzystano do tworzenia korytarzy
 
-With this work we obtained a map with the potential ecological corridors for wolf in Ribeira de Pena municipality. These are areas to be considered by the city council technicians when planning conservation measures for the species. These corridors are of extreme importance because they can connect the fragile wolf packs in Vila Real in the south with those in the north, which are continuous with those from Peneda-Gerês and Spain far more stable. It is from particular importance those corridors that cross human settlements, like small villages, cities and roads. These areas must be considered critical for wolf conservation, and applied measures to reduce human impact in this species.
+W wyniku tej pracy uzyskaliśmy mapę potencjalnych korytarzy ekologicznych dla wilków w gminie Ribeira de Pena. Są to obszary, które pracownicy techniczni urzędu gminy powinni uwzględnić przy planowaniu działań ochronnych dla tego gatunku. Korytarze te mają ogromne znaczenie, ponieważ mogą łączyć słabe watahy wilków w Vila Real na południu z watahami na północy, które z kolei pozostają w łączności ze znacznie stabilniejszymi watahami z Peneda-Gerês i Hiszpanii. Szczególnie ważne są korytarze przecinające ludzkie osiedla, takie jak małe wsie i miasta, oraz drogi. Obszary te należy uznać za kluczowe dla ochrony wilka i zastosować tam środki ograniczające wpływ człowieka na ten gatunek.
 
 <figure>
 <img src="../images/portugal_ribeira2.png" class="align-right" style="width:100.0%" alt="portugal_ribeira2.png" />
-<figcaption>Ecological corridors and critical conservation areas for wolves in northern Portugal.</figcaption>
+<figcaption>Korytarze ekologiczne i obszary kluczowe dla ochrony wilków w północnej Portugalii.</figcaption>
 </figure>
 
 ## Wnioski
-Both QGIS and plugin GRASS are very intuitive with user-friendly interface, with all essential functions to perform most analysis. For what I could see, QGIS and GRASS perform equally as well as the proprietary programs I was most familiar with from college days, with the big advantage of free open-source software, usable in every computer or notebook without licenses, constant upgrades and the ultimate advantage to contribute to it\'s improvement and/or tip the developers about some essential function.
+Zarówno QGIS, jak i wtyczka GRASS są bardzo intuicyjne, mają przyjazny interfejs oraz wszystkie niezbędne funkcje do przeprowadzenia większości analiz. Z tego, co mogłam zaobserwować, QGIS i GRASS sprawdzają się równie dobrze jak programy własnościowe, które najlepiej znałam z czasów studiów, a przy tym mają ogromne zalety wolnego i otwartego oprogramowania: możliwość korzystania na dowolnym komputerze stacjonarnym lub laptopie bez licencji, stałe aktualizacje, a przede wszystkim możliwość udziału w ich ulepszaniu i/lub zgłaszania programistom pomysłów na istotne funkcje.
 
-Changing to Linux and then to QGIS and GRASS was one of my best calls, and although there can be some missing issues, easily resolved in the future with the developers, I don\'t regret my decision and advise everyone to use them.
+Przejście na Linuksa, a następnie na QGIS i GRASS było jedną z moich najlepszych decyzji i choć mogą występować pewne braki, które w przyszłości łatwo będzie usunąć we współpracy z programistami, nie żałuję swojej decyzji i polecam wszystkim korzystanie z tych programów.
 ## Autor
 <figure>
 <img src="../images/portugal_ribeiraaut.png" class="align-left" height="200" alt="portugal_ribeiraaut.png" />
 <figcaption>Monica Almeida</figcaption>
 </figure>
 
-This article was contributed in July 2012 by Monica Almeida. She is conservation biologist working in an non-governmental organization in the preservation of wolf in Portugal.
+Artykuł nadesłała w lipcu 2012 roku Monica Almeida. Jest biolożką zajmującą się ochroną przyrody i pracuje w organizacji pozarządowej na rzecz ochrony wilka w Portugalii.
 
 {{<content-end >}}

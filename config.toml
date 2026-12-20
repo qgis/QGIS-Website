@@ -1115,6 +1115,8 @@ sectionPagesMenu = 'main'
     [languages.pl]
     locale = "pl"
     weight = 2
+    contentDir = "content-translated/pl"
+
 [module]
   # English (base language) - only original content
   [[module.mounts]]

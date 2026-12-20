@@ -7,112 +7,113 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/italy_igag1.png
-title: QGIS geoprocessing model to simplify first level seismic microzonation analysis
+title: Model geoprzetwarzania QGIS upraszczający analizę mikrorejonizacji sejsmicznej
+  pierwszego poziomu
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS geoprocessing model to simplify first level seismic microzonation analysis
+# Model geoprzetwarzania QGIS upraszczający analizę mikrorejonizacji sejsmicznej pierwszego poziomu
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2015</span>
+  <span>01 marca 2015</span>
 </p>
 
-The Institute of Environmental Geology and Geoengineering (IGAG) of the National Research Council (CNR) is located in Rome, in the Area of Research \"Roma 1\". It was founded in 2002 by regrouping five former research Institutes and Centers that had been active for more than 40 years in their field of expertise. IGAG covers a wide range of scientific topics in the field of Earth sciences, mainly focusing towards the study of:
-- Environmental geochemistry and remediation of contaminated soils and waters;
-- Mineral deposits and mineral processing, including the treatment of waste waters;
-- Geoengineering and safety of rock excavations;
-- Recent geological evolution;
-- Mitigation of natural hazards;
-- Geoarchaeology and archaeometry.
-- Marine Geology
-- Geomatics, GIS analysis and development.
+Instytut Geologii Środowiskowej i Geoinżynierii (IGAG) Narodowej Rady Badań Naukowych (CNR) mieści się w Rzymie, w ośrodku badawczym \"Roma 1\". Powstał w 2002 roku z połączenia pięciu wcześniejszych instytutów i ośrodków badawczych, które działały w swoich dziedzinach od ponad 40 lat. IGAG zajmuje się szerokim zakresem zagadnień naukowych z dziedziny nauk o Ziemi, koncentrując się przede wszystkim na badaniu następujących zagadnień:
+- Geochemia środowiska oraz remediacja zanieczyszczonych gleb i wód;
+- Złoża kopalin i przeróbka kopalin, w tym oczyszczanie ścieków;
+- Geoinżynieria i bezpieczeństwo wyrobisk skalnych;
+- Najnowsza ewolucja geologiczna;
+- Ograniczanie zagrożeń naturalnych;
+- Geoarcheologia i archeometria.
+- Geologia morza
+- Geomatyka, analiza i rozwój GIS.
 
-The level 1 seismic microzonation study of the Pietramontecorvino area (Apulia, Southern Italy, located along the Central-Southern Apennine chain) is part of a project, in collaboration with the Basin Authority of Apulia (Puglia AdB) and the Department of Geology and Geophysics (DGG) of the University of Bari, aimed at the seismic microzonation of 63 Municipalities of the area of Foggia. The activity was promoted by the Italian Department of Civil Protection (DPC) and financed by the Interministerial Committee for Economic Planning (CIPE n. 20/2004).
-## QGIS geoprocessing tool for first level seismic microzonation studies
-The seismic microzonation evaluate the seismic hazard at the local scale proposing to identify areas of territory characterized by homogeneous seismic behavior. The first level of seismic microzoning has the purpose of defining the lithological properties and geometry of geological units that characterize these portions of territory (microzones).
+Opracowanie mikrorejonizacji sejsmicznej poziomu 1 dla obszaru Pietramontecorvino (Apulia, południowe Włochy, wzdłuż środkowo-południowej części łańcucha Apeninów) jest częścią projektu realizowanego we współpracy z Zarządem Dorzeczy Apulii (Puglia AdB) oraz Wydziałem Geologii i Geofizyki (DGG) Uniwersytetu w Bari, którego celem jest mikrorejonizacja sejsmiczna 63 gmin w rejonie Foggii. Działania te zainicjował włoski Departament Ochrony Ludności (DPC), a sfinansował Międzyministerialny Komitet Planowania Gospodarczego (CIPE nr 20/2004).
+## Narzędzie geoprzetwarzania QGIS do badań mikrorejonizacji sejsmicznej pierwszego poziomu
+Mikrorejonizacja sejsmiczna służy ocenie zagrożenia sejsmicznego w skali lokalnej i ma na celu identyfikację obszarów o jednorodnym zachowaniu sejsmicznym. Pierwszy poziom mikrorejonizacji sejsmicznej ma na celu określenie właściwości litologicznych i geometrii jednostek geologicznych, które charakteryzują te obszary (mikrostrefy).
 
-The observation of the damage caused by an earthquake often shows variations at local scale caused not only by geological structures but also by different quality and type of building structures, resulting in different seismic hazards.
+Obserwacja szkód spowodowanych trzęsieniem ziemi często wykazuje zróżnicowanie w skali lokalnej, wynikające nie tylko ze struktur geologicznych, ale także z różnej jakości i rodzaju konstrukcji budowlanych, co przekłada się na zróżnicowane zagrożenie sejsmiczne.
 
-The seismic microzonation evaluates the local seismic hazard, through the identification of areas of territory characterized by homogeneous seismic behavior.
+Mikrorejonizacja sejsmiczna służy ocenie lokalnego zagrożenia sejsmicznego poprzez identyfikację obszarów o jednorodnym zachowaniu sejsmicznym.
 
-The Guidelines and Criteria for Seismic microzoning 2008 (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>) provide standards for seismic microzoning studies on Italian territory; they distinguish three levels of increasing depth (from 1 to 3).
+Wytyczne i kryteria mikrorejonizacji sejsmicznej z 2008 roku (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>) określają standardy badań z zakresu mikrorejonizacji sejsmicznej na terytorium Włoch; wyróżniają trzy poziomy o rosnącym stopniu szczegółowości (od 1 do 3).
 
-The first level seismic microzonation consists in the creation of three thematic maps:
-1. Survey map containing the surveys for seismic microzonation studies;
-2. Geo-lithological map, obtained from detailed scale geological and geomorphological maps integrating existing lithological, stratigraphic and geotechnical data related to surveys;
-3. Level 1 seismic microzonation map (the principal product of level 1 microzonation), identifying the microzones into three categories of local hazards:
-   - Stable zones;
-   - Stable zones prone to ground amplification;
-   - Unstable zones.
+Pierwszy poziom mikrorejonizacji sejsmicznej polega na opracowaniu trzech map tematycznych:
+1. Mapa badań przedstawiająca badania na potrzeby mikrorejonizacji sejsmicznej;
+2. Mapa geologiczno-litologiczna, opracowana na podstawie wielkoskalowych map geologicznych i geomorfologicznych z uwzględnieniem istniejących danych litologicznych, stratygraficznych i geotechnicznych związanych z badaniami;
+3. Mapa mikrorejonizacji sejsmicznej poziomu 1 (główny produkt mikrorejonizacji poziomu 1), wyróżniająca mikrostrefy należące do trzech kategorii lokalnych zagrożeń:
+   - Strefy stabilne;
+   - Strefy stabilne podatne na wzmocnienie drgań gruntu;
+   - Strefy niestabilne.
 
-The scope of this work is to contribute to the creation of a methodology for processing topographical, geological, geophysical and geo-technical data aimed at level 1 seismic microzonation map drafting, through the use of open source tools.
+Celem tej pracy jest wniesienie wkładu w opracowanie metodyki przetwarzania danych topograficznych, geologicznych, geofizycznych i geotechnicznych na potrzeby sporządzania mapy mikrorejonizacji sejsmicznej poziomu 1, z wykorzystaniem narzędzi otwartego oprogramowania.
 
-The Graphical Modeler tool integrated in the latest version of QGIS (2.8.1 as of writing) has been used for the creation of a simple geoprocessing model. This tool is useful to automate one of the analysis commonly performed for the creation of level 1 seismic microzonation maps, in particular to identify unstable zones as polygon features.
+Graficzny projektant modeli, zintegrowany z najnowszą wersją QGIS (2.8.1 w chwili pisania tego tekstu), posłużył do stworzenia prostego modelu geoprzetwarzania. Narzędzie to pozwala zautomatyzować jedną z analiz powszechnie wykonywanych przy tworzeniu map mikrozonacji sejsmicznej poziomu 1, w szczególności w celu identyfikacji stref niestabilnych jako obiektów poligonowych.
 
-The model makes use of different open source software and libraries (GRASS, GDAL, QGIS), demonstrating the usefulness of QGIS as a simplified and unified interface for heterogeneous GFOSS (Geospatial Free and Open Source Software) tools (Fig. 1).
+Model wykorzystuje różne otwarte oprogramowanie i biblioteki (GRASS, GDAL, QGIS), co pokazuje przydatność QGIS jako uproszczonego i ujednoliconego interfejsu dla różnorodnych narzędzi GFOSS (wolnego i otwartego oprogramowania geoprzestrzennego) (rys. 1).
 
 <figure>
 <img src="../images/italy_igag1.png" class="align-right" alt="italy_igag1.png" />
-<figcaption>(Fig. 1) Screenshot from the geoprocessing model.</figcaption>
+<figcaption>(Rys. 1) Zrzut ekranu modelu geoprzetwarzania.</figcaption>
 </figure>
 
-The model takes as input (Fig. 2):
-- A shapefile of contour lines containing a field with elevation values;
-- The name of the field containing elevation values;
-- The desired raster resolution in meters for DEM and Slope (default 10);
-- A polygon shapefile from which features intersecting areas with slope greater than 15 degrees will be extracted;
-- The name of the resulting polygon layer.
+Model przyjmuje na wejściu (rys. 2):
+- Plik Shapefile z warstwicami, zawierający pole z wartościami wysokości;
+- Nazwę pola zawierającego wartości wysokości;
+- Żądaną rozdzielczość rastrów NMT i nachylenia w metrach (domyślnie 10);
+- Poligonowy plik Shapefile, z którego zostaną wyodrębnione obiekty przecinające obszary o nachyleniu większym niż 15 stopni;
+- Nazwę wynikowej warstwy poligonowej.
 
 <figure>
 <img src="../images/italy_igag2.png" class="align-right" alt="italy_igag2.png" />
-<figcaption>(Fig. 2) Model input form (left) and execution log (right).</figcaption>
+<figcaption>(Rys. 2) Formularz danych wejściowych modelu (po lewej) i dziennik wykonania (po prawej).</figcaption>
 </figure>
 
-When launched, the model performs the following operations:
-- The GRASS tool v.to.rast.attribute converts contour elevation lines to raster, taking the contour shapefile, the name of the z field and the raster resolution as input;
-- The GRASS tool r.surf.contour generates the elevation model taking as input the rasterized temporary output from previous step and the raster resolution;
-- The GDAL tool "gdaldem" generates the slope expressed as degrees from the elevation model;
-- The GRASS tool r.mapcalculator is used to generate a 1 bit raster identifying areas with slope greater than 15 degrees (this value is coded in the microzonation guidelines, and so it is fixed), using the expression:
+Po uruchomieniu model wykonuje następujące operacje:
+- Narzędzie GRASS v.to.rast.attribute przekształca warstwice w raster, przyjmując na wejściu plik Shapefile z warstwicami, nazwę pola z oraz rozdzielczość rastra;
+- Narzędzie GRASS r.surf.contour generuje model wysokościowy, przyjmując jako dane wejściowe tymczasowy wynik rasteryzacji z poprzedniego kroku oraz rozdzielczość rastra;
+- Narzędzie GDAL "gdaldem" oblicza na podstawie modelu wysokościowego nachylenie wyrażone w stopniach;
+- Narzędzie GRASS r.mapcalculator służy do generowania 1-bitowego rastra wskazującego obszary o nachyleniu większym niż 15 stopni (wartość ta jest określona w wytycznych dotyczących mikrozonacji, więc jest stała) za pomocą wyrażenia:
 
 if(A\>15,1,null())
 
-where A is the temporary slope raster generated by gdaldem;
-- The GDAL tool "gdal_polygonize" converts the 1 bit raster to polygons;
-- The QGIS tool "Intersection" is used to overlay the areas with slope greater than 15 degrees with the chosen intersection layer.
+gdzie A to tymczasowy raster nachylenia wygenerowany przez gdaldem;
+- Narzędzie GDAL "gdal_polygonize" przekształca 1-bitowy raster w poligony;
+- Narzędzie QGIS "Przecięcie" służy do nakładania obszarów o nachyleniu większym niż 15 stopni na wybraną warstwę przecięcia.
 
-The result is a polygon layer with areas prone to instability due to a slope value greater than 15 degrees, automatically extracted from a thematic map such as a landslides polygon layer (Fig. 3) or a lithological map.
+Wynikiem jest warstwa poligonowa z obszarami podatnymi na utratę stateczności z powodu nachylenia większego niż 15 stopni, automatycznie wyodrębnionymi z mapy tematycznej, takiej jak poligonowa warstwa osuwisk (rys. 3) lub mapa litologiczna.
 
 <figure>
 <img src="../images/italy_igag3.png" class="align-right" alt="italy_igag3.png" />
-<figcaption>(Fig. 3) The model output (in red) shows highly unstable areas extracted from a landslides layer (orange).</figcaption>
+<figcaption>(Rys. 3) Wynik działania modelu (na czerwono) przedstawia obszary o bardzo niskiej stateczności wyodrębnione z warstwy osuwisk (na pomarańczowo).</figcaption>
 </figure>
 
-## Conclusions
-This work clearly demonstrates that open source GIS tools like QGIS, GRASS, GDAL/OGR, can successfully be used for spatial analysis and data processing aimed at first level seismic microzonation studies. In this example work, QGIS has been used as a simplified and unified interface for different high quality GFOSS tools; the Graphical Modeler allows to intuitively construct geoprocessing models that can be easily shared as portable and cross-platform tools that doesn\'t require expensive software licenses. The tool leverages the QGIS modeling capabilities to graphically chain different algorithms, defining input and output parameters and leaving to the software the task of managing intermediate data output. The use of GRASS algorithms does not require defining and using a GRASS database and mapset, greatly simplifying the design of the model. Future developments include the creation of a package of tools and models, based on open source software, that can be used to simplify and speed up spatial analysis tasks necessary for seismic microzonation studies.
+## Wnioski
+Praca ta wyraźnie pokazuje, że otwarte narzędzia GIS, takie jak QGIS, GRASS czy GDAL/OGR, można z powodzeniem wykorzystywać do analiz przestrzennych i przetwarzania danych na potrzeby badań mikrozonacji sejsmicznej pierwszego poziomu. W tym przykładzie QGIS posłużył jako uproszczony i ujednolicony interfejs dla różnych wysokiej jakości narzędzi GFOSS; graficzny Projektant modeli pozwala intuicyjnie tworzyć modele geoprzetwarzania, które można łatwo udostępniać jako przenośne, wieloplatformowe narzędzia niewymagające drogich licencji na oprogramowanie. Narzędzie wykorzystuje możliwości modelowania w QGIS do graficznego łączenia różnych algorytmów oraz definiowania parametrów wejściowych i wyjściowych, pozostawiając oprogramowaniu zarządzanie pośrednimi danymi wynikowymi. Korzystanie z algorytmów GRASS nie wymaga definiowania ani używania bazy danych i zestawu map GRASS, co znacznie upraszcza projektowanie modelu. Dalszy rozwój obejmuje utworzenie pakietu narzędzi i modeli opartych na otwartym oprogramowaniu, które będzie można wykorzystać do uproszczenia i przyspieszenia analiz przestrzennych niezbędnych w badaniach mikrozonacji sejsmicznej.
 ## Odniesienia
 - G. Baldassarre; Gallicchio, S.; Giannandrea, P. & Tropeano, M.: \"Relazione Finale Geolitologica per la microzonazione sismica di livello 1dei Comuni della Provincia di Foggia Dipartimento di Geologia e Geofisica dell\'Università di Bari, 2011\"
-- Cavinato,G.P.; Cavuoto, G.; Coltella, M.; Cosentino, G.; Paolucci, E.; Peronace, E. & Simionato, M.: \"Studio di fattibilità per il monitoraggio e la messa in sicurezza delle aree urbane a rischio di stabilità statica e vulnerabilità strutturale del Comune e della Provincia di Foggia -CIPE 20/2004 Consiglio Nazionale delle Ricerche - Istituto di Geologia Ambientale e Geoingegneria, 2013, 526\"
-- Contributi per l\'aggiornamento degli \"Indirizzi e criteri per la microzonazione sismica \" 2008. Ingegneria sismica, Pàtron Editore Bologna, 2011 (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB28083>)
-- Gruppo di lavoro MS, 2008. Indirizzi e criteri per la microzonazione sismica. Conferenza delle Regioni e delle Province autonome - Dipartimento della protezione civile, Roma, 3 vol. e Dvd, Presidenza del Consiglio dei Ministri, Dipartimento di Protezione Civile, 2008, 424. (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>)
+- Cavinato,G.P.; Cavuoto, G.; Coltella, M.; Cosentino, G.; Paolucci, E.; Peronace, E. & Simionato, M.: \"Studium wykonalności monitorowania i zabezpieczania obszarów miejskich zagrożonych utratą stateczności statycznej i uszkodzeniami konstrukcji w gminie i prowincji Foggia -CIPE 20/2004 Krajowa Rada Badań Naukowych - Instytut Geologii Środowiskowej i Geoinżynierii, 2013, 526\"
+- Materiały do aktualizacji \"Wytycznych i kryteriów mikrorejonizacji sejsmicznej \" 2008. Ingegneria sismica, Pàtron Editore Bologna, 2011 (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB28083>)
+- Grupa robocza MS, 2008. Wytyczne i kryteria mikrorejonizacji sejsmicznej. Konferencja Regionów i Prowincji Autonomicznych - Departament Ochrony Ludności, Rzym, 3 tomy i DVD, Prezydium Rady Ministrów, Departament Ochrony Ludności, 2008, 424. (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>)
 
 ## Autorzy
-This article was contributed March 2015 by Giuseppe Cosentino and Francesco Pennica (www.igag.cnr.it).
+Artykuł przekazali w marcu 2015 roku Giuseppe Cosentino i Francesco Pennica (www.igag.cnr.it).
 
 <figure>
 <img src="../images/guiseppe_cosentino.png" class="align-left" height="200" alt="guiseppe_cosentino.png" />
 <figcaption>Giuseppe Cosentino</figcaption>
 </figure>
 
-Giuseppe Cosentino \<<g.cosentino@igag.cnr.it>\> is geologist and technologist specializied in Geographic Information Systems for the management of geological and engineering hazards. Currently working in the field of seismic microzonation and environmental characterization of the lands in contaminated sites. Areas of interest: geological and environmental hazards, cartography, structural geology, explorative drillings.
+Giuseppe Cosentino \<<g.cosentino@igag.cnr.it>\> jest geologiem i technologiem specjalizującym się w systemach informacji geograficznej służących do zarządzania zagrożeniami geologicznymi i inżynierskimi. Obecnie zajmuje się mikrorejonizacją sejsmiczną i charakterystyką środowiskową gruntów na terenach zanieczyszczonych. Obszary zainteresowań: zagrożenia geologiczne i środowiskowe, kartografia, geologia strukturalna, wiercenia rozpoznawcze.
 
 <figure>
 <img src="../images/francesco_pennica.png" class="align-left" height="200" alt="francesco_pennica.png" />
 <figcaption>Francesco Pennica</figcaption>
 </figure>
 
-Francesco Pennica provides GIS and WebGIS software development and data management: GeoServer, MapServer, ArcGIS Server, GeoNetwork OGC standard based webgis services, Java, HTML, CSS, Javascript, Python, PHP languages and frameworks, WebGIS front-end development with OpenLayers, ExtJS, GeoExt, JQuery, GWT, Ext-GWT, Google Maps API SQL, geodatabase management, PostgreSQL, PostGIS, GIS desktop software based analysis and scripting (ArcGIS, GRASS, GFOSS tools), Software configuration and management in Linux and Windows based servers and desktops.
+Francesco Pennica zajmuje się tworzeniem oprogramowania GIS i WebGIS oraz zarządzaniem danymi: GeoServer, MapServer, ArcGIS Server, GeoNetwork, usługi WebGIS oparte na standardach OGC, języki i frameworki Java, HTML, CSS, Javascript, Python, PHP, tworzenie interfejsów użytkownika WebGIS z wykorzystaniem OpenLayers, ExtJS, GeoExt, JQuery, GWT, Ext-GWT, Google Maps API SQL, zarządzanie geobazami danych, PostgreSQL, PostGIS, analizy i tworzenie skryptów w oprogramowaniu GIS na komputery osobiste (ArcGIS, GRASS, narzędzia GFOSS), konfiguracja oprogramowania i zarządzanie nim na serwerach i komputerach osobistych z systemami Linux i Windows.
 
 {{<content-end >}}

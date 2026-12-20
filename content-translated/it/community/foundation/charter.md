@@ -57,7 +57,7 @@ I membri votanti saranno nominati secondo il seguente schema:
 * Membri votanti del gruppo di utenti QGIS: un membro votante per gruppo di utenti a livello nazionale QGIS. Ciascun gruppo di utenti nominerà chi sarà il proprio membro votante.
 * Membri votanti della comunità QGIS: per ogni membro votante del gruppo di utenti verrà eletto un membro votante della comunità.
 * Membro votante OSGeo: un membro votante in rappresentanza della fondazione OSGeo proposto dal consiglio di amministrazione di OSGeo.
-* No individual can hold more than one Voting Member position at any given time
+* Nessuna persona può ricoprire più di una posizione di membro votante contemporaneamente
 
 ### 5.3 Elezione e idoneità dei membri votanti del gruppo di utenti QGIS
 * Solo i gruppi di utenti a livello nazionale possono proporre un membro votante nominato.
@@ -75,8 +75,8 @@ I membri onorari sono persone che ricevono un riconoscimento speciale per risult
 Le iscrizioni per il voto saranno valide fino a:
 * Il membro votante si dimette
 * C'è una mozione sollevata dall'interno dei membri votanti e approvata dal voto dei membri votanti per rimuovere il membro
-* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
-* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
+* Un membro votante di un gruppo di utenti o di OSGeo eletto nel PSC rinuncia alla propria qualifica di membro votante quando entra nel PSC, e l’organizzazione corrispondente nominerà un nuovo membro votante
+* Un membro votante della comunità eletto nel PSC sospende la propria qualifica di membro votante per tutta la durata del servizio nel PSC. Al termine del servizio nel PSC, può riprendere la qualifica di membro votante senza essere rieletto. Se in questo modo il numero di membri votanti della comunità supera quello dei membri votanti dei gruppi di utenti, non si terranno nuove elezioni di membri votanti della comunità finché i due numeri non saranno di nuovo uguali.
 
 ## 6 Membri sostenitori
 I membri sostenitori sono membri che supportano finanziariamente QGIS.ORG con una quota annuale. Questa quota è usata per coprire le spese dell'infrastruttura, degli eventi e delle altre iniziativa di QGIS.ORG per migliorare il progetto. La quota aiuta ad assicurare che la comunità di QGIS e il software prodotto possa essere mantenuto e migliorato in maniera sostenibile. I membri sostenitori non hanno diritto di voto (a meno che siano simultaneamente membri votanti, in tal caso i loro diritti di voto non vengono influenzati).
@@ -120,7 +120,7 @@ I membri del Consiglio di Amministrazione e del PSC non riceveranno alcuna remun
 In caso di dimissioni di un membro del consiglio, il PSC presenterà tra le sue fila un sostituto del consiglio che ricoprirà tale incarico fino alla convocazione della successiva assemblea generale annuale.
 ## 8 Il Comitato direttivo del progetto (PSC)
 ### 8.1 Elezione dei membri del PSC
-On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
+Alla scadenza del mandato di un membro del PSC, qualsiasi membro della comunità QGIS può proporre candidati scelti all’interno della comunità QGIS. Il membro del PSC uscente riceve automaticamente una candidatura, a meno che non desideri più far parte del PSC. Se un nuovo membro del PSC è un membro votante, la sua qualifica di membro votante viene sospesa o cessa durante il servizio nel PSC, come descritto nella sezione 5.6. Questa modifica si applica anche agli attuali membri del PSC che avevano lo status di membro votante della comunità subito prima di entrare nel PSC.
 
 Prima delle elezioni, il PSC uscente determina il numero totale dei seggi del comitato entrante. Ai membri votanti del QGIS sarà concesso un numero di voti pari al numero di membri del PSC in lizza per l'elezione e sarà chiesto loro di classificare i propri voti in ordine di preferenza. Dopo aver rimosso i membri eletti del Consiglio dai risultati delle votazioni, le iscrizioni al PSC verranno assegnate in base al conteggio totale dei voti, con il candidato che riceve il conteggio maggiore a cui viene assegnata per primo l'iscrizione al PSC e così via in ordine decrescente di numero di voti ricevuti fino a quando tutte le iscrizioni al PSC sono state assegnate. Un elenco dei membri PSC attualmente in servizio deve essere conservato all'indirizzo: https://qgis.org/community/organisation/
 ### 8.2 Termini dei membri del PSC

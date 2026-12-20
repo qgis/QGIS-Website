@@ -57,7 +57,7 @@ Członkowie z prawem głosu są powoływani według następujących zasad:
 * Członkowie z prawem głosu reprezentujący grupy użytkowników QGIS: Jeden członek z prawem głosu na każdą krajową grupę użytkowników QGIS. Każda grupa użytkowników wyznaczy swojego członka z prawem głosu.
 * Członkowie z prawem głosu reprezentujący społeczność QGIS: Na każdego członka z prawem głosu reprezentującego grupę użytkowników zostanie wybrany jeden członek z prawem głosu reprezentujący społeczność.
 * Członek z prawem głosu reprezentujący OSGeo: Jeden członek z prawem głosu reprezentujący fundację OSGeo, zgłoszony przez zarząd OSGeo.
-* No individual can hold more than one Voting Member position at any given time
+* Żadna osoba nie może jednocześnie zajmować więcej niż jednego stanowiska członka z prawem głosu
 
 ### 5.3 Wybór członków z prawem głosu reprezentujących grupy użytkowników QGIS i warunki kandydowania
 * Tylko krajowe grupy użytkowników mogą zgłaszać wyznaczonego przez siebie członka z prawem głosu.
@@ -75,8 +75,8 @@ Członkowie honorowi to osoby fizyczne, które otrzymują szczególne wyróżnie
 Członkostwo z prawem głosu trwa do chwili, gdy:
 * Członek z prawem głosu zrezygnuje
 * W gronie członków z prawem głosu zostanie zgłoszony wniosek o usunięcie członka, a następnie przyjęty przez nich w głosowaniu
-* A User Group or OSGeo Voting Member elected to the PSC will relinquish their voting membership upon joining the PSC, and a new voting member will be appointed by the corresponding organization
-* A Community Voting Member elected to the PSC will pause their voting membership for the duration of their PSC service. When their PSC service ends, they may resume their voting membership without re-election. If this brings the number of Community Voting Members above the number of User Group Voting Members, no new Community Voting Member election will be held until the numbers are equal again.
+* Członek z prawem głosu reprezentujący grupę użytkowników lub OSGeo, wybrany do PSC, zrzeknie się członkostwa z prawem głosu z chwilą dołączenia do PSC, a odpowiednia organizacja powoła nowego członka z prawem głosu
+* Członek z prawem głosu reprezentujący społeczność, wybrany do PSC, zawiesi swoje członkostwo z prawem głosu na czas pełnienia funkcji w PSC. Po zakończeniu pełnienia tej funkcji może wznowić członkostwo z prawem głosu bez ponownego wyboru. Jeśli wskutek tego liczba członków z prawem głosu reprezentujących społeczność przekroczy liczbę członków z prawem głosu reprezentujących grupy użytkowników, kolejne wybory członków z prawem głosu reprezentujących społeczność nie odbędą się, dopóki liczby te ponownie się nie zrównają.
 
 ## 6 Członkowie wspierający
 Członkowie wspierający to członkowie, którzy wspierają QGIS.ORG finansowo poprzez coroczną składkę członkowską. Składka ta służy pokrywaniu kosztów infrastruktury QGIS.ORG, wydarzeń i innych inicjatyw mających na celu doskonalenie projektu. Składki członkowskie pomagają zapewnić trwałe warunki utrzymania i rozwoju społeczności QGIS oraz tworzonego przez nas oprogramowania. Członkowie wspierający nie mają prawa głosu (chyba że są jednocześnie członkami z prawem głosu, w którym to przypadku ich prawo głosu pozostaje bez zmian).
@@ -120,7 +120,7 @@ Członkowie zarządu i PSC nie otrzymują wynagrodzenia za pełnienie swoich fun
 W razie rezygnacji członka zarządu PSC wskazuje ze swojego grona jego następcę, który pełni tę funkcję do czasu zwołania kolejnego dorocznego walnego zgromadzenia (AGM).
 ## 8 Komitet Sterujący Projektem (PSC)
 ### 8.1 Wybór członków PSC
-On expiration of a PSC member’s term, nominees from within the QGIS Community shall be put forward by any QGIS Community Member. The outgoing PSC member shall automatically receive a nomination unless he/she no longer wishes to serve on the PSC. If an incoming PSC member is a Voting Member, their voting membership is paused or relinquished during their service in the PSC, as described in section 5.6. This change also applies to current PSC members who held Community Voting Member status immediately before joining the PSC.
+Po wygaśnięciu kadencji członka PSC każdy członek społeczności QGIS może zgłaszać kandydatów spośród członków tej społeczności. Ustępujący członek PSC automatycznie otrzymuje nominację, chyba że nie chce już pełnić funkcji w PSC. Jeśli nowo wybrany członek PSC jest członkiem z prawem głosu, zawiesza swoje członkostwo z prawem głosu na czas pełnienia funkcji w PSC lub się go zrzeka, zgodnie z opisem w sekcji 5.6. Zmiana ta dotyczy również obecnych członków PSC, którzy bezpośrednio przed dołączeniem do PSC mieli status członka z prawem głosu reprezentującego społeczność.
 
 Przed wyborami ustępujący PSC ustala łączną liczbę miejsc w nowym składzie komitetu. Członkowie QGIS z prawem głosu otrzymują liczbę głosów równą liczbie miejsc w PSC obsadzanych w wyborach i są proszeni o uszeregowanie swoich głosów według preferencji. Po wyłączeniu z wyników głosowania osób wybranych do zarządu miejsca w PSC przydziela się na podstawie łącznej liczby głosów. Pierwsze miejsce otrzymuje kandydat z największą liczbą głosów, a kolejne miejsca przydziela się w porządku malejącym według liczby otrzymanych głosów, aż do obsadzenia wszystkich miejsc w PSC. Lista aktualnych członków PSC jest prowadzona pod adresem: https://qgis.org/community/organisation/
 ### 8.2 Kadencje członków PSC

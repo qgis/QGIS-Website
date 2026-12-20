@@ -7,50 +7,50 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/australia_queens1.jpg
-title: QGIS and GRASS in Local Government Bushfire Hazard Mapping
+title: QGIS i GRASS w tworzeniu map zagrożenia pożarami buszu przez samorządy
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS in Local Government Bushfire Hazard Mapping
+# QGIS i GRASS w tworzeniu map zagrożenia pożarami buszu przez samorządy
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2011</span>
+  <span>01 stycznia 2011</span>
 </p>
 
 ## Wprowadzenie
-The Southern Downs Regional Council (SDRC) is a small-to-medium sized local government in south east Queensland, Australia. The council region, mainly the southern part, suffers from major bushfires. Bushfire is a real and present concern for the residents and landowners in the Southern Downs Region, and has resulted in the loss of life and property.
+Rada Regionu Southern Downs (SDRC) to małej lub średniej wielkości jednostka samorządu lokalnego w południowo-wschodniej części stanu Queensland w Australii. Obszar podlegający radzie, głównie jego południowa część, cierpi z powodu rozległych pożarów buszu. Pożary te stanowią realne i aktualne zagrożenie dla mieszkańców i właścicieli gruntów w regionie Southern Downs i już spowodowały straty w ludziach i mieniu.
 
-This project will allow the council and the people of the region to be more aware of the risk and to allow for better decision making in the future.
+Projekt ten pozwoli radzie i mieszkańcom regionu lepiej zrozumieć ryzyko i podejmować trafniejsze decyzje w przyszłości.
 
 ![](../images/australia_queens1.jpg)
 ## Projekt
-As bushfire is not only a problem for SDRC but also for the whole of Queensland, the state government requires that each local government identifies the bushfire hazard in their area via the State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. This kind of job would normally be done using consultants but was instead done by the council itself using a combination of QGIS and GRASS.
+Ponieważ pożary buszu są problemem nie tylko dla SDRC, lecz także dla całego stanu Queensland, rząd stanowy wymaga od każdego samorządu lokalnego określenia zagrożenia pożarami buszu na swoim obszarze zgodnie ze Stanową polityką planowania 1/03 „Łagodzenie negatywnych skutków powodzi, pożarów buszu i osuwisk” \[1\]. Tego rodzaju zadanie zwykle zlecono by konsultantom, jednak rada wykonała je samodzielnie, korzystając z połączenia QGIS i GRASS.
 
-The GIS side of the project project was broken down into 6 main steps
-- Slope assessment and mapping
-- Aspect assessment and mapping
-- Vegetation assessment and mapping
-- Combining scores to identify the severity of bushfire hazard
-- Field verification and qualitative assessment
-- Final Maps
+Część projektu związaną z GIS podzielono na 6 głównych etapów
+- Ocena i kartowanie nachylenia terenu
+- Ocena i kartowanie ekspozycji stoków
+- Ocena i kartowanie roślinności
+- Łączenie ocen w celu określenia stopnia zagrożenia pożarami buszu
+- Weryfikacja terenowa i ocena jakościowa
+- Mapy końcowe
 
-## The use of QGIS and GRASS
+## Wykorzystanie QGIS i GRASS
 ![](../images/australia_queens2.jpg)
 
-QGIS, using the GRASS plugin, was selected as it provided the tools needed to complete the job and the interaction between QGIS and GRASS made it easy to process the raster maps and present them in a meaningful way to users. SDRC uses MapInfo for its main GIS system, however MapInfo's addons were not as powerful as GRASS GIS for raster processing.
+Wybrano QGIS z wtyczką GRASS, ponieważ zapewniał narzędzia potrzebne do wykonania zadania, a współpraca między QGIS i GRASS ułatwiała przetwarzanie map rastrowych i prezentowanie ich użytkownikom w zrozumiały sposób. SDRC używa MapInfo jako głównego systemu GIS, jednak dodatki do MapInfo nie oferowały tak dużych możliwości przetwarzania rastrów jak GRASS GIS.
 
-The QGIS GRASS plugin was used to import 5 meter contours of the whole region into GRASS which were then converted into a contour raster map using r.surf.contour. A slope and aspect map were then generated using r.slope.aspect from the raster contour map. Categories were assigned to different slope and aspect ranges and given a hazard risk sore. Vegetation areas were also given different risk scores. All the resulting raster maps were then combined using mapcalc and given a final risk hazard score. The risk scores are then divided into three main categories: high; medium; and low.
+Za pomocą wtyczki GRASS w QGIS zaimportowano do GRASS warstwice o cięciu 5 metrów dla całego regionu, a następnie przekształcono je w rastrową mapę warstwic za pomocą r.surf.contour. Następnie na podstawie rastrowej mapy warstwic wygenerowano mapy nachylenia i ekspozycji za pomocą r.slope.aspect. Różnym zakresom nachylenia i ekspozycji przypisano kategorie i nadano im punktową ocenę zagrożenia. Obszarom pokrytym roślinnością również przypisano różne oceny zagrożenia. Wszystkie wynikowe mapy rastrowe połączono następnie za pomocą mapcalc i nadano im końcową punktową ocenę zagrożenia. Oceny te dzieli się następnie na trzy główne kategorie: wysokie; średnie; i niskie.
 
-The final part of the process was field verification via the rural fire service. After the review process, QGIS was used to print the final maps for presentation.
+Ostatnim etapem procesu była weryfikacja terenowa przeprowadzona przez wiejską straż pożarną. Po zakończeniu weryfikacji użyto QGIS do wydrukowania ostatecznych map do prezentacji.
 
-As all GRASS commands can be run from the command line, all the commands that were needed to generate the bushfire hazard maps were recorded, for documentation purposes and for if the maps needed to be regenerated some time in the future.
+Ponieważ wszystkie polecenia GRASS można uruchamiać z wiersza poleceń, zapisano wszystkie polecenia potrzebne do wygenerowania map zagrożenia pożarami buszu — w celach dokumentacyjnych oraz na wypadek, gdyby w przyszłości trzeba było ponownie wygenerować te mapy.
 ## Wnioski
-Overall QGIS, together with the GRASS plugin, provided a great experience and a great final outcome for the council doing their own bushfire hazard mapping. The GRASS plugin provides a very easy to use interface to GRASS through QGIS. As QGIS is able to open the GRASS raster format natively, integration is very seamless and maps can be made with ease.
+Ogólnie rzecz biorąc, praca z QGIS i wtyczką GRASS była bardzo udana i przyniosła świetne wyniki samorządowi, który samodzielnie opracował mapy zagrożenia pożarami buszu. Wtyczka GRASS zapewnia bardzo łatwy w obsłudze interfejs do GRASS w QGIS. Ponieważ QGIS natywnie obsługuje otwieranie rastrów w formacie GRASS, integracja przebiega bardzo płynnie, a tworzenie map jest łatwe.
 
-The project won an encouragement award at the Queensland Planning Institute of Australia state planning awards in 2010 \[2\]
+Projekt otrzymał wyróżnienie w stanowym konkursie planistycznym Planning Institute of Australia w Queensland w 2010 roku \[2\]
 ## Odniesienia
 - \[1\] <http://www.emergency.qld.gov.au/publications/spp/>
 - \[2\] <http://digital.crowtherblayne.com.au/default.aspx?xml=crowther_pia.xml>
@@ -61,6 +61,6 @@ The project won an encouragement award at the Queensland Planning Institute of A
 <figcaption>Nathan Woodrow</figcaption>
 </figure>
 
-This article was contributed in January 2011 by Nathan Woodrow. Nathan is a GIS officer at the Southern Downs Regional Council and is studying an associates degree in Spatial Science at University of Souther Queensland
+Artykuł nadesłał w styczniu 2011 roku Nathan Woodrow. Nathan jest specjalistą GIS w samorządzie regionu Southern Downs i studiuje nauki geoprzestrzenne w ramach programu associate degree na University of Souther Queensland
 
 {{<content-end >}}

@@ -7,57 +7,57 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/suisse_uster1.png
-title: The use of QGIS in the Geodata Infrastructure of the City of Uster
+title: Wykorzystanie QGIS w infrastrukturze danych przestrzennych miasta Uster
 type: case-study
 
 ---
 {{<content-start >}}
-# The use of QGIS in the Geodata Infrastructure of the City of Uster
+# Wykorzystanie QGIS w infrastrukturze danych przestrzennych miasta Uster
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>April 01, 2011</span>
+  <span>01 kwietnia 2011</span>
 </p>
 
-The City of Uster has been using QGIS since 2007. Encouraged by the decision of the Kanton of Solothurn to use QGIS as a Desktop GIS replacement for ArcView, Uster decided to also give it a try. The city joined the effort for the further development of the QGIS application, by suggesting and testing new features and by financially supporting the development. In return Uster receives a rapidly evolving and platform independent Desktop GIS and WebGIS solution backed by a worldwide user and development community.
+Miasto Uster korzysta z QGIS od 2007 roku. Zachęcone decyzją kantonu Solura o wykorzystaniu QGIS jako desktopowego systemu GIS w miejsce ArcView, Uster postanowiło również go wypróbować. Miasto włączyło się w dalszy rozwój aplikacji QGIS, proponując i testując nowe funkcje oraz wspierając finansowo prace rozwojowe. W zamian Uster otrzymuje szybko rozwijające się, niezależne od platformy rozwiązanie desktopowego GIS i WebGIS, wspierane przez światową społeczność użytkowników i programistów.
 
 ![](../images/suisse_uster1.png)
 
-Postgis/PostgreSQL is used as a central geodata warehouse. Other databases and data sources are replicated into PostgreSQL at a regular interval, using tools such as OGR and FME. In the beginning QGIS was mainly used as a viewer. The first QGIS user was a farmer who had the task of supervising the declarations made by local farmers for receiving agricultural subsidies. Later, QGIS was also introduced as a data editor and map publishing platform, along with the improvements of the editing tools and the print composer. Together with other Swiss QGIS users (Solothurn, Thun and CDE (University of Berne)) we coordinate and sponsor the improvements of these tools, along with some improvements in data driven symbolization, automated labeling, attribute handling and forms.
+PostGIS/PostgreSQL służy jako centralna hurtownia danych przestrzennych. Inne bazy danych i źródła danych są replikowane do PostgreSQL w regularnych odstępach czasu za pomocą narzędzi takich jak OGR i FME. Początkowo QGIS służył głównie jako przeglądarka danych. Pierwszym użytkownikiem QGIS był rolnik, którego zadaniem było kontrolowanie deklaracji składanych przez miejscowych rolników w celu uzyskania dopłat rolnych. Później, wraz z udoskonalaniem narzędzi edycji i kompozytora wydruków, QGIS wprowadzono również jako edytor danych i platformę do publikowania map. Wraz z innymi szwajcarskimi użytkownikami QGIS (Solura, Thun i CDE (Uniwersytet w Bernie)) koordynujemy i finansujemy udoskonalanie tych narzędzi, a także niektóre usprawnienia symbolizacji opartej na danych, automatycznego etykietowania, obsługi atrybutów i formularzy.
 
 ![](../images/suisse_uster2.png)
 
-The city administration also uses commercial GIS software: Autodesk Topobase, for the capturing and editing of cadastral and waste-water infrastructure data, and GE Smallworld for the management of gas, water and electricity networks. However, these are expert systems in use by specially trained staff. All other GIS projects and the viewing of all data is handled by QGIS.
+Administracja miejska korzysta również z komercyjnego oprogramowania GIS: Autodesk Topobase do pozyskiwania i edycji danych katastralnych oraz danych o infrastrukturze kanalizacyjnej, a także GE Smallworld do zarządzania sieciami gazowymi, wodociągowymi i elektroenergetycznymi. Są to jednak systemy specjalistyczne, z których korzysta odpowiednio przeszkolony personel. Wszystkie pozostałe projekty GIS oraz przeglądanie wszystkich danych obsługuje QGIS.
 
-In the second half of 2010, first tests with QGIS server were carried out. In 2011 we introduced a new WebGIS system based on the QGIS WMS server and GeoExt/OpenLayers as the web client. The main reasons for the decision to use QGIS server were the considerable time savings made possible by re-using the existing QGIS desktop project configurations, rather than having to manage parallel Web project configurations. Additional advantages are the rich set of symbolization and labeling options and the consistent map rendering between the Desktop GIS application and the Web-GIS. The QGIS webclient can be tested and used at <http://gis.uster.ch/>
+W drugiej połowie 2010 roku przeprowadzono pierwsze testy QGIS Server. W 2011 roku wdrożyliśmy nowy system WebGIS oparty na serwerze WMS QGIS i GeoExt/OpenLayers jako kliencie internetowym. Głównym powodem decyzji o wykorzystaniu QGIS Server była znaczna oszczędność czasu dzięki ponownemu wykorzystaniu istniejących konfiguracji projektów QGIS Desktop, bez konieczności równoległego zarządzania konfiguracjami projektów internetowych. Dodatkowe zalety to bogaty zestaw ustawień symbolizacji i etykietowania oraz spójne renderowanie map w desktopowej aplikacji GIS i w WebGIS. Klienta internetowego QGIS można przetestować i używać pod adresem <http://gis.uster.ch/>
 
 ![](../images/suisse_uster3.png)
 
-Today, QGIS is used for the following GIS projects:
-- viewing of waste-water data, integration of additional databases and direct access to canal videos and inspection protocols
-- viewing and editing for monitoring and the environmental and urban planning of the waste water and hydrology systems (german: Genereller Entwässerungsplan)
-- viewing of underground cadastral data (waste water, water, gas and electricity networks, later also telecommunication) (german: Leitungskataster)
-- viewing of cadastral and survey data
-- viewing and editing of the communal inventory of protected natural sites
-- viewing and editing of urban and regional planning data
-- viewing and editing of road infrastructure data
-- viewing statistics generated directly from the database of current and past residents
-- planning and visualization for energy planning (gas supply regions, heat use from waste water, near-surface geothermal energy, block heating stations, etc.)
+Obecnie QGIS jest wykorzystywany w następujących projektach GIS:
+- przeglądanie danych dotyczących kanalizacji, integracja dodatkowych baz danych i bezpośredni dostęp do nagrań wideo z kanałów oraz protokołów inspekcji
+- przeglądanie i edycja na potrzeby monitorowania oraz planowania środowiskowego i urbanistycznego systemów kanalizacyjnych i hydrologicznych (niem.: Genereller Entwässerungsplan)
+- przeglądanie danych ewidencji podziemnego uzbrojenia terenu (sieci kanalizacyjne, wodociągowe, gazowe i elektroenergetyczne, później także telekomunikacyjne) (niem.: Leitungskataster)
+- przeglądanie danych katastralnych i geodezyjnych
+- przeglądanie i edycja gminnej inwentaryzacji chronionych obszarów przyrodniczych
+- przeglądanie i edycja danych dotyczących planowania urbanistycznego i regionalnego
+- przeglądanie i edycja danych o infrastrukturze drogowej
+- przeglądanie statystyk generowanych bezpośrednio z bazy danych obecnych i byłych mieszkańców
+- planowanie i wizualizacja na potrzeby planowania energetycznego (obszary zaopatrzenia w gaz, wykorzystanie ciepła ze ścieków, płytka geotermia, ciepłownie osiedlowe itp.)
 
-Additional further projects are currently under development.
+Obecnie trwają prace nad kolejnymi projektami.
 
 ![](../images/suisse_uster4.png)
 
-In 2007 it was not entirely clear at what pace QGIS would be further developed and how both community and commercial support would evolve. Today it can be stated that the speed of development and the improvements made by the QGIS community exceeded our expectations. Community and commercial support from the companies Sourcepole and Norbit is excellent. There is a direct communication with developers without being shielded away by a product management or sales team. The developers of these two companies are also lead developers of the QGIS project and have excellent knowledge of the code base.
+W 2007 roku nie było do końca jasne, w jakim tempie QGIS będzie dalej rozwijany i jak będzie się rozwijać zarówno wsparcie społeczności, jak i wsparcie komercyjne. Dziś można stwierdzić, że tempo rozwoju i ulepszenia wprowadzone przez społeczność QGIS przekroczyły nasze oczekiwania. Wsparcie społeczności oraz wsparcie komercyjne ze strony firm Sourcepole i Norbit jest doskonałe. Możemy komunikować się bezpośrednio z programistami, bez pośrednictwa zespołów zarządzania produktem czy sprzedaży. Programiści tych dwóch firm są również głównymi programistami projektu QGIS i doskonale znają jego kod.
 
-Bugs are often fixed within hours or days after reporting and new developments are implemented in a short time frame. New features can be tested immediately after development and deployed to the users whenever the quality is good enough for the end user. There is no need to wait for official software releases. We enjoy the freedom of being able to influence the project and to install the software on as many computers we like without having to deal with licensing management. We are looking forward to future collaboration with the QGIS community and our commercial supporters for the advancement of the QGIS project.
+Błędy są często naprawiane w ciągu kilku godzin lub dni od zgłoszenia, a nowe rozwiązania są wdrażane w krótkim czasie. Nowe funkcje można testować natychmiast po ich opracowaniu i udostępniać użytkownikom, gdy tylko ich jakość jest wystarczająco dobra dla użytkownika końcowego. Nie trzeba czekać na oficjalne wydania oprogramowania. Cenimy sobie swobodę wpływania na projekt i instalowania oprogramowania na dowolnej liczbie komputerów bez konieczności zarządzania licencjami. Z radością oczekujemy dalszej współpracy ze społecznością QGIS i firmami zapewniającymi nam wsparcie komercyjne na rzecz rozwoju projektu QGIS.
 ## Autor
 <figure>
 <img src="../images/suisse_usteraut.jpg" class="align-left" height="200" alt="suisse_usteraut.jpg" />
 <figcaption>Andreas Neumann</figcaption>
 </figure>
 
-This article was contributed in April 2011 by Dr. Andreas Neumann. He is GIS coordinator at the City of Uster, Switzerland.
+Artykuł przekazał w kwietniu 2011 roku dr Andreas Neumann, koordynator GIS w mieście Uster w Szwajcarii.
 
 {{<content-end >}}

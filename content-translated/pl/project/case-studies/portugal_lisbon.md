@@ -7,46 +7,47 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_lisbon1.jpg
-title: Using QGIS to Map Hotspot Areas for Biodiversity and Ecosystem Services (HABEaS)
+title: Wykorzystanie QGIS do mapowania gorących punktów różnorodności biologicznej
+  i usług ekosystemowych (HABEaS)
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS to Map Hotspot Areas for Biodiversity and Ecosystem Services (HABEaS)
+# Wykorzystanie QGIS do mapowania gorących punktów różnorodności biologicznej i usług ekosystemowych (HABEaS)
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2012</span>
+  <span>01 stycznia 2012</span>
 </p>
 
-HABEaS —— Hotspot Areas for Biodiversity and Ecosystem Services is an online geographic information system (WebGIS) that was created by the [Centre for Applied Ecology](http://www.isa.utl.pt/ceabn/content/2/123/homepage) ([Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Technical University of Lisbon), Worldwide Fund for Nature (WWF) and Faunalia.
+HABEaS —— gorące punkty różnorodności biologicznej i usług ekosystemowych to internetowy system informacji geograficznej (WebGIS) stworzony przez [Centrum Ekologii Stosowanej](http://www.isa.utl.pt/ceabn/content/2/123/homepage) ([Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Uniwersytet Techniczny w Lizbonie), Światowy Fundusz na rzecz Przyrody (WWF) i firmę Faunalia.
 
-The main goal of this platform is to provide free access to a wide variety of data on biodiversity and ecosystem services for the Mediterranean Basin that was scattered across a number of public and private entities. Presently HABEaS WebGIS covers the south of Portugal, but by the end of 2012/early 2013 it will be expanded to the north of Portugal and also to the Tuzla Canton in Bosnia & Herzegovina. In the long run we want to expand this tool to the entire Mediterranean Basin.
+Głównym celem tej platformy jest zapewnienie swobodnego dostępu do szerokiego zakresu danych o różnorodności biologicznej i usługach ekosystemowych basenu Morza Śródziemnego, które były rozproszone w wielu podmiotach publicznych i prywatnych. Obecnie HABEaS WebGIS obejmuje południe Portugalii, ale do końca 2012/na początku 2013 roku zostanie rozszerzony na północ Portugalii, a także na kanton Tuzla w Bośni i Hercegowinie. W dłuższej perspektywie chcemy rozszerzyć zasięg tego narzędzia na cały basen Morza Śródziemnego.
 
 ![](../images/portugal_lisbon1.jpg)
 
-Since the main goal of this tool is to promote free and easy access to information on biodiversity and ecosystem services we decided to use only free and open source software, that any person or entity can use regardless of their location or financial constraints. The website where HABEaS WebGIS is hosted on a server that runs Debian Linux and was developed with Drupal CMS. PostgreSQL/PostGIS was used to store the data and QGIS was used to process and analyze the GIS that we obtained from several entities. We used both QGIS\'s native tools but also GRASS GIS and SAGA GIS tools through the GRASS plugin and SEXTANTE Toolbox.
+Ponieważ głównym celem tego narzędzia jest promowanie swobodnego i łatwego dostępu do informacji o różnorodności biologicznej i usługach ekosystemowych, zdecydowaliśmy się korzystać wyłącznie z wolnego i otwartego oprogramowania, którego może używać każda osoba lub podmiot niezależnie od lokalizacji czy ograniczeń finansowych. Strona internetowa udostępniająca HABEaS WebGIS działa na serwerze z systemem Debian Linux i została zbudowana przy użyciu systemu zarządzania treścią Drupal. Do przechowywania danych wykorzystaliśmy PostgreSQL/PostGIS, a do przetwarzania i analizy danych GIS uzyskanych od kilku podmiotów — QGIS. Korzystaliśmy zarówno z wbudowanych narzędzi QGIS, jak i z narzędzi GRASS GIS oraz SAGA GIS za pośrednictwem wtyczki GRASS i zestawu narzędzi SEXTANTE.
 
 ![](../images/portugal_lisbon2.jpg)
 
-The geographic information contained in HABEaS has also been used by WWF to provide support for the identification of High Conservation Value Forests (HCVF) in the south of Portugal, which is a mandatory step for landowners that want their forests to receive Forest Stewardship Council (FSC) Certification.
+Informacje geograficzne zawarte w HABEaS zostały również wykorzystane przez WWF do wsparcia identyfikacji lasów o szczególnych walorach przyrodniczych (HCVF) na południu Portugalii. Jest to obowiązkowy etap dla właścicieli gruntów, którzy chcą uzyskać dla swoich lasów certyfikat Forest Stewardship Council (FSC).
 
 ![](../images/portugal_lisbon3.jpg)
 
-To determine which conservation values occure in each property we used SEXTANTE Modeller to create a script that intersects all HABEaS layers with the boundaries of the property. Using the same tool we were also able to create a script that automatically calculates the amount of carbon that is currently stored in each property.
+Aby określić, jakie walory przyrodnicze występują na terenie każdej nieruchomości, użyliśmy Projektanta modeli SEXTANTE do utworzenia skryptu, który wyznacza przecięcie wszystkich warstw HABEaS z granicami nieruchomości. Za pomocą tego samego narzędzia udało nam się również utworzyć skrypt, który automatycznie oblicza ilość węgla obecnie zmagazynowanego na terenie każdej nieruchomości.
 
 ![](../images/portugal_lisbon4.jpg)
-## Conclusions
-QGIS is easy to use and has very powerful geoprocessing capabilities. The integration of GRASS GIS and SAGA GIS tools through SEXTANTE Toolbox allowed us to perform a number of complex spatial analyzes and to pipeline them using SEXTANTE Modeler. It was also very easy to produce high quality maps with the new Print Composer and to export them in SVG format for further editing with Inkscape which is a powerful open source vector graphics editor.
+## Wnioski
+QGIS jest łatwy w obsłudze i oferuje bardzo duże możliwości geoprzetwarzania. Integracja narzędzi GRASS GIS i SAGA GIS za pośrednictwem zestawu narzędzi SEXTANTE pozwoliła nam wykonać szereg złożonych analiz przestrzennych i połączyć je w ciągi operacji za pomocą Projektanta modeli SEXTANTE. Bardzo łatwe było również tworzenie wysokiej jakości map w nowym kompozytorze wydruków oraz eksportowanie ich do formatu SVG w celu dalszej edycji w programie Inkscape — rozbudowanym, otwartym edytorze grafiki wektorowej.
 
-In general, our experience with QGIS has been very positive, the software runs smoothly and the community is very active and supportive. Reported bugs are usually resolved shortly after being reported by users and QGIS developers are always willing to listen to "end user\'s" needs and suggestions.
+Ogólnie nasze doświadczenia z QGIS są bardzo pozytywne: oprogramowanie działa płynnie, a społeczność jest bardzo aktywna i chętna do pomocy. Błędy są zwykle usuwane wkrótce po zgłoszeniu ich przez użytkowników, a programiści QGIS zawsze chętnie słuchają potrzeb i sugestii „użytkowników końcowych”.
 ## Autor
 <figure>
 <img src="../images/portugal_lisbonaut.jpg" class="align-left" height="200" alt="portugal_lisbonaut.jpg" />
 <figcaption>Filipe Dias</figcaption>
 </figure>
 
-Filipe Dias is a PhD student at the Center for Applied Ecology (Instituto Superior de Agronomia, Techinical University of Lisbon) and a consultant of the Mediterranean Programme of World Wide Fund for Nature (WWF).
+Filipe Dias jest doktorantem w Centrum Ekologii Stosowanej (Instituto Superior de Agronomia, Uniwersytet Techniczny w Lizbonie) oraz konsultantem programu śródziemnomorskiego organizacji World Wide Fund for Nature (WWF).
 
 {{<content-end >}}

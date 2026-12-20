@@ -7,58 +7,58 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_pinhel1.jpg
-title: QGIS and Forest Fire Risk Mapping in Portugal
+title: QGIS i mapowanie ryzyka pożarów lasów w Portugalii
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and Forest Fire Risk Mapping in Portugal
+# QGIS i mapowanie ryzyka pożarów lasów w Portugalii
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2015</span>
+  <span>01 stycznia 2015</span>
 </p>
 
-Portugal has been affected by large wildfires causing huge losses, not only environmental, but also economic and social losses. To face this risk, the portuguese government, through the National Forest Authority (AFN), decided, a few years ago, to create technical offices allocated to local governments which, among other skills, must prepare Municipal Plans for Forest Fire Protection and Operational Response.
+Portugalię dotknęły rozległe pożary terenów naturalnych, powodujące ogromne straty nie tylko środowiskowe, lecz także gospodarcze i społeczne. Aby stawić czoła temu ryzyku, rząd portugalski za pośrednictwem Krajowego Urzędu Leśnego (AFN) postanowił kilka lat temu utworzyć przy samorządach lokalnych biura techniczne, które wśród swoich zadań mają obowiązek opracowywania gminnych planów ochrony przeciwpożarowej lasów i reagowania operacyjnego.
 
-In order to support the elaboration of these documents, the AFN provided technical guides with a methodology for calculating and mapping the Forest Fire Hazard and Risk. Moreover, tutorials have been offered to follow this methodology, using Proprietary Software. However, the acquisition and licensing costs of that software are unaffordable for most of the smaller local administrations and so, it was decided to create and make available a guide with a methodology for developing Hazard and Risk cartography using only Free and Open Source Software \[<http://goo.gl/TSv2E>\].
+Aby wesprzeć opracowywanie tych dokumentów, AFN udostępnił poradniki techniczne z metodyką obliczania i mapowania zagrożenia pożarowego lasów oraz ryzyka pożarów. Ponadto udostępniono samouczki pokazujące, jak stosować tę metodykę z użyciem oprogramowania własnościowego. Jednak koszty pozyskania tego oprogramowania i opłat licencyjnych przekraczają możliwości finansowe większości mniejszych samorządów, dlatego postanowiono opracować i udostępnić poradnik z metodyką tworzenia map zagrożenia i ryzyka przy użyciu wyłącznie wolnego i otwartego oprogramowania \[<http://goo.gl/TSv2E>\].
 
-It was proposed to use the following set of software: QGIS, GRASS GIS, gvSIG and GDAL/OGR libraries. That guide describes all the geoprocessing tasks necessary for the elaboration of the plans for Forest Fire Protection and Operational Response, according to the AFN methodology. A large part of the tasks were developed with QGIS, and spatial analysis in raster model was developed with GRASS. gvSIG was used for network analysis, with its Network Analysis extension, and GDAL/OGR libraries were used for transformations between coordinate reference systems.
+Zaproponowano użycie następującego zestawu oprogramowania: QGIS, GRASS GIS, gvSIG oraz bibliotek GDAL/OGR. Poradnik opisuje wszystkie zadania geoprzetwarzania niezbędne do opracowania planów ochrony przeciwpożarowej lasów i reagowania operacyjnego zgodnie z metodyką AFN. Dużą część zadań wykonano w QGIS, a analizę przestrzenną w modelu rastrowym przeprowadzono w GRASS. Do analizy sieciowej wykorzystano gvSIG z rozszerzeniem Network Analysis, a do transformacji między układami współrzędnych — biblioteki GDAL/OGR.
 
-After an extensive suite of tests to the methodology, and three years of real application in the preparation of the Operational Plan for the municipality of Pinhel, it can be said that the proposed alternatives allow to replace, with many advantages, Proprietary Software that is usually used to carry out this task. The validation of the results shows that, despite the relative simplicity of the conceptual model, its predictive ability is quite good, and that the model implementation in Open Source Software does not interfere negatively with the results, quite the opposite.
+Po obszernych testach metodyki i trzech latach jej praktycznego stosowania przy przygotowywaniu planu operacyjnego dla gminy Pinhel można stwierdzić, że proponowane rozwiązania alternatywne pozwalają zastąpić oprogramowanie własnościowe zwykle używane do tego zadania, przynosząc przy tym wiele korzyści. Weryfikacja wyników pokazuje, że mimo względnej prostoty modelu koncepcyjnego jego zdolność predykcyjna jest całkiem dobra, a implementacja modelu w otwartym oprogramowaniu nie wpływa negatywnie na wyniki — wręcz przeciwnie.
 > ![](../images/portugal_pinhel1.jpg)
 
 <figure>
 <img src="../images/portugal_pinhel2.jpg" class="align-right" alt="portugal_pinhel2.jpg" />
-<figcaption>Forest Fire Hazard and Risk Maps of Pinhel, implemented with Open Source Software.</figcaption>
+<figcaption>Mapy zagrożenia pożarowego lasów i ryzyka pożarów dla Pinhel, opracowane przy użyciu otwartego oprogramowania.</figcaption>
 </figure>
 
-In a second phase, it was tried to speed up this process, using models to establish a workflow that perform a wide set of tasks, almost without human intervention. This second stage consisted essentially in the automation of the entire procedure described in practical guide which resulted from the first phase. Such automation could mean a reduction of several hours of intense work on the part of the technician who intends to produce annually Forest Defense Plans, for just a few minutes, in which the human intervention boils down to the selection of input data and the indication of the place where we intend to keep the output data.
+W drugim etapie podjęto próbę przyspieszenia tego procesu, wykorzystując modele do utworzenia przepływu pracy wykonującego szeroki zestaw zadań niemal bez udziału człowieka. Ten drugi etap polegał zasadniczo na automatyzacji całej procedury opisanej w praktycznym poradniku, który powstał w pierwszym etapie. Taka automatyzacja mogłaby skrócić czas intensywnej pracy specjalisty zamierzającego co roku opracowywać plany ochrony lasów z kilku godzin do zaledwie kilku minut, podczas których udział człowieka sprowadza się do wyboru danych wejściowych i wskazania miejsca, w którym chcemy zapisać dane wyjściowe.
 
 <figure>
 <img src="../images/portugal_pinhel3.png" class="align-right" alt="portugal_pinhel3.png" />
-<figcaption>Interface of the Sextante Model to calculate the Probability of the Forest Fire Hazard.</figcaption>
+<figcaption>Interfejs modelu Sextante do obliczania prawdopodobieństwa zagrożenia pożarowego lasów.</figcaption>
 </figure>
 
-In furtherance of this second phase, we used the Python version of Sextante software, that works integrated into QGIS and adds a broad set of independent applications (GRASS GIS, SAGA GIS, OTB, R, GDAL/OGR, Pymorph, LASTools, Python scrips, etc..) in a single interface, providing a huge geoprocessing toolbox to QGIS users. Besides the integration of these applications in QGIS, Sextante has a tool for creating models, taking advantage of the modules offered by any of those softwares which aggregates. So, we\'ve created a model to automate the process of producing Forest Fire Hazard and Risk maps, using GRASS, SAGA, fTools and MMQGIS tools.
+W ramach drugiego etapu wykorzystaliśmy wersję oprogramowania Sextante napisaną w Pythonie, która działa w integracji z QGIS i łączy w jednym interfejsie szeroki zestaw niezależnych aplikacji (GRASS GIS, SAGA GIS, OTB, R, GDAL/OGR, Pymorph, LASTools, skrypty Pythona itp.), udostępniając użytkownikom QGIS rozbudowany zestaw narzędzi do geoprzetwarzania. Oprócz integracji tych aplikacji z QGIS Sextante oferuje narzędzie do tworzenia modeli wykorzystujących moduły dowolnego z integrowanych programów. Stworzyliśmy więc model automatyzujący proces opracowywania map zagrożenia i ryzyka pożarów lasów z wykorzystaniem narzędzi GRASS, SAGA, fTools i MMQGIS.
 
 <figure>
 <img src="../images/portugal_pinhel4.png" class="align-right" alt="portugal_pinhel4.png" />
-<figcaption>Part of the model developed for automation of the production of cartography for Forest Fire Hazard and Risk.</figcaption>
+<figcaption>Część modelu opracowanego w celu automatyzacji tworzenia map zagrożenia i ryzyka pożarów lasów.</figcaption>
 </figure>
 
-The results obtained so far are very promising, as already can be automatically achieved the creation of the Hazard and Risk Maps \[2\]. Taking into account that the Python version of Sextante is still very recent and is in heavy construction, there are some problems that must be corrected so that the models may be completed, which certainly will happen very soon, given the momentum that Sextante project presents. As future work, we intend to apply, also automatically, the symbology to the results as well as provide the final layouts in QGIS Composer, ready for export and/or print. Upon completion of the second phase and the realization of a sufficient set of tests that can validate the results obtained, it is our intention to provide the model free and openly.
-## Conclusions
-The alternatives studied proved to be of enormous quality, allowing all operations recommended in the National Forest Authority technical guides, in many ways, more efficiently than with Proprietary Software. In terms of ease of use, it was observed that this type of software is not, in any way, more complex than the proprietary software, requiring only more technical knowledge of the models and algorithms implemented which, however, allow a higher degree of freedom, making possible to explore and fine tune the models to each particular situation. The process of producing Forest Fire Hazard and Risk cartography using, exclusively, Open Source Software is fully consolidated, after several years of testing and application in the municipality of Pinhel.
+Dotychczasowe wyniki są bardzo obiecujące, ponieważ już teraz można automatycznie tworzyć mapy zagrożenia i ryzyka \[2\]. Wersja Sextante napisana w Pythonie jest jeszcze bardzo nowa i intensywnie rozwijana, dlatego istnieją pewne problemy, które trzeba rozwiązać, aby można było ukończyć modele. Z pewnością nastąpi to już wkrótce, biorąc pod uwagę dynamikę rozwoju projektu Sextante. W dalszych pracach zamierzamy również automatycznie stosować symbolizację do wyników oraz przygotowywać w kompozytorze wydruków QGIS końcowe układy gotowe do eksportu i/lub druku. Po zakończeniu drugiego etapu i przeprowadzeniu wystarczającej liczby testów pozwalających zweryfikować uzyskane wyniki zamierzamy udostępnić model bezpłatnie i w sposób otwarty.
+## Wnioski
+Zbadane alternatywne rozwiązania okazały się bardzo wysokiej jakości, umożliwiając wykonywanie wszystkich operacji zalecanych w poradnikach technicznych Krajowego Urzędu Leśnego, pod wieloma względami wydajniej niż przy użyciu oprogramowania własnościowego. Jeśli chodzi o łatwość obsługi, zaobserwowano, że ten rodzaj oprogramowania nie jest w żadnym razie bardziej skomplikowany niż oprogramowanie własnościowe. Wymaga jedynie większej wiedzy technicznej o zaimplementowanych modelach i algorytmach, które jednak zapewniają większą swobodę, umożliwiając badanie i precyzyjne dostosowywanie modeli do każdej konkretnej sytuacji. Po kilku latach testów i stosowania w gminie Pinhel proces tworzenia map zagrożenia i ryzyka pożarów lasów wyłącznie przy użyciu otwartego oprogramowania jest już w pełni ugruntowany.
 
-The fact that Open Source Software is based on standards and support most of the open data formats, allows the complete interoperability between software, allowing the user to opt for the most suitable in each moment. Despite our proposal point to a specific set of software, nothing prevents to be replaced by any of the existing alternatives in the wide range of proposals for Free and Open Source Software for Geospatial. However, QGIS increasingly presents itself as the most complete, stable and easy to use FOSS4G solution, and whose project is more dynamic, with rapid correction of bugs and with almost daily implementation of new plugins that adds specific functionalities to the most diverse areas of activities.
+Fakt, że otwarte oprogramowanie opiera się na standardach i obsługuje większość otwartych formatów danych, zapewnia pełną interoperacyjność między programami, pozwalając użytkownikowi wybrać w danej chwili najodpowiedniejszy z nich. Choć nasza propozycja wskazuje konkretny zestaw programów, nic nie stoi na przeszkodzie, aby zastąpić je dowolnymi alternatywami z szerokiej oferty wolnego i otwartego oprogramowania geoprzestrzennego. QGIS coraz wyraźniej jawi się jednak jako najbardziej kompletne, stabilne i łatwe w użyciu rozwiązanie FOSS4G, a zarazem najbardziej dynamicznie rozwijany projekt, w którym szybko poprawia się błędy i niemal codziennie wdraża nowe wtyczki, dodające funkcje przeznaczone dla najróżniejszych dziedzin działalności.
 ## Autor
 <figure>
 <img src="../images/portugal_pinhelaut.png" class="align-left" height="200" alt="portugal_pinhelaut.png" />
 <figcaption>Pedro Venâncio</figcaption>
 </figure>
 
-Pedro Venâncio B.Sc. in Geology, Postgraduate in Free Software and M.Sc. in Geographic Information Systems. He was a researcher at the Centre for Geophysics of the University of Coimbra, at the National Laboratory for Civil Engineering and is currently responsible for the service of Cartography and Geographic Information Systems at the Municipality of Pinhel.
+Pedro Venâncio ma stopień B.Sc. z geologii, ukończył studia podyplomowe z wolnego oprogramowania i uzyskał stopień M.Sc. z systemów informacji geograficznej. Pracował jako badacz w Centrum Geofizyki Uniwersytetu w Coimbrze oraz w Krajowym Laboratorium Inżynierii Lądowej, a obecnie odpowiada za dział kartografii i systemów informacji geograficznej w gminie Pinhel.
 
 {{<content-end >}}
