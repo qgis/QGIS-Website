@@ -4,128 +4,128 @@ draft: false
 releaseDate: '2014-06-27'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 2.4
+title: Ändringslogg för QGIS 2.4
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.4{#changelog24 }
-Release date: 2014-06-27
+# Ändringslogg för QGIS 2.4{#changelog24 }
+Utgivningsdatum: 2014-06-27
 
-Change log for the next release of QGIS 2.4.0. The emphasis on this release has been very much on polish and performance - we have added many new features, tweaks and enhancements to make the user interface more consistent and professional looking (and hopefully easier to use). The composer (used for creating print ready maps) has had a lot of work done to it to make it a more viable platform for creating great cartographic outputs.
+Ändringslogg för nästa utgåva av QGIS, 2.4.0. Tyngdpunkten i denna utgåva ligger på finslipning och prestanda. Vi har lagt till många nya funktioner och gjort justeringar och förbättringar för att ge gränssnittet ett mer enhetligt och professionellt utseende och förhoppningsvis göra det enklare att använda. Kartutläggaren, som används för att skapa utskriftsklara kartor, har bearbetats ingående för att bli ett bättre verktyg för att skapa avancerade kartografiska produkter.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+När nya funktioner läggs till i programvara kan också nya fel uppstå. Om du stöter på problem med denna utgåva kan du registrera dem [i QGIS felrapporteringssystem](http://hub.qgis.org).
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som frivilligt lägger ned tid och arbete eller finansierar sådana insatser.
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-Tii sist vill vi tacka alla officiella sponsorer för deras ovärderliga finansiella bidrag till detta projekt:
-- GOLD Sponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [G.A.I.A. mbH, Germany](http://www.gaia-mbh.de/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [www.eschenlaub.de, Germany](http://www.eschenlaub.de)
+Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
+- GULDSsponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
+- SILVERsponsor: [G.A.I.A. mbH, Tyskland](http://www.gaia-mbh.de/)
+- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
+- Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
+- Bronssponsor: [www.openrunner.com, Frankrike](http://www.openrunner.com)
+- Brons­sponsor: [www.eschenlaub.de, Tyskland](http://www.eschenlaub.de)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
+En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag till projektet finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
 
-If you would like to make a donation or sponsor our project, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. QGIS is Free software and you are under no obligation to do so. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Om du vill ge ett bidrag eller sponsra projektet kan du läsa mer på vår [sponsringssida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). QGIS är fri programvara och du har ingen skyldighet att bidra. Sponsring av QGIS hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning.
 
 {{<table-of-contents >}}
 ## Allmänt
-### Feature: Generate band name with NetCDF EXTRA_DIM
-The NetCDF provided extra dimensional information. This information provides metadata on each band. These metadata can be used to explain the name of each band. For example, the bands of a NetCDF file represents the temperature at a given depth. For the user, it is easier to select a band with depth information, rather than only the band number.
+### Funktion: Skapa bandnamn med NetCDF EXTRA_DIM
+NetCDF tillhandahåller extra dimensionsinformation. Den ger metadata för varje band som kan användas för att förklara bandets namn. Banden i en NetCDF-fil kan till exempel representera temperaturen på ett visst djup. Det är enklare för användaren att välja ett band med djupinformation än att bara välja ett bandnummer.
 
-![image1](images/entries/becafd815f152b53503b33048beb8bc95cdfdaf6.webp)
-### Feature: Applying scale and offset to raster data
-In some raster datasources, data are stored as interger with a scale and an offset in the metadata. The scale and offset can be used to get the right data. QGIS applies its to raster data to provider to users right information for legend, histogram and identify.
+![bild1](images/entries/becafd815f152b53503b33048beb8bc95cdfdaf6.webp)
+### Funktion: Tillämpa skala och förskjutning på rasterdata
+I vissa rasterdatakällor lagras data som heltal med en skala och en förskjutning i metadata. Skalan och förskjutningen kan användas för att få fram rätt data. QGIS tillämpar dem på rasterdata för att visa rätt information i teckenförklaringen, histogrammet och identifieringsresultaten.
 
-![image2](images/entries/9ec1681e4318f92a886405cf8215ec98068cf8ba.webp)
-### Feature: Quick field field calc bar in attribute table
-We have a great new feature for those working with calculated fields in vector attribute tables. The new quick calculation bar lets you update the values in a column in the attribute table quickly and easily.
+![bild2](images/entries/9ec1681e4318f92a886405cf8215ec98068cf8ba.webp)
+### Funktion: Snabb fältkalkylator i attributtabellen
+Vi har en ny funktion för dem som arbetar med beräknade fält i vektorlagrens attributtabeller. Det nya snabbfältet för beräkning gör det enkelt att snabbt uppdatera värdena i en kolumn i attributtabellen.
 
-![image3](images/entries/386f372e4b7be45426a62005813c8d58a9a2cb43.webp)
-### Feature: Colour preview modes in composer and map canvas
-A really innovative feature that has been added to 2.4 is support for grayscale and colour blindness previews. This allows you to visualise how people with colour blindness will perceive your cartography and map layout, or how your map will look if it\'s printed in grayscale. You can read more about this new feature [here](http://nyalldawson.net/2014/05/colour-blindness-and-grayscale-previews-in-qgis-2-4/).
+![bild3](images/entries/386f372e4b7be45426a62005813c8d58a9a2cb43.webp)
+### Funktion: Färgförhandsvisningslägen i layouten och på kartduken
+QGIS 2.4 har fått stöd för förhandsvisning i gråskala och vid färgblindhet. Det gör att du kan se hur personer med färgblindhet uppfattar din kartografi och kartlayout, eller hur kartan ser ut vid utskrift i gråskala. Läs mer om funktionen [här](http://nyalldawson.net/2014/05/colour-blindness-and-grayscale-previews-in-qgis-2-4/).
 
-![image4](images/entries/d3d6193f1a37c8201c9be786ef798c5419eb4c79.webp)
-### Feature: QLR QGIS Layer files
-Added support for QGIS Layer Definition files or simply QLR (see <http://nathanw.net/2014/03/12/qgis-qlr/>). QLR file is a file that points to the data, contains all the styling, and other information. You can then just add this file and it will do all the other magic for you. QLR makes it easy to add same layer to multiple map documents, inheriting all of the properties which have been set and works with any layer supported in QGIS, expect special plugin layers.
-### Feature: New expression functions
-We have some new functions available in the expression builder.
-- bounding box (bounds)
-- bounding box width & height (bounds_width/bounds_height)
-- min/max x/y coordinates (xmin/xmax/ymin/ymax)
-- new wordwrap function that returns a string wrapped to a maximum/minimum number of characters
+![bild4](images/entries/d3d6193f1a37c8201c9be786ef798c5419eb4c79.webp)
+### Funktion: QLR-lagerfiler för QGIS
+Stöd har lagts till för QGIS-lagerdefinitionsfiler, eller QLR (se <http://nathanw.net/2014/03/12/qgis-qlr/>). En QLR-fil pekar på data och innehåller all information om stil och andra egenskaper. När du lägger till filen används dessa inställningar automatiskt. QLR gör det enkelt att lägga till samma lager i flera kartdokument med alla inställda egenskaper. Det fungerar med alla lager som stöds i QGIS, förutom särskilda insticksmodulslager.
+### Funktion: Nya uttrycksfunktioner
+Uttrycksbyggaren har fått några nya funktioner.
+- begränsningsruta (bounds)
+- begränsningsrutans bredd och höjd (bounds_width/bounds_height)
+- minsta och största x- och y-koordinater (xmin/xmax/ymin/ymax)
+- ny funktion för radbrytning av ord som returnerar en sträng bruten vid ett minsta eller största antal tecken
 
-![image5](images/entries/b8f4b0adf2c8f7ba8303f5aa6df8d2294a0b4c7b.webp)
-### Feature: Copy, paste and drag and drop colours
-You can now copy, paste, drag and drop colours between any colour input widget in QGIS. See this [article](http://nyalldawson.net/2014/05/colour-shortcuts-in-qgis-2-4/) for more information on how this new feature works. Hex color codes and rgb strings can also be pasted on to colour buttons to allow importing colours from outside of QGIS.
+![bild5](images/entries/b8f4b0adf2c8f7ba8303f5aa6df8d2294a0b4c7b.webp)
+### Funktion: Kopiera, klistra in och dra och släpp färger
+Du kan nu kopiera, klistra in och dra och släppa färger mellan alla komponenter för färginmatning i QGIS. Läs mer om funktionen i [den här artikeln](http://nyalldawson.net/2014/05/colour-shortcuts-in-qgis-2-4/). Hexadecimala färgkoder och RGB-strängar kan också klistras in på färgknappar för att importera färger utifrån.
 
-![image6](images/entries/d2e1cdce5ed643c88f1630fa36b667e53ec8e4de.webp)
-### Feature: Multi-threaded rendering
-This is one feature we simply cannot do justice to with a screenshot -QGIS now supports multi-threaded rendering! What this means is that when drawing the map, QGIS will split the drawing work between all of the cores in your CPU, making the process more efficient and responsive. By **responsive** we mean that you no longer need to wait for the map view to update before you can pan or zoom again. Also the map display updates incrementally allowing you to see if the map is positioned correctly early on in the drawing process. Take a look at [this article](http://www.lutraconsulting.co.uk/casestudies/qgis-multi-threaded-rendering) for a more detailed overview of the multi-threaded rendering system. You will find some options in the QGIS settings dialog that allow you to manage the behaviour of multi-threaded rendering.
+![bild6](images/entries/d2e1cdce5ed643c88f1630fa36b667e53ec8e4de.webp)
+### Funktion: Flertrådad rendering
+Den här funktionen är svår att visa rättvist på en skärmbild – QGIS stöder nu flertrådad rendering! När kartan ritas fördelar QGIS arbetet mellan alla kärnor i processorn, vilket gör processen effektivare och gränssnittet mer responsivt. Det innebär att du inte längre behöver vänta på att kartvyn ska uppdateras innan du kan panorera eller zooma igen. Kartan uppdateras också stegvis så att du tidigt kan se om den ligger rätt. Läs [den här artikeln](http://www.lutraconsulting.co.uk/casestudies/qgis-multi-threaded-rendering) för en närmare beskrivning av systemet. I QGIS inställningsdialog finns alternativ för att styra den flertrådade renderingen.
 
-![image7](images/entries/ebcacf7c2623f7ea3e87c929d77bfe4113c75549.webp)
+![bild7](images/entries/ebcacf7c2623f7ea3e87c929d77bfe4113c75549.webp)
 ## Etikettering
-### Feature: Label features multiple times
-Long lines (such as contour lines or roads) can now be repeatedly labeled at regular intervals. One can choose between mm and map units for specifying the repetition interval. At the time of the release there is still an issue with \"merge connected lines to avoid duplicate\" setting.
+### Funktion: Etikettera objekt flera gånger
+Långa linjer, till exempel höjdkurvor och vägar, kan nu etiketteras upprepade gånger med jämna mellanrum. Du kan ange intervallet i millimeter eller kartenheter. Vid utgivningen finns fortfarande ett problem med inställningen \"Sammanfoga sammanhängande linjer för att undvika dubbletter\".
 
-![image8](images/entries/4b996cdf33f0d18a5266e6b6053ab88d4dca9372.webp)
-## Kartkomponerare
-### Feature: Improvements to composer picture items
-The image item in composer is now \'atlas friendly\' - you can use an **expression to define which image** should be shown for each atlas page. You can also now set the **resize mode** (zoom, clip, stretch etc.) for the image in relation to its frame size and dimensions. You can also specify the placement of the image relative to its frame using the new **placement** item property.
+![bild8](images/entries/4b996cdf33f0d18a5266e6b6053ab88d4dca9372.webp)
+## Kartlayout
+### Funktion: Förbättrade bildobjekt i utskriftslayouten
+Bildobjektet i kartutläggaren fungerar nu med atlasen. Du kan använda ett **uttryck för att ange vilken bild** som ska visas på varje atlassida. Du kan också ställa in **storleksändringsläget** (zooma, beskära, sträcka osv.) för bilden i förhållande till ramen. Med den nya objektegenskapen **placering** kan du även ange bildens placering i ramen.
 
-![image9](images/entries/59c029be33ba4cbdf7fb48879350e699cf5f9897.webp)
-### Feature: Predefined scales mode for atlas maps
-When working with atlas map items, you can now specify a predefined scale mode for the map. It will use the best fitting option from the list of predefined scales in you your project properties settings (see Project -\> Project Properties -\> General -\> Project Scales to configure these predefined scales).
+![bild9](images/entries/59c029be33ba4cbdf7fb48879350e699cf5f9897.webp)
+### Funktion: Fördefinierade skalor för atlaskartor
+För kartobjekt i atlasen kan du nu ange läget för fördefinierade skalor. Då används den skala som passar bäst ur listan i projektegenskaperna. Konfigurera skalorna under Projekt -> Projektegenskaper -> Allmänt -> Projektskalor.
 
-![image10](images/entries/45aa708b7c1ba7dd42bd71e3ee293349262853f7.webp)
-### Feature: Improved attribute tables in composer
-We have made a number of improvements to the ability to display tables in your composer layouts:
-- Support has been added for reordering columns within a table
-- Added support for expression based columns
-- You can now set the alignment of individual table columns, and also specify the alignment for the table\'s header cells
-- Table contents can be filtered by an expression
+![bild10](images/entries/45aa708b7c1ba7dd42bd71e3ee293349262853f7.webp)
+### Funktion: Förbättrade attributtabeller i utskriftslayouten
+Vi har förbättrat möjligheterna att visa tabeller i utskriftslayouterna:
+- Det går nu att ändra kolumnernas ordning i en tabell
+- Stöd för uttrycksbaserade kolumner har lagts till
+- Du kan nu ange justeringen för enskilda tabellkolumner och för tabellens rubrikceller
+- Tabellinnehållet kan filtreras med ett uttryck
 
-![image11](images/entries/e39937a4b6533c14856b12d4a1064425eac52a31.webp)
-### Feature: General composer improvements
-There are a number of additions to the map composer to make life easier while working in map composition mode:
-- Added button to view current map item extent in main map canvas
-- Ability to export SVG images from composer with layers
-- Set line join and cap style for scalebars
-- Support for setting the line join style for item frames
+![bild11](images/entries/e39937a4b6533c14856b12d4a1064425eac52a31.webp)
+### Funktion: Allmänna förbättringar av utskriftslayouten
+Kartlayouten har fått flera tillägg som förenklar arbetet:
+- Knapp för att visa kartobjektets aktuella utbredning på huvudkartduken
+- Möjlighet att exportera SVG-bilder med lager från utskriftslayouten
+- Ange sammanfognings- och ändstil för skalstockar
+- Stöd för att ange sammanfogningsstil för objektramar
 
-![image12](images/entries/cff24f3259e286e405ca13c94fcf5e19dbe98c64.webp)
-### Feature: Improvements to HTML frames
-HTML Frames in the composer have been improved. There is a new **add frame** button which can be used to manually create multiple linked frames. We have also improved our page break logic making it less likely that you will get page breaks that cut through the middle of lines of text when paginating HTML frames.
+![bild12](images/entries/cff24f3259e286e405ca13c94fcf5e19dbe98c64.webp)
+### Funktion: Förbättrade HTML-ramar
+HTML-ramarna i kartutläggaren har förbättrats. Den nya knappen **Lägg till ram** kan användas för att manuellt skapa flera länkade ramar. Vi har också förbättrat sidbrytningslogiken så att sidbrytningar mer sällan skär genom textrader när HTML-ramar sidindelas.
 
-![image13](images/entries/792d6c3cfc682d2132caec8b6be0ce30c855e39f.webp)
-## Insticksprogram
-### Feature: MetaSearch Catalogue Client Plugin
-MetaSearch is a QGIS plugin to interact with metadata catalogue services, supporting the OGC Catalogue Service for the Web (CSW) standard. This plugin provides an easy and intuitive approach and user-friendly interface to searching metadata catalogues within QGIS and now ships by default with the QGIS core product.
+![bild13](images/entries/792d6c3cfc682d2132caec8b6be0ce30c855e39f.webp)
+## Insticksmoduler
+### Funktion: Insticksmodulen MetaSearch Catalogue Client
+MetaSearch är en QGIS-insticksmodul för att arbeta med metadatakatalogtjänster och stöder OGC-standarden Catalogue Service for the Web (CSW). Insticksmodulen ger ett enkelt och intuitivt gränssnitt för att söka i metadatakataloger direkt i QGIS och följer nu med QGIS som standard.
 
-![image14](images/entries/a80155cfd652a9e83c5f2564e371357a92ae115f.webp)
-## Symbologi
-### Feature: Shapeburst fill style
-We have a great new render in QGIS 2.4. The shapeburst renderer will allow you to fill polygons with a gradient extending from the line edge towards the polygon interior. You can read more about **shapeburst** [here](http://nyalldawson.net/2014/06/shapeburst-fill-styles-in-qgis-2-4/?utm_source=rss&utm_medium=rss&utm_campaign=shapeburst-fill-styles-in-qgis-2-4).
+![bild14](images/entries/a80155cfd652a9e83c5f2564e371357a92ae115f.webp)
+## Symbolik
+### Funktion: Fyllningsstilen formgradient
+QGIS 2.4 har fått en ny renderare för formtoning. Den fyller polygoner med en toning som sträcker sig från kanten in mot polygonens inre. Läs mer om **formtoning** [här](http://nyalldawson.net/2014/06/shapeburst-fill-styles-in-qgis-2-4/?utm_source=rss&utm_medium=rss&utm_campaign=shapeburst-fill-styles-in-qgis-2-4).
 
-![image15](images/entries/1d85daf70119e7a58d5ef18ae5a0ac2daf18ff4f.webp)
-### Feature: Option to shift marker line placement
-When using a marker line along a line or polygon edge, you can now specify an **offset** so that the marker line starts a set distance from the beginning of the line. If a marker line is set to \"first vertex\" or \"last vertex\" mode, than this offset will control how far along the line from the vertex the marker is placed.
+![bild15](images/entries/1d85daf70119e7a58d5ef18ae5a0ac2daf18ff4f.webp)
+### Funktion: Alternativ för att förskjuta markörlinjens placering
+När du använder en markörlinje längs en linje eller polygongräns kan du nu ange en **förskjutning** så att markörlinjen börjar på ett bestämt avstånd från linjens början. I lägena \"första vertex\" och \"sista vertex\" styr förskjutningen hur långt från vertexen längs linjen markören placeras.
 
-![image16](images/entries/884f1735cee30abc7024f6fc21756b8609770173.webp)
-### Feature: New Inverted Polygon renderer
-A new renderer has been added for polygon features, allowing you to style everything **outside** your polygons. This can be useful for highlighting areas, or for creating cartographic masks. When used with new shapeburst style, you can now produce output as shown in the image for this entry.
+![bild16](images/entries/884f1735cee30abc7024f6fc21756b8609770173.webp)
+### Funktion: Ny renderare för inverterade polygoner
+En ny renderare för polygonobjekt gör att du kan styla allt **utanför** polygonerna. Det är användbart för att framhäva områden eller skapa kartografiska masker. Tillsammans med den nya formtoningsstilen kan du skapa resultat som det som visas i bilden.
 
-**Note:** The new version of plugin mask helps to easily create mask layers from the current selection, label features only in those areas, and generate an automatic mask in Atlas map generation.
+**Obs!** Den nya versionen av insticksmodulen mask gör det enkelt att skapa masklager från det aktuella urvalet, etikettera objekt enbart i dessa områden och generera en automatisk mask när atlaskartor skapas.
 
-![image17](images/entries/b58dd06d363524d112de7a40748f599730c4276e.webp)
-### Feature: Saving and recovering styles with Spatialite layers
-In the previous version was possible to save style with postgres layers, now will be possible for Spatialite layers too. This functions allow to embed different styles inside a spatialite container simplifying sharing data and their presentation. A video tutorial of this funcionality can be found here <http://pvanb.wordpress.com/2014/05/15/saving-layer-styles-to-your-spatialite-database/>
+![bild17](images/entries/b58dd06d363524d112de7a40748f599730c4276e.webp)
+### Funktion: Spara och hämta stilar för SpatiaLite-lager
+I föregående version gick det att spara stilar för Postgres-lager. Nu går det även för SpatiaLite-lager. Du kan lagra flera stilar i en SpatiaLite-databas, vilket förenklar delning av data och deras presentation. En videohandledning finns på <http://pvanb.wordpress.com/2014/05/15/saving-layer-styles-to-your-spatialite-database/>
 
-![image18](images/entries/b52c9d3fab8a6281c0e8869702328521a2445994.webp)
+![bild18](images/entries/b52c9d3fab8a6281c0e8869702328521a2445994.webp)
 
 {{<content-end >}}

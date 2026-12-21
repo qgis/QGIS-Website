@@ -1,55 +1,54 @@
 - id: activeDevelopment
   translation: Aktiv utveckling
 - id: activeDevelopmentTip
-  translation: Detta är den öppna scenen för att ta emot nya funktioner.
+  translation: Detta är den öppna fasen då nya funktioner kan läggas till.
 - id: addToCalendar
-  translation: Lägg till i kalender
+  translation: Lägg till i kalendern
 - id: addYourLogoHere
-  translation: Lägg till din logotyp här?
+  translation: Vill du lägga till din logotyp här?
 - id: addYourMapHere
   translation: Lägg till din karta här!
 - id: advancedCartography
   translation: Avancerad kartografi
 - id: alreadyDonated
-  translation: Har du redan donerat? Dölj denna fråga
+  translation: Redan donerat? Dölj denna uppmaning
 - id: alternativeDownloads
-  translation: ''
+  translation: Alternativa nedladdningar
 - id: anOsgeoProject
-  translation: ''
+  translation: Ett OSGeo-projekt
 - id: annualInternationalConference
   translation: årlig internationell konferens
 - id: archive
   translation: Arkiv
 - id: availablePlatforms
-  translation: QGIS finns tillgänglig på Windows, macOS, Linux, Android och iOS.
+  translation: QGIS finns för Windows, macOS, Linux, Android och iOS.
 - id: becauseOfOurLicense
-  translation: Tack vare vår licens är QGIS en fri och öppen källkodsprogramvara,
-    för alltid.
+  translation: Tack vare vår licens är QGIS fri programvara med öppen källkod för
+    alltid.
 - id: changelogCount
-  translation: ''
+  translation: Visar {{ .Showing }} av {{ .Total }} funktioner
 - id: changelogFilterByCategory
-  translation: ''
+  translation: Filtrera efter kategori
 - id: changelogResetFilters
-  translation: ''
+  translation: Återställ filter
 - id: chooseYourLanguage
-  translation: Välj ditt språk
+  translation: Välj språk
 - id: codeOfConduct
   translation: Uppförandekod
 - id: commitRevision
-  translation: Commit-revision
+  translation: Incheckningsrevision
 - id: communityDevelopmentModel
-  translation: Vår modell för gemenskapsutveckling ger alla möjlighet att forma QGIS
+  translation: Vår gemensamma utvecklingsmodell ger alla möjlighet att forma QGIS
     framtid efter sina behov.
 - id: cookieNotice
-  translation: Vi använder kakor (cookies) 🍪. Detta förbättrar webbplatsens prestanda
-    och gör den mer effektiv. Genom att fortsätta använda denna webbplats godkänner
-    du våra
+  translation: Vi använder kakor 🍪. Det förbättrar webbplatsens prestanda och effektivitet.
+    Genom att fortsätta använda webbplatsen godkänner du vår
 - id: cookiePolicy
-  translation: cookie-policy
+  translation: kakpolicy
 - id: current
-  translation: Nuvarande
+  translation: Aktuell
 - id: currentVersion
-  translation: Nuvarande version heter QGIS %s '%s' och släpptes i %s.
+  translation: Den aktuella versionen är QGIS %s '%s' och gavs ut %s.
 - id: cursorLocation
   translation: Markörens position
 - id: days
@@ -57,155 +56,154 @@
 - id: developmentVersion
   translation: Utvecklingsversion
 - id: diversityStatement
-  translation: Mångfaldspolicy
+  translation: Mångfaldsdeklaration
 - id: donate
-  translation: Donate
+  translation: Donera
 - id: donateAndDownload
-  translation: Donera och ladda ner
+  translation: Donera och hämta
 - id: download
-  translation: Ladda ner
+  translation: Hämta
 - id: downloadDirectly
-  translation: Ladda ner direkt
+  translation: Hämta direkt
 - id: downloadQGISForYourPlatform
-  translation: Ladda ner QGIS för ditt operativsystem
+  translation: Hämta QGIS för din plattform
 - id: environmentalPolicy
   translation: Miljöpolicy
 - id: exploreQgis
   translation: Utforska QGIS
 - id: featureFreeze
-  translation: Versionsfrysning
+  translation: Funktionsfrysning
 - id: featureFreezeTip
-  translation: Under funktionsfrysningen accepteras inga nya funktioner, endast buggfixar
-    och kodrensningar.
+  translation: Under funktionsfrysningen godtas inga nya funktioner, bara felrättningar
+    och kodstädning.
 - id: featureInformation
   translation: Funktionsinformation
 - id: features
   translation: Funktioner
 - id: financiallySupportsUs
-  translation: Stöd oss finansiellt
+  translation: Stödjer oss ekonomiskt
 - id: findLocalGroups
-  translation: Hitta lokala användargrupper och stöd leverantörer.
+  translation: Hitta lokala användargrupper och supportleverantörer.
 - id: flagshipMembersThanks
-  translation: ''
+  translation: Särskilt tack till våra flaggskeppsmedlemmar
 - id: flagshipMembership
-  translation: Flaggskeppsmedlem
+  translation: Flaggskeppsmedlemskap
 - id: forever
   translation: för alltid
 - id: free
-  translation: Fri
+  translation: Gratis
 - id: freeAndOpenSource
-  translation: Fri och öppen källkod
+  translation: Fri programvara med öppen källkod
 - id: freeDownload
-  translation: Fri nedladdning
+  translation: Kostnadsfri nedladdning
 - id: future
   translation: Framtid
 - id: getInvolved
-  translation: Get involved
+  translation: Engagera dig
 - id: getItForIOS
-  translation: Skaffa det för iOS
+  translation: Hämta för iOS
 - id: getItForWindows
-  translation: Skaffa det för Windows
+  translation: Hämta för Windows
 - id: getItOnGitHub
-  translation: Skaffa det på GitHub
+  translation: Hämta på GitHub
 - id: getItOnGooglePlay
-  translation: Skaffa det på Google Play
+  translation: Hämta på Google Play
 - id: goToQgis
   translation: Gå till QGIS
 - id: goodies
-  translation: Goodies
+  translation: Roliga prylar
 - id: gotIt
-  translation: Jag fattar
+  translation: Jag förstår
 - id: governmentsAndEnterprises
   translation: Myndigheter och företag
 - id: growingTeams
   translation: Växande team
 - id: helpsEnsureLongTermSustainability
-  translation: Hjälper till att säkerställa vår långsiktiga hållbarhet
+  translation: Bidrar till vår långsiktiga hållbarhet
 - id: homepage
-  translation: Webbplats
+  translation: Startsida
 - id: hours
   translation: Timmar
 - id: initialRelease
-  translation: Initial utgåva
+  translation: Första utgåvan
 - id: initialReleaseTip
   translation: Våra stabila utgåvor skapas genom att vi regelbundet tar en utvecklingsversion
-    och ”härdar” den genom att fokusera enbart på buggfixar.
+    och stabiliserar den genom att enbart arbeta med felrättningar.
 - id: installersAvailable
   translation: Installationsprogram tillgängliga
 - id: installersAvailableTip
-  translation: Den exakta tiden mellan paketering och tillgänglighet för installationsprogram
-    varierar beroende på plattform, eftersom underhållsansvariga förbereder sina paket.
-    Se nedladdningssidorna för uppdateringar om tillgänglighet.
+  translation: Tiden mellan paketering och tillgängliga installationsprogram varierar
+    mellan plattformarna eftersom de ansvariga förbereder sina paket. Se nedladdningssidorna
+    för aktuell information om tillgängligheten.
 - id: intramapsRoam
   translation: IntraMaps Roam
 - id: joinConference1
   translation: Gå med i vår
 - id: joinConference2
-  translation: för att utforska framtiden för GIS.
+  translation: för att utforska framtidens GIS.
 - id: largeMembership
   translation: Stort medlemskap
 - id: latestInstallerForWindows
-  translation: ''
+  translation: Installationsprogram för senaste utgåvan (%s)
 - id: latestInstallerWithGridsForWindows
-  translation: ''
+  translation: Installationsprogram för senaste utgåvan med projektionsnät (%s)
 - id: latestPointReleaseTip
-  translation: Varje månad skapar vi en ny punktutgåva för vår senaste version. Dessa
-    utgåvor innehåller inga nya funktioner, endast buggfixar.
+  translation: Varje månad skapar vi en ny punktutgåva av den senaste versionen. Dessa
+    utgåvor innehåller inga nya funktioner, bara felrättningar.
 - id: latestRelease
-  translation: Senaste utgåva
+  translation: Senaste utgåvan
 - id: latestReleaseMacOS
-  translation: ''
+  translation: Senaste utgåvan för macOS (%s)
 - id: latestVersionForMacOS
-  translation: Vanlig version för macOS
+  translation: Ordinarie version för macOS
 - id: latestVersionForWindows
   translation: Senaste versionen för Windows (%s)
 - id: latestVersionForWindowsQt6
-  translation: Senaste versionen för Windows (%s) med Qt6 (experimentell)
+  translation: Senaste versionen för Windows (%s) med Qt 6 (experimentell)
 - id: learnHowPeopleSolveProblems
-  translation: Lär dig hur människor runt om i världen löser problem med QGIS.
+  translation: Lär dig hur människor världen över löser problem med QGIS.
 - id: learnMore
-  translation: Lär dig mer
+  translation: Läs mer
 - id: license
   translation: Licens
 - id: liveDemos
-  translation: Live-demonstrationer
+  translation: Livedemonstrationer
 - id: loading
-  translation: Laddar...
+  translation: Läser in ...
 - id: longTermBuilds
-  translation: De långsiktiga versionerna erbjuder för närvarande %s’%s’. Långsiktiga
-    versioner (LTR) är avsedda för dem som värdesätter stabilitet framför de senaste
-    funktionerna. Om du är osäker på vilken version som passar dig bäst, ladda ner
-    LTR.
+  translation: De aktuella långtidsbyggena tillhandahåller %s ”%s”. Långtidsversioner
+    (LTR) är avsedda för dem som prioriterar stabilitet framför de senaste funktionerna.
+    Om du är osäker på vilken version som passar dig bäst, hämta LTR.
 - id: longTermRelease
-  translation: Långsiktig utgåva (LTR)
+  translation: Långtidsversion (LTR)
 - id: longTermVersionForMacOS
-  translation: Långsiktig version för macOS
+  translation: Långtidsversion för macOS
 - id: longTermVersionForWindows
-  translation: Långsiktig version för Windows (%s %s)
+  translation: Långtidsversion för Windows (%s %s)
 - id: longTermVersionForWindowsQt6
-  translation: Långsiktig version för Windows (%s) med Qt6 (experimentell)
+  translation: Långtidsversion för Windows (%s) med Qt 6 (experimentell)
 - id: ltrInstallerForWindows
-  translation: ''
+  translation: Installationsprogram för långtidsversionen (%s %s)
 - id: ltrInstallerWithGridsForWindows
-  translation: ''
+  translation: Installationsprogram för långtidsversionen med projektionsnät (%s %s)
 - id: ltrReleaseMacOS
-  translation: ''
+  translation: Långtidsversion för macOS (%s %s)
 - id: magnetLink
-  translation: ''
+  translation: Magnet
 - id: mapEast
-  translation: Karta öst
+  translation: Karta öster
 - id: mapNorth
   translation: Karta norr
 - id: mapSouth
-  translation: Karta syd
+  translation: Karta söder
 - id: mapWest
-  translation: Karta väst
+  translation: Karta väster
 - id: menuAllNews
   translation: Alla nyheter
 - id: menuAnnualGeneralMeetings
   translation: Årsmöten
 - id: menuAnnualReports
-  translation: Årliga rapporter
+  translation: Årsrapporter
 - id: menuArchLinux
   translation: Arch Linux
 - id: menuArchive
@@ -215,7 +213,7 @@
 - id: menuBlog
   translation: Blogg
 - id: menuBooks
-  translation: Books
+  translation: Böcker
 - id: menuBrandGuidelines
   translation: Varumärkesriktlinjer
 - id: menuBugReporting
@@ -223,21 +221,21 @@
 - id: menuCaseStudies
   translation: Fallstudier
 - id: menuCertificationProgramme
-  translation: Certification Programme
+  translation: Certifieringsprogram
 - id: menuCharter
-  translation: Avdelning
+  translation: Stadgar
 - id: menuCommercialSupport
   translation: Kommersiell support
 - id: menuCommunicationChannels
   translation: Kommunikationskanaler
 - id: menuCommunity
-  translation: Community
+  translation: Gemenskap
 - id: menuContactAndSupport
-  translation: Contact and Support
+  translation: Kontakt och support
 - id: menuContainerImages
-  translation: Container-avbildningar
+  translation: Behållaravbilder
 - id: menuContributorCredits
-  translation: Tack till
+  translation: Tack till bidragsgivarna
 - id: menuContributorRequirements
   translation: Krav på bidragsgivare
 - id: menuDebianUbuntu
@@ -245,13 +243,13 @@
 - id: menuDocumentation
   translation: Dokumentation
 - id: menuDonate
-  translation: Donate
+  translation: Donera
 - id: menuDonors
   translation: Donatorer
 - id: menuDownload
-  translation: Ladda ner
+  translation: Hämta
 - id: menuFAQ
-  translation: FAQ
+  translation: Vanliga frågor
 - id: menuFedora
   translation: Fedora
 - id: menuFinance
@@ -263,11 +261,11 @@
 - id: menuFunding
   translation: Finansiering
 - id: menuGetInvolved
-  translation: Get involved
+  translation: Engagera dig
 - id: menuGitHubSponsors
-  translation: GitHub-sponsorer
+  translation: GitHub Sponsors
 - id: menuGoodies
-  translation: Goodies
+  translation: Roliga prylar
 - id: menuInfrastructure
   translation: Infrastruktur
 - id: menuInstallationGuide
@@ -277,7 +275,7 @@
 - id: menuLinux
   translation: Linux
 - id: menuLocalUserGroups
-  translation: Local User Groups
+  translation: Lokala användargrupper
 - id: menuMacOSX
   translation: Mac OS X / macOS
 - id: menuMacPorts
@@ -287,13 +285,13 @@
 - id: menuMandriva
   translation: Mandriva
 - id: menuMaps
-  translation: Maps
+  translation: Kartor
 - id: menuMeetings
   translation: Möten
 - id: menuMembers
   translation: Medlemmar
 - id: menuMembersBlogs
-  translation: Medlemsbloggar
+  translation: Medlemmarnas bloggar
 - id: menuMembership
   translation: Medlemskap
 - id: menuNixOS
@@ -301,11 +299,11 @@
 - id: menuOGCCertification
   translation: OGC-certifiering
 - id: menuOfflineStandaloneInstallers
-  translation: Offline-installationsprogram (fristående)
+  translation: Offlineinstallationsprogram (fristående)
 - id: menuOldReleases
   translation: Äldre utgåvor
 - id: menuOnlineOSGeo4WInstaller
-  translation: Online-installationsprogram (OSGeo4W)
+  translation: Onlineinstallationsprogram (OSGeo4W)
 - id: menuOpenBSD
   translation: OpenBSD
 - id: menuOverview
@@ -315,33 +313,33 @@
 - id: menuPerformance
   translation: Prestanda
 - id: menuPlugins
-  translation: Insticksprogram
+  translation: Insticksmoduler
 - id: menuProject
   translation: Projekt
 - id: menuProjectOrganisation
   translation: Projektorganisation
 - id: menuQGISDeveloperMeetings
-  translation: Utvecklarkonferanser för QGIS
+  translation: QGIS utvecklarmöten
 - id: menuQGISFoundation
-  translation: QGIS Foundation
+  translation: QGIS-stiftelsen
 - id: menuQGISMetrics
-  translation: QGIS Metrics
+  translation: QGIS-statistik
 - id: menuQGISTestingWarning
-  translation: QGIS-testvarning
+  translation: Varning för QGIS testing
 - id: menuQGISUC
-  translation: ''
+  translation: QGIS användarkonferens
 - id: menuQGISUserMeetings
-  translation: QGIS Användarträffar
+  translation: QGIS användarmöten
 - id: menuReimbursementsForDeveloperMeetings
   translation: Ersättning för utvecklarmöten
 - id: menuReports
   translation: Rapporter
 - id: menuResources
-  translation: Resources
+  translation: Resurser
 - id: menuResourcesHub
-  translation: Resources Hub
+  translation: Resurscenter
 - id: menuRoadmap
-  translation: Roadmap
+  translation: Färdplan
 - id: menuSUSEOpenSUSE
   translation: SUSE / openSUSE
 - id: menuScreenshots
@@ -355,23 +353,23 @@
 - id: menuStackExchange
   translation: StackExchange
 - id: menuTesting
-  translation: Testar
+  translation: Testning
 - id: menuUserGroupList
-  translation: ''
+  translation: Grupplista
 - id: menuUserGroupMap
-  translation: ''
+  translation: Gruppkarta
 - id: menuVisualChangelogs
   translation: Visuella ändringsloggar
 - id: menuWindows
   translation: Windows
 - id: merginMapsPlatforms
-  translation: Mergin Maps mobilapp (tillgänglig för Android-, iOS- och Windows-enheter)
+  translation: Mergin Maps mobilapp (för Android, iOS och Windows-enheter)
 - id: metalinkFile
-  translation: ''
+  translation: Metalink
 - id: minutes
   translation: Min.
 - id: monthly
-  translation: Månatligen
+  translation: Månadsvis
 - id: newer
   translation: Nyare
 - id: news
@@ -383,7 +381,9 @@
 - id: offlineInstallers
   translation: Offline-installationsprogram (fristående)
 - id: offlineInstallersDescription
-  translation: ''
+  translation: Dessa installationsprogram är avsedda för användare som enkelt vill
+    dela nedladdningen, till exempel via ett USB-minne eller en nätverksutdelning.
+    Observera att installationsprogrammen ovan saknar de valfria projektionsnäten.
 - id: older
   translation: Äldre
 - id: oneTime
@@ -446,29 +446,29 @@
 - id: reportIssue
   translation: Problem med denna webbplats? Rapportera fel här 🐙
 - id: richBoxGithubLink
-  translation: ''
+  translation: Visa på GitHub
 - id: searchAllTags
-  translation: ''
+  translation: alla taggar
 - id: searchClose
-  translation: ''
+  translation: Stäng sökningen
 - id: searchHint
-  translation: ''
+  translation: Tryck på Retur för att söka, Esc för att stänga
 - id: searchNoResults
-  translation: ''
+  translation: Inga träffar
 - id: searchPlaceholder
   translation: Sök
 - id: searchPrompt
-  translation: ''
+  translation: Ange ett ord eller en fras ovan eller se
 - id: searchResults
   translation: Sökresultat
 - id: searchResultsCount
-  translation: ''
+  translation: matchande avsnitt
 - id: searchTitle
-  translation: ''
+  translation: Sök på QGIS webbplats
 - id: seconds
   translation: S
 - id: seeAllSustainingMembers
-  translation: ''
+  translation: Se alla våra stödmedlemmar
 - id: skipToDownload
   translation: Hoppa över det och gå till nedladdningar
 - id: spatialAnalysis
@@ -482,11 +482,11 @@
 - id: supportFromVolunteerCommunity
   translation: Stöd från vår volontärgemenskap
 - id: thirdPartyTouchOptimizedApps
-  translation: Tredjepartsappar optimerade för pekskärm
+  translation: Beröringsanpassade appar från tredje part
 - id: torrentFile
-  translation: ''
+  translation: Torrent
 - id: upToDateDocumentation
-  translation: Uppdaterad dokumentation
+  translation: Aktuell dokumentation
 - id: usedBy
   translation: Används av
 - id: userGroupsClose
@@ -494,79 +494,79 @@
 - id: userGroupsColumnContacts
   translation: Kontakter
 - id: userGroupsColumnContinent
-  translation: ''
+  translation: Världsdel
 - id: userGroupsColumnCountry
   translation: Land
 - id: userGroupsColumnLogo
-  translation: ''
+  translation: Logotyp
 - id: userGroupsColumnName
   translation: Grupp
 - id: userGroupsColumnSince
-  translation: ''
+  translation: Sedan
 - id: userGroupsContact
-  translation: ''
+  translation: 'Kontakt: {{ .Names }}'
 - id: userGroupsContinentAfrica
-  translation: ''
+  translation: Afrika
 - id: userGroupsContinentAsia
-  translation: ''
+  translation: Asien
 - id: userGroupsContinentEurope
-  translation: ''
+  translation: Europa
 - id: userGroupsContinentGlobal
-  translation: ''
+  translation: Världen över
 - id: userGroupsContinentNorthAmerica
-  translation: ''
+  translation: Nordamerika
 - id: userGroupsContinentOceania
-  translation: ''
+  translation: Oceanien
 - id: userGroupsContinentSouthAmerica
-  translation: ''
+  translation: Sydamerika
 - id: userGroupsCount
-  translation: ''
+  translation: Visar {{ .Showing }} av {{ .Total }} användargrupper
 - id: userGroupsDisplayMode
-  translation: ''
+  translation: Visningsläge
 - id: userGroupsFilterByContinent
-  translation: ''
+  translation: Filtrera efter världsdel
 - id: userGroupsFilterByThisContinent
-  translation: ''
+  translation: Visa bara grupper i denna världsdel
 - id: userGroupsGridView
-  translation: ''
+  translation: Rutnätsvy
 - id: userGroupsIncludeInactive
-  translation: ''
+  translation: Inkludera grupper som inte längre är aktiva
 - id: userGroupsMapDisplay
-  translation: ''
+  translation: Kartvisning
 - id: userGroupsMapFlat
-  translation: ''
+  translation: Platt karta
 - id: userGroupsMapGlobe
-  translation: ''
+  translation: Globvy
 - id: userGroupsMapLoadError
-  translation: ''
+  translation: Det gick inte att läsa in kartan. Uppdatera sidan och försök igen.
 - id: userGroupsMapLoading
-  translation: ''
+  translation: Läser in kartan
 - id: userGroupsNoResultsHint
-  translation: ''
+  translation: Prova ett annat namn eller land, eller återställ filtren.
 - id: userGroupsNoResultsTitle
-  translation: ''
+  translation: Inga användargrupper matchar sökningen
 - id: userGroupsRemoved
-  translation: ''
+  translation: Inaktiv sedan {{ .Year }}
 - id: userGroupsResetFilters
-  translation: ''
+  translation: Återställ filter
 - id: userGroupsSearchLabel
-  translation: ''
+  translation: Sök användargrupper
 - id: userGroupsSearchPlaceholder
-  translation: ''
+  translation: Brasilien, QGIS Sverige eller ett kontaktnamn
 - id: userGroupsSince
-  translation: ''
+  translation: Sedan {{ .Year }}
 - id: userGroupsStatCountries
-  translation: ''
+  translation: Länder
 - id: userGroupsStatGroups
-  translation: ''
+  translation: Aktiva grupper
 - id: userGroupsSuggestChange
-  translation: ''
+  translation: Föreslå en ändring
 - id: userGroupsSuggestChangeHint
-  translation: ''
+  translation: Saknas din grupp eller behöver uppgifterna uppdateras?
 - id: userGroupsTableView
   translation: Tabellvy
 - id: userGroupsVisitWebsite
-  translation: ''
+  translation: Besök webbplatsen
 - id: vectorAndRasterFormats
   translation: Vektor- och rasterformat
 - id: vectorEditing
@@ -576,5 +576,5 @@
 - id: visualStyleGuide
   translation: Visuell stilguide
 - id: windows64BitOnly
-  translation: ⚠️ Sedan QGIS 3.20 levererar vi endast körbara filer för 64-bitars
-    Windows.
+  translation: ⚠️ Sedan QGIS 3.20 tillhandahåller vi bara 64-bitars körbara filer
+    för Windows.

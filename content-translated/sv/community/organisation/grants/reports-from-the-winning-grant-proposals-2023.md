@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: lokal
   render: länk
 date: '2024-05-04'
-description: With the QGIS Grant Programme 2023, we were able to support four proposals
-  in the first round and an additional…
+description: Med QGIS bidragsprogram 2023 kunde vi stödja fyra förslag i den första
+  omgången och ytterligare …
 externalLink: https://blog.qgis.org/2024/05/04/reports-from-the-winning-grant-proposals-2023/
-title: Reports from the winning grant proposals 2023
+title: Rapporter om beviljade bidragsförslag 2023
 
 ---

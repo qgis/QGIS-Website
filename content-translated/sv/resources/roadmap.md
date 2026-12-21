@@ -11,10 +11,10 @@ type: page
 {{<rich-box-start id="binary-availability" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-#### About these dates and binary availability
-The dates below are **source code** release dates. Binary installers are built by the platform maintainers and normally follow soon after, usually within a few days.
+#### Om datumen och tillgången till binärpaket
+Datumen nedan gäller utgivning av **källkod**. Binära installationsprogram byggs av plattformsansvariga och kommer normalt några dagar senare.
 
-Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{< param "release" >}}**. Please see the [download page]({{< ref "download" >}}).
+Tillgängliga binärpaket just nu är **LTR {{< param "ltrrelease" >}}** och **senaste {{< param "release" >}}**. Se [nedladdningssidan]({{< ref "download" >}}).
 
 {{<rich-content-end >}}
 
@@ -22,57 +22,57 @@ Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{
 
 {{<roadmap >}}
 
-{{<button class="is-primary1 is-rounded" link="https://qgis.org/schedule.ics" text="Prenumerera på färdplanen iCalendar" >}}
+{{<button class="is-primary1 is-rounded" link="https://qgis.org/schedule.ics" text="Prenumerera på färdplanen i iCalendar-format" >}}
 
-Utgåvor och utveckling av QGIS följer ett tidsbaserat schema (roadmap).
-- Även versionsnummer (2.18, 3.2 etc) är releaseversioner.
-- Udda versionsnummer (2.99, 3.1 etc) är utvecklingsversioner.
+Utgåvor och utveckling av QGIS följer ett tidsbaserat schema (färdplan).
+- Jämna versionsnummer (2.18, 3.2 osv.) betecknar utgåvor.
+- Udda versionsnummer (2.99, 3.1 osv.) betecknar utvecklingsversioner.
 
-En ny release kommer att ske var fjärde månad. Under de första tre månaderna sker nyutveckling. Under den sista månaden före en release fryses utvecklingen och den sista månaden används för testning, buggfixning, översättning och förberedelser inför releasen. När releasen sker skapas en gren med ett jämnt versionsnummer och mastergrenen går vidare till nästa udda version. Efter releasen skickas en uppmaning om paketering ut.
+En ny utgåva kommer var fjärde månad. Under de första tre månaderna utvecklas nya funktioner. Den sista månaden före utgivningen fryses funktionerna och tiden används för testning, felrättning, översättning och förberedelser. Vid utgivningen skapas en gren med ett jämnt utgåvenummer och master-grenen går vidare till nästa udda version. Efter utgivningen efterfrågas paket.
 
-Var tredje release (från och med 2.8) är en långtidsrelease (LTR) som underhålls tills nästa långtidsrelease inträffar.
+Var tredje utgåva (med början vid 2.8) är en långtidsversion (LTR) som underhålls tills nästa långtidsversion kommer.
 ## Utvecklingsfas
-I utvecklingsfasen arbetar utvecklarna med att lägga till nya funktioner för nästa release. Tidiga användare kan använda de nattliga builds som vi har för alla större plattformar för att se hur utvecklingen fortskrider, göra preliminära tester och skicka in felrapporter och tankar som kan hjälpa till med utvecklingen.
-## Versionsfrysning
-I fasen för funktionsfrysning tillåts inte nya funktioner längre och allas fokus flyttas från att förbättra QGIS till att stabilisera det. Detta förvandlar också de nattliga builds effektivt till [prereleases] (#qgis-prereleases).
+Under utvecklingsfasen arbetar utvecklarna med nya funktioner för nästa utgåva. Tidiga användare kan använda de nattliga byggen som finns för alla större plattformar för att följa utvecklingen, göra preliminära tester och bidra med felrapporter och synpunkter.
+## Funktionsfrysning
+Under funktionsfrysningen får inga nya funktioner läggas till och arbetet övergår från att förbättra QGIS till att stabilisera det. De nattliga byggen blir då i praktiken [förhandsversioner](#qgis-prereleases).
 
-**Användare** bör påbörja omfattande tester av dessa prereleaser i sin miljö för att verifiera att det inte finns några problem som de inte vill se i den kommande releasen. Alla sådana problem bör rapporteras (se [Buggar, funktioner och problem]({{< ref "resources/support/bug-reporting" >}})). Allt som går obemärkt förbi kommer också att hamna i nästa version. Endast i händelse av allvarliga problem kommer bakåtporter till en senaste version att ske. Därför är det mycket viktigt att testa prereleaser och rapportera problem.
+**Användare** bör börja testa dessa förhandsversioner grundligt i sin miljö för att upptäcka problem som de inte vill ha i den kommande utgåvan. Alla sådana problem bör rapporteras (se [Fel, funktioner och ärenden]({{< ref "resources/support/bug-reporting" >}})). Allt som förblir oupptäckt följer med till nästa utgåva. Endast vid allvarliga problem görs bakåtporteringar till en aktuell utgåva. Därför är det mycket viktigt att testa förhandsversionerna och rapportera problem.
 
-Under funktionsfrysningen övervakar **utvecklarna** buggtrackern och börjar arbeta med att åtgärda de rapporterade problemen och uppdaterar den **visuella ändringsloggen** med de funktioner som de har lagt till.
+Under funktionsfrysningen bevakar **utvecklarna** felhanteraren, börjar rätta rapporterade problem och uppdaterar den **visuella ändringsloggen** med funktionerna de lagt till.
 
-När funktionsfrysningen inleds kommer översättningsfilerna att uppdateras så att **översättare** kan påbörja sitt arbete. Observera att detta kan vara en stegvis process eftersom buggfixar fortfarande kan medföra ändringar i översättningssträngarna, även om funktionerna är frysta.
+När funktionsfrysningen börjar uppdateras översättningsfilerna så att **översättarna** kan börja arbeta. Detta kan ske stegvis eftersom felrättningar fortfarande kan ändra översättningssträngar trots att funktionerna är frysta.
 
-Två veckor före lanseringen inleds en hård frysning, varefter endast korrigeringar av allvarliga problem och regressioner som införts efter funktionsfrysningen tillåts.
+Två veckor före utgivningen inleds en strikt frysning. Därefter tillåts bara rättningar av allvarliga problem och regressioner som införts efter funktionsfrysningen.
 
-Release manager meddelar detta vid feature freeze.
-## Version
-På datum för större och mindre releaser skapas release-grenen och releasen taggas och tar balls förbereds. Point-releaser taggas bara och tar balls skapas.
+Utgåveansvarig meddelar detta vid funktionsfrysningen.
+## Utgåva
+På datumen för huvud- och mindre utgåvor skapas utgåvegrenen, utgåvan taggas och tar-arkiv förbereds. För punktutgåvor skapas bara taggar och tar-arkiv.
 
-Packarna meddelas att packningen kan påbörjas.
+Paketbyggarna får besked om att paketeringen kan börja.
 
-När vissa paket är tillgängliga kan lanseringen meddelas och webbplatsen uppdateras i enlighet med detta.
-## Släppschema
-The schedule is aligned to produce roughly the same dates for each year given our four-monthly releases with LTRs entering the LTR repo in late february.
+När några paket finns tillgängliga kan utgåvan tillkännages och webbplatsen uppdateras.
+## Utgivningsschema
+Schemat är anpassat för ungefär samma datum varje år, med utgåvor var fjärde månad och LTR-versioner som förs in i LTR-förrådet i slutet av februari.
 
-Från och med 2.12 är utvecklingsfasen alltid 12 veckor och frysningsfasen är minst 5 veckor. Remainders används för att förlänga frysningsfasen för LTR-utgåvor.
+Efter 2.12 är utvecklingsfasen alltid 12 veckor och frysningsfasen minst 5 veckor. Återstående tid används för att förlänga frysningsfasen för LTR-utgåvor.
 
-Punktutgåvor kommer att ske varje månad på den senaste utgåveförgreningen, om det finns backports. Från och med utgåva 3.28 görs punktutgåvor endast med nya senaste utgåvor.
+Punktutgåvor kommer varje månad på den senaste utgåvegrenen om det finns bakåtporteringar. Från och med 3.28 görs punktutgåvor bara i samband med nya senaste utgåvor.
 
-Under de första fyra månaderna efter utgivningen är en ny LTR också den aktuella LR. Under denna fas ersätter den nya LTR inte den tidigare LTR i LTR-arkivet. Detta sker så snart en ny LR har släppts.
+Under de första fyra månaderna efter utgivningen är en ny LTR också aktuell LR. Under denna fas ersätter den nya LTR-versionen inte föregående LTR i LTR-förråden. Det sker så snart en ny LR ges ut.
 
-Detta schema finns även tillgängligt som ["iCalendar"] (https://qgis.org/schedule.ics).
+Schemat finns också som [iCalendar](https://qgis.org/schedule.ics).
 ### Schema
 {{< csv-table file="csv/schedule.csv" />}}
 ### Händelseförklaring
 | Förkortning | Beskrivning |
 | --- | --- |
-| LTR | Långsiktig utgåva, början på en ny utvecklingsfas |
-| LR | Regelbunden lansering, början på ny utvecklingsfas |
-| FF | Funktionsfrysning, slutet av utvecklingsfasen |
-| PR | Punktutgåva för senaste utgåva och LTR-förgrening |
+| LTR | Långtidsversion, början på en ny utvecklingsfas |
+| LR | Ordinarie utgåva, början på en ny utvecklingsfas |
+| FF | Funktionsfrysning, slutet på utvecklingsfasen |
+| PR | Punktutgåva av den senaste utgåvan och LTR-grenen |
 | EPR | Extra punktutgåva |
-| <span class="rm-current"> current </span> | <span class="rm-current"> currently supported releases: {{< param "ltrrelease" >}} and {{< param "release" >}} </span> |
-| <span class="rm-next"> next </span> | <span class="rm-next"> next releases </span> |
+| <span class="rm-current"> aktuell </span> | <span class="rm-current"> utgåvor som stöds nu: {{< param "ltrrelease" >}} and {{< param "release" >}} </span> |
+| <span class="rm-next"> nästa </span> | <span class="rm-next"> nästa releases </span> |
 
 ## Plats för förhandsversioner/nattliga byggen{#qgis-prereleases }
 | Plattform | Plats |

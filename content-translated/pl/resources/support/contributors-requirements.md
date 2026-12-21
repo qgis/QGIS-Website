@@ -8,30 +8,30 @@ type: page
 ---
 {{<content-start >}}
 # Wymagania dla współtwórców
-## Requirements for new contributors
-We welcome new contributors to our community - we want you to use QGIS as a platform for doing your work - and we believe that QGIS is a great platform for that. In order to contribute code, patches, or documentation to the QGIS project, all developers/team members must:
-- Abide by the [Social Contract](#social-contract).
-- Be familiar with the development process and the reference material available in the [Developers Guide for QGIS](https://docs.qgis.org/testing/en/docs/developers_guide/index.html), and the [CODING document](https://github.com/qgis/QGIS/blob/master/CONTRIBUTING.md) in the root of the QGIS Sources.
-- Ensure that all code committed to the repository is unencumbered and compatible with the [QGIS license]({{< relref "license" >}}), GNU Public License (GPL) Version 2 or any later version.
-- Not use or include any code that will cause a trademark or patent infringement. If you are unsure, ask on the [developer mailing list]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) or contact a [Project Steering Committee]({{< relref "community/organisation/#project-steering-committee" >}}) member.
-- Join the [qgis-developer mailing list]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) and contribute to discussions
-- These requirements apply to both developers desiring commit privileges and those that submit patches.
-- Read and agree to the [Code of Conduct]({{< relref "conduct" >}}).
-- Read and agree to the [Coding Standards](https://docs.qgis.org/testing/en/docs/developers_guide/codingstandards.html).
-- Read and agree to the [Diversity statement]({{< relref "diversity" >}}).
-- Agree to these requirements by sending an email to the [qgis-developer mailing list]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) stating agreement.
+## Wymagania dla nowych współtwórców
+Witamy nowych współtwórców w naszej społeczności - chcemy, aby QGIS służył wam jako platforma do pracy - i wierzymy, że świetnie się do tego nadaje. Aby wnosić kod, poprawki lub dokumentację do projektu QGIS, wszyscy programiści i członkowie zespołu muszą:
+- Przestrzegać [umowy społecznej](#social-contract).
+- Znać proces rozwoju oprogramowania oraz materiały referencyjne dostępne w [podręczniku programisty QGIS](https://docs.qgis.org/testing/en/docs/developers_guide/index.html) i [dokumencie CODING](https://github.com/qgis/QGIS/blob/master/CONTRIBUTING.md) znajdującym się w katalogu głównym kodu źródłowego QGIS.
+- Dopilnować, aby cały kod zatwierdzany w repozytorium był wolny od obciążeń prawnych i zgodny z [licencją QGIS]({{< relref "license" >}}), GNU Public License (GPL) w wersji 2 lub dowolnej późniejszej.
+- Nie używać ani nie dołączać żadnego kodu, który narusza prawa do znaków towarowych lub prawa patentowe. W razie wątpliwości zapytaj na [liście dyskusyjnej programistów]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) lub skontaktuj się z członkiem [Komitetu Sterującego Projektu]({{< relref "community/organisation/#project-steering-committee" >}}).
+- Zapisać się na [listę dyskusyjną qgis-developer]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) i uczestniczyć w dyskusjach
+- Wymagania te dotyczą zarówno programistów ubiegających się o uprawnienia do zatwierdzania zmian, jak i tych, którzy przesyłają poprawki.
+- Przeczytać i zaakceptować [kodeks postępowania]({{< relref "conduct" >}}).
+- Przeczytać i zaakceptować [standardy kodowania](https://docs.qgis.org/testing/en/docs/developers_guide/codingstandards.html).
+- Przeczytać i zaakceptować [deklarację dotyczącą różnorodności]({{< relref "diversity" >}}).
+- Zaakceptować te wymagania, wysyłając e-mail z potwierdzeniem zgody na [listę dyskusyjną qgis-developer]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}).
 
-## Social Contract
-QGIS is a collaborative project. As an open source project we hope for and encourage participation and code contributions from interested parties. However in order to maintain high standards we encourage you to participate in the project according to the following social contract:
-- To be polite to all members of the project
-- To ensure any code you submit via a patch or commit to source control is properly documented
-- To ensure any code you submit via a patch or commit to source control is compliant with our CodingStandards
-- Not to submit any code without having permission to submit that code
-- Not to submit any code that violates the GNU Public License
-- To follow the [Contributor Requirements](#contributor-requirements) mentioned above
-- To ensure (to the best of your ability) that any commits you make to git leave the repository in a compilable state
-- To ensure that any new class added to the source is accompanied by a test unit
-- To carry out appropriate tests before committing new code to the repository
-- To smile, laugh and crack a joke once in a while - we are all here to have fun!
+## Umowa społeczna
+QGIS to projekt tworzony wspólnie. Jako projekt otwartego oprogramowania liczymy na udział zainteresowanych osób i ich wkład w kod oraz zachęcamy do takiego zaangażowania. Aby jednak utrzymać wysokie standardy, zachęcamy do udziału w projekcie zgodnie z następującą umową społeczną:
+- Odnosić się uprzejmie do wszystkich członków projektu
+- Zadbać o to, by każdy kod przesyłany w postaci poprawki lub zatwierdzany w systemie kontroli wersji był odpowiednio udokumentowany
+- Zadbać o to, by każdy kod przesyłany w postaci poprawki lub zatwierdzany w systemie kontroli wersji był zgodny z naszymi standardami kodowania
+- Nie przesyłać żadnego kodu bez uprawnienia do jego przesłania
+- Nie przesyłać żadnego kodu naruszającego warunki licencji GNU Public License
+- Przestrzegać wspomnianych wyżej [wymagań dla współtwórców](#contributor-requirements)
+- Zadbać (w miarę swoich możliwości) o to, by po każdym commicie w git kod w repozytorium nadal dawał się skompilować
+- Zadbać o to, by każdej nowej klasie dodanej do kodu źródłowego towarzyszył test jednostkowy
+- Przeprowadzać odpowiednie testy przed zatwierdzeniem nowego kodu w repozytorium
+- Uśmiechać się, śmiać i od czasu do czasu zażartować - wszyscy jesteśmy tu po to, by dobrze się bawić!
 
 {{<content-end >}}

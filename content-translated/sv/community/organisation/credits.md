@@ -8,14 +8,14 @@ type: page
 ---
 {{<content-start >}}
 # Tack till
-Individuals, institutions and firms who contributed code to QGIS can let people know about their contribution by:
-* adding a short note on the commit itself (something like “Funded by …); please keep wording to an absolute minimum
-* adding a note to the changelog for the first version where the code has been incorporated, of the type:
+Personer, institutioner och företag som har bidragit med kod till QGIS kan berätta om sitt bidrag genom att
+* lägga till en kort notis i själva incheckningen (i stil med ”Finansierat av …”). Håll formuleringen så kort som möjligt.
+* lägga till en notis i ändringsloggen för den första version som innehåller koden, av typen
 
 ```
 This feature was funded by: Olmiomland <http://olmiomland.ol>
 This feature was developed by: Chuck Norris <http://chucknorris.kr>
 ```
-If you have questions, feel free to contact us: [psc@qgis.org](mailto:psc@qgis.org)
+Om du har frågor är du välkommen att kontakta oss på [psc@qgis.org](mailto:psc@qgis.org)
 
 {{<content-end >}}

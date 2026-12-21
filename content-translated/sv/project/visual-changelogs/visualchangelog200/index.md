@@ -4,314 +4,314 @@ draft: false
 releaseDate: '2013-09-09'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 2.0
+title: Ändringslogg för QGIS 2.0
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.0{#changelog20 }
-Release date: 2013-09-09
+# Ändringslogg för QGIS 2.0{#changelog20 }
+Utgivningsdatum: 2013-09-09
 
 {{<table-of-contents >}}
 ## Analysverktyg
-### Feature: Processing Commander
-For quick access to geoprocessing functionality, just launch the processing commander (Ctrl + Alt + M) and start typing the name of the tool you are looking for. Commander will show you the available options and launch them for you. No more searching through menus to find tools. They are now right at your fingertips.
+### Funktion: Kommandofält för bearbetning
+För snabb åtkomst till verktygen för geobearbetning startar du Processing Commander (Ctrl + Alt + M) och börjar skriva namnet på verktyget du söker. Commander visar tillgängliga alternativ och startar det du väljer. Du slipper leta efter verktyg i menyerna och får dem direkt till hands.
 
-![image1](images/processing_commander_2.png)
-### Funktion: Förbättringar i insticksprogrammet för intensitetskartor
-The heatmap plugin has seen numerous improvements and optimisations, resulting in much faster creation of heatmaps. Additionally, you now have the choice of which kernel function is used to create the heatmap.
+![bild1](images/processing_commander_2.png)
+### Funktion: Förbättringar av värmekartans insticksmoduler
+Insticksmodulen för värmekartor har fått många förbättringar och optimeringar som gör att värmekartorna skapas mycket snabbare. Dessutom kan du nu välja vilken kärnfunktion som används för att skapa värmekartan.
 
-![image2](images/Selection_027.png)
-### Feature: Processing Support
-The SEXTANTE project has been ported to and incorporated into QGIS as core functionality. SEXTANTE has been renamed to \'Processing\' and introduces a new menu in QGIS from where you can access a rich toolbox of spatial analysis tools. The processing toolbox has incredibly rich functionality - with a python programming API allowing you to easily add new tools, and hooks to provide access to analysis capabilities of many popular open source tools such as GRASS, OTB, SAGA etc.
+![bild2](images/Selection_027.png)
+### Funktion: Stöd för bearbetning
+Projektet SEXTANTE har porterats till QGIS och införlivats som en kärnfunktion. SEXTANTE har bytt namn till ”Processing” och har fått en ny meny i QGIS med tillgång till en omfattande verktygslåda för rumslig analys. Verktygslådan har ett mycket omfattande funktionsutbud med ett programmeringsgränssnitt i Python som gör det enkelt att lägga till verktyg och anslutningar till analysfunktioner i populära verktyg med öppen källkod som GRASS, OTB och SAGA.
 
-![image3](images/Selection_028.png)
-### Feature: Processing Modeller
-One of the great features of the new processing framework is the ability to combine the tools graphically. Using the **Processing Modeller**, you can build up complex analysis from a series of small single purpose modules. You can save these models and then use them as building blocks in even more complex models. Awesome power integrated right into QGIS and very easy to use!
+![bild3](images/Selection_028.png)
+### Funktion: Bearbetningsmodellör
+En av de stora fördelarna med det nya bearbetningsramverket är att verktygen kan kombineras grafiskt. Med **Processing Modeller** kan du bygga upp komplexa analyser av en serie små moduler med var sin uppgift. Du kan spara modellerna och använda dem som byggstenar i ännu mer komplexa modeller. Mycket kraft har byggts in direkt och det är enkelt att använda!
 
-![image4](images/Processing_modeler_029.png)
-## Applikations- och Projektalternativ
-### Feature: Define default startup project and project templates
-With QGIS 2.0 you can specify what QGIS should do when it starts: `New Project` (legacy behaviour, starts with a blank project), `Most recent` (when you start QGIS it will load the last project you worked on), `Specific` (always load a specific project when QGIS starts). You can use the project template directory to specify where your template projects should be stored. Any project that you store in that directory will be available for use as a template when invoking the `Project --> New from template` menu.
+![bild4](images/Processing_modeler_029.png)
+## Program- och projektalternativ
+### Funktion: Ange standardprojekt vid start och projektmallar
+I QGIS 2.0 kan du ange vad QGIS ska göra vid start. `New Project` (tidigare beteende, startar med ett tomt projekt), `Most recent` (läser in det senast använda projektet) och `Specific` (läser alltid in ett visst projekt). Med katalogen för projektmallar anger du var mallprojekten ska lagras. Alla projekt du sparar där blir tillgängliga som mallar när du väljer `Project --> New from template` i menyn.
 
-![image5](images/Screen_Shot_2013-09-12_at_11.23.02_PM.png)
-### Feature: System environment variables
-Current system environment variables can now be viewed and many configured within the application Options dialog. Useful for platforms, such as Mac, where a GUI application does not necessarily inherit the user\'s shell environment. Also useful for setting/viewing environment variables for the external tool sets controlled by the processing toolbox, e.g. SAGA, GRASS; and, for turning on debugging output for specific sections of the source code.
+![bild5](images/Screen_Shot_2013-09-12_at_11.23.02_PM.png)
+### Funktion: Systemets miljövariabler
+Du kan nu visa systemets aktuella miljövariabler och konfigurera många av dem i programmets dialogruta för alternativ. Det är användbart på plattformar som Mac, där ett grafiskt program inte nödvändigtvis ärver användarens skalmiljö. Det går också att visa och ställa in miljövariabler för externa verktyg som styrs av bearbetningsverktygslådan, till exempel SAGA och GRASS, samt aktivera felsökningsutdata för vissa delar av källkoden.
 
-![image6](images/changelog-2.0_sys-env-options.png)
-### Feature: User-defined zoom scales
-A listing of zoom scales can now be configured for the application and optionally overridden per project. The list will show up in the `Scale` popup combo box in the main window status bar, allowing for quick access to known scales for efficiently viewing and working with the current data sources. Defined scales can be exported to an XML file that can be imported into other projects or another QGIS application.
+![bild6](images/changelog-2.0_sys-env-options.png)
+### Funktion: Användardefinierade zoomskalor
+Du kan nu konfigurera en lista med skalor för programmet och vid behov åsidosätta den per projekt. Listan visas i kombinationsrutan `Scale` i huvudfönstrets statusfält, så att du snabbt kan välja kända skalor för att effektivt visa och arbeta med aktuella datakällor. Definierade skalor kan exporteras till en XML-fil som kan importeras till andra projekt eller andra QGIS-installationer.
 
-![image7](images/changelog-2.0_predefined-scales.png)
-## Datakällor
-### Feature: Improvements to in-app browser panel
-- Directories can be filtered by wildcard or regex expressions
-- New `Project home` (parent directory of current project)
-- View `Properties` of the selected directory in a dialog
-- Choose which directories to `Fast scan`
-- Choose to `Add a directory` directly to `Favourites` via filesystem browse dialog
-- New `/Volumes` on Mac (hidden directory for access to external drives)
-- New `OWS` group (collation of available map server connections)
-- Open a second browser (`View -> Panels -> Browser (2)`) for drag-n-drop interactions between browser panels
-- Icons now sorted by item group type (filesystem, databases, map servers)
-- Layer `Properties` now have better visual layout
+![bild7](images/changelog-2.0_predefined-scales.png)
+## Bläddraren
+### Funktion: Förbättringar av webbläsarpanelen i programmet
+- Kataloger kan filtreras med jokertecken eller reguljära uttryck
+- Ny funktion: `Projektets hemkatalog` (överordnad katalog till det aktuella projektet)
+- Visa `Egenskaper` för den markerade katalogen i en dialogruta
+- Välj vilka kataloger som ska genomsökas med `Snabbsökning`
+- Välj att `lägga till en katalog` direkt i `Favoriter` via filbläddraren
+- Ny katalog `/Volumes` på Mac (dold katalog för åtkomst till externa enheter)
+- Ny grupp `OWS` (samling av tillgängliga kartserveranslutningar)
+- Öppna en andra webbläsare (`Visa -> Paneler -> Webbläsare (2)`) för att dra och släppa mellan webbläsarpanelerna
+- Ikonerna sorteras nu efter typ av objektgrupp (filsystem, databaser, kartservrar)
+- Lagrets `Egenskaper` har nu en tydligare visuell layout
 
-![image8](images/changelog-2.0_browser.png)
-## Datakällor
-### Feature: Raster Data Provider overhaul
-The raster data provider system has been completely overhauled. One of the best new features stemming from this work is the ability to \'Layer -\> Save As\...\' to save any raster layer as a new layer. In the process you can clip, resample, and reproject the layer to a new Coordinate Reference System. You can also save a raster layer as a rendered image so if you for example have single band raster that you have applied a colour palette to, you can save the rendered layer out to a georeferenced RGB layer.
+![bild8](images/changelog-2.0_browser.png)
+## Dataleverantörer
+### Funktion: Ombyggd dataleverantör för raster
+Systemet för rasterdataleverantörer har gjorts om helt. En av de bästa nya funktionerna är att du med 'Layer -\> Save As\...' kan spara ett rasterlager som ett nytt lager. Du kan då beskära och omsampla lagret samt projicera om det till ett nytt koordinatreferenssystem. Du kan också spara ett rasterlager som en renderad bild. Om du till exempel har ett enbandsraster med en färgpalett kan du spara det renderade lagret som ett georefererat RGB-lager.
 
-![image9](images/Selection_017.png)
-### Funktion: Support för Oracle Spatial
-QGIS 2.0 now includes Oracle Spatial support.
+![bild9](images/Selection_017.png)
+### Funktion: Stöd för Oracle Spatial
+QGIS 2.0 har nu stöd för Oracle Spatial.
 
-![image10](images/oracle.png)
-### Feature: Web Coverage Service provider added
-QGIS now provides native support for Web Coverage Service layers - the process for adding WCS is similar to adding a WMS layer or WFS layer.
-### Feature: Raster 2% cumulative cut by default
-Many raster imagery products have a large number of outliers which result in images having a washed out appearance. QGIS 2.0 intoduces much more fine grained control over the rendering behaviour of rasters, including using a 2% - 98% percent cumulative cut by default when determining the colour space for the image. The image here shows QGIS 1.8 (left) versus QGIS 2.0 (right) when rendering the same image with default settings.
+![bild10](images/oracle.png)
+### Funktion: Ny leverantör för Web Coverage Service
+QGIS har nu inbyggt stöd för lager från Web Coverage Service. Du lägger till WCS på ungefär samma sätt som ett WMS- eller WFS-lager.
+### Funktion: Raster använder som standard kumulativ beskärning vid 2 procent
+Många rasterbilder har ett stort antal avvikande värden som får bilderna att se urblekta ut. QGIS 2.0 ger mycket finare kontroll över hur raster renderas, bland annat genom att som standard använda kumulativ beskärning vid 2 och 98 procent när bildens färgrymd bestäms. Bilden visar QGIS 1.8 (vänster) och QGIS 2.0 (höger) när samma bild renderas med standardinställningarna.
 
-![image11](images/Selection_023.png)
-### Feature: WMS identify format
-It is now possible to select the format of the identify tool result for WMS layers if multiple known formats are supported by the server. The supported formats are HTML, feature (GML) and plain text. If the feature (GML) format is selected, the result is in the same form as for vector layers, the geometry may be highlighted and the feature including attributes and geometry may be copied to clipboard and pasted to another layer.
+![bild11](images/Selection_023.png)
+### Funktion: Identifieringsformat för WMS
+Du kan nu välja format för identifieringsverktygets resultat för WMS-lager om servern stöder flera kända format. De format som stöds är HTML, objekt (GML) och oformaterad text. Om du väljer objektformatet GML får resultatet samma form som för vektorlager. Geometrin kan markeras och objektet, inklusive attribut och geometri, kan kopieras till urklipp och klistras in i ett annat lager.
 
-![image12](images/wms-identify.png)
-### Feature: WMTS Support
-The WMS client in QGIS now supports WMTS (Web Mapping Tile Service) including selection of sub-datasets such as time slices. When adding a WMS layer from a compliant server, you will be prompted to select the time slice to display.
+![bild12](images/wms-identify.png)
+### Funktion: Stöd för WMTS
+WMS-klienten i QGIS stöder nu WMTS (Web Mapping Tile Service), inklusive val av deldatamängder som tidsutsnitt. När du lägger till ett WMS-lager från en kompatibel server får du välja vilket tidsutsnitt som ska visas.
 
-![image13](images/Selection_035.png)
+![bild13](images/Selection_035.png)
 ## Allmänt
-### Feature: Quantum GIS is now known only as \'QGIS\'
-The \'Quantum\' in \'Quantum GIS\' never had any particular significance and the duality of referring to our project as both `Quantum GIS` and `QGIS` caused some confusion. We are streamlining our project and as part of that process we are officially dropping the use of the word `Quantum` - henceforth we will be known only as `QGIS` (spelled with all letters in upper case). We will be updating all our code and publicity material to reflect this.
+### Funktion: Quantum GIS heter nu enbart ”QGIS”
+Ordet ”Quantum” i ”Quantum GIS” hade aldrig någon särskild betydelse, och det skapade viss förvirring att kalla projektet både `Quantum GIS` och `QGIS`. Vi förenklar projektet och slutar som ett led i arbetet officiellt använda ordet `Quantum`. Hädanefter heter vi enbart `QGIS` (med enbart versaler). Vi kommer att uppdatera all vår kod och vårt informationsmaterial så att detta framgår.
 
-![image14](images/qgis.png)
+![bild14](images/qgis.png)
 ## Etikettering
-### Feature: New labelling system
-The labelling system has been totally overhauled - it now includes many new features such as drop shadows, \'highway shields\', many more data bound options, and various performance enhancements. We are slowly doing away with the \'old labels\' system, although you will still find that functionality available for this release, you should expect that it will disappear in a follow up release.
+### Funktion: Nytt etikettsystem
+Systemet för etikettering har gjorts om helt. Det innehåller nu många nya funktioner, som skuggor, vägnummermärken, betydligt fler datastyrda alternativ och olika prestandaförbättringar. Vi håller gradvis på att avveckla systemet för ”gamla etiketter”. Funktionen finns kvar i denna version men väntas försvinna i en kommande version.
 
-![image15](images/Layer_labeling_settings_003_1.png)
-### Feature: Expression based label properties
-The full power of normal label and rule expressions can now be used for label properties. Nearly every property can be defined with an expression or field value giving you more control over the label result. Expressions can refer to a field (e.g. set the font size to the value of the field \'font\') or can include more complex logic.
+![bild15](images/Layer_labeling_settings_003_1.png)
+### Funktion: Uttrycksbaserade etikettegenskaper
+Etiketternas egenskaper kan nu använda alla möjligheter i vanliga etikett- och regeluttryck. Nästan varje egenskap kan anges med ett uttryck eller ett fältvärde, vilket ger dig större kontroll över etiketternas utseende. Uttryck kan hänvisa till ett fält (till exempel ange teckenstorleken utifrån värdet i fältet ”font”) eller innehålla mer komplex logik.
 
-Examples of bindable properties include:
-- Typsnitt
+Exempel på egenskaper som kan kopplas till uttryck:
+- Teckensnitt
 - Storlek
 - Stil
 - Buffertstorlek
 
-![image16](images/2013-09-05_09_44_59-qgis-dev-bin.png)
-### Feature: Older labelling engine deprecated
-Use of the older labelling engine available in QGIS \<= 1.8 is now discouraged (i.e. deprecated), but has not been removed. This is to allow users to migrate existing projects from the old to new labelling engine.
+![bild16](images/2013-09-05_09_44_59-qgis-dev-bin.png)
+### Funktion: Äldre etikettmotor utfasad
+Den äldre etiketteringsmotorn som fanns i QGIS 1.8 och tidigare avråds nu från att användas och är utfasad, men har inte tagits bort. Det gör att användare kan flytta befintliga projekt från den gamla till den nya etiketteringsmotorn.
 
-The following guidelines for working with the older engine in QGIS 2.0 apply:
-- Deprecated labelling tab is removed from vector layer properties dialog for new projects or older opened projects that don\'t use that labelling engine.
-- Deprecated tab remains active for older opened projects, if any layer uses them, and does not go away even if saving the project with no layers having the older labelling engine enabled.
+Följande riktlinjer gäller när den äldre etikettmotorn används i QGIS 2.0:
+- Fliken för den utfasade etikettmotorn tas bort från vektorlagrets egenskapsdialogruta för nya projekt och för äldre öppnade projekt som inte använder den motorn.
+- Den utfasade fliken förblir aktiv för äldre öppnade projekt om något lager använder motorn. Den försvinner inte heller om projektet sparas utan lager som har den äldre etiketteringsmotorn aktiverad.
 
-Deprecated labelling tab can be enabled/disabled for the current project, via Python console commands, e.g.:
+Fliken för den utfasade etikettmotorn kan aktiveras och inaktiveras för det aktuella projektet med kommandon i Python-konsolen, till exempel:
 
     >>> QgsProject.instance().writeEntry('DeprecatedLabels', '/Enabled', True | False)
     # or
     >>> QgsProject.instance().removeEntry('DeprecatedLabels', '/')
     
-**NOTE**: There is a *very high likelihood* the deprecated labelling engine will be completely removed prior to the next stable release of QGIS. Please migrate older projects.
+**OBS** Det är *mycket sannolikt* att den utfasade etiketteringsmotorn tas bort helt före nästa stabila version av QGIS. Flytta äldre projekt till den nya motorn.
 
-![image17](images/changelog-2.0_labels-deprecated.png)
-## Teckenförklaring för lager
-### Feature: Legend visual feedback and options
-- Total count for features in layer, as well as per symbol
-- Vector layers in edit mode now have a red pencil to indicate uncommitted (unsaved) edits
-- Active layer is now underlined, to indicate it in multi-layer selections or when there is no selection
-- Clicking in non-list-item whitespace now clears the selection
-- `Right-clicks` are now treated as `left-clicks` prior to showing the contextual menu, allowing for one click instead of two
-- Groups and layers can optionally be in a bold font style
-- Raster layer generated preview icons can now be turned off, for projects where such rendering may be slow
+![bild17](images/changelog-2.0_labels-deprecated.png)
+## Lagerpanelen
+### Funktion: Visuell återkoppling och alternativ i teckenförklaringen
+- Totalt antal objekt i lagret och antal per symbol
+- Vektorlager i redigeringsläge har nu en röd penna som visar att det finns ändringar som ännu inte sparats
+- Det aktiva lagret är nu understruket så att det syns vid flerlagerurval eller när inget lager är markerat
+- Om du klickar på ett tomt område utanför listposterna avmarkeras valet
+- `Högerklick` behandlas nu som `vänsterklick` innan snabbmenyn visas, så att det räcker med ett klick i stället för två
+- Grupper och lager kan visas med fetstil
+- Förhandsgranskningsikoner som skapas för rasterlager kan nu stängas av i projekt där renderingen kan vara långsam
 
-![image18](images/changelog-2.0_visual-options.png)
-### Feature: Duplicate existing map layer
-Duplicate selected vector and raster layers in the map layer legend. Similar to importing the same data source again, as a separate layer, then copy/pasting style and symbology attributes.
+![bild18](images/changelog-2.0_visual-options.png)
+### Funktion: Duplicera befintligt kartlager
+Duplicera markerade vektor- och rasterlager i lagerpanelen. Det motsvarar att importera samma datakälla igen som ett separat lager och sedan kopiera och klistra in stil- och symbologiegenskaper.
 
-![image19](images/changelog-2.0_dup-layer_1.png)
-### Feature: Multi-layer toggle editing commands
-User can now select multiple layers in legend and, if any of those are vector layers in edit mode, choose to save, rollback, or cancel current uncommitted edits. User can also choose to apply those actions across all layers, regardless of selection.
+![bild19](images/changelog-2.0_dup-layer_1.png)
+### Funktion: Redigeringskommandon för flera lager
+Du kan nu markera flera lager i lagerpanelen och, om något av dem är ett vektorlager i redigeringsläge, välja att spara, återställa eller avbryta aktuella osparade ändringar. Du kan också välja att tillämpa åtgärderna på alla lager, oavsett markering.
 
-![image20](images/changelog-2.0_current-edits.png)
-## Kartkomponerare
-### Feature: HTML Map Items
-You can now place html elements onto your map.
+![bild20](images/changelog-2.0_current-edits.png)
+## Kartlayout
+### Funktion: HTML-objekt i kartan
+Du kan nu placera HTML-element på kartan.
 
-![image21](images/Composer_1_006.png)
-### Feature: Multipage support
-A single composer window can now contain more then one page.
+![bild21](images/Composer_1_006.png)
+### Funktion: Stöd för flera sidor
+Ett enda utskriftslayoutfönster kan nu innehålla flera sidor.
 
-![image22](images/2013-09-08_22_31_33-Composer_1.png)
-### Feature: Expressions in composer labels
-The composer label item in 1.8 was quite limited and only allowed a single token \$CURRENT_DATE to be used. In 2.0 full expression support has been added too greater power and control of the final labels.
+![bild22](images/2013-09-08_22_31_33-Composer_1.png)
+### Funktion: Uttryck i layoutetiketter
+Etikettobjektet i layouten var ganska begränsat i version 1.8 och tillät bara en enda variabel, \$CURRENT_DATE. I version 2.0 har stöd för fullständiga uttryck lagts till, vilket ger större möjligheter att styra de färdiga etiketterna.
 
-A label with an expression such as:
+En etikett med ett uttryck som:
 
     This was printed on: [% format_date( $now, 'dd.MM.yyyy')%]
     
-will be evaluated at print time (and display time) to generate:
+utvärderas vid utskrift och visning för att skapa:
 
     This was printed on: 06.09.2013
     
-When atlas generation is enabled the currently active features\' attribute values will also be accessible in the expressions allowing such things as:
+När en atlas skapas kan uttrycken även använda attributvärdena för de objekt som är aktiva, vilket möjliggör exempelvis:
 
     Asset ID [% "ID" %] and the Tree Type is [% "TreeType" %]
     
-![image23](images/2013-09-06_09_53_30-Composer_1.png)
-### Feature: Auto snap lines
-Having nicely align map items is critical to making nice printed maps. Auto snapping lines have been added to allow for easy composer object alignment by simply dragging an object close to another.
+![bild23](images/2013-09-06_09_53_30-Composer_1.png)
+### Funktion: Automatiska snäpplinjer
+Att kunna justera kartobjekten snyggt är avgörande för fina tryckta kartor. Automatiska stödlinjer har lagts till så att du enkelt kan justera objekten i layouten genom att dra ett objekt nära ett annat.
 
-![image24](images/2013-09-05_10_05_01-Composer_1.png)
-### Feature: Manual Snap Lines
-Sometimes you need to align objects a curtain distance on the composer. With the new manual snapping lines you are able to add manual snap lines which allow for better align objects using a common alignment. Simply drag from the top or side ruler to add new guide line.
+![bild24](images/2013-09-05_10_05_01-Composer_1.png)
+### Funktion: Manuella snäpplinjer
+Ibland behöver du placera objekt på ett visst avstånd från varandra i layouten. Med de nya manuella stödlinjerna kan du lägga till hjälplinjer för att justera objekten efter en gemensam linje. Dra bara från den övre eller vänstra linjalen för att lägga till en hjälplinje.
 
-![image25](images/2013-09-05_10_09_41-Composer_1.png)
-### Feature: Map series generation
-Ever needed to generate a map series? Of course you have. The composer now includes built in map series generation using the atlas feature. Coverage layers can be points, lines, polygons, and the current feature attribute data is available in labels for on the fly value replacement.
+![bild25](images/2013-09-05_10_09_41-Composer_1.png)
+### Funktion: Skapa kartserier
+Har du behövt skapa en kartserie? Det har du säkert. Layoutverktyget kan nu skapa kartserier med den inbyggda atlasfunktionen. Täckningslagren kan bestå av punkter, linjer eller polygoner, och det aktuella objektets attributdata finns tillgängliga i etiketter för dynamisk ersättning av värden.
 
-![image26](images/Picture1.png)
-### Feature: Automatic overview support in map frame
-Need to show the current area of the main map frame in a smaller overview window. Now you can. The map frame now contains the ability to show the extents of other and will update when moved. Using this with the atlas generation feature now core in the composer allows for some slick map generation. Overview frame style uses the same styling as a normal map polygon object so your creativity is never restricted.
+![bild26](images/Picture1.png)
+### Funktion: Automatiskt översiktsstöd i kartramar
+Behöver du visa det aktuella området i huvudkartans ram i ett mindre översiktsfönster? Det går nu. Kartramen kan visa utbredningen för andra ramar och uppdateras när de flyttas. Tillsammans med atlasfunktionen, som nu ingår i layoutverktyget, ger det smidiga möjligheter att skapa kartor. Översiktsramen använder samma stilinställningar som en vanlig polygon i kartan, så du har fria händer att utforma den.
 
-![image27](images/Picture1_1.png)
-### Feature: Layer blending
-Layer blending makes it possible to combine layers in new and exciting ways. While in older versions, all you could do was to make the layer transparent, you can now choose between much more advanced options such as \"multiply\", \"darken only\", and many more.
+![bild27](images/Picture1_1.png)
+### Funktion: Blandning av lager
+Lagerblandning gör det möjligt att kombinera lager på nya sätt. I äldre versioner kunde du bara göra lagret genomskinligt. Nu kan du välja mellan mer avancerade alternativ som ”multiply” och ”darken only” och många fler.
 
-Blending can be used in the normal map view as well as in print composer. For a short tutorial on how to use blending in print composer to make the most out of background images, see [\"Vintage map design using QGIS\"](http://anitagraser.com/2013/07/29/vintage-map-design-using-qgis/).
+Blandning kan användas både i den vanliga kartvyn och i utskriftslayouten. En kort handledning om hur du använder blandning i utskriftslayouten för att få ut mesta möjliga av bakgrundsbilder finns i [”Vintage map design using QGIS”](http://anitagraser.com/2013/07/29/vintage-map-design-using-qgis/).
 
-![image28](images/printcomposer_blending_1.png)
-### Feature: HTML Label support
-HTML support has been added map composer label item to give you even more control over your final maps. HTML labels support full css styles sheets, html, and even javascript if you are that way inclined.
+![bild28](images/printcomposer_blending_1.png)
+### Funktion: Stöd för HTML-etiketter
+Stöd för HTML har lagts till i layoutens etikettobjekt och ger dig ännu större kontroll över de färdiga kartorna. HTML-etiketter stöder fullständiga CSS-stilmallar, HTML och även JavaScript om du vill använda det.
 
-![image29](images/html.png)
-### Feature: Multicolumn composer legend
-The composer legend now supports multiple columns. Splitting of a single layer with many classes into multiple columns is optional. Single symbol layers are now added by default as single line item. Three different styles may be assigned to layer/group title: Group, Subgroup or Hidden. Title styles allow arbitrary visual grouping of items. For example, a single symbol layer may be displayed as single line item or with layer title (like in 1.8), symbols from multiple following layers may be grouped into a single group (hiding titles) etc. Feature counts may be added to labels.
+![bild29](images/html.png)
+### Funktion: Teckenförklaring med flera kolumner
+Layoutens teckenförklaring stöder nu flera kolumner. Ett enskilt lager med många klasser kan vid behov delas upp i flera kolumner. Lager med en enda symbol läggs nu som standard till på en enda rad. Tre olika stilar kan tilldelas lager- och grupptitlar: Grupp, Undergrupp eller Dold. Titelstilarna gör det möjligt att gruppera objekten visuellt på valfritt sätt. Ett lager med en enda symbol kan till exempel visas på en rad eller med lagertitel som i version 1.8. Symboler från flera efterföljande lager kan samlas i en grupp genom att titlarna döljs. Antal objekt kan läggas till i etiketterna.
 
-![image30](images/multicolumn-legend.png)
-### Feature: Updates to map composer management
-The following improvements have been made to map composer management:
-- Composer name can now be defined upon creation, optionally choosing to start from other composer names
-- Composers can now be duplicated
-- `New from Template` and from `Specific` (in Composer Manager) creates a composer from a template located anywhere on the filesystem
-- Parent project can now be saved directly from the composer work space
-- All composer management actions now accessible directly from the composer work space
+![bild30](images/multicolumn-legend.png)
+### Funktion: Förbättrad hantering av utskriftslayouter
+Följande förbättringar har gjorts i hanteringen av utskriftslayouter:
+- Du kan nu ange layoutens namn när den skapas och vid behov utgå från namnen på andra layouter
+- Utskriftslayouter kan nu dupliceras
+- `Ny från mall` och `Specifik` (i layouthanteraren) skapar en layout från en mall var som helst i filsystemet
+- Det överordnade projektet kan nu sparas direkt från layoutens arbetsyta
+- Alla åtgärder för layouthantering är nu tillgängliga direkt från layoutens arbetsyta
 
-![image31](images/changelog-2.0_composer-mngmnt.png)
-## Insticksprogram
-### Feature: Revamped plugin manager
-In QGIS 1.x managing plugins was somewhat confusing with two interfaces - one for managing already installed plugins and one for fetching python plugins from an only plugin repository. In QGIS 2.0 we introduce **a new, unified, plugin manager** which provides a *one stop shop* for downloading, enabling/disabling and generally managing you plugins. Oh, and the user interface is gorgeous too with side tabs and easy to recognise icons!
+![bild31](images/changelog-2.0_composer-mngmnt.png)
+## Insticksmoduler
+### Funktion: Ombyggd hantering av insticksmoduler
+I QGIS 1.x var hanteringen av insticksmoduler något förvirrande med två gränssnitt, ett för redan installerade program och ett för att hämta Python-insticksmoduler från ett externt förråd. I QGIS 2.0 inför vi **en ny, gemensam hanterare för insticksmoduler** där du kan hämta, aktivera, inaktivera och allmänt hantera dina insticksmoduler på ett ställe. Dessutom har gränssnittet fått fina sidoflikar och lättigenkännliga ikoner!
 
-![image32](images/Plugin_Manager_024.png)
-## Programmability
-### Feature: New Python Console
-The new Python console gives you even more power. Now the with auto complete support, syntax highlighting, adjustable font settings. The side code editor allows for easier entry of larger blocks of code with the ability to open and run any Python file in the QGIS session.
+![bild32](images/Plugin_Manager_024.png)
+## Programmerbarhet
+### Funktion: Ny Python-konsol
+Den nya Python-konsolen ger dig ännu fler möjligheter. Den har nu automatisk komplettering, syntaxmarkering och justerbara teckensnittsinställningar. Kodredigeraren vid sidan gör det lättare att skriva in större kodblock och låter dig öppna och köra valfri Python-fil i QGIS-sessionen.
 
-![image33](images/pyconsole.png)
-### Feature: Even more expression functions
-With the expression engine being used more and more though out QGIS to allow for things like expression based labels and symbol, many more functions have been added to the expression builder and are all accessible though the expression builder. All functions include comprehensive help and usage guides for ease of use.
+![bild33](images/pyconsole.png)
+### Funktion: Fler uttrycksfunktioner
+Uttrycksmotorn används allt mer i QGIS, bland annat för uttrycksbaserade etiketter och symboler. Därför har många fler funktioner lagts till i uttrycksbyggaren, där alla är tillgängliga. Alla funktioner har utförlig hjälp och användningsanvisningar.
 
-![image34](images/2013-09-06_09_10_49-Expression_based_label.png)
-### Feature: Custom expression functions
-If the expression engine doesn\'t have the function that you need. Not to worry. New functions can be added via a plugin using a simple Python API.
+![bild34](images/2013-09-06_09_10_49-Expression_based_label.png)
+### Funktion: Egna uttrycksfunktioner
+Om uttrycksmotorn saknar funktionen du behöver kan du lägga till nya funktioner med en insticksmodul och ett enkelt Python-API.
 
-![image35](images/2013-09-06_09_14_58-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
-### Feature: New cleaner Python API
-The Python API has been revamped to allow for a more cleaner, more pythonic, programming experience. The QGIS 2.0 API uses SIP V2 which removes the messy toString(), toInt() logic that was needed when working with values. Types are now converted into native Python types making for a much nicer API. Attributes access is now done on the feature itself using a simple key lookup, no more index lookup and attribute maps.
+![bild35](images/2013-09-06_09_14_58-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
+### Funktion: Nytt och tydligare Python-API
+Python-API:et har gjorts om för att programmeringen ska bli enklare och mer idiomatisk i Python. API:et i QGIS 2.0 använder SIP V2, vilket tar bort behovet av den krångliga logiken med toString() och toInt() när man arbetar med värden. Typerna konverteras nu till Pythons egna typer, vilket gör gränssnittet smidigare. Attribut nås nu direkt på objektet genom enkel uppslagning med en nyckel. Indexuppslagning och attributkartor behövs inte längre.
 
     >>> feature['mycolumn'] = 10
     >>> feature['mycolumn']
     10
     
-The way features are read from a layer has also been improved allowing for multithreading in the future versions.
+Sättet att läsa objekt från ett lager har också förbättrats, vilket möjliggör flertrådning i framtida versioner.
 
     for feature in layer.getFeatures():
            print feature['mycolumn']
     
-![image36](images/2013-09-06_09_28_08-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
-### Feature: Code compatibility with version 1.x releases
-As this is a major release, it is not completely API compatible with previous 1.x releases. In most cases porting your code should be fairly straightforward - you can use [this guide](https://github.com/qgis/QGIS/wiki/Python_plugin_API_changes_from_18_to_20) to get started. Please use the developer mailing list if you need further help.
+![bild36](images/2013-09-06_09_28_08-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
+### Funktion: Kodkompatibilitet med version 1.x
+Eftersom detta är en huvudversion är API:et inte helt kompatibelt med tidigare 1.x-versioner. I de flesta fall bör det vara ganska enkelt att anpassa koden. Börja gärna med [den här guiden](https://github.com/qgis/QGIS/wiki/Python_plugin_API_changes_from_18_to_20). Använd utvecklarnas e-postlista om du behöver mer hjälp.
 
-![image37](images/Selection_021.png)
-### Feature: Python project macros
-A Python module, saved into a project.qgs file, can be loaded and have specific functions run on the following project events:
+![bild37](images/Selection_021.png)
+### Funktion: Python-makron för projekt
+En Python-modul som sparats i en projektfil av typen .qgs kan läsas in och köra särskilda funktioner vid följande projekthändelser:
 - `openProject()`
 - `saveProject()`
 - `closeProject()`
 
-Whether the macros are run can be configured in the application options.
+Du kan ange i programinställningarna om makron ska köras.
 
-![image38](images/changelog-2.0_project-macros_w-setttings.png)
-## Symbologi
-### Feature: Data defined properties
-With the new data defined properties, it is possible to control symbol type, size, color, rotation, and many other properties through feature attributes.
+![bild38](images/changelog-2.0_project-macros_w-setttings.png)
+## Symbolik
+### Funktion: Datadefinierade egenskaper
+Med de nya datadefinierade egenskaperna kan du styra symboltyp, storlek, färg, rotation och många andra egenskaper via objektens attribut.
 
-![image39](images/datadefinedproperties2.png)
-### Feature: Improved symbol layer management
-The new symbol layer overview uses a clear, tree-structured layout which allows for easy and fast access to all symbol layers.
+![bild39](images/datadefinedproperties2.png)
+### Funktion: Förbättrad hantering av symbollager
+Den nya översikten över symbollager har en tydlig trädstruktur som ger snabb och enkel åtkomst till alla symbollager.
 
-![image40](images/symbollayertree.png)
-### Feature: Support for transparency in colour definitions
-In most places where you select colours, QGIS now allows you to specify the alpha channel (which determins how transparent the colour should be). This allows you to create great looking maps and to hide data easily that you don\'t want users to see.
+![bild40](images/symbollayertree.png)
+### Funktion: Stöd för transparens i färgdefinitioner
+På de flesta ställen där du väljer färger kan du nu ange alfakanalen i QGIS, som avgör hur genomskinlig färgen ska vara. Det gör att du kan skapa snygga kartor och enkelt dölja data som du inte vill att användarna ska se.
 
-![image41](images/Layer_Properties_-_nat_026_1.png)
-### Feature: Color Control for Raster Layers
-QGIS 2.0 allows you to precisely control exactly how you\'d like raster layers to appear. You now have complete control over the brightness, contrast and saturation of raster layers. There\'s even options to allow display of rasters in grayscale or by colorising with a specified color.
+![bild41](images/Layer_Properties_-_nat_026_1.png)
+### Funktion: Färgkontroll för rasterlager
+I QGIS 2.0 kan du styra rasterlagrens utseende i detalj. Du har full kontroll över ljusstyrka, kontrast och mättnad. Det finns till och med alternativ för att visa raster i gråskala eller färglägga dem med en viss färg.
 
-![image42](images/Layer_Properties_-_blue_marble_032.png)
-### Feature: Copy symbology between layers
-Its now super easy to copy symbology from one layer to another layer. If you are working with several similar layer, you can simply `right-click` on one layer, choose `Copy Style` from the context menu and then `right-click` on another layer and choose `Paste-Style`.
+![bild42](images/Layer_Properties_-_blue_marble_032.png)
+### Funktion: Kopiera symbologi mellan lager
+Det är nu mycket enkelt att kopiera symbolik från ett lager till ett annat. Om du arbetar med flera liknande lager kan du högerklicka på ett lager, välja `Copy Style` i snabbmenyn och sedan högerklicka på ett annat lager och välja `Paste-Style`.
 
-![image43](images/Selection_034.png)
-### Feature: Save styles in your database
-If you are using a database vector data store, you can now store the layer style definitions directly in the database. This makes it easy to share styled layers in an enterprise or multi-user environment.
+![bild43](images/Selection_034.png)
+### Funktion: Spara stilar i databasen
+Om du lagrar vektordata i en databas kan du nu spara lagrens stildefinitioner direkt i databasen. Det gör det enkelt att dela lager med stilar i en organisation eller i en miljö med flera användare.
 
-![image44](images/Selection_037.png)
-### Feature: Colour ramp support
-Colour ramps are now available in many places in QGIS symbology settings and QGIS ships with a rich, extensible set of colour ramps. You can also design your own and many [cpt-city](http://soliton.vm.bytemark.co.uk/pub/cpt-city/) themes are included in QGIS now \'out of the box\'. Color ramps even have full support for transparency!
+![bild44](images/Selection_037.png)
+### Funktion: Stöd för färggradienter
+Färgramper finns nu på många ställen i QGIS inställningar för symbolik, och QGIS levereras med ett stort, utbyggbart utbud av färgramper. Du kan också utforma egna, och många [cpt-city](http://soliton.vm.bytemark.co.uk/pub/cpt-city/)-teman ingår nu från början i QGIS. Färgramper har även fullt stöd för genomskinlighet!
 
-![image45](images/Selection_038.png)
-### Feature: Set custom default styles for all layer types
-Now QGIS lets you control how new layers will be drawn when they do not have an existing `.qml` style defined. You can also set the default transparency level for new layers and whether symbols should have random colours assigned to them.
+![bild45](images/Selection_038.png)
+### Funktion: Ange egna standardstilar för alla lagertyper
+Nu kan du i QGIS styra hur nya lager ritas när de saknar en befintlig `.qml`-stil. Du kan också ange standardvärdet för genomskinlighet för nya lager och om symbolerna ska tilldelas slumpmässiga färger.
 
-![image46](images/Screen_Shot_2013-09-12_at_11.18.52_PM.png)
+![bild46](images/Screen_Shot_2013-09-12_at_11.18.52_PM.png)
 ## Användargränssnitt
-### Feature: New icon theme
-We have updated out icon theme to use the \'GIS\' theme which introduces an improved level of consistency and professionalism to the QGIS user interface.
+### Funktion: Nytt ikontema
+Vi har uppdaterat ikontemat till temat ”GIS”, vilket ger QGIS gränssnitt ett enhetligare och mer professionellt utseende.
 
-![image47](images/Selection_001_1.png)
-### Feature: Side tabs, collapsable groups
-We have standardised the layout of tabs and introduced collapsible group boxes into many of our dialogs to make navigating the various options more easy, and to make better use of screen real estate.
+![bild47](images/Selection_001_1.png)
+### Funktion: Sidoflikar och utfällbara grupper
+Vi har standardiserat flikarnas layout och infört hopfällbara grupprutor i många dialogrutor för att göra det lättare att navigera bland alternativen och utnyttja skärmytan bättre.
 
-![image48](images/Selection_005.png)
-### Feature: Soft notifications
-In many cases we want to tell you something, but we don\'t want to stop your work or get in your way. With the new notification system QGIS can let you know about important information via a yellow message bar that appears at the top of the map canvas but doesn\'t force you to deal with it if you are busy doing something else. Programmers can create these notification (e.g. from a plugin) too using our python API.
+![bild48](images/Selection_005.png)
+### Funktion: Diskreta aviseringar
+Ofta vill vi informera dig om något utan att avbryta ditt arbete eller vara i vägen. Med det nya aviseringssystemet kan QGIS visa viktig information i ett gult meddelandefält överst på kartduken. Du behöver inte hantera meddelandet direkt om du är upptagen med något annat. Programmerare kan också skapa sådana aviseringar, till exempel från en insticksmodul, med vårt Python-API.
 
-![image49](images/Selection_030.png)
-### Feature: Application custom font and Qt stylesheet
-The system font used for the application\'s user interface can now be set. Any C++ or Python plugin that is a child of the QGIS GUI application or has copied/applied the application\'s GUI stylesheet can inherit its styling, which is useful for GUI fixes across platforms and when using custom QGIS Qt widgets, like `QgsCollapsibleGroupBox`.
+![bild49](images/Selection_030.png)
+### Funktion: Eget programtypsnitt och Qt-stilmall
+Du kan nu ange systemteckensnittet som används i programmets gränssnitt. En insticksmodul i C++ eller Python som är underordnad QGIS grafiska program eller har kopierat eller tillämpat programmets grafiska stilmall kan ärva dess stil. Det är användbart för att rätta gränssnittsproblem på olika plattformar och när du använder egna Qt-komponenter för QGIS, som `QgsCollapsibleGroupBox`.
 
-The generated QGIS GUI application stylesheet for the current platform can be accessed after launching with (in PyQGIS):
+Den genererade stilmallen för QGIS grafiska program på den aktuella plattformen kan nås efter start med följande kommando i PyQGIS:
 
     qgis.utils.iface.mainWindow().styleSheet()
     
-![image50](images/changelog-2.0_app-font.png)
-### Feature: Live color chooser dialogs and buttons
-Every color chooser button throughout the interface has been updated to give visual feedback on whether the current color has a transparent, or \'alpha,\' component. The color chooser opened by the new color buttons will now always be the default for the operating system. If the user has `Use live-updating color chooser dialogs` checked under `Options -> General -> Application`, any change in the color chooser will immediately be shown in the color button and for any item currently being edited, where applicable.
+![bild50](images/changelog-2.0_app-font.png)
+### Funktion: Färgväljare som uppdateras direkt
+Alla färgväljarknappar i gränssnittet har uppdaterats så att de visuellt visar om den aktuella färgen har en genomskinlighetskomponent, en så kallad alfakanal. Färgväljaren som öppnas med de nya färgknapparna är nu alltid operativsystemets standardväljare. Om du markerar `Use live-updating color chooser dialogs` under `Options -> General -> Application` visas varje ändring i färgväljaren omedelbart på färgknappen och, där det är tillämpligt, på det objekt som redigeras.
 
-![image51](images/changelog-2.0_live-color-dlgs.png)
-### Feature: SVG Annotations
-With QGIS 2.0 you can now add SVG annotations to your map - either pinned to a specific place or in a relative position over the map canvas.
+![bild51](images/changelog-2.0_live-color-dlgs.png)
+### Funktion: SVG-annoteringar
+I QGIS 2.0 kan du lägga till SVG-annoteringar på kartan, antingen förankrade på en viss plats eller relativt placerade över kartduken.
 
-![image52](images/Screen_Shot_2013-09-14_at_9.39.11_AM.png)
-### Feature: Drag and drop form builder
-QGIS 2.0 supports a great new system for creating data entry forms. With the drag and drop form designer you can create smart looking forms with tabs to group common fields together. Now it is much easier to control the data entry experience for your users.
+![bild52](images/Screen_Shot_2013-09-14_at_9.39.11_AM.png)
+### Funktion: Formulärbyggare med dra och släpp
+QGIS 2.0 har ett nytt system för att skapa formulär för datainmatning. Med formulärredigeraren kan du dra och släppa fält och skapa tydliga formulär med flikar som samlar relaterade fält. Nu är det mycket enklare att styra hur användarna matar in data.
 
-![image53](images/Screen_Shot_2013-09-14_at_2.17.27_PM.png)
-### Feature: Default action tool
-If you are a user of vector layer actions (small tasks that can run when you click on a feature), you will love the new action tool on the toolbar. With it you can select an active action and then click on your features to invoke that action.
+![bild53](images/Screen_Shot_2013-09-14_at_2.17.27_PM.png)
+### Funktion: Verktyg för standardåtgärd
+Om du använder åtgärder för vektorlager, små uppgifter som kan köras när du klickar på ett objekt, kommer du att uppskatta det nya åtgärdsverktyget i verktygsfältet. Med det kan du välja en aktiv åtgärd och sedan klicka på objekten för att köra den.
 
-![image54](images/Screen_Shot_2013-09-14_at_2.27.03_PM.png)
+![bild54](images/Screen_Shot_2013-09-14_at_2.27.03_PM.png)
 
 {{<content-end >}}

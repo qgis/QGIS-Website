@@ -11,7 +11,7 @@ Historyczne dokumenty kartograficzne opisują rozwój murów i ich zniszczenia. 
 
 QGIS był dla mnie podstawowym narzędziem do opracowywania, analizowania i porównywania tych map z nadaną georeferencją za pomocą warstw wektorowych lub plików Shapefile, w których udało mi się zapisać wszystkie elementy map, takie jak drogi, budynki, parki i ogrody, mury miejskie, dawne baszty obronne i dawne bramy miejskie. Do tego celu posłużyły mi warstwy punktowe, liniowe i poligonowe. Do porównania tych warstw wykorzystane zostały narzędzia analizy, wyszukiwania, geoprzetwarzania, geometrii i zarządzania danymi (rys. 1).
 
-![Fig. 1 Concept Map of the QGIS project](./images/italy_cesena1.png){width="100.0%"}
+![Rys. 1 Mapa pojęciowa projektu QGIS](./images/italy_cesena1.png){width="100.0%"}
 
 Dzięki tym narzędziom udało mi się uzyskać informacje o:
 - Dokładności pomiarów topograficznych Leonarda da Vinci, wykonanych w 1502 roku, w tym o tym, ile punktów tych pomiarów jest poprawnych (rys. 2);
@@ -20,14 +20,14 @@ Dzięki tym narzędziom udało mi się uzyskać informacje o:
 - Zmiany morfologiczne murów miejskich, takie jak rozbiórki dawnych baszt obronnych i bram miejskich;
 - Rozwój urbanistyczny Ceseny od 16. wieku do dziś;
 
-![Fig. 2: Openlayer Google Satellite overlapped by the informations recorded in different layers: the present City Wall in black, the Leonardo Da Vinci\'s topographic survey of the City Wall in orange, the Leonardo Da Vinci\'s points of survey in yellow and the present ancient City Gates in red.](./images/italy_cesena2.png){width="100.0%"}
+![Rys. 2: Podkład Openlayer Google Satellite z nałożonymi informacjami zapisanymi w różnych warstwach: obecne mury miejskie na czarno, pomiar topograficzny murów miejskich wykonany przez Leonarda da Vinci na pomarańczowo, punkty pomiarowe Leonarda da Vinci na żółto i zachowane dawne bramy miejskie na czerwono.](./images/italy_cesena2.png){width="100.0%"}
 
 QGIS oferuje wiele narzędzi, a niektóre z nich posłużyły mi do utworzenia:
 - Odnośników łączących każdy odcinek warstwy liniowej przedstawiającej obecne mury miejskie ze zdjęciami ukazującymi aktualny stan zachowania;
 - Mapy Ceseny w 19. wieku za pomocą kompozytora wydruku;
 - Modelu 3D Ceseny za pomocą wtyczki qgis2threejs (rys. 3);
 
-![Fig. 3: The 3D model of the present City Wall and Cesena\'s buildings inside and outside the Wall. The ancient fortified towers and the ancient City Gates are indicated.](./images/italy_cesena3.png){width="100.0%"}
+![Rys. 3: Model 3D obecnych murów miejskich i budynków Ceseny wewnątrz i poza obrębem murów. Zaznaczono dawne baszty obronne i bramy miejskie.](./images/italy_cesena3.png){width="100.0%"}
 ## Wnioski
 Mapy historyczne są ważnymi dokumentami, choć ich dokładności nie można porównywać z dokładnością współczesnych opracowań kartograficznych. Są też bardzo czytelną formą przekazu dla osób, które nie specjalizują się w przedstawieniach geograficznych. QGIS był jedynym narzędziem, które pozwoliło mi wykorzystać dane liczbowe zawarte w mapach historycznych do stworzenia skutecznej i wymownej prezentacji.
 ## Wykaz bibliograficzny

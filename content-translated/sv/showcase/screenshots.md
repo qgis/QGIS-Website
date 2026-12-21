@@ -2,8 +2,8 @@
 draft: 'true'
 heroImage: img/banners/banner3.png
 submenus: showcase
-subtitle: Fantastiskt arbete från vårt samhälle
-title: Galleri - Skärmdumpar
+subtitle: Fantastiska arbeten från vår gemenskap
+title: Galleri – skärmbilder
 type: page
 
 ---

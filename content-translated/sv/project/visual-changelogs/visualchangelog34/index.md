@@ -4,549 +4,549 @@ draft: false
 releaseDate: '2018-10-26'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 3.4
+title: Ändringslogg för QGIS 3.4
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.4{#changelog34 }
-![image0](images/entries/splash34vs.webp)
+# Ändringslogg för QGIS 3.4{#changelog34 }
+![bild0](images/entries/splash34vs.webp)
 
-Release date: 2018-10-26
+Utgivningsdatum: 2018-10-26
 
-The first long-term release (LTR) of QGIS 3. QGIS 3.4 just released. After five consolidation point releases (3.4.5) it will replace the previous LTR in the package repositories in February 2019 (see [release schedule]({{< ref "resources/roadmap#release-schedule" >}})). This is a giant leap forward for the project - our first Long Term Release based on the 3.x platform. For users moving over from the 2.18 LTR there is a huge list of new features and impactful changes in this new LTR version. Please bear in mind that 3.x plugins are incompatible with 2.x plugins so review your plugin usage carefully - and if possible help to migrate old plugins to the new platform. If you have not already done so, take a look at the changelogs from [Version 3.0](../visualchangelog30) and [Version 3.2](../visualchangelog32) to understand the full scope of changes in the 3.4 release.
+Den första långtidsversionen (LTR) av QGIS 3, QGIS 3.4, har släppts. Efter fem stabiliseringsutgåvor (3.4.5) ersätter den föregående LTR i paketförråden i februari 2019, enligt [utgivningsschemat]({{< ref "resources/roadmap#release-schedule" >}}). Det är ett stort steg för projektet och dess första långtidsversion baserad på plattformen 3.x. För den som går över från LTR 2.18 innehåller den nya versionen en lång lista över funktioner och betydande ändringar. Insticksmoduler för 3.x är inkompatibla med dem för 2.x, så se över vilka du använder och hjälp om möjligt till att migrera äldre insticksmoduler. Läs gärna ändringsloggarna för [version 3.0](../visualchangelog30) och [version 3.2](../visualchangelog32) för en fullständig bild av ändringarna i 3.4.
 
 **Tack**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete eller finansierar andra som gör det. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list]({{< ref "/funding/donate/donors.md" >}}). If you would like to become an official sustaining member, please visit [our sustaining members page]({{< ref "/funding/membership.md" >}}) for details. Supporting QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current supporters is provided below - our very great thank you to all of our supporters!
+QGIS får stöd av givare och stödmedlemmar. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista]({{< ref "/funding/donate/donors.md" >}}). Vill du bli officiell stödmedlem finns mer information på [sidan för stödmedlemmar]({{< ref "/funding/membership.md" >}}). Stöd till QGIS hjälper oss att finansiera våra halvårsvisa utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över våra nuvarande stödgivare. Ett stort tack till er alla!
 
 {{<fund type="active" >}}
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
 
-![image1](images/projects/750d7d9b7e9dbd498202c4b1288a0cbceb1cd65b.png)
+![bild1](images/projects/750d7d9b7e9dbd498202c4b1288a0cbceb1cd65b.png)
 
 {{<table-of-contents >}}
 ## Allmänt
-### Feature: Flatpak
-QGIS is now available as a flatpak application on [flathub](https://flathub.org/apps/search/qgis) Flatpak (formerly xdg-app) is a software utility for software deployment, package management, and application virtualization for Linux desktop computers. It allows users to install different QGIS versions on linux without having to recompile or use Docker. It is a full package with all libraries included, and it uses its own user profile locations. So you\'ll need some disk space and new habits working with flatpak, but it rocks!
+### Funktion: Flatpak
+QGIS finns nu som Flatpak-program på [Flathub](https://flathub.org/apps/search/qgis). Flatpak, tidigare xdg-app, är ett verktyg för programdistribution, pakethantering och programvirtualisering på Linux-skrivbord. Det gör att användaren kan installera olika QGIS-versioner utan att kompilera om dem eller använda Docker. Paketet innehåller alla bibliotek och använder egna platser för användarprofiler. Det kräver en del diskutrymme och nya arbetsvanor, men fungerar fint!
 
-[![image28](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)
+[![bild28](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)
 
-This feature was funded by [Aleix Pol](https://github.com/aleixpol)
+Funktionen finansierades av [Aleix Pol](https://github.com/aleixpol)
 
-This feature was developed by [Aleix Pol](https://github.com/aleixpol)
-### Feature: SVG files can be embedded in projects and symbols
-Allows SVG images for symbology, labels, etc to be directly embedded inside a project file (or QML style, or QPT print template!) by encoding the svg as a standard base64 string.
+Funktionen utvecklades av [Aleix Pol](https://github.com/aleixpol)
+### Funktion: SVG-filer kan bäddas in i projekt och symboler
+SVG-bilder för symbolisering, etiketter med mera kan bäddas in direkt i en projektfil, QML-stil eller QPT-utskriftsmall genom att SVG kodas som en vanlig base64-sträng.
 
-Additionally, embeded files can be extracted from projects and symbols and saved back to disk based SVG files.
+Inbäddade filer kan också extraheras från projekt och symboler och sparas på disken som SVG-filer.
 
-This feature was funded by [SMEC/SJ](http://smec.com)
+Funktionen finansierades av [SMEC/SJ](http://smec.com)
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: OpenCL based acceleration
-This feature was funded by [QGIS.org](https://qgis.org)
+Funktionen utvecklades av [Nyall Dawson](https://north-road.com)
+### Funktion: OpenCL-baserad acceleration
+Funktionen finansierades av [QGIS.org](https://qgis.org)
 
-This feature was developed by [Alessandro Pasotti](https://qgis.org)
-## Expressions
-### Feature: New expression functions and variables
-Many new expression functions have been added in QGIS 3.4. These include many handy functions for working with and manipulating arrays and maps (dictionary) objects.
-- **json_to_map**: Converts a JSON encoded string value to a map (dictionary) type object
-- **map_to_json**: Converts a map (dictionary) type object to a JSON encoded string value
-- **hstore_to_map**: Converts a hstore value to a map (dictionary) type object
-- **map_to_hstore**: Converts a map (dictionary) type object to a hstore value
-- **array_foreach** : Loops over an array and executes an expression on each item in the array, returning a new array containing each calculated value
-- **array_filter** : Filters an array according to an expression
-- **raster_value**: Returns a value sampled from a raster layer at a specified point
-- **to_dms**: Converts a numeric value to a Degrees, Minutes, Seconds formatted string
-- **to_dm**: Converts a numeric value to a Degrees, Minutes formatted string
-- **line_substring**: Returns the portion of a line (or curve) geometry which falls between the specified start and end distances (measured from the beginning of the line). Z and M values are linearly interpolated from existing values.
-- **generate_series(start,stop,step)**: Creates an array containing a sequence of numbers.
+Funktionen utvecklades av [Alessandro Pasotti](https://qgis.org)
+## Uttryck
+### Funktion: Nya uttrycksfunktioner och variabler
+Många nya uttrycksfunktioner har lagts till i QGIS 3.4, bland annat hjälpfunktioner för att arbeta med och manipulera arrayer och avbildningar (ordböcker).
+- **json_to_map**: Konverterar en JSON-kodad sträng till ett objekt av typen avbildning (ordbok)
+- **map_to_json**: Konverterar en avbildning (ordbok) till en JSON-kodad sträng
+- **hstore_to_map**: Konverterar ett hstore-värde till en avbildning (ordbok)
+- **map_to_hstore**: Konverterar en avbildning (ordbok) till ett hstore-värde
+- **array_foreach** : Går igenom en array och kör ett uttryck för varje element. Returnerar en ny array med de beräknade värdena
+- **array_filter** : Filtrerar en array enligt ett uttryck
+- **raster_value**: Returnerar ett värde som samplats från ett rasterlager vid en angiven punkt
+- **to_dms**: Konverterar ett tal till en sträng i grader, minuter och sekunder
+- **to_dm**: Konverterar ett tal till en sträng i grader och minuter
+- **line_substring**: Returnerar den del av en linje- eller kurvgeometri som ligger mellan angivna start- och slutavstånd, mätta från linjens början. Z- och M-värden interpoleras linjärt från befintliga värden.
+- **generate_series(start,stop,step)**: Skapar en array med en talföljd.
 
-Additionally, some new variables have also been made available for use within QGIS expressions:
-- **\@canvas_cursor_point**: Contains a point value representing the current position of the mouse cursor within the main map canvas
-- **\@map_layers**: Contains an array of all layers which are visible within the map
-- **\@map_layer_ids**: Contains an array of all layer IDs for layers visible within the map
+Dessutom finns nu nya variabler för användning i QGIS-uttryck:
+- **\@canvas_cursor_point**: Innehåller ett punktvärde som motsvarar muspekarens aktuella position på den huvudsakliga kartytan
+- **\@map_layers**: Innehåller en array med alla lager som är synliga på kartan
+- **\@map_layer_ids**: Innehåller en array med ID:n för alla lager som är synliga på kartan
 
-[![image2](images/entries/ced45b9dd1f58c80aef504344f515a28e33e9e4a.webp)](images/entries/ced45b9dd1f58c80aef504344f515a28e33e9e4a.webp)
+[![bild2](images/entries/ced45b9dd1f58c80aef504344f515a28e33e9e4a.webp)](images/entries/ced45b9dd1f58c80aef504344f515a28e33e9e4a.webp)
 
-This feature was developed by [Etienne Trimaille, Matteo Ghetta, Matthias Kuhn, Mathieu Pellerin, Nyall Dawson](https://qgis.org)
-### Feature: Code completion for expression builder
-Autocompletion for code in the expression editor.
-- Variables, function names and field names are proposed and inserted automatically when writing expressions
-- Function parameters are shown while filling them
+Funktionen utvecklades av [Etienne Trimaille, Matteo Ghetta, Matthias Kuhn, Mathieu Pellerin, Nyall Dawson](https://qgis.org)
+### Funktion: Kodkomplettering för uttrycksbyggaren
+Automatisk kodkomplettering i uttrycksredigeraren.
+- Variabler, funktionsnamn och fältnamn föreslås och infogas automatiskt när användaren skriver uttryck
+- Funktionsparametrar visas medan de anges
 
-[![image3](images/entries/df385d837684dcb42633c66b5c566925803f3406.gif)](images/entries/df385d837684dcb42633c66b5c566925803f3406.gif)
+[![bild3](images/entries/df385d837684dcb42633c66b5c566925803f3406.gif)](images/entries/df385d837684dcb42633c66b5c566925803f3406.gif)
 
-This feature was funded by [OPENGIS.ch](https://www.opengis.ch/)
+Funktionen finansierades av [OPENGIS.ch](https://www.opengis.ch/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch/)
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch/)
 ## Kartverktyg
-### Feature: Identify or select features based on existing polygon
-Often it is useful to select/identify features that are covered by an existing polygon. For this, users can use \"Select Features by Polygon\" and \"Identify Features by Polygon\" tools, but it was necessary to manually trace the polygon of interest. This new feature allows user to right click on the map and pick an existing polygon feature at that location from popup menu - that polygon will be used as input for selection or identification.
+### Funktion: Identifiera eller markera objekt med en befintlig polygon
+Det är ofta användbart att identifiera eller markera objekt som täcks av en befintlig polygon. Verktygen ”Select Features by Polygon” och ”Identify Features by Polygon” kräver att användaren ritar polygonens kontur manuellt. Nu går det att högerklicka på kartan och välja en befintlig polygon på platsen i snabbmenyn. Polygonen används sedan för markeringen eller identifieringen.
 
-[![image4](images/entries/ee07ddaa42114f923a4fae5429bd8d2f93e66ce5.webp)](images/entries/ee07ddaa42114f923a4fae5429bd8d2f93e66ce5.webp)
+[![bild4](images/entries/ee07ddaa42114f923a4fae5429bd8d2f93e66ce5.webp)](images/entries/ee07ddaa42114f923a4fae5429bd8d2f93e66ce5.webp)
 
-This feature was funded by Leicestershire County Council
+Funktionen finansierades av Leicestershire County Council
 
-This feature was developed by [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+Funktionen utvecklades av [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ## Användargränssnitt
-### Feature: Auto selection of exported files in file manager
-Whenever a message bar item links to a created file (e.g. after exporting a layout or map layer), the link will now directly open the folder containing this file within the operating system file browser AND pre-select the created file. It\'s a super-handy shortcut speeding up file operations after an export from QGIS!
+### Funktion: Markera exporterade filer automatiskt i filhanteraren
+När en post i meddelandefältet länkar till en skapad fil, exempelvis efter export av en layout eller ett kartlager, öppnar länken nu mappen som innehåller filen i operativsystemets filhanterare och markerar filen. Det gör filhanteringen efter export från QGIS snabbare!
 
-[![image5](images/entries/0ccd6bdae5b0df6d65c259ef08f38032fe4ee34f.gif)](images/entries/0ccd6bdae5b0df6d65c259ef08f38032fe4ee34f.gif)
+[![bild5](images/entries/0ccd6bdae5b0df6d65c259ef08f38032fe4ee34f.gif)](images/entries/0ccd6bdae5b0df6d65c259ef08f38032fe4ee34f.gif)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New \"Open Directory\" option for disabled welcome page projects
-This new option in the right-click context menu for disabled entries on the welcome page allows users to open the closest existing path to the original project location in their file manager, to hopefully help them re-locate missing/moved/renamed projects.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Nytt alternativ för att öppna katalog för otillgängliga projekt på välkomstsidan
+Det nya alternativet i snabbmenyn för otillgängliga poster på välkomstsidan öppnar den närmaste befintliga sökvägen till projektets ursprungliga plats i filhanteraren. Det kan hjälpa användaren att hitta projekt som saknas, har flyttats eller bytt namn.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: UX Improvements for Temporary Scratch Layers
-Temporary Scratch Layers in QGIS can be very handy when a \"throw-away\" layer is needed, such as when pre-processing data in multiple steps. However, they can be a trap for uniformed users who may not realise that the contents of the layer will be permanently lost when the current QGIS project is closed. Accordingly, a new indicator icon has been added which shows up next to any temporary scratch layers in the layer tree, making it immediately clear which layers are temporary only.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Förbättrat gränssnitt för tillfälliga arbetslager
+Tillfälliga arbetslager i QGIS är praktiska när ett lager bara behövs tillfälligt, exempelvis vid databearbetning i flera steg. Innehållet går dock förlorat när det aktuella projektet stängs, vilket kan vara lätt att missa. En ny indikatorikon visas därför bredvid tillfälliga arbetslager i lagerträdet så att de känns igen direkt.
 
-It\'s also much easier to transition these temporary layers to permanent disk-based formats. You can either click the new indicator icon or select \"Make Permanent\" from the layer context menu. QGIS will then prompt for a location to save the temporary layer to, then replaces it in place (keeping the same layer ID, style, form settings, etc).
+Det är också enklare att spara tillfälliga lager i beständiga filformat. Klicka på indikatorikonen eller välj ”Make Permanent” i lagrets snabbmeny. QGIS frågar då var lagret ska sparas och ersätter det på plats med samma lager-ID, stil och formulärinställningar.
 
-[![image6](images/entries/135600d5ba3c15dd0b4b6386cdd5cbf5a59ce3c2.webp)](images/entries/135600d5ba3c15dd0b4b6386cdd5cbf5a59ce3c2.webp)
+[![bild6](images/entries/135600d5ba3c15dd0b4b6386cdd5cbf5a59ce3c2.webp)](images/entries/135600d5ba3c15dd0b4b6386cdd5cbf5a59ce3c2.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Task manager improvements
-The QGIS task manager widget (shown in the status bar whenever a background task is running) now shows an estimated time remaining and completion time for long-running background tasks. This Estimated Time of Arrival is calculated using a simple linear interpolation based on the task\'s elapsed time and current progress, and allows users to know whether they\'ve only got time to make an instance coffee in the office kitchen or walk round the block for a proper barista made coffee before that long processing task completes\...
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Förbättrad uppgiftshanterare
+QGIS uppgiftshanterare, som visas i statusfältet när en bakgrundsuppgift körs, visar nu beräknad återstående tid och sluttid för långvariga uppgifter. Tiden beräknas genom enkel linjär interpolering utifrån förfluten tid och aktuellt förlopp. Användaren kan därmed bedöma om tiden räcker till en snabb kopp kaffe i köket eller en promenad till baristan innan uppgiften är klar…
 
-Additionally, QGIS uses the standard operating system progress reporting mechanisms on more platforms and occasions in QGIS 3.4. Some long running tasks (which don\'t run in the background) such as atlas exports now show their progress via the operating system mechanism, and throw up handy completion notifications.
+QGIS använder också operativsystemets vanliga mekanismer för förloppsrapportering på fler plattformar och i fler situationer i version 3.4. Vissa långvariga uppgifter som inte körs i bakgrunden, exempelvis atlasexport, visar nu förloppet via operativsystemet och meddelar när de är klara.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Hyperlinks to local vector & raster datasets in the information panel
-For local vector and raster datasets, the Information tab within the layer properties dialog now features source file path hyperlinks. Upon clicking on the hyperlink, the system\'s file navigator will open and automatically highlight the dataset.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Hyperlänkar till lokala vektor- och rasterdataset i informationspanelen
+För lokala vektor- och rasterdataset visar informationsfliken i dialogrutan för lageregenskaper nu källfilernas sökvägar som hyperlänkar. När användaren klickar på en länk öppnas systemets filhanterare och datasetet markeras automatiskt.
 
-[![image7](images/entries/6891c502c6506b88398e9bfb3e266598823c5765.webp)](images/entries/6891c502c6506b88398e9bfb3e266598823c5765.webp)
+[![bild7](images/entries/6891c502c6506b88398e9bfb3e266598823c5765.webp)](images/entries/6891c502c6506b88398e9bfb3e266598823c5765.webp)
 
-This feature was funded by [iMhere Asia](https://www.imhere-asia.com/)
+Funktionen finansierades av [iMhere Asia](https://www.imhere-asia.com/)
 
-This feature was developed by [Mathieu Pellerin](https://www.imhere-asia.com/)
-### Feature: Style manager improvements
-The QGIS Style Manager dialog (which allows users to setup and manage their own libraries of symbols and color ramps) now opens non-modally, so it can now be used alongside the main QGIS window (just like the Layout Manager dialog and Print Layout Designer windows).
+Funktionen utvecklades av [Mathieu Pellerin](https://www.imhere-asia.com/)
+### Funktion: Förbättrad stilhanterare
+Dialogrutan för QGIS stilhanterare, där användaren kan skapa och hantera egna bibliotek med symboler och färgramper, öppnas nu icke-modalt. Den kan därmed användas tillsammans med huvudfönstret, precis som layouthanteraren och utskriftslayoutdesignern.
 
-We\'ve also improved the preview of symbols within the Layer Styling dock, adding a toggle to switch between a large icon view and a detailed list view of symbols. Hovering over symbols (and colors!) now shows a large preview of the symbol. Finally, we\'ve made symbol lists more hi-dpi friendly.
+Symbolförhandsvisningen i panelen för lagerstilar har också förbättrats. Det går att växla mellan stora ikoner och en detaljerad lista. När pekaren hålls över symboler eller färger visas en stor förhandsvisning. Symbollistorna fungerar dessutom bättre på skärmar med hög DPI.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Polished browser panel interface and experience
-Tons of work was done for this release to improve the user interface and experience of the browser panel including HiDPI fixes, compressed vector/raster dataset improvements, and a refreshed icon set.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Förbättrat gränssnitt i webbläsarpanelen
+Webbläsarpanelens gränssnitt har förbättrats med rättningar för hög DPI, bättre hantering av komprimerade vektor- och rasterdataset samt nya ikoner.
 
-Functionality has also been added, including the ability to create a new directory directly from the browser context menu. The browser also now shows a more complete range of options for SQL Server connections, matching those options which were already available for other database connections.
+Det går nu också att skapa en ny katalog direkt från webbläsarens snabbmeny. Webbläsaren visar dessutom fler alternativ för SQL Server-anslutningar, i nivå med dem som redan fanns för andra databasanslutningar.
 
-[![image8](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)
+[![bild8](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)
 
-This feature was developed by Mathieu Pellerin (iMHere Asia), Nyall Dawson (North Road)
-### Feature: QML chart and drawings widget
-A new type of vector layer form widget for showing graphically appealing and interactive items like charts or technical drawings on the attribute form has been added in QGIS 3.4. The widget sports a flexible configuration, including example templates and expression support.
+Funktionen utvecklades av Mathieu Pellerin (iMHere Asia) och Nyall Dawson (North Road)
+### Funktion: QML-widget för diagram och ritningar
+QGIS 3.4 har fått en ny formulärwidget för vektorlager som visar grafiska och interaktiva objekt, exempelvis diagram och tekniska ritningar, i attributformuläret. Widgeten kan konfigureras flexibelt med exempelmallar och stöd för uttryck.
 
-[![image9](images/entries/1bc81f284db61667934e9a7e0969303f59fe06d2.gif)](images/entries/1bc81f284db61667934e9a7e0969303f59fe06d2.gif)
+[![bild9](images/entries/1bc81f284db61667934e9a7e0969303f59fe06d2.gif)](images/entries/1bc81f284db61667934e9a7e0969303f59fe06d2.gif)
 
-This feature was funded by [QGIS Project](https://qgis.org/)
+Funktionen finansierades av [QGIS Project](https://qgis.org/)
 
-This feature was developed by [David Signer and Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-## Symbologi
-### Feature: Mesh layer styling
-- Adding datasets to mesh layer from properties panel
-- Information and source panel in properties panel
-- Selection of active dataset (properties or styling panel)
-- Styling of contours/scalars (properties or styling panel)
-- Styling of mesh frame (properties or styling panel)
-- Styling of vector arrows (properties or styling panel)
+Funktionen utvecklades av [David Signer och Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+## Symbolik
+### Funktion: Stilar för nätlager
+- Lägg till dataset i nätlager från egenskapspanelen
+- Informations- och källpaneler i egenskapspanelen
+- Val av aktivt dataset i egenskaps- eller stilpanelen
+- Stilar för konturer och skalärer i egenskaps- eller stilpanelen
+- Stilar för nätets ram i egenskaps- eller stilpanelen
+- Stilar för vektorpilar i egenskaps- eller stilpanelen
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
-### Feature: Classify symmetric in graduated renderer
-This feature was funded by <https://github.com/pierreloicq>
+Funktionen utvecklades av [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
+### Funktion: Symmetrisk klassificering i graderad återgivning
+Funktionen finansierades av <https://github.com/pierreloicq>
 
-This feature was developed by <https://github.com/pierreloicq>
-### Feature: Partial QML export and import
-When exporting and importing styles to and from `.qml` files it is now possible to select a subset of sections. This allows to save and restore parts of a layer configuration while omitting others. For example, it\'s possible to export only the symbology of a layer and when importing this QML style file into a layer, any configuration on the forms and widgets or other properties are unaffected. It is also possible to only handle single sections of a style when using copy/paste.
+Funktionen utvecklades av <https://github.com/pierreloicq>
+### Funktion: Partiell export och import av QML
+När stilar exporteras till och importeras från `.qml`-filer går det nu att välja vissa avsnitt. Det gör att delar av en lagerkonfiguration kan sparas och återställas medan andra utelämnas. Det går till exempel att exportera enbart ett lagers symbologi. När QML-stilfilen sedan importeras till ett lager påverkas inga inställningar för formulär, komponenter eller andra egenskaper. Vid kopiering och inklistring går det också att hantera enskilda avsnitt av en stil.
 
-[![image10](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)
+[![bild10](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)
 
-This feature was funded by [qwat group](http://qwat.org/)
+Funktionen finansierades av [qwat group](http://qwat.org/)
 
-This feature was developed by [Denis Rouzaud (OPENGIS.ch GmbH)](https://www.opengis.ch)
-## Digitising
-### Feature: GPS tracking improvements
-QGIS 3.4 extends the inbuilt GPS tracking support, adding \"acquisition interval\" and \"distance threshold\" parameters. These options can be used to keep the cursor stationary when the receiver is in static conditions.
+Funktionen utvecklades av [Denis Rouzaud (OPENGIS.ch GmbH)](https://www.opengis.ch)
+## Digitalisering
+### Funktion: Förbättrad GPS-spårning
+I QGIS 3.4 utökas det inbyggda stödet för GPS-spårning med parametrarna "hämtningsintervall" och "avståndströskel". Alternativen kan användas för att hålla markören stilla när mottagaren står stilla.
 
-This feature was funded by [Andrea Rossi](https://github.com/rossia)
+Funktionen finansierades av [Andrea Rossi](https://github.com/rossia)
 
-This feature was developed by [Andrea Rossi](https://github.com/rossia)
-### Feature: More angle choices in advanced digitizing dock
-Options were added to allowing snapping to 5/10/15/18/22.5 degrees while in construction mode.
+Funktionen utvecklades av [Andrea Rossi](https://github.com/rossia)
+### Funktion: Fler vinkelalternativ i panelen för avancerad digitalisering
+Alternativ har lagts till för att fästa vid 5/10/15/18/22,5 graders vinkel i konstruktionsläget.
 
-[![image11](images/entries/7c32c14544fb2f45646ea03f794e5124b4d4f9be.webp)](images/entries/7c32c14544fb2f45646ea03f794e5124b4d4f9be.webp)
+[![bild11](images/entries/7c32c14544fb2f45646ea03f794e5124b4d4f9be.webp)](images/entries/7c32c14544fb2f45646ea03f794e5124b4d4f9be.webp)
 
-This feature was funded by [lbartoletti](https://github.com/lbartoletti)
+Funktionen finansierades av [lbartoletti](https://github.com/lbartoletti)
 
-This feature was developed by [lbartoletti](https://github.com/lbartoletti)
-### Feature: Vertex tool can work on the current layer only
-The new vertex is a lot more productive now. It can move vertices of all editable layers at once, which is great to preserve cross layers topology. However in many cases, many of us don\'t want to modify all layers at once. We added a variation of the vertex map tool just for that.
+Funktionen utvecklades av [lbartoletti](https://github.com/lbartoletti)
+### Funktion: Nodverktyget kan arbeta enbart på det aktuella lagret
+Det nya nodverktyget är nu betydligt effektivare. Det kan flytta noder i alla redigerbara lager samtidigt, vilket är utmärkt för att bevara topologin mellan lager. I många fall vill man dock inte ändra alla lager samtidigt. Därför har vi lagt till en variant av nodverktyget för kartan.
 
-[![image12](images/entries/7c03fe883ce1558385fdc922797ab3a7342136d0.webp)](images/entries/7c03fe883ce1558385fdc922797ab3a7342136d0.webp)
+[![bild12](images/entries/7c03fe883ce1558385fdc922797ab3a7342136d0.webp)](images/entries/7c03fe883ce1558385fdc922797ab3a7342136d0.webp)
 
-This feature was funded by [Oslandia](https://oslandia.com)
+Funktionen finansierades av [Oslandia](https://oslandia.com)
 
-This feature was developed by [Paul Blottiere (Oslandia)](https://oslandia.com/en/home-en/)
-### Feature: Add reverse line maptools
-A long awaited feature ! No more external plugin or algorithm to reverse a line\'s direction!
+Funktionen utvecklades av [Paul Blottiere (Oslandia)](https://oslandia.com/en/home-en/)
+### Funktion: Verktyg för att vända en linjes riktning
+En efterlängtad funktion! Nu behövs ingen extern insticksmodul eller algoritm för att vända en linjes riktning!
 
-[![image13](images/entries/988902221b0384cd96f880633f9d822faaad6903.webp)](images/entries/988902221b0384cd96f880633f9d822faaad6903.webp)
+[![bild13](images/entries/988902221b0384cd96f880633f9d822faaad6903.webp)](images/entries/988902221b0384cd96f880633f9d822faaad6903.webp)
 
-This feature was funded by [OSLANDIA](https://oslandia.com)
+Funktionen finansierades av [OSLANDIA](https://oslandia.com)
 
-This feature was developed by [Loïc Bartoletti](https://github.com/lbartoletti)
-### Feature: Geometry Precision
-Vector layers have a precision configuration option. The precision defines how accurate the location of nodes should be saved. Each node of new or edited geometries is snapped to a grid of this resolution. While digitizing, the grid is shown to guide the user.
+Funktionen utvecklades av [Loïc Bartoletti](https://github.com/lbartoletti)
+### Funktion: Geometriprecision
+För vektorlager går det att ställa in precisionen. Precisionen anger hur noggrant nodernas lägen ska lagras. Varje nod i nya eller redigerade geometrier fästs vid ett rutnät med denna upplösning. Vid digitalisering visas rutnätet som stöd för användaren.
 
-[![image14](images/entries/4dc31694598d9c507be8ed1110c0c4a494b997ec.gif)](images/entries/4dc31694598d9c507be8ed1110c0c4a494b997ec.gif)
+[![bild14](images/entries/4dc31694598d9c507be8ed1110c0c4a494b997ec.gif)](images/entries/4dc31694598d9c507be8ed1110c0c4a494b997ec.gif)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Funktionen finansierades av [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: Automatically remove duplicate nodes
-When adding or editing geometries on a vector layer, QGIS can automatically remove duplicate nodes from geometries. This option is configurable in the digitizing tab of vector layers.
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+### Funktion: Ta automatiskt bort dubbla noder
+När geometrier läggs till eller redigeras i ett vektorlager kan QGIS automatiskt ta bort dubbla noder. Alternativet kan ställas in på fliken Digitalisering för vektorlager.
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Funktionen finansierades av [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: Check for geometry validity
-Each new or edited geometry can be checked for validity if this option is activated. This allows to communicate transparently to a user when there are erroneous geometries produced by the current edit session.
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+### Funktion: Kontrollera geometriernas giltighet
+När alternativet är aktiverat kan varje ny eller redigerad geometri kontrolleras för giltighet. Användaren kan då direkt få besked om ogiltiga geometrier som skapats under den aktuella redigeringen.
 
-[![image15](images/entries/f5eee0b5a59923d41b427c9acc432b4c4f86da01.webp)](images/entries/f5eee0b5a59923d41b427c9acc432b4c4f86da01.webp)
+[![bild15](images/entries/f5eee0b5a59923d41b427c9acc432b4c4f86da01.webp)](images/entries/f5eee0b5a59923d41b427c9acc432b4c4f86da01.webp)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Funktionen finansierades av [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: Topology checks while editing
-Topology checks can be activated on a layer. On newly added and edited geometries, topology checks can be executed. The checks will be executed, when the layer is saved or upon a click on the topology check button on the geometry validation panel.
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+### Funktion: Topologikontroller vid redigering
+Topologikontroller kan aktiveras för ett lager. De kan utföras på nya och redigerade geometrier. Kontrollerna utförs när lagret sparas eller när man klickar på knappen för topologikontroll i panelen för geometrivalidering.
 
-The following checks are available:
-- Gaps
-- Överlappar
-- Missing vertices on neighbouring polygons
+Följande kontroller är tillgängliga:
+- Luckor
+- Överlappningar
+- Saknade noder på angränsande polygoner
 
-This builds on top of the functionality of the geometry checker plugin which was implemented by [Sourcepole](https://sourcepole.ch).
+Detta bygger vidare på funktionerna i insticksmodulen för geometrikontroll som utvecklades av [Sourcepole](https://sourcepole.ch).
 
-[![image16](images/entries/a706012a7afb489573f08133f5885fe5bc1a3660.gif)](images/entries/a706012a7afb489573f08133f5885fe5bc1a3660.gif)
+[![bild16](images/entries/a706012a7afb489573f08133f5885fe5bc1a3660.gif)](images/entries/a706012a7afb489573f08133f5885fe5bc1a3660.gif)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Funktionen finansierades av [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-## Data Management
-### Feature: Translation of QGIS projects
-Like QGIS and the plugins, the projects are translated with the Qt translation process. Means, it makes the translation according to a Qt Compiled Translation Source File (`.qm` file). When the user opens a project, QGIS checks for a `.qm` file laying in the same folder like the `.qgs` file, having the same name like the `.qgs` file and having the language-code as postfix of the users language (the language configured in the QGIS settings). To create the translation, in the project settings, there is an option to generate the `.ts` file, that can edited by programs like Qt Linguist or Transifex.
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+## Datahantering
+### Funktion: Översättning av QGIS-projekt
+Precis som QGIS och dess insticksmoduler översätts projekten med Qt:s översättningsprocess. Översättningen läses alltså från en kompilerad Qt-översättningsfil (`.qm`-fil). När användaren öppnar ett projekt letar QGIS efter en `.qm`-fil i samma mapp som `.qgs`-filen. Filen ska ha samma namn som `.qgs`-filen med språkkoden för användarens språk som suffix. Språket anges i QGIS-inställningarna. I projektinställningarna finns ett alternativ för att skapa en `.ts`-fil för översättning. Den kan redigeras i exempelvis Qt Linguist eller Transifex.
 
-More information in [this blog post](https://new.opengis.ch/2018/09/11/qgis-speaks-a-lot-of-languages/)
+Mer information finns i [det här blogginlägget](https://new.opengis.ch/2018/09/11/qgis-speaks-a-lot-of-languages/)
 
-This feature was funded by [QGIS Usergroup Switzerland and QGEP Project](https://www.qgis.ch/en)
+Funktionen finansierades av [QGIS Usergroup Switzerland och QGEP Project](https://www.qgis.ch/en)
 
-This feature was developed by [David Signer (OPENGIS.ch)](https://www.opengis.ch/)
-### Feature: Switch Attribute Table dock mode on demand
-A button has been added to the Attribute Table toolbar for switching between docked and window mode on demand. Previously users had to change an option in the settings dialog and open a new table in order to switch between docked/undocked mode, but that\'s painful if you decide *after* a table is already open that you\'d like to dock/undock it\...!
+Funktionen utvecklades av [David Signer (OPENGIS.ch)](https://www.opengis.ch/)
+### Funktion: Växla vid behov mellan dockad och fristående attributtabell
+En knapp har lagts till i attributtabellens verktygsfält för att växla mellan dockat läge och fönsterläge. Tidigare behövde användaren ändra ett alternativ i inställningsdialogrutan och öppna en ny tabell för att växla läge. Det är besvärligt om man *efter* att ha öppnat en tabell vill docka eller frigöra den...!
 
-[![image17](images/entries/2ed512377b90aed08dc73bb7b3ea17ae5c9f4708.gif)](images/entries/2ed512377b90aed08dc73bb7b3ea17ae5c9f4708.gif)
+[![bild17](images/entries/2ed512377b90aed08dc73bb7b3ea17ae5c9f4708.gif)](images/entries/2ed512377b90aed08dc73bb7b3ea17ae5c9f4708.gif)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New locator filter to search across all layers
-A new locator filter has been added which allows users to search across *all* layers in their project, by the layer\'s display expression.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Nytt lokaliseringsfilter för sökning i alla lager
+Ett nytt lokaliseringsfilter gör det möjligt att söka i *alla* lager i projektet med hjälp av respektive lagers visningsuttryck.
 
-The filter can be activated by using the prefix \'af\', or by making it a default search via QGIS options -\> Locator -\> Features In All Layer. Display expressions are defined in the vector layer properties under the display tab. Individual layers can be marked as not searchable in the Project Properties dialog, under the Data Sources tab.
+Filtret kan aktiveras med prefixet 'af' eller göras till standardsökning via QGIS alternativ -> Lokalisering -> Objekt i alla lager. Visningsuttryck anges på fliken Visning i vektorlagrets egenskaper. Enskilda lager kan markeras som ej sökbara på fliken Datakällor i dialogrutan Projektegenskaper.
 
-[![image18](images/entries/0e99950042f20317f1974b5f2f999cbd9233b47c.webp)](images/entries/0e99950042f20317f1974b5f2f999cbd9233b47c.webp)
+[![bild18](images/entries/0e99950042f20317f1974b5f2f999cbd9233b47c.webp)](images/entries/0e99950042f20317f1974b5f2f999cbd9233b47c.webp)
 
-This feature was funded by [Opengis.ch](https://www.opengis.ch/)
+Funktionen finansierades av [Opengis.ch](https://www.opengis.ch/)
 
-This feature was developed by [Denis Rouzaud](https://www.opengis.ch/)
-### Feature: Non-removable (required) layers highlighted in layer tree
-A new indicator \"locked\" icon is shown for any layers marked as \"required\" within the current project. This icon gives users instant feedback that a particular layer cannot be removed from the project.
+Den här funktionen utvecklades av [Denis Rouzaud](https://www.opengis.ch/)
+### Funktion: Lager som inte kan tas bort (obligatoriska lager) markeras i lagerträdet
+En ny låsikon visas för alla lager som markerats som obligatoriska i det aktuella projektet. Ikonen visar direkt att ett visst lager inte kan tas bort från projektet.
 
-Required layers are configured via the Project Properties dialog, Data Sources tab.
+Obligatoriska lager anges på fliken Datakällor i dialogrutan Projektegenskaper.
 
-[![image19](images/entries/43cff3e927cdbacf08d61f979891030e48f9a451.webp)](images/entries/43cff3e927cdbacf08d61f979891030e48f9a451.webp)
+[![bild19](images/entries/43cff3e927cdbacf08d61f979891030e48f9a451.webp)](images/entries/43cff3e927cdbacf08d61f979891030e48f9a451.webp)
 
-This feature was funded by [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project](https://www.arpa.piemonte.it/)
+Funktionen finansierades av [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet](https://www.arpa.piemonte.it/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Append raster layer to an existing Geopackage
-When saving a raster layer to GeoPackage database, it\'s now possible to append the layer to an existing file.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) och [Faunalia](https://www.faunalia.eu)
+### Funktion: Lägg till rasterlager i en befintlig GeoPackage-fil
+När ett rasterlager sparas till en GeoPackage-databas går det nu att lägga till lagret i en befintlig fil.
 
-[![image20](images/entries/7417555bb52774a5b522ec6d3034d6fd22077732.webp)](images/entries/7417555bb52774a5b522ec6d3034d6fd22077732.webp)
+[![bild20](images/entries/7417555bb52774a5b522ec6d3034d6fd22077732.webp)](images/entries/7417555bb52774a5b522ec6d3034d6fd22077732.webp)
 
-This feature was funded by [Borys Jurgiel](https://github.com/borysiasty)
+Funktionen finansierades av [Borys Jurgiel](https://github.com/borysiasty)
 
-This feature was developed by [Borys Jurgiel](https://github.com/borysiasty)
-## Forms and Widgets
-### Feature: Drill-down (cascading) forms in QGIS Value Relation Widgets
-New functions and logic in QGIS "Value Relation Widgets", allowing the implementation of complex, dynamic filters within QGIS attribute forms. The functionality can be used to implement "drill-down" forms within QGIS, where the values available in one field depend on the values of other fields:
+Funktionen utvecklades av [Borys Jurgiel](https://github.com/borysiasty)
+## Formulär och komponenter
+### Funktion: Beroende formulär (kaskadformulär) med QGIS-komponenter för värderelationer
+Nya funktioner och ny logik i QGIS komponenter för värderelationer gör det möjligt att skapa komplexa, dynamiska filter i attributformulär. Funktionen kan användas för formulär där de tillgängliga värdena i ett fält beror på värdena i andra fält:
 
-[![image21](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)
+[![bild21](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)
 
-This feature was funded by [QGIS community through crowd-funding](https://north-road.com/drill-down-cascading-forms/)
+Funktionen finansierades av [QGIS-communityn genom gräsrotsfinansiering](https://north-road.com/drill-down-cascading-forms/)
 
-This feature was developed by Alessandro Pasotti (with North Road)
-## Kartkomponerare
-### Feature: 3D map items
-This feature allows users to add their 3D map view to the print layout.
+Funktionen utvecklades av Alessandro Pasotti (med North Road)
+## Kartlayout
+### Funktion: 3D-kartobjekt
+Funktionen gör det möjligt att lägga till sin 3D-kartvy i utskriftslayouten.
 
-[![image22](images/entries/413f4a9377731af02f3fe815bf3b7e70ac508d1c.webp)](images/entries/413f4a9377731af02f3fe815bf3b7e70ac508d1c.webp)
+[![bild22](images/entries/413f4a9377731af02f3fe815bf3b7e70ac508d1c.webp)](images/entries/413f4a9377731af02f3fe815bf3b7e70ac508d1c.webp)
 
-This feature was funded by [QGIS community through crowd-funding](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
+Funktionen finansierades av [QGIS-communityn genom gräsrotsfinansiering](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-## Geobearbetning
-### Feature: New \"Edit in place\" mode
-Thanks to a large number of [generous backers](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/), a crowdfunded \"edit in place\" mode was added to Processing for 3.4. When a vector layer is active and editable, this mode allows users to execute suitable algorithms directly on the features from the layer, modifying their attributes and geometries in-place. All edits are added to the layer's "edit buffer", so you can easily undo and redo the changes before saving them back to the data source.
+Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+## Bearbetning
+### Funktion: Nytt läge för redigering på plats
+Tack vare ett stort antal [generösa bidragsgivare](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/) fick Processing ett gräsrotsfinansierat läge för redigering på plats i version 3.4. När ett vektorlager är aktivt och redigerbart kan användaren köra lämpliga algoritmer direkt på lagrets objekt och ändra deras attribut och geometrier på plats. Alla redigeringar läggs i lagrets redigeringsbuffert, så att ändringarna enkelt kan ångras och göras om innan de sparas till datakällan.
 
-For those power users who perform frequent data edits, this functionality is also exposed via QGIS 3.0's "Locator bar" (that "type to locate" bar which sits in the bottom-left corner). Typing 'ef' ("edit features") followed by the name of the corresponding operation allows you to perform the edits directly via the keyboard. E.g.
-- Select a bunch of line features
-- Press Ctrl + K (activates the locator bar)
-- Type "ef reverse"
-- Press enter -- the selected line features will be reversed immediately!
+För avancerade användare som ofta redigerar data finns funktionen också i QGIS 3.0:s sökfält (fältet ”skriv för att söka” längst ned till vänster). Genom att skriva ”ef” (”edit features”) följt av namnet på den aktuella åtgärden går det att redigera direkt med tangentbordet. Exempelvis kan du
+- markera ett antal linjeobjekt,
+- trycka på Ctrl + K (aktiverar sökfältet),
+- skriva ”ef reverse” och
+- trycka på Enter – de markerade linjeobjektens riktning vänds omedelbart!
 
-[![image23](images/entries/bdfd9b4a3d367378786fd358e13c475e7fb05816.gif)](images/entries/bdfd9b4a3d367378786fd358e13c475e7fb05816.gif)
+[![bild23](images/entries/bdfd9b4a3d367378786fd358e13c475e7fb05816.gif)](images/entries/bdfd9b4a3d367378786fd358e13c475e7fb05816.gif)
 
-This feature was funded by [Crowdfunding campaign](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/)
+Funktionen finansierades genom en [gräsrotsfinansieringskampanj](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/)
 
-This feature was developed by [North Road](https://north-road.com)
-### Feature: Store models inside project
-Some Processing models are so intrinsically linked to the logic inside a particular project that they have no meaning (or are totally broken) outside of that project (e.g. models which rely on the presence of particular map layers, relations, etc). Accordingly, from QGIS 3.4, Processing models can be stored inside QGIS project files. Any models stored within a project are made available as soon as that project is opened. This also avoids cluttering up the \"global\" model provider with models which make no sense, and makes it easier to distribute a single project all relevant models included.
+Funktionen utvecklades av [North Road](https://north-road.com)
+### Funktion: Lagra modeller i projektet
+Vissa Processing-modeller är så nära knutna till logiken i ett visst projekt att de saknar mening (eller inte fungerar alls) utanför projektet, exempelvis modeller som kräver vissa kartlager eller relationer. Från och med QGIS 3.4 kan Processing-modeller därför lagras i QGIS-projektfiler. Modeller som lagras i ett projekt blir tillgängliga så snart projektet öppnas. Det gör också att den ”globala” modellprovidern slipper fyllas med modeller som saknar mening där och att det blir enklare att distribuera ett projekt med alla relevanta modeller.
 
-Models are stored inside projects by clicking the new \"Embed in Project\" button in the Modeler dialog toolbar. Models can be removed from a project from the model\'s right click menu in the toolbox.
+Modeller lagras i projekt genom att klicka på den nya knappen ”Bädda in i projekt” i verktygsfältet i modelldialogrutan. Modeller kan tas bort från ett projekt via modellens snabbmeny i verktygslådan.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Sample Raster Values
-A new algorithm was added for sampling raster layer values at point locations.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Sampla rastervärden
+En ny algoritm har lagts till för att sampla värden i rasterlager vid punktlägen.
 
-[![image24](images/entries/835925fb7c793d7e56a8c21a49408cd2542c973c.webp)](images/entries/835925fb7c793d7e56a8c21a49408cd2542c973c.webp)
+[![bild24](images/entries/835925fb7c793d7e56a8c21a49408cd2542c973c.webp)](images/entries/835925fb7c793d7e56a8c21a49408cd2542c973c.webp)
 
-This feature was funded by [Faunalia](https://www.faunalia.eu)
+Funktionen finansierades av [Faunalia](https://www.faunalia.eu)
 
-This feature was developed by [Matteo Ghetta (Faunalia)](https://www.faunalia.eu)
-### Feature: New \'Raster pixels to polygons\' algorithm
-This algorithm converts a raster layer into a vector layer, with a polygon feature corresponding to each pixel from the raster and a single field containing the band value from the raster.
+Funktionen utvecklades av [Matteo Ghetta (Faunalia)](https://www.faunalia.eu)
+### Funktion: Ny algoritm för att omvandla rasterpixlar till polygoner
+Algoritmen omvandlar ett rasterlager till ett vektorlager med ett polygonobjekt för varje pixel i rastret och ett enda fält med bandvärdet från rastret.
 
-This feature was funded by [SMEC/SJ](http://smec.com)
+Funktionen finansierades av [SMEC/SJ](http://smec.com)
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: K Means clustering algorithm
-QGIS 3.4 adds a native \"k-means clustering\" algorithm. Based on a port of PostGIS\' ST_ClusterKMeans function, this algorithm adds a new cluster ID field to a set of input features which identifies the feature\'s cluster based on a k-means clustering approach. If non-point geometries are used as input, the clustering is based off the centroid of the input geometries.
+Funktionen utvecklades av [Nyall Dawson](https://north-road.com)
+### Funktion: Algoritm för k-means-klustring
+QGIS 3.4 innehåller en inbyggd algoritm för k-means-klustring. Algoritmen bygger på en portning av PostGIS-funktionen ST_ClusterKMeans och lägger till ett nytt fält med kluster-ID för en uppsättning indataobjekt. Fältet anger vilket kluster objektet tillhör enligt k-means-metoden. Om indata består av andra geometrier än punkter baseras klustringen på deras centroider.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: dbscan spatial clustering algorithm
-This new native algorithm implements an optimised DBSCAN density based scanning cluster approach for clustering 2d point features.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritm för rumslig DBSCAN-klustring
+Den här nya inbyggda algoritmen använder en optimerad täthetsbaserad DBSCAN-metod för att klustra tvådimensionella punktobjekt.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Improved algorithms
-Some miscellaneous improvements to existing Processing algorithms include:
-- The *Reverse line direction* algorithm now works with MultiLineString geometry inputs
-- *Extend lines*: support for dynamic (data defined) start and end distances was added
-- *Offset lines*: support for dynamic offset distance was added
-- The *Join by Field Value* and *Join by Location* algorithms can now optionally export unmatched records
-- *Join by Field Value* also reports counts of matched/unmatched features
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Förbättrade algoritmer
+Bland förbättringarna av befintliga Processing-algoritmer finns följande:
+- Algoritmen *Vänd linjens riktning* fungerar nu även med geometrin MultiLineString som indata.
+- *Förläng linjer*: Stöd har lagts till för dynamiska (datadefinierade) start- och slutavstånd.
+- *Förskjut linjer*: Stöd har lagts till för dynamiskt förskjutningsavstånd.
+- Algoritmerna *Sammanfoga efter fältvärde* och *Sammanfoga efter läge* kan nu vid behov exportera poster som saknar en motsvarighet.
+- *Sammanfoga efter fältvärde* redovisar också antalet matchande och icke matchande objekt.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Filter Vertices by M and Filter Vertices by Z algorithms
-Two new algorithms were added for filtering line/polygon vertices by their M or Z values. A minimum and maximum M/Z value can be entered, and if the vertices fall outside these ranges they will be discarded from the output geometry. Both the minimum and maximum filter values can also be data defined, so can vary per feature.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmerna Filtrera noder efter M och Filtrera noder efter Z
+Två nya algoritmer har lagts till för att filtrera linjers och polygoners noder efter deras M- eller Z-värden. Ett minsta och ett största M- eller Z-värde kan anges. Noder utanför intervallet tas då bort från utdatas geometrin. Båda gränsvärdena kan också vara datadefinierade och därmed variera mellan objekten.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Array of Translated Features\" algorithm
-This new algorithm creates copies of features in a layer, by creating multiple translated (offset) versions of the feature. Each copy is displaced by a preset amount in the x/y/z/m axis.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmen ”Matris av förskjutna objekt”
+Den här nya algoritmen skapar kopior av objekten i ett lager genom att skapa flera förskjutna versioner av varje objekt. Varje kopia förskjuts ett förinställt avstånd längs x-, y-, z- och m-axlarna.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Array of offset (parallel) lines\" algorithm
-This new algorithm creates copies of line features in a layer, by creating multiple parallel versions of each feature. Each copy is offset by a preset distance.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmen ”Matris av förskjutna (parallella) linjer”
+Den här nya algoritmen skapar kopior av linjeobjekten i ett lager genom att skapa flera parallella versioner av varje objekt. Varje kopia förskjuts ett förinställt avstånd.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Choice of units for non degree/unknown distances
-When an algorithm has a distance parameter in meters/feet/etc (i.e. non-geographic distances), a combo box has been added allowing choice of the unit type.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Val av enhet för avstånd som inte anges i grader eller har okänd enhet
+När en algoritm har en avståndsparameter i meter, fot eller liknande (alltså avstånd som inte anges i geografiska grader) visas nu en kombinationsruta där enheten kan väljas.
 
-(QGIS doesn\'t (and should **never**) expose this for distances in degrees \-- it\'s up to users in this situation to choose a suitable local projection and reproject their data to match.)
+(QGIS visar inte detta för avstånd i grader och bör **aldrig** göra det. I sådana fall måste användaren välja en lämplig lokal projektion och omprojicera sina data.)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: \"Drape features to z/m\" algorithms
-These two new algorithms can set geometry vertex z or m values to values sampled from a raster band. Values can optionally be scaled using a (data definable) scale value.
+Funktionen utvecklades av [Nyall Dawson](https://north-road.com)
+### Funktion: Algoritmer för att tilldela objekt Z- och M-värden från raster
+De här två nya algoritmerna kan sätta nodernas Z- eller M-värden till värden som hämtats från ett rasterband. Värdena kan vid behov skalas med ett skalvärde som kan definieras utifrån data.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Raster pixels to points\" algorithm
-A new \"pixels to points\" algorithm was added in QGIS 3.4, which creates a point feature at the center of every pixel. nodata pixels are skipped.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmen Rasterpixlar till punkter
+I QGIS 3.4 tillkom en ny algoritm för att omvandla pixlar till punkter. Den skapar ett punktobjekt i mitten av varje pixel. Pixlar utan data hoppas över.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Line substring algorithm
-This new, much-requested, algorithm returns the portion of a line (or curve) which falls between the specified start and end distances (measured from the beginning of the line). Z and M values are linearly interpolated from existing values.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritm för linjeutsnitt
+Den här efterfrågade algoritmen returnerar den del av en linje eller kurva som ligger mellan angivna start- och slutavstånd, mätta från linjens början. Z- och M-värden interpoleras linjärt från befintliga värden.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Interpolate point on line\" algorithm
-This new algorithm creates a point geometry interpolated at a set distance along line (or polygon boundary) geometries. Curved input geometries are fully supported. Z or M values are linearly interpolated based on existing values.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmen ”Interpolera punkt på linje”
+Den här nya algoritmen skapar en punktgeometri på ett angivet avstånd längs en linje eller polygongräns genom interpolation. Krökta indatageometrier stöds fullt ut. Z- eller M-värden interpoleras linjärt utifrån befintliga värden.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: k-neighbour concave hull
-This feature was funded by <https://qgis.org>
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Konkavt hölje med k grannar
+Funktionen finansierades av <https://qgis.org>
 
-This feature was developed by [Detlev Neumann, Rudi von Staden](https://qgis.org)
-### Feature: Python scripts which implement algorithms now execute the algorithm on drag and drop and browser double click
-When appropriate, scripts will now launch a processing algorithm dialog upon:
-- Dragging and dropping a Python script onto the main window
-- Using the browser panel\'s right-click run script action
+Funktionen utvecklades av [Detlev Neumann, Rudi von Staden](https://qgis.org)
+### Funktion: Python-skript som implementerar algoritmer startar nu algoritmen vid dragning och släppning eller dubbelklickning i webbläsaren
+När det är tillämpligt öppnar skripten nu en dialogruta för en Processing-algoritm när man
+- drar och släpper ett Python-skript i huvudfönstret
+- väljer Kör skript i webbläsarpanelens snabbmeny.
 
-[![image25](images/entries/06f359ac4e92e415c502bc5def413563b755d8e8.webp)](images/entries/06f359ac4e92e415c502bc5def413563b755d8e8.webp)
+[![bild25](images/entries/06f359ac4e92e415c502bc5def413563b755d8e8.webp)](images/entries/06f359ac4e92e415c502bc5def413563b755d8e8.webp)
 
-This feature was funded by [iMhere Asia](https://www.imhere-asia.com/)
+Funktionen finansierades av [iMhere Asia](https://www.imhere-asia.com/)
 
-This feature was developed by [Mathieu Pellerin](https://www.imhere-asia.com/)
-### Feature: New GDAL\'s rearrange band algorithm
-A new GDAL provider \'Rearrange band\' algorithm was added to the processing toolbox. The algorithm allows to output rasters continuing a subset of a given input raster\'s bands, and offers the possibility to re-order the bands.
+Funktionen utvecklades av [Mathieu Pellerin](https://www.imhere-asia.com/)
+### Funktion: Ny GDAL-algoritm för att ordna om band
+En ny algoritm för att ordna om band från GDAL har lagts till i bearbetningsverktygslådan. Den kan skapa raster med ett urval av banden från ett indataraster och ändra bandens ordning.
 
-[![image26](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)
+[![bild26](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)
 
-This feature was funded by [iMHere Asia](https://www.imhere-asia.com/)
+Funktionen finansierades av [iMHere Asia](https://www.imhere-asia.com/)
 
-This feature was developed by [Mathieu Pellerin](https://www.imhere-asia.com/)
-### Feature: \"Precalculated\" values for model algorithm parameters
-A new option is present for all parameters of using a \"precalculated expression\". This expression is evaluated once before the child algorithm is executed and used during the execution of that algorithm.
+Funktionen utvecklades av [Mathieu Pellerin](https://www.imhere-asia.com/)
+### Funktion: ”Förberäknade” värden för modellalgoritmers parametrar
+För alla parametrar finns nu alternativet att använda ett ”förberäknat uttryck”. Uttrycket utvärderas en gång innan den underordnade algoritmen körs och används när algoritmen körs.
 
-This feature was funded by [QGIS](https://qgis.org)
+Funktionen finansierades av [QGIS](https://qgis.org)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Categorize a layer using a style XML file\" algorithm
-This new algorithm sets a vector layer\'s renderer to a categorized renderer using matching symbols from a style database.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmen ”Kategorisera ett lager med en stil-XML-fil”
+Den här nya algoritmen ställer in ett vektorlagers återgivning till kategoriserad återgivning med matchande symboler från en stildatabas.
 
-A specified expression (or field name) is used to create categories for the renderer, with QGIS creating a category for each unique value within the layer. Each category is individually matched to the symbols which exist within the specified QGIS XML style database. Whenever a matching symbol name is found, the category\'s symbol will be set to this matched symbol.
+Ett angivet uttryck (eller fältnamn) används för att skapa kategorier för återgivningen. QGIS skapar en kategori för varje unikt värde i lagret. Varje kategori matchas mot symbolerna i den angivna QGIS-stildatabasen i XML-format. När ett matchande symbolnamn hittas tilldelas kategorin den symbolen.
 
-The matching is case-insensitive by default, but can be made case-sensitive if required. Optionally, non-alphanumeric characters in both the category value and symbol name can be ignored while performing the match. This allows for greater tolerance when matching categories to symbols.
+Matchningen är som standard skiftlägesokänslig, men kan vid behov göras skiftlägeskänslig. Det går också att bortse från tecken som varken är bokstäver eller siffror i både kategorivärdet och symbolnamnet. Det ger större tolerans vid matchning av kategorier mot symboler.
 
-If desired, tables can also be output containing lists of the categories which could not be matched to symbols, and symbols which were not matched to categories.
+Vid behov kan algoritmen också skapa tabeller med listor över kategorier som inte kunde matchas mot symboler och symboler som inte matchades mot kategorier.
 
-[![image27](images/entries/dbf5d7f496eadfefae1bc300f763e991206fb694.webp)](images/entries/dbf5d7f496eadfefae1bc300f763e991206fb694.webp)
+[![bild27](images/entries/dbf5d7f496eadfefae1bc300f763e991206fb694.webp)](images/entries/dbf5d7f496eadfefae1bc300f763e991206fb694.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New mode for Snap geometries algorithm
-The new mode \"Snap to anchor nodes (single layer only)\" makes sure that any two vertices of the vector layer are at least at distance given by the threshold value.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Nytt läge för algoritmen Fäst geometrier
+Det nya läget ”Fäst vid förankringsnoder (endast ett lager)” säkerställer att avståndet mellan två noder i vektorlagret är minst lika stort som tröskelvärdet.
 
-This algorithm comes handy when doing vector overlay operations such as intersection, union or difference to prevent possible topological errors caused by numerical errors if coordinates are very close to each other. After running the algorithm some previously valid geometries may become invalid and therefore it may be useful to run Fix geometries algorithm afterwards.
+Algoritmen är användbar vid vektoröverlagringar som snitt, union eller differens för att undvika topologiska fel till följd av avrundningsfel när koordinater ligger mycket nära varandra. Vissa tidigare giltiga geometrier kan bli ogiltiga när algoritmen har körts. Det kan därför vara lämpligt att köra algoritmen Fixa geometrier efteråt.
 
-This feature was funded by [InaSAFE DFAT](https://www.dfat.gov.au/)
+Funktionen finansierades av [InaSAFE DFAT](https://www.dfat.gov.au/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Datakällor
-### Feature: OAuth2 authentication method plugin
-- Supports authentication code, implicit and resource owner grant flows
-- Allows for preconfigured connections, read from default locations
-- Offers caching of access token beyond QGIS restarts
-- Save/load configurations
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+## Dataleverantörer
+### Funktion: Insticksmodul för OAuth2-autentisering
+- Stöder flödena authorization code, implicit och resource owner
+- Tillåter förkonfigurerade anslutningar som läses från standardplatser
+- Gör det möjligt att cachelagra åtkomsttoken även efter omstart av QGIS
+- Spara/läs in konfigurationer
 
-This feature was funded by [Monsanto Company](https://monsanto.com/)
+Funktionen finansierades av [Monsanto Company](https://monsanto.com/)
 
-This feature was developed by [Larry Shaffer, Alessandro Pasotti](https://qgis.org)
-### Feature: Mesh layer: New mesh layer format support
-Mesh layers represent data on variable size grid with extra components (e.g. time and vector). With introduction of MDAL, users can load the following formats directly in QGIS and explore all other components:
+Funktionen utvecklades av [Larry Shaffer, Alessandro Pasotti](https://qgis.org)
+### Funktion: Mesh-lager: Stöd för nya format
+Mesh-lager representerar data i ett rutnät med varierande cellstorlek och ytterligare komponenter (till exempel tid och vektorer). Med MDAL kan användare läsa in följande format direkt i QGIS och utforska alla övriga komponenter:
 - GRIB
 - XMDF
-- Netcdf
+- NetCDF
 
-[![image29](images/entries/767a26455fb1a8ad8cab663a52832ef575954483.gif)](images/entries/767a26455fb1a8ad8cab663a52832ef575954483.gif)
+[![bild29](images/entries/767a26455fb1a8ad8cab663a52832ef575954483.gif)](images/entries/767a26455fb1a8ad8cab663a52832ef575954483.gif)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
+Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: Mesh layer: add function to identify value on mesh layers
-With this API, developers can inspect mesh elements and fetch values spatially and temporally. As an example, you can create time series plot from your mesh layer.
+Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Funktion: Mesh-lager: Lägg till en funktion för att identifiera värden i mesh-lager
+Med detta API kan utvecklare undersöka mesh-element och hämta värden utifrån läge och tid. Det går till exempel att skapa ett tidsseriediagram från ett mesh-lager.
 
-[![image30](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)
+[![bild30](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: Mesh layer: allow to choose different vector and scalar dataset
-A mesh layer often contains several quantities. For example a netcdf/grib can contain several meteorological quantities. Each quantity can also have multiple components. For example, wind data can contain speed (scalar) and values (grid). With this option, you can overlay scalar and grids from different quantities. In the image below, you can see temperature (grid) and wind (scalar).
+Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Funktion: Mesh-lager: Välj olika vektor- och skalärdataset
+Ett mesh-lager innehåller ofta flera storheter. En NetCDF- eller GRIB-fil kan till exempel innehålla flera meteorologiska storheter. Varje storhet kan också ha flera komponenter. Vinddata kan till exempel innehålla hastighet (skalär) och värden i ett rutnät. Med det här alternativet kan du överlagra skalärer och rutnät från olika storheter. I bilden nedan visas temperatur (rutnät) och vind (skalär).
 
-[![image31](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)
+[![bild31](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: Mesh layer: allow render vectors/arrows on the user-defined grid
-Scalar data are generated usually at the centre/corner of each mesh element. When displaying the scalar data, the arrows might look sparse and often not possible to see the general trend. With this option, arrows can be displayed on a user-defined grid. Extra scalar values will be interpolated on-the-fly and placed on the user-defined grid.
+Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Funktion: Mesh-lager: Visa vektorer eller pilar i ett användardefinierat rutnät
+Skalärdata genereras vanligtvis i mitten eller hörnen av varje mesh-element. När skalärdata visas kan pilarna se glesa ut, vilket ofta gör det svårt att se den övergripande trenden. Med det här alternativet kan pilar visas i ett användardefinierat rutnät. Ytterligare skalärvärden interpoleras löpande och placeras i rutnätet.
 
-[![image32](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)
+[![bild32](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: JSON/JSONB Type support
-The reading of PostgreSQL JSON types is supported. JSON Data can be displayed in the widgets as \"Key/Value\" (maps), as \"List\" (arrays) or as text.
+Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Funktion: Stöd för typerna JSON och JSONB
+PostgreSQL:s JSON-typer kan läsas. JSON-data kan visas i komponenterna som ”Nyckel/värde” (avbildningar), som ”Lista” (arrayer) eller som text.
 
-[![image33](images/entries/94f82c582268d7966bb1fa140893b63af207dca3.webp)](images/entries/94f82c582268d7966bb1fa140893b63af207dca3.webp)
+[![bild33](images/entries/94f82c582268d7966bb1fa140893b63af207dca3.webp)](images/entries/94f82c582268d7966bb1fa140893b63af207dca3.webp)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Funktionen finansierades av [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [David Signer (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: ESRI Token Authentication support
-Support has been added to QGIS\' Authentication system for ESRI\'s temporary token based authentication. This allows for connection to ArcGIS Feature and Map Servers via an allocated temporary token.
+Funktionen utvecklades av [David Signer (OPENGIS.ch)](https://www.opengis.ch)
+### Funktion: Stöd för ESRI:s tokenbaserade autentisering
+QGIS autentiseringssystem har fått stöd för ESRI:s autentisering med tillfälliga token. Det gör det möjligt att ansluta till ArcGIS Feature Server och Map Server med en tilldelad tillfällig token.
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: SQL Server - Invalid geometry handling
-Recent versions of QGIS have switched to a safer approach to reading SQL Server layers, which automatically checks for geometry validity and repairs geometries when needed. This workaround is required to avoid issues with the design of SQL Server\'s geometry handling, where encountering any rows with invalid geometries can silently abort a request without returning all the features from a layer. Unfortunately, the workaround comes at a significant performance cost.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Hantering av ogiltiga geometrier i SQL Server
+I senare versioner av QGIS används en säkrare metod för att läsa lager från SQL Server. Den kontrollerar automatiskt geometrin och reparerar den vid behov. Den här lösningen behövs på grund av hur SQL Server hanterar geometrier. Om en rad med ogiltig geometri påträffas kan en begäran avbrytas utan något felmeddelande och utan att alla objekt i lagret returneras. Tyvärr medför lösningen en betydande prestandaförlust.
 
-In QGIS 3.4 a new setting was added to allow users to manually turn off QGIS\' SQL Server invalid geometry handling. Turning on the \"Skip invalid geometry handling\" setting under a SQL Server connection\'s properties causes QGIS to skip all the expensive geometry validation processing, but firmly places the responsibility for ensuring that all features on the database have valid geometries back upon the user/database administrator. **This is a \"use at your own risk\" setting. Improperly enabling this option can lead to missing features and data loss.**
+I QGIS 3.4 tillkom en inställning som gör det möjligt att manuellt stänga av QGIS hantering av ogiltiga geometrier i SQL Server. Om inställningen ”Hoppa över hantering av ogiltiga geometrier” aktiveras i en SQL Server-anslutnings egenskaper hoppar QGIS över den resurskrävande geometrivalideringen. Användaren eller databasadministratören ansvarar då helt för att alla objekt i databasen har giltiga geometrier. **Det här alternativet används på egen risk. Felaktig aktivering kan leda till att objekt saknas och att data går förlorade.**
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ## QGIS Server
-### Feature: Server Cache can be manage by plugins
-By default, QGIS Server only caches WMS GetCapabilities document in memory. With WMTS implementation, it is necessary to have a way to cache tiles. But the cache manager has not been developed to only cache tiles.
+### Funktion: Insticksmoduler kan hantera serverns cache
+Som standard cachelagrar QGIS Server endast WMS-dokumentet GetCapabilities i minnet. För WMTS behövs även ett sätt att cachelagra plattor. Cachehanteraren har dock inte utvecklats enbart för plattor.
 
-The cache manager plugin can be used to cache:
-- WMS, WFS, WCS, WMTS GetCapabilities documents
-- WFS DescribeFeatureType documents
-- WCS DescribeCoverage documents
-- WMTS GetTile images
-- WMS GetLegendGraphic images
+Cachehanterarens insticksmodul kan användas för att cachelagra:
+- WMS-, WFS-, WCS- och WMTS-dokumenten GetCapabilities
+- WFS-dokumenten DescribeFeatureType
+- WCS-dokumenten DescribeCoverage
+- WMTS-bilderna GetTile
+- WMS-bilderna GetLegendGraphic
 
-Here is a python cache manager class, which do not verify if the QGIS project has changed:
+Här är en cachehanterarklass i Python som inte kontrollerar om QGIS-projektet har ändrats:
 
     class PyServerCache(QgsServerCacheFilter):
     
@@ -656,137 +656,137 @@ Here is a python cache manager class, which do not verify if the QGIS project ha
             filelist = [f for f in os.listdir(self._tile_cache_dir) if f.endswith(".png")]
             return len(filelist) == 0
     
-And the way to add it to the QGIS Server cache manager.
+Och så här läggs den till i QGIS Servers cachehanterare.
 
 `servercache = PyServerCache(server_iface) server_iface.registerServerCache(servercache, 100)`
 
-This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
+Funktionen finansierades av [Ifremer](https://wwz.ifremer.fr/)
 
-This feature was developed by [3Liz](https://3liz.com)
-### Feature: WMTS 1.0.0 support
-QGIS Server 3.4 supports WMTS 1.0.0 OGC standard.
+Funktionen utvecklades av [3Liz](https://3liz.com)
+### Funktion: Stöd för WMTS 1.0.0
+QGIS Server 3.4 stöder OGC-standarden WMTS 1.0.0.
 
-In QGIS project properties, the user can define:
-- which part of the project (all the project, layer groups or layers) has to be published through WMTS standard
-- the min scale of the tiles
+I projektets egenskaper kan användaren ange:
+- vilken del av projektet (hela projektet, lagergrupper eller lager) som ska publiceras via WMTS
+- plattornas minsta skala
 
-QGIS Server reuse the CRS defined in the WMS for WMTS.
+QGIS Server återanvänder det referenssystem (CRS) som definierats i WMS för WMTS.
 
-To manage the tile cache, a QGIS Server plugin with a QgsServerCacheFilter class has to be installed and loaded by QGIS Server.
+För att hantera plattornas cache måste en insticksmodul för QGIS Server med klassen QgsServerCacheFilter installeras och läsas in av QGIS Server.
 
-[![image34](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)
+[![bild34](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)
 
-This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
+Funktionen finansierades av [Ifremer](https://wwz.ifremer.fr/)
 
-This feature was developed by [3Liz](https://3liz.com)
-### Feature: Add ability to define min. scale for WMTS
-This feature was funded by <https://github.com/rldhont>
+Funktionen utvecklades av [3Liz](https://3liz.com)
+### Funktion: Ange minsta skala för WMTS
+Funktionen finansierades av <https://github.com/rldhont>
 
-This feature was developed by <https://github.com/rldhont>
-### Feature: Support QGIS Server logs to stderr
-It\'s now possible to configure QGIS Server to make it write its logs to stderr. This is done by setting the QGIS_SERVER_LOG_FILE env var to the special value \"stderr\".
+Funktionen utvecklades av <https://github.com/rldhont>
+### Funktion: Stöd för loggning från QGIS Server till stderr
+QGIS Server kan nu konfigureras att skriva loggar till stderr. Det görs genom att sätta miljövariabeln QGIS_SERVER_LOG_FILE till specialvärdet ”stderr”.
 
-This feature was funded by [OSLANDIA](https://oslandia.com)
+Funktionen finansierades av [OSLANDIA](https://oslandia.com)
 
-This feature was developed by [Eric Lemoine](https://github.com/elemoine)
-## Insticksprogram
-### Feature: Support for encrypted zips in the Plugin Manager
-Plugin Manager is now able to install plugins from local zip files even if encrypted.
+Funktionen utvecklades av [Eric Lemoine](https://github.com/elemoine)
+## Insticksmoduler
+### Funktion: Stöd för krypterade zip-filer i insticksmodulhanteraren
+Insticksmodulhanteraren kan nu installera insticksmoduler från lokala zip-filer även om de är krypterade.
 
-[![image35](images/entries/1bfc11325b9afa06d3196603749e1786f7922ffd.webp)](images/entries/1bfc11325b9afa06d3196603749e1786f7922ffd.webp)
+[![bild35](images/entries/1bfc11325b9afa06d3196603749e1786f7922ffd.webp)](images/entries/1bfc11325b9afa06d3196603749e1786f7922ffd.webp)
 
-This feature was funded by [Borys Jurgiel](https://github.com/borysiasty)
+Funktionen finansierades av [Borys Jurgiel](https://github.com/borysiasty)
 
-This feature was developed by [Borys Jurgiel](https://github.com/borysiasty)
-### Feature: Offline Editing GeoPackage
-With the offline editing functionality it is possible to select whether the export should create a SpatiaLite or a GeoPackage file for offline usage.
+Funktionen utvecklades av [Borys Jurgiel](https://github.com/borysiasty)
+### Funktion: Offline-redigering med GeoPackage
+Vid offlineredigering går det att välja om exporten ska skapa en SpatiaLite- eller GeoPackage-fil för användning offline.
 
-This feature was funded by [Oester Messtechnik](https://messtechnik.ch/)
+Funktionen finansierades av [Oester Messtechnik](https://messtechnik.ch/)
 
-This feature was developed by [David Signer (OPENGIS.ch)](https://www.opengis.ch)
-## Programmability
-### Feature: QgsSpatialIndexKDBush
-A very fast static spatial index for 2D points based on a flat KD-tree, using <https://github.com/mourner/kdbush.hpp>
+Funktionen utvecklades av [David Signer (OPENGIS.ch)](https://www.opengis.ch)
+## Programmerbarhet
+### Funktion: QgsSpatialIndexKDBush
+Ett mycket snabbt statiskt rumsindex för tvådimensionella punkter, baserat på ett kompakt kd-träd med hjälp av <https://github.com/mourner/kdbush.hpp>
 
-Compared to QgsSpatialIndex, this index: - supports single point features only (no multipoints) - is static (features cannot be added or removed from the index after construction) - is much faster! - supports true \"distance based\" searches, i.e. return all points within a radius from a search point
+Jämfört med QgsSpatialIndex har detta index följande egenskaper. Det stöder endast enskilda punktobjekt (inga multipunkter), är statiskt (objekt kan inte läggas till eller tas bort efter att indexet skapats), är mycket snabbare och stöder riktiga ”avståndsbaserade” sökningar som returnerar alla punkter inom en radie från sökpunkten.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: QgsRasterDataProvider::sample method for efficient sampling of rasters at a given point
-This is an alternative to the `QgsRasterDataProvider::identify` method, which is less efficient but more powerful
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Metoden QgsRasterDataProvider::sample för effektiv sampling av raster vid en given punkt
+Detta är ett alternativ till metoden `QgsRasterDataProvider::identify`, som är mindre effektiv men har fler funktioner
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New geometry API call to return a curve substring
-New PyQGIS API has been added to make it easy to retrieve a substring from a LineString/Curve geometry:
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Nytt API-anrop för att returnera ett kurvutsnitt
+Ett nytt PyQGIS-API gör det enkelt att hämta ett utsnitt från en LineString/Curve-geometri:
 
 `QgsCurve::curveSubstring - Returns a new curve representing a substring of a curve, from a start distance and end distance.`
 
-If z or m values are present, the output z and m will be interpolated using the existing vertices\' z or m values. The method also handles curved geometries without loss or segmentation.
+Om Z- eller M-värden finns interpoleras utdatafältens Z- och M-värden utifrån de befintliga nodernas värden. Metoden hanterar också krökta geometrier utan informationsförlust eller segmentering.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: sip Module API Changes
-Due to upstream changes within the PyQt/sip library, the recommended way to import this module has changed in QGIS 3.4. For maximum portability, instead of directly calling: `import sip` plugins should instead use: `from qgis.PyQt import sip` Using this newer style import will ensure that the code works correct across all platforms and remains functional in future QGIS versions.
-### Feature: Python vector data providers
-Development of the API, a sample provider and tests allowing the creation of vector data provider in pure python.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Ändringar i sip-modulens API
+På grund av ändringar i PyQt/sip-biblioteket har det rekommenderade sättet att importera modulen ändrats i QGIS 3.4. För bästa portabilitet bör insticksmoduler använda `from qgis.PyQt import sip` i stället för att direkt anropa `import sip`. Det nya importsättet säkerställer att koden fungerar på alla plattformar och i framtida QGIS-versioner.
+### Funktion: Vektordataleverantörer i Python
+Utveckling av API:et, en exempelprovider och tester som gör det möjligt att skapa en vektordataleverantör helt i Python.
 
-[![image36](images/entries/dbae71a0ccad069280a263fabddf3452b8165ca3.webp)](images/entries/dbae71a0ccad069280a263fabddf3452b8165ca3.webp)
+[![bild36](images/entries/dbae71a0ccad069280a263fabddf3452b8165ca3.webp)](images/entries/dbae71a0ccad069280a263fabddf3452b8165ca3.webp)
 
-This feature was funded by Good will
+Funktionen finansierades av Good will
 
-This feature was developed by Alessandro Pasotti
-## 3D Features
-### Feature: Improved navigation
-This will update camera\'s view center as the camera moves around. Before the view center would be always at the zero elevation, which means that with terrain further away from zero elevation tilting and rotation of camera would feel weird due to the center point being far away.
+Funktionen utvecklades av Alessandro Pasotti
+## 3D-funktioner
+### Funktion: Förbättrad navigering
+Det här uppdaterar kamerans vycentrum när kameran flyttas. Tidigare låg vycentrum alltid på höjden noll. När terrängen låg långt från nollnivån kändes det därför konstigt att luta och rotera kameran, eftersom centrum låg så långt bort.
 
-Allow moving camera up/down using page up/down keys
+Flytta kameran uppåt eller nedåt med Page Up och Page Down
 
-Move camera keeping the position with Ctrl + arrow keys / mouse
+Flytta kameran med bibehållen position med Ctrl + piltangenterna eller musen
 
-[![image37](images/entries/a1b22a29fc363ffc90be8f98a991913148164ef2.gif)](images/entries/a1b22a29fc363ffc90be8f98a991913148164ef2.gif)
+[![bild37](images/entries/a1b22a29fc363ffc90be8f98a991913148164ef2.gif)](images/entries/a1b22a29fc363ffc90be8f98a991913148164ef2.gif)
 
-This feature was funded by [QGIS community through crowd-funding](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
+Funktionen finansierades av [QGIS-communityn genom gräsrotsfinansiering](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Animation
-You can create an animation based on a set of keyframes - camera positions at particular times. QGIS 3D then interpolates the camera positions/rotations in between the keyframes.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Funktion: Animering
+Du kan skapa en animering utifrån en uppsättning nyckelrutor med kamerapositioner vid bestämda tidpunkter. QGIS 3D interpolerar sedan kamerans positioner och rotationer mellan nyckelrutorna.
 
-To create the keyframes, first set the scene for your map, by rotating, zooming or moving the camera. Then assign a time to the frame. There are several methods for interpolations between keyframes.
+Skapa nyckelrutorna genom att först ställa in kartscenen genom att rotera, zooma eller flytta kameran. Tilldela sedan rutan en tidpunkt. Det finns flera metoder för interpolering mellan nyckelrutorna.
 
-[![image38](images/entries/006592e0cf0245a829d451988d178c5f07ce5560.gif)](images/entries/006592e0cf0245a829d451988d178c5f07ce5560.gif)
+[![bild38](images/entries/006592e0cf0245a829d451988d178c5f07ce5560.gif)](images/entries/006592e0cf0245a829d451988d178c5f07ce5560.gif)
 
-This feature was funded by [QGIS community through crowd-funding](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
+Funktionen finansierades av [QGIS-communityn genom gräsrotsfinansiering](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
 
-This feature was developed by [Martian Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Simple rendering of 3D linestrings
-This mode of 3D line rendering will use OpenGL line rendering instead of buffering lines into polygons and rendering them as meshes.
+Funktionen utvecklades av [Martian Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Funktion: Enkel återgivning av 3D-linjesträngar
+Det här läget för återgivning av 3D-linjer använder OpenGL:s linjeåtergivning i stället för att buffra linjer till polygoner och återge dem som mesh.
 
-The advantage is that the 3D lines do not loose their Z coordinate which is the case currently with \"ordinary\" 3D rendering after buffering.
+Fördelen är att 3D-linjerna inte förlorar sin Z-koordinat, vilket sker vid vanlig 3D-återgivning efter buffring.
 
-The disadvantage is that the lines cannot be wide (supported in Qt3D only since 5.10, but even then their rendering won\'t have nice joins/caps) and only ambient color is used from the material.
+Nackdelen är att linjerna inte kan vara breda (stöd finns i Qt3D först från 5.10, och även då saknar återgivningen snygga fogar och ändavslutningar) och att endast materialets omgivningsfärg används.
 
-[![image39](images/entries/d28d6a8023fa5fbd306f6b31f0545ff71112009f.webp)](images/entries/d28d6a8023fa5fbd306f6b31f0545ff71112009f.webp)
+[![bild39](images/entries/d28d6a8023fa5fbd306f6b31f0545ff71112009f.webp)](images/entries/d28d6a8023fa5fbd306f6b31f0545ff71112009f.webp)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Identification map tool for 3D views
-A new Identify Tool was introduced to 3D map. Using this tool, you can inspect features from the 3D scene.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Funktion: Identifieringsverktyg för 3D-vyer
+Ett nytt identifieringsverktyg har införts i 3D-kartan. Med verktyget kan du undersöka objekt i 3D-scenen.
 
-[![image40](images/entries/88fc4584f5ec10e1112813c133bf40f481af9e88.gif)](images/entries/88fc4584f5ec10e1112813c133bf40f481af9e88.gif)
+[![bild40](images/entries/88fc4584f5ec10e1112813c133bf40f481af9e88.gif)](images/entries/88fc4584f5ec10e1112813c133bf40f481af9e88.gif)
 
-This feature was funded by [Department of Environment, Land and Infrastructure Engineering (DIATI)](https://www.faunalia.eu/en/)
+Funktionen finansierades av [Department of Environment, Land and Infrastructure Engineering (DIATI)](https://www.faunalia.eu/en/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Experimental Python API
-Some classes from QGIS 3D have been made available for Python developers. It is now possible to query or change 3D renderers of map layers and read/write properties of contained 3D symbols such as material colors. Please note that for now the API is considered as experimental, so it may change in future 3.x releases.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) och [Faunalia](https://www.faunalia.eu)
+### Funktion: Experimentellt Python-API
+Vissa klasser från QGIS 3D har gjorts tillgängliga för Python-utvecklare. Det går nu att fråga efter eller ändra kartlagers 3D-renderare och läsa och skriva egenskaper hos ingående 3D-symboler, till exempel materialfärger. Observera att API:et tills vidare betraktas som experimentellt och därför kan ändras i kommande 3.x-versioner.
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 
 {{<content-end >}}

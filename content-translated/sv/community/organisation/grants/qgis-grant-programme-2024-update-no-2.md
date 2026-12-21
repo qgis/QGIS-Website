@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: lokal
   render: länk
 date: '2024-06-14'
-description: Thanks to generous supporters, we are in the wonderful position to be
-  able to announce that another project is successfully…
+description: Tack vare generösa stödgivare kan vi med glädje meddela att ännu ett
+  projekt har beviljats stöd…
 externalLink: https://blog.qgis.org/2024/06/14/qgis-grant-programme-2024-update-no.-2/
-title: QGIS Grant Programme 2024 Update no. 2
+title: Uppdatering om QGIS bidragsprogram 2024  nr 2
 
 ---

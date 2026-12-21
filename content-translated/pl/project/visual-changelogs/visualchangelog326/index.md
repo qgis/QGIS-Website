@@ -4,834 +4,834 @@ draft: false
 releaseDate: '2022-06-17'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 3.26
+title: Dziennik zmian QGIS 3.26
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.26{#changelog326 }
-![image1](images/projects/916ce336f8f5939eb158506ea38290af6f1ce0f0.png)
+# Dziennik zmian QGIS 3.26{#changelog326 }
+![obraz1](images/projects/916ce336f8f5939eb158506ea38290af6f1ce0f0.png)
 
-Release date: 2022-06-17
+Data wydania: 2022-06-17
 
-The feature-packed release of QGIS 3.26 Buenos Aires includes a vast number of enhancements to a range of advanced core functionalities. This includes numerous improvements to 3D capabilities, improved tooling for point clouds, and the introduction of a new profile plotting framework for the creation of cross-sections and elevation profiles. Best of all, the new plotting framework uses the native QGIS rendering capabilities and comes with all the styling, symbology, and data driven properties we all know and love baked right in!
+Bogate w funkcje wydanie QGIS 3.26 Buenos Aires zawiera wiele udoskonaleń zaawansowanych funkcji podstawowych. Obejmują one liczne usprawnienia możliwości 3D, ulepszone narzędzia do pracy z chmurami punktów oraz nowy mechanizm rysowania profili, który umożliwia tworzenie przekrojów i profili wysokościowych. Co najlepsze, nowy mechanizm korzysta z natywnych możliwości renderowania QGIS i ma wbudowaną obsługę wszystkich opcji stylizacji, symbolizacji i właściwości sterowanych danymi, które tak dobrze znamy i lubimy!
 
-For a whirlwind tour of all the new functionalities introduced, you can view the highlight reel video on YouTube at <https://youtu.be/pZmrw_zR7sA>
+Aby szybko zapoznać się ze wszystkimi nowymi funkcjami, możesz obejrzeć film z najważniejszymi nowościami w serwisie YouTube pod adresem <https://youtu.be/pZmrw_zR7sA>
 
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%" src="https://www.youtube.com/embed/pZmrw_zR7sA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe></div>
 
-The QGIS Community has also been active in various crowd-funding campaigns, [Open Day events](https://github.com/qgis/QGIS/wiki#qgis-open-day), and the growth of the [STAC Ecosystem](https://medium.com/radiant-earth-insights/stac-updates-february-2022-e02a194861e) has led to inter-agency collaboration initiatives which include outcomes such as the [STAC Browser QGIS Plugin](https://stac-utils.github.io/qgis-stac-plugin/), which make it nearly trivial to produce [Raster Mosaics](https://www.youtube.com/watch?v=se2Xd7CKhHg) from Earth Observation data using Open Source and Open Data. There is also a new [online analytics dashboard](https://blog.qgis.org/2022/06/16/qgis-userbase-analytics/) which collects information from the QGIS Feed in an attempt to show how and where QGIS is being used, providing valuable insight to developers and the QGIS community.
+Społeczność QGIS angażowała się również w różne kampanie finansowania społecznościowego i [wydarzenia Open Day](https://github.com/qgis/QGIS/wiki#qgis-open-day), a rozwój [ekosystemu STAC](https://medium.com/radiant-earth-insights/stac-updates-february-2022-e02a194861e) zaowocował inicjatywami współpracy między instytucjami. Do ich rezultatów należy [wtyczka STAC Browser do QGIS](https://stac-utils.github.io/qgis-stac-plugin/), dzięki której tworzenie [mozaik rastrowych](https://www.youtube.com/watch?v=se2Xd7CKhHg) z danych obserwacji Ziemi przy użyciu otwartego oprogramowania i otwartych danych staje się niemal banalnie proste. Dostępny jest też nowy [internetowy panel analityczny](https://blog.qgis.org/2022/06/16/qgis-userbase-analytics/), który zbiera informacje z kanału aktualności QGIS, aby spróbować pokazać, jak i gdzie używany jest QGIS, dostarczając cennych informacji programistom i społeczności QGIS.
 
-We would also like to extend a big thank you to the developers, documenters, testers, and the many folks out there who volunteer their time and effort (or fund people to do so) to make these releases possible. From the QGIS community, we hope you enjoy this release! If you wish to donate time, money, or otherwise get involved in making QGIS more awesome, please wander along to [QGIS.ORG](https://qgis.org) and lend a hand!
+Chcemy również serdecznie podziękować programistom, autorom dokumentacji, testerom i wielu innym osobom, które poświęcają swój czas i wysiłek (lub finansują pracę innych), aby te wydania mogły powstawać. W imieniu społeczności QGIS mamy nadzieję, że to wydanie przypadnie wam do gustu! Jeśli chcesz poświęcić swój czas, przekazać pieniądze lub w inny sposób pomóc w dalszym ulepszaniu QGIS, zajrzyj na [QGIS.ORG](https://qgis.org) i dołącz do nas!
 
-QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large and small to the project can be seen on our [list of donors](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). If you would like to become an official project sustaining member, please visit our sustaining member page for details. Sponsoring QGIS helps us to fund our regular developer meetings, maintain project infrastructure, and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+QGIS jest wspierany przez darczyńców i członków wspierających. Aktualny wykaz darczyńców, którzy wsparli projekt dużymi i małymi kwotami, można znaleźć na naszej [liście darczyńców](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). Jeśli chcesz zostać oficjalnym członkiem wspierającym projektu, odwiedź naszą stronę członków wspierających, aby poznać szczegóły. Sponsorowanie QGIS pomaga nam finansować regularne spotkania programistów, utrzymywać infrastrukturę projektu i finansować prace nad usuwaniem błędów. Pełna lista obecnych sponsorów znajduje się poniżej — wszystkim naszym sponsorom serdecznie dziękujemy!
 
 {{<fund type="active" >}}
 
-QGIS is free software and you are under no obligation to pay anything to use it - in fact, we want to encourage people far and wide to use it regardless of what their financial or social status is - we believe that empowering people with spatial decision-making tools will result in a better society for all of humanity.
+QGIS jest wolnym oprogramowaniem i nie musisz nic płacić za korzystanie z niego — wręcz przeciwnie, chcemy zachęcać ludzi na całym świecie do jego używania, niezależnie od ich sytuacji finansowej czy statusu społecznego — wierzymy, że udostępnianie ludziom narzędzi do podejmowania decyzji przestrzennych przyczyni się do powstania lepszego społeczeństwa dla całej ludzkości.
 
 {{<table-of-contents >}}
-## Breaking Changes
-### Feature: DB2 Support Removed
-The DB2 provider has been marked deprecated and hidden from the QGIS UI for a number of releases. As no maintainers have come forward to support the maintenance of this data provider, it has been removed and will no longer be available for use in QGIS.
+## Zmiany naruszające kompatybilność
+### Funkcja: usunięcie obsługi DB2
+Dostawca danych DB2 od kilku wydań był oznaczony jako niezalecany i ukryty w interfejsie QGIS. Ponieważ nie zgłosił się nikt chętny do jego utrzymywania, został usunięty i nie będzie już dostępny w QGIS.
 ## Narzędzia mapy
-### Feature: Selecting all features by attribute value from Identify Results panel
-The identify results tools now provides an option available from the context menu of an attribute field value which allows for the quick selection of all features in that layer with matching values to be selected.
+### Funkcja: Zaznaczanie wszystkich obiektów według wartości atrybutu z panelu Wyniki identyfikacji
+Narzędzia wyników identyfikacji udostępniają teraz w menu kontekstowym wartości pola atrybutu opcję, która pozwala szybko zaznaczyć wszystkie obiekty w danej warstwie o pasującej wartości.
 
-![image3](images/entries/d2f2d4bf5b05b7e21aa6ff0957ad8be8ccda082f.gif)
+![obraz3](images/entries/d2f2d4bf5b05b7e21aa6ff0957ad8be8ccda082f.gif)
 
-This feature was funded by [Camptocamp](https://www.camptocamp.com)
+Tę funkcję sfinansowała firma [Camptocamp](https://www.camptocamp.com)
 
-This feature was developed by [Ismail Sunni](https://github.com/ismailsunni)
+Tę funkcję opracował [Ismail Sunni](https://github.com/ismailsunni)
 ## Interfejs użytkownika
-### Feature: Coordinate ordering according to CRS
-QGIS will now use the correct coordinate ordering for the project CRS when displaying coordinates in status bar (and identify results). A setting has been added in the project properties to allow users to override this with a specific coordinate ordering if desired (x/y or y/x).
+### Funkcja: Kolejność współrzędnych zgodna z układem współrzędnych
+QGIS stosuje teraz kolejność współrzędnych właściwą dla układu współrzędnych projektu podczas wyświetlania współrzędnych na pasku stanu (oraz w wynikach identyfikacji). We właściwościach projektu dodano ustawienie, które pozwala użytkownikom w razie potrzeby zastąpić tę kolejność wybraną kolejnością współrzędnych (x/y lub y/x).
 
-Specifically, this means that projects in geographic CRS like EPSG:4326 will now show coordinates in latitude/longitude order instead of longitude/latitude (unless the specific CRS has different native ordering).
+Oznacza to konkretnie, że w projektach z geograficznym układem współrzędnych, takim jak EPSG:4326, współrzędne będą teraz wyświetlane w kolejności szerokość/długość geograficzna zamiast długość/szerokość geograficzna (chyba że dany układ współrzędnych ma inną domyślną kolejność).
 
-![image4](images/entries/7dada94231069c7f647d9a4a239d57506ad14bfd.gif)
+![obraz4](images/entries/7dada94231069c7f647d9a4a239d57506ad14bfd.gif)
 
-This feature was funded by SevenCs GmbH
+Tę funkcję sfinansowała firma SevenCs GmbH
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Select features from expression based symbols
-A \"Select Features\" action has been added to the right click context menu on legend class symbols. This allows you to rapidly select all features within a layer that match the associated symbol class in categorized, graduated, and rule based renderers.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Zaznaczanie obiektów na podstawie symboli opartych na wyrażeniach
+Do menu kontekstowego otwieranego prawym przyciskiem myszy na symbolach klas w legendzie dodano działanie \"Zaznacz obiekty\". Pozwala ono szybko zaznaczyć wszystkie obiekty w warstwie, które odpowiadają danej klasie symbolu w symbolizacji skategoryzowanej, stopniowanej i opartej na regułach.
 
-![image5](images/entries/965a5e626ced053fd00fc33288c17330b7f920a0.gif)
+![obraz5](images/entries/965a5e626ced053fd00fc33288c17330b7f920a0.gif)
 
 Tę funkcję sfinansowało miasto Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Copy preview expression value to clipboard
-A new button has been added to the expression builder interface which allows the copying of the value in the expression preview field to the clipboard.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Kopiowanie wartości z podglądu wyrażenia do schowka
+Do interfejsu kreatora wyrażeń dodano nowy przycisk, który umożliwia skopiowanie wartości z pola podglądu wyrażenia do schowka.
 
-![image6](images/entries/0ecfdc2b0f6dae82ab5650f4d1d97d37df33aee4.gif)
+![obraz6](images/entries/0ecfdc2b0f6dae82ab5650f4d1d97d37df33aee4.gif)
 
-This feature was funded by [Camptocamp](https://www.camptocamp.com/)
+Ta funkcja została sfinansowana przez [Camptocamp](https://www.camptocamp.com/)
 
-This feature was developed by [Ismail Sunni](https://github.com/ismailsunni)
-### Feature: Option to synchronize statistics panel with layer selection
-A \"Keep synchronized with TOC\" checkbox has been added to the statistics panel, which allows the statistics panel to automatically synchronize with the table of contents layer list, ensuring that the active layer is selected for the computed statistics displayed in the statistics panel.
+Tę funkcję opracował [Ismail Sunni](https://github.com/ismailsunni)
+### Funkcja: Opcja synchronizacji panelu statystyk z wyborem warstwy
+Do panelu statystyk dodano pole wyboru \"Synchronizuj z TOC\", które umożliwia automatyczną synchronizację panelu z listą warstw w drzewie warstw, tak aby statystyki obliczane i wyświetlane w panelu dotyczyły aktywnej warstwy.
 
-The most recently defined expression used for defining the statistics calculation on a layer will be retained for each layer independently.
+Ostatnio zdefiniowane wyrażenie służące do obliczania statystyk dla warstwy będzie zachowywane niezależnie dla każdej warstwy.
 
-![image7](images/entries/0075fa6cc3b8410072eeec8bb43ac4cef4c38e61.webp)
+![obraz7](images/entries/0075fa6cc3b8410072eeec8bb43ac4cef4c38e61.webp)
 
-This feature was developed by [Jacky Volpes](https://github.com/Djedouas)
-### Feature: Implement scroll wheel action for color and symbol buttons
-Triggering a mouse wheel action while hovering a symbol layers will now automatically adjust one of the style attributes, making it more efficient to adjust common symbology rules. This feature affects different symbol styles in various ways, based on which UI control is selected.
-- For marker symbols, the marker size increases / decreases
-- For line symbols, the line width increases / decreases
+Tę funkcję opracował [Jacky Volpes](https://github.com/Djedouas)
+### Funkcja: Obsługa rolki myszy w przyciskach koloru i symbolu
+Obracanie rolką myszy, gdy kursor znajduje się nad warstwą symbolu, automatycznie zmienia teraz jeden z atrybutów stylu, co usprawnia dostosowywanie typowych reguł symbolizacji. Funkcja ta wpływa na różne style symboli w różny sposób, zależnie od wybranego elementu interfejsu.
+- W przypadku symboli znaczników rozmiar znacznika zwiększa się / zmniejsza się
+- W przypadku symboli liniowych szerokość linii zwiększa się / zmniejsza się
 
-In addition, when triggering a mouse wheel action while hovering a color symbol, the color opacity will increase / decrease.
+Ponadto obracanie rolką myszy, gdy kursor znajduje się nad symbolem koloru, zwiększa / zmniejsza krycie koloru.
 
-![image8](images/entries/ab668355973259b389bd2623c4b1ba01b5e8f237.gif)
+![obraz8](images/entries/ab668355973259b389bd2623c4b1ba01b5e8f237.gif)
 
 Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ## Dostępność
-### Feature: Horizontal table scroll with shift+wheel
-Attribute tables can now be scrolled horizontally using the key combination of Shift+ Mouse wheel, switching from the default vertical scroll operation.
+### Funkcja: Przewijanie tabeli w poziomie za pomocą shift+rolka myszy
+Tabele atrybutów można teraz przewijać w poziomie za pomocą kombinacji Shift+ rolka myszy, zamiast domyślnie przewijać je w pionie.
 
-This matches the behavior exposed by LibreOffice, and provides a convenient way to quickly horizontally scroll tables when a mouse doesn\'t have a dedicated horizontal scroll wheel.
+Odpowiada to zachowaniu LibreOffice i pozwala wygodnie i szybko przewijać tabele w poziomie, gdy mysz nie ma osobnej rolki do przewijania w poziomie.
 
-![image9](images/entries/7bf2a8d0d0500149ed7b1cb5edb22b8cd6258c86.gif)
-
-This feature was funded by the City of Canning
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-## Styl
-### Feature: New \"Animated Marker\" symbol type
-A new marker symbol type allows points to be rendered using an animated marker, sourced from an animated gif, webp or mng animation. Options are present for marker file, size, angle and frame rate.
-
-There are two ways in which animated symbols are handled.
-- If the map is NOT considered an animation (i.e. a regular QGIS project), then the frame to render will be based on the current timestamp alone.
-- If the map itself is considered an animation, then the frame rendered for the animated marker is based on the map animation frame and frame rate. This is the case when the temporal controller is set to the Animation mode. In this case, the animated markers will follow the temporal controller animation, e.g. pausing when the animation is paused, advancing frames with the animation, etc. This mode also applies when exporting an animation from the temporal controller and is used when a plugin specifically sets the frame rate and current frame properties.
-
-![image10](images/entries/e5330839c8c13220ccbbb2ea1c5fc556548a21be.gif)
-
-This feature was funded by [North Road Consulting](https://north-road.com)
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Allow any symbol to be an animated symbol
-Users can now indicate that a symbol should be treated as an animated symbol, through the new \"Animation Settings\" option in the symbol widget\'s Advanced menu.
-
-This settings panel allows users to enable animation for the symbol and set a specific frame rate at which the symbol should be redrawn. When enabled, the \@symbol_frame variable can be used in any symbol data defined property in order to animate that property.
-
-For instance, setting the symbol\'s rotation to the following data defined expression will cause the symbol to rotate over time, with rotation speed dictated by the symbol\'s refresh rate.
-
-    @symbol_frame % 360
-    
-![image11](images/entries/c5c8938147137d9264d57a56c00548cc535cdaa2.gif)
-
-This feature was funded by [North Road Consulting](https://north-road.com)
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Add a new classification method for \"Fixed interval\"
-Allows users to create graduated breaks using a specific interval width for classes (instead of the total number of classes).
-
-![image13](images/entries/5f4efe2866e8ba166c3948fb22946ec1ed3fa02b.gif)
-
-Tę funkcję sfinansował [SLYR](https://north-road.com/slyr/)
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Custom dash pattern panel shows total pattern length
-The custom dash pattern panel now displays the total dash pattern length, enhancing the ability for users to match the overall pattern length with sizes from other parts of a symbol.
-
-![image14](images/entries/201cc3be8689d55102c675c4af0ffdf4204c2a2b.webp)
-
-This feature was funded by [North Road Consulting](https://north-road.com)
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Select style categories when storing styles in database
-QGIS supports the storing of layer styles in the source database, or in the local style database. QGIS then provides the ability to use those styles as the default style for a layer, or provide access to the style via the style manager.
-
-In prior releases of QGIS, this process stored all available style categories in the database, however new functionality allows users to select which specific style categories should be stored, providing a similar level of flexibility for storing styles in database sources as was previously available only for the QML and SLD style formats.
-
-![image15](images/entries/0bd238b2326485fe91d8dd6f2aa8956e5534a5e3.webp)
-
-This feature was developed by [Jacky Volpes](https://github.com/Djedouas)
-## Etykietowanie
-### Feature: Allow data-defined control over line anchor type
-Allows data-defined control over whether the \'hint\' or \'strict\' anchoring type is used.
-
-This feature was funded by City of Freiburg im Breisgau
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Control label anchor placement relative to text position
-A control is now provided for defining what part of the text (start, middle, or end) of line labels correspond to the anchor position defined in label placement. This allows for more precise placement of labels according to specific requirements, such as lining up the end of a labels text with a specific point on a line feature.
-
-In prior releases of QGIS, labels would always be centered over the anchor position of lines, unless it was a curved label, which used the start of the label for determining the anchor orientation.
-
-A new option for \"Follow placement\" has also been added, which means that the text anchor will depend on the placement along line setting. This control attempts to determine the appropriate alignment option automatically according to the label placement on the feature and exhibits the following behaviors:
-- For labels anchored near the start of the line (0-25%), the anchor placement will be the **start** of the label text
-- For labels anchored near the end of the line (75-100%), the anchor placement will be the **end** of the label text
-- For anchor placements between 25 and 75%, the anchor placement will be the **center** of the label text
-
-This feature was funded by City of Freiburg im Breisgau
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com/slyr/)
-### Feature: Interactively move curved line labels along their line features
-Placement of curved label text can now be manipulated by using the interactive \"Move Labels\" tool.
-
-![image16](images/entries/31ad531d280be178c752850a8860a95f2b8c3bf2.gif)
-
-This feature was funded by City of Freiburg im Breisgau
-
-Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
-## Renderowanie
-### Feature: WMS provider resampling
-Following the ability of QGIS 3.24 to convert WMS raster tiles to elevation data, QGIS has further been enhanced to include various resampling methods to reduce rendering artifacts in WMS DEM sources, such as pixelation encountered with hillshade rendering.
-
-![image17](images/entries/60b9ae3354e9c6e2086986aee3b0828dc738187f.gif)
-
-This feature was funded by [Maptiler](https://www.maptiler.com/)
-
-This feature was developed by [Lutra Consulting (Vincent Cloarec)](http://www.lutraconsulting.co.uk)
-### Feature: Selective masking vectorization
-QGIS introduced a selective masking feature in [version 3.12](https://changelog.qgis.org/en/qgis/version/3.12/#selective-masking), however the implementation relied on the rasterization of the map products and made it unsuitable for some cartographic work.
-
-This long awaited feature implements selective masking in a way that vectorizes appropriate masked or clipped features wherever possible, allowing high quality vector outputs for SVG and PDF maps which use the masking features of QGIS.
-
-This is implemented in line with [QEP 186](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/186).
-
-![image18](images/entries/c717fac5bdd68a9f803738c77a5637fc070823e0.webp)
-
-Tę funkcję opracował [Julien Cabieces](https://github.com/troopa81)
-## Funkcje 3D
-### Feature: Transparency support for 3D Phong material
-Provides support for rendering semi transparent objects in 3D. An opacity slider is provided for the phong material widget, which defaults to 100% (fully opaque).
-
-![image19](images/entries/38a2c9b60971a3056d2749373b2153e59eb0b3e1.webp)
-
-This feature was funded by [Swedish QGIS user group.](https://www.qgis.se/)
-
-This feature was developed by [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
-### Feature: 3D Maps inherit terrain settings from project
-When a new 3D map is created in the project, the map will default to using the same terrain settings as are defined for the project. This makes it easier to create and destroy 3D maps, without having to re-setup their terrain settings each time.
-
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Sync 2D and 3D navigation
-A new \"Navigation sync\" setting for 3D map frames provides the ability to automatically synchronize the 2D main map canvas extent and the 3D viewport based on various navigation options.
-- Option 1: Whenever the camera is moved in the 3D view, the main map (2D) canvas extent will be set to the viewed area
-- Option 2: Every change in position on the main map canvas (2D) will result in the 3D camera orientation being shifted to view approximately the same extent from the top (Nadir view position)
-- Option 3: A trapezoid area representing the field of view from the 3D map frame will be drawn on the main map (2D) canvas
-
-Actions are also available for quickly turning these options on and off.
-
-![image20](images/entries/9438a5861c6891d7123bdba4918fd4cd9da82343.webp)
-
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
-
-This feature was developed by [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
-### Feature: 3D axis in 3D map viewer
-A 3D axis annotation has been added to the 3D map viewer allowing users to better orient their view with their data.
-
-This various additional includes controls and options for:
-- Displaying axis for X/Y/Z or using North/East/South/West based on the frame coordinate reference system (CRS)
-- Displaying a face-labeled cube instead of typical axis arrows
-
-![image21](images/entries/bc7d732eed29aa4c9cd5a3888d2b80262960f41a.gif)
-
-This feature was developed by [benoitdm-oslandia](https://github.com/benoitdm-oslandia)
-## Chmury punktów
-### Feature: Point cloud triangulation in 3D views
-QGIS can now render point cloud layers in the 3D view as a solid surface, which is obtained by 2.5D triangulation.
-
-Triangulation is configured using a checkbox in the 3D styling options, and configuration options allow exclusion of triangles which surpass user defined thresholds for width or height.
-
-This triangulation is available for all the 3D point cloud renderer styles, including unique color, ramp color, classification, and RGB.
-
-![image22](images/entries/4b103066398ae065f4e3eb1e898356fceda8ef1d.webp)
-
-Tę funkcję opracował [Vincent Cloarec](https://github.com/vcloarec)
-### Feature: Cloud Optimized Point Clouds (COPC) support
-QGIS now provides support for reading Cloud Optimized Point Clouds from local and remote data sources.
-
-For more information on the COPC format, visit <https://copc.io/>.
-
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
-
-This feature was developed by [Lutra Consulting (Nedjima Belgacem)](https://www.lutraconsulting.co.uk/)
-### Feature: Point cloud filtering
-Filtering support has been added for point cloud layers, including a graphical query tool. Using filter expressions, point cloud points on both 2d and 3d canvases may be conditionally displayed based on xyz and/or LAS attributes.
-
-![image23](images/entries/a86ac2e8e5f5f1dbdc9630e2b71d4e62686362d9.webp)
-
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
-
-This feature was developed by [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
-### Feature: Point cloud style synchronization
-A new \"Follow 2d renderer\" style for 3D point cloud symbology allows for a point cloud layer\'s 3D symbol to be kept in sync with its 2D counterpart. Any changes to the 2D symbology will be automatically applied to the 3D symbology.
-
-![image12](images/entries/9fde94a418b67018b72ad7d0e71c01cf9bc19afa.webp)
-
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
-
-This feature was developed by [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
-### Feature: Improvements to the classified renderer
-Classified renderer for point clouds has been improved to:
-- Show only classes that are in the dataset (instead of hard-coded list) & show also non-standard classes
-- Show percentage of points for each class
-- Work also for other attributes (return number, number of returns, point source and few other classes)
-
-![image55](images/entries/74d4c97f9c4d402e928893c88f331e9.webp)
-
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
-
-This feature was developed by [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
-## Układy wydruku
-### Feature: Apply font settings from layer conditional styling to layout attribute tables
-Previously, only the font color and background color settings from the conditional styling rules were applied to attribute tables in layouts. Additional styling settings such as font family, bold, italic, strikeout, and underline are now applied from conditional rules.
-
-![image24](images/entries/a15e95f80ef5f86dd2de37e4e1642984db89f8a9.gif)
+![obraz9](images/entries/7bf2a8d0d0500149ed7b1cb5edb22b8cd6258c86.gif)
 
 Tę funkcję sfinansowało miasto Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Scalebar Data Defined Overrides
-Adds data defined overrides to the Scalebar layout item. This feature is useful when generating an atlas with the atlas feature containing the scale as a field. The map can be driven by this value, but the scalebar cannot. This implements #48084, which allows the scalebar properties to be data driven by the atlas feature.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+## Styl
+### Funkcja: Nowy typ symbolu \"Animowany znacznik\"
+Nowy typ symbolu punktowego umożliwia renderowanie punktów za pomocą animowanego znacznika wykorzystującego animację gif, webp lub mng. Dostępne są ustawienia pliku znacznika, rozmiaru, kąta i liczby klatek na sekundę.
 
-![image56](images/entries/d3e680f3e4facc9078e4755045152d57f7dc680f.webp)
+Animowane symbole są obsługiwane na dwa sposoby.
+- Jeśli mapa NIE jest traktowana jako animacja (tj. jest to zwykły projekt QGIS), klatka do wyrenderowania będzie wyznaczana wyłącznie na podstawie bieżącego znacznika czasu.
+- Jeśli sama mapa jest traktowana jako animacja, klatka renderowana dla animowanego znacznika jest wyznaczana na podstawie klatki animacji mapy i liczby klatek na sekundę. Dzieje się tak, gdy kontroler czasowy jest ustawiony w trybie Animacja. W takim przypadku animowane znaczniki będą podążać za animacją kontrolera czasowego, np. zatrzymywać się po wstrzymaniu animacji, przechodzić do kolejnych klatek wraz z animacją itd. Tryb ten ma również zastosowanie podczas eksportowania animacji z kontrolera czasowego i jest używany, gdy wtyczka jawnie ustawia właściwości określające liczbę klatek na sekundę i bieżącą klatkę.
 
-This feature was developed by [Ethan Snyder](https://github.com/esnyder-rve)
-## Wyrażenia
-### Feature: Between/Not between operators
-QGIS now includes support for SQL-like `BETWEEN` and `NOT BETWEEN` operators in expression clauses.
+![obraz10](images/entries/e5330839c8c13220ccbbb2ea1c5fc556548a21be.gif)
 
-![image25](images/entries/01fbc5c6454d48b126daa9597332ca8e94811608.gif)
+Tę funkcję sfinansowała firma [North Road Consulting](https://north-road.com)
 
-This feature was funded by Kanton Solothurn
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Możliwość animowania dowolnego symbolu
+Użytkownicy mogą teraz wskazać, że symbol ma być traktowany jako animowany, za pomocą nowej opcji \"Ustawienia animacji\" w menu Zaawansowane widżetu symbolu.
+
+Ten panel ustawień umożliwia użytkownikom włączenie animacji symbolu i ustawienie określonej liczby klatek na sekundę, z jaką symbol ma być przerysowywany. Po włączeniu animacji zmienną \@symbol_frame można wykorzystać w dowolnej właściwości symbolu definiowanej na podstawie danych, aby animować tę właściwość.
+
+Na przykład ustawienie obrotu symbolu za pomocą poniższego wyrażenia opartego na danych spowoduje, że symbol będzie się obracał z upływem czasu, z prędkością zależną od częstotliwości odświeżania symbolu.
+
+    @symbol_frame % 360
+    
+![obraz11](images/entries/c5c8938147137d9264d57a56c00548cc535cdaa2.gif)
+
+Tę funkcję sfinansowała firma [North Road Consulting](https://north-road.com)
+
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Dodanie nowej metody klasyfikacji \"Stały interwał\"
+Umożliwia użytkownikom wyznaczanie granic przedziałów w symbolizacji stopniowanej poprzez określenie szerokości przedziałów (zamiast całkowitej liczby klas).
+
+![obraz13](images/entries/5f4efe2866e8ba166c3948fb22946ec1ed3fa02b.gif)
+
+Tę funkcję sfinansował [SLYR](https://north-road.com/slyr/)
+
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Panel niestandardowego wzoru kreskowania wyświetla całkowitą długość wzoru
+Panel niestandardowego wzoru kreskowania wyświetla teraz całkowitą długość wzoru, ułatwiając użytkownikom dopasowanie jej do rozmiarów innych części symbolu.
+
+![obraz14](images/entries/201cc3be8689d55102c675c4af0ffdf4204c2a2b.webp)
+
+Tę funkcję sfinansowała firma [North Road Consulting](https://north-road.com)
+
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Wybór kategorii stylu przy zapisywaniu stylów w bazie danych
+QGIS obsługuje zapisywanie stylów warstw w źródłowej bazie danych lub w lokalnej bazie stylów. Następnie QGIS umożliwia używanie tych stylów jako domyślnego stylu warstwy lub udostępnianie ich za pośrednictwem menedżera stylów.
+
+W poprzednich wydaniach QGIS proces ten zapisywał w bazie danych wszystkie dostępne kategorie stylu, jednak nowa funkcja pozwala użytkownikom wybrać konkretne kategorie do zapisania, zapewniając przy zapisywaniu stylów w źródłach bazodanowych podobną elastyczność, jaka wcześniej była dostępna tylko dla formatów stylów QML i SLD.
+
+![obraz15](images/entries/0bd238b2326485fe91d8dd6f2aa8956e5534a5e3.webp)
+
+Tę funkcję opracował [Jacky Volpes](https://github.com/Djedouas)
+## Etykietowanie
+### Funkcja: Oparte na danych sterowanie typem zakotwiczenia na linii
+Umożliwia oparty na danych wybór typu zakotwiczenia: \'wskazówka\' lub \'ścisły\'.
+
+Tę funkcję sfinansowało miasto Fryburg Bryzgowijski
+
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Sterowanie położeniem punktu zakotwiczenia etykiety względem pozycji tekstu
+Dostępne jest teraz ustawienie pozwalające określić, która część tekstu etykiet linii (początek, środek czy koniec) odpowiada punktowi zakotwiczenia określonemu w ustawieniach rozmieszczania etykiet. Pozwala to precyzyjniej rozmieszczać etykiety zgodnie z konkretnymi wymaganiami, na przykład wyrównać koniec tekstu etykiety do określonego punktu na obiekcie liniowym.
+
+We wcześniejszych wydaniach QGIS etykiety były zawsze wyśrodkowane względem punktu zakotwiczenia na linii, z wyjątkiem etykiet zakrzywionych, w których do określenia orientacji punktu zakotwiczenia używano początku etykiety.
+
+Dodano również nową opcję \"Zgodnie z rozmieszczeniem\", dzięki której punkt zakotwiczenia tekstu zależy od ustawienia rozmieszczenia wzdłuż linii. Opcja ta próbuje automatycznie określić odpowiednie wyrównanie na podstawie rozmieszczenia etykiety na obiekcie i działa następująco:
+- W przypadku etykiet zakotwiczonych blisko początku linii (0-25%) punktem zakotwiczenia będzie **początek** tekstu etykiety
+- W przypadku etykiet zakotwiczonych blisko końca linii (75-100%) punktem zakotwiczenia będzie **koniec** tekstu etykiety
+- W przypadku punktów zakotwiczenia położonych między 25 a 75% długości linii punktem zakotwiczenia będzie **środek** tekstu etykiety
+
+Tę funkcję sfinansowało miasto Fryburg Bryzgowijski
+
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com/slyr/)
+### Funkcja: Interaktywne przesuwanie zakrzywionych etykiet obiektów liniowych wzdłuż tych obiektów
+Położenie tekstu zakrzywionych etykiet można teraz zmieniać za pomocą interaktywnego narzędzia \"Przesuń etykiety\".
+
+![obraz16](images/entries/31ad531d280be178c752850a8860a95f2b8c3bf2.gif)
+
+Tę funkcję sfinansowało miasto Fryburg Bryzgowijski
 
 Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
-### Feature: Static parent variable in aggregate expression functions
-In prior releases of QGIS, aggregate expressions did not pass the parent object parameters as static variables, preventing them from being executed by the data provider (e.g. PostgreSQL). This change will result in significant performance increases for a number of aggregate expressions. For example, in the aggregate expression:
+## Renderowanie
+### Funkcja: Przepróbkowanie w dostawcy WMS
+Po wprowadzeniu w QGIS 3.24 możliwości przekształcania kafelków rastrowych WMS w dane wysokościowe QGIS rozszerzono o różne metody przepróbkowania, aby ograniczyć artefakty renderowania źródeł NMT z WMS, takie jak pikselizacja występująca przy renderowaniu cieniowania.
+
+![obraz17](images/entries/60b9ae3354e9c6e2086986aee3b0828dc738187f.gif)
+
+Tę funkcję sfinansowała firma [Maptiler](https://www.maptiler.com/)
+
+Tę funkcję opracowała firma [Lutra Consulting (Vincent Cloarec)](http://www.lutraconsulting.co.uk)
+### Funkcja: Wektoryzacja maskowania selektywnego
+W QGIS wprowadzono funkcję maskowania selektywnego w [wersji 3.12](https://changelog.qgis.org/en/qgis/version/3.12/#selective-masking), jednak jej implementacja opierała się na rasteryzacji wynikowych map, przez co nie nadawała się do niektórych prac kartograficznych.
+
+Ta długo oczekiwana funkcja realizuje maskowanie selektywne w sposób, który wektoryzuje odpowiednie maskowane lub przycięte obiekty wszędzie tam, gdzie to możliwe, umożliwiając uzyskanie wysokiej jakości wyników wektorowych dla map SVG i PDF wykorzystujących funkcje maskowania w QGIS.
+
+Zaimplementowano to zgodnie z [QEP 186](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/186).
+
+![obraz18](images/entries/c717fac5bdd68a9f803738c77a5637fc070823e0.webp)
+
+Tę funkcję opracował [Julien Cabieces](https://github.com/troopa81)
+## Funkcje 3D
+### Funkcja: Obsługa przezroczystości materiału Phonga w 3D
+Umożliwia renderowanie półprzezroczystych obiektów w 3D. W widżecie materiału Phonga dostępny jest suwak krycia z domyślną wartością 100% (pełna nieprzezroczystość).
+
+![obraz19](images/entries/38a2c9b60971a3056d2749373b2153e59eb0b3e1.webp)
+
+Tę funkcję sfinansowała [szwedzka grupa użytkowników QGIS.](https://www.qgis.se/)
+
+Funkcja została opracowana przez [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
+### Funkcja: Mapy 3D dziedziczą ustawienia terenu z projektu
+Nowa mapa 3D utworzona w projekcie domyślnie korzysta z tych samych ustawień terenu, które zdefiniowano dla projektu. Ułatwia to tworzenie i usuwanie map 3D bez konieczności ponownego konfigurowania ich ustawień terenu za każdym razem.
+
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Synchronizacja nawigacji 2D i 3D
+Nowe ustawienie \"Synchronizacja nawigacji\" dla ramek map 3D umożliwia automatyczną synchronizację zasięgu głównego widoku mapy 2D i obszaru widoku 3D zgodnie z różnymi ustawieniami nawigacji.
+- Opcja 1: Po każdym przesunięciu kamery w widoku 3D zasięg głównego widoku mapy (2D) zostanie ustawiony na oglądany obszar
+- Opcja 2: Każda zmiana położenia w głównym widoku mapy (2D) spowoduje zmianę orientacji kamery 3D tak, aby pokazywała z góry w przybliżeniu ten sam zasięg (widok nadirowy)
+- Opcja 3: W głównym widoku mapy (2D) zostanie narysowany obszar w kształcie trapezu przedstawiający pole widzenia z ramki mapy 3D
+
+Dostępne są także akcje umożliwiające szybkie włączanie i wyłączanie tych ustawień.
+
+![obraz20](images/entries/9438a5861c6891d7123bdba4918fd4cd9da82343.webp)
+
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+
+Funkcja została opracowana przez [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
+### Funkcja: Oś 3D w przeglądarce map 3D
+Do przeglądarki map 3D dodano adnotację osi 3D, która ułatwia użytkownikom orientację widoku względem danych.
+
+Dodatek ten obejmuje różne elementy sterujące i ustawienia umożliwiające:
+- Wyświetlanie osi X/Y/Z lub kierunków północ/wschód/południe/zachód na podstawie układu współrzędnych (CRS) ramki
+- Wyświetlanie sześcianu z opisanymi ścianami zamiast typowych strzałek osi
+
+![obraz21](images/entries/bc7d732eed29aa4c9cd5a3888d2b80262960f41a.gif)
+
+Tę funkcję opracował [benoitdm-oslandia](https://github.com/benoitdm-oslandia)
+## Chmury punktów
+### Funkcja: Triangulacja chmury punktów w widokach 3D
+QGIS może teraz renderować warstwy chmur punktów w widoku 3D jako ciągłą powierzchnię uzyskaną przez triangulację 2.5D.
+
+Triangulację konfiguruje się za pomocą pola wyboru w ustawieniach stylu 3D, a ustawienia konfiguracji umożliwiają wykluczenie trójkątów, których szerokość lub wysokość przekracza progi określone przez użytkownika.
+
+Ta triangulacja jest dostępna dla wszystkich stylów renderowania chmur punktów 3D, w tym koloru unikalnego, rampy kolorów, klasyfikacji i RGB.
+
+![obraz22](images/entries/4b103066398ae065f4e3eb1e898356fceda8ef1d.webp)
+
+Tę funkcję opracował [Vincent Cloarec](https://github.com/vcloarec)
+### Funkcja: Obsługa formatu Cloud Optimized Point Clouds (COPC)
+QGIS obsługuje teraz odczyt chmur punktów w formacie Cloud Optimized Point Clouds z lokalnych i zdalnych źródeł danych.
+
+Więcej informacji o formacie COPC znajdziesz na stronie <https://copc.io/>.
+
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+
+Tę funkcję opracowano w [Lutra Consulting (Nedjima Belgacem)](https://www.lutraconsulting.co.uk/)
+### Funkcja: Filtrowanie chmur punktów
+Dodano obsługę filtrowania warstw chmur punktów, w tym graficzne narzędzie do tworzenia zapytań. Wyrażenia filtrujące umożliwiają warunkowe wyświetlanie punktów chmury w widokach 2D i 3D na podstawie współrzędnych xyz i/lub atrybutów LAS.
+
+![obraz23](images/entries/a86ac2e8e5f5f1dbdc9630e2b71d4e62686362d9.webp)
+
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+
+Tę funkcję opracowano w [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
+### Funkcja: Synchronizacja stylów chmur punktów
+Nowy styl \"Zgodnie z mechanizmem renderującym 2D\" w symbolizacji chmur punktów 3D umożliwia synchronizację symbolu 3D warstwy chmury punktów z jego odpowiednikiem 2D. Wszelkie zmiany w symbolizacji 2D będą automatycznie stosowane w symbolizacji 3D.
+
+![obraz12](images/entries/9fde94a418b67018b72ad7d0e71c01cf9bc19afa.webp)
+
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+
+Tę funkcję opracowano w [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
+### Funkcja: Ulepszenia mechanizmu renderującego według klas
+Mechanizm renderujący chmury punktów według klas został ulepszony i teraz umożliwia:
+- Wyświetlanie tylko klas występujących w zestawie danych (zamiast listy zapisanej na stałe w kodzie) oraz wyświetlanie również klas niestandardowych
+- Wyświetlanie procentowego udziału punktów dla każdej klasy
+- Obsługę również innych atrybutów (numeru odbicia, liczby odbić, źródła punktu i kilku innych klas)
+
+![obraz55](images/entries/74d4c97f9c4d402e928893c88f331e9.webp)
+
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+
+Tę funkcję opracowano w [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
+## Układy wydruku
+### Funkcja: Stosowanie ustawień czcionki ze stylizacji warunkowej warstwy w tabelach atrybutów w układach
+Wcześniej w tabelach atrybutów w układach stosowano jedynie ustawienia koloru czcionki i koloru tła z reguł stylizacji warunkowej. Teraz z reguł warunkowych stosowane są również dodatkowe ustawienia stylizacji, takie jak rodzina czcionki, pogrubienie, kursywa, przekreślenie i podkreślenie.
+
+![obraz24](images/entries/a15e95f80ef5f86dd2de37e4e1642984db89f8a9.gif)
+
+Tę funkcję sfinansowało miasto Canning
+
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Nadpisywanie właściwości podziałki na podstawie danych
+Dodaje możliwość nadpisywania ustawień podziałki w układzie na podstawie danych. Ta funkcja jest przydatna podczas generowania atlasu, gdy obiekt atlasu zawiera skalę w jednym z pól. Ta wartość może sterować mapą, ale nie podziałką. Zmiana realizuje zgłoszenie #48084 i pozwala sterować właściwościami podziałki na podstawie danych obiektu atlasu.
+
+![obraz56](images/entries/d3e680f3e4facc9078e4755045152d57f7dc680f.webp)
+
+Tę funkcję opracował [Ethan Snyder](https://github.com/esnyder-rve)
+## Wyrażenia
+### Funkcja: Operatory Between/Not between
+QGIS obsługuje teraz operatory `BETWEEN` i `NOT BETWEEN` w klauzulach wyrażeń, podobnie jak w SQL.
+
+![obraz25](images/entries/01fbc5c6454d48b126daa9597332ca8e94811608.gif)
+
+Tę funkcję sfinansował kanton Solura
+
+Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
+### Funkcja: Statyczna zmienna elementu nadrzędnego w funkcjach agregujących w wyrażeniach
+We wcześniejszych wersjach QGIS wyrażenia agregujące nie przekazywały parametrów obiektu nadrzędnego jako zmiennych statycznych, co uniemożliwiało wykonywanie tych wyrażeń przez dostawcę danych (np. PostgreSQL). Ta zmiana znacznie zwiększy wydajność wielu wyrażeń agregujących. Na przykład w wyrażeniu agregującym:
 
 `IF(aggregate(layer:='parks',aggregate:='count', expression:= 't_id', filter:=intersects( $geometry, geometry(@parent))) < 1, 'FALSE', 'TRUE')`
 
-The execution of the `intersects( $geometry, geometry(@parent))` filter will be performed on the data provider directly.
+Filtr `intersects( $geometry, geometry(@parent))` będzie wykonywany bezpośrednio przez dostawcę danych.
 
-This feature was funded by [Amt für Geoinformation Kanton Schaffhausen](https://agi.sh.ch)
+Tę funkcję sfinansował [Urząd Geoinformacji Kantonu Szafuza](https://agi.sh.ch)
 
-This feature was developed by [David Signer](https://github.com/signedav)
+Tę funkcję opracował [David Signer](https://github.com/signedav)
 ## Wektoryzacja
-### Feature: Add a checkbox to disable vertex tool dock auto-opening behavior
-The vertex tool dock now has a new checkbox for \"Auto-open table\", which is checked by default and retains the existing behavior.
+### Funkcja: Dodanie pola wyboru wyłączającego automatyczne otwieranie panelu narzędzia wierzchołków
+Panel narzędzia wierzchołków ma teraz nowe pole wyboru \"Automatycznie otwieraj tabelę\", które jest domyślnie zaznaczone i zachowuje dotychczasowe zachowanie.
 
-If a user opts to uncheck this, then the vertex editor dock auto open/close behavior will be disabled, leaving the dock as regular QGIS dock which behaves the same as any other dock.
+Jeśli użytkownik odznaczy to pole, automatyczne otwieranie i zamykanie panelu edytora wierzchołków zostanie wyłączone, a panel będzie działać tak samo jak każdy inny panel QGIS.
 
-This is desirable in situations when:
-- The user is editing in a full screen session with docks hidden, and doesn\'t want the vertex editor dock to keep opening itself
-- The user has a heavily customized setup of stacked/tabbed/rearranged docks, and doesn\'t want the vertex editor dock to keep appearing and disappearing and causing other docks to be rearranged
+Jest to przydatne w sytuacjach, gdy:
+- Użytkownik prowadzi edycję w trybie pełnoekranowym z ukrytymi panelami i nie chce, aby panel edytora wierzchołków ciągle sam się otwierał
+- Użytkownik ma mocno dostosowany układ paneli ułożonych jeden nad drugim, zgrupowanych w kartach lub rozmieszczonych w innych miejscach i nie chce, aby panel edytora wierzchołków ciągle się pojawiał i znikał, powodując zmianę rozmieszczenia pozostałych paneli
 
-If a user has opted out of the auto-open table behavior, then the dock can be closed and won\'t show immediately when switching to the vertex tool. The dock can then be re-opened either through the standard Views - Panels menu (or by right clicking a toolbar), OR through a new \"Show Vertex Editor\" action which has been added to the dropdown menu for the vertex editor toolbar button.
+Jeśli użytkownik wyłączył automatyczne otwieranie tabeli, panel można zamknąć i nie pojawi się on od razu po przełączeniu na narzędzie wierzchołków. Panel można następnie otworzyć ponownie za pomocą standardowego menu Widok - Panele (lub klikając pasek narzędzi prawym przyciskiem myszy), LUB za pomocą nowej akcji \"Pokaż edytor wierzchołków\", dodanej do menu rozwijanego przycisku edytora wierzchołków na pasku narzędzi.
 
-![image26](images/entries/b8569c513e1dffa0fabb253e8074588d44cce5eb.gif)
+![obraz26](images/entries/b8569c513e1dffa0fabb253e8074588d44cce5eb.gif)
 
-This feature was funded by SevenCs GmbH
+Tę funkcję sfinansowała firma SevenCs GmbH
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Integrate shape map tools into feature digitizing
-The Shape Tools have been extended and integrated with the features from digitizing tools, allowing the use of map tools to use shapes for digitizing operations.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Integracja narzędzi mapowych do rysowania kształtów z digitalizacją obiektów
+Narzędzia do rysowania kształtów zostały rozszerzone i zintegrowane z funkcjami narzędzi digitalizacji, co pozwala używać narzędzi mapowych do wykonywania operacji digitalizacji z wykorzystaniem kształtów.
 
-This includes digitizing support for items such as:
-- StraightSegments
-- CircularStrings
-- Streaming
+Obejmuje to obsługę digitalizacji z wykorzystaniem takich elementów jak:
+- Odcinki proste
+- Ciągi łuków kołowych
+- Tryb strumieniowy
 - Kształty
 
-This results in the ability to use the add part, add ring, or any other digitizing operations with the shape tools for hybrid digitizing operations, for example using the circular string or rectangle shape tools to create rings in existing area features.
+Umożliwia to korzystanie z operacji dodawania części, dodawania pierścienia lub dowolnych innych operacji digitalizacji w połączeniu z narzędziami kształtów w ramach digitalizacji hybrydowej, na przykład używanie narzędzi ciągu łuków kołowych lub prostokąta do tworzenia pierścieni w istniejących obiektach powierzchniowych.
 
-This required significant refactoring and the porting of code from `QgsMapToolDigitizeFeature` to `QgsMapToolCapture`.
+Wymagało to znacznej refaktoryzacji i przeniesienia kodu z `QgsMapToolDigitizeFeature` do `QgsMapToolCapture`.
 
-![image27](images/entries/c0a8faef50107305ea8a04e92f68f9d7518507ff.gif)
+![obraz27](images/entries/c0a8faef50107305ea8a04e92f68f9d7518507ff.gif)
 
 Tę funkcję opracował [Denis Rouzaud](https://github.com/3nids)
-### Feature: New constraints for advanced digitizing panel
-The advanced digitizing panel now includes two additional soft constraints (snapping guides) for allowing users to capture positions relative to existing features. These constraints are optionally enabled and include:
-- **Line extension**: QGIS will provide a constraint that traces the extension of a line, based on the segment orientation defined by the selected vertex
-- **Xy vertex**: QGIS will provide a constraint that runs perpendicular to an existing vertex in vertical or horizontal orientation.
+### Funkcja: Nowe ograniczenia w panelu zaawansowanej digitalizacji
+Panel zaawansowanej digitalizacji zawiera teraz dwa dodatkowe miękkie ograniczenia (prowadnice przyciągania), które pozwalają użytkownikom przechwytywać pozycje względem istniejących obiektów. Ograniczenia te można opcjonalnie włączyć. Są to:
+- **Przedłużenie linii**: QGIS udostępni ograniczenie biegnące wzdłuż przedłużenia linii, na podstawie orientacji odcinka określonej przez wybrany wierzchołek
+- **Wierzchołek XY**: QGIS udostępni ograniczenie biegnące prostopadle do istniejącego wierzchołka, w orientacji pionowej lub poziomej.
 
-![image28](images/entries/4a68cb3c6e9a4f55c5f95ca4b827405ce0aed526.gif)
+![obraz28](images/entries/4a68cb3c6e9a4f55c5f95ca4b827405ce0aed526.gif)
 
 Tę funkcję sfinansowała Métropole Européenne de Lille \@Jean-Roc
 
 Tę funkcję opracował [Antoine Facchini](https://github.com/Koyaani)
 ## Zarządzanie danymi
-### Feature: Add a \"filter rules\" search box to vector tile renderer and labeling widgets
-Users may now filter the visible rules by a portion of their label, layer or filter strings. This can greatly help with finding rules in complex vector tile styles.
+### Funkcja: Dodanie pola wyszukiwania \"filtruj reguły\" do widżetów mechanizmu renderującego i etykietowania kafelków wektorowych
+Użytkownicy mogą teraz filtrować widoczne reguły według fragmentu tekstu ich etykiety, warstwy lub filtra. Może to znacznie ułatwić znajdowanie reguł w złożonych stylach kafelków wektorowych.
 
-![image29](images/entries/1cb1d1557bac8d4552a3ef617a27e0fcf9c082ff.gif)
+![obraz29](images/entries/1cb1d1557bac8d4552a3ef617a27e0fcf9c082ff.gif)
 
-This feature was funded by [North Road Consulting](https://north-road.com)
+Tę funkcję sfinansowała firma [North Road Consulting](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: User defined field names in export
-When exporting layers, users may now override the field names in the resulting layers.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Nazwy pól definiowane przez użytkownika przy eksporcie
+Podczas eksportowania warstw użytkownicy mogą teraz zmieniać nazwy pól w warstwach wynikowych.
 
-The export dialog fields interface includes the following changes:
-- A new \"Export names\" column has been introduced to the fields table
-- A convenience checkbox is provided to automatically generate aliases, or revert to original field names
-- When field names are modified by the user, the checkbox will display a \"PartiallyChecked\" state indicator
+W interfejsie obsługi pól w oknie dialogowym eksportu wprowadzono następujące zmiany:
+- Do tabeli pól dodano nową kolumnę \"Nazwy przy eksporcie\"
+- Dla wygody dodano pole wyboru umożliwiające automatyczne generowanie aliasów lub przywrócenie oryginalnych nazw pól
+- Gdy użytkownik zmieni nazwy pól, pole wyboru będzie wyświetlać wskaźnik stanu \"PartiallyChecked\"
 
-![image30](images/entries/77669a9cc8355f9fae0e331a28de7ace46e730d6.gif)
+![obraz30](images/entries/77669a9cc8355f9fae0e331a28de7ace46e730d6.gif)
 
-This feature was funded by the Swiss QGIS User Group
+Tę funkcję sfinansowała szwajcarska grupa użytkowników QGIS
 
 Tę funkcję opracował [Damiano Lombardi](https://github.com/domi4484)
-### Feature: Georeferencing vector layers in georeferencer
-QGIS now supports georeferencing vector layers in the georeferencer tool. This allows vector layers without spatial referencing to be interactively georeferenced, or layers with referencing to be re-referenced, in a similar manner to raster data. Georeferencing occurs in a task, so QGIS should remain responsive, even with large datasets.
+### Funkcja: Nadawanie georeferencji warstwom wektorowym w narzędziu Georeferencja
+QGIS obsługuje teraz nadawanie georeferencji warstwom wektorowym w narzędziu Georeferencja. Umożliwia to interaktywne nadawanie georeferencji warstwom wektorowym bez odniesienia przestrzennego lub ponowne jej nadawanie warstwom, które już je mają, podobnie jak w przypadku danych rastrowych. Nadawanie georeferencji odbywa się w ramach zadania, więc QGIS powinien nadal reagować na działania użytkownika, nawet przy dużych zestawach danych.
 
-Based on [#41386](https://github.com/qgis/QGIS/pull/41386)
+Na podstawie [#41386](https://github.com/qgis/QGIS/pull/41386)
 
-![image31](images/entries/b6e89fcd31aec118497af05f94586d2bbf6f4491.gif)
+![obraz31](images/entries/b6e89fcd31aec118497af05f94586d2bbf6f4491.gif)
 
-This feature was funded by the Danish QGIS Usergroup
+Tę funkcję sfinansowała duńska grupa użytkowników QGIS
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Add field domain management capabilities to browser
-A new API has been added to manage field domains through database connections, and QGIS now exposes this functionality through the browser panel.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Dodanie możliwości zarządzania domenami pól w przeglądarce
+Dodano nowe API do zarządzania domenami pól za pośrednictwem połączeń z bazami danych, a QGIS udostępnia teraz tę funkcjonalność w panelu przeglądarki.
 
-This functionality is currently exposed only for GeoPackages, but support for other providers could potentially be exposed in future.
+Ta funkcjonalność jest obecnie dostępna tylko dla plików GeoPackage, ale w przyszłości może zostać udostępniona także dla innych dostawców danych.
 
-Included in this functionality is the ability to create new field domains, as well as set the field domain for GeoPackage table fields.
+Ta funkcjonalność obejmuje tworzenie nowych domen pól oraz przypisywanie domen do pól tabel GeoPackage.
 
-![image32](images/entries/e5f0feb4e3c4d925c98336d8938170ac9bb9fc1c.gif)
+![obraz32](images/entries/e5f0feb4e3c4d925c98336d8938170ac9bb9fc1c.gif)
 
-This feature was funded by Provincie Gelderland
+Tę funkcję sfinansowała prowincja Geldria
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Buffered Transactional Editing
-With this edit mode, all editable layers are toggled synchronously and all edits are saved in a local edit buffer. Saving changes is executed within a single transaction on all layers (per provider).
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Buforowana edycja transakcyjna
+W tym trybie edycji tryb edycji wszystkich edytowalnych warstw jest włączany i wyłączany jednocześnie, a wszystkie zmiany są zapisywane w lokalnym buforze edycji. Zapis zmian odbywa się w ramach jednej transakcji dla wszystkich warstw danego dostawcy danych.
 
-This new edit mode attempts to provide a hybrid alternative for managing the data editing approaches used in the current editing modes, local edit buffers and transactional editing, and is implemented in line with [QEP 203](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/203)
+Ten nowy tryb edycji ma oferować hybrydową alternatywę dla sposobów zarządzania edycją danych stosowanych w obecnych trybach — lokalnych buforów edycji i edycji transakcyjnej — i został zaimplementowany zgodnie z [QEP 203](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/203)
 
-![image33](images/entries/c7c3eea32a0cf34a07a9325fd87fdefcf8afb280.webp)
+![obraz33](images/entries/c7c3eea32a0cf34a07a9325fd87fdefcf8afb280.webp)
 
-This feature was funded by Kanton Glarus
+Funkcję tę sfinansował kanton Glarus
 
 Tę funkcję opracował [Damiano Lombardi](https://github.com/domi4484)
 ## Formularze i widżety
-### Feature: Access form reference in python form actions
-The form instance, or `QgsAttributeForm` object, has now been exposed to the Python API for Drag and drop form actions.
+### Funkcja: Dostęp do referencji formularza w akcjach formularza napisanych w Pythonie
+Instancja formularza, czyli obiekt `QgsAttributeForm`, została udostępniona w API Pythona dla akcji formularzy typu „przeciągnij i upuść”.
 
-This means that QGIS users can now reference the current form and produce actions that change values within the form itself, such as resetting default values or quick actions for applying other user defined presets.
+Oznacza to, że użytkownicy QGIS mogą teraz odwoływać się do bieżącego formularza i tworzyć akcje zmieniające wartości w samym formularzu, takie jak przywracanie wartości domyślnych czy szybkie akcje stosujące inne zestawy ustawień zdefiniowane przez użytkownika.
 
-This implementation has been done in line with [QEP 251](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/251)
+Implementację tę wykonano zgodnie z [QEP 251](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/251)
 
-![image34](images/entries/8f71244038218dae15182ee507699de0050b405d.gif)
+![obraz34](images/entries/8f71244038218dae15182ee507699de0050b405d.gif)
 
 Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
-### Feature: Allow drag and drop forms label font and color customization
-The font and color of form labels and group or tabs titles can now be customized in the Drag & Drop from designer interface.
+### Funkcja: Dostosowywanie czcionki i koloru etykiet w formularzach typu „przeciągnij i upuść”
+Czcionkę i kolor etykiet formularza oraz tytułów grup lub zakładek można teraz dostosować w interfejsie projektanta formularzy typu „przeciągnij i upuść”.
 
-![image35](images/entries/df03bff457eac65712cad54d0acee177526a3f13.webp)
+![obraz35](images/entries/df03bff457eac65712cad54d0acee177526a3f13.webp)
 
 Tę funkcję sfinansowała ARPA Piemonte
 
 Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
-### Feature: Collapse form group by expression
-New configuration options are now available for Drag & Drop form group boxes which allow specifying an expression to define whether a form group should be collapsed.
+### Funkcja: Zwijanie grupy formularza na podstawie wyrażenia
+Dla ramek grup w formularzach typu „przeciągnij i upuść” dostępne są teraz nowe ustawienia, które umożliwiają określenie wyrażenia decydującego o tym, czy grupa formularza ma być zwinięta.
 
-![image36](images/entries/d601af9dff97189a63c0c9d7125ad9d50de3ff66.webp)
+![obraz36](images/entries/d601af9dff97189a63c0c9d7125ad9d50de3ff66.webp)
 
 Tę funkcję sfinansowała ARPA Piemonte
 
 Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ## Narzędzia analizy
-### Feature: \"Keep disjoint features separate\" option for dissolve algorithm
-A \"Keep disjoint features separate\" option has been added for the dissolve algorithm which will cause features and parts that do not overlap or touch to be exported as separate features instead of parts of a single multipart feature. This makes it much simpler to perform simple aggregation based dissolves on a single class.
+### Funkcja: Opcja \"Zachowaj rozłączne obiekty oddzielnie\" w algorytmie Agreguj
+Do algorytmu Agreguj dodano opcję \"Zachowaj rozłączne obiekty oddzielnie\", dzięki której obiekty i części, które nie nakładają się ani nie stykają, będą eksportowane jako osobne obiekty zamiast jako części jednego obiektu wieloczęściowego. Znacznie ułatwia to proste agregowanie obiektów w obrębie jednej klasy.
 
-![image37](images/entries/350b223b3d7b647643338f57158c2b139df11f87.webp)
+![obraz37](images/entries/350b223b3d7b647643338f57158c2b139df11f87.webp)
 
 Tę funkcję sfinansowało miasto Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
 ## Processing
-### Feature: Raise message model tool
-A raise message algorithm has been added to the model tools which allows users to output additional information in models logs. This prevents the abuse of the raise error/warning algorithms and provides more granular control of model logging levels.
+### Funkcja: Narzędzie modelu do zgłaszania komunikatów
+Do narzędzi modelu dodano algorytm zgłaszania komunikatów, który umożliwia użytkownikom zapisywanie dodatkowych informacji w dziennikach modeli. Zapobiega to nadużywaniu algorytmów zgłaszania błędów i ostrzeżeń oraz zapewnia dokładniejszą kontrolę nad poziomami rejestrowania w dziennikach modeli.
 
-![image38](images/entries/e2433bb4fe23b076129ea4accd516e3b7939d64f.gif)
+![obraz38](images/entries/e2433bb4fe23b076129ea4accd516e3b7939d64f.gif)
 
 Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
-### Feature: Run batch processing steps in tasks
-Individual steps from the batch processing dialog now run as a separate task whenever possible. Although individual steps are still run sequentially rather than parallel, this keeps the UI responsive, and permits responsive cancellation and progress reporting.
+### Funkcja: Wykonywanie kroków przetwarzania wsadowego w zadaniach
+Poszczególne kroki z okna dialogowego przetwarzania wsadowego są teraz wykonywane jako osobne zadania, gdy tylko jest to możliwe. Choć nadal są wykonywane kolejno, a nie równolegle, pozwala to zachować responsywność interfejsu oraz zapewnia szybką reakcję na anulowanie i bieżące raportowanie postępu.
 
-This feature was funded by NRCan Contract#3000739399
+Ta funkcja została sfinansowana przez NRCan w ramach umowy nr 3000739399
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Background processing of model algorithms
-Previously, any graphical models designed in Processing would be forced to run on the main thread, and did not support background execution. QGIS now supports running model algorithms off the main thread so that they can safely be run in background tasks.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Przetwarzanie algorytmów modeli w tle
+Wcześniej wszystkie modele graficzne utworzone w narzędziach przetwarzania musiały być wykonywane w głównym wątku i nie obsługiwały wykonywania w tle. QGIS obsługuje teraz wykonywanie algorytmów modeli poza głównym wątkiem, dzięki czemu można je bezpiecznie uruchamiać w zadaniach w tle.
 
-This feature was funded by NRCan Contract#3000739399
+Ta funkcja została sfinansowana przez NRCan w ramach umowy nr 3000739399
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Allow setting Examples in graphical model help
-A new \'Examples\' section has been added to the graphical model help editor dialog, allowing users to enter their own custom examples to help explain usage of the model.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Możliwość dodawania przykładów w pomocy modelu graficznego
+W oknie dialogowym edytora pomocy modelu graficznego dodano nową sekcję \'Przykłady\', w której użytkownicy mogą wprowadzać własne przykłady objaśniające sposób korzystania z modelu.
 
-More instructive help is now shown for models in the qgis_process tool, including outputting any example help which has been set.
+W narzędziu qgis_process wyświetlana jest teraz bardziej szczegółowa pomoc dotycząca modeli, obejmująca również wszelkie zdefiniowane przykłady użycia.
 
-![image39](images/entries/64e788f716481fbb085a0ba70e8cc4f2333ad744.gif)
+![obraz39](images/entries/64e788f716481fbb085a0ba70e8cc4f2333ad744.gif)
 
-This feature was funded by NRCan Contract#3000739399
+Ta funkcja została sfinansowana przez NRCan w ramach umowy nr 3000739399
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Overlay tools with multiple overlay layers support
-Adds new Intersect, Union and Difference tools which support multiple \"overlay\" inputs instead of a single overlay layer. The current workflow includes selecting the order of overlay layers used in the operation, which are used in an iterative process by using the output of an operation between two layers as an input for the same operation with the next layer.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Narzędzia nakładania z obsługą wielu warstw nakładanych
+Dodano nowe narzędzia Wyznacz przecięcie, Połącz w sumę i Różnica, które obsługują wiele wejściowych warstw \"nakładanych\" zamiast jednej warstwy nakładanej. Bieżący tok pracy obejmuje wybór kolejności warstw nakładanych używanych w operacji. Warstwy te są wykorzystywane iteracyjnie: wynik operacji na dwóch warstwach służy jako wejście do tej samej operacji z kolejną warstwą.
 
-This is a useful abstraction which can be utilized in various scenarios, such as processing models where iterative processes or loops may be limited.
+Jest to przydatna abstrakcja, którą można wykorzystać w różnych sytuacjach, na przykład w modelach przetwarzania, w których możliwości stosowania procesów iteracyjnych lub pętli mogą być ograniczone.
 
-![image40](images/entries/419403e295be2748e89100cb31117685b151e409.webp)
+![obraz40](images/entries/419403e295be2748e89100cb31117685b151e409.webp)
 
-This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
+Tę funkcję opracował [Alexander Bruy](https://github.com/alexbruy)
 ## Opcje projektu i programu
-### Feature: Project elevation properties framework
-Elevation/terrain settings are now project-level settings, which are defined through the Project Properties, Terrain tab, in line with [QEP 246](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/246) and in order to support the new elevation profile tools.
+### Funkcja: Mechanizm obsługi właściwości wysokościowych projektu
+Ustawienia wysokości/terenu są teraz ustawieniami na poziomie projektu, definiowanymi w zakładce Teren we Właściwościach projektu, zgodnie z [QEP 246](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/246) i w celu obsługi nowych narzędzi przekrojów wysokościowych.
 
-This framework provides configuration options for:
-- **Flat terrain** with a configurable terrain height setting
-- **DEM (Raster Layer)** with settings for defining the source raster layer, vertical scale and offset
-- **Mesh** with settings for defining the source mesh layer, vertical scale and offset
+Mechanizm ten udostępnia ustawienia dla:
+- **Płaskiego terenu** z możliwością ustawienia wysokości terenu
+- **NMT (warstwy rastrowej)** z ustawieniami źródłowej warstwy rastrowej, skali pionowej i przesunięcia
+- **Siatka** z ustawieniami do określania źródłowej warstwy siatkowej, skali pionowej i przesunięcia
 
-![image41](images/entries/c58fa193b00b77b743b17b9ef50336f1b13d1b9f.webp)
+![obraz41](images/entries/c58fa193b00b77b743b17b9ef50336f1b13d1b9f.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Optionally store UI configuration in projects
-An opt-in setting for projects has been added for \"Remember attribute table windows and docks between sessions\". If checked for a project, then any opened attribute tables will be saved into the project and immediately restored when loading that project.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Opcjonalne zapisywanie konfiguracji interfejsu użytkownika w projektach
+Dodano opcjonalne ustawienie projektu \"Zapamiętaj okna i panele dokowane tabel atrybutów między sesjami\". Jeśli zostanie zaznaczone dla danego projektu, wszystkie otwarte tabele atrybutów zostaną zapisane w projekcie i natychmiast przywrócone podczas jego wczytywania.
 
-This has been designed to improve workflows when a user has constructed a project with a particular set of attribute table configurations for their requirements, and re-setting up these attribute tables is a hassle.
+Ma to usprawnić pracę w sytuacji, gdy użytkownik utworzył projekt z określonym zestawem konfiguracji tabel atrybutów dostosowanych do swoich potrzeb, a ponowne konfigurowanie tych tabel jest uciążliwe.
 
-![image42](images/entries/a9b8aad7c60417bb1d7a811da40af7a1b763efbe.gif)
-
-Tę funkcję sfinansowało miasto Canning
-
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Optionally store layer edit state in projects
-An opt-in setting has been added to project properties for \"Remember editable layer status between sessions\". If checked, then any layers which are editable will be remembered when saving that project and immediately made editable whenever the project is restored to make it simpler for users who are making complex, data-editing focused projects to store their configurations on a project by project basis.
-
-![image43](images/entries/04bf91d7cd37549d0949e2d3c67be6e7a809a3a5.webp)
+![obraz42](images/entries/a9b8aad7c60417bb1d7a811da40af7a1b763efbe.gif)
 
 Tę funkcję sfinansowało miasto Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Project style databases support
-A new feature allows users to set a list of QGIS style databases for a project. This allows projects to link to multiple style databases, and then show all symbols and entities from those databases in the layer styling interface.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Opcjonalne zapisywanie stanu edycji warstw w projektach
+We właściwościach projektu dodano domyślnie wyłączone ustawienie \"Zapamiętaj stan edycji warstw między sesjami\". Po jego zaznaczeniu podczas zapisywania projektu zostaną zapamiętane wszystkie warstwy będące w trybie edycji, a przy każdym ponownym otwarciu projektu tryb edycji zostanie dla nich natychmiast włączony. Ułatwi to użytkownikom tworzącym złożone projekty nastawione na edycję danych zapisywanie konfiguracji osobno dla każdego projektu.
 
-The style paths can point to style .db databases or .xml exports. When a project is loaded, symbol and label style selectors will show ALL symbols from ALL styles linked to the project. Additionally, every project now has a project-specific style database (which is stored alongside the project), for storing project-specific symbols, text formats, etc.
+![obraz43](images/entries/04bf91d7cd37549d0949e2d3c67be6e7a809a3a5.webp)
 
-**This functionality requires a QGIS build based on Qt 5.13 or later, and is hidden on older builds (e.g. on Ubuntu 20.04)**
+Tę funkcję sfinansowało miasto Canning
 
-![image44](images/entries/6172a0a8196db373e0eac8edbcbf790ae9532ba8.webp)
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Obsługa baz danych stylów w projektach
+Nowa funkcja pozwala użytkownikom określić listę baz danych stylów QGIS dla projektu. Umożliwia to powiązanie projektu z wieloma bazami danych stylów, a następnie wyświetlanie wszystkich symboli i elementów z tych baz w interfejsie stylizacji warstw.
 
-This feature was funded by the QGIS Swiss user group.
+Ścieżki stylów mogą wskazywać bazy danych stylów .db lub pliki eksportu .xml. Po wczytaniu projektu selektory stylów symboli i etykiet będą wyświetlać WSZYSTKIE symbole ze WSZYSTKICH stylów powiązanych z projektem. Ponadto każdy projekt ma teraz własną bazę danych stylów (przechowywaną obok projektu), służącą do zapisywania symboli, formatów tekstu itp. specyficznych dla danego projektu.
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Added setting to show feature counts by default for newly added layers
-If enabled, this option will cause the feature count to be enabled for any newly added/created map layers. This setting will remain disabled by default.
+**Ta funkcja wymaga kompilacji QGIS opartej na Qt 5.13 lub nowszym i jest ukryta w starszych kompilacjach (np. w Ubuntu 20.04)**
 
-![image45](images/entries/3706248ef1ca50af9877d04df93d6f3455bce9ca.webp)
+![obraz44](images/entries/6172a0a8196db373e0eac8edbcbf790ae9532ba8.webp)
 
-This feature was funded by SevenCs GmbH
+Tę funkcję sfinansowała szwajcarska grupa użytkowników QGIS.
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Add a \"Skip\" option for custom environmental variables
-The QGIS settings allow a particular user profile to modify the system environment variables for enhanced flexibility, in Settings \--\> Options \--\> Environment.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Dodano ustawienie domyślnego wyświetlania liczby obiektów dla nowo dodanych warstw
+Włączenie tej opcji spowoduje włączenie wyświetlania liczby obiektów dla wszystkich nowo dodanych/utworzonych warstw mapy. To ustawienie pozostanie domyślnie wyłączone.
 
-This functionality included options for \"Overwrite\", \"If Undefined\", \"Unset\", \"Prepend\", and \"Append\", which allowed users to perform various functions from configuring credentials to extending their PATH variables.
+![obraz45](images/entries/3706248ef1ca50af9877d04df93d6f3455bce9ca.webp)
 
-A new \"Skip\" option is now provided which allows users to ignore values from an existing field, without losing the stored values or having to remove them from the settings to disable them.
+Tę funkcję sfinansowała firma SevenCs GmbH
 
-![image46](images/entries/31251db3a673149dcd900737dd9aada0fafb93ff.gif)
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Dodanie opcji \"Pomiń\" dla niestandardowych zmiennych środowiskowych
+Ustawienia QGIS pozwalają modyfikować systemowe zmienne środowiskowe w ramach konkretnego profilu użytkownika, zapewniając większą elastyczność. Można to zrobić w Ustawienia \--\> Opcje \--\> Środowisko.
 
-This feature was developed by [Andrea Giudiceandrea](https://github.com/agiudiceandrea)
-### Feature: Revamped projects\' default symbols, color ramp, and text format
-This new version of QGIS has revamped the way default projects symbols are handled, aiming at upgrading its UI/UX as well as behaving correctly in multi-user environments. The changes include:
-- Projects\' default symbols and color ramps are now stored as symbology XML rather than references, improving portability and integration with external applications and services
-- A new project-level default text format setting has been added to allow user defined configuration of the default project font for newly-added vector layers
-- The user interface has been upgraded to make use of QGIS\' symbol and color ramp buttons
+Funkcjonalność ta obejmowała opcje \"Nadpisz\", \"Jeśli niezdefiniowana\", \"Usuń\", \"Dodaj na początku\" i \"Dopisz na końcu\", które pozwalały użytkownikom wykonywać różne zadania — od konfigurowania danych uwierzytelniających po rozszerzanie zmiennych PATH.
 
-![image47](images/entries/5fca0da47e4af53c46a12dcd5b68a1982afff16b.webp)
+Dostępna jest teraz nowa opcja \"Pomiń\", która pozwala użytkownikom ignorować wartości z istniejącego pola bez utraty zapisanych wartości ani konieczności usuwania ich z ustawień w celu ich wyłączenia.
+
+![obraz46](images/entries/31251db3a673149dcd900737dd9aada0fafb93ff.gif)
+
+Tę funkcję opracował [Andrea Giudiceandrea](https://github.com/agiudiceandrea)
+### Funkcja: Ulepszone domyślne symbole, paleta kolorów i format tekstu w projektach
+W tej nowej wersji QGIS zmieniono sposób obsługi domyślnych symboli projektów, aby ulepszyć interfejs i komfort użytkowania oraz zapewnić poprawne działanie w środowiskach z wieloma użytkownikami. Zmiany obejmują:
+- Domyślne symbole i palety kolorów projektów są teraz zapisywane jako symbolizacja w formacie XML zamiast odwołań, co ułatwia ich przenoszenie oraz integrację z zewnętrznymi aplikacjami i usługami
+- Dodano nowe ustawienie domyślnego formatu tekstu na poziomie projektu, które pozwala użytkownikowi skonfigurować domyślną czcionkę projektu dla nowo dodawanych warstw wektorowych
+- Ulepszono interfejs użytkownika, aby korzystał z przycisków symboli i palet kolorów QGIS
+
+![obraz47](images/entries/5fca0da47e4af53c46a12dcd5b68a1982afff16b.webp)
 
 Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
-## Profile Plots
-### Feature: Elevation profile plotting tool
-QGIS now includes a native elevation profile plotting tool.
+## Wykresy profili
+### Funkcja: Narzędzie do tworzenia wykresów profili wysokościowych
+QGIS ma teraz wbudowane narzędzie do tworzenia wykresów profili wysokościowych.
 
-The tool includes the following features:
-- Support for vector, raster, mesh, and point cloud layers, based on the corresponding layer\'s elevation settings.
-- Drawing profile lines interactively using a map tool, which supports snapping, tracing, stream digitizing and curves
-- Picking an existing line feature to use as the profile line. When this tool is active, users can click any line feature on the map to generate a profile curve along that line. If multiple features are present at the clicked point then a popup menu will appear allowing users to select from the available features.
-- Plots can be exported to PDF (as high quality vector objects) or various image formats
-- Profiles are rendered using standard QGIS line symbols, and so include support for advanced design and configuration, including support for geometry generators and paint effects.
-- Measuring distances on the plots
-- Identifying features in the plot via either a single click, or click-and-drag rectangle. Results are shown in the standard identify results dock, and support vector, raster, mesh, and point cloud layers.
+Narzędzie oferuje następujące funkcje:
+- Obsługa warstw wektorowych, rastrowych, siatkowych i chmur punktów na podstawie ustawień wysokości danej warstwy.
+- Interaktywne rysowanie linii profili za pomocą narzędzia mapy, które obsługuje przyciąganie, śledzenie, digitalizację swobodną i krzywe
+- Wskazywanie istniejącego obiektu liniowego jako linii profilu. Gdy to narzędzie jest aktywne, użytkownicy mogą kliknąć dowolny obiekt liniowy na mapie, aby wygenerować krzywą profilu wzdłuż tej linii. Jeśli w klikniętym punkcie znajduje się wiele obiektów, pojawi się menu podręczne umożliwiające wybór jednego z dostępnych obiektów.
+- Wykresy można eksportować do formatu PDF (jako obiekty wektorowe wysokiej jakości) lub do różnych formatów obrazów
+- Profile są renderowane przy użyciu standardowych symboli linii QGIS, dzięki czemu można korzystać z zaawansowanych możliwości projektowania i konfiguracji, w tym z generatorów geometrii i efektów rysowania.
+- Pomiar odległości na wykresach
+- Identyfikowanie obiektów na wykresie pojedynczym kliknięciem lub przez zaznaczenie prostokątem za pomocą kliknięcia i przeciągnięcia. Wyniki są wyświetlane w standardowym panelu wyników identyfikacji i obejmują warstwy wektorowe, rastrowe, siatkowe i chmur punktów.
 
-Interactive navigation of the plot canvas is supported using the standard QGIS pan/zoom shortcuts, such as:
-- Middle mouse button: Pan
-- Space: Pan
-- Ctrl + Space: Zoom
-- Ctrl + Mouse wheel: Fine zoom
+Interaktywna nawigacja w obszarze wykresu jest możliwa za pomocą standardowych skrótów QGIS do przesuwania i zmiany powiększenia, takich jak:
+- Środkowy przycisk myszy: Przesuń
+- Spacja: Przesuń
+- Ctrl + Spacja: Zmień skalę
+- Ctrl + Rolka myszy: Precyzyjnie zmień skalę
 
-Shortcuts are available for nudging the elevation profile curve left and right, which allows users to \"scrub\" the curve across the map frame and find the optimal profile line. The step distance is set to match the chart\'s tolerance distance, so that a single step will result in a different set of point and point cloud features shown in the chart.
+Dostępne są skróty do przesuwania krzywej przekroju wysokościowego małymi krokami w lewo i w prawo, co pozwala użytkownikom \"przesuwać\" krzywą po obszarze mapy i znajdować optymalną linię przekroju. Długość kroku jest dopasowana do tolerancji odległości na wykresie, dzięki czemu pojedynczy krok powoduje wyświetlenie na wykresie innego zestawu obiektów punktowych i obiektów chmury punktów.
 
-Keyboard shortcuts for nudging are:
-- Ctrl+Alt+,: Scrub left
-- Ctrl+Alt+.: Scrub right
+Skróty klawiszowe do przesuwania małymi krokami:
+- Ctrl+Alt+,: Przesuń w lewo
+- Ctrl+Alt+.: Przesuń w prawo
 
-For more information on this awesome feature and framework, be sure to watch the [QGIS Elevation Profiles Deep Dive](https://www.youtube.com/watch?v=AknJjNPystU) presentation on YouTube.
+Aby dowiedzieć się więcej o tej świetnej funkcji i jej mechanizmach, koniecznie obejrzyj prezentację [Szczegółowe omówienie przekrojów wysokościowych w QGIS](https://www.youtube.com/watch?v=AknJjNPystU) w serwisie YouTube.
 
-![image48](images/entries/6c530f4bfd565313f515ae9f6a79662d1682bfc7.webp)
+![obraz48](images/entries/6c530f4bfd565313f515ae9f6a79662d1682bfc7.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Flexible vector layer symbology in elevation profiles
-Vector layers added to profile charts will default to respecting their layer symbology. A checkbox has been added to disable this in the layer elevation properties.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Elastyczna symbolizacja warstw wektorowych na przekrojach wysokościowych
+Warstwy wektorowe dodane do wykresów przekroju będą domyślnie zachowywać swoją symbolizację. We właściwościach wysokościowych warstwy dodano pole wyboru pozwalające wyłączyć to zachowanie.
 
-This means that vector results in elevation profile charts will default to showing features using their corresponding 2D renderer, so custom styles such as categorized classes will be visible on the profile chart by default.
+Oznacza to, że wyniki dla warstw wektorowych na wykresach przekroju wysokościowego będą domyślnie przedstawiać obiekty przy użyciu odpowiadających im mechanizmów renderujących 2D, dzięki czemu niestandardowe style, takie jak klasy symbolizacji sklasyfikowanej, będą domyślnie widoczne na wykresie przekroju.
 
-There\'s also options to change the interpretation of the elevation profile for vector layers. By default, the elevation profile tool will use an \"individual features\" option, which samples discrete positions where the cross section profile line intersects the vector features. There\'s also a \"continuous surface\" option which will generate an interpretation of the surface by interpolating across the sample positions for enhanced visualization, such as the production of a continuous surface line from contour lines or surveyed elevation points.
+Dostępne są również ustawienia pozwalające zmienić sposób interpretacji przekroju wysokościowego dla warstw wektorowych. Domyślnie narzędzie przekroju wysokościowego używa opcji \"pojedyncze obiekty\", która pobiera próbki w odrębnych miejscach przecięcia linii przekroju z obiektami wektorowymi. Dostępna jest także opcja \"ciągła powierzchnia\", która tworzy interpretację powierzchni przez interpolację między miejscami pobrania próbek w celu poprawy wizualizacji, na przykład tworząc ciągłą linię powierzchni na podstawie warstwic lub pomierzonych punktów wysokościowych.
 
-Additional rendering capabilities are provided for the \"continuous surface\" interpretation option, such as a \"fill below\" symbol style. This can be easier to interpret in some cases, and helps match expected symbology conventions in certain disciplines.
+Dla opcji interpretacji \"ciągła powierzchnia\" dostępne są dodatkowe możliwości renderowania, takie jak styl symbolu \"wypełnienie poniżej\". W niektórych przypadkach może to ułatwiać interpretację i pomaga dostosować symbolizację do konwencji przyjętych w określonych dziedzinach.
 
-![image49](images/entries/50ff18ed7962a0fbc09ca17f3b0688db6ed33bd3.webp)
+![obraz49](images/entries/50ff18ed7962a0fbc09ca17f3b0688db6ed33bd3.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Flexible symbology for point cloud profile plotting
-Point cloud layers in profile charts include the following symbology features:
-- Single color display of points or a setting to inherit classification and coloring from the 2D symbology (e.g. RGB colors)
-- Respecting the profile curve distance tolerance setting
-- Option to reduce the opacity of points which are further from the profile curve
-- Automatic refinement based on plot visible area and scale, with a user controllable max screen error
-- Control over appearance of points (color, size and shape)
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Elastyczna symbolizacja przy tworzeniu wykresów przekroju chmur punktów
+Warstwy chmur punktów na wykresach przekroju oferują następujące możliwości symbolizacji:
+- Wyświetlanie punktów w jednym kolorze lub ustawienie dziedziczenia klasyfikacji i kolorystyki z symbolizacji 2D (np. kolorów RGB)
+- Uwzględnianie ustawienia tolerancji odległości od krzywej przekroju
+- Opcja zmniejszania krycia punktów położonych dalej od krzywej przekroju
+- Automatyczne uszczegóławianie na podstawie widocznego obszaru i skali wykresu, z maksymalnym błędem ekranowym regulowanym przez użytkownika
+- Kontrola nad wyglądem punktów (kolorem, rozmiarem i kształtem)
 
-![image50](images/entries/c8cf49088468d798190f56a32c0e6c6d1cefe72f.webp)
+![obraz50](images/entries/c8cf49088468d798190f56a32c0e6c6d1cefe72f.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Vector feature extrusion for profile charts
-The elevation profile tool provides support for vector feature extrusion and offset heights for incorporation of 2D vector in profile charts. These propertied can be data defined, and will also be used as the default offset/extrusion settings for any new 3D polygon symbols created for that layer.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Wyniesienie obiektów wektorowych na wykresach przekroju
+Narzędzie przekroju wysokościowego obsługuje wyniesienie obiektów wektorowych i przesunięcie wysokości, co pozwala uwzględniać dane wektorowe 2D na wykresach przekroju. Właściwości te mogą być sterowane danymi i będą również używane jako domyślne ustawienia przesunięcia/wyniesienia dla wszystkich nowych symboli poligonowych 3D tworzonych dla tej warstwy.
 
-![image51](images/entries/3bfe2bcf8051167fd7729ef3c5a2a4f5249f823b.webp)
+![obraz51](images/entries/3bfe2bcf8051167fd7729ef3c5a2a4f5249f823b.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Tę funkcję sfinansowano w ramach [zbiórki społecznościowej na ulepszenia obsługi rastrów i chmur punktów](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
 ## Przeglądarka
-### Feature: Rename bookmark groups context menu control
-Creating new spatial bookmarks from the browser will now default to the \"project bookmark\" category, and a new context menu option has been added for renaming of bookmark groups. The existing behavior of renaming bookmark groups using the F2 key remains unchanged.
+### Funkcja: Zmiana nazw grup zakładek w menu kontekstowym
+Nowe zakładki przestrzenne tworzone w przeglądarce będą teraz domyślnie przypisywane do kategorii \"zakładka projektu\". Dodano też opcję menu kontekstowego umożliwiającą zmianę nazw grup zakładek. Dotychczasowy sposób zmiany nazw grup zakładek za pomocą klawisza F2 pozostaje bez zmian.
 
-![image52](images/entries/79d5021866775b2eb429eb60c96f697ac0c6af49.gif)
+![obraz52](images/entries/79d5021866775b2eb429eb60c96f697ac0c6af49.gif)
 
-This feature was funded by [Camptocamp](https://www.camptocamp.com)
+Tę funkcję sfinansowała firma [Camptocamp](https://www.camptocamp.com)
 
-This feature was developed by [Ismail Sunni](https://github.com/ismailsunni)
+Tę funkcję opracował [Ismail Sunni](https://github.com/ismailsunni)
 ## Źródła danych
-### Feature: Support reading ESRI vector tile packages (.vtpk) files directly
-ESRI vector tile packages (VTPK files) can now be opened directly as vector tile layers via drag and drop, including support for style translation.
+### Funkcja: Obsługa bezpośredniego odczytu pakietów kafelków wektorowych ESRI (.vtpk)
+Pakiety kafelków wektorowych ESRI (pliki VTPK) można teraz otwierać bezpośrednio jako warstwy kafelków wektorowych metodą „przeciągnij i upuść”, z obsługą konwersji stylów.
 
-This feature was funded by [North Road Consulting, thanks to SLYR](https://north-road.com/slyr/)
+Tę funkcję sfinansowała firma [North Road Consulting, dzięki SLYR](https://north-road.com/slyr/)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: SQL Logging in the Debugging/Development panel
-The debugging/development panel now includes support for logging the SQL queries made by QGIS to backend data providers.
+Tę funkcję opracował [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Funkcja: Rejestrowanie zapytań SQL w panelu debugowania/programowania
+Panel debugowania/programowania obsługuje teraz rejestrowanie zapytań SQL kierowanych przez QGIS do dostawców danych zaplecza.
 
-This provides an effective method of debugging algorithms and data providers, as well as capturing the SQL statements made to perform specific actions against particular providers.
+Zapewnia to skuteczny sposób debugowania algorytmów i dostawców danych, a także przechwytywania instrukcji SQL służących do wykonywania określonych działań u poszczególnych dostawców.
 
-Note that this is specifically designed to be used as a debugging and development tool and is not designed to be a replacement for any logging capabilities on the backend databases systems.
+Należy pamiętać, że rozwiązanie to zaprojektowano specjalnie jako narzędzie do debugowania i prac programistycznych, a nie jako zamiennik funkcji rejestrowania zdarzeń w systemach baz danych zaplecza.
 
-This has been implemented in line with [QEP 242](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/242).
+Zaimplementowano to zgodnie z [QEP 242](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/242).
 
-![image53](images/entries/62594ee3295e3276fe9510f42e2ba54d05153ebd.webp)
+![obraz53](images/entries/62594ee3295e3276fe9510f42e2ba54d05153ebd.webp)
 
 Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ## QGIS Server
-### Feature: Alternate periodic check strategy for detecting project updates
-QGIS Server now provides an alternate lastModified() strategy for invalidating the internal project cache, addressing concerns about the ability of QGIS server to invalidate the cache when a project file is updated on atypical file systems, such as NFS, or when the project file is stored in a database system like PostgreSQL.
+### Funkcja: Alternatywna strategia okresowego sprawdzania w celu wykrywania aktualizacji projektu
+QGIS Server udostępnia teraz alternatywną strategię unieważniania wewnętrznej pamięci podręcznej projektów, opartą na lastModified(). Rozwiązuje ona problemy z unieważnianiem pamięci podręcznej przez QGIS Server, gdy plik projektu zostaje zaktualizowany w nietypowym systemie plików, takim jak NFS, lub gdy plik projektu jest przechowywany w systemie baz danych, takim jak PostgreSQL.
 
-An asynchronous periodic check strategy using the last modified value of a project is now provided for checking project configuration for changes.
+Do wykrywania zmian w konfiguracji projektu dostępna jest teraz strategia asynchronicznego okresowego sprawdzania, wykorzystująca wartość czasu ostatniej modyfikacji projektu.
 
-The `QGIS_SERVER_PROJECT_CACHE_STRATEGY` environment variable may be used to configure the server caching strategy using the following values:
-- `periodic` for the alternative strategy
-- `filesystem` to use the file system watcher strategy
-- `off` to disable internal caching completely.
+Zmienna środowiskowa `QGIS_SERVER_PROJECT_CACHE_STRATEGY` pozwala skonfigurować strategię buforowania na serwerze przy użyciu następujących wartości:
+- `periodic` dla strategii alternatywnej
+- `filesystem`, aby używać strategii monitorowania systemu plików
+- `off`, aby całkowicie wyłączyć wewnętrzne buforowanie.
 
-`QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL` is used for controlling the periodic strategy interval.
+`QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL` służy do ustawiania odstępu między sprawdzeniami w strategii okresowej.
 
-The `QFileSystemWatcher` strategy remains the default configuration.
+Strategia `QFileSystemWatcher` pozostaje ustawieniem domyślnym.
 
-This feature was funded by [3Liz](https://3liz.com)
+Tę funkcję sfinansowała firma [3Liz](https://3liz.com)
 
-This feature was developed by [David Marteau](https://github.com/dmarteau)
-### Feature: Add more server highlight label parameters
-New parameters have been added to better control the placement of highlight labels on the WMS server, including:
-- `HIGHLIGHT_LABELDISTANCE`: Distance between the feature and the label, defined in mm
-- `HIGHLIGHT_LABELROTATION`: Label rotation, defined in degrees
-- `HIGHLIGHT_LABELVALI`: Vertical alignment for placing the label directly on a point
-- `HIGHLIGHT_LABELHALI`: Horizontal alignment for placing the label directly on a point
+Tę funkcję opracował [David Marteau](https://github.com/dmarteau)
+### Funkcja: Dodanie kolejnych parametrów etykiet wyróżnień na serwerze
+Dodano nowe parametry umożliwiające lepszą kontrolę nad rozmieszczeniem etykiet wyróżnień na serwerze WMS, w tym:
+- `HIGHLIGHT_LABELDISTANCE`: Odległość między obiektem a etykietą, określona w mm
+- `HIGHLIGHT_LABELROTATION`: Obrót etykiety, określony w stopniach
+- `HIGHLIGHT_LABELVALI`: Wyrównanie w pionie przy umieszczaniu etykiety bezpośrednio na punkcie
+- `HIGHLIGHT_LABELHALI`: Wyrównanie w poziomie przy umieszczaniu etykiety bezpośrednio na punkcie
 
 Tę funkcję opracował [mhugent](https://github.com/mhugent)
-### Feature: Temporal properties support for WMS Server
-Prior releases of QGIS Server only provided support for the dimensions of time and elevation for vector layers and provided no integration with the updated temporal properties API provided by QGIS.
+### Funkcja: Obsługa właściwości czasowych na serwerze WMS
+Wcześniejsze wydania QGIS Server obsługiwały wymiary czasu i wysokości tylko dla warstw wektorowych i nie zapewniały integracji ze zaktualizowanym API właściwości czasowych udostępnianym przez QGIS.
 
-QGIS Server has now been extended to support the time dimension in the `GetCapabilities` response for WMS services, and accept a `TIME` query string parameter which provides capacity for temporal data filtering.
+QGIS Server rozszerzono teraz o obsługę wymiaru czasu w odpowiedzi `GetCapabilities` dla usług WMS oraz przyjmowanie parametru `TIME` w ciągu zapytania, co umożliwia filtrowanie danych według czasu.
 
-Parsing time values will be performed with the implementation specification provided by OGC API - Features (OAPIF) and use the following structure:
+Wartości czasu będą analizowane zgodnie ze specyfikacją implementacyjną OGC API - Features (OAPIF), z użyciem następującej struktury:
 
-\| interval\| syntax \| \|\-\--\|\-\--\| \| interval-closed \| date-time \"/\" date-time \| \| interval-open-start \| \[\"..\"\] \"/\" date-time \| \| interval-open-end \| date-time \"/\" \[\"..\"\] \| \| interval \| interval-closed / interval-open-start / interval-open-end \| \| datetime \| date-time / interval \|
+\| interwał\| składnia \| \|\-\--\|\-\--\| \| interval-closed \| date-time \"/\" date-time \| \| interval-open-start \| \[\"..\"\] \"/\" date-time \| \| interval-open-end \| date-time \"/\" \[\"..\"\] \| \| interval \| interval-closed / interval-open-start / interval-open-end \| \| datetime \| date-time / interval \|
 
-Note that this filtering applies to single values only, and a list of instants or ranges is not currently supported.
+Należy pamiętać, że filtrowanie to dotyczy tylko pojedynczych wartości, a lista chwil lub zakresów czasu nie jest obecnie obsługiwana.
 
-To prevent conflict with existing TIME dimension stipulations on legacy projects, if a `TIME` dimension was explicitly defined for a vector layer, the temporal properties for that layer will not be activated and the explicitly set `TIME` dimension will be considered instead.
+Aby uniknąć konfliktu z istniejącymi definicjami wymiaru TIME w starszych projektach, jeśli dla warstwy wektorowej jawnie zdefiniowano wymiar `TIME`, właściwości czasowe tej warstwy nie zostaną aktywowane, a zamiast nich zostanie uwzględniony jawnie ustawiony wymiar `TIME`.
 
-This feature was funded by Gis3W
+Tę funkcję sfinansowała firma Gis3W
 
 Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ## Programowalność
-### Feature: Add a QgsScaleCalculator function to calculate canvas width from a given extent, scale, and dpi
-A new `calculateCanvasWidth( extent, scale )` was added to the `QgsScaleCalculator` class to derive canvas width in pixel unit when providing an extent, a scale, and a DPI.
+### Funkcja: Dodanie funkcji QgsScaleCalculator do obliczania szerokości obszaru mapy na podstawie podanego zasięgu, skali i dpi
+Do klasy `QgsScaleCalculator` dodano nową funkcję `calculateCanvasWidth( extent, scale )`, która oblicza szerokość obszaru mapy w pikselach na podstawie podanego zasięgu, skali i DPI.
 
 Tę funkcję opracował [Mathieu Pellerin](https://github.com/nirvn)
-### Feature: Clear current symbol action in symbol button widget
-A set to null / clear current symbol action has been added to clear the current symbol attached to a symbol button widget.
+### Funkcja: Akcja czyszczenia bieżącego symbolu w widżecie przycisku symbolu
+Dodano akcję ustawiania wartości null / czyszczenia bieżącego symbolu, która usuwa bieżący symbol przypisany do widżetu przycisku symbolu.
 
-![image54](images/entries/e7c6ed595485dd51c3bccb87f2a31f9691ad4aae.webp)
+![obraz54](images/entries/e7c6ed595485dd51c3bccb87f2a31f9691ad4aae.webp)
 
 Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ## Ważniejsze poprawki
 ### Poprawki błędów autorstwa Evena Rouaulta
-| Tytuł błędu | URL Issues (if reported, Github) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
+| Tytuł błędu | Adresy URL zgłoszeń (jeśli zgłoszono, Github) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.22 (GitHub) |
 | --- | --- | --- | --- |
-| WFS provider doesn\'t recognize CRS strings other than OGC URNs | [#46485](https://github.com/qgis/QGIS/issues/46485) | [PR #48550](https://github.com/qgis/QGIS/pull/48550) | N/A |
-| QgsMapCanvas::showEvent access violation / QGIS crash | [#48438](https://github.com/qgis/QGIS/issues/48438) | [PR #48551](https://github.com/qgis/QGIS/pull/48551) | [PR #48558](https://github.com/qgis/QGIS/pull/48558) |
-| \[GDAL provider\] Minimal support for GDT_Int64/GDT_UInt64 of GDAL 3.5.0 | (not reported) | [PR #48553](https://github.com/qgis/QGIS/pull/48553) |  |
-| access to QgsRubberBand-methods crashes QGis | [#48471](https://github.com/qgis/QGIS/issues/48471) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
-| annotationManager with access to canvas-items crashes QGis | [#48436](https://github.com/qgis/QGIS/issues/48436) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
-| Can not import excel File with new version of QGIS | [#47838](https://github.com/qgis/QGIS/issues/47838) | N/A - freexl bug. Patch submitted to upstream | N/A |
-| Layers added by QGIS are not correct if datasource is a collection | [#47610](https://github.com/qgis/QGIS/issues/47610) | [PR #48556](https://github.com/qgis/QGIS/pull/48556) | [PR #48572](https://github.com/qgis/QGIS/pull/48572) |
-| SQLite: No Spatial Index Creation though QGIS misleadingly reports success | [#44513](https://github.com/qgis/QGIS/issues/44513) | [PR #48557](https://github.com/qgis/QGIS/pull/48557) | [PR #48565](https://github.com/qgis/QGIS/pull/48565) |
-| Saving a large edited point layer takes far too long | [#46355](https://github.com/qgis/QGIS/issues/46355) | [GDAL PR 5730](https://github.com/OSGeo/gdal/pull/5730) | [GDAL PR 5753](https://github.com/OSGeo/gdal/pull/5753) |
-| Non-existent but registered attribute table in GPKG is added as empty table | [#30670](https://github.com/qgis/QGIS/issues/30670) | [GDAL PR 5752](https://github.com/OSGeo/gdal/pull/5752) | Niewskazane |
-| Accents displayed incorrectly when saving metadata to geopackage | [#47435](https://github.com/qgis/QGIS/issues/47435) | [PR #48625](https://github.com/qgis/QGIS/pull/48625) | [PR #48631](https://github.com/qgis/QGIS/pull/48631) |
-| Raster tiles are clipped based on the gpkg_contents bounding box of a GeoPackage | [#45530](https://github.com/qgis/QGIS/issues/45530) | Not a bug |  |
-| Pan-action freeze after use of middle mouse button and \'copy coordinate\' | [#48645](https://github.com/qgis/QGIS/issues/48645) | [PR #48666](https://github.com/qgis/QGIS/pull/48666) | [PR #48684](https://github.com/qgis/QGIS/pull/48684) |
-| New GeoPackage layer cannot be loaded (QGIS thinks it\'s invalid but it isn\'t really) | [#48671](https://github.com/qgis/QGIS/issues/48671) | [PR #48692](https://github.com/qgis/QGIS/pull/48692) | [PR #48774](https://github.com/qgis/QGIS/pull/48774) |
-| \[regression\] New filter for duplicated WFS layer is also applied on source layer | [#48465](https://github.com/qgis/QGIS/issues/48465) | [PR #48998](https://github.com/qgis/QGIS/pull/48998) | N/A |
+| Dostawca WFS nie rozpoznaje ciągów znaków określających układ współrzędnych innych niż identyfikatory URN OGC | [#46485](https://github.com/qgis/QGIS/issues/46485) | [PR #48550](https://github.com/qgis/QGIS/pull/48550) | N/A |
+| Naruszenie zasad dostępu w QgsMapCanvas::showEvent / awaria QGIS | [#48438](https://github.com/qgis/QGIS/issues/48438) | [PR #48551](https://github.com/qgis/QGIS/pull/48551) | [PR #48558](https://github.com/qgis/QGIS/pull/48558) |
+| \[Dostawca GDAL\] Minimalna obsługa GDT_Int64/GDT_UInt64 z GDAL 3.5.0 | (nie zgłoszono) | [PR #48553](https://github.com/qgis/QGIS/pull/48553) |  |
+| Dostęp do metod QgsRubberBand powoduje awarię QGIS | [#48471](https://github.com/qgis/QGIS/issues/48471) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
+| annotationManager z dostępem do elementów widoku mapy powoduje awarię QGIS | [#48436](https://github.com/qgis/QGIS/issues/48436) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
+| Nie można zaimportować pliku Excela w nowej wersji QGIS | [#47838](https://github.com/qgis/QGIS/issues/47838) | Nie dotyczy - błąd freexl. Poprawka przesłana do projektu nadrzędnego | N/A |
+| Warstwy dodawane przez QGIS są nieprawidłowe, jeśli źródło danych jest kolekcją | [#47610](https://github.com/qgis/QGIS/issues/47610) | [PR #48556](https://github.com/qgis/QGIS/pull/48556) | [PR #48572](https://github.com/qgis/QGIS/pull/48572) |
+| SQLite: indeks przestrzenny nie jest tworzony, choć QGIS błędnie zgłasza powodzenie | [#44513](https://github.com/qgis/QGIS/issues/44513) | [PR #48557](https://github.com/qgis/QGIS/pull/48557) | [PR #48565](https://github.com/qgis/QGIS/pull/48565) |
+| Zapisywanie dużej edytowanej warstwy punktowej trwa zdecydowanie za długo | [#46355](https://github.com/qgis/QGIS/issues/46355) | [GDAL PR 5730](https://github.com/OSGeo/gdal/pull/5730) | [GDAL PR 5753](https://github.com/OSGeo/gdal/pull/5753) |
+| Nieistniejąca, ale zarejestrowana tabela atrybutów w GPKG jest dodawana jako pusta tabela | [#30670](https://github.com/qgis/QGIS/issues/30670) | [Propozycja zmian GDAL 5752](https://github.com/OSGeo/gdal/pull/5752) | Niewskazane |
+| Nieprawidłowe wyświetlanie znaków diakrytycznych podczas zapisywania metadanych do GeoPackage | [#47435](https://github.com/qgis/QGIS/issues/47435) | [Propozycja zmian #48625](https://github.com/qgis/QGIS/pull/48625) | [Propozycja zmian #48631](https://github.com/qgis/QGIS/pull/48631) |
+| Kafelki rastrowe są przycinane na podstawie prostokąta ograniczającego z gpkg_contents w GeoPackage | [#45530](https://github.com/qgis/QGIS/issues/45530) | To nie jest błąd |  |
+| Zablokowanie przesuwania po użyciu środkowego przycisku myszy i \'kopiuj współrzędną\' | [#48645](https://github.com/qgis/QGIS/issues/48645) | [Propozycja zmian #48666](https://github.com/qgis/QGIS/pull/48666) | [Propozycja zmian #48684](https://github.com/qgis/QGIS/pull/48684) |
+| Nie można wczytać nowej warstwy GeoPackage (QGIS uznaje ją za nieprawidłową, choć w rzeczywistości jest prawidłowa) | [#48671](https://github.com/qgis/QGIS/issues/48671) | [PR #48692](https://github.com/qgis/QGIS/pull/48692) | [PR #48774](https://github.com/qgis/QGIS/pull/48774) |
+| \[regresja\] Nowy filtr dla zduplikowanej warstwy WFS jest stosowany również do warstwy źródłowej | [#48465](https://github.com/qgis/QGIS/issues/48465) | [PR #48998](https://github.com/qgis/QGIS/pull/48998) | N/A |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Poprawki tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://qgis.org/)
 
-Bugs fixed by [Even Rouault](https://www.spatialys.com/)
+Błędy naprawił [Even Rouault](https://www.spatialys.com/)
 ### Poprawki błędów autorstwa Alessandra Pasottiego
-| Tytuł błędu | URL Issues (if reported, Github) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
+| Tytuł błędu | Adresy URL zgłoszeń (jeśli zgłoszono, Github) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.22 (GitHub) |
 | --- | --- | --- | --- |
-| \@project_keywords are no longer tested on Rule based filters | [#48480](https://github.com/qgis/QGIS/issues/48480) | Not a bug |  |
-| No more styles after duplicate layer and change filter in query builder in 3.22.6 | [#48467](https://github.com/qgis/QGIS/issues/48467) | Works for me on 3.24.2 and master |  |
-| MSSQL Add Connection Dialog never enables OK button | [#48462](https://github.com/qgis/QGIS/issues/48462) | Works for me on master |  |
-| Highlight of identified feature not displaying correctly on \"geometry generator\" marker from different CRS | [#48439](https://github.com/qgis/QGIS/issues/48439) | [PR #48579](https://github.com/qgis/QGIS/pull/48579) | Do zrobienia |
-| Cannot past copied features as temporary scratch layer | [#48401](https://github.com/qgis/QGIS/issues/48401) | [PR #48611](https://github.com/qgis/QGIS/pull/48611) | Do zrobienia |
-| QGIS crash by opening a form with relation content | [#48443](https://github.com/qgis/QGIS/issues/48443) | [PR #48616](https://github.com/qgis/QGIS/pull/48616) | Do zrobienia |
-| Relation reference widget: filter expression does not work with variables | [#48190](https://github.com/qgis/QGIS/issues/48190) | [PR #48619](https://github.com/qgis/QGIS/pull/48619) | Do zrobienia |
-| Random order of attributes in oracle feature query | [#35309](https://github.com/qgis/QGIS/issues/35309) | [PR #48668](https://github.com/qgis/QGIS/pull/48668) | nie |
-| CSV datasource not converted from 3.16 to 3.22 correctly - projects not usable anymore | [#48587](https://github.com/qgis/QGIS/issues/48587) | Works for me on 3.24 and master |  |
-| Documentation doctest failure | [QGIS developer mail list](https://lists.osgeo.org/pipermail/qgis-developer/2022-May/064720.html) | [QGIS Documentation PR 7581](https://github.com/qgis/QGIS-Documentation/pull/7581) | nie |
-| \"Add to group\" option in sub layer window always add at top of layer tree | [#48694](https://github.com/qgis/QGIS/issues/48694) | [PR #48696](https://github.com/qgis/QGIS/pull/48696) | nie |
-| Name/id of map objects in GetProjectSettings follows an order that is the inverse of the order used to add the map objects in a layout | [#46143](https://github.com/qgis/QGIS/issues/46143) | [PR #48728](https://github.com/qgis/QGIS/pull/48728) | nie |
-| Aborted inserts in Postgis geometryless tables are saved anyway | [#48171](https://github.com/qgis/QGIS/issues/48171) | [PR #48741](https://github.com/qgis/QGIS/pull/48741) | nie |
-| Inconsistent coordinate rounding in Raster \"Layer Properties\" | [#48767](https://github.com/qgis/QGIS/issues/48767) | [PR #48790](https://github.com/qgis/QGIS/pull/48790) | Do zrobienia |
-| Drag and Drop Postgis-Table in QGIS Browser alters name of Geometry-Column | [#48748](https://github.com/qgis/QGIS/issues/48748) | [PR #48796](https://github.com/qgis/QGIS/pull/48796) | nie |
-| Layer filter does not work on multiline strings values with linebreaks | [#47530](https://github.com/qgis/QGIS/issues/47530) | [PR #48818](https://github.com/qgis/QGIS/pull/48818) | no need |
-| QGIS Crashes while searching in the expression builder | [#48189](https://github.com/qgis/QGIS/issues/48189) | [PR #48856](https://github.com/qgis/QGIS/pull/48856) | [PR #48864](https://github.com/qgis/QGIS/pull/48864) |
-| Server GetPrint with multiple maps following map themes apply prefixed LAYERS (map0:LAYERS) to all maps | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | Do zrobienia |
+| \@project_keywords nie są już sprawdzane w filtrach opartych na regułach | [#48480](https://github.com/qgis/QGIS/issues/48480) | To nie jest błąd |  |
+| Brak stylów po zduplikowaniu warstwy i zmianie filtra w Kreatorze zapytań w wersji 3.22.6 | [#48467](https://github.com/qgis/QGIS/issues/48467) | U mnie działa w wersji 3.24.2 i w gałęzi głównej |  |
+| Przycisk OK w oknie dodawania połączenia MSSQL nigdy nie staje się aktywny | [#48462](https://github.com/qgis/QGIS/issues/48462) | U mnie działa w gałęzi głównej |  |
+| Podświetlenie zidentyfikowanego obiektu nie wyświetla się poprawnie na znaczniku \"generator geometrii\" z innego układu współrzędnych | [#48439](https://github.com/qgis/QGIS/issues/48439) | [PR #48579](https://github.com/qgis/QGIS/pull/48579) | Do zrobienia |
+| Nie można wkleić skopiowanych obiektów jako tymczasowej warstwy roboczej | [#48401](https://github.com/qgis/QGIS/issues/48401) | [PR #48611](https://github.com/qgis/QGIS/pull/48611) | Do zrobienia |
+| Awaria QGIS przy otwieraniu formularza z zawartością relacji | [#48443](https://github.com/qgis/QGIS/issues/48443) | [PR #48616](https://github.com/qgis/QGIS/pull/48616) | Do zrobienia |
+| Widżet odwołania do relacji: wyrażenie filtra nie działa ze zmiennymi | [#48190](https://github.com/qgis/QGIS/issues/48190) | [PR #48619](https://github.com/qgis/QGIS/pull/48619) | Do zrobienia |
+| Losowa kolejność atrybutów w zapytaniu o obiekty w Oracle | [#35309](https://github.com/qgis/QGIS/issues/35309) | [PR #48668](https://github.com/qgis/QGIS/pull/48668) | nie |
+| Nieprawidłowa konwersja źródła danych CSV z wersji 3.16 do 3.22 - projekty nie nadają się już do użytku | [#48587](https://github.com/qgis/QGIS/issues/48587) | U mnie działa w wersji 3.24 i w gałęzi głównej |  |
+| Niepowodzenie testu doctest w dokumentacji | [Lista dyskusyjna programistów QGIS](https://lists.osgeo.org/pipermail/qgis-developer/2022-May/064720.html) | [PR 7581 do dokumentacji QGIS](https://github.com/qgis/QGIS-Documentation/pull/7581) | nie |
+| Opcja \"Dodaj do grupy\" w oknie podwarstw zawsze dodaje na górze drzewa warstw | [#48694](https://github.com/qgis/QGIS/issues/48694) | [PR #48696](https://github.com/qgis/QGIS/pull/48696) | nie |
+| Nazwy/ID obiektów mapy w GetProjectSettings występują w kolejności odwrotnej do kolejności dodawania tych obiektów do układu | [#46143](https://github.com/qgis/QGIS/issues/46143) | [PR #48728](https://github.com/qgis/QGIS/pull/48728) | nie |
+| Dane wstawiane do tabel PostGIS bez geometrii są zapisywane mimo anulowania operacji | [#48171](https://github.com/qgis/QGIS/issues/48171) | [PR #48741](https://github.com/qgis/QGIS/pull/48741) | nie |
+| Niespójne zaokrąglanie współrzędnych w oknie \"Właściwości warstwy\" rastrowej | [#48767](https://github.com/qgis/QGIS/issues/48767) | [PR #48790](https://github.com/qgis/QGIS/pull/48790) | Do zrobienia |
+| Przeciągnięcie i upuszczenie tabeli PostGIS w przeglądarce QGIS zmienia nazwę kolumny geometrii | [#48748](https://github.com/qgis/QGIS/issues/48748) | [PR #48796](https://github.com/qgis/QGIS/pull/48796) | nie |
+| Filtr warstwy nie działa dla wielowierszowych wartości tekstowych zawierających znaki końca wiersza | [#47530](https://github.com/qgis/QGIS/issues/47530) | [PR #48818](https://github.com/qgis/QGIS/pull/48818) | nie ma potrzeby |
+| QGIS ulega awarii podczas wyszukiwania w kreatorze wyrażeń | [#48189](https://github.com/qgis/QGIS/issues/48189) | [PR #48856](https://github.com/qgis/QGIS/pull/48856) | [PR #48864](https://github.com/qgis/QGIS/pull/48864) |
+| Żądanie GetPrint na serwerze z wieloma mapami korzystającymi z motywów map stosuje parametr LAYERS z prefiksem (map0:LAYERS) do wszystkich map | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | Do zrobienia |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Poprawki tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://qgis.org/)
 
-Bugs fixed by [Alessandro Pasotti](https://www.qcooperative.net/)
-### Bug fixes by Alex Bruy
-| Tytuł błędu | URL Issues (if reported, Github) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
+Błędy naprawił [Alessandro Pasotti](https://www.qcooperative.net/)
+### Poprawki błędów autorstwa Alexa Bruya
+| Tytuł błędu | Adresy URL zgłoszeń (jeśli zgłoszono, Github) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.22 (GitHub) |
 | --- | --- | --- | --- |
-| QgsProcessingParameterMultipleLayers adds an extra list element when reordering inputs | [#45634](https://github.com/qgis/QGIS/issues/45634) | Works for me on 3.24 and master |  |
-| GDAL Vector to Raster (gdal_rasterize) fail to produce ESRI ASCII as output | [#39140](https://github.com/qgis/QGIS/issues/39140) | Not a bug |  |
-| Processing: Drape / qgis:setzfromraster inconsistent NODATA behaviour | [#43650](https://github.com/qgis/QGIS/issues/43650) | Works for me on master |  |
-| Algorithm output node is placed half outsize model canvas | [#48132](https://github.com/qgis/QGIS/issues/48132) | [PR #48600](https://github.com/qgis/QGIS/pull/48600) | [PR #48661](https://github.com/qgis/QGIS/pull/48661) |
-| Inconsequence in CRS-names/id\'s in Copy Coordinate in MapCanvas | [#37226](https://github.com/qgis/QGIS/issues/37226) | [PR #48599](https://github.com/qgis/QGIS/pull/48599) |  |
-| QGIS Batch Mode Populating Form are producing gaps between rows | [#43869](https://github.com/qgis/QGIS/issues/43869) | [PR #48601](https://github.com/qgis/QGIS/pull/48601) | [PR #48636](https://github.com/qgis/QGIS/pull/48636) |
-| Processing settings dialog cleared after a search is done in Settings dialog | [#34543](https://github.com/qgis/QGIS/issues/34543) | [PR #48602](https://github.com/qgis/QGIS/pull/48602) | [PR #48633](https://github.com/qgis/QGIS/pull/48633) |
-| QgsProcessingAlgorithm with FlagHideFromModeler flag is still visible in the Model Designer | [#48586](https://github.com/qgis/QGIS/issues/48586) | [PR #48603](https://github.com/qgis/QGIS/pull/48603) | [PR #48632](https://github.com/qgis/QGIS/pull/48632) |
-| Batch Nominatim Geocoder output directly saved to file has no CRS | [#48385](https://github.com/qgis/QGIS/issues/48385) | [PR #48618](https://github.com/qgis/QGIS/pull/48618) | [PR #48708](https://github.com/qgis/QGIS/pull/48708) |
-| Iterating over features in processing algorithm not creating correct destination folder | [#48383](https://github.com/qgis/QGIS/issues/48383) | [PR #48646](https://github.com/qgis/QGIS/pull/48646) | [PR #48657](https://github.com/qgis/QGIS/pull/48657) |
-| Dragging multiple layers in processing algorithm layer selection widget crashes QGIS | [#47728](https://github.com/qgis/QGIS/issues/47728) | [PR #48649](https://github.com/qgis/QGIS/pull/48649) | [PR #48656](https://github.com/qgis/QGIS/pull/48656) |
+| QgsProcessingParameterMultipleLayers dodaje dodatkowy element listy podczas zmiany kolejności wejść | [#45634](https://github.com/qgis/QGIS/issues/45634) | U mnie działa w wersji 3.24 i w gałęzi głównej |  |
+| Narzędzie GDAL Wektor na raster (gdal_rasterize) nie generuje wyniku w formacie ESRI ASCII | [#39140](https://github.com/qgis/QGIS/issues/39140) | To nie jest błąd |  |
+| Przetwarzanie: Nałóż / qgis:setzfromraster — niespójne zachowanie przy wartościach NODATA | [#43650](https://github.com/qgis/QGIS/issues/43650) | U mnie działa w gałęzi głównej |  |
+| Węzeł wyjściowy algorytmu jest umieszczany w połowie poza obszarem modelu | [#48132](https://github.com/qgis/QGIS/issues/48132) | [PR #48600](https://github.com/qgis/QGIS/pull/48600) | [PR #48661](https://github.com/qgis/QGIS/pull/48661) |
+| Niespójne nazwy/ID układów współrzędnych w funkcji „Kopiuj współrzędne” w widoku mapy | [#37226](https://github.com/qgis/QGIS/issues/37226) | [PR #48599](https://github.com/qgis/QGIS/pull/48599) |  |
+| Wypełnianie formularza w trybie wsadowym QGIS powoduje powstawanie luk między wierszami | [#43869](https://github.com/qgis/QGIS/issues/43869) | [PR #48601](https://github.com/qgis/QGIS/pull/48601) | [PR #48636](https://github.com/qgis/QGIS/pull/48636) |
+| Okno dialogowe ustawień przetwarzania staje się puste po wyszukiwaniu w oknie dialogowym ustawień | [#34543](https://github.com/qgis/QGIS/issues/34543) | [PR #48602](https://github.com/qgis/QGIS/pull/48602) | [PR #48633](https://github.com/qgis/QGIS/pull/48633) |
+| QgsProcessingAlgorithm z flagą FlagHideFromModeler nadal jest widoczny w oknie Projektowanie modelu | [#48586](https://github.com/qgis/QGIS/issues/48586) | [PR #48603](https://github.com/qgis/QGIS/pull/48603) | [PR #48632](https://github.com/qgis/QGIS/pull/48632) |
+| Wynik algorytmu „Wsadowy geokoder Nominatim” zapisany bezpośrednio do pliku nie ma układu współrzędnych | [#48385](https://github.com/qgis/QGIS/issues/48385) | [PR #48618](https://github.com/qgis/QGIS/pull/48618) | [PR #48708](https://github.com/qgis/QGIS/pull/48708) |
+| Iteracja po obiektach w algorytmie przetwarzania nie tworzy prawidłowego katalogu docelowego | [#48383](https://github.com/qgis/QGIS/issues/48383) | [PR #48646](https://github.com/qgis/QGIS/pull/48646) | [PR #48657](https://github.com/qgis/QGIS/pull/48657) |
+| Przeciąganie wielu warstw w widżecie wyboru warstw algorytmu przetwarzania powoduje awarię QGIS | [#47728](https://github.com/qgis/QGIS/issues/47728) | [PR #48649](https://github.com/qgis/QGIS/pull/48649) | [PR #48656](https://github.com/qgis/QGIS/pull/48656) |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Poprawki tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://qgis.org/)
 
-Bugs fixed by [Alex Bruy](https://www.qcooperative.net/)
-### Bug fixes by Sandro Santilli
-| Tytuł błędu | URL Issues (if reported, Github) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
+Autor poprawek błędów: [Alex Bruy](https://www.qcooperative.net/)
+### Poprawki błędów — Sandro Santilli
+| Tytuł błędu | Adresy URL zgłoszeń (jeśli zgłoszono, Github) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.22 (GitHub) |
 | --- | --- | --- | --- |
-| Add simple bash script to run tests as done by CI | [QGIS QEP #244](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/244) | [PR #48617](https://github.com/qgis/QGIS/pull/48617) | Niewskazane |
-| test_provider_eptprovider occasionally aborts | [#48778](https://github.com/qgis/QGIS/issues/48778) | [PR #48793](https://github.com/qgis/QGIS/pull/48793) | not needed |
-| Issue with QgsVectorLayerUndoCommand class (QGIS crashes) | [#23243](https://github.com/qgis/QGIS/issues/23243) | [PR #48700](https://github.com/qgis/QGIS/pull/48700) | [PR #48934](https://github.com/qgis/QGIS/pull/48934) |
-| Check that source files are not overridden | [#25830](https://github.com/qgis/QGIS/issues/25830) | [PR #48654](https://github.com/qgis/QGIS/pull/48654) | Niewskazane |
-| TestQgsGdalProvider failures in absence of netcdf support | [#48906](https://github.com/qgis/QGIS/issues/48906) | [PR #48907](https://github.com/qgis/QGIS/pull/48907) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
-| test_core_gdalprovider modifies tests/testdata/zip/landsat_b1.zip source file | [#48846](https://github.com/qgis/QGIS/issues/48846) | [PR #48917](https://github.com/qgis/QGIS/pull/48917) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
-| Drop gpkg_metadata_reference_column_name_update trigger generated by GDAL \< 2.4.0 | N/A | [PR #48953](https://github.com/qgis/QGIS/pull/48953) | [PR #48957](https://github.com/qgis/QGIS/pull/48957) |
-| Fix test analysis processing modification of source files | [#48937](https://github.com/qgis/QGIS/issues/48937) | [PR #48959](https://github.com/qgis/QGIS/pull/48959) | [PR #48961](https://github.com/qgis/QGIS/pull/48961) |
-| ctest: No module named \'qgis.server\' | [#48958](https://github.com/qgis/QGIS/issues/48958) | [PR #48993](https://github.com/qgis/QGIS/pull/48993) | [PR #48999](https://github.com/qgis/QGIS/pull/48999) |
-| PyQgsLocalServer test fails: AttributeError: module \'platform\' has no attribute \'dist\' | [#48962](https://github.com/qgis/QGIS/issues/48962) | [PR #48976](https://github.com/qgis/QGIS/pull/48976) | [PR #49028](https://github.com/qgis/QGIS/pull/49028) |
-| Fix old GDAL triggers in geopackage files | N/A | [PR #49037](https://github.com/qgis/QGIS/pull/49037) | [PR #49039](https://github.com/qgis/QGIS/pull/49039) |
+| Dodaj prosty skrypt bash do uruchamiania testów tak jak w CI | [QGIS QEP #244](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/244) | [PR #48617](https://github.com/qgis/QGIS/pull/48617) | Niewskazane |
+| test_provider_eptprovider czasami przerywa działanie | [#48778](https://github.com/qgis/QGIS/issues/48778) | [PR #48793](https://github.com/qgis/QGIS/pull/48793) | nie jest potrzebne |
+| Problem z klasą QgsVectorLayerUndoCommand (awaria QGIS) | [#23243](https://github.com/qgis/QGIS/issues/23243) | [PR #48700](https://github.com/qgis/QGIS/pull/48700) | [PR #48934](https://github.com/qgis/QGIS/pull/48934) |
+| Sprawdź, czy pliki źródłowe nie są nadpisywane | [#25830](https://github.com/qgis/QGIS/issues/25830) | [PR #48654](https://github.com/qgis/QGIS/pull/48654) | Niewskazane |
+| Niepowodzenia testu TestQgsGdalProvider przy braku obsługi netcdf | [#48906](https://github.com/qgis/QGIS/issues/48906) | [PR #48907](https://github.com/qgis/QGIS/pull/48907) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
+| test_core_gdalprovider modyfikuje plik źródłowy tests/testdata/zip/landsat_b1.zip | [#48846](https://github.com/qgis/QGIS/issues/48846) | [PR #48917](https://github.com/qgis/QGIS/pull/48917) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
+| Usuń wyzwalacz gpkg_metadata_reference_column_name_update wygenerowany przez GDAL \< 2.4.0 | N/A | [PR #48953](https://github.com/qgis/QGIS/pull/48953) | [PR #48957](https://github.com/qgis/QGIS/pull/48957) |
+| Napraw modyfikowanie plików źródłowych w teście przetwarzania analiz | [#48937](https://github.com/qgis/QGIS/issues/48937) | [PR #48959](https://github.com/qgis/QGIS/pull/48959) | [PR #48961](https://github.com/qgis/QGIS/pull/48961) |
+| ctest: Brak modułu o nazwie \'qgis.server\' | [#48958](https://github.com/qgis/QGIS/issues/48958) | [PR #48993](https://github.com/qgis/QGIS/pull/48993) | [PR #48999](https://github.com/qgis/QGIS/pull/48999) |
+| Test PyQgsLocalServer kończy się niepowodzeniem: AttributeError: moduł \'platform\' nie ma atrybutu \'dist\' | [#48962](https://github.com/qgis/QGIS/issues/48962) | [PR #48976](https://github.com/qgis/QGIS/pull/48976) | [PR #49028](https://github.com/qgis/QGIS/pull/49028) |
+| Napraw stare wyzwalacze GDAL w plikach GeoPackage | N/A | [PR #49037](https://github.com/qgis/QGIS/pull/49037) | [PR #49039](https://github.com/qgis/QGIS/pull/49039) |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Poprawki tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://qgis.org/)
 
-Bugs fixed by [Sandro Santilli (strk)](https://strk.kbt.io/)
+Błędy naprawił [Sandro Santilli (strk)](https://strk.kbt.io/)
 ### Poprawki błędów autorstwa Nyalla Dawsona
-| Tytuł błędu | URL Issues (if reported, Github) | Adres URL commitu (Github) | 3.22 backport commit (GitHub) |
+| Tytuł błędu | Adresy URL zgłoszeń (jeśli zgłoszono, Github) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.22 (GitHub) |
 | --- | --- | --- | --- |
-| layer_property(\..., \'path\') should work for all layer types | [#49011](https://github.com/qgis/QGIS/issues/49011) | [PR #49042](https://github.com/qgis/QGIS/pull/49042) | [PR #49046](https://github.com/qgis/QGIS/pull/49046) |
-| Improve UX for virtual layer creation dialog | nie zgłoszono | [PR #49015](https://github.com/qgis/QGIS/pull/49015) | Niewskazane |
-| \[db manager\] Don\'t load preview layers into project | [#47159](https://github.com/qgis/QGIS/issues/47159) | [PR #49016](https://github.com/qgis/QGIS/pull/49016) | [PR #49019](https://github.com/qgis/QGIS/pull/49019) |
-| Don\'t hang when an error occurs while trying to build a virtual layer | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Commit 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Too intrusive |
-| Don\'t offer non-vector layer providers as options for virtual layer | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Commit 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Too intrusive |
-| Fix selecting/deselecting all in offline editing dialog when some layers are in unchecked groups | [#48971](https://github.com/qgis/QGIS/issues/48971) | [PR #48985](https://github.com/qgis/QGIS/pull/48985) | [PR #49002](https://github.com/qgis/QGIS/pull/49002) |
-| Fix hovering features in attribute table in dark themes selects them | [#48914](https://github.com/qgis/QGIS/issues/48914) | [PR #48986](https://github.com/qgis/QGIS/pull/48986) | [PR #49001](https://github.com/qgis/QGIS/pull/49001) |
-| Fix atlas expression context is not available when rendering item overview frames | [#48963](https://github.com/qgis/QGIS/issues/48963) | [PR #48967](https://github.com/qgis/QGIS/pull/48967) | [PR #48984](https://github.com/qgis/QGIS/pull/48984) |
-| Fix regression where layout attribute table conditional styles don\'t apply | [#48965](https://github.com/qgis/QGIS/issues/48965) | [PR #48968](https://github.com/qgis/QGIS/pull/48968) | [PR #48973](https://github.com/qgis/QGIS/pull/48973) |
-| Review and finish open PR [PR #48314](https://github.com/qgis/QGIS/pull/48314) |  |  |  |
-| Fix geometry based expression attributes for diagrams | [#47800](https://github.com/qgis/QGIS/issues/47800) | [PR #48893](https://github.com/qgis/QGIS/pull/48893) | [PR #48911](https://github.com/qgis/QGIS/pull/48911) |
-| Fix loss of precision when an extent is manually entered in processing extent widgets | [#48887](https://github.com/qgis/QGIS/issues/48887) | [PR #48895](https://github.com/qgis/QGIS/pull/48895) | [PR #48910](https://github.com/qgis/QGIS/pull/48910) |
-| Fix some undersized icons on hidpi displays | nie zgłoszono | [PR #48875](https://github.com/qgis/QGIS/pull/48875) | Niewskazane |
-| Make atlas coverage layer available to expression builder for custom grid format | [#48833](https://github.com/qgis/QGIS/issues/48833) | [PR #48839](https://github.com/qgis/QGIS/pull/48839) | [PR #48894](https://github.com/qgis/QGIS/pull/48894) |
-| Fix regression where user defined default style doesn\'t apply to MapInfo TAB files | [#48667](https://github.com/qgis/QGIS/issues/48667) | [PR #48840](https://github.com/qgis/QGIS/pull/48840) | [PR #48892](https://github.com/qgis/QGIS/pull/48892) |
-| Fix picking values from QgsFeatureListComboBox | [#48459](https://github.com/qgis/QGIS/issues/48459) | [PR #48841](https://github.com/qgis/QGIS/pull/48841) | [PR #48881](https://github.com/qgis/QGIS/pull/48881) |
-| Fix clear values for offset along line spin boxes | nie zgłoszono | [PR #48872](https://github.com/qgis/QGIS/pull/48872) | [PR #48878](https://github.com/qgis/QGIS/pull/48878) |
-| Fix ambiguous \"show all labels\" setting and address regressions in label when this setting is misinterpreted | [#41043](https://github.com/qgis/QGIS/issues/41043) | [PR #48771](https://github.com/qgis/QGIS/pull/48771) | Too intrusive |
-| Main annotation layer should follow project crs unless it has items added | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Too intrusive |
-| Fix some misleading warnings about transformations for non-earth crs | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Too intrusive |
-| Never show the transformation selection dialog for the first layer added to a project | nie zgłoszono | [PR #48811](https://github.com/qgis/QGIS/pull/48811) | [PR #48814](https://github.com/qgis/QGIS/pull/48814) |
-| Ensure layer level expressions work correctly for diagrams | [#47800](https://github.com/qgis/QGIS/issues/47800)0 | [PR #48803](https://github.com/qgis/QGIS/pull/48803) | [PR #48813](https://github.com/qgis/QGIS/pull/48813) |
-| Fix handling of WMTS sources with dimensions in browser | [#36264](https://github.com/qgis/QGIS/issues/36264) | [PR #48800](https://github.com/qgis/QGIS/pull/48800) | [PR #48812](https://github.com/qgis/QGIS/pull/48812) |
-| Ensure that all units are changed when setting output unit for a symbol | [#45961](https://github.com/qgis/QGIS/issues/45961) | [PR #48786](https://github.com/qgis/QGIS/pull/48786) |  |
-| Fix loss of mesh layer styling when fixing a broken path to a mesh layer | nie zgłoszono | [PR #48765](https://github.com/qgis/QGIS/pull/48765) | [PR #48768](https://github.com/qgis/QGIS/pull/48768) |
-| Show pinned label highlights also for pinned curved labels | [#48753](https://github.com/qgis/QGIS/issues/48753) | [PR #48764](https://github.com/qgis/QGIS/pull/48764) | N/A |
-| Don\'t hide parts of the mesh renderer widget if the layer is invalid | nie zgłoszono | [PR #48757](https://github.com/qgis/QGIS/pull/48757) |  |
-| Add layer opacity widget in mesh layer renderer properties widget | nie zgłoszono | [PR #48756](https://github.com/qgis/QGIS/pull/48756) |  |
-| Review and finish open PR [PR #44941](https://github.com/qgis/QGIS/pull/44941) |  |  |  |
-| Fix a crash when QgsProject::instance() is accessed when no QgsApplication exists | nie zgłoszono | [PR #48721](https://github.com/qgis/QGIS/pull/48721) | N/A |
-| Better approach to filtering lists by tags which works across different styles | [#48659](https://github.com/qgis/QGIS/issues/48659) | [PR #48689](https://github.com/qgis/QGIS/pull/48689) | N/A |
-| Fix slow layout view when atlas is enabled with legend filter enabled | [#47033](https://github.com/qgis/QGIS/issues/47033) | [PR #48686](https://github.com/qgis/QGIS/pull/48686) | [PR #48704](https://github.com/qgis/QGIS/pull/48704) |
-| Fix crash after running model from history dialog | [#40258](https://github.com/qgis/QGIS/issues/40258) | [PR #48687](https://github.com/qgis/QGIS/pull/48687) | [PR #48709](https://github.com/qgis/QGIS/pull/48709) |
-| Fix crash on QGIS exit | likely solves a number of open tickets, but needs end user confirmation | [Commit 5b052730b5](https://github.com/qgis/QGIS/commit/5b052730b5c10f12570dd5e68fca1962f113b3f3) | Too intrusive |
-| Add support for map field types to memory provider, avoid data loss in models/processing | nie zgłoszono | [PR #48638](https://github.com/qgis/QGIS/pull/48638) | Too intrusive |
-| Fix crash when convertng a curved geometry to curves | [#48045](https://github.com/qgis/QGIS/issues/48045) | [#48045](https://github.com/qgis/QGIS/issues/48045) | [PR #49024](https://github.com/qgis/QGIS/pull/49024) |
-| Fix many memory leaks | nie zgłoszono | [PR #48590](https://github.com/qgis/QGIS/pull/48590) | N/A |
-| Fix ctrl modifier scrolling on symbol buttons | nie zgłoszono | [PR #48581](https://github.com/qgis/QGIS/pull/48581) | N/A |
+| layer_property(\..., \'path\') powinno działać dla wszystkich typów warstw | [#49011](https://github.com/qgis/QGIS/issues/49011) | [PR #49042](https://github.com/qgis/QGIS/pull/49042) | [PR #49046](https://github.com/qgis/QGIS/pull/49046) |
+| Popraw komfort korzystania z okna dialogowego tworzenia warstwy wirtualnej | nie zgłoszono | [PR #49015](https://github.com/qgis/QGIS/pull/49015) | Niewskazane |
+| \[DB Manager\] Niewczytywanie warstw podglądu do projektu | [#47159](https://github.com/qgis/QGIS/issues/47159) | [PR #49016](https://github.com/qgis/QGIS/pull/49016) | [PR #49019](https://github.com/qgis/QGIS/pull/49019) |
+| Zapobieganie zawieszaniu się programu w razie błędu podczas próby utworzenia warstwy wirtualnej | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Zmiana 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Zbyt daleko idące zmiany |
+| Nieproponowanie dostawców warstw innych niż wektorowe jako opcji dla warstwy wirtualnej | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Zmiana 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Zbyt daleko idące zmiany |
+| Naprawiono zaznaczanie/odznaczanie wszystkich warstw w oknie dialogowym edycji offline, gdy niektóre warstwy znajdują się w niezaznaczonych grupach | [#48971](https://github.com/qgis/QGIS/issues/48971) | [PR #48985](https://github.com/qgis/QGIS/pull/48985) | [PR #49002](https://github.com/qgis/QGIS/pull/49002) |
+| Naprawiono błąd powodujący zaznaczanie obiektów po najechaniu na nie kursorem w tabeli atrybutów przy użyciu ciemnych motywów | [#48914](https://github.com/qgis/QGIS/issues/48914) | [PR #48986](https://github.com/qgis/QGIS/pull/48986) | [PR #49001](https://github.com/qgis/QGIS/pull/49001) |
+| Naprawiono brak dostępu do kontekstu wyrażeń atlasu podczas renderowania ramek podglądu elementu | [#48963](https://github.com/qgis/QGIS/issues/48963) | [PR #48967](https://github.com/qgis/QGIS/pull/48967) | [PR #48984](https://github.com/qgis/QGIS/pull/48984) |
+| Naprawiono regresję powodującą niestosowanie stylów warunkowych w tabeli atrybutów w układzie | [#48965](https://github.com/qgis/QGIS/issues/48965) | [PR #48968](https://github.com/qgis/QGIS/pull/48968) | [PR #48973](https://github.com/qgis/QGIS/pull/48973) |
+| Przegląd i ukończenie otwartego PR [PR #48314](https://github.com/qgis/QGIS/pull/48314) |  |  |  |
+| Naprawiono atrybuty diagramów definiowane wyrażeniami opartymi na geometrii | [#47800](https://github.com/qgis/QGIS/issues/47800) | [PR #48893](https://github.com/qgis/QGIS/pull/48893) | [PR #48911](https://github.com/qgis/QGIS/pull/48911) |
+| Naprawiono utratę dokładności podczas ręcznego wprowadzania zasięgu w widżetach zasięgu narzędzi przetwarzania | [#48887](https://github.com/qgis/QGIS/issues/48887) | [PR #48895](https://github.com/qgis/QGIS/pull/48895) | [PR #48910](https://github.com/qgis/QGIS/pull/48910) |
+| Poprawiono zbyt małe rozmiary niektórych ikon na ekranach HiDPI | nie zgłoszono | [PR #48875](https://github.com/qgis/QGIS/pull/48875) | Niewskazane |
+| Udostępniono warstwę pokrycia atlasu w kreatorze wyrażeń dla niestandardowego formatu siatki | [#48833](https://github.com/qgis/QGIS/issues/48833) | [PR #48839](https://github.com/qgis/QGIS/pull/48839) | [PR #48894](https://github.com/qgis/QGIS/pull/48894) |
+| Naprawiono regresję, przez którą domyślny styl zdefiniowany przez użytkownika nie był stosowany do plików Mapinfo TAB | [#48667](https://github.com/qgis/QGIS/issues/48667) | [PR #48840](https://github.com/qgis/QGIS/pull/48840) | [PR #48892](https://github.com/qgis/QGIS/pull/48892) |
+| Naprawiono wybieranie wartości z QgsFeatureListComboBox | [#48459](https://github.com/qgis/QGIS/issues/48459) | [PR #48841](https://github.com/qgis/QGIS/pull/48841) | [PR #48881](https://github.com/qgis/QGIS/pull/48881) |
+| Poprawiono wartości przywracane przy czyszczeniu pól liczbowych przesunięcia wzdłuż linii | nie zgłoszono | [PR #48872](https://github.com/qgis/QGIS/pull/48872) | [PR #48878](https://github.com/qgis/QGIS/pull/48878) |
+| Popraw niejednoznaczne ustawienie \"pokaż wszystkie etykiety\" i usuń regresje w etykietowaniu występujące przy błędnej interpretacji tego ustawienia | [#41043](https://github.com/qgis/QGIS/issues/41043) | [PR #48771](https://github.com/qgis/QGIS/pull/48771) | Zbyt daleko idące zmiany |
+| Główna warstwa adnotacji powinna korzystać z układu współrzędnych projektu, o ile nie dodano do niej elementów | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Zbyt daleko idące zmiany |
+| Popraw niektóre mylące ostrzeżenia dotyczące transformacji dla układów współrzędnych niezwiązanych z Ziemią | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Zbyt daleko idące zmiany |
+| Nigdy nie wyświetlaj okna dialogowego wyboru transformacji dla pierwszej warstwy dodanej do projektu | nie zgłoszono | [PR #48811](https://github.com/qgis/QGIS/pull/48811) | [PR #48814](https://github.com/qgis/QGIS/pull/48814) |
+| Zapewnij poprawne działanie wyrażeń na poziomie warstwy dla diagramów | [#47800](https://github.com/qgis/QGIS/issues/47800)0 | [PR #48803](https://github.com/qgis/QGIS/pull/48803) | [PR #48813](https://github.com/qgis/QGIS/pull/48813) |
+| Naprawa obsługi źródeł WMTS z wymiarami w przeglądarce | [#36264](https://github.com/qgis/QGIS/issues/36264) | [PR #48800](https://github.com/qgis/QGIS/pull/48800) | [PR #48812](https://github.com/qgis/QGIS/pull/48812) |
+| Zapewnienie zmiany wszystkich jednostek podczas ustawiania jednostki wyjściowej symbolu | [#45961](https://github.com/qgis/QGIS/issues/45961) | [PR #48786](https://github.com/qgis/QGIS/pull/48786) |  |
+| Naprawa utraty stylu warstwy siatki podczas poprawiania nieprawidłowej ścieżki do warstwy siatki | nie zgłoszono | [PR #48765](https://github.com/qgis/QGIS/pull/48765) | [PR #48768](https://github.com/qgis/QGIS/pull/48768) |
+| Wyświetlanie podświetlenia przypiętych etykiet również dla przypiętych etykiet zakrzywionych | [#48753](https://github.com/qgis/QGIS/issues/48753) | [PR #48764](https://github.com/qgis/QGIS/pull/48764) | N/A |
+| Nieukrywanie części widżetu modułu renderującego siatkę, gdy warstwa jest nieprawidłowa | nie zgłoszono | [PR #48757](https://github.com/qgis/QGIS/pull/48757) |  |
+| Dodanie widżetu krycia warstwy w widżecie właściwości modułu renderującego warstwę siatki | nie zgłoszono | [PR #48756](https://github.com/qgis/QGIS/pull/48756) |  |
+| Przegląd i dokończenie otwartego PR [PR #44941](https://github.com/qgis/QGIS/pull/44941) |  |  |  |
+| Naprawa awarii przy dostępie do QgsProject::instance(), gdy nie istnieje QgsApplication | nie zgłoszono | [PR #48721](https://github.com/qgis/QGIS/pull/48721) | N/A |
+| Lepszy sposób filtrowania list według znaczników, działający w różnych stylach | [#48659](https://github.com/qgis/QGIS/issues/48659) | [PR #48689](https://github.com/qgis/QGIS/pull/48689) | N/A |
+| Naprawa powolnego działania widoku układu przy włączonym atlasie i filtrze legendy | [#47033](https://github.com/qgis/QGIS/issues/47033) | [PR #48686](https://github.com/qgis/QGIS/pull/48686) | [PR #48704](https://github.com/qgis/QGIS/pull/48704) |
+| Naprawa awarii po uruchomieniu modelu z okna dialogowego historii | [#40258](https://github.com/qgis/QGIS/issues/40258) | [PR #48687](https://github.com/qgis/QGIS/pull/48687) | [PR #48709](https://github.com/qgis/QGIS/pull/48709) |
+| Naprawiono awarię przy zamykaniu QGIS | prawdopodobnie rozwiązuje szereg otwartych zgłoszeń, ale wymaga potwierdzenia przez użytkowników końcowych | [Zmiana 5b052730b5](https://github.com/qgis/QGIS/commit/5b052730b5c10f12570dd5e68fca1962f113b3f3) | Zbyt daleko idące zmiany |
+| Dodano obsługę pól typu mapa do dostawcy danych w pamięci, zapobiegając utracie danych w modelach/przetwarzaniu | nie zgłoszono | [PR #48638](https://github.com/qgis/QGIS/pull/48638) | Zbyt daleko idące zmiany |
+| Naprawiono awarię podczas konwersji geometrii krzywoliniowej na krzywe | [#48045](https://github.com/qgis/QGIS/issues/48045) | [#48045](https://github.com/qgis/QGIS/issues/48045) | [PR #49024](https://github.com/qgis/QGIS/pull/49024) |
+| Usunięto liczne wycieki pamięci | nie zgłoszono | [PR #48590](https://github.com/qgis/QGIS/pull/48590) | N/A |
+| Naprawiono przewijanie z wciśniętym klawiszem Ctrl na przyciskach symboli | nie zgłoszono | [PR #48581](https://github.com/qgis/QGIS/pull/48581) | N/A |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Poprawki tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://qgis.org/)
 
-Bugs fixed by [Nyall Dawson](https://north-road.com/)
+Błędy naprawił [Nyall Dawson](https://north-road.com/)
 
 {{<content-end >}}

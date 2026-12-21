@@ -7,63 +7,63 @@ featured: true
 section: projekt
 sidebar: true
 thumbnail: images/thumbnail_openko.webp
-title: Free KOSTRA Data on openko.de
+title: Fria KOSTRA-data på openko.de
 type: case-study
 
 ---
 {{<content-start >}}
-# Free KOSTRA Data on openko.de
-This article presents the project [openko.de](https://www.openko.de/), which provides **KOSTRA data in a structured and user-friendly way, free of charge**. The platform content was largely implemented using QGIS.
-## About KOSTRA
-KOSTRA (also known as KOSTRA-DWD) is a heavy rainfall catalogue published by the German Meteorological Service ("Deutscher Wetterdienst" in German, DWD). The acronym stands for *Coordinated Heavy Precipitation Regionalization and Evaluation* ("Koordinierte Starkniederschlagsregionalisierung und -auswertung" in German).
+# Fria KOSTRA-data på openko.de
+Artikeln presenterar projektet [openko.de](https://www.openko.de/), som tillhandahåller **KOSTRA-data kostnadsfritt i strukturerad och användarvänlig form**. Stora delar av plattformens innehåll skapades med QGIS.
+## Om KOSTRA
+KOSTRA, även kallat KOSTRA-DWD, är en katalog över kraftig nederbörd som publiceras av Tysklands meteorologiska tjänst (Deutscher Wetterdienst, DWD). Förkortningen står för *Coordinated Heavy Precipitation Regionalization and Evaluation* (tyska ”Koordinierte Starkniederschlagsregionalisierung und -auswertung”).
 
-The catalogue contains raster data on precipitation heights and intensities depending on rainfall duration and return period. The dataset covers the entire territory of Germany.
+Katalogen innehåller rasterdata om nederbördsmängder och intensiteter beroende på nederbördens varaktighet och återkomsttid. Datasetet täcker hela Tyskland.
 
-For decades, KOSTRA data was only available from the DWD for a fee. Following an amendment to the DWD Act in 2017, these datasets were made freely accessible.
+I årtionden var KOSTRA-data endast tillgängliga mot avgift från DWD. Efter en ändring av DWD-lagen 2017 blev dessa data fritt tillgängliga.
 
-Although the data is available both with and without spatial reference, its structure is not particularly user-friendly and requires experienced users. Well-structured PDF tables summarizing precipitation values are still only available for a fee, currently €70 (net) per grid cell.
-## What is openko.de?
-Since 2022, the website openko.de has offered over **21,000 alternative PDF tables and maps** for free download. In addition to the tabular data, each PDF includes a map showing the location of the corresponding grid cell.
+Uppgifterna finns med och utan geografisk referens, men strukturen är inte särskilt användarvänlig och kräver vana användare. Välstrukturerade PDF-tabeller med sammanställda nederbördsvärden kostar fortfarande pengar, för närvarande 70 euro exklusive skatt per rutcell.
+## Vad är openko.de?
+Sedan 2022 har webbplatsen openko.de erbjudit över **21 000 alternativa PDF-tabeller och kartor** för kostnadsfri hämtning. Varje PDF innehåller, utöver tabelluppgifterna, en karta som visar var motsvarande rutcell ligger.
 
-![Example excerpt of a KOSTRA PDF table including a map](../images/screenshot_pdf_example_table_and_map.webp)
+![Exempel på en del av en KOSTRA-tabell i PDF-format med karta](../images/screenshot_pdf_example_table_and_map.webp)
 
-Navigation to the appropriate KOSTRA grid cell is provided via a web map ([Interactive Map KOSTRA-DWD-2020](https://www.openko.de/kostra-dwd-2020-tabellen-kostenlos-herunterladen/)) with integrated address search (Click on "Interaktive Karte KOSTRA-DWD-2020" to reach the map).
+Du hittar rätt KOSTRA-rutcell via en webbkarta ([Interaktiv karta KOSTRA-DWD-2020](https://www.openko.de/kostra-dwd-2020-tabellen-kostenlos-herunterladen/)) med inbyggd adressökning. Klicka på ”Interaktive Karte KOSTRA-DWD-2020” för att öppna kartan.
 
-![Selection of grid cells via web map](../images/screenshot_qgis2web_raster_selection.webp)
+![Val av rutor via webbkartan](../images/screenshot_qgis2web_raster_selection.webp)
 
-The project has been very well received. Its users mainly include engineering consultancies, construction companies, and public authorities that require KOSTRA data for the design and verification of hydraulic infrastructure. Universities also use openko.de to provide students with easy access to KOSTRA data.
+Projektet har fått ett mycket gott mottagande. Användarna är främst teknikkonsulter, byggföretag och myndigheter som behöver KOSTRA-data för att utforma och kontrollera vattenbyggnadsinfrastruktur. Universitet använder också openko.de för att ge studenter enkel tillgång till KOSTRA-data.
 
-The success of the project can also be expressed quantitatively: since its launch in July 2022 to March 2026, more than **200,000 tables have been downloaded**. At €70 per table (the DWD price), this corresponds to a **total value of over 14,000,000 euros**!
-## How openko.de was created and the role of QGIS
-The tables were created using **QGIS Print Layout** and demonstrate how standard QGIS functionality can transform raw data into well-structured and visually appealing outputs.
+Projektets framgång kan också uttryckas i siffror. Från starten i juli 2022 till mars 2026 hämtades **över 200 000 tabeller**. Med DWD:s pris på 70 euro per tabell motsvarar det ett **sammanlagt värde på över 14 000 000 euro**!
+## Så skapades openko.de och vilken roll QGIS spelade
+Tabellerna skapades med **QGIS layoutverktyg** och visar hur QGIS standardfunktioner kan omvandla rådata till välstrukturerade och visuellt tilltalande resultat.
 
-For easier processing in QGIS, precipitation tables were first merged into a single CSV file using a Python script. The result is a dataset of more than 45 MB, **containing 351,759 rows and over 10.2 million data entries**.
+För att förenkla bearbetningen i QGIS slogs nederbördstabellerna först samman till en enda CSV-fil med ett Python-skript. Resultatet är ett dataset på över 45 MB som **innehåller 351 759 rader och över 10,2 miljoner dataposter**.
 
-Each row contains a grid cell ID, allowing the data to be assigned accordingly. In the layout, precipitation values and uncertainty information are combined into tables.
+Varje rad innehåller ett rutnätscells-ID så att uppgifterna kan kopplas rätt. I layouten sammanförs nederbördsvärden och osäkerhetsuppgifter i tabeller.
 
-While this approach worked well for the smaller KOSTRA-DWD-2010 dataset, performance issues arose with KOSTRA-DWD-2020. Generating the **atlas** required excessive processing time, as data had to be reloaded for each grid cell. A rough estimate indicated that creating approximately 16,000 tables would take around 11 days.
+Metoden fungerade bra för det mindre datasetet KOSTRA-DWD-2010, men med KOSTRA-DWD-2020 uppstod prestandaproblem. Att generera **atlasen** krävde mycket lång bearbetningstid eftersom data behövde läsas in på nytt för varje rutcell. En grov uppskattning visade att omkring 16 000 tabeller skulle ta cirka 11 dagar att skapa.
 
-The solution was simple: the dataset was split into four parts, and tables were generated simultaneously using four parallel QGIS instances. This reduced the total processing time to about one day.
+Lösningen var enkel. Datasetet delades i fyra delar och tabellerna skapades samtidigt i fyra parallella QGIS-instanser. Det minskade den totala bearbetningstiden till ungefär en dag.
 
-Additional Python scripts were developed for:
-- Generating HTML-formatted download pages including metadata such as municipalities, federal states, and postal codes
-- Uploading preview images and PDF files via the WordPress API
+Ytterligare Python-skript utvecklades för att:
+- Skapa hämtningssidor i HTML-format med metadata som kommuner, delstater och postnummer
+- Ladda upp förhandsbilder och PDF-filer via WordPress API
 
-The web map was created using the [qgis2web plugin](https://plugins.qgis.org/plugins/qgis2web/). It contains only two layers: a topographic base map and the raster grid.
+Webbkartan skapades med [insticksmodulen qgis2web](https://plugins.qgis.org/plugins/qgis2web/). Den innehåller bara två lager, en topografisk baskarta och rasterrutnätet.
 
-Download links are generated systematically based on grid cell IDs, allowing each feature to include a direct link to its corresponding download page. Clicking on a grid cell opens a popup with the correct link leading to the download page.
+Hämtningslänkar skapas systematiskt utifrån rutcellernas id så att varje objekt får en direktlänk till sin hämtningssida. När du klickar på en rutcell öppnas ett popupfönster med rätt länk till sidan.
 ## Datakällor
-The following open data sources were used:
-- KOSTRA data from the DWD:<br />https://opendata.dwd.de/climate_environment/CDC/grids_germany/return_periods/precipitation/KOSTRA/
-- Topographic base map TopPlusOpen from the Federal Agency for Cartography and Geodesy ("Bundesamt für Kartographie und Geodäsie" in German):<br />https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/Datenquellen_TopPlusOpen.html
+Följande öppna datakällor användes:
+- KOSTRA-data från DWD:<br />https://opendata.dwd.de/climate_environment/CDC/grids_germany/return_periods/precipitation/KOSTRA/
+- Den topografiska baskartan TopPlusOpen från den federala myndigheten för kartografi och geodesi (Bundesamt für Kartographie und Geodäsie):<br />https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/Datenquellen_TopPlusOpen.html
 
-## Outlook
-A REST API ([REST API](https://www.openko.de/rest-api-kostra-dwd-2020/)) has recently been developed to provide access to KOSTRA data. It is currently available as a beta version and operates reliably.
+## Framtidsutsikter
+Ett REST-API ([REST API](https://www.openko.de/rest-api-kostra-dwd-2020/)) har nyligen utvecklats för åtkomst till KOSTRA-data. Det finns nu i en betaversion och fungerar tillförlitligt.
 
-The official release is planned for July 2026, coinciding with the fourth anniversary of openko.de. This release will be part of a complete website redesign, which will also **introduce additional data formats** alongside the existing PDF outputs.
+Den officiella lanseringen planeras till juli 2026, samtidigt som openko.de firar fyra år. Den blir en del av en fullständig omarbetning av webbplatsen som också ska **införa fler dataformat** utöver nuvarande PDF-filer.
 ## Skapare
 ![Alexander Altnöder](../images/alexander_altnoeder.webp)
 
-Alexander Altnöder is an engineering geologist based in the Ruhr Area, Germany. He works extensively with GIS and programming, both professionally and privately.
+Alexander Altnöder är ingenjörsgeolog i Ruhrområdet i Tyskland. Han arbetar mycket med GIS och programmering både yrkesmässigt och privat.
 
 {{<content-end >}}

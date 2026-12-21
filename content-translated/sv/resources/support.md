@@ -4,72 +4,72 @@ Reviewer: Tim Sutton
 draft: false
 sidebar: true
 subtitle: ''
-title: Contact and Support
+title: Kontakt och support
 type: page
 
 ---
 {{<content-start >}}
-# Contact and Support
+# Kontakt och support
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
-## ✉️ Mailing Lists
-QGIS has various mailing lists for discussing QGIS related topics.
+## ✉️ E-postlistor
+QGIS har flera e-postlistor för diskussioner om QGIS-relaterade ämnen.
 
-Om du tänker ställa frågor, läs detta: [Hur ställer man en QGIS-fråga?](faq/#hur-ställer-man-en-qgis-fråga).
+Om du tänker ställa frågor, läs detta först: [Hur ställer man en QGIS-fråga?](faq/#how-to-ask-a-qgis-question).
 
-{{<button class="is-primary1 is-rounded" link="community/organisation/mailinglists" text="See Mailing lists" >}}
+{{<button class="is-primary1 is-rounded" link="community/organisation/mailinglists" text="Se e-postlistorna" >}}
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
 ## Innan du börjar
-Innan du går iväg för att ansluta dig till din valda stödgrupp vill vi nämna några riktlinjer för att delta i vår gemenskap:
+Innan du går med i den supportgrupp du valt vill vi nämna några riktlinjer för deltagande i vår gemenskap:
 ### Håll dig till ämnet
-The forums are for sharing ideas, tools, tutorials, case studies, and questions related only to the use of QGIS (and related tools) in various fields. They are not for discussions about GIS in general or unrelated software (GIS or otherwise).
+I forumen delar vi idéer, verktyg, handledningar och fallstudier samt ställer frågor om just användningen av QGIS och tillhörande verktyg inom olika områden. Diskussioner om GIS i allmänhet eller orelaterad programvara hör inte hemma här.
 ### Språk
-Eftersom vi är en global grupp måste alla inlägg vara på engelska (såvida inte den grupp du går med i är språkspecifik). Om du har ett inlägg på ett annat språk, vänligen lämna en översatt beskrivning.
+Eftersom gruppen är global måste alla inlägg vara på engelska, utom i språkspecifika grupper. Om du skriver på ett annat språk, bifoga en översatt beskrivning.
 ### Skräppost
-Inlägg om plattformar, produkter och tjänster som inte rör QGIS eller som inte innehåller QGIS som en del av ett bredare erbjudande är inte tillåtna.
-### Självpromotering
-Företag eller personer som publicerar produkter och tjänster om QGIS är välkomna (detta innebär inte att de stödjer QGIS) så länge de bidrar på ett meningsfullt sätt till diskussionen, till exempel genom att svara på frågor. Överdriven egenreklam kommer att betraktas som skräppost.
-### Klarhet
-Var tydlig och objektiv. Försök att inkludera skärmdumpar. Visa ansträngning genom att konsultera den officiella QGIS-dokumentationen. Visa till exempel att du redan har granskat dokumentationen, sökt på Google, frågat ChatGPT etc. Markera problem som lösta när de är lösta så att andra inte lägger ner arbete på ditt problem i onödan.
-## Diskurs
-Vi har nyligen startat ett diskussionsforum för QGIS-relaterad support. Med tiden förväntar vi oss att flytta mer av våra supportaktiviteter till detta område. Diskussionsforumen finns tillgängliga [på OSGEO:s diskussionssida] (https://discourse.osgeo.org/tag/qgis).
+Inlägg om plattformar, produkter och tjänster som inte rör QGIS eller inte innefattar QGIS som en del av ett bredare erbjudande är inte tillåtna.
+### Egenreklam
+Företag och enskilda får gärna publicera QGIS-relaterade produkter och tjänster (det innebär inget godkännande) så länge de bidrar meningsfullt till diskussionen, exempelvis genom att besvara frågor. Överdriven egenreklam betraktas som skräppost.
+### Tydlighet
+Var tydlig och saklig. Försök bifoga skärmbilder. Visa att du har försökt genom att läsa QGIS officiella dokumentation. Visa exempelvis att du har läst dokumentationen, sökt på Google eller frågat ChatGPT. Markera lösta problem som lösta så att ingen lägger ned onödig möda på dem.
+## Discourse
+Vi har nyligen startat ett Discourse-forum för QGIS-relaterad support. Med tiden räknar vi med att flytta mer av gemenskapens supportarbete dit. Forumen finns på [OSGeos värdbaserade Discourse-sida](https://discourse.osgeo.org/tag/qgis).
 ## StackExchange
-Du kan ställa frågor på [GIS StackExchange] (http://gis.stackexchange.com). Om du använder taggen `qgis` kommer du att se alla QGIS-relaterade frågor och svar: http://gis.stackexchange.com/?tags=qgis
+Du kan ställa frågor på [GIS StackExchange](http://gis.stackexchange.com). Med taggen `qgis` ser du alla QGIS-relaterade frågor och svar: http://gis.stackexchange.com/?tags=qgis
 ## Kommunikationskanaler
 ### Telegram
-Det finns en livlig användar- och samhällsrelaterad chattgrupp (engelskspråkig) på Telegram-kanalen, som du kan [gå med här] (https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ).
+På Telegram finns en aktiv engelskspråkig chattgrupp för användare och gemenskapen som du kan [gå med i här](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ).
 
-Så här går du med: installera Telegram på din telefon, registrera dig och gå med via länken ovan.
+För att gå med installerar du Telegram på telefonen, registrerar dig och följer länken ovan.
 
-Det finns också en webbversion (https://web.telegram.org) som du kan ansluta dig till i webbläsaren (efter att du har anslutit dig till telegram via ditt telefonnummer).
+Det finns också en webbversion (https://web.telegram.org) som du kan använda i webbläsaren när du har anslutit via ditt telefonnummer.
 ### Matrix / IRC
-Matrix (https://matrix.org) är ett projekt för decentraliserad chatt. QGIS har ett rum som är tillgängligt via aliaset **#qgis:osgeo.org** (bland andra) som kopplar till IRC-kanalen libera.chat **#qgis**.
+Matrix (https://matrix.org) är ett projekt för decentraliserad chatt. QGIS har ett rum som bland annat nås via aliaset **#qgis:osgeo.org** och som är länkat till IRC-kanalen **#qgis** på libera.chat.
 
-To use Matrix: create an account (at matrix.org is easiest, but if you have an OSGeo account you can also [use your OSGeo id as matrix id](https://wiki.osgeo.org/wiki/Matrix#Connecting_to_the_OSGeo_Matrix_Homeserver)), install a client (Element is easiest, but see https://matrix.org/ecosystem/clients/ for more), or point your browser to https://matrix.to/#/#qgis:osgeo.org.
+För att använda Matrix skapar du ett konto (enklast på matrix.org, men om du har ett OSGeo-konto kan du också [använda ditt OSGeo-id som Matrix-id](https://wiki.osgeo.org/wiki/Matrix#Connecting_to_the_OSGeo_Matrix_Homeserver)), installerar en klient (Element är enklast, men se https://matrix.org/ecosystem/clients/ för fler) eller öppnar https://matrix.to/#/#qgis:osgeo.org i webbläsaren.
 
-Så här använder du IRC: installera en IRC-klient och anslut till irc://irc.libera.chat/#qgis eller peka din webbläsare till https://web.libera.chat/?channels=#qgis
+För att använda IRC installerar du en IRC-klient och ansluter till irc://irc.libera.chat/#qgis eller öppnar https://web.libera.chat/?channels=#qgis i webbläsaren.
 ### Facebook
-För Facebook-användare finns det en engelskspråkig global community-grupp för QGIS-användare på https://www.facebook.com/groups/qgiscommunityofficialvirtualgroup
+För Facebook-användare finns en engelskspråkig global grupp för QGIS-användare på https://www.facebook.com/groups/qgiscommunityofficialvirtualgroup
 ## Användargrupper
-Lokala QGIS-användargrupper är ett bra ställe att träffa andra användare.
+Lokala QGIS-användargrupper är bra ställen att träffa andra användare.
 
-Se [Användargrupper]({{< ref "community/groups" >}}) för att läsa mer om lokala användargrupper.
-## Rapportering av sårbarheter i säkerheten
-Om du tror att du har hittat ett säkerhetsproblem, till exempel sårbarheter i QGIS eller dess beroenden, se [säkerhetssidan] ({{< ref "resources/support/security" >}}) för detaljerad information om hur du rapporterar det på ett ansvarsfullt sätt.
-## Projektets styrkommitté (PSC)
-If you need to contact someone in the QGIS Project Steering Committee (PSC) for legal, trademark, funding, or administrative matters **(not for general support requests)**, please use the following mailing list or email address:
+Läs mer om lokala användargrupper på sidan [Användargrupper]({{< ref "community/groups" >}}).
+## Rapportering av säkerhetsbrister
+Om du tror att du har hittat ett säkerhetsproblem, exempelvis en sårbarhet i QGIS eller dess beroenden, finns detaljerad information om ansvarsfull rapportering på [säkerhetssidan]({{< ref "resources/support/security" >}}).
+## Projektets styrgrupp (PSC)
+Om du behöver kontakta någon i QGIS styrgrupp (PSC) i juridiska frågor eller frågor om varumärken, finansiering eller administration **(inte allmän support)** använder du följande e-postlista eller e-postadress:
 
-{{<rich-list listLink="https://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGIS PSC sändlista" listSubtitle="https://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="https://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGIS PSC:s e-postlista" listSubtitle="https://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
 
-{{<rich-list listLink="mailto:psc@qgis.org" layoutClass="half" listTitle="QGIS PSC e-post" listSubtitle="psc@qgis.org" >}}
+{{<rich-list listLink="mailto:psc@qgis.org" layoutClass="half" listTitle="QGIS PSC:s e-postadress" listSubtitle="psc@qgis.org" >}}
 
-Du kan prenumerera på listan genom att använda länken ovan. När du har anmält dig kan du använda följande e-postadress för att skicka in dina frågor eller diskussionsinlägg: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
+Du kan prenumerera på listan via länken ovan. När du prenumererar kan du använda följande e-postadress för att skicka frågor och diskussionsinlägg: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
 
-Alternatively, you can reach the PSC directly at [psc@qgis.org](mailto:psc@qgis.org).
-> **Note:** The PSC mailing list and email address are intended for legal, trademark, funding, or administrative matters only. For general support, please use the mailing lists or communication channels mentioned above.
+Du kan också nå PSC direkt på [psc@qgis.org](mailto:psc@qgis.org).
+> **Obs!** PSC:s e-postlista och e-postadress är endast avsedda för juridiska frågor, varumärken, finansiering eller administration. För allmän support använder du e-postlistorna eller kommunikationskanalerna ovan.
 
 {{<content-end >}}

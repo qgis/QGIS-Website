@@ -7,145 +7,146 @@ featured: true
 section: projekt
 sidebar: true
 thumbnail: images/ft_europe_migration_balkan-route.png
-title: Use of QGIS at the Financial Times Graphics Team
+title: Användning av QGIS i Financial Times grafikteam
 type: case-study
 
 ---
 {{<content-start >}}
-# Use of QGIS at the Financial Times Graphics Team
+# Användning av QGIS i Financial Times grafikteam
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>April 01, 2016</span>
+  <span>1 april 2016</span>
 </p>
 
-## Interview with Steven Bernard (Interactive Design Editor)
-Steven is an Interactive Design Editor at Financial Times. You can find him on [Twitter](https://twitter.com/sdbernard). He also publishes useful [HOWTO Videos on Youtube](https://t.co/6aTE6G8h0T) for certain cartographic tasks in QGIS.
+## Intervju med Steven Bernard (redaktör för interaktiv design)
+Steven är redaktör för interaktiv design på Financial Times. Du hittar honom på [Twitter](https://twitter.com/sdbernard). Han publicerar också användbara [instruktionsvideor på YouTube](https://t.co/6aTE6G8h0T) om vissa kartografiska uppgifter i QGIS.
 
-**QGIS**: Steven, What is the name of the team you work at FT? Can you provide us a little bit of background about what your team at FT is doing?
+**QGIS**: Steven, vad heter teamet du arbetar i på FT? Kan du berätta lite om vad ert team gör?
 
-**Steve**: Our team is in a transition period at the moment, we have a new data visualisation editor, Alan Smith OBE (formerly of the ONS) who is shaking things up and creating a single graphics team. Traditionally we had a web graphics team and print graphics team. The print team would be responsible for all the newspaper graphics as well as creating web-friendly versions of them. My team was responsible for all the web-only content, as well as working closely with the interactive producers/developers in designing interactive graphics.
+**Steve**: Vårt team är mitt i en omställning. Vi har en ny redaktör för datavisualisering, Alan Smith OBE, tidigare vid ONS, som förändrar arbetssättet och skapar ett gemensamt grafikteam. Traditionellt hade vi ett team för webbgrafik och ett för tryckt grafik. Tryckteamet ansvarade för tidningens grafik och för att göra webbversioner av den. Mitt team ansvarade för innehåll enbart för webben och arbetade nära de interaktiva producenterna och utvecklarna med att utforma interaktiv grafik.
 
-The newly formed team will allow for a lot more cross-over of skills between the different media.
+Det nya teamet ger mycket större möjligheter att dela kompetens mellan de olika medierna.
 
-Alan has introduced a single digital workflow for our team, including using d3 to help create a larger graphic vocabulary and cutting down the time it takes to create the visuals.
+Alan har infört ett gemensamt digitalt arbetsflöde för teamet, bland annat genom att använda D3 för att bredda möjligheterna att skapa grafik och minska tiden det tar.
 
 ![](../images/ft_europe_migration_balkan-route.png)
 
-*Example: Migrant flows. Western Balkans route.*
+*Exempel: Migrationsströmmar. Rutten genom västra Balkan.*
 
-**QGIS**: How many co-workers are there in your team?
+**QGIS**: Hur många kollegor har du i teamet?
 
-**Steven**: Including all the designers, developers, producers and statisticians we have a team of 24
+**Steven**: Med alla formgivare, utvecklare, producenter och statistiker är vi 24 personer i teamet.
 
-**QGIS**: What\'s your specific role within the team?
+**QGIS**: Vilken är din roll i teamet?
 
-**Steven**: We are a multi-disciplinary department so I don't have a specific role as such. My role includes producing responsive designs for interactive graphics as well as doing the front-end development on the less complicated interactives (e.g. [Inside Isis Inc: The journey of a barrel of oil](http://ig.ft.com/sites/2015/isis-oil/)). I also produce the standard news related charts and maps on a daily basis. Over the past two years I have been concentrating on developing our cartographic offerings at the FT. QGIS has been instrumental in changing how we produce maps, and in conjunction with other tools such Blender have helped me to be more creative with how we approach maps.
+**Steven**: Vi är en tvärvetenskaplig avdelning, så jag har egentligen ingen särskild roll. Jag tar bland annat fram responsiv design för interaktiv grafik och utvecklar gränssnittet för de enklare interaktiva inslagen (till exempel [Inside Isis Inc: Ett oljefats resa](http://ig.ft.com/sites/2015/isis-oil/)). Jag gör också dagligen vanliga nyhetsdiagram och kartor. Under de senaste två åren har jag koncentrerat mig på att utveckla kartografin på FT. QGIS har varit avgörande för hur vi producerar kartor och har tillsammans med andra verktyg som Blender hjälpt mig att bli mer kreativ i kartarbetet.
 
 ![](../images/ft_nigeria-migration_animation.gif)
 
-*Example: Animation of Dora\'s journey from Nigeria to Sicily - one of thousands by trafficked women each year.*
+*Exempel: Animation av Doras resa från Nigeria till Sicilien, en av tusentals sådana resor som kvinnor utsatta för människohandel gör varje år.*
 
-**QGIS**: Can you tell us a bit about yourself? What\'s your educational background? What did you do before joining the data visualization team at FT?
+**QGIS**: Kan du berätta lite om dig själv? Vad har du för utbildning? Vad gjorde du innan du började i teamet för datavisualisering på FT?
 
 ![](../images/ft_gotthard-tunnel.png)
 
-*Example: Gotthard rail and road tunnel in the Swiss Alps.*
+*Exempel: Järnvägs- och vägtunneln genom Sankt Gotthard i de schweiziska Alperna.*
 
-**Steven**: I am traditionally trained as scientific illustrator. What's that I hear you ask? It involves producing illustrations for medical journals, natural history publications anything where you are trying to convey information visually where a photograph can't. Think of diagrams showing the human circulatory system, or showing a procedure to fix a broken bone. Sadly there wasn't much call for that kind of work when I left university and I basically fell into the job at the FT. I have always been good at maths, which I think is important when working with data visualisations, it has certainly helped me with my coding as well.
+**Steven**: Jag har en traditionell utbildning till vetenskaplig illustratör. Vad är det, undrar du kanske? Det handlar om att göra illustrationer för medicinska tidskrifter, naturhistoriska publikationer och allt där man försöker förmedla information visuellt när ett fotografi inte räcker till. Det kan vara diagram över människans blodomlopp eller illustrationer av hur man behandlar ett benbrott. Tyvärr fanns det inte så stor efterfrågan på sådant arbete när jag lämnade universitetet, och jag hamnade mer eller mindre av en slump på FT. Jag har alltid varit bra på matematik, vilket jag tror är viktigt när man arbetar med datavisualiseringar. Det har också hjälpt mig mycket med programmeringen.
 
-**QGIS**: How did you discover QGIS?
+**QGIS**: Hur upptäckte du QGIS?
 
-**Steven**: I came across QGIS in 2013 when we were working on a [project mapping the ethnicity of the Middle East](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html)
+**Steven**: Jag stötte på QGIS 2013 när vi arbetade med ett [projekt som kartlade etnicitet i Mellanöstern](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html).
 
-We used it to georeference maps that were created by a professor at Columbia University. At first I found it really tricky using the add feature drawing tool, probably because it was unlike anything I'd used in Adobe Illustrator for 17 years prior! I also found it frustrating that you had to save things twice, once when done editing the shapefile, then again to save the project. However, this was just down to inexperience with the program and in the end it did exactly what we needed, which was to produce shapefiles that we could add to a Mapbox base map.
+Vi använde det för att georeferera kartor som en professor vid Columbia University hade skapat. Till en början tyckte jag att verktyget för att rita och lägga till objekt var riktigt svårt att använda, antagligen för att det skilde sig från allt jag hade använt i Adobe Illustrator under de föregående 17 åren! Jag tyckte också att det var frustrerande att behöva spara två gånger, först när jag hade redigerat shapefilen och sedan för att spara projektet. Det berodde dock bara på att jag var ovan vid programmet. Till slut gjorde det precis vad vi behövde, nämligen skapade shapefiler som vi kunde lägga till på en baskarta från Mapbox.
 
-**QGIS**: What\'s the role of QGIS within your usual workflows?
+**QGIS**: Vilken roll har QGIS i ditt vanliga arbete?
 
-**Steven**: QGIS is now an integral part of our mapping workflow. I don't use any other GIS tool to create our maps. Although a few members of our team also use Map Publisher as they feel more comfortable staying within Adobe Illustrator. I would say 80% of our maps are now produced in QGIS.
+**Steven**: QGIS är nu en integrerad del av vårt kartarbete. Jag använder inga andra GIS-verktyg för att skapa våra kartor. Några i teamet använder dock även Map Publisher eftersom de känner sig mer hemma i Adobe Illustrator. Jag skulle säga att 80 procent av våra kartor numera produceras i QGIS.
 
 ![](../images/ft_blm-federal-land-map.png)
 
-*Example: Public Lands in the US.*
+*Exempel: Offentligt ägd mark i USA.*
 
-**QGIS**: What other tools do you use besides QGIS and how do you combine these?
+**QGIS**: Vilka andra verktyg använder du utöver QGIS och hur kombinerar du dem?
 
-**Steven**: If it is just a straightforward locator map 95% of the work is done in QGIS, with the final polishing done in Adobe Illustrator.
+**Steven**: Om det bara är en enkel lägeskarta görs 95 procent av arbetet i QGIS och den sista finputsningen i Adobe Illustrator.
 
-If I am doing a relief map, then the process is a lot more complex. I will retrieve DEM files from Nasa Earth Explorer, and bring them into QGIS to crop to size. I will then take the cropped DEM into Blender to create a 3D render. If I am using a satellite overlay on the hillshading then I will download a BlueMarble image from Nasa and take this into Blender as well. The exported render from Blender is then brought back into QGIS to use as a background layer. I may tweak it in Photoshop beforehand if necessary.
+Om jag gör en reliefkarta är processen mycket mer komplicerad. Jag hämtar höjdmodellfiler (DEM) från NASA Earth Explorer och öppnar dem i QGIS för att beskära dem till rätt storlek. Sedan tar jag in den beskurna höjdmodellen i Blender för att skapa en 3D-rendering. Om jag använder ett satellitbildslager ovanpå terrängskuggningen laddar jag också ned en Blue Marble-bild från NASA och tar in den i Blender. Den exporterade renderingen från Blender förs sedan tillbaka till QGIS för att användas som bakgrundslager. Vid behov kan jag justera den i Photoshop först.
 
-For responsive maps like those in the [Isis oil story](http://ig.ft.com/sites/2015/isis-oil/), I used all of the above tools but the final step is to use an open source Adobe Illustrator script developed by the New York Times' Archie Tse. This allows me to create responsive versions of my maps that work on all devices.
+För responsiva kartor som i [artikeln om IS och oljan](http://ig.ft.com/sites/2015/isis-oil/) använde jag alla verktygen ovan, men i det sista steget använder jag ett skript med öppen källkod för Adobe Illustrator som utvecklats av Archie Tse på New York Times. Det gör att jag kan skapa responsiva versioner av kartorna som fungerar på alla enheter.
 
-Another tool that is useful is Google My Maps which allows reporters around the world to mark locations on a map and then we can download them as a kmz file and import them straight into QGIS.
+Ett annat användbart verktyg är Google My Maps, där reportrar världen över kan markera platser på en karta. Sedan kan vi ladda ned markeringarna som en KMZ-fil och importera dem direkt till QGIS.
 
-The final tool I use is Adobe After Effects as I have recently got into animating my maps to take the user on a journey. As used in the Land Rush series recently:
-- [Land Rush Ethiopia](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
+Det sista verktyget jag använder är Adobe After Effects. På senare tid har jag börjat animera kartorna för att ta med användaren på en resa, som i den senaste serien Land Rush.
+- [Land Rush Etiopien](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
 - [Land Rush Myanmar](https://ig.ft.com/sites/land-rush-investment/myanmar/)
-- [Land Rush Indonesia](https://ig.ft.com/sites/land-rush-investment/indonesia/)
+- [Land Rush Indonesien](https://ig.ft.com/sites/land-rush-investment/indonesia/)
 
-**QGIS**: Do you use other spatial tools or GIS besides QGIS, and if yes, which ones?
+**QGIS**: Använder du andra spatiala verktyg eller GIS-program utöver QGIS, och i så fall vilka?
 
-**Steven**: QGIS all the way for me, but as mentioned above some of my colleagues use Map Publisher as well.
+**Steven**: För mig är det QGIS som gäller, men som jag nämnde använder några av mina kollegor också Map Publisher.
 
 ![](../images/ft_isis-air-strikes_febupdate.png)
 
-*Example: Strikes on Syria in February 2016.*
+*Exempel: Anfall mot Syrien i februari 2016.*
 
-**QGIS**: Can you describe the strengths and weaknesses of QGIS regarding the tasks you have to do?
+**QGIS**: Kan du beskriva styrkorna och svagheterna med QGIS för de uppgifter du behöver utföra?
 
-**Steven**: When I first used QGIS I saw it as a specialist tool, fit for only dealing with specific tasks. I really didn't see it a production tool. In late 2014 two of my colleagues went on a QGIS course held by Alasdair Rae at Sheffield University. They both enthused about how good QGIS was, so I took it upon myself to evaluate it as a tool that could be used to produce all our maps.
+**Steven**: När jag först använde QGIS såg jag det som ett specialverktyg, lämpat enbart för vissa uppgifter. Jag såg det verkligen inte som ett produktionsverktyg. I slutet av 2014 gick två av mina kollegor en QGIS-kurs som hölls av Alasdair Rae vid universitetet i Sheffield. Båda var mycket entusiastiska över hur bra QGIS var, så jag bestämde mig för att utvärdera det som ett verktyg för att producera alla våra kartor.
 
-Within about two weeks I was convinced that it would be viable. The main selling point was the ability to set up style guides for everything including zoom level styling for street-level maps.
+Inom ungefär två veckor var jag övertygad om att det skulle fungera. Det främsta säljargumentet var möjligheten att skapa stilguider för allt, även för hur kartor på gatunivå skulle se ut vid olika zoomnivåer.
 
-I have a system set up where we have sets of Google sheets with columns for name, lat, long, marker-icon, fontweight, fontsize and whether you want the marker visible or not.
+Jag har ett system med uppsättningar av Google-kalkylark med kolumner för namn, latitud, longitud, markörikon, teckenvikt, teckenstorlek och om markören ska visas eller inte.
 
-The marker icon is a dropdown connected to a vLookUp table which fills in all the details for that marker.
+Markörikonen väljs i en rullgardinslista som är kopplad till en VLOOKUP-tabell som fyller i alla uppgifter för markören.
 
-So all I have to do is download the csv, import it into QGIS, apply a style and I have a map that is 95% ready to go.
+Allt jag behöver göra är alltså att ladda ned CSV-filen, importera den till QGIS och tillämpa en stil, så är kartan till 95 procent klar.
 
-To be perfectly honest I can't think of any weaknesses, there are a couple of things that I would like to see or be able to do but, I don't see that as a weakness, just a missing feature.
+Om jag ska vara helt ärlig kan jag inte komma på några svagheter. Det finns ett par saker jag skulle vilja se eller kunna göra, men jag ser det bara som funktioner som saknas.
 
 ![](../images/ft_chinaMigration.png)
 
-*Example: Urban Attraction and Migration within China.*
+*Exempel: Städernas dragningskraft och migration inom Kina.*
 
-**QGIS**: What are the concepts or features you like the most in QGIS?
+**QGIS**: Vilka principer eller funktioner tycker du bäst om i QGIS?
 
-**Steven**: There are numerous features that I would class as life savers! But primarily Quick OSM and Georeferencer have saved me so much time, this is absolutely essential when deadlines are tight. Which, when working for a news organisation, is usually 90% of the time.
+**Steven**: Det finns många funktioner som jag skulle kalla räddare i nöden! Framför allt har Quick OSM och Georeferencer sparat mig så mycket tid. Det är helt avgörande när tidsfristerna är knappa, vilket de brukar vara 90 procent av tiden när man arbetar på en nyhetsredaktion.
 
 ![](../images/ft_china_henanGuangdong.png)
 
-*Example: Urban Attraction and Migration within China. Detail views.*
+*Exempel: Städernas dragningskraft och migration inom Kina. Detaljvyer.*
 
-**QGIS**: What features or functionality in QGIS do you miss the most? Do you have a list of missing features that would help you a lot if implemented?
+**QGIS**: Vilka funktioner i QGIS saknar du mest? Har du en lista över funktioner som skulle vara till stor hjälp om de infördes?
 
-**Steven**: A couple of things I would like to see in future versions are\...
+**Steven**: Ett par saker jag skulle vilja se i framtida versioner är
+...
 
-Bezier curve support, this would be particularly useful in conjunction with Georeferencer. I know there is a spline plugin but it doesn't give you the full control a bezier curve would.
+Stöd för Bézierkurvor. Det skulle vara särskilt användbart tillsammans med Georeferencer. Jag vet att det finns en insticksmodul för splines, men det ger inte samma fullständiga kontroll som en Bézierkurva.
 
-Being able to save as image at larger file sizes. Currently this is the only way I can create a georeferenced crop of a DEM file to take into Blender. But it is limited to the size of your screen. If I had an 8,000 pixel DEM file loaded into QGIS I would like to be able to export the crop at a larger size than my screen for use in HD video for example.
+Möjligheten att spara som bild i större format. För närvarande är det enda sättet för mig att skapa ett georefererat utsnitt av en DEM-fil som jag kan ta in i Blender. Storleken är dock begränsad till skärmens storlek. Om jag hade en höjdmodell på 8 000 pixlar inläst i QGIS skulle jag vilja kunna exportera utsnittet i ett större format än min skärm, till exempel för användning i HD-video.
 
-**QGIS**: If you miss certain features in QGIS that would help you - would you consider improving QGIS yourself (with coding in QGIS core or Python plugins), or would you consider to hire a QGIS developer to implement the missing feature for you? Or would you instead look for other tools to fill in that gap?
+**QGIS**: Om du saknar vissa funktioner i QGIS som skulle hjälpa dig, skulle du överväga att själv förbättra QGIS genom att skriva kod i QGIS kärna eller i insticksmoduler i Python? Skulle du överväga att anlita en QGIS-utvecklare för att införa den saknade funktionen? Eller skulle du söka andra verktyg för att fylla behovet?
 
-**Steven**: I certainly don't have the necessary skills to do the coding myself, I'm fairly proficient in Javascript but would struggle with Python. I would love to hire a developer to get features implemented but unfortunately I'm not in control of any budgets, so I use other tools to get around this.
+**Steven**: Jag har definitivt inte de kunskaper som krävs för att skriva koden själv. Jag kan JavaScript ganska bra men skulle ha svårt med Python. Jag skulle gärna anlita en utvecklare för att få funktionerna införda, men tyvärr bestämmer jag inte över några budgetar, så jag använder andra verktyg för att lösa det.
 
 ![](../images/ft_us_broadband_internet_subscription.png)
 
-*Example: Percentage of households with a broadband internet subscription in the US.*
+*Exempel: Andelen hushåll med bredbandsabonnemang i USA.*
 
-**QGIS**: Let\'s talk about user experience - the QGIS team is aware that there are various places in the UI (dialogs, panels, etc) that could be improved a lot. Can you tell us a little bit where in the UI you see the biggest potential for a UI overhaul?
+**QGIS**: Låt oss prata om användarupplevelsen. QGIS-teamet är medvetet om att flera delar av gränssnittet, som dialogrutor och paneler, skulle kunna förbättras avsevärt. Var i gränssnittet ser du störst potential för en omarbetning?
 
-**Steven**: I think the main tools are fine as they are, once you are familiar with them they're pretty obvious. However, one thing I do find a little frustrating is trying to hunt down a plugin once it's been installed. They either create their own menu (MMQGIS), live under one of the menus (Georeferencer) or create their own icon (threejs). It would be handy to have a plugin window that has all installed plugins in it. Again this isn't a deal breaker but would make it easier than hunting in several different locations.
+**Steven**: Jag tycker att de viktigaste verktygen fungerar bra som de är. När man väl känner till dem är de ganska självklara. En sak som jag däremot tycker är lite frustrerande är att försöka hitta en insticksmodul när det har installerats. De skapar antingen en egen meny (MMQGIS), hamnar under någon av menyerna (Georeferencer) eller skapar en egen ikon (threejs). Det vore praktiskt med ett fönster som visar alla installerade insticksmoduler. Det är heller inget avgörande problem, men det skulle vara enklare än att leta på flera olika ställen.
 
-**QGIS**: Thank you for your time and the work you do for promoting and documenting workflows in QGIS!
+**QGIS**: Tack för att du tog dig tid och för ditt arbete med att främja och dokumentera arbetsflöden i QGIS!
 
 ![](../images/ft_potrait_steve_bernard.jpg)
 
-*Portrait of Steve Bernard. Interactive Design Editor at Financial Times.*
+*Porträtt av Steve Bernard, redaktör för interaktiv design på Financial Times.*
 
-**Steven**: A pleasure, I'm almost evangelical about QGIS! Hence the [31 video tutorials](https://t.co/6aTE6G8h0T) and always happy to spread the word.
+**Steven**: Det var så lite! Jag talar mig nästan varm för QGIS! Därav de [31 videohandledningarna](https://t.co/6aTE6G8h0T). Jag berättar alltid gärna om programmet.
 
-Interview questions by A. Neumann and T. Sutton. April 2016.
+Intervjufrågor av A. Neumann och T. Sutton. April 2016.
 
 {{<content-end >}}

@@ -11,13 +11,13 @@ W lutym 2013 roku baza danych MOHAP zawierała 31,495 wpisów dotyczących okaz�
 ## Generowanie i eksport map statycznych
 Proces tworzenia map w QGIS rozpoczyna się od danych przechowywanych w kilku tabelach PostgreSQL, dla których obsługę danych przestrzennych zapewnia PostGIS. Ponieważ mapy są statyczne i docelowo przeznaczone do publikacji w internecie lub drukowanym atlasie, generuje się je automatycznie dla każdego gatunku za pomocą specjalnie napisanej w Pythonie wtyczki QGIS (rysunki 1,2).
 
-![Custom map generation and export user interface, maps are generated and exported in a batch process.](./images/usa_missouri1.png){.align-right}
+![Specjalnie opracowany interfejs użytkownika do generowania i eksportu map. Mapy są generowane i eksportowane w trybie wsadowym.](./images/usa_missouri1.png){.align-right}
 
 Gotowe mapy gatunków mają przejrzysty i profesjonalny wygląd (rysunek 3). Aby lepiej zrozumieć rozmieszczenie gatunków, tworzy się także serię map podkładowych i dodaje do nich etykiety (rysunek 4). Dzięki sposobowi zarządzania stylami w poszczególnych warstwach danych warstwy map podkładowych można również włączyć do zestawu map gatunków niewielkim dodatkowym nakładem pracy.
 
-![Maps are displayed as static images.](./images/usa_missouri2.png){.align-right}
+![Mapy są wyświetlane jako statyczne obrazy.](./images/usa_missouri2.png){.align-right}
 
-![Labelled Level III Ecoregion map for Missouri and surrounding states.](./images/usa_missouri3.png){.align-right}
+![Mapa ekoregionów poziomu III dla Missouri i sąsiednich stanów, z etykietami.](./images/usa_missouri3.png){.align-right}
 ## Wnioski
 Na początku projektu MOHAP do przechowywania i przetwarzania danych oraz tworzenia map do publikacji używano kilku narzędzi komercyjnych i własnościowych. W 2007 roku zaczęliśmy przenosić wszystkie aspekty projektu na otwarte oprogramowanie. QGIS wraz z PHP, PostgreSQL, PostGIS, Pythonem i ReportLab stanowi otwarty fundament MOHAP, skutecznie umożliwiając funkcjonowanie projektu i wszystkich danych bez zależności od oprogramowania własnościowego.
 

@@ -4,103 +4,103 @@ draft: false
 releaseDate: '2018-06-22'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 3.2
+title: Ändringslogg för QGIS 3.2
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.2{#changelog32 }
-![image1](images/projects/8f04d904f903b8bff930e6c968fe46928e6cc012.png)
+# Ändringslogg för QGIS 3.2{#changelog32 }
+![bild1](images/projects/8f04d904f903b8bff930e6c968fe46928e6cc012.png)
 
-Release date: 2018-06-22
+Utgivningsdatum: 2018-06-22
 
-The greatest QGIS release ever! QGIS 3.2 brings a massive list of new changes - the highlights of which we will try to cover here. As always can we remind you that QGIS is an open source project and if you are able to, consider supporting our work through [donations]({{< ref "/funding/donate.md" >}}), [sustaining memberships]({{< ref "/funding/membership.md" >}}) or contributions to the code documentation, web site and so on.
+QGIS bästa utgåva någonsin! QGIS 3.2 innehåller en mycket lång lista med nyheter – här försöker vi beskriva höjdpunkterna. QGIS är ett projekt med öppen källkod. Om du har möjlighet får du gärna stödja arbetet genom [donationer]({{< ref "/funding/donate.md" >}}), [stödmedlemskap]({{< ref "/funding/membership.md" >}}) eller bidrag till koden, dokumentationen, webbplatsen och så vidare.
 
 **Tack**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete eller finansierar andra som gör det. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list]({{< ref "/funding/donate.md" >}}). If you would like to become an official sustaining member, please visit [our sustaining members page]({{< ref "/funding/membership.md" >}}) for details. Supporting QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current sustaining members is provided below - our very great thank you to all of our supporters!
+QGIS får stöd av givare och stödmedlemmar. En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag till projektet finns i vår [givarlista]({{< ref "/funding/donate.md" >}}). Om du vill bli officiell stödmedlem kan du läsa mer på [sidan om stödmedlemskap]({{< ref "/funding/membership.md" >}}). Stödet hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning. Nedan finns en fullständig lista över aktuella stödmedlemmar. Ett varmt tack till alla våra supportrar!
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
 
 {{<table-of-contents >}}
-## Sponsors for QGIS version 3.2
-A special thanks to all our [sustaining members, sponsors and donors]({{< ref "/funding/membership.md" >}}) for helping us to make this release possible!
+## Sponsorer för QGIS version 3.2
+Ett särskilt tack till alla våra [stödmedlemmar, sponsorer och givare]({{< ref "/funding/membership.md" >}}) som hjälpt oss att möjliggöra denna utgåva!
 ## Allmänt
-### Feature: New zipped project file format .qgz is now the default format
-QGZ was added as an optional format in 3.0. Having this format as the default format will ease a lot the path to go to a container able to embed resources like SVG, offline data in GPKG, color ramps, plugins or scripts.
+### Funktion: Det nya komprimerade projektformatet .qgz är nu standard
+QGZ lades till som ett valfritt format i version 3.0. När formatet blir standard blir det mycket enklare att gå över till en behållare som kan innehålla resurser som SVG-filer, offlinedata i GPKG, färgramper, insticksmoduler eller skript.
 
-![image29](images/entries/15e0d291ccc9722a61ed5d2611d3ac4c0eef3685.png.400x300_q85_crop.webp)
+![bild29](images/entries/15e0d291ccc9722a61ed5d2611d3ac4c0eef3685.png.400x300_q85_crop.webp)
 
-This feature was developed by [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
-### Feature: Filtering for field values in Query Builder
-When creating a new expression filter in query builder, you can now filter the field values preview panel.
+Funktionen utvecklades av [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
+### Funktion: Filtrera fältvärden i Frågebyggaren
+När du skapar ett nytt uttrycksfilter i frågebyggaren kan du nu filtrera panelen med förhandsvisade fältvärden.
 
-![image30](images/entries/731d930d07ca6d35f6bff727ef94a6322fcf21d0.gif.400x300_q85_crop.webp)
+![bild30](images/entries/731d930d07ca6d35f6bff727ef94a6322fcf21d0.gif.400x300_q85_crop.webp)
 
-This feature was developed by [Salvatore Larosa](https://github.com/slarosa)
-### Feature: FULL screen Map via Ctrl-Shift-Tab
-Besides Ctrl-Tab you can now do Ctrl-Shift-Tab, which will show you the Map and ONLY the Map, no more toolbars or buttons (or even without Window Title, in combination with F11). Great for Full Screen Map projection via Beamer or on Big Screens. You can still zoom and pan! (Based on work of Mathieu Pellerin)
+Funktionen utvecklades av [Salvatore Larosa](https://github.com/slarosa)
+### Funktion: Helskärmskarta med Ctrl-Shift-Tab
+Utöver Ctrl-Tab kan du nu använda Ctrl-Shift-Tab för att visa enbart kartan, utan verktygsfält eller knappar. I kombination med F11 försvinner även fönsterrubriken. Det passar bra för kartprojektion i helskärm med projektor eller på stora skärmar. Det går fortfarande att zooma och panorera! (Baserat på arbete av Mathieu Pellerin)
 
-![image31](images/entries/e05bfa8d423465a0ec6697fac1d21dfeee177aea.png.400x300_q85_crop.webp)
+![bild31](images/entries/e05bfa8d423465a0ec6697fac1d21dfeee177aea.png.400x300_q85_crop.webp)
 
-This feature was developed by Richard Duivenvoorde
+Funktionen utvecklades av Richard Duivenvoorde
 ## Kartverktyg
-### Feature: Simplify map tool can now also smooth features
-The Simplify Features map tool has been renamed to \"Simplify/Smooth Features\", and now supports interactive smoothing of features.
+### Funktion: Kartverktyget Förenkla kan nu också jämna ut objekt
+Kartverktyget Förenkla objekt har bytt namn till ”Förenkla/Jämna ut objekt” och stöder nu interaktiv utjämning av objekt.
 
-![image2](images/entries/eca7851f8710661b929a99722afd28707f5926b3.png.400x300_q85_crop.webp)
+![bild2](images/entries/eca7851f8710661b929a99722afd28707f5926b3.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Identify Tool with extra options
-With the new improvements, user can now use similar tools to the Selection to identify multiple features.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Identifieringsverktyg med fler alternativ
+Med förbättringarna kan användaren nu använda verktyg liknande dem för markering för att identifiera flera objekt.
 
-This feature was funded by Leicestershire County Council and East Hampshire District Council
+Funktionen finansierades av Leicestershire County Council och East Hampshire District Council
 
-This feature was developed by [Martin Dobias and Viktor Sklencar](https://www.lutraconsulting.co.uk)
-### Feature: Store also expanded/collapsed state of nodes in map Themes
-Each map theme will also record which layers, groups and legend items are expanded, so when a map theme is selected, the expanded/collapsed states get applied in the layer tree.
+Funktionen utvecklades av [Martin Dobias och Viktor Sklencar](https://www.lutraconsulting.co.uk)
+### Funktion: Spara även expanderat eller komprimerat tillstånd för noder i kartteman
+Varje karttema sparar nu också vilka lager, grupper och poster i teckenförklaringen som är utfällda. När ett karttema väljs tillämpas dessa tillstånd i lagerträdet.
 
-![image3](images/entries/0cfc7d80448436d67a4b1e92773e66eda5900a57.PNG.400x300_q85_crop.webp)
+![bild3](images/entries/0cfc7d80448436d67a4b1e92773e66eda5900a57.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project](https://www.arpa.piemonte.it/)
+Funktionen finansierades av [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet](https://www.arpa.piemonte.it/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Auto \"Zoom to Selection\" mode for new map views
-A new map view can be configured to automatically zoom to the current selection. Could be combined with different map themes as in this example.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) och [Faunalia](https://www.faunalia.eu)
+### Funktion: Automatiskt läge för ”Zooma till markering” i nya kartvyer
+En ny kartvy kan konfigureras att automatiskt zooma till den aktuella markeringen. Detta kan kombineras med olika kartteman, som i exemplet.
 
-![image4](images/entries/17848d809ce5a999115619ace229b6f07dba272a.PNG.400x300_q85_crop.webp)
+![bild4](images/entries/17848d809ce5a999115619ace229b6f07dba272a.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [Technology One](https://www.technologyonecorp.com/)
+Funktionen finansierades av [Technology One](https://www.technologyonecorp.com/)
 
-This feature was developed by [Nathan Woodrow](https://nathanw.net/)
-### Feature: Choice of simplification method for simplify map tool
-This allows different techniques to be used for simplification in the interactive simplify map tool, including the more cartographically pleasing \"Visvalingam\" simplification algorithm.
+Funktionen utvecklades av [Nathan Woodrow](https://nathanw.net/)
+### Funktion: Välj förenklingsmetod för kartverktyget Förenkla
+Det gör det möjligt att använda olika tekniker för förenkling i det interaktiva kartverktyget, däribland den mer kartografiskt tilltalande förenklingsalgoritmen ”Visvalingam”.
 
-![image5](images/entries/085ad891fdc2b416a89603a6962544d165f2cef1.PNG.400x300_q85_crop.webp)
+![bild5](images/entries/085ad891fdc2b416a89603a6962544d165f2cef1.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: add zoom to related feature in forms
-A new button appears in the feature attribute sub form when one or more records are selected in a related table. The button zooms the map to these features if they have geometries.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Lägg till zoomning till relaterat objekt i formulär
+En ny knapp visas i underformuläret för objektattribut när en eller flera poster i en relaterad tabell är markerade. Knappen zoomar kartan till dessa objekt om de har geometrier.
 
-![image6](images/entries/697d671bf6227445e10f9c899c0740b4225c1e7f.PNG.400x300_q85_crop.webp)
+![bild6](images/entries/697d671bf6227445e10f9c899c0740b4225c1e7f.PNG.400x300_q85_crop.webp)
 
-This feature was developed by Jürgen Fischer
-### Feature: Cartesian areas/lengths/perimeters in identify results
-In QGIS 3.2 we now show both ellipsoidal and cartesian areas, lengths and perimeters separately within the identify results panel. Seeing the two distinct measurements gives users a better understanding of potential issues in area or distance calculations caused by incorrect projection or ellipsoid choices.
+Funktionen utvecklades av Jürgen Fischer
+### Kartesiska areor, längder och omkretsar i identifieringsresultaten
+I QGIS 3.2 visas nu både ellipsoidiska och kartesiska areor, längder och omkretsar separat i panelen med identifieringsresultat. De två skilda mätningarna hjälper användarna att förstå möjliga problem i area- eller avståndsberäkningar som orsakas av felaktiga val av projektion eller ellipsoid.
 
-![image7](images/entries/28e185f928be7d08fd2971828a1daed53c224394.png.400x300_q85_crop.webp)
+![bild7](images/entries/28e185f928be7d08fd2971828a1daed53c224394.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-## Expressions
-### Feature: New expression functions
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+## Uttryck
+### Funktion: Nya uttrycksfunktioner
 - color_grayscale_average()
 - color_mix_rgb()
 - flip_coordinates()
@@ -108,7 +108,7 @@ This feature was developed by [Nyall Dawson (North Road)](https://north-road.com
 - tapered_buffer()
 - buffer_by_m()
 
-New variables:
+Nya variabler:
 - \@project_home
 - \@project_author
 - \@project_abstract
@@ -116,466 +116,466 @@ New variables:
 - \@project_identifier
 - \@project_keywords
 
-This feature was developed by Mathieu Pellerin, Nyall Dawson
-### Feature: More helpful expression builder
-The expression builder now makes it easier to build expressions within QGIS!
-- The builder now shows the description for data defined values, including the range of expected values from the expression
-- Ctrl+clicking a function name in the current expression will automatically open the help for that function
-- It now shows indicators for parts of expressions with errors
-- It shows a complete list of error messages obtained from parsing the expression
+Funktionen utvecklades av Mathieu Pellerin och Nyall Dawson
+### Funktion: En mer hjälpsam uttrycksbyggare
+Uttrycksbyggaren gör det nu enklare att bygga uttryck i QGIS!
+- Byggaren visar nu beskrivningen av datadefinierade värden, inklusive intervallet av förväntade värden från uttrycket
+- Ctrl+klick på ett funktionsnamn i det aktuella uttrycket öppnar automatiskt hjälpen för funktionen
+- Den visar nu indikatorer för de delar av uttrycket som innehåller fel
+- Den visar en fullständig lista över felmeddelanden från tolkningen av uttrycket
 
-![image8](images/entries/a296b411a0950f6bbd9af3c3cffec90b509b6e78.png.400x300_q85_crop.webp)
+![bild8](images/entries/a296b411a0950f6bbd9af3c3cffec90b509b6e78.png.400x300_q85_crop.webp)
 
-This feature was funded by [Technology One](https://www.technologyonecorp.com/)
+Funktionen finansierades av [Technology One](https://www.technologyonecorp.com/)
 
-This feature was developed by [Nathan Woodrow](https://nathanw.net/)
+Funktionen utvecklades av [Nathan Woodrow](https://nathanw.net/)
 ## Användargränssnitt
-### Feature: Layers panel: indicators for filtered map layers
-The main window\'s layer tree view (ToC) gets support for indicators that are shown when a vector layer has a filter applied. This makes it easier for users to understand that they are looking at a subset of all data. Clicking the indicator\'s icon brings up query builder.
+### Funktion: Indikatorer för filtrerade kartlager i lagerpanelen
+Huvudfönstrets lagerträd (innehållsförteckningen) stöder nu indikatorer som visas när ett vektorlager har ett filter. Det gör det lättare att förstå att bara en del av alla data visas. Klicka på indikatorns ikon för att öppna frågebyggaren.
 
-This adds a mini-framework for display of extra icons in layer tree views next to layer and group names. Tool tip text can be associated with indicators to give extra context for indicators. In addition, a signal gets emitted when user clicks indicators and custom actions can be defined. The idea is that indicators can be used in the future for a subtle reporting of various bits of information, for example:
-- map layer with invalid geometries
-- map layer with on-the-fly reprojection exceptions
-- map layer has missing data source
-- map layer with invalid CRS
+Detta lägger till ett litet ramverk för extra ikoner bredvid lager- och gruppnamn i lagerträdet. Indikatorerna kan ha verktygstips som ger ytterligare information. När användaren klickar på en indikator skickas dessutom en signal, och egna åtgärder kan definieras. Indikatorerna kan framöver användas för att diskret visa olika slags information, till exempel:
+- kartlager med ogiltiga geometrier
+- kartlager med undantag vid omprojektion i realtid
+- kartlagret saknar datakälla
+- kartlager med ogiltigt CRS
 
-![image9](images/entries/ff2206aa7147ca68357ea4e3a1354bc231fb49cc.png.400x300_q85_crop.webp)
+![bild9](images/entries/ff2206aa7147ca68357ea4e3a1354bc231fb49cc.png.400x300_q85_crop.webp)
 
-This feature was funded by [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project](https://www.arpa.piemonte.it/)
+Funktionen finansierades av [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet](https://www.arpa.piemonte.it/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Allow customizing prefix of locator filters
-Prefixes of locator filters can now be customized under the application settings in the \"Locator\" tab
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) och [Faunalia](https://www.faunalia.eu)
+### Funktion: Tillåt anpassning av prefix för sökfilter
+Prefixen för sökfilter kan nu anpassas på fliken ”Sökare” i programinställningarna
 
-![image10](images/entries/d45b0ff62c8013eed8171c3bc42c9cdacc7dac10.png.400x300_q85_crop.webp)
+![bild10](images/entries/d45b0ff62c8013eed8171c3bc42c9cdacc7dac10.png.400x300_q85_crop.webp)
 
-This feature was funded by [QGIS User Group Switzerland](https://qgis.ch)
+Funktionen finansierades av [QGIS User Group Switzerland](https://qgis.ch)
 
-This feature was developed by [Denis Rouzaud, OPENGIS.ch](https://opengis.ch)
-### Feature: Opening of vector and raster stored on HTTP(S), FTP, or cloud services
-In 3.2, the data source manager\'s vector and raster panels have been updated to simplify opening of vector and raster datasets stored on HTTP(S), FTP, or cloud services. Basic HTTP(S) authentication support included.
+Den här funktionen utvecklades av [Denis Rouzaud, OPENGIS.ch](https://opengis.ch)
+### Funktion: Öppna vektor- och rasterdata från HTTP(S), FTP eller molntjänster
+I version 3.2 har datakällhanterarens paneler för vektor och raster uppdaterats för att förenkla öppning av datamängder som lagras på HTTP(S)-, FTP- eller molntjänster. Grundläggande autentisering för HTTP(S) stöds.
 
-![image11](images/entries/06e06201fb4db385ae14d6932353ce0b0b035e83.jpg.400x300_q85_crop.webp)
+![bild11](images/entries/06e06201fb4db385ae14d6932353ce0b0b035e83.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Quick calculator in locator search bar
-QGIS 3.2 allows evaluation of simple expressions (well, actually ANY QGIS expression\... so you could use aggregates and the like if you really wanted!) by entering \"= \" followed by an expression into the locator bar. If a valid expression is entered, users are given an option to copy the result to the clipboard.
+Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funktion: Snabbkalkylator i sökfältet
+I QGIS 3.2 kan du beräkna enkla uttryck (faktiskt vilket QGIS-uttryck som helst, så det går även att använda aggregat och liknande) genom att skriva ”= ” följt av ett uttryck i sökfältet. Om uttrycket är giltigt kan du kopiera resultatet till Urklipp.
 
-E.g. entering \"= 10/3\" shows a locator entry \"Copy \'3.3333333\' to clipboard\".
+Om du till exempel skriver ”= 10/3” visas sökposten ”Kopiera ’3.3333333’ till urklipp”.
 
-![image12](images/entries/873ea8846c5f2f2cea56e8d4602bb41ac0567d7d.png.400x300_q85_crop.webp)
+![bild12](images/entries/873ea8846c5f2f2cea56e8d4602bb41ac0567d7d.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Shortcuts for toggling panels
-Ctrl+{no} shortcut
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Kortkommandon för att växla paneler
+Ctrl+{no} kortkommando
 
-This feature was funded by [Technology One](https://www.technologyonecorp.com/)
+Funktionen finansierades av [Technology One](https://www.technologyonecorp.com/)
 
-This feature was developed by [Nathan Woodrow](https://nathanw.net/)
-### Feature: Bookmark searching in locator
-Allows search for spatial bookmarks. Double clicking a search result will zoom to the bookmark.
+Funktionen utvecklades av [Nathan Woodrow](https://nathanw.net/)
+### Funktion: Sök efter bokmärken i sökaren
+Gör det möjligt att söka efter rumsliga bokmärken. Dubbelklicka på ett sökresultat för att zooma till bokmärket.
 
-Short video: <https://www.youtube.com/watch?v=ymW4TU8QWy4>
+Kort video: <https://www.youtube.com/watch?v=ymW4TU8QWy4>
 
-The new filter presents itself with a prefix of \"b\" and with tr( \"Spatial bookmarks\" ) as displayname.
+Det nya filtret har prefixet ”b” och visningsnamnet tr( ”Spatial bookmarks” ).
 
-This feature was developed by Klavs Pihlkjær
-### Feature: Close and Revert Project actions
-Two new actions have been added to the \"Project\" menu
-- \"Close\": Closes the active project, returning the QGIS window to the \"Recent Projects\" list
-- \"Revert\": Restores the active project to the last saved state, discarding all unsaved changes
+Funktionen utvecklades av Klavs Pihlkjær
+### Funktion: Åtgärderna Stäng och Återställ projekt
+Två nya åtgärder har lagts till i menyn ”Projekt”
+- ”Stäng”: Stänger det aktiva projektet och återgår till listan ”Senaste projekt” i QGIS
+- ”Återställ”: Återställer det aktiva projektet till senast sparade tillstånd och kastar alla osparade ändringar
 
-![image13](images/entries/3801ee06f51aa6517fd1c4a5de5eafffd4114f71.png.400x300_q85_crop.webp)
+![bild13](images/entries/3801ee06f51aa6517fd1c4a5de5eafffd4114f71.png.400x300_q85_crop.webp)
 
-This feature was developed by Nathan Woodrow, Nyall Dawson
-### Feature: Unsaved changes indicator in title bar
-QGIS 3.2 now follows the standard UI approach of indicating that the current project has unsaved changes by adding a \"\*\" prefix to the project name in the application title bar. This makes it easy to see if you have unsaved changes at a single glance!
+Funktionen utvecklades av Nathan Woodrow, Nyall Dawson
+### Funktion: Indikator för osparade ändringar i namnlisten
+QGIS 3.2 följer nu det vanliga sättet att visa osparade ändringar i det aktuella projektet genom att lägga till ett ”\*” före projektnamnet i programmets namnlist. Då ser du direkt om du har osparade ändringar!
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Configurable map tips delay
-This feature was developed by jdugge
-### Feature: Move layer or group to top of layer panel
-Moves the selected layer(s) or group(s) to the top of the layer panel.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Ställ in fördröjning för karttips
+Funktionen utvecklades av jdugge
+### Funktion: Flytta lager eller grupp överst i lagerpanelen
+Flyttar markerade lager eller grupper överst i lagerpanelen.
 
-This feature was developed by Mie Winstrup
-### Feature: Copy statistics panel content to clipboard button
-It is now possible to copy the statistics panel\'s output table into the clipboard.
+Funktionen utvecklades av Mie Winstrup
+### Funktion: Knapp för att kopiera statistikpanelens innehåll till urklipp
+Det går nu att kopiera statistikrutan med utdata från statistikpanelen till urklipp.
 
-![image14](images/entries/0d1f4be90052251c05a1fc351dd099aaa92c65f7.png.400x300_q85_crop.webp)
+![bild14](images/entries/0d1f4be90052251c05a1fc351dd099aaa92c65f7.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Search Settings, Options, and Project Properties pages from locator
-Short video: <https://www.youtube.com/watch?v=duB2YekUmV0>
+Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funktion: Sök efter sidor för inställningar, alternativ och projektegenskaper i sökaren
+Kort video: <https://www.youtube.com/watch?v=duB2YekUmV0>
 
-The new filter presents itself with a prefix of \"s\" and with tr( \"Settings\" ) as displayname.
+Det nya filtret har prefixet ”s” och visningsnamnet tr( ”Settings” ).
 
-This feature was developed by Klavs Pihlkjær
-### Feature: Indicators for embedded layers and groups
-Embedded project layers and groups are now flagged by a handy \"embedded\" indicator, making it immediately clear to users which layers and groups have been embedded inside a project.
+Funktionen utvecklades av Klavs Pihlkjær
+### Funktion: Indikatorer för inbäddade lager och grupper
+Inbäddade projektlager och grupper markeras nu med en ”inbäddad”-indikator så att det direkt framgår vilka lager och grupper som har bäddats in i ett projekt.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-## Symbologi
-### Feature: Nicer colors for new layers
-The \"random\" colors assigned to new map layers are no longer \"random\" but instead randomly selected from a preset palette of \"visually pleasing\" colors. Say goodbye to ugly baby puke green layers!
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+## Symbolik
+### Funktion: Bättre färger för nya lager
+De ”slumpmässiga” färgerna som tilldelas nya kartlager är nu slumpmässigt valda från en fördefinierad palett med ”harmoniska” färger. Säg adjö till fula, kräkgröna lager!
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ## Rendering
-### Feature: Improved map Copyright decoration
-- Expression support for the copyright text.
-- Improved text formatting options, including shadows, outlines, backgrounds, etc.
+### Funktion: Förbättrad upphovsrättsdekoration för kartor
+- Stöd för uttryck i upphovsrättstexten.
+- Förbättrade textformateringsalternativ, inklusive skuggor, konturer och bakgrunder.
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Main window scale bar font size and family can be customized
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Custom SVG path and size for the north arrow decoration
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-## Data Management
-### Feature: Refresh a materialized view
-From the browser, with a right click on a materialized view, you can now refresh it.
+Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funktion: Anpassa skalstockens teckenstorlek och teckensnittsfamilj i huvudfönstret
+Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funktion: Anpassad SVG-sökväg och storlek för norrpilen
+Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
+## Datahantering
+### Funktion: Uppdatera en materialiserad vy
+Du kan nu uppdatera en materialiserad vy genom att högerklicka på den i webbläsaren.
 
-![image15](images/entries/125ee6837700d992fb8b6452ab1b346ba96c5cce.png.400x300_q85_crop.webp)
+![bild15](images/entries/125ee6837700d992fb8b6452ab1b346ba96c5cce.png.400x300_q85_crop.webp)
 
-This feature was developed by [Etienne Trimaille](https://github.com/Gustry)
-### Feature: Z and M support for offline editing
-Offline editing now also supports layers with Z and M coordinates.
+Funktionen utvecklades av [Etienne Trimaille](https://github.com/Gustry)
+### Funktion: Stöd för Z och M vid offline-redigering
+Offlineredigering stöder nu även lager med Z- och M-koordinater.
 
-This feature was funded by [Oester Messtechnik](https://messtechnik.ch/)
+Funktionen finansierades av [Oester Messtechnik](https://messtechnik.ch/)
 
-This feature was developed by [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
-### Feature: Metadata for QGIS projects
-Continuing the metadata work begun in QGIS 3.0, 3.2 now supports metadata for QGIS projects. This allows for detailed metadata to be set in project properties, including abstracts, keywords, contact details, links, etc.
+Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
+### Funktion: Metadata för QGIS-projekt
+Arbetet med metadata som påbörjades i QGIS 3.0 fortsätter. Version 3.2 stöder nu metadata för QGIS-projekt. I projektegenskaperna går det att ange detaljerade metadata, inklusive sammanfattningar, nyckelord, kontaktuppgifter och länkar.
 
-![image16](images/entries/eb1394b46bf05e8a9b6be480cac4382c2f22a865.png.400x300_q85_crop.webp)
+![bild16](images/entries/eb1394b46bf05e8a9b6be480cac4382c2f22a865.png.400x300_q85_crop.webp)
 
-This feature was funded by Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project
+Funktionen finansierades av Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com) and [Faunalia](https://www.faunalia.eu)
-## Forms and Widgets
-### Feature: Multi-column layout for multiselect value relation widget
-The value relation widget with multi selection enabled now supports multiple columns. This allows better usage of horizontal screen space.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com) och [Faunalia](https://www.faunalia.eu)
+## Formulär och komponenter
+### Funktion: Flerspaltig layout för komponenten Värderelation med flerval
+Komponenten Värderelation stöder nu flera kolumner när flerval är aktiverat. Det gör att skärmens bredd kan utnyttjas bättre.
 
-![image17](images/entries/5fb9e551ed835b45161f3a2e9a94320dc50d5b97.gif.400x300_q85_crop.webp)
+![bild17](images/entries/5fb9e551ed835b45161f3a2e9a94320dc50d5b97.gif.400x300_q85_crop.webp)
 
-This feature was funded by [Grundbuch- und Vermessungsamt des Kanton Zug](https://www.zg.ch/behoerden/direktion-des-innern/grundbuch-und-vermessungsamt/gis-fachstelle)
+Funktionen finansierades av [Grundbuch- und Vermessungsamt des Kanton Zug](https://www.zg.ch/behoerden/direktion-des-innern/grundbuch-und-vermessungsamt/gis-fachstelle)
 
-This feature was developed by [David Signer, OPENGIS.ch](https://opengis.ch)
-### Feature: Allow using a URL for custom attribute forms (UI file)
-The UI file will be downloaded on every session on the first usage. This makes it possible to easily distribute updated UI files to clients.
+Funktionen utvecklades av [David Signer, OPENGIS.ch](https://opengis.ch)
+### Funktion: Tillåt en URL för anpassade attributformulär (UI-fil)
+UI-filen hämtas första gången den används under varje session. Det gör det enkelt att distribuera uppdaterade UI-filer till klienter.
 
-This feature was funded by [SIRS](http://www.sirs-fr.com)
+Funktionen finansierades av [SIRS](http://www.sirs-fr.com)
 
-This feature was developed by [Denis Rouzaud, OPENGIS.ch](https://opengis.ch)
-### Feature: Drill-down (cascading) forms
-QGIS 3.2 introduces drill-down (cascading) form support, where the values available in one field depend on the values of other fields. This feature allows users to create "value-relation" expressions based on the current value of another field in the same form. When the user modifies a field's value, the choices available in all related fields are filtered to match the new value -- allowing a hierarchical filtering strategy (drill-down, or cascading) inside a form.
+Den här funktionen utvecklades av [Denis Rouzaud, OPENGIS.ch](https://opengis.ch)
+### Funktion: Hierarkiska (kaskadkopplade) formulär
+QGIS 3.2 inför stöd för hierarkiska formulär där värdena som är tillgängliga i ett fält beror på värdena i andra fält. Funktionen gör det möjligt att skapa ”värderelationsuttryck” som utgår från det aktuella värdet i ett annat fält i samma formulär. När användaren ändrar ett fältvärde filtreras alternativen i alla relaterade fält så att de matchar det nya värdet. På så sätt går det att filtrera hierarkiskt i formuläret.
 
-![image18](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif.400x300_q85_crop.webp)
+![bild18](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif.400x300_q85_crop.webp)
 
-This feature was funded by Grant Boxer, NaturalGIS, Tudor Bărăscu, NotioGIS, République et canton de Neuchâtel, Arpa Piemonte, Nelson Silva, QGIS Danish User Group, Bo Victor Thomsen and Lene Fischer, North River Geographic
+Funktionen finansierades av Grant Boxer, NaturalGIS, Tudor Bărăscu, NotioGIS, République et canton de Neuchâtel, Arpa Piemonte, Nelson Silva, QGIS Danish User Group, Bo Victor Thomsen och Lene Fischer samt North River Geographic
 
-This feature was developed by [Alessandro Pasotti (North Road)](https://north-road.com)
-## Teckenförklaring för lager
-### Feature: Optional text on top of symbols for vector layers
-This feature allows users to add extra information to the symbols in the legend.
+Funktionen utvecklades av [Alessandro Pasotti (North Road)](https://north-road.com)
+## Lagerpanelen
+### Funktion: Valfri text ovanpå symboler för vektorlager
+Funktionen gör det möjligt att lägga till extra information till symbolerna i teckenförklaringen.
 
-![image19](images/entries/2e1e6a3c4b154c35642096a4c2235c2b2d706200.png.400x300_q85_crop.webp)
+![bild19](images/entries/2e1e6a3c4b154c35642096a4c2235c2b2d706200.png.400x300_q85_crop.webp)
 
-This feature was funded by [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project](https://www.arpa.piemonte.it/)
+Funktionen finansierades av [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet](https://www.arpa.piemonte.it/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Copy&Paste Group/Layers from a QGIS project to another.
-Allowing to copy and paste groups or layers between projects and profiles.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) och [Faunalia](https://www.faunalia.eu)
+### Funktion: Kopiera och klistra in grupper och lager mellan QGIS-projekt.
+Gör det möjligt att kopiera och klistra in grupper eller lager mellan projekt och profiler.
 
-This feature was developed by [Salvatore Larosa](https://github.com/slarosa)
-## Kartkomponerare
-### Feature: Data defined table source for attribute table items
-When an attribute table is set to a \"Layer features\" source, this new feature allows the underlying vector layer from which to source features to be data defined.
+Funktionen utvecklades av [Salvatore Larosa](https://github.com/slarosa)
+## Kartlayout
+### Funktion: Datadefinierad tabellkälla för attributtabellobjekt
+När en attributtabell har ”Lagerobjekt” som källa gör den nya funktionen det möjligt att datadefiniera vilket underliggande vektorlager objekten hämtas från.
 
-(All existing table attributes (column settings) are left intact, so setting a data defined table to a layer with different fields will result in empty columns in the table.)
+(Alla befintliga tabellattribut, det vill säga kolumninställningarna, bevaras. Om en datadefinierad tabell ställs in på ett lager med andra fält blir vissa kolumner i tabellen tomma.)
 
-This feature was funded by [Kartoza/InaSAFE](http://kartoza.com/en/)
+Funktionen finansierades av [Kartoza/InaSAFE](http://kartoza.com/en/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Project metadata embedded in layout exports
-Saving a print layout to SVG, PDF or images will now embed any project metadata in the created file. Support for different metadata elements depends on the individual export format.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Projektmetadata bäddas in i layoutexporter
+När en utskriftslayout sparas som SVG, PDF eller bild bäddas nu projektets metadata in i den skapade filen. Stödet för olika metadataelement beror på exportformatet.
 
-This feature was funded by Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project
+Funktionen finansierades av Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Better formatting for scalebar text
-QGIS 3.2 allows the full range of text formatting options to be used within scalebar text, e.g. buffers, shadows, and background shapes.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Bättre formatering av skalstockstext
+QGIS 3.2 låter dig använda alla alternativ för textformatering i skalstockens text, till exempel buffertar, skuggor och bakgrundsformer.
 
-Unreadable scale bar text is a thing of the past!
+Oläslig text i skalstocken hör till det förflutna!
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-## Geobearbetning
-### Feature: Improved \'Join by attribute table\' algorithm
-The \'Join by attribute table\' algorithm has been upgraded to support one-to-many joins (i.e. create separate features for each matching feature) as well as an option to discard records which could not be joined. Additionally, an optional prefix for joined fields can now be specified.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+## Bearbetning
+### Funktion: Förbättrad algoritm för ”Koppla via attributtabell”
+Algoritmen ”Koppla via attributtabell” stöder nu en-till-många-kopplingar, det vill säga separata objekt för varje matchande objekt, samt ett alternativ för att utesluta poster som inte kunde kopplas. Det går också att ange ett valfritt prefix för de kopplade fälten.
 
-![image20](images/entries/93dd2a52ae3ed2b7a3842f6379d033fabc7932fe.png.400x300_q85_crop.webp)
+![bild20](images/entries/93dd2a52ae3ed2b7a3842f6379d033fabc7932fe.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin, Nyall Dawson](http://www.imhere-asia.com/)
-### Feature: Load script from template
-New option to load Processing scripts from a custom template
+Funktionen utvecklades av [Mathieu Pellerin, Nyall Dawson](http://www.imhere-asia.com/)
+### Funktion: Läs in skript från mall
+Nytt alternativ för att läsa in bearbetningsskript från en anpassad mall
 
-![image21](images/entries/fce801da5d7b82a1038f19d603d64046e6a399a0.gif.400x300_q85_crop.webp)
+![bild21](images/entries/fce801da5d7b82a1038f19d603d64046e6a399a0.gif.400x300_q85_crop.webp)
 
-This feature was developed by [Matteo Ghetta (Faunalia)](http://www.faunalia.eu/)
-### Feature: Feature filter algorithm for processing models
-Add a new feature filter algorithm for the processing modeler. Allows filtering features of a source based on expressions and send matching features to different outputs as final products or different algorithm pipeline for further processing.
+Funktionen utvecklades av [Matteo Ghetta (Faunalia)](http://www.faunalia.eu/)
+### Funktion: Algoritm för objektfilter i bearbetningsmodeller
+En ny objektfilteralgoritm har lagts till i modelldesignern. Den filtrerar objekt från en källa utifrån uttryck och skickar matchande objekt till olika utdata som slutprodukter eller till olika algoritmkedjor för vidare bearbetning.
 
-Read this [blog post for more information](http://www.opengis.ch/2018/05/28/how-to-filter-features-in-qgis-using-the-graphical-processing-modeler/).
+Läs [blogginlägget för mer information](http://www.opengis.ch/2018/05/28/how-to-filter-features-in-qgis-using-the-graphical-processing-modeler/).
 
-![image22](images/entries/3b1e5e0d5b1874d2e3f0cbb8070eb82dedd89a4e.png.400x300_q85_crop.webp)
+![bild22](images/entries/3b1e5e0d5b1874d2e3f0cbb8070eb82dedd89a4e.png.400x300_q85_crop.webp)
 
-This feature was funded by [QGIS User Group Switzerland](https://qgis.ch)
+Funktionen finansierades av [QGIS User Group Switzerland](https://qgis.ch)
 
-This feature was developed by [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
-### Feature: Zonal histogram
-This new algorithm appends fields representing counts of each unique value from a raster layer contained within zones defined as polygons.
+Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
+### Funktion: Zonalhistogram
+Den nya algoritmen lägger till fält som anger antalet av varje unikt rastervärde inom zoner definierade som polygoner.
 
-![image23](images/entries/577c3ed7ed7875d51e968a135bfd532f97d692c8.jpg.400x300_q85_crop.webp)
+![bild23](images/entries/577c3ed7ed7875d51e968a135bfd532f97d692c8.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Port Union, Difference and Intersection algorithms to C++
-QGIS native geoprocessing algorithms have been ported from Python to C++. In addition to performance boost, several bugs have been resolved with this update.
+Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funktion: Porta algoritmerna Union, Differens och Skärning till C++
+QGIS inbyggda geobearbetningsalgoritmer har porterats från Python till C++. Uppdateringen förbättrar prestandan och åtgärdar flera fel.
 
-This feature was funded by [InaSAFE DFAT](https://www.dfat.gov.au/)
+Funktionen finansierades av [InaSAFE DFAT](https://www.dfat.gov.au/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk)
-### Feature: \'Project points (cartesian)\' algorithm
-This new Processing algorithm projects points from an input point layer by a specified distance and bearing (azimuth). It supports dynamic parameters for the distance and bearing so that the distance and bearing can be taken from field values or expressions.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk)
+### Funktion: Algoritmen ”Projicera punkter (kartesisk)”
+Den nya bearbetningsalgoritmen projicerar punkter från ett indatapunktlager med ett angivet avstånd och en riktning (azimut). Den stöder dynamiska parametrar för avstånd och riktning, så att de kan hämtas från fältvärden eller uttryck.
 
-This feature was funded by [Nyall Dawson (North Road)](https://north-road.com)
+Funktionen finansierades av [Nyall Dawson (North Road)](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Dynamic parameter values for more algorithms
-QGIS 3.2 extends the work begun in 3.0 to allow \"dynamic\" parameters for selected Processing algorithms. Dynamic parameters allow users to use expressions or field values to specify the value of a parameter while the algorithm executes, so e.g. the buffer size can be dynamically calculated for each individual feature buffered.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Dynamiska parametervärden för fler algoritmer
+QGIS 3.2 fortsätter arbetet från version 3.0 med ”dynamiska” parametrar för vissa bearbetningsalgoritmer. Med dynamiska parametrar kan användare ange ett parametervärde med uttryck eller fältvärden medan algoritmen körs. Till exempel kan buffertstorleken beräknas dynamiskt för varje enskilt objekt som buffras.
 
-In 3.2 the following algorithms now support dynamic parameters:
-- Radera hål
-- Remove Duplicate Vertices
+I 3.2 stöder följande algoritmer nu dynamiska parametrar:
+- Ta bort hål
+- Ta bort dubblerade hörn
 - Förenkla
 - Jämna ut
-- Fäst till rutnät
-- Indela
-- Transekt
-- Flytta
+- Fäst mot rutnät
+- Dela upp
+- Tvärsektion
+- Förskjut
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Multi-ring buffer (constant distance) algorithm
-This new algorithm computes multi-ring (\'donuts\') buffer for all the features in an input layer, using a fixed or dynamic distance and rings number.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritm för flerringsbuffert (konstant avstånd)
+Den nya algoritmen beräknar buffertar med flera ringar (”munkar”) för alla objekt i ett indatalager med ett fast eller dynamiskt avstånd och antal ringar.
 
-This feature was developed by Alex Bruy
-### Feature: New \"segmentize\" algorithms
-In QGIS 3.2 two new algorithms for segmentizing curved geometries have been added to Processing.
+Funktionen utvecklades av Alex Bruy
+### Funktion: Nya algoritmer för segmentering
+I QGIS 3.2 har två nya algoritmer för att segmentera böjda geometrier lagts till i Bearbetning.
 
-\"Segmentize by maximum distance\": The segmentization is performed by specifying the maximum allowed offset distance between the original curve and the segmentized representation.
+”Segmentera efter maximalt avstånd”: Segmenteringen utförs genom att ange största tillåtna avstånd mellan den ursprungliga kurvan och den segmenterade representationen.
 
-\"Segmentize by maximum angle\": The segmentization is performed by specifying the maximum allowed radius angle between vertices on the straightened geometry (e.g the angle of the arc created from the original arc center to consective output vertices on the linearized geometry).
+”Segmentera efter maximal vinkel”: Segmenteringen utförs genom att ange största tillåtna vinkel mellan brytpunkterna på den uträtade geometrin, mätt från den ursprungliga bågens medelpunkt till två på varandra följande brytpunkter i den linjäriserade geometrin.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Option to create points on all polygon parts
-The \"Centroid\" and \"Point on surface\" algorithms have a new option to create points for every individual part of input geometries.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Alternativ för att skapa punkter på alla polygondelar
+Algoritmerna ”Tyngdpunkt” och ”Punkt på yta” har ett nytt alternativ för att skapa punkter för varje del av indatageometrierna.
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Rotate Features algorithm
-This new algorithm allows rotation of features by a set angle. The rotation can occur around a preset point or each individual feature\'s centroid.
+Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Funktion: Algoritm för att rotera objekt
+Den nya algoritmen roterar objekt med en angiven vinkel kring en förinställd punkt eller varje objekts tyngdpunkt.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Line sinuosity in \"Add Geometry Attributes\"
-The \"Add Geometry Attributes\" algorithm now calculates line sinuosity and straight distance for line layers.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Linjers slingrighet i ”Lägg till geometriattribut”
+Algoritmen ”Lägg till geometriattribut” beräknar nu linjernas slingrighet och fågelvägsavstånd för linjelager.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Import geotagged photos
-In QGIS 3.2 a new \"Import geotagged photos\" algorithm has been added to Processing. It allows selection of a folder which it will scan for jpg files which have been geotagged and creates a PointZ layer with the result, with attributes for photo path, altitude, direction and timestamp.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Importera geotaggade foton
+I QGIS 3.2 har en ny algoritm, ”Importera geotaggade foton”, lagts till i bearbetningsverktygen. Den söker igenom en vald mapp efter geotaggade JPG-filer och skapar ett PointZ-lager med attribut för fotosökväg, höjd, riktning och tidsstämpel.
 
-Optionally the scan can be recursive and you can create an optional table of photos which could not be read or which were missing geotags.
+Vid behov kan sökningen vara rekursiv och en separat tabell skapas för foton som inte kunde läsas eller saknade geotaggar.
 
-The algorithm automatically sets the output table to use an external resource widget to display the linked photos in the attribute form.
+Algoritmen ställer automatiskt in utdatatabellen så att en widget för externa resurser visar de länkade fotona i attributformuläret.
 
-![image24](images/entries/399ace1f3d437044b9fb478afb820372195b79d8.png.400x300_q85_crop.webp)
+![bild24](images/entries/399ace1f3d437044b9fb478afb820372195b79d8.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Swap x/y coordinate values algorithm
-Denna algoritm byter plats på x- och y-koordinaterna i indatageometrierna. Detta kan vara användbart för att reparera geometrier som av misstag fått sina värden för latitud och longitud förväxlade.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritm för att byta plats på x- och y-koordinater
+Algoritmen byter plats på X- och Y-koordinaterna i indatageometrierna. Den kan rätta geometrier där latitud och longitud av misstag har kastats om.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Sort order option for \"Add Incremental Field\"
-This change allows users to optionally set a sort order to use when assigning values in the Add Incremental Field algorithm. Previously values were always added using the original feature order. With this change users can control the order in which features are assigned values.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Sorteringsordning för ”Lägg till inkrementellt fält”
+Ändringen gör det möjligt att ange en sorteringsordning när värden tilldelas med algoritmen Lägg till inkrementellt fält. Tidigare tilldelades värden alltid i objektens ursprungliga ordning. Nu kan användare styra ordningen.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Indicator for distance parameter units
-When an algorithm uses a \"distance\" type parameter, the units will now be shown next to the parameter. This avoids the confusion when running algorithms which use distances where the unit depends on a layer or CRS parameter - e.g. the distance parameter in the buffer algorithm gives the distance in layer units\... so now in QGIS 3.2 we show those units directly within the dialog. Hopefully this leads to less user confusion and accidental \"1000 degree buffers\"!
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Indikator för avståndsparameterns enheter
+När en algoritm använder en parameter av typen ”avstånd” visas nu enheterna bredvid parametern. Det minskar förvirringen när en algoritms avståndsenhet beror på ett lager eller referenssystem. Avståndsparametern i buffertalgoritmen anger till exempel avståndet i lagrets enheter, som nu visas direkt i dialogrutan i QGIS 3.2. Förhoppningsvis minskar det risken för förvirring och oavsiktliga ”buffertar på 1 000 grader”!
 
-Additionally - if the unit is in degrees, a small warning icon is shown next to the parameter. The tooltip for this icon advises users to reproject data into a suitable projected local coordinate system.
+Om enheten är grader visas dessutom en liten varningsikon bredvid parametern. Verktygstipset rekommenderar att data omprojiceras till ett lämpligt lokalt projicerat koordinatsystem.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Algorithm log can be saved/cleared/copied
-In the algorithm execution dialog, new buttons have been added to allow users to save the current log (to text or HTML files), copy the log contents to the clipboard, and clear the log.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmloggen kan sparas, rensas och kopieras
+I dialogrutan för algoritmkörning finns nya knappar för att spara den aktuella loggen som text- eller HTML-fil, kopiera logginnehållet till Urklipp och rensa loggen.
 
-This feature was funded by SMEC/SJ
+Funktionen finansierades av SMEC/SJ
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Wedge buffer algorithm
-This new algorithm creates wedge shaped buffers from input points.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritm för kilbuffert
+Den nya algoritmen skapar kilformade buffertar från indatapunkter.
 
-The azimuth parameter gives the angle (in degrees) for the middle of the wedge to point. The buffer width (in degrees) is specified by the width parameter. Note that the wedge will extend to half of the angular width either side of the azimuth direction. The outer radius of the buffer is specified via outer radius, and optionally an inner radius can also be specified.
+Parametern azimut anger vinkeln i grader som kilens mitt pekar åt. Breddparametern anger buffertens vinkelbredd i grader. Kilen sträcker sig halva vinkelbredden åt vardera sidan om azimutens riktning. Ytterradien anges med ytterradie och en innerradie kan också anges.
 
-The algorithm supports dynamic parameters for azimuth, width, and radius.
+Algoritmen stöder dynamiska parametrar för azimut, bredd och radie.
 
-The native output from this algorithm is CurvePolygon geometries, but these may be automatically segmentized to Polygons depending on the output format.
+Algoritmens inbyggda utdata är CurvePolygon-geometrier, men dessa kan automatiskt segmenteras till Polygon beroende på utdataformatet.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Variable width buffers
-New Processing algorithms have been added to create variable width buffers, including tapered buffers (with a specified start and end diameter) and variable width buffers from line string m values.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Buffertar med varierande bredd
+Nya bearbetningsalgoritmer skapar buffertar med varierande bredd, inklusive avsmalnande buffertar med angiven start- och slutdiameter samt buffertar vars bredd varierar med linjesträngens M-värden.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Reclassify raster algorithms
-Two new native QGIS raster reclassification algorithms have been added to Processing. These are simple to use, yet fast and stable, and work for ANY raster layer type supported by QGIS!
-- Reclassify by layer: reclassifies a raster using the ranges specified via min/max/value fields from a vector table
-- Reclassify by table: reclassifies a raster using a fixed table entered by users in the algorithm dialog
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Algoritmer för omklassificering av raster
+Två nya inbyggda QGIS-algoritmer för omklassificering av raster har lagts till i bearbetningsverktygen. De är enkla, snabba och stabila och fungerar för alla typer av rasterlager som QGIS stöder!
+- Omklassificera efter lager: klassificerar om ett raster med intervall som anges i minimi-, maximi- och värdefält i en vektortabell
+- Omklassificera efter tabell: klassificerar om ett raster med en fast tabell som användaren anger i algoritmdialogrutan
 
-This feature was funded by SMEC/SJ
+Funktionen finansierades av SMEC/SJ
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Union algorithm with a single layer
-The union algorithm can be now run with just a single input layer in order to resolve any overlaps among the layer\'s features. For example, if an area is covered by three features, that area will be cut out from those features and three new features will be added, copying attributes of the original features.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Unionsalgoritm med ett enda lager
+Unionsalgoritmen kan nu köras med bara ett indatalager för att lösa upp överlappningar mellan lagrets objekt. Om ett område täcks av tre objekt skärs det till exempel ut från dessa och tre nya objekt läggs till med attribut kopierade från originalobjekten.
 
-![image25](images/entries/a32fa9ccc63bd3f91e6696ee8f9aef32f61b4691.png.400x300_q85_crop.webp)
+![bild25](images/entries/a32fa9ccc63bd3f91e6696ee8f9aef32f61b4691.png.400x300_q85_crop.webp)
 
-This feature was funded by [InaSAFE DFAT](https://www.dfat.gov.au/)
+Funktionen finansierades av [InaSAFE DFAT](https://www.dfat.gov.au/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Applikations- och Projektalternativ
-### Feature: Mandatory layers in project
-Required layers are not allowed to be removed from the project. This adds extra safety to protect project users from removing layers they may think are not needed (e.g. used in joins, relations, expressions).
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+## Program- och projektalternativ
+### Funktion: Obligatoriska lager i projekt
+Obligatoriska lager får inte tas bort från projektet. Det ger ett extra skydd mot att användare tar bort lager som de tror är onödiga men som exempelvis används i kopplingar, relationer eller uttryck.
 
-![image26](images/entries/b65c47d1a41ab4a7ad545696b4985ebd7edb9f75.png.400x300_q85_crop.webp)
+![bild26](images/entries/b65c47d1a41ab4a7ad545696b4985ebd7edb9f75.png.400x300_q85_crop.webp)
 
-This feature was funded by [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project](https://www.arpa.piemonte.it/)
+Funktionen finansierades av [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet](https://www.arpa.piemonte.it/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Saving and loading projects in PostgreSQL database
-Users can now save their projects within a PostgreSQL database. Project can be saved in menu **Projects \> Save To \> PostgreSQL** and loaded using menu **Projects \> Load From \> PostgreSQL**. Projects saved in database can be loaded also through the browser dock (projects show up under the schema where they were saved, together with other layers).
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) och [Faunalia](https://www.faunalia.eu)
+### Funktion: Spara och läsa in projekt i PostgreSQL-databas
+Användare kan nu spara sina projekt i en PostgreSQL-databas. Projekt kan sparas via **Projekt \> Spara till \> PostgreSQL** och läsas in via **Projekt \> Läs in från \> PostgreSQL**. Projekt som sparats i databasen kan också läsas in via bläddrarpanelen. De visas då tillsammans med andra lager under det schema där de sparades.
 
-Saving/loading QGIS projects must be explicitly enabled in PostgreSQL connection settings: there is a new option \"Allow saving/loading QGIS projects in the database\" which is disabled by default.
+Möjligheten att spara och läsa in QGIS-projekt måste uttryckligen aktiveras i PostgreSQL-anslutningens inställningar. Det nya alternativet ”Tillåt att QGIS-projekt sparas och läses in i databasen” är inaktiverat som standard.
 
-New API has been introduced that allows creation of custom project storage implementations (may be used by plugins). Related QEP: <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/118>
+Ett nytt API gör det möjligt att skapa egna implementationer för projektlagring, som kan användas av insticksmoduler. Relaterat QEP: <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/118>
 
-This feature was funded by [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project](https://www.arpa.piemonte.it/)
+Funktionen finansierades av [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) inom ERIKUS-projektet](https://www.arpa.piemonte.it/)
 
-This feature was developed by [Martin Dobias, Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-## Datakällor
-### Feature: Save/Load connections for XYZ Tiles
-From the Browser panel, XYZ Tiles entries can be exported/imported to/from an XML file.
+Funktionen utvecklades av [Martin Dobias, Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk) och [Faunalia](https://www.faunalia.eu)
+## Bläddraren
+### Funktion: Spara och läsa in anslutningar för XYZ-rutor
+I webbläsarpanelen kan poster för XYZ-rutor exporteras till och importeras från en XML-fil.
 
-![image27](images/entries/678a1f4686de353f4a04fc83877e27c18d2fca7d.png.400x300_q85_crop.webp)
+![bild27](images/entries/678a1f4686de353f4a04fc83877e27c18d2fca7d.png.400x300_q85_crop.webp)
 
-This feature was developed by [Salvatore Larosa](https://github.com/slarosa)
-### Feature: Project home path can be manually set
-This new feature in QGIS 3.2 allows the project home path (which is used by the browser to create the \'Project Home\' item) to be set by users for a project, instead of always matching the location where the project is saved.
+Funktionen utvecklades av [Salvatore Larosa](https://github.com/slarosa)
+### Funktion: Ange projektets hemsökväg manuellt
+Den nya funktionen i QGIS 3.2 gör att användare kan ange projektets hemsökväg, som bläddraren använder för posten ”Projektets hem”. Sökvägen behöver alltså inte alltid vara platsen där projektet sparats.
 
-This allows users to set the project home to a folder which contains data and other content, and is especially useful for organisations where QGIS projects are not stored in the root folder of a organisational \'project\'.
+Det gör det möjligt att ange en mapp med data och annat innehåll som projektets hem. Det är särskilt användbart för organisationer där QGIS-projekt inte sparas i det organisatoriska ”projektets” rotmapp.
 
-Project home paths can also be set to relative paths, in which case they will be relative to the project saved location.
+Projektets hemsökväg kan också vara relativ till platsen där projektet sparats.
 
-The path can be set through the Project Properties dialog, or by right-clicking on the Project Home browser item and selecting \'Set Project Home\'.
+Sökvägen kan anges i dialogrutan Projektegenskaper eller genom att högerklicka på Projektets hem i webbläsaren och välja ”Ange projektets hem”.
 
-![image28](images/entries/db297eb148a7d62dd58aab40dca32ee91d148831.png.400x300_q85_crop.webp)
+![bild28](images/entries/db297eb148a7d62dd58aab40dca32ee91d148831.png.400x300_q85_crop.webp)
 
-This feature was funded by SMEC/SJ
+Funktionen finansierades av SMEC/SJ
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-## Datakällor
-### Feature: Support for mesh layers
-Initial work has been done to introduce mesh layers supporting display of data on structured or unstructured meshes (grids) in addition to raster and vector layers. This is still a work in progress, expected to be fully ready in QGIS 3.4. The work so far lead to creation of a new library MDAL for handling of different formats of mesh-based data and there are new APIs introduced under the hood, however the user interface is not implemented yet.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+## Dataleverantörer
+### Funktion: Stöd för meshlager
+Ett första arbete har gjorts för att införa nätlager som visar data på strukturerade eller ostrukturerade nät (rutnät), utöver raster- och vektorlager. Arbetet pågår och väntas bli helt klart i QGIS 3.4. Hittills har ett nytt bibliotek, MDAL, skapats för olika format av nätbaserade data och nya API:er har införts i bakgrunden. Användargränssnittet är ännu inte implementerat.
 
-For more information see:
+Mer information finns på:
 
 <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/119>
 
-and
+och
 
 <https://github.com/lutraconsulting/MDAL>
 
-![image32](images/entries/91c7bf725bc4afecc9efbeaedc8e98ad153b73b4.png.400x300_q85_crop.webp)
+![bild32](images/entries/91c7bf725bc4afecc9efbeaedc8e98ad153b73b4.png.400x300_q85_crop.webp)
 
-This feature was developed by [Peter Petrik and Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk)
-### Feature: Automatically set default style for layers for ArcGIS Feature Server layers
-When layers from a Feature Server are loaded into QGIS 3.2, they will automatically have the same style applied as has been specified for that layer on the server, matching the appearance of the layer when it is loaded into ArcGIS.
+Funktionen utvecklades av [Peter Petrik och Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk)
+### Funktion: Ange automatiskt standardstil för lager från ArcGIS Feature Server
+När lager från en Feature Server läses in i QGIS 3.2 får de automatiskt den stil som angetts för lagret på servern. Lagret får då samma utseende som när det läses in i ArcGIS.
 
-This feature was funded by SMEC/SJ
+Funktionen finansierades av SMEC/SJ
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Faster Oracle queries
-Certain operations are greatly sped up for Oracle layers, e.g. case-insensitive value matches for features.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Snabbare Oracle-frågor
+Vissa åtgärder går mycket snabbare för Oracle-lager, till exempel matchning av objektvärden utan hänsyn till skiftläge.
 
-This feature was funded by [North Road](https://north-road.com)
+Funktionen finansierades av [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Restrict table list for a Oracle database connection to a preset schema
-This change allows a schema to be set in the connection properties for an Oracle database connection. If set, only tables within that schema will be scanned and listed for the connection.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Begränsa tabellistan för en Oracle-anslutning till ett förinställt schema
+Ändringen gör det möjligt att ange ett schema i egenskaperna för en Oracle-databasanslutning. Då genomsöks och listas endast tabeller i det schemat för anslutningen.
 
-Previously the option existed to restrict the scan to tables which belong to the user, but this option does not support the use case where a connection must access tables from a different user, and the default \"scan everything\" setting is too expensive (since it often takes multiple minutes to perform, especially when geometryless tables are shown).
+Tidigare gick det att begränsa sökningen till tabeller som tillhör användaren. Det fungerar inte när en anslutning behöver komma åt en annan användares tabeller. Standardalternativet ”sök igenom allt” är samtidigt för resurskrävande, eftersom det ofta tar flera minuter, särskilt när tabeller utan geometri visas.
 
-This feature was funded by [Open Spatial](http://www.openspatial.com)
+Funktionen finansierades av [Open Spatial](http://www.openspatial.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Read only support for curved Oracle geometries
-Previously these geometries were silently discarded.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+### Funktion: Skrivskyddat stöd för böjda Oracle-geometrier
+Tidigare utelämnades dessa geometrier utan meddelande.
 
-This feature was funded by [Open Spatial](http://www.openspatial.com)
+Funktionen finansierades av [Open Spatial](http://www.openspatial.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-## Insticksprogram
-### Feature: Adding query history in DB Manager
-In 3.2 it is possible to store SQL queries. The query history is available into the SQL Window tab of the DB Manager plugin.
+Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
+## Insticksmoduler
+### Funktion: Lägg till frågehistorik i DB Manager
+I 3.2 går det att spara SQL-frågor. Frågehistoriken finns på fliken SQL-fönster i insticksmodulen DB Manager.
 
-![image33](images/entries/9c6074aaf1e989c460833535788d0b396a677e34.png.400x300_q85_crop.webp)
+![bild33](images/entries/9c6074aaf1e989c460833535788d0b396a677e34.png.400x300_q85_crop.webp)
 
-This feature was developed by [Salvatore Larosa](https://github.com/slarosa)
-### Feature: DB Manager SQL execution in background
-This feature was developed by Paul Blottiere
-## 3D Features
-### Feature: 3D Polygons: Optionally generate back faces
-Sometimes datasets with 3D polygons do not have consistent ordering of vertices (clockwise vs. counter-clockwise) and that caused sub-optimal results in the 3D view: either some polygons (walls) seem to be missing if back-face culling is enabled - or some polygons are shaded incorrectly if back-face culling is disabled. With the new option **Add back faces** enabled, the tessellator will generate triangles in both directions (front and back) which greatly improves the rendering quality for such datasets.
+Funktionen utvecklades av [Salvatore Larosa](https://github.com/slarosa)
+### Funktion: Kör SQL i DB Manager i bakgrunden
+Funktionen utvecklades av Paul Blottiere
+## 3D-funktioner
+### Funktion: 3D-polygoner – skapa vid behov baksidor
+Ibland har datamängder med 3D-polygoner inte en enhetlig ordning på brytpunkterna (medurs eller moturs). Det ger sämre resultat i 3D-vyn. Antingen verkar vissa polygoner (väggar) saknas när bortsortering av baksidor är aktiverad, eller så skuggas vissa polygoner fel när den är avstängd. Med det nya alternativet **Lägg till baksidor** aktiverat skapar tesselleraren trianglar i båda riktningarna, vilket förbättrar återgivningskvaliteten avsevärt för sådana datamängder.
 
-The only downside when using this option is that more graphical memory is used (double amount of vertex data). Make sure to set culling mode to \"Back\" when using this option, otherwise there would be no visible difference as the scene would still render polygons with incorrect shading.
+Den enda nackdelen med alternativet är att mer grafikminne används (dubbelt så mycket brytpunktsdata). Se till att välja ”Bak” som bortsorteringsläge, annars syns ingen skillnad eftersom scenen fortfarande återger polygoner med felaktig skuggning.
 
-The image contains freely available Prague 3D buildings dataset.
+Bilden innehåller en fritt tillgänglig datamängd med Prags 3D-byggnader.
 
-![image34](images/entries/875e423e7a857a509812da6f46d468486fb7fd99.png.400x300_q85_crop.webp)
+![bild34](images/entries/875e423e7a857a509812da6f46d468486fb7fd99.png.400x300_q85_crop.webp)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 
 {{<content-end >}}

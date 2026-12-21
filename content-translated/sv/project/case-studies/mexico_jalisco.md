@@ -7,53 +7,46 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/mexico_jalisco1.jpg
-title: Working with QGIS in a spatial data infrastructure of Jalisco in Mexico
+title: Arbete med QGIS i en infrastruktur för geografiska data i Jalisco i Mexiko
 type: case-study
 
 ---
 {{<content-start >}}
-# Working with QGIS in a spatial data infrastructure of Jalisco in Mexico
+# Arbete med QGIS i en infrastruktur för geografiska data i Jalisco i Mexiko
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2010</span>
+  <span>01 juli 2010</span>
 </p>
 
-The Instituto de Información Territorial del Estado de Jalisco is a government organization which was founded in 1998 to share geographical information between the government agencies of Jalisco in México.
+Instituto de Información Territorial del Estado de Jalisco är en myndighet som bildades 1998 för att dela geografisk information mellan myndigheterna i Jalisco i Mexiko.
 
-<figure>
-<img src="../images/mexico_jalisco1.jpg" class="align-right" alt="mexico_jalisco1.jpg" />
-<figcaption>Exploring the data with its online viewer</figcaption>
-</figure>
+<figure> <img src="../images/mexico_jalisco1.jpg" class="align-right" alt="mexico_jalisco1.jpg" /> <figcaption>Utforska data i kartvisaren på nätet</figcaption> </figure> 
+Under årens lopp har institutet samlat stora mängder information i bland annat SHP, DWG, DXF, GeoTIFF och ECW. Vi ville därför organisera all information i ett gemensamt format så att den kunde tillhandahållas och visas via internet.
 
-Within the years, the institution has gathered loads of information in several formats such as SHP, DWG, DXF, GeoTIFF and ECW, among others. So, what we wanted was to have all this information available, organized and in a common format with the purpose of being able to provide and display it over the Internet.
-
-<figure>
-<img src="../images/mexico_jalisco2.jpg" class="align-right" alt="mexico_jalisco2.jpg" />
-<figcaption>Connecting to the Spatial Data Infrastructure with WMS</figcaption>
-</figure>
-
-That\'s how it was developed the Sistema de Información Territorial Estatal en Línea, with the main target to build a spatial data infrastructure which allows our government agencies to share this kind of information to be included in their own projects as health, security or mobility.
-## Decision for QGIS
-I decided to use Mapserver and PostgreSQL with PostGIS extension to be able to deliver our satellite imagery, orthopothos, digital elevation models and vector information with Web Map Services, thinking that any application will consume our services. But the problem was that many of the commercial and free applications don't work with OGC standards, specially with WFS. After exploring many geographic information systems, I realized that QGIS was the only one which can connect to WMS, WCS and WFS successfully.
+<figure> <img src="../images/mexico_jalisco2.jpg" class="align-right" alt="mexico_jalisco2.jpg" /> <figcaption>Anslutning till infrastrukturen för geodata via WMS</figcaption> </figure> 
+Så utvecklades Sistema de Información Territorial Estatal en Línea med huvudmålet att bygga en infrastruktur för geodata som låter myndigheterna dela denna information och använda den i egna projekt, exempelvis om hälsa, säkerhet och rörlighet.
+## Valet av QGIS
+Jag valde MapServer och PostgreSQL med tillägget PostGIS för att kunna tillhandahålla satellitbilder, ortofoton, digitala höjdmodeller och vektordata via webbkarttjänster. Jag trodde att alla program skulle kunna använda tjänsterna, men många kommersiella och fria program följer inte OGC-standarderna, särskilt inte WFS. Efter att ha undersökt många geografiska informationssystem konstaterade jag att bara QGIS kunde ansluta till WMS, WCS och WFS utan problem.
 ## Vad vi använder QGIS till
-Internally, we use QGIS to check the raster and vector data of the agencies before publishing it, and after its integration, we used it again to test the Web services that we've created. Also, we have done many spatial analysis with QGIS pulling the data directly from our PostgreSQL spatial database, then, we export the results as shape files.
+Internt använder vi QGIS för att kontrollera myndigheternas raster- och vektordata före publicering och sedan för att testa de webbtjänster vi skapat. Vi har också gjort många rumsliga analyser i QGIS med data direkt från vår geografiska PostgreSQL-databas och exporterat resultaten som shape-filer.
 
 <figure>
 <img src="../images/mexico_jalisco3.jpg" class="align-right" alt="mexico_jalisco3.jpg" />
-<figcaption>Connecting to the Spatial Data Infrastructure with WFS</figcaption>
+<figcaption>Anslutning till infrastrukturen för geodata via WFS</figcaption>
 </figure>
 
-We're encouraging our users to download QGIS and link directly with our Sistema de Información Territorial Estatal en Línea, mainly because it fully supports OGC standards and has many interesting features like geoprocessing tools, which allow them to make analysis of their interest, and all this absolutely for free.
+
+Vi uppmuntrar användarna att hämta QGIS och ansluta direkt till vårt Sistema de Información Territorial Estatal en Línea. QGIS har fullt stöd för OGC-standarderna och många intressanta funktioner, till exempel geobearbetningsverktyg som låter användarna göra de analyser de behöver, helt kostnadsfritt.
 ## Slutsats
-This project understood as the technological component of a Spatial Data Infrastructure, has been considered as a PostGIS case study, and I have to say that working with open source in all of our system's cycle, has been satisfactory and trustworthy, the best choice that we have found to share our geographic information.
+Projektet, som utgör den tekniska delen av en infrastruktur för geodata, har betraktats som en fallstudie för PostGIS. Arbetet med öppen källkod i alla delar av systemet har fungerat tillfredsställande och tillförlitligt. Det är den bästa lösning vi har hittat för att dela vår geografiska information.
 ## Skapare
 <figure>
 <img src="../images/mexico_jaliscoaut.jpg" class="align-left" height="200" alt="mexico_jaliscoaut.jpg" />
 <figcaption>Carlos Ruiz</figcaption>
 </figure>
 
-This article was contributed in July 2010 by IC Carlos Ruiz. He works as project\'s coordinator at the Instituto de Información Territorial del Estado de Jalisco, Mexico.
+Artikeln skrevs i juli 2010 av IC Carlos Ruiz. Han arbetar som projektsamordnare vid Instituto de Información Territorial del Estado de Jalisco i Mexiko.
 
 {{<content-end >}}

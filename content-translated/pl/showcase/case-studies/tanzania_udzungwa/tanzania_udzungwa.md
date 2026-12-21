@@ -10,7 +10,7 @@ Uczestnicy korzystali z własnych laptopów i otrzymali instalator QGIS 1.7.3 wr
 
 ![QGIS Udzungwa](./images/tanzania_udzungwa1.jpg){.align-right}
 
-By the end of the two days, everyone was able to add GPS download data, create and edit new layers, save map projects, design print composers, and save graphics files for inclusion in reports and presentations \-\-- this last feature is specially useful in using GIS to help in normal workflows. Even during the course, National Park staff were using the GIS to view the GPS locations of new-reported elephant carcass locations \-\-- the result of poaching \-\-- and to start planning responses.
+Po dwóch dniach wszyscy potrafili dodawać dane pobrane z GPS, tworzyć i edytować nowe warstwy, zapisywać projekty map, projektować układy wydruku oraz zapisywać pliki graficzne do wykorzystania w raportach i prezentacjach \-\-- ta ostatnia funkcja jest szczególnie przydatna, gdy GIS ma wspierać codzienną pracę. Już podczas kursu pracownicy parku narodowego wykorzystywali GIS do wyświetlania lokalizacji GPS nowo zgłoszonych miejsc znalezienia martwych słoni \-\-- ofiar kłusownictwa \-\-- i do rozpoczęcia planowania działań w odpowiedzi na te zdarzenia.
 
 QGIS miał dla nas kilka zalet: nie tylko jest całkowicie bezpłatny, ale jako otwarte oprogramowanie pozwala dostosować rozwój do konkretnych potrzeb; dobrze działa na starszych komputerach i ma stosunkowo niewielki instalator; ogólnie uznaliśmy go też za przyjazny dla osób rozpoczynających pracę z GIS.
 

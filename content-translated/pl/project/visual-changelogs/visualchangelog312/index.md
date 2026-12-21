@@ -815,7 +815,7 @@ Tę funkcję sfinansowała grupa QWAT/QGEP
 Tę funkcję opracował [Loïc Bartoletti (Oslandia)](https://www.oslandia.com)
 ## Ważniejsze poprawki
 ### Funkcja: Poprawki błędów autorstwa Stephena Knoxa
-| Bug Title | URL issues (if reported) | URL PR or commit |----|----|----|----| | Allow editing of postgres JSON fields from Text Edit Widget | [#29361](https://github.com/qgis/QGIS/issues/29361) | [#30758](https://github.com/qgis/QGIS/pull/30758)
+| Tytuł błędu | URL zgłoszenia (jeśli zgłoszono) | URL PR lub commitu |----|----|----|----| | Umożliwienie edycji pól JSON postgres w widżecie edycji tekstu | [#29361](https://github.com/qgis/QGIS/issues/29361) | [#30758](https://github.com/qgis/QGIS/pull/30758)
 
 Tę funkcję opracował Stephen Knox
 ### Funkcja: Poprawki błędów autorstwa Alessandra Pasottiego
@@ -901,15 +901,15 @@ Tę funkcję opracował Alexander Bruy
 
 | Przesuwanie etykiet nie działa z GPKG w QGIS 3.4 | [#30408](https://github.com/qgis/QGIS/issues/30408) | Zamknięte (działa w gałęzi głównej i w wersji 3.10) | - |
 
-| Auxiliary storage not usable in non editable layer | [#30376](https://github.com/qgis/QGIS/issues/30376) | Feedback (works on master and 3.10) | - |
+| Nie można korzystać z pamięci zewnętrznej w warstwie niebędącej w trybie edycji | [#30376](https://github.com/qgis/QGIS/issues/30376) | Informacja zwrotna (działa w gałęzi głównej i wersji 3.10) | - |
 
-| Labels Buffer DD options do not have fields set and do not render in map canvas | [#28544](https://github.com/qgis/QGIS/issues/28544) | [PR #34153](https://github.com/qgis/QGIS/pull/34153) | risky |
+| Ustawienia DD bufora etykiet nie mają ustawionych pól i nie są renderowane w obszarze mapy | [#28544](https://github.com/qgis/QGIS/issues/28544) | [PR #34153](https://github.com/qgis/QGIS/pull/34153) | ryzykowne |
 
-| QGIS does not load embedded layers when opening projects | [#34060](https://github.com/qgis/QGIS/issues/34060) | [PR #34311](https://github.com/qgis/QGIS/pull/34311) | [PR #34706](https://github.com/qgis/QGIS/pull/34706) |
+| QGIS nie wczytuje osadzonych warstw podczas otwierania projektów | [#34060](https://github.com/qgis/QGIS/issues/34060) | [PR #34311](https://github.com/qgis/QGIS/pull/34311) | [PR #34706](https://github.com/qgis/QGIS/pull/34706) |
 
-| Embedded layers are duplicated after opening | Unreported | [PR #34311](https://github.com/qgis/QGIS/pull/34311) | [PR #34706](https://github.com/qgis/QGIS/pull/34706) |
+| Osadzone warstwy są duplikowane po otwarciu | Niezgłoszone | [PR #34311](https://github.com/qgis/QGIS/pull/34311) | [PR #34706](https://github.com/qgis/QGIS/pull/34706) |
 
-| Raise log level of server exception | [Discussed on qgis-developers list](https://lists.osgeo.org/pipermail/qgis-developer/2020-February/060108.html) | [PR #34256](https://github.com/qgis/QGIS/pull/34256) | [PR #34539](https://github.com/qgis/QGIS/pull/34539) |
+| Podniesienie poziomu wpisu w dzienniku dotyczącego wyjątku serwera | [Omówiono na liście qgis-developers](https://lists.osgeo.org/pipermail/qgis-developer/2020-February/060108.html) | [PR #34256](https://github.com/qgis/QGIS/pull/34256) | [PR #34539](https://github.com/qgis/QGIS/pull/34539) |
 
 Tę funkcję sfinansowało [QGIS.ORG (z darowizn i składek za członkostwo wspierające)](https://www.qgis.org/)
 

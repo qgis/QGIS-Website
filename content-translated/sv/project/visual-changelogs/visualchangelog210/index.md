@@ -10,82 +10,82 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Ändringslogg för QGIS 2.10{#changelog210 }
-Release date: 2015-06-26
+Releasedatum: 2015-06-26
 
-This is the change log for the next release of QGIS - version 2.10.0 \' Pisa\' - host city to our developer meet up in March 2010.
+Det här är ändringsloggen för nästa QGIS-utgåva, version 2.10.0 ”Pisa”, efter staden som stod värd för utvecklarmötet i mars 2010.
 
-**Senaste version**
+**Senaste utgåvan**
 
-This is the next release in our 4-monthly release series. It gives you early access to the new features we have been working on and represents the \'cutting edge\' of QGIS development. If you are working in a production environment where you wish to be more conservative about rolling out new features to your users, we also provide a Long Term Release (LTR) version of QGIS. The current LTR is version 2.8.2 and is available at [download.qgis.org](http://download.qgis.org). LTR releases will be supported with backported bug fixes for one year, and will be in permanent feature freeze (i.e. no new features will be added, only bug fixes and trivial updates). The features provided in QGIS 2.10 \'Pisa\' will be included in the next LTR release (slated for release in 2016), so using this release provides you with an excellent opportunity to test new features that will make their way into the next LTR.
+Detta är nästa utgåva i serien med utgåvor var fjärde månad. Den ger dig tidig tillgång till de nya funktioner vi arbetat med och ligger i framkant av QGIS-utvecklingen. Om du arbetar i en produktionsmiljö där du vill införa nya funktioner mer försiktigt för användarna erbjuder vi också en långtidsversion (LTR) av QGIS. Den aktuella LTR-versionen är 2.8.2 och finns på [download.qgis.org](http://download.qgis.org). Långtidsversioner får bakåtporterade felrättningar under ett år och har permanent funktionsstopp. Endast felrättningar och mindre uppdateringar tillkommer. Funktionerna i QGIS 2.10 ”Pisa” kommer att ingå i nästa LTR-version, som planeras till 2016. Denna utgåva ger dig därför ett utmärkt tillfälle att testa de nya funktionerna i nästa långtidsversion.
 
-**New Features in QGIS 2.10 \'Pisa\'**
+**Nya funktioner i QGIS 2.10 ”Pisa”**
 
-QGIS 2.10.0 includes many great new features, tweaks and enhancements to make the most popular Free desktop GIS even more feature filled and useful. Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+QGIS 2.10.0 innehåller många fina nya funktioner, justeringar och förbättringar som gör det populäraste fria GIS-programmet för skrivbordet ännu mer mångsidigt och användbart. När nya funktioner läggs till i programvara kan också nya fel uppstå. Om du stöter på problem med denna utgåva kan du registrera dem [i QGIS felrapporteringssystem](http://hub.qgis.org).
 
 **Tack**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som frivilligt lägger ned tid och arbete eller finansierar sådana insatser.
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-Tii sist vill vi tacka alla officiella sponsorer för deras ovärderliga finansiella bidrag till detta projekt:
-- **GOLD Sponsor:** [Asia Air Survey, Japan,](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- SILVER Sponsor: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
-- SILVER Sponsor: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
-- BRONZE Sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
-- BRONZE Sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
-- BRONZE Sponsor: [MappingGIS, Spain](http://www.mappinggis.com/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [ADLARES GmbH, Germany](http://www.adlares.com/)
-- BRONZE Sponsor: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
-- BRONZE Sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
-- BRONZE Sponsor: [Gaia3D, South Korea](http://www.gaia3d.com/)
-- BRONZE Sponsor: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
-- BRONZE Sponsor: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
-- BRONZE Sponsor: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
-- BRONZE Sponsor: [GIS-Support, Poland](http://www.gis-support.com/)
-- BRONZE Sponsor: [GIS3W, italy](http://www.gis3w.it/)
-- BRONZE Sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
-- BRONZE Sponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
+Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
+- **Guldsponsor:** [Asia Air Survey, Japan,](http://www.asiaairsurvey.com/)
+- Silversponsor: [Sourcepole AG, Schweiz](http://www.sourcepole.com/)
+- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Office of Public Works, Irland](http://www.opw.ie/)
+- Silversponsor: [AGH University of Science and Technology, Kraków, Polen](http://www.agh.edu.pl/en)
+- Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
+- Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
+- Bronssponsor: [www.openrunner.com, Frankrike](http://www.openrunner.com)
+- Bronssponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
+- Bronssponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
+- Bronssponsor: [Urbsol, Australien](http://www.urbsol.com.au/)
+- Bronssponsor: [MappingGIS, Spanien](http://www.mappinggis.com/)
+- Bronssponsor: [Lutra Consulting, Storbritannien](http://www.lutraconsulting.co.uk/)
+- Bronssponsor: [ADLARES GmbH, Tyskland](http://www.adlares.com/)
+- Bronssponsor: [Avioportolano Italia, Italien](http://www.avioportolano.it/)
+- Bronssponsor: [GeoSynergy, Australien](http://www.geosynergy.com.au/)
+- Bronssponsor: [Gaia3D, Sydkorea](http://www.gaia3d.com/)
+- Bronssponsor: [Royal Borough of Windsor and Maidenhead, Storbritannien](http://www.rbwm.gov.uk/)
+- Bronssponsor: [Chartwell Consultants Ltd, Kanada](http://www.chartwell-consultants.com/)
+- Bronssponsor: [Trage Wegen vzw, Belgien](http://www.tragewegen.be/)
+- Bronssponsor: [GIS-Support, Polen](http://www.gis-support.com/)
+- Bronssponsor: [GIS3W, Italien](http://www.gis3w.it/)
+- Bronssponsor: [GFI - Gesellschaft fr Informations technologie mbH, Tyskland](http://www.gfi-gis.de/)
+- Bronssponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Polen](http://www.wggios.agh.edu.pl/en)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell sponsor för projektet kan du läsa mer på [vår sponsorsida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Genom att sponsra QGIS hjälper du oss att finansiera våra utvecklarträffar var sjätte månad, underhålla projektets infrastruktur och bekosta felrättningar.
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
 
 {{<table-of-contents >}}
 ## Allmänt
-### Feature: Join parameters can now be edited
-It is now possible to edit join parameters (such as join prefix or columns to join) after a join has been created. Prior to this change one had to delete and recreate the whole join.
+### Funktion: Sammanfogningsparametrar kan nu redigeras
+Nu kan du redigera parametrar som prefix eller vilka kolumner som ska ingå även efter att en koppling har skapats. Tidigare behövde du ta bort hela kopplingen och skapa den på nytt.
 
-![image14](images/entries/bb09241b7b997dfa07942ee5172ad466ebb777f7.webp)
-### Feature: Layers with joins can now be filtered
-Prior to version 2.10 a layer couldn\'t be filtered if it had at least one join. Now it is still filterable, but only using columns of the original master table.
+![bild14](images/entries/bb09241b7b997dfa07942ee5172ad466ebb777f7.webp)
+### Funktion: Lager med sammanfogningar kan nu filtreras
+Före version 2.10 gick det inte att filtrera ett lager som hade minst en sammanfogning. Nu går det att filtrera även sådana lager, men bara med kolumner från den ursprungliga huvudtabellen.
 
-![image15](images/entries/a2a93d4e621c1a2cfd976f3b0ec9673739aafda3.webp)
-### Feature: General improvements
-As well as the numerous items listed below, the following improvements have been made:
-- Support for Pointcloud layers in PostGIS
-- Improved icon bars and icons in dockable widgets to occupy less screen real estate and for improved OSX appearance
-- Improvements to the GRASS plugin / provider
-- Support for non-latin scripts for curved labels
-- Greatly improved and more robust raster calculator and georeferencer tools
-- Improved UI and workflow for the data defined label properties window
+![bild15](images/entries/a2a93d4e621c1a2cfd976f3b0ec9673739aafda3.webp)
+### Funktion: Allmänna förbättringar
+Utöver de många punkterna nedan har följande förbättringar gjorts:
+- Stöd för punktmolnslager i PostGIS
+- Förbättrade ikonfält och ikoner i dockningsbara widgetar som tar mindre plats och ser bättre ut i OS X
+- Förbättringar av GRASS-insticksmodulen och -leverantören
+- Stöd för andra skriftsystem än latinska i böjda etiketter
+- Avsevärt förbättrade och robustare verktyg för rasterkalkylering och georeferering
+- Förbättrat gränssnitt och arbetsflöde för fönstret med datadefinierade etikettegenskaper
 
-![image16](images/entries/db0cb94196fd524d93236131418f6e5f3bbf6f25.webp)
-### Feature: Improved handling of potential project file overwrites
-QGIS 2.10 will now warn you when attempting to save you project if last modification date of a loaded project has changed. This is useful if more than one user or session has the same project file open and are both attempting to save edits to the project file.
+![bild16](images/entries/db0cb94196fd524d93236131418f6e5f3bbf6f25.webp)
+### Funktion: Förbättrad hantering av möjliga överskrivningar av projektfiler
+QGIS 2.10 varnar dig nu när du försöker spara projektet om ändringsdatumet för ett inläst projekt har ändrats. Det är användbart om flera användare eller sessioner har samma projektfil öppen och försöker spara ändringar i den.
 
-**This feature was developed by:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
+**Funktionen utvecklades av** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
 
-![image17](images/entries/c30c07afc9123db564b766339daefe53af3cd348.webp)
-### Feature: New geometry engine
-QGIS 2.10 has a new geometry engine. In general you won\'t see many differences on the user interface yet, but this lays the foundation for a much richer set of geospatial capabilities that we will be able to support in the future. The new implementation supports curved geometry types (so for example you can represent a traffic roundabout as a circle rather than a segmented polygon made to look like a circle) and has backend support for z/m values in geometries. To use curves in QGIS you will need to use PostGIS or a similar datastore that is able to express curvilinear geometries. If you want to have a play you can try a simple exercise like this in your PostGIS database:
+![bild17](images/entries/c30c07afc9123db564b766339daefe53af3cd348.webp)
+### Funktion: Ny geometrimotor
+QGIS 2.10 har en ny geometrimotor. Än så länge märks i regel inte så stor skillnad i gränssnittet, men detta lägger grunden för ett mycket rikare utbud av geografiska funktioner som vi kan stödja framöver. Den nya implementationen stöder böjda geometrityper. En rondell kan till exempel representeras som en cirkel i stället för en segmenterad polygon som ser ut som en cirkel. Den har också stöd för z- och m-värden i underliggande system. För att använda kurvor i QGIS behöver du PostGIS eller ett liknande datalager som kan uttrycka kurvgeometrier. Om du vill prova kan du testa en enkel övning i din PostGIS-databas:
 
     -- Table: curves DROP TABLE curves;
     CREATE TABLE curves (
@@ -98,55 +98,55 @@ QGIS 2.10 has a new geometry engine. In general you won\'t see many differences 
     INSERT INTO curves VALUES ( 1, st_geomfromtext(
        'CURVEPOLYGON(CIRCULARSTRING(1 1,1 2, 2 2, 2 1, 1 1))', 4326), 'test');
     
-Then add the layer `curves` to your project.
+Lägg sedan till lagret `curves` i projektet.
 
-**This feature was developed by:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
+**Funktionen utvecklades av** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [KantonSolothurn, Switzerland](http://www.sogis.ch/)
+**Funktionen finansierades av** [Kanton Solothurn, Schweiz](http://www.sogis.ch/)
 
-![image18](images/entries/4f070e4075b4703edb40d8cb91d5fb527d1d3a93.webp)
+![bild18](images/entries/4f070e4075b4703edb40d8cb91d5fb527d1d3a93.webp)
 ## Analysverktyg
-### Feature: New statistical summary dock widget
-Can display summary statistics (e.g. mean, standard deviation, \...) for a field or expression from a vector layer or selection. This is provided by means of a new dock panel that you can activate from the `View -> Panels -> Statistics` menu. Please note that you will only be able to generate statistics on **vector layers** that have a **numeric column**.
+### Funktion: Ny dockningspanel för statistisk sammanfattning
+Kan visa sammanfattande statistik (till exempel medelvärde, standardavvikelse, ...) för ett fält eller uttryck i ett vektorlager eller ett urval. Funktionen finns i en ny dockningspanel som du kan aktivera via menyn `View -> Panels -> Statistics`. Observera att du bara kan beräkna statistik för **vektorlager** med en **numerisk kolumn**.
 
-![image1](images/entries/7d52fdffac5546ea3f39ee4dac5dbe19f961703a.webp)
-### Feature: Use logarithmic functions in the raster calculator
-The raster calculator (`Raster -> Raster Calculator` in the QGIS menu) is a tool that allows you to perform matrix operations on one or more raster layers. With QGIS 2.10 you can now use `LN` and `LOG10` functions in the raster calculator.
+![bild1](images/entries/7d52fdffac5546ea3f39ee4dac5dbe19f961703a.webp)
+### Funktion: Logaritmiska funktioner i rasterkalkylatorn
+Rasterkalkylatorn (`Raster -> Raster Calculator` i QGIS-menyn) är ett verktyg för att utföra matrisoperationer på ett eller flera rasterlager. I QGIS 2.10 kan du använda funktionerna `LN` och `LOG10` i rasterkalkylatorn.
 
-![image2](images/entries/13c65100ab57ed8f97fa23b08704ca726a7c33da.webp)
-### Feature: New zonal statistics features
-Zonal statistics provide a way to extract aggregate values for the pixels underlying a polygon. The following new features have been added to our zonal statistics tool:
-- you can now select which statistics to calculate
-- extra statistics have been added (median, standard dev, min, max, range, minority, majority and variety)
-- ability to select the raster band to use for statistics extraction
+![bild2](images/entries/13c65100ab57ed8f97fa23b08704ca726a7c33da.webp)
+### Funktion: Nya funktioner för zonal statistik
+Zonal statistik gör det möjligt att beräkna sammanfattande värden för pixlarna under en polygon. Verktyget för zonal statistik har fått följande nya funktioner:
+- du kan nu välja vilken statistik som ska beräknas
+- ytterligare statistik har lagts till (median, standardavvikelse, min, max, variationsbredd, minoritet, majoritet och variation)
+- du kan välja vilket rasterband statistiken ska beräknas från
 
-Note that zonal stats is a \'core plugin\' (a plugin that ships with your QGIS installer), but is disabled by default. You need to enable it in the plugin manager and then a menu entry for zonal statistics will appear in the `Raster` menu.
+Observera att zonstatistik är en ”inbyggd insticksmodul”, alltså en insticksmodul som följer med installationen av QGIS, men det är inaktiverat som standard. Aktivera det i hanteraren för insticksmoduler så visas ett menyalternativ för zonstatistik i menyn `Raster`.
 
-![image3](images/entries/d86b8eb8a72d26a0fcb0bf043c9189e14a4ae125.webp)
-## Datakällor
-### Feature: New browser properties widget
-When using the QGIS Browser dock panels (`View -> Panels -> Browser`), you and now enable a properties widget at the bottom of the file system tree. Any data source that you click on will have its properties shown in this panel. This makes it quick and convenient to see basic information about the dataset you have selected. To toggle the properties view, you should use the `i` icon at the top of the browser panel.
+![bild3](images/entries/d86b8eb8a72d26a0fcb0bf043c9189e14a4ae125.webp)
+## Bläddraren
+### Funktion: Ny egenskapspanel i webbläsaren
+När du använder QGIS dockningsbara bläddrarpaneler (`View -> Panels -> Browser`) kan du nu aktivera en egenskapswidget längst ned i filsystemsträdet. När du klickar på en datakälla visas dess egenskaper i panelen. Det gör det snabbt och enkelt att se grundläggande information om den valda datamängden. Klicka på ikonen `i` överst i bläddrarpanelen för att visa eller dölja egenskaperna.
 
-![image4](images/entries/2f3fed9a32d761418704da2a7da378ba172164da.webp)
-### Feature: New browser icon
-The QGIS Browser is a separate, standalone application that allows you to browse and view the GIS datasets available to you (from your file system, database connections, web service connections etc.) In previous releases of QGIS we used a very similar icon to the QGIS application itself which has been the source of confusion for many users. In order to reduce the likeliness of opening the wrong application, we have created a new icon for QGIS Browser.
+![bild4](images/entries/2f3fed9a32d761418704da2a7da378ba172164da.webp)
+### Funktion: Ny webbläsarikon
+QGIS-bläddraren är ett separat fristående program där du kan bläddra bland och visa tillgängliga GIS-datamängder från filsystemet, databasanslutningar, webbtjänstanslutningar med mera. I tidigare QGIS-versioner använde vi en ikon som var mycket lik själva QGIS-programmets ikon, vilket förvirrade många användare. För att minska risken att öppna fel program har vi skapat en ny ikon för QGIS-bläddraren.
 
-![image5](images/entries/e76e98dffc99404f3cad540c42baebb434a696fe.webp)
-## Datakällor
-### Feature: DXF Export Improvements
-The DXF export was continuously improved in the last three QGIS versions. This version introduces an improved SVG or simple marker to DXF block conversion, fixes a few bugs and issues that resulted in incomplete (unreadable) DXF files. In the Screenshot you can see the original view in QGIS on the left and the rendering of the exported DXF file in Autodesk TrueView on the right.
+![bild5](images/entries/e76e98dffc99404f3cad540c42baebb434a696fe.webp)
+## Dataleverantörer
+### Funktion: Förbättrad DXF-export
+DXF-exporten har förbättrats fortlöpande under de tre senaste QGIS-versionerna. I denna version har konverteringen av SVG-markörer eller enkla markörer till DXF-block förbättrats. Dessutom har några fel som ledde till ofullständiga och oläsliga DXF-filer rättats. På skärmbilden syns originalvyn i QGIS till vänster och den exporterade DXF-filen renderad i Autodesk TrueView till höger.
 
-See also [this article on qgis.ch](http://www.qgis.ch/en/projects/dxf-export) explaining what is supported and what not.
+Se även [den här artikeln på qgis.ch](http://www.qgis.ch/en/projects/dxf-export), som beskriver vad som stöds och vad som inte stöds.
 
-**This feature was developed by:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
+**Funktionen utvecklades av** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
 
-**This feature was funded by:** Communities of Morges, Uster, Vevey and SIGE
+**Den här funktionen finansierades av:** Kommunerna Morges, Uster och Vevey samt SIGE
 
-![image6](images/entries/b5ee8bd7a3412e429782a5e56954dabee05c36ff.webp)
-### Feature: PostGIS provider side expression filters
-In QGIS 2.10 you can now filter features on the database server side. Only supported expressions will be sent to the database. Expressions using unsupported operators or functions will gracefully fallback to local evaluation.
+![bild6](images/entries/b5ee8bd7a3412e429782a5e56954dabee05c36ff.webp)
+### Funktion: Uttrycksfilter hos PostGIS-leverantören
+I QGIS 2.10 kan du nu filtrera objekt på databasservern. Endast uttryck som stöds skickas till databasen. Uttryck med operatorer eller funktioner som saknar stöd utvärderas automatiskt lokalt.
 
-To make use of this feature you need to enable it in `Settings -> Options -> data sources`. If your filter expression is PostgreSQL compliant it will automatically be run on the server side. You can also make use of this feature when using the python API for example when using these calls.
+Aktivera funktionen under `Settings -> Options -> data sources` för att använda den. Om filteruttrycket är kompatibelt med PostgreSQL körs det automatiskt på servern. Du kan också använda funktionen via Python-API:et, till exempel med följande anrop.
 
 `QgsFeatureRequest().setFilterExpression( expression )`
 
@@ -154,159 +154,159 @@ eller
 
 `QgsVectorLayer::getFeatures( expression )`
 
-![image7](images/entries/4d4076579ecc0b5aace30fa2743f616a9b691a02.webp)
-## Data management
-### Feature: Virtual fields are now updatable
-Prior to version 2.8 you had to delete and recreate virtual fields if you wanted to change the expression for calculating the virtual field. In 2.10 you can now go to the `Fields` tab and press the small `Expression` button to open the expression editor and update the expression used for the virtual field.
+![bild7](images/entries/4d4076579ecc0b5aace30fa2743f616a9b691a02.webp)
+## Datahantering
+### Funktion: Virtuella fält kan nu uppdateras
+Före version 2.8 behövde du ta bort och återskapa virtuella fält om du ville ändra uttrycket som beräknar fältet. I 2.10 kan du gå till fliken `Fält` och trycka på den lilla knappen `Uttryck` för att öppna uttrycksredigeraren och uppdatera uttrycket för det virtuella fältet.
 
-**This feature was developed by:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
+**Funktionen utvecklades av** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
 
-**This feature was funded by:** [City of Uster, Switzerland](http://gis.uster.ch/)
+**Funktionen finansierades av** [Staden Uster, Schweiz](http://gis.uster.ch/)
 
-![image8](images/entries/f45d5a4447f28d96a2c5c4cc6c27b84285096a02.webp)
-### Feature: Line edit with auto-completer for ValueRelation edit widget
-The value relation edit widget for vector layers (`Layer -> Properties -> Fields -> Edit Widget -> Value Relation`) can now be set to autocomplete as you start typing in the input box it creates on the feature form.
+![bild8](images/entries/f45d5a4447f28d96a2c5c4cc6c27b84285096a02.webp)
+### Funktion: Textrad med automatisk komplettering för redigeringsverktyget ValueRelation
+Redigeringswidgeten för värderelationer i vektorlager (`Layer -> Properties -> Fields -> Edit Widget -> Value Relation`) kan nu ställas in för automatisk komplettering när du börjar skriva i inmatningsrutan som den skapar i objektformuläret.
 
-![image9](images/entries/4610dc0ab64a85ae020aeb22b4cbfcc8d45d0df3.webp)
-### Feature: Improvements to DB Manager
-There are two new features in the DB Manager :
+![bild9](images/entries/4610dc0ab64a85ae020aeb22b4cbfcc8d45d0df3.webp)
+### Funktion: Förbättringar av DB Manager
+DB Manager har två nya funktioner:
 
-**Query as layer does not need a unique integer column anymore**
+**Frågor som lager kräver inte längre en unik heltalskolumn**
 
-A column with unique integer column is not needed anymore to load an SQL query as a QGIS layer. An auto-incremented value will be used in place.
+Du behöver inte längre en kolumn med unika heltal för att läsa in en SQL-fråga som ett QGIS-lager. I stället används ett automatiskt uppräknat värde.
 
-**Integration of an SQL query builder**
+**Integrerad SQL-frågebyggare**
 
-A new window in DB Manager helps the creation of SQL queries by means of widgets where table names, column names and functions can be selected by the user. It has been ported from the QSpatialite plugin and works for PostGIS and Spatialite providers.
+Ett nytt fönster i DB Manager gör det enklare att skapa SQL-frågor. Där kan du välja tabellnamn, kolumnnamn och funktioner med olika kontroller. Funktionen har porterats från insticksmodulen QSpatialite och fungerar för PostGIS- och SpatiaLite-leverantörer.
 
-**These features were funded by**: MEDDE (French Ministry of Sustainable Development)
+**Dessa funktioner finansierades av**: MEDDE (Frankrikes ministerium för hållbar utveckling)
 
-**These features were developed by**: Hugo Mercier / Oslandia
+**Dessa funktioner utvecklades av**: Hugo Mercier / Oslandia
 
-![image10](images/entries/f5ad9f81ac37ff4dcfa754f83d23c2700ad4c9f8.webp)
-### Feature: Filter chaining for relation reference widget
-To select linked entries from other tables one can use the relation reference widgets. One can either select elements graphically by selecting them in the map, if the linked feature has a geometry attached or choose an element by the linked id. To facilitate the non-spatial selection it is now possible to narrow the available options with filters (chained or unchained). If the filters are unchained their choices are combined with \"AND\" to define the available options. If chained is checked, a drill-down mode for the filters is activated so each filter only shows the entries which correspond to the previous filter. This is useful for selecting from hierarchical data like City -\> Street -\> Number.
+![bild10](images/entries/f5ad9f81ac37ff4dcfa754f83d23c2700ad4c9f8.webp)
+### Funktion: Kedjade filter för relationsreferensverktyget
+Med widgetar för relationsreferenser kan du välja kopplade poster från andra tabeller. Du kan välja objekt grafiskt i kartan om det kopplade objektet har en geometri, eller välja det via dess ID. För att underlätta val utan geografisk information kan du nu begränsa alternativen med filter som kan vara kedjade eller okedjade. Om filtren är okedjade kombineras valen med ”AND” för att bestämma tillgängliga alternativ. Om du markerar alternativet för kedjning aktiveras stegvis filtrering så att varje filter bara visar poster som motsvarar föregående filter. Det är användbart för hierarkiska data som stad -> gata -> nummer.
 
-**This feature was developed by:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
+**Funktionen utvecklades av** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
 
-**This feature was funded by:** [SIGE](http://www.sige.ch/)
+**Funktionen finansierades av:** [SIGE](http://www.sige.ch/)
 
-![image11](images/entries/fd0d2e726135033e8e5a61b8a718535074a2ac0c.webp)
+![bild11](images/entries/fd0d2e726135033e8e5a61b8a718535074a2ac0c.webp)
 ## Diagram
-### Feature: Diagram improvements
-The diagram functionality in QGIS allows you to overlay small pie charts or histograms over features on the map. In this release we have made the following improvements to diagramming support:
-- Diagrams can be disabled without losing settings
-- Add checkbox to always show diagrams for a layer
-- Diagrams user interface has been refreshed to simplify the dialog and make it more user friendly
-- Diagram classes are now shown in the layer\'s legend
+### Funktion: Förbättrade diagram
+Med QGIS diagramfunktion kan du lägga små cirkeldiagram eller histogram över objekt i kartan. I denna utgåva har vi gjort följande förbättringar av diagramstödet:
+- Diagram kan inaktiveras utan att inställningarna går förlorade
+- Lägg till en kryssruta för att alltid visa diagram för ett lager
+- Diagrammens gränssnitt har uppdaterats för att förenkla dialogrutan och göra den mer lättanvänd
+- Diagramklasser visas nu i lagrets teckenförklaring
 
-![image12](images/entries/cc5753de0538c89e3231f18c7ce62c7bc0afa5e8.webp)
-## Digitising
-### Feature: Improved geometry rotation tool
-The geometry rotation tool is an advanced digitising tool that allows you to arbitrarily rotate a feature\'s geometry. The following improvements have been made to the rotation tool:
-- you can now use numerical input in rotation map tool
-- you can use a combo box to set the angles
-- added support for snapping to angles (directly enabled when `using`shift + click\`\`)
-- rotation anchor is defined on `CTRL+click` and not on mouse move
+![bild12](images/entries/cc5753de0538c89e3231f18c7ce62c7bc0afa5e8.webp)
+## Digitalisering
+### Funktion: Förbättrat verktyg för geometrisk rotation
+Verktyget för geometrirotation är ett avancerat digitaliseringsverktyg som låter dig rotera ett objekts geometri fritt. Följande förbättringar har gjorts i rotationsverktyget:
+- du kan nu ange numeriska värden i kartverktyget för rotation
+- du kan använda en kombinationsruta för att ange vinklarna
+- stöd har lagts till för fästning vid vinklar (aktiveras direkt med `Skift + klick`)
+- rotationsankaret anges med `Ctrl+klick` och inte när musen flyttas
 
-![image13](images/entries/7ff32dd8c7ead358f9ffab4576dff33503154eb2.webp)
+![bild13](images/entries/7ff32dd8c7ead358f9ffab4576dff33503154eb2.webp)
 ## Etikettering
-### Feature: \"Follow point\" alignment for multiline labels
-When set to this mode, text alignment for labels are dependent on the final placement of the label relative to the point. Eg, if the label is placed to the left of the point then the label will be right aligned, and if it is placed to the right of the point then the label will be left aligned. This greatly improves the appearance of multiline labels for point layers.
+### Funktion: Justeringen ”Follow point” för flerradiga etiketter
+I det här läget beror textjusteringen på var etiketten till slut placeras i förhållande till punkten. Om etiketten till exempel placeras till vänster om punkten högerjusteras den. Till höger om punkten vänsterjusteras den. Det förbättrar utseendet på flerradiga etiketter för punktlager.
 
-![image19](images/entries/851e7234a9509e2452dee69939d9de933a8bb90a.webp)
-## Kartkomponerare
-### Feature: Add scalebar sizing mode to fit a desired scalebar width
-In previous QGISversions it was hard to use graphical scalebars when the range of potential scales was big. The scalebar would either be quickly too wide or too narrow and one had to manually adapt the segment sizes (units per segment) after each scale change. It also meant that graphical scalebars couldn\'t be really used in Atlas serial printing or with QGISserver when the final map scale was unknown. With QGIS2.10 one can now set min/max sizes for one segment length in mm and QGISwould automatically adapt the units per segment while still keeping round values.
+![bild19](images/entries/851e7234a9509e2452dee69939d9de933a8bb90a.webp)
+## Kartlayout
+### Funktion: Lägg till ett storleksläge som anpassar skalstocken till önskad bredd
+I tidigare QGIS-versioner var det svårt att använda grafiska skalstockar när de möjliga skalorna varierade mycket. Skalstocken blev lätt för bred eller för smal och segmentstorleken (enheter per segment) behövde justeras manuellt efter varje skaländring. Det innebar också att grafiska skalstockar knappast gick att använda vid serieutskrift med Atlas eller med QGIS Server när den slutliga kartskalan var okänd. I QGIS 2.10 kan du ange minimi- och maximistorlek i millimeter för ett segment. QGIS anpassar då automatiskt antalet enheter per segment och behåller samtidigt jämna värden.
 
-Don\'t forget to also set the alignment of the scalebar, esp. if you want it to be centered or right-aligned!
+Glöm inte att också ange skalstockens justering, särskilt om du vill centrera eller högerjustera den!
 
-**This feature was developed by:** [Sandro Mani (Sourcepole AG)](http://www.sourcepole.ch/)
+**Funktionen utvecklades av:** [Sandro Mani (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Kanton Glarus, Switzerland](http://geo.gl.ch/)
+**Funktionen finansierades av:** [Kanton Glarus, Schweiz](http://geo.gl.ch/)
 
-![image20](images/entries/d435d4f94cf3d70a97c8d373aa08c28f8685defd.webp)
-## Programmability
-### Feature: Improvements for programmers
-We have made a number of changes and improvements that will be of interest to developers:
-- We have upped the minimum requirement for Qt4 to version 4.8. Qt4 is one of the main C++ toolkits / libraries we use to create QGIS.
-- New `QgsStatisticalSummary` class for calculating statistics from a list of numbers.
-- Allow changing vector layer data source.
-- Implicit sharing of classes : `QgsField`, `QgsFields`, `QgsDataDefined`, `QgsFeature`, `QgsGeometry`.
-- Plugins can now create their own entries in the browser widget with two new classes : `QgsDataItemProvider` and `QgsDataItemProviderRegistry`.
+![bild20](images/entries/d435d4f94cf3d70a97c8d373aa08c28f8685defd.webp)
+## Programmerbarhet
+### Funktion: Förbättringar för programmerare
+Vi har gjort ett antal ändringar och förbättringar som kan vara av intresse för utvecklare:
+- Vi har höjt minimikravet för Qt4 till version 4.8. Qt4 är ett av de huvudsakliga C++-verktygspaket som vi använder för att skapa QGIS.
+- Den nya klassen `QgsStatisticalSummary` beräknar statistik från en lista med tal.
+- Gör det möjligt att ändra datakälla för vektorlager.
+- Implicit delning av klasserna `QgsField`, `QgsFields`, `QgsDataDefined`, `QgsFeature`, `QgsGeometry`.
+- Insticksmoduler kan nu skapa egna poster i webbläsarwidgeten med de två nya klasserna `QgsDataItemProvider` och `QgsDataItemProviderRegistry`.
 
-![image21](images/entries/c702d89260cbab35323c052a15ab5c5728fc7115.webp)
+![bild21](images/entries/c702d89260cbab35323c052a15ab5c5728fc7115.webp)
 ## QGIS Server
-### Feature: Support for tolerance parameter in WMS GetFeatureInfo requests
-When using WMS layers served by QGIS Server, you can now specify the tolerance for how far from the click origin GetFeatureInfo requests should be considered. This is important for mobile devices where it is harder to exactly point to features. Before this new feature, it was practically impossible to identify point or line features on a mobile device with QGIS server. You can add the following parameters to your GetFeatureInfo requests:
+### Funktion: Stöd för toleransparametern i WMS GetFeatureInfo-begäranden
+När du använder WMS-lager från QGIS Server kan du nu ange hur långt från klickpunkten ett GetFeatureInfo-anrop ska söka efter objekt. Det är viktigt för mobila enheter där det är svårare att träffa objekten exakt. Före denna funktion var det praktiskt taget omöjligt att identifiera punkt- eller linjeobjekt på en mobil enhet med QGIS Server. Du kan lägga till följande parametrar i dina GetFeatureInfo-anrop:
 
 FI_POINT_TOLERANCE=16&FI_LINE_TOLERANCE=8&FI_POLYGON_TOLERANCE=4
 
-and change the tolerance values (in pixels) to suit your needs.
+och ändra toleransvärdena (i pixlar) efter dina behov.
 
-**This feature was developed by:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
+**Funktionen utvecklades av** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [City of Uster, Switzerland](http://gis.uster.ch/)
+**Funktionen finansierades av** [Staden Uster, Schweiz](http://gis.uster.ch/)
 
-![image22](images/entries/29470cc51906dffe3a96d3e17a7e8c83b4504a18.webp)
-## Symbologi
-### Feature: Match categories to existing styles
-Add options under categorised renderer advanced menu to set categories to symbols with a matching name from the style library or an XML style file.
+![bild22](images/entries/29470cc51906dffe3a96d3e17a7e8c83b4504a18.webp)
+## Symbolik
+### Funktion: Matcha kategorier mot befintliga stilar
+Lägg till alternativ på den kategoriserade renderarens avancerade meny för att tilldela kategorier symboler med samma namn från stilbiblioteket eller en XML-stilfil.
 
-![image23](images/entries/c3fe0d0389c267271cbd47b8c44f52ac079961d7.webp)
-### Feature: Vary symbol sizes using the graduated renderer
-Renderers are the subsystem of QGIS that allow you to create rich cartographical representations of your data. A graduated renderer varies the symbology based on a continuously changing value in a vector layer. In previous versions of QGIS you could only vary the colour (e.g. by using a colour along a colour ramp). In QGIS 2.10, the graduated symbol renderer now allows you to to vary size *or* the colour. For point layers you can vary the point size, for lines you can vary the line width. Polygon layers retain only the ability to vary by colour, line width is not yet supported.
+![bild23](images/entries/c3fe0d0389c267271cbd47b8c44f52ac079961d7.webp)
+### Funktion: Variera symbolstorlekar med graderad rendering
+Renderare är den del av QGIS som låter dig skapa innehållsrika kartografiska representationer av dina data. En graderad renderare varierar symboliken utifrån ett kontinuerligt varierande värde i ett vektorlager. I tidigare QGIS-versioner kunde du bara variera färgen, till exempel med hjälp av en färgramp. I QGIS 2.10 kan den graderade symbolrenderaren nu variera storleken *eller* färgen. För punktlager kan du variera punktstorleken och för linjer kan du variera linjebredden. För polygonlager går det fortfarande bara att variera färgen. Stöd för varierande linjebredd saknas ännu.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Funktionen utvecklades av:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Funktionen finansierades av:** [Agence de l’eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
-![image24](images/entries/1d170efe9ca0c76e971cfe0f1d0adb7c4e14f08f.webp)
-### Feature: New option for preventing the automatic clipping of features to the map extent
-This option (located under the symbol advanced menu) disables the automatic clipping of lines/polygons to the canvas extent. In some cases this clipping results in unfavourable symbology (eg centroid fills where the centroid must always be the actual feature\'s centroid).
+![bild24](images/entries/1d170efe9ca0c76e971cfe0f1d0adb7c4e14f08f.webp)
+### Funktion: Nytt alternativ för att förhindra automatisk beskärning av objekt till kartans utbredning
+Det här alternativet, som finns i symbolens avancerade meny, inaktiverar automatisk beskärning av linjer och polygoner till kartdukens utbredning. I vissa fall ger beskärningen olämplig symbolik, till exempel vid fyllning med centroider där centroiden alltid måste vara det faktiska objektets centroid.
 
-![image25](images/entries/ecd30b6893fd93d65c95df8f069cc3c3e0fff7be.webp)
-### Feature: Size scale and rotation have been removed from the advanced menu
-We have removed `SizeScale` and `Rotation` from `` `Layer -> Properties -> Symbology tab -> Advanced Menu ``. You should rather set rotation on a *per-symbol layer basis* using an expression or field. The expressions used in old projects are converted to symbol level **data defined size and angle** properties.
+![bild25](images/entries/ecd30b6893fd93d65c95df8f069cc3c3e0fff7be.webp)
+### Funktion: Storleksskala och rotation har tagits bort från den avancerade menyn
+Vi har tagit bort `SizeScale` och `Rotation` från `Layer -> Properties -> Symbology tab -> Advanced Menu`. Ange i stället rotationen för varje symbollager med ett uttryck eller fält. Uttrycken i äldre projekt konverteras till egenskaperna **datadefinierad storlek och vinkel** på symbolnivå.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Funktionen utvecklades av:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Funktionen finansierades av:** [Agence de l’eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
-![image26](images/entries/2e02fb11f0f967b1ea17331d9af3d5a22a63fed1.webp)
-### Feature: Data defined properties for font marker
-Most properties of the font marker can now be data defined, including marker size, rotation and character.
+![bild26](images/entries/2e02fb11f0f967b1ea17331d9af3d5a22a63fed1.webp)
+### Funktion: Datadefinierade egenskaper för teckenmarkör
+De flesta egenskaper för teckenmarkören kan nu definieras med data, bland annat markörens storlek, rotation och tecken.
 
-![image27](images/entries/9ffd9d3284adcc85d6434f0b97f2db8974a7f647.webp)
-### Feature: Visualise and modify the graduated renderer using a histogram
-A new histogram tab has been added to the graduated renderer, which shows an interactive histogram of the values from the assigned field or expression. Class breaks can be moved or added using the histogram.
+![bild27](images/entries/9ffd9d3284adcc85d6434f0b97f2db8974a7f647.webp)
+### Funktion: Visa och ändra graderad rendering med ett histogram
+Den graderade renderaren har fått en ny histogramflik som visar ett interaktivt histogram över värdena från det angivna fältet eller uttrycket. Med histogrammet kan du flytta eller lägga till klassgränser.
 
-**This feature was funded by:** [ADUGA](http://www.aduga.org)
+**Funktionen finansierades av:** [ADUGA](http://www.aduga.org)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image28](images/entries/b519e61b5b50de563203adf8ef35a7c037536332.webp)
-### Feature: Size, rotation and stroke-width expressions at the symbollist level
-Size and Rotation can be defined by an expression for all symbol levels composing a marker. Width can be defined by an expression for all symbols composing a line.
+![bild28](images/entries/b519e61b5b50de563203adf8ef35a7c037536332.webp)
+### Funktion: Uttryck för storlek, rotation och linjebredd på symbollistnivå
+Storlek och rotation kan definieras med ett uttryck för alla symbollager som bygger upp en markör. Bredden kan definieras med ett uttryck för alla symboler som bygger upp en linje.
 
-For symbols, a legend is generated for varying sizes. This allows multivariate analysis legend in the case of classified/graduated colors.
+För symboler skapas en teckenförklaring med varierande storlekar. Det möjliggör en teckenförklaring för multivariat analys vid klassificerade eller graderade färger.
 
-An assistant, with preview, is accessible through the data defined button to help the user define the size expression. Three methods are available: Flannery, Area and Radius.
+En guide med förhandsgranskning kan öppnas via knappen för datadefinierade egenskaper och hjälper användaren att definiera storleksuttrycket. Tre metoder finns: Flannery, Area och Radius.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Funktionen utvecklades av:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Funktionen finansierades av:** [Agence de l’eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
-![image29](images/entries/30f4392583400a0ed2fbdae3468265b91f39e675.webp)
-### Feature: Live layer effects for layers and symbol layers
-Live layer effects add to the already extensive cartographic capabilities of QGIS by adding the ability to add various render effects into the render chain. With live effects you can do things like placing drop shadows under your symbol, skewing and shearing the rendered symbol. You can also layer these effects one on top of each other and set whether the effect should be progressive (i.e. apply itself to the rendered state thus far) or discrete (by re-injecting the source geometry back into the render chain).
+![bild29](images/entries/30f4392583400a0ed2fbdae3468265b91f39e675.webp)
+### Funktion: Direktuppdaterade effekter för lager och symbollager
+Direkta lagereffekter utökar QGIS redan omfattande kartografiska möjligheter genom att låta dig lägga till olika renderingseffekter i renderingskedjan. Med effekterna kan du till exempel lägga skuggor under symbolen, skeva eller skjuva den renderade symbolen. Du kan också lägga effekterna ovanpå varandra och ange om en effekt ska vara fortlöpande (tillämpas på det hittills renderade resultatet) eller fristående (genom att källgeometrin förs in i renderingskedjan igen).
 
-**Note**: This is functionality for advanced users and we should note that overuse of this feature can significantly slow down render times, so you may want to consider having different symbology profiles for your layer - one for generation of production quality maps and one for draft mode.
+**Obs!**: Funktionen är avsedd för avancerade användare. Om den används för mycket kan renderingen bli avsevärt långsammare. Överväg därför att ha olika symbolikprofiler för lagret, en för kartor med produktionskvalitet och en för utkast.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [a crowd-funding initiative](https://www.kickstarter.com/projects/41633306/a-christmas-gift-for-qgis-live-layer-effects-for-q)
+**Funktionen finansierades av:** [ett gräsrotsfinansierat initiativ](https://www.kickstarter.com/projects/41633306/a-christmas-gift-for-qgis-live-layer-effects-for-q)
 
-![image30](images/entries/2ce331bd884c14764989c1bc5e3c4d1f80ec588c.webp)
+![bild30](images/entries/2ce331bd884c14764989c1bc5e3c4d1f80ec588c.webp)
 
 {{<content-end >}}

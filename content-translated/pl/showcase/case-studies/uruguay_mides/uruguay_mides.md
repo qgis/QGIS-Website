@@ -14,11 +14,11 @@ Od czasu umocnienia struktur Departamentu Geografii w 2012 roku staramy się wyk
 
 Organizacja takich prac terenowych wymagała wykorzystania pakietów statystycznych do zarządzania powstałą bazą danych, a także intensywnego korzystania z GIS do organizowania wyjazdów w teren i nadawania georeferencji zebranym danym.
 
-![QGIS at work: identifying houses on informal settlements to implement fieldwork](./images/uruguay_mides1.png){.align-center}
+![QGIS w praktyce: identyfikacja domów na nieformalnych osiedlach na potrzeby prac terenowych](./images/uruguay_mides1.png){.align-center}
 
 Choć na początku prac wdrożono oprogramowanie własnościowe, rozwój samych zadań stopniowo wymuszał zastąpienie go otwartym oprogramowaniem. W miarę postępującej informatyzacji całego procesu — obejmującej wdrożenie silnika przepływu pracy i geoprzestrzennej bazy danych PostGIS — wymagania licencyjne i korzyści oferowane przez wolne i otwarte oprogramowanie (FOSS) zachęciły nas do zmiany. W ten sposób, w miarę doskonalenia projektu QGIS (mniej błędów i więcej funkcji), mogliśmy zaspokajać nasze potrzeby za pomocą QGIS. Narzędzia powiązane z PostGIS pozwoliły zespołowi szybko koordynować zadania niezbędne do organizacji codziennych wyjazdów w teren, a także późniejsze analizy danych zebranych podczas prac terenowych, wkrótce po ich pozyskaniu i digitalizacji.
 
-![QGIS at work: Montevideo, Uruguay's capital and most populated city, overlayed with PostGIS layer showing to-do visits (mostly composed of socially vulnerable households, in the outskirts of the city)](./images/uruguay_mides2.png){.align-center}
+![QGIS w praktyce: Montevideo, stolica i najludniejsze miasto Urugwaju, z nałożoną warstwą PostGIS przedstawiającą wizyty do przeprowadzenia (głównie w gospodarstwach domowych w trudnej sytuacji społecznej, na obrzeżach miasta)](./images/uruguay_mides2.png){.align-center}
 
 Oprócz zarządzania informacjami i prowadzenia prac terenowych stale korzystamy z typowych narzędzi geoprzestrzennych QGIS do tworzenia map tematycznych i wykonywania analiz przestrzennych. Te ostatnie dotyczą zarówno danych pozyskiwanych podczas prac terenowych, jak i informacji z innych programów ministerstwa, a często służą nawet wsparciu projektów międzyinstytucjonalnych. Dzięki [\"qgis2web\"](https://plugins.qgis.org/plugins/qgis2web/) mogliśmy tworzyć interaktywne mapy, które stały się głównym sposobem przekazywania wyników takich badań. Pozwalają one pracownikom innych programów i instytucji łatwo i skutecznie zarządzać większą ilością informacji niż za pomocą zbioru map statycznych, nawet jeśli osoby te nie są przyzwyczajone do odczytywania danych przestrzennych.
 ## Wnioski

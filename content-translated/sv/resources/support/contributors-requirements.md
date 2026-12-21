@@ -8,30 +8,30 @@ type: page
 ---
 {{<content-start >}}
 # Krav på bidragsgivare
-## Requirements for new contributors
-We welcome new contributors to our community - we want you to use QGIS as a platform for doing your work - and we believe that QGIS is a great platform for that. In order to contribute code, patches, or documentation to the QGIS project, all developers/team members must:
-- Abide by the [Social Contract](#social-contract).
-- Be familiar with the development process and the reference material available in the [Developers Guide for QGIS](https://docs.qgis.org/testing/en/docs/developers_guide/index.html), and the [CODING document](https://github.com/qgis/QGIS/blob/master/CONTRIBUTING.md) in the root of the QGIS Sources.
-- Ensure that all code committed to the repository is unencumbered and compatible with the [QGIS license]({{< relref "license" >}}), GNU Public License (GPL) Version 2 or any later version.
-- Not use or include any code that will cause a trademark or patent infringement. If you are unsure, ask on the [developer mailing list]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) or contact a [Project Steering Committee]({{< relref "community/organisation/#project-steering-committee" >}}) member.
-- Join the [qgis-developer mailing list]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) and contribute to discussions
-- These requirements apply to both developers desiring commit privileges and those that submit patches.
-- Read and agree to the [Code of Conduct]({{< relref "conduct" >}}).
-- Read and agree to the [Coding Standards](https://docs.qgis.org/testing/en/docs/developers_guide/codingstandards.html).
-- Read and agree to the [Diversity statement]({{< relref "diversity" >}}).
-- Agree to these requirements by sending an email to the [qgis-developer mailing list]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) stating agreement.
+## Krav på nya bidragsgivare
+Vi välkomnar nya bidragsgivare till gemenskapen och vill att ni använder QGIS som plattform för ert arbete. Vi anser att QGIS är en utmärkt plattform för det. För att bidra med kod, korrigeringar eller dokumentation till QGIS-projektet måste alla utvecklare och teammedlemmar
+- Följa [det sociala kontraktet](#social-contract).
+- Känna till utvecklingsprocessen och referensmaterialet i [QGIS utvecklarhandbok](https://docs.qgis.org/testing/en/docs/developers_guide/index.html) samt [kodningsdokumentet](https://github.com/qgis/QGIS/blob/master/CONTRIBUTING.md) i QGIS-källkodens rotkatalog.
+- Se till att all kod som checkas in i arkivet är fri från inskränkningar och förenlig med [QGIS licens]({{< relref "license" >}}), GNU Public License (GPL) version 2 eller senare.
+- Inte använda eller inkludera kod som medför intrång i varumärken eller patent. Fråga vid osäkerhet på [utvecklarnas e-postlista]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) eller kontakta en medlem i [projektets styrgrupp]({{< relref "community/organisation/#project-steering-committee" >}}).
+- Gå med i [qgis-developers e-postlista]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) och delta i diskussionerna
+- Kraven gäller både utvecklare som vill ha incheckningsrättigheter och dem som skickar korrigeringar.
+- Läsa och godkänna [uppförandekoden]({{< relref "conduct" >}}).
+- Läsa och godkänna [kodningsstandarderna](https://docs.qgis.org/testing/en/docs/developers_guide/codingstandards.html).
+- Läsa och godkänna [mångfaldsdeklarationen]({{< relref "diversity" >}}).
+- Godkänna kraven genom att skicka ett e-postmeddelande till [qgis-developer-listan]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) där du anger att du godkänner dem.
 
-## Social Contract
-QGIS is a collaborative project. As an open source project we hope for and encourage participation and code contributions from interested parties. However in order to maintain high standards we encourage you to participate in the project according to the following social contract:
-- To be polite to all members of the project
-- To ensure any code you submit via a patch or commit to source control is properly documented
-- To ensure any code you submit via a patch or commit to source control is compliant with our CodingStandards
-- Not to submit any code without having permission to submit that code
-- Not to submit any code that violates the GNU Public License
-- To follow the [Contributor Requirements](#contributor-requirements) mentioned above
-- To ensure (to the best of your ability) that any commits you make to git leave the repository in a compilable state
-- To ensure that any new class added to the source is accompanied by a test unit
-- To carry out appropriate tests before committing new code to the repository
-- To smile, laugh and crack a joke once in a while - we are all here to have fun!
+## Socialt kontrakt
+QGIS är ett samarbetsprojekt med öppen källkod. Vi hoppas att intresserade deltar och bidrar med kod. För att upprätthålla en hög standard uppmuntrar vi dig att delta enligt följande sociala kontrakt:
+- Var artig mot alla i projektet
+- Se till att all kod du skickar som korrigering eller checkar in i versionshanteringen är ordentligt dokumenterad
+- Se till att all kod du skickar som korrigering eller checkar in följer våra kodningsstandarder
+- Skicka ingen kod utan tillstånd att skicka den
+- Skicka ingen kod som bryter mot GNU Public License
+- Följ de [krav på bidragsgivare](#contributor-requirements) som nämns ovan
+- Se så långt det är möjligt till att dina incheckningar i Git lämnar arkivet i ett kompilerbart skick
+- Se till att varje ny klass i källkoden åtföljs av ett enhetstest
+- Kör lämpliga tester innan du checkar in ny kod i arkivet
+- Le, skratta och dra ett skämt då och då – vi är här för att ha roligt!
 
 {{<content-end >}}

@@ -553,7 +553,7 @@ Tę funkcję opracował [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Funkcja: Synchronizacja obrotu elementów znaczników z mapami
 Umożliwia to tworzenie strzałek północy z symboli znaczników i udostępnia te same ustawienia co w przypadku elementów obrazów pełniących funkcję strzałek północy.
 
-When a marker acts as a north arrow, the map rotation is ADDED to any existing marker symbol rotation (e.g. if you have to rotate the triangle marker 90% to get it pointing straight up, it will still work nicely in north arrow mode!)
+Gdy znacznik pełni funkcję strzałki północy, obrót mapy jest DODAWANY do istniejącego obrotu symbolu znacznika (np. jeśli trzeba obrócić znacznik trójkąta o 90%, aby wskazywał pionowo w górę, nadal będzie on prawidłowo działać w trybie strzałki północy!)
 
 ![obraz58](images/entries/78468312-2c2b0400-775a-11ea-926e-2acf7ec15aa4.webp)
 

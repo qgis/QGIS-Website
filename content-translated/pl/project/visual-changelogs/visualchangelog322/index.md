@@ -479,225 +479,225 @@ Wynikowe warstwy rastrowe można wykorzystywać w dalszych operacjach analityczn
 
 Tę funkcję opracował [Francesco Bursi](https://github.com/Franc-Brs)
 ## Processing
-### Feature: Annotation layer parameter type for processing
-An annotation layer parameter type has been added to the QGIS Processing Framework, which includes a new algorithm for converting main annotation layer items to secondary annotation layers. This is useful for moving items created in the main layer to a secondary layer, so that the item placement can be adjusted within the layer stack.
+### Funkcja: Typ parametru warstwy adnotacji w przetwarzaniu
+Do środowiska przetwarzania QGIS dodano typ parametru warstwy adnotacji oraz nowy algorytm do przekształcania elementów głównej warstwy adnotacji w dodatkowe warstwy adnotacji. Przydaje się to do przenoszenia elementów utworzonych w warstwie głównej do warstwy dodatkowej, co pozwala dostosować ich położenie w stosie warstw.
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Add a POST option to the FileDownloader processing algorithm
-Add a choice between performing GET or POST requests when downloading a file using the FileDownloader processing tool.
+### Funkcja: Dodanie opcji POST do algorytmu przetwarzania FileDownloader
+Dodano możliwość wyboru między żądaniami GET a POST podczas pobierania pliku za pomocą narzędzia przetwarzania FileDownloader.
 
-If the POST parameter is specified, some DATA can be added in the query.
+Jeśli określono parametr POST, do zapytania można dodać dane DATA.
 
-This is useful in many contexts, such as for sending longer requests to the Overpass API using POST to download OSM data.
+Przydaje się to w wielu sytuacjach, na przykład do wysyłania dłuższych żądań do API Overpass metodą POST w celu pobrania danych OSM.
 
-![image35](images/entries/89bee20177cb03e453300ae291ae879649e963ab.webp)
+![obraz35](images/entries/89bee20177cb03e453300ae291ae879649e963ab.webp)
 
 Tę funkcję sfinansowała firma [3Liz](https://www.3liz.com)
 
-This feature was developed by [Étienne Trimaille](https://github.com/Gustry)
-### Feature: Add new \"Select within distance\" and \"Extract within distance\" algorithms
-New algorithms have been provided which allow users to select or extract features from one layer which are within a certain distance of features from another reference layer.
+Tę funkcję opracował [Étienne Trimaille](https://github.com/Gustry)
+### Funkcja: Dodanie nowych algorytmów \"Zaznacz w zasięgu odległości\" i \"Wyodrębnij w zasięgu odległości\"
+Udostępniono nowe algorytmy, które umożliwiają użytkownikom zaznaczanie lub wyodrębnianie obiektów z jednej warstwy, znajdujących się w określonej odległości od obiektów z innej warstwy odniesienia.
 
-The distance checking is heavily optimized, using spatial indices to restrict the number of features retrieved, and also automatically handling off the check to the database server for layers using the PostGIS provider.
+Sprawdzanie odległości jest znacznie zoptymalizowane: wykorzystuje indeksy przestrzenne do ograniczenia liczby pobieranych obiektów, a w przypadku warstw korzystających z dostawcy danych PostGIS automatycznie przekazuje sprawdzanie serwerowi bazy danych.
 
-Additionally, the distance parameter may be a data-defined. property
+Ponadto parametr odległości może być właściwością opartą na danych.
 
-This feature was funded by QTIBIA Engineering
+Tę funkcję sfinansowała firma QTIBIA Engineering
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Point cloud parameter for Processing
-A new point cloud parameter has been added to the QGIS Processing. Framework. this allows for the filtering of point cloud layers in the map layer and multiple layers parameters. This opens the door for native point cloud algorithms and improves point cloud support for 3rd party providers.
+### Funkcja: Parametr chmury punktów w narzędziach przetwarzania
+Do środowiska przetwarzania QGIS dodano nowy parametr chmury punktów. Umożliwia on filtrowanie warstw chmur punktów w parametrach warstwy mapy i wielu warstw. Otwiera to drogę do natywnych algorytmów przetwarzania chmur punktów i poprawia obsługę chmur punktów u zewnętrznych dostawców algorytmów.
 
-This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
-### Feature: Remove the GPS importer plugin
-The last of the GPS tools functionality has been ported to three new processing algorithms, namely:
+Tę funkcję opracował [Alexander Bruy](https://github.com/alexbruy)
+### Funkcja: Usunięcie wtyczki importera GPS
+Pozostałe funkcje narzędzi GPS przeniesiono do trzech nowych algorytmów przetwarzania, a mianowicie:
 - Konwertuj dane GPS
 - Prześlij dane GPS do odbiornika
 - Pobierz dane GPS z odbiornika
 
-As a result, the GPS importer plugin has been made redundant and has been completely removed from QGIS.
+W rezultacie wtyczka importera GPS stała się zbędna i została całkowicie usunięta z QGIS.
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Convert GPX feature type processing algorithm
-The Convert GPX feature type tool has been ported from the GPS tools to a new processing algorithm, which uses the GPSBabel tool to convert GPX features from one type to another (e.g. converting all waypoint features to a route feature).
+### Funkcja: Algorytm przetwarzania „Konwertuj typ obiektów GPX”
+Narzędzie „Konwertuj typ obiektów GPX” przeniesiono z narzędzi GPS do nowego algorytmu przetwarzania, który wykorzystuje narzędzie GPSBabel do konwersji obiektów GPX z jednego typu na inny (np. do konwersji wszystkich punktów nawigacyjnych na obiekt trasy).
 
-It is designed as a drop-in replacement for workflows which previously used this functionality from the GPS tools plugin, but with all the benefits and improvements that come automatically from being a part of of the QGIS Processing Framework.
+Zaprojektowano go jako bezpośredni zamiennik w schematach pracy, które wcześniej korzystały z tej funkcji we wtyczce narzędzi GPS, ale ze wszystkimi korzyściami i usprawnieniami wynikającymi automatycznie z przynależności do środowiska przetwarzania QGIS.
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Add incremental field with modulo option
-This algorithm allows the user to add a column with an integer that will be incremented from START to the limit, with the possibility of grouping to resume at the value of START following the group.
+### Funkcja: Dodawanie pola z wartościami przyrostowymi z opcją modulo
+Ten algorytm pozwala użytkownikowi dodać kolumnę z liczbą całkowitą, która będzie zwiększana od START do wartości granicznej, z możliwością grupowania, aby w kolejnej grupie ponownie zaczynać od wartości START.
 
-An option called \"modulo counter\" is included which will reset the counter to the starting value if the modulo value is reached. Using a value of 0 for the modulo option will disable it.
+Dodano opcję \"licznik modulo\", która przywraca początkową wartość licznika po osiągnięciu wartości modulo. Ustawienie wartości 0 dla opcji modulo wyłącza ją.
 
 Tę funkcję opracował [Loïc Bartoletti](https://github.com/lbartoletti)
-### Feature: Duration parameter
-A brand new duration parameter was added to the processing framework to facilitate the creation of temporal-related algorithms.
+### Funkcja: Parametr czasu trwania
+Do środowiska przetwarzania dodano zupełnie nowy parametr czasu trwania, aby ułatwić tworzenie algorytmów związanych z czasem.
 
 Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
-### Feature: Spatiotemporal ST-DBSCAN clustering algorithm
-QGIS 3.22 ships with a brand new spatiotemporal ST-DBSCAN clustering algorithm which clusters point features based on a 2D implementation of spatiotemporal density-based clustering of applications with noise (ST-DBSCAN) algorithm.
+### Funkcja: Algorytm grupowania czasoprzestrzennego ST-DBSCAN
+QGIS 3.22 zawiera zupełnie nowy algorytm grupowania czasoprzestrzennego ST-DBSCAN, który grupuje obiekty punktowe na podstawie implementacji 2D algorytmu czasoprzestrzennego grupowania gęstościowego zastosowań z szumem (ST-DBSCAN).
 
-For more details, please see the following papers:
-- Ester, M., H. P. Kriegel, J. Sander, and X. Xu, \"A Density-Based Algorithm for Discovering Clusters in Large Spatial Databases with Noise\". In: Proceedings of the 2nd International Conference on Knowledge Discovery and Data Mining, Portland, OR, AAAI Press, pp. 226-231. 1996
-- Birant, Derya, and Alp Kut. \"ST-DBSCAN: An algorithm for clustering spatial--temporal data.\" Data & Knowledge Engineering 60.1 (2007): 208-221.
-- Peca, I., Fuchs, G., Vrotsou, K., Andrienko, N. V., & Andrienko, G. L. (2012). Scalable Cluster Analysis of Spatial Events. In EuroVA@ EuroVis.
+Więcej szczegółów można znaleźć w następujących publikacjach:
+- Ester, M., H. P. Kriegel, J. Sander i X. Xu, \"Algorytm oparty na gęstości do wykrywania skupień w dużych przestrzennych bazach danych z szumem\". W: Proceedings of the 2nd International Conference on Knowledge Discovery and Data Mining, Portland, OR, AAAI Press, s. 226-231. 1996
+- Birant, Derya i Alp Kut. \"ST-DBSCAN: Algorytm grupowania danych przestrzenno--czasowych.\" Data & Knowledge Engineering 60.1 (2007): 208-221.
+- Peca, I., Fuchs, G., Vrotsou, K., Andrienko, N. V. i Andrienko, G. L. (2012). Skalowalna analiza skupień zdarzeń przestrzennych. W EuroVA@ EuroVis.
 
-![image36](images/entries/10136b7563df169c40e2c20a96fe75b6ed93e16f.webp)
+![obraz36](images/entries/10136b7563df169c40e2c20a96fe75b6ed93e16f.webp)
 
 Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
-### Feature: Move non-native processing providers into independent plugins
-In line with the discussion in [QEP 226](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/226), the SAGA, GRASS, and OTB providers have been separated into independent plugins.
+### Funkcja: Przeniesienie nienatywnych dostawców algorytmów przetwarzania do niezależnych wtyczek
+Zgodnie z dyskusją w [QEP 226](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/226) dostawcy SAGA, GRASS i OTB zostali wydzieleni do niezależnych wtyczek.
 
-This should prevent issues with the loading of the Processing plugin in cases where any one of these providers is broken. It will also make it easier to convert them into third-party plugins in the future.
+Powinno to zapobiec problemom z wczytywaniem wtyczki Przetwarzanie w przypadku nieprawidłowego działania któregokolwiek z tych dostawców. Ułatwi to również przekształcenie ich w przyszłości we wtyczki zewnętrzne.
 
-The SAGA and GRASS plugins are enabled by default, leaving the UX unchanged. The OTB provider can be enabled in the Plugin Manager if necessary, however, the enabling or disabling of any of these providers is now performed via the Plugin Manager as with any other plugin.
+Wtyczki SAGA i GRASS są domyślnie włączone, więc sposób korzystania z programu pozostaje bez zmian. Dostawcę OTB można w razie potrzeby włączyć w Menedżerze wtyczek, jednak włączanie i wyłączanie każdego z tych dostawców odbywa się teraz przez Menedżer wtyczek, tak jak w przypadku każdej innej wtyczki.
 
-This is mostly an internal change, with the only visible change on the part of end-users being that the Plugin Manager is used to activate or deactivate the SAGA, GRASS, and OTB providers.
+Jest to głównie zmiana wewnętrzna, a jedyną zmianą widoczną dla użytkowników końcowych jest korzystanie z Menedżera wtyczek do aktywowania i dezaktywowania dostawców SAGA, GRASS i OTB.
 
-This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
+Tę funkcję opracował [Alexander Bruy](https://github.com/alexbruy)
 ## Opcje projektu i programu
-### Feature: Export all keyboard shortcuts to XML or PDF
-Historically, when exporting keyboard shortcuts to an XML file, QGIS would only export user-defined shortcuts. In instances where no customized shortcuts were found, an empty file would be created.
+### Funkcja: Eksport wszystkich skrótów klawiszowych do XML lub PDF
+Dotychczas podczas eksportowania skrótów klawiszowych do pliku XML QGIS eksportował tylko skróty zdefiniowane przez użytkownika. Jeśli nie znaleziono żadnych niestandardowych skrótów, tworzony był pusty plik.
 
-A new option has been provided to export all available keyboard shortcuts to the resulting XML file, or to generate a PDF output with a list of all defined QGIS shortcuts.
+Dodano nową opcję umożliwiającą eksport wszystkich dostępnych skrótów klawiszowych do wynikowego pliku XML lub wygenerowanie pliku PDF z listą wszystkich zdefiniowanych skrótów QGIS.
 
-![image37](images/entries/1822a5ace82d1e8030ed3d563c07f6b9b6fc3901.webp)
+![obraz37](images/entries/1822a5ace82d1e8030ed3d563c07f6b9b6fc3901.webp)
 
-This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
-### Feature: Move GPS Tools GPSbabel device configuration widget to global settings
-The GPS babel configuration settings has been moved from a settings page in the deprecated GPS Tools plugin, to a new page in the main settings dialog.
+Tę funkcję opracował [Alexander Bruy](https://github.com/alexbruy)
+### Funkcja: Przeniesienie widżetu konfiguracji odbiorników GPSbabel z Narzędzi GPS do ustawień globalnych
+Ustawienia konfiguracji GPS babel przeniesiono ze strony ustawień w niezalecanej już wtyczce Narzędzia GPS na nową stronę w głównym oknie dialogowym ustawień.
 
-![image38](images/entries/d61c12a455d85b290431d5ff461de15db0afb446.webp)
+![obraz38](images/entries/d61c12a455d85b290431d5ff461de15db0afb446.webp)
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Set default path structure for new projects
-QGIS Desktop historically supported the definition of whether a particular project used an absolute or relative structure from the project properties, however, the default setting for this functionality was always configured to use relative paths.
+### Funkcja: Ustawianie domyślnej struktury ścieżek dla nowych projektów
+QGIS Desktop już wcześniej umożliwiał określenie we właściwościach projektu, czy dany projekt korzysta ze ścieżek bezwzględnych, czy względnych, jednak domyślnym ustawieniem tej funkcji było zawsze używanie ścieżek względnych.
 
-A new setting has been exposed which allows users to set the default path structure to use either absolute or relative for new projects under the program options. In much the same way the default project format may be configured to use qgz or qgs, this is made available as a global property specific to each user profile.
+W ustawieniach programu udostępniono nowe ustawienie, które pozwala użytkownikom wybrać, czy w nowych projektach mają być domyślnie używane ścieżki bezwzględne czy względne. Podobnie jak domyślny format projektu można ustawić na qgz lub qgs, tak i to ustawienie jest dostępne jako właściwość globalna odrębna dla każdego profilu użytkownika.
 
 Tę funkcję opracował [mhugent](https://github.com/mhugent)
-### Feature: Allow configuration of the max cache size from QGIS settings
-In the `qgis_global_settings.ini` file, it\'s possible to set the max image cache size in bytes.
+### Funkcja: Konfiguracja maksymalnego rozmiaru pamięci podręcznej w ustawieniach QGIS
+W pliku `qgis_global_settings.ini` można ustawić maksymalny rozmiar pamięci podręcznej obrazów w bajtach.
 
-The cache is used for caching symbology and layout images, If high resolution images are used for printing layout, then this value should be increased accordingly.
+Pamięć podręczna służy do przechowywania obrazów symbolizacji i układów. Jeśli do drukowania układu używane są obrazy o wysokiej rozdzielczości, należy odpowiednio zwiększyć tę wartość.
 
-Default value is 100mb.
+Wartość domyślna to 100mb.
 
-This feature was funded by [3Liz](https://www.3liz.com/)
+Tę funkcję sfinansowała firma [3Liz](https://www.3liz.com/)
 
-This feature was developed by [David Marteau](https://github.com/dmarteau)
+Tę funkcję opracował [David Marteau](https://github.com/dmarteau)
 ## Przeglądarka
-### Feature: Improved delete action for browser files
-The delete action used from the QGIS browser has been improved in various ways, including:
-- The action is more consistent and applied to all file type items
-- Multiple file deletion is now supported by selecting multiple file items in the browser which includes a confirmation prompt
-- Before deleting files, the current project is scanned to see if it is using any of the files. If so, a prompt is shown asking users if they want to cancel the deletion, or delete and remove layers, or delete and retain layers.
+### Funkcja: Ulepszona akcja usuwania plików w przeglądarce
+Akcję usuwania dostępną w przeglądarce QGIS ulepszono na kilka sposobów, w tym:
+- Akcja działa bardziej spójnie i jest dostępna dla wszystkich elementów będących plikami
+- Można teraz usuwać wiele plików naraz po zaznaczeniu ich w przeglądarce, a operacja wymaga potwierdzenia
+- Przed usunięciem plików sprawdzane jest, czy bieżący projekt korzysta z któregoś z nich. Jeśli tak, pojawia się pytanie, czy użytkownik chce anulować usuwanie, usunąć pliki wraz z warstwami, czy usunąć pliki i zachować warstwy.
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Connections API result widget
-As a part of the ongoing efforts to port the table management functionalities from the DB Manager to the QGIS Browser, as detailed in [QEP 205](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/205), a new SQL dialog is available from the browser panel which provides the ability to execute queries and SQL statements for the following elements:
-- DB connections
-- Schema items
-- Table items
+### Funkcja: Widżet wyników API połączeń
+W ramach trwających prac nad przeniesieniem funkcji zarządzania tabelami z DB Manager do przeglądarki QGIS, opisanych szczegółowo w [QEP 205](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/205), z panelu przeglądarki dostępne jest nowe okno dialogowe SQL, które umożliwia wykonywanie zapytań i instrukcji SQL dla następujących elementów:
+- Połączenia z bazami danych
+- Elementy reprezentujące schematy
+- Elementy reprezentujące tabele
 
-The implementation also supports the following advanced functionalities:
-- A multi-threaded implementation for both API token fetching and row fetching results in non-blocking GUI operations
-- Fully interruptible API
-- Support for progressive loading of features in the results view (fetchMore API)
+Implementacja obsługuje również następujące zaawansowane funkcje:
+- Wielowątkowa implementacja zarówno pobierania tokenów API, jak i pobierania wierszy pozwala uniknąć blokowania graficznego interfejsu użytkownika
+- Możliwość przerywania wszystkich operacji API
+- Obsługa stopniowego wczytywania obiektów w widoku wyników (API fetchMore)
 
-![image39](images/entries/a4d260146fe4267a34d9db97495df2b244f5d7ff.gif)
+![obraz39](images/entries/a4d260146fe4267a34d9db97495df2b244f5d7ff.gif)
 
 Tę funkcję opracował [Alessandro Pasotti](https://github.com/elpaso)
 ## Źródła danych
-### Feature: Transactions in MSSQL provider
-Addition of transaction support to the MSSQL data provider.
+### Funkcja: Transakcje w dostawcy MSSQL
+Dodano obsługę transakcji w dostawcy danych MSSQL.
 
-There are no GUI-related changes, as users can enable transactional editing as with other providers. This is done by going to the Project Properties and checking \"Automatically create transaction groups where possible\" in the Data Sources tab.
+Nie wprowadzono zmian w graficznym interfejsie użytkownika — edycję transakcyjną można włączyć tak samo jak w przypadku innych dostawców. W tym celu należy przejść do właściwości projektu i na zakładce Źródła danych zaznaczyć opcję \"Automatycznie twórz grupy transakcji, gdy to możliwe\".
 
-By default, a running transaction in MSSQL will block other clients from accessing the same data. For example, if one client starts a transaction and adds or modifies a feature in a table, other clients will get blocked when trying to read any data from the table until the transaction is completed.
+Domyślnie trwająca transakcja w MSSQL blokuje innym klientom dostęp do tych samych danych. Na przykład jeśli jeden klient rozpocznie transakcję i doda lub zmodyfikuje obiekt w tabeli, próby odczytu jakichkolwiek danych z tej tabeli przez innych klientów będą blokowane do czasu zakończenia transakcji.
 
-There is database-level configuration option, `READ_COMMITTED_SNAPSHOT`, which is `OFF` by default.
+Na poziomie bazy danych dostępna jest opcja konfiguracyjna `READ_COMMITTED_SNAPSHOT`, która domyślnie ma wartość `OFF`.
 
-Activating this will change the behavior to function in a similar fashion as other RDBMS systems such as PostgreSQL, in that transactions do not cause blocking and enables the database to support multiple versions of data. This is a database-level property configured by the administrator and can not be automatically set by QGIS when connecting to the database, however it may be activated using the following query:
+Włączenie tej opcji zmieni sposób działania na podobny do innych systemów RDBMS, takich jak PostgreSQL: transakcje nie będą powodować blokad, a baza danych będzie mogła obsługiwać wiele wersji danych. Jest to właściwość na poziomie bazy danych, konfigurowana przez administratora, i QGIS nie może jej ustawić automatycznie podczas łączenia się z bazą danych. Można ją jednak włączyć za pomocą następującego zapytania:
 ``` sql
 ALTER DATABASE my_db SET READ_COMMITTED_SNAPSHOT ON
 ```
-In most instances where transactions are desired, activating this option is likely recommended to prevent freezing in QGIS or other clients.
+W większości przypadków, w których potrzebne są transakcje, prawdopodobnie warto włączyć tę opcję, aby zapobiec zawieszaniu się QGIS lub innych klientów.
 
-This feature was funded by [ms.GIS](http://www.msgis.com)
+Tę funkcję sfinansowała firma [ms.GIS](http://www.msgis.com)
 
 Ta funkcja została opracowana przez [Lutra Consulting (Martin Dobias)](https://www.lutraconsulting.co.uk/)
-### Feature: Show system and internal tables in sublayer selection
-A check box has been added to the sublayer selection dialog to control whether system and internal tables should be shown. This will be turned off by default, but will be useful in instances where users have a particular need to load a system table into QGIS for viewing or manipulation purposes.
+### Funkcja: Wyświetlanie tabel systemowych i wewnętrznych podczas wyboru warstw podrzędnych
+W oknie dialogowym wyboru warstw podrzędnych dodano pole wyboru określające, czy mają być wyświetlane tabele systemowe i wewnętrzne. Domyślnie będzie ono odznaczone, ale przyda się użytkownikom, którzy potrzebują wczytać tabelę systemową do QGIS, aby ją przeglądać lub modyfikować.
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Automatically read and convert metadata from ESRI Personal Geodatabases
-Previously this was supported for File Geodatabases and shp.xml metadata, but it is now also supported for ESRI personal geodatabases (.mdb files)
+### Funkcja: Automatyczny odczyt i konwersja metadanych z geobaz osobistych ESRI
+Wcześniej funkcja ta obsługiwała geobazy plikowe i metadane shp.xml, a teraz obsługuje również geobazy osobiste ESRI (pliki .mdb)
 
-Requires GDAL 3.4+
+Wymaga GDAL 3.4+
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: Create a generic data item provider for all file based datasources
-This provider uses the QgsProviderRegistry::querySublayers API to automatically create appropriate browser data items for all file based sources, regardless of the underlying provider whether it may be mdal, gdal, ogr, pdal, or ept.
+### Funkcja: Utworzenie uniwersalnego dostawcy elementów danych dla wszystkich źródeł danych opartych na plikach
+Ten dostawca używa API QgsProviderRegistry::querySublayers do automatycznego tworzenia odpowiednich elementów danych w przeglądarce dla wszystkich źródeł opartych na plikach, niezależnie od dostawcy obsługującego dane — mdal, gdal, ogr, pdal czy ept.
 
-This allows the merging of sources which can be handled by multiple different providers into single container items in the browser, which may be expanded to display all related or nested elements. It is common for many file types, such as GeoPDF or KML/KMZ files to may contain raster and vector layers, or .nc files which may be accessed as a mesh or raster depending on the data provider.
+Pozwala to łączyć źródła, które mogą być obsługiwane przez wielu różnych dostawców, w pojedyncze elementy kontenerowe w przeglądarce. Można je rozwijać, aby wyświetlić wszystkie powiązane lub zagnieżdżone elementy. Wiele typów plików, takich jak GeoPDF czy KML/KMZ, często zawiera warstwy rastrowe i wektorowe, a pliki .nc mogą być odczytywane jako siatka lub raster w zależności od dostawcy danych.
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## QGIS Server
-### Feature: Enable multiple MetadataUrls
-QGIS Server historically only supported the provision of a single metadata URL, but will now allow multiple metadata endpoints to be specified in the service definition.
+### Funkcja: Obsługa wielu MetadataUrls
+Dotychczas QGIS Server obsługiwał tylko jeden adres URL metadanych, ale teraz umożliwi określenie wielu punktów końcowych metadanych w definicji usługi.
 
-![image40](images/entries/8e644bb4823b8da291e1e2b2dd1ca472d3d57246.webp)
+![obraz40](images/entries/8e644bb4823b8da291e1e2b2dd1ca472d3d57246.webp)
 
-This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
+Tę funkcję sfinansował [Ifremer](https://wwz.ifremer.fr/)
 
-This feature was developed by [Étienne Trimaille](https://github.com/Gustry)
-### Feature: Add version to QGIS Server CLI tools
-It\'s quite a common practice to have arguments like `-v` and `--version` for tools accessed via command line interfaces (CLIs), so new `--version` and it\'s alias `-v` have been added to identify QGIS version information for the following tools:
+Tę funkcję opracował [Étienne Trimaille](https://github.com/Gustry)
+### Funkcja: Dodanie informacji o wersji do narzędzi wiersza poleceń QGIS Server
+Stosowanie argumentów takich jak `-v` i `--version` w narzędziach uruchamianych z wiersza poleceń (CLI) jest dość powszechną praktyką, dlatego dodano nowy argument `--version` i jego alias `-v`, aby wyświetlać informacje o wersji QGIS w następujących narzędziach:
 - qgis_process
 - qgis_mapserv.fcgi
 - qgis_mapserver
 
-This feature was funded by [3Liz](https://www.3liz.com/)
+Tę funkcję sfinansowała firma [3Liz](https://www.3liz.com/)
 
-This feature was developed by [Étienne Trimaille](https://github.com/Gustry)
+Tę funkcję opracował [Étienne Trimaille](https://github.com/Gustry)
 ## Programowalność
-### Feature: Expose scriptable vector tile encoder
-An additional `writeSingleTile` method in `QgsVectorTileWriter` has been exposed to enable the encoding of a single vector tile to a memory buffer. This may support workflows for PyQgis and QGIS Server which include support for vector tiles.
+### Funkcja: Udostępnienie kodera kafelków wektorowych w skryptach
+Udostępniono dodatkową metodę `writeSingleTile` w `QgsVectorTileWriter`, która umożliwia zakodowanie pojedynczego kafelka wektorowego do bufora pamięci. Może to wspomóc procesy robocze w PyQgis i QGIS Server, które obejmują obsługę kafelków wektorowych.
 
-This feature was developed by [David Marteau](https://github.com/dmarteau)
-### Feature: Encode and write vector tiles in different CRS than EPSG:3857
-The QGIS API has been extended to support encoding and writing vector tiles in a different CRS than EPSG:3857.
+Tę funkcję opracował [David Marteau](https://github.com/dmarteau)
+### Funkcja: Kodowanie i zapisywanie kafelków wektorowych w układzie współrzędnych innym niż EPSG:3857
+API QGIS rozszerzono o obsługę kodowania i zapisywania kafelków wektorowych w układzie współrzędnych innym niż EPSG:3857.
 
-Note that according to the Mapbox Vector Tile specification, a Vector Tile represents data based on a square extent within a projection. A Vector Tile should contain information about its bounds and projection. The file format assumes that the decoder knows the bounds and projection of a Vector Tile before decoding it.
+Należy pamiętać, że zgodnie ze specyfikacją Mapbox Vector Tile kafelek wektorowy reprezentuje dane o kwadratowym zasięgu w danym odwzorowaniu. Kafelek wektorowy powinien zawierać informacje o swoich granicach i odwzorowaniu. Format pliku zakłada, że dekoder zna granice i odwzorowanie kafelka wektorowego przed jego zdekodowaniem.
 
 Tę funkcję sfinansował Ifremer
 
 Tę funkcję opracował [rldhont](https://github.com/rldhont)
-### Feature: DistanceWithin filter for QgsFeatureRequest
-An option has been added to QgsFeatureRequest to request features within a certain distance of a reference geometry
+### Funkcja: Filtr DistanceWithin w QgsFeatureRequest
+Do QgsFeatureRequest dodano opcję pobierania obiektów znajdujących się w określonej odległości od geometrii odniesienia
 
-This is made possible by the new enum Qgis::SpatialFilterType which has been added to reflect whether a request uses no spatial filter, a BoundingBox filter (via setFilterRect), or the new DistanceWithin filter.
+Umożliwia to nowy typ wyliczeniowy Qgis::SpatialFilterType, który dodano, aby wskazywał, czy żądanie nie używa filtra przestrzennego, używa filtra BoundingBox (za pośrednictwem setFilterRect), czy nowego filtra DistanceWithin.
 
-For example, the following request will retrieve all features within 50 map units of the provided linestring:
+Na przykład poniższe żądanie pobierze wszystkie obiekty w odległości do 50 jednostek mapy od podanej linii:
 ``` python
 QgsFeatureRequest().setDistanceWithin(QgsGeometry.fromWkt('LineString(0 0, 10 0, 12 1)'), 50)
 ```
-Distance within filters are treated like bounding box filters, in that they are independent of any attribute/id filters (such as feature ids or expressions).
+Filtry odległości są traktowane tak jak filtry prostokąta ograniczającego — są niezależne od wszelkich filtrów atrybutów lub identyfikatorów (takich jak identyfikatory obiektów lub wyrażenia).
 
-Provider feature iterators can potentially delegate the distance within search to the backend. So, for example, the PostgreSQL data provider could use an `ST_DWithin` query for optimal index use.
+Iteratory obiektów dostawcy danych mogą potencjalnie zlecać wyszukiwanie w określonej odległości warstwie zaplecza. Na przykład dostawca danych PostgreSQL mógłby używać zapytania `ST_DWithin`, aby optymalnie wykorzystać indeks.
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: API for preset combobox values
-An API has been added to allow a string parameter to show as a combobox with preset choices in processing GUI tools.
+### Funkcja: API do predefiniowanych wartości pola kombi
+Dodano API umożliwiające wyświetlanie parametru tekstowego jako pola kombi z predefiniowanymi opcjami w graficznym interfejsie narzędzi przetwarzania.
 
-In some circumstances, it is desirable to restrict the values available when a user is asked to enter a string parameter that should match a list of predetermined \"valid\" values, yet these values will vary installation by installation.
+W niektórych sytuacjach pożądane jest ograniczenie dostępnych wartości, gdy użytkownik ma wprowadzić parametr tekstowy, którego wartość powinna pochodzić z listy z góry określonych \"prawidłowych\" wartości, choć wartości te będą się różnić między instalacjami.
 
-For example, a \"printer name\" parameter, where it may be desired that users may pick a name value from a list of printers installed on the system, but since the printer names will vary between installations, an enum parameter is not a suitable choice.
+Na przykład w przypadku parametru \"nazwa drukarki\" pożądane może być umożliwienie użytkownikom wskazania nazwy z listy drukarek zainstalowanych w systemie, ale ponieważ nazwy drukarek będą się różnić między instalacjami, parametr wyliczeniowy nie jest odpowiednim wyborem.
 
-This is now supported by setting the \"value_hints\" option in the widget wrapper metadata, as demonstrated below.
+Jest to teraz możliwe dzięki ustawieniu opcji \"value_hints\" w metadanych otoczki widżetu, jak pokazano poniżej.
 
-Whilst this provides a mechanism for guiding users to select from valid string values when running a Processing algorithm through the GUI, it does not place any limits on the string values accepted via PyQGIS codes or when running the algorithm via other means that do not use the GUI. Algorithms should gracefully handle other values accordingly.
+Choć mechanizm ten pomaga użytkownikom wybierać prawidłowe wartości tekstowe podczas uruchamiania algorytmu przetwarzania przez GUI, nie nakłada żadnych ograniczeń na wartości tekstowe przyjmowane za pośrednictwem kodu PyQGIS ani podczas uruchamiania algorytmu innymi sposobami, które nie korzystają z GUI. Algorytmy powinny zatem odpowiednio obsługiwać także inne wartości.
 ``` python
 param = QgsProcessingParameterString( 'PRINTER_NAME', 'Printer name')
 # show only printers which are available on the current system as options
@@ -705,174 +705,174 @@ param = QgsProcessingParameterString( 'PRINTER_NAME', 'Printer name')
 param.setMetadata( {'widget_wrapper': { 'value_hints': ['Inkjet printer', 'Laser printer'] } })
 ```
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
-### Feature: QgsExifTools class support for fetching tag values
-The QgsExifTools class can now retrieve individual exif tags from images using the readTag function.
+### Funkcja: obsługa pobierania wartości znaczników w klasie QgsExifTools
+Klasa QgsExifTools może teraz odczytywać poszczególne znaczniki EXIF z obrazów za pomocą funkcji readTag.
 
-E.g.: `QgsExifTools.readTag('/my/photo/0997.JPG'), 'Exif.Image.DateTime')`
+Np.: `QgsExifTools.readTag('/my/photo/0997.JPG'), 'Exif.Image.DateTime')`
 
-Known exif tags representing time values are automatically converted to Q{Date,Time,DateTime} objects. This makes working with those tags much easier and integrates well with other parts of the QGIS API.
+Znane znaczniki EXIF reprezentujące wartości czasu są automatycznie konwertowane na obiekty Q{Date,Time,DateTime}. Znacznie ułatwia to pracę z tymi znacznikami i dobrze współgra z innymi częściami API QGIS.
 
 Tę funkcję opracował [Mathieu Pellerin](https://www.opengis.ch/)
 ## Ważniejsze poprawki
 ### Poprawki błędów autorstwa Evena Rouaulta
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| WFS / GML parse issue, but QGIS loads GML as file fine? | [#45017](https://github.com/qgis/QGIS/issues/45017) | Not a bug |  |  |
-| POST request to modify timestamp does not respect defined format | [#44990](https://github.com/qgis/QGIS/issues/44990) | Wontfix / not a bug |  |  |
-| Warning message \'Cannot create temporary SpatiaLite cache\' when adding many WFS-layers | [#44971](https://github.com/qgis/QGIS/issues/44971) | Duplikat |  |  |
-| QGIS creates invalid filter for WFS GetFeature request | [#43957](https://github.com/qgis/QGIS/issues/43957) | [PR #45043](https://github.com/qgis/QGIS/pull/45043) | [PR #45053](https://github.com/qgis/QGIS/pull/45053) |  |
-| WFS Layer is not rendered when requested CRS is not matching project CRS and \"Only request features overlapping the view extent\" option is set | [#44054](https://github.com/qgis/QGIS/issues/44054) | [PR #45044](https://github.com/qgis/QGIS/pull/45044) | [PR #45047](https://github.com/qgis/QGIS/pull/45047) |  |
-| Adding a WFS layer with filter for non-existent attribute leads to broken layer | [#43950](https://github.com/qgis/QGIS/issues/43950) | [PR #45045](https://github.com/qgis/QGIS/pull/45045) | [PR #45052](https://github.com/qgis/QGIS/pull/45052) |  |
-| New Shapefile layer silently overwrite existing files | [#44299](https://github.com/qgis/QGIS/issues/44299) | [PR #45207](https://github.com/qgis/QGIS/pull/45207) | [PR #45240](https://github.com/qgis/QGIS/pull/45240) |  |
-| QGIS on linux crashes when opening many geopackages at once | [#43620](https://github.com/qgis/QGIS/issues/43620) | [PR #45211](https://github.com/qgis/QGIS/pull/45211) | Nie |  |
-| Crash in QgsPointCloudLayerRenderer when closing while rendering still active | [#44144](https://github.com/qgis/QGIS/issues/44144) | [PR #45227](https://github.com/qgis/QGIS/pull/45227) | [PR #45241](https://github.com/qgis/QGIS/pull/45241) |  |
-| Geoprocessing tools cause libgeos to throw SIGBUS | [#45226](https://github.com/qgis/QGIS/issues/45226) | [geos PR 481](https://github.com/libgeos/geos/pull/481) | N/A |  |
-| QGIS crash after loading WMS layer via script and zooming in and out | [#44095](https://github.com/qgis/QGIS/issues/44095) | [PR #45254](https://github.com/qgis/QGIS/pull/45254) | Nie | Mostly a usage issue |
-| Integer unexpectedly large in GeoPackage | [#45178](https://github.com/qgis/QGIS/issues/45178) | Not a bug |  |  |
-| Attributes - Update All button - Creates Corrupted Fields - GeoJSON file | [#45139](https://github.com/qgis/QGIS/issues/45139) | [GDAL PR 4552](https://github.com/OSGeo/gdal/pull/4552) | N/A |  |
-| WFS connection manager: GetCapabilities document\'s URLs not being used consistently | [#45242](https://github.com/qgis/QGIS/issues/45242) | [PR #45267](https://github.com/qgis/QGIS/pull/45267) | [PR #45273](https://github.com/qgis/QGIS/pull/45273) |  |
-| QGIS crashes if network connexion is lost and a raster layer is loaded | [#45293](https://github.com/qgis/QGIS/issues/45293) | [GDAL PR 4560](https://github.com/OSGeo/gdal/pull/4560) | N/A |  |
+| Problem z odczytem WFS / GML, ale QGIS poprawnie wczytuje GML jako plik? | [#45017](https://github.com/qgis/QGIS/issues/45017) | To nie jest błąd |  |  |
+| Żądanie POST modyfikujące znacznik czasu nie uwzględnia zdefiniowanego formatu | [#44990](https://github.com/qgis/QGIS/issues/44990) | Nie zostanie naprawione / to nie błąd |  |  |
+| Komunikat ostrzegawczy \'Nie można utworzyć tymczasowej pamięci podręcznej SpatiaLite\' podczas dodawania wielu warstw WFS | [#44971](https://github.com/qgis/QGIS/issues/44971) | Duplikat |  |  |
+| QGIS tworzy nieprawidłowy filtr dla żądania WFS GetFeature | [#43957](https://github.com/qgis/QGIS/issues/43957) | [PR #45043](https://github.com/qgis/QGIS/pull/45043) | [PR #45053](https://github.com/qgis/QGIS/pull/45053) |  |
+| Warstwa WFS nie jest renderowana, gdy żądany układ współrzędnych nie jest zgodny z układem współrzędnych projektu i włączona jest opcja \"Pobieraj tylko obiekty nakładające się na zasięg widoku\" | [#44054](https://github.com/qgis/QGIS/issues/44054) | [PR #45044](https://github.com/qgis/QGIS/pull/45044) | [PR #45047](https://github.com/qgis/QGIS/pull/45047) |  |
+| Dodanie warstwy WFS z filtrem dla nieistniejącego atrybutu powoduje nieprawidłowe działanie warstwy | [#43950](https://github.com/qgis/QGIS/issues/43950) | [PR #45045](https://github.com/qgis/QGIS/pull/45045) | [PR #45052](https://github.com/qgis/QGIS/pull/45052) |  |
+| Nowa warstwa Shapefile nadpisuje istniejące pliki bez ostrzeżenia | [#44299](https://github.com/qgis/QGIS/issues/44299) | [PR #45207](https://github.com/qgis/QGIS/pull/45207) | [PR #45240](https://github.com/qgis/QGIS/pull/45240) |  |
+| QGIS w systemie Linux ulega awarii podczas otwierania wielu plików GeoPackage naraz | [#43620](https://github.com/qgis/QGIS/issues/43620) | [PR #45211](https://github.com/qgis/QGIS/pull/45211) | Nie |  |
+| Awaria w QgsPointCloudLayerRenderer podczas zamykania, gdy renderowanie nadal trwa | [#44144](https://github.com/qgis/QGIS/issues/44144) | [PR #45227](https://github.com/qgis/QGIS/pull/45227) | [PR #45241](https://github.com/qgis/QGIS/pull/45241) |  |
+| Narzędzia geoprzetwarzania powodują zgłaszanie sygnału SIGBUS przez libgeos | [#45226](https://github.com/qgis/QGIS/issues/45226) | [geos PR 481](https://github.com/libgeos/geos/pull/481) | N/A |  |
+| Awaria QGIS po wczytaniu warstwy WMS za pomocą skryptu oraz powiększaniu i pomniejszaniu widoku | [#44095](https://github.com/qgis/QGIS/issues/44095) | [PR #45254](https://github.com/qgis/QGIS/pull/45254) | Nie | Problem wynika głównie ze sposobu użytkowania |
+| Nieoczekiwanie duża liczba całkowita w GeoPackage | [#45178](https://github.com/qgis/QGIS/issues/45178) | To nie jest błąd |  |  |
+| Atrybuty - przycisk Aktualizuj wszystkie - tworzy uszkodzone pola - plik GeoJSON | [#45139](https://github.com/qgis/QGIS/issues/45139) | [GDAL PR 4552](https://github.com/OSGeo/gdal/pull/4552) | N/A |  |
+| Menedżer połączeń WFS: adresy URL z dokumentu GetCapabilities nie są używane w spójny sposób | [#45242](https://github.com/qgis/QGIS/issues/45242) | [PR #45267](https://github.com/qgis/QGIS/pull/45267) | [PR #45273](https://github.com/qgis/QGIS/pull/45273) |  |
+| QGIS ulega awarii, gdy połączenie sieciowe zostaje utracone, a warstwa rastrowa jest wczytana | [#45293](https://github.com/qgis/QGIS/issues/45293) | [GDAL PR 4560](https://github.com/OSGeo/gdal/pull/4560) | N/A |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Even Rouault](https://www.spatialys.com/)
+Błędy naprawił [Even Rouault](https://www.spatialys.com/)
 ### Poprawki błędów autorstwa Alessandra Pasottiego
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| Data Source Manager - ArcGIS REST Server - dialog/window closes when adding a layer | [#45050](https://github.com/qgis/QGIS/issues/45050) | [PR #45059](https://github.com/qgis/QGIS/pull/45059) | n/a |  |
-| \"Display no data value as\" option is not available in raster layer properties | [#44949](https://github.com/qgis/QGIS/issues/44949) | [PR #45063](https://github.com/qgis/QGIS/pull/45063) | Not critical |  |
-| Raster layer not rendering after data-source change when combined with certain layout element | [#44929](https://github.com/qgis/QGIS/issues/44929) | [PR #45074](https://github.com/qgis/QGIS/pull/45074) | [PR #45083](https://github.com/qgis/QGIS/pull/45083) |  |
-| Update selected feature ids before emitting featuresDeleted | [#44921](https://github.com/qgis/QGIS/issues/44921) | [PR #45078](https://github.com/qgis/QGIS/pull/45078) | Not critical |  |
-| sample() and identify() from QgsRasterDataProvider don\'t always provide the same value | [#44902](https://github.com/qgis/QGIS/issues/44902) | [PR #45086](https://github.com/qgis/QGIS/pull/45086) | [PR #45145](https://github.com/qgis/QGIS/pull/45145) |  |
-| Copying objects containing multiline strings into another project does not work properly | [#44989](https://github.com/qgis/QGIS/issues/44989) | [PR #45129](https://github.com/qgis/QGIS/pull/45129) | Not critical |  |
-| projecting label coordinates for multiPoint geometry crashes QGIS | [#45148](https://github.com/qgis/QGIS/issues/45148) | [PR #45150](https://github.com/qgis/QGIS/pull/45150) | Nie |  |
-| Copy/paste style category \"Form\" is missing some settings | [#45146](https://github.com/qgis/QGIS/issues/45146) | Maybe won\'t fix, checking with m-kuhn and 3nids |  |  |
-| Adding a new point onto a memory multipoint layer kills QGIS | [#45152](https://github.com/qgis/QGIS/issues/45152) | [PR #45157](https://github.com/qgis/QGIS/pull/45157) |  |  |
-| Attributes - Update All button - Creates Corrupted Fields - GeoJSON file | [#45139](https://github.com/qgis/QGIS/issues/45139) | [PR #45174](https://github.com/qgis/QGIS/pull/45174) | Nie |  |
-| WMS parent layer added via QGIS Browser doesn\'t use default style | [#45192](https://github.com/qgis/QGIS/issues/45192) | [PR #45209](https://github.com/qgis/QGIS/pull/45209) | Nie |  |
-| \"Display nodata as\" color widget is not automatically updated in layer styling panel | [#45132](https://github.com/qgis/QGIS/issues/45132) | [PR #45264](https://github.com/qgis/QGIS/pull/45264) | n/a |  |
-| PostGIS error while changing attributes (field value and geometry): prepared statement \"updatefeature\" already exists | [#45100](https://github.com/qgis/QGIS/issues/45100) | [PR #45266](https://github.com/qgis/QGIS/pull/45266) | queued |  |
-| Attribute Table in Layout Manager Font Style Override Doesn\'t Show Fields | [#45098](https://github.com/qgis/QGIS/issues/45098) | [PR #45269](https://github.com/qgis/QGIS/pull/45269) | queued |  |
-| WFS Layer from QGIS Server is not rendered because of an issue with coordinate axis order | [#45216](https://github.com/qgis/QGIS/issues/45216) | [PR #45270](https://github.com/qgis/QGIS/pull/45270) | Not critical |  |
-| Not rendering with identity transform raster created with rasterio | [#45324](https://github.com/qgis/QGIS/issues/45324) | Checked out, probably not a bug |  |  |
-| SQL query from DB Manager is executed twice | [#45318](https://github.com/qgis/QGIS/issues/45318) | [PR #45351](https://github.com/qgis/QGIS/pull/45351) | queued |  |
-| can\'t use layers where name starts with number in virtual layer | [#45347](https://github.com/qgis/QGIS/issues/45347) | [PR #45354](https://github.com/qgis/QGIS/pull/45354) | queued |  |
-| Show Feature Count counts null in zero category | [#45280](https://github.com/qgis/QGIS/issues/45280) | [PR #45361](https://github.com/qgis/QGIS/pull/45361) | queued |  |
-| Copying table by Drag&Drop in Browser (2) doesn\'t copy the table structure correctly | [#45286](https://github.com/qgis/QGIS/issues/45286) | [PR #45375](https://github.com/qgis/QGIS/pull/45375) | Nie |  |
-| Wrong histogram plot if raster data type is byte | [#45379](https://github.com/qgis/QGIS/issues/45379) | [PR #45400](https://github.com/qgis/QGIS/pull/45400) | queued |  |
-| Inconsistency regarding pattern handling for QgsServerOgcApiHandler | [#45439](https://github.com/qgis/QGIS/issues/45439) | [PR #45450](https://github.com/qgis/QGIS/pull/45450) | queued |  |
-| QGIS Server - żądanie WMS GetPrint z parametrem ATLAS_PK kończy się niepowodzeniem | [#30817](https://github.com/qgis/QGIS/issues/30817) | [PR #45521](https://github.com/qgis/QGIS/pull/45521) | queued |  |
-| projectsInDatabase key is not stored to xml for PostGIS connections | [#45508](https://github.com/qgis/QGIS/issues/45508) | [PR #45523](https://github.com/qgis/QGIS/pull/45523) | queued |  |
-| Changing values in Form mode of attribute table doesn\'t set active the Save button | [#45527](https://github.com/qgis/QGIS/issues/45527) | [PR #45532](https://github.com/qgis/QGIS/pull/45532) | queued |  |
-| Create spatialite trigger with DBManager do not work | [#45420](https://github.com/qgis/QGIS/issues/45420) | [PR #45553](https://github.com/qgis/QGIS/pull/45553) | Nie |  |
+| Menedżer źródeł danych - serwer ArcGIS REST - okno dialogowe/okno zamyka się podczas dodawania warstwy | [#45050](https://github.com/qgis/QGIS/issues/45050) | [PR #45059](https://github.com/qgis/QGIS/pull/45059) | n/a |  |
+| Opcja \"Wyświetlaj wartość braku danych jako\" nie jest dostępna we właściwościach warstwy rastrowej | [#44949](https://github.com/qgis/QGIS/issues/44949) | [PR #45063](https://github.com/qgis/QGIS/pull/45063) | Niekrytyczny |  |
+| Warstwa rastrowa nie wyświetla się po zmianie źródła danych, gdy jest używana w połączeniu z określonym elementem układu | [#44929](https://github.com/qgis/QGIS/issues/44929) | [PR #45074](https://github.com/qgis/QGIS/pull/45074) | [PR #45083](https://github.com/qgis/QGIS/pull/45083) |  |
+| Aktualizuj identyfikatory zaznaczonych obiektów przed emisją sygnału featuresDeleted | [#44921](https://github.com/qgis/QGIS/issues/44921) | [PR #45078](https://github.com/qgis/QGIS/pull/45078) | Niekrytyczny |  |
+| Metody sample() i identify() z QgsRasterDataProvider nie zawsze zwracają tę samą wartość | [#44902](https://github.com/qgis/QGIS/issues/44902) | [PR #45086](https://github.com/qgis/QGIS/pull/45086) | [PR #45145](https://github.com/qgis/QGIS/pull/45145) |  |
+| Kopiowanie obiektów zawierających wielowierszowe ciągi znaków do innego projektu nie działa prawidłowo | [#44989](https://github.com/qgis/QGIS/issues/44989) | [PR #45129](https://github.com/qgis/QGIS/pull/45129) | Niekrytyczny |  |
+| Transformacja współrzędnych etykiet dla geometrii wielopunktowej powoduje awarię QGIS | [#45148](https://github.com/qgis/QGIS/issues/45148) | [PR #45150](https://github.com/qgis/QGIS/pull/45150) | Nie |  |
+| Kopiowanie/wklejanie kategorii stylu \"Formularz\" pomija niektóre ustawienia | [#45146](https://github.com/qgis/QGIS/issues/45146) | Być może nie zostanie naprawione, konsultacja z m-kuhn i 3nids w toku |  |  |
+| Dodanie nowego punktu do warstwy w pamięci o geometrii wielopunktowej powoduje awarię QGIS | [#45152](https://github.com/qgis/QGIS/issues/45152) | [PR #45157](https://github.com/qgis/QGIS/pull/45157) |  |  |
+| Atrybuty - przycisk Aktualizuj wszystkie - tworzy uszkodzone pola - plik GeoJSON | [#45139](https://github.com/qgis/QGIS/issues/45139) | [PR #45174](https://github.com/qgis/QGIS/pull/45174) | Nie |  |
+| Nadrzędna warstwa WMS dodana za pomocą przeglądarki QGIS nie używa domyślnego stylu | [#45192](https://github.com/qgis/QGIS/issues/45192) | [PR #45209](https://github.com/qgis/QGIS/pull/45209) | Nie |  |
+| Widżet koloru \"Wyświetl brak danych jako\" nie jest automatycznie aktualizowany w panelu stylizacji warstw | [#45132](https://github.com/qgis/QGIS/issues/45132) | [PR #45264](https://github.com/qgis/QGIS/pull/45264) | n/a |  |
+| Błąd PostGIS podczas zmiany atrybutów (wartości pola i geometrii): przygotowana instrukcja \"updatefeature\" już istnieje | [#45100](https://github.com/qgis/QGIS/issues/45100) | [PR #45266](https://github.com/qgis/QGIS/pull/45266) | w kolejce |  |
+| Brak pól przy nadpisywaniu stylu czcionki tabeli atrybutów w menedżerze układów | [#45098](https://github.com/qgis/QGIS/issues/45098) | [PR #45269](https://github.com/qgis/QGIS/pull/45269) | w kolejce |  |
+| Warstwa WFS z QGIS Server nie jest renderowana z powodu problemu z kolejnością osi współrzędnych | [#45216](https://github.com/qgis/QGIS/issues/45216) | [PR #45270](https://github.com/qgis/QGIS/pull/45270) | Niekrytyczny |  |
+| Brak renderowania rastra z transformacją tożsamościową utworzonego za pomocą rasterio | [#45324](https://github.com/qgis/QGIS/issues/45324) | Sprawdzono, prawdopodobnie nie jest to błąd |  |  |
+| Zapytanie SQL z DB Manager jest wykonywane dwukrotnie | [#45318](https://github.com/qgis/QGIS/issues/45318) | [PR #45351](https://github.com/qgis/QGIS/pull/45351) | w kolejce |  |
+| nie można używać w warstwie wirtualnej warstw, których nazwa zaczyna się od cyfry | [#45347](https://github.com/qgis/QGIS/issues/45347) | [PR #45354](https://github.com/qgis/QGIS/pull/45354) | w kolejce |  |
+| „Pokaż liczbę obiektów” zlicza wartości null w kategorii zerowej | [#45280](https://github.com/qgis/QGIS/issues/45280) | [PR #45361](https://github.com/qgis/QGIS/pull/45361) | w kolejce |  |
+| Kopiowanie tabeli metodą przeciągnij i upuść w panelu Przeglądarka (2) nie kopiuje poprawnie struktury tabeli | [#45286](https://github.com/qgis/QGIS/issues/45286) | [PR #45375](https://github.com/qgis/QGIS/pull/45375) | Nie |  |
+| Nieprawidłowy wykres histogramu, gdy dane rastra są typu byte | [#45379](https://github.com/qgis/QGIS/issues/45379) | [PR #45400](https://github.com/qgis/QGIS/pull/45400) | w kolejce |  |
+| Niespójność w obsłudze wzorców w QgsServerOgcApiHandler | [#45439](https://github.com/qgis/QGIS/issues/45439) | [PR #45450](https://github.com/qgis/QGIS/pull/45450) | w kolejce |  |
+| QGIS Server - żądanie WMS GetPrint z parametrem ATLAS_PK kończy się niepowodzeniem | [#30817](https://github.com/qgis/QGIS/issues/30817) | [PR #45521](https://github.com/qgis/QGIS/pull/45521) | w kolejce |  |
+| Klucz projectsInDatabase nie jest zapisywany w XML dla połączeń PostGIS | [#45508](https://github.com/qgis/QGIS/issues/45508) | [PR #45523](https://github.com/qgis/QGIS/pull/45523) | w kolejce |  |
+| Zmiana wartości w trybie formularza tabeli atrybutów nie uaktywnia przycisku Zapisz | [#45527](https://github.com/qgis/QGIS/issues/45527) | [PR #45532](https://github.com/qgis/QGIS/pull/45532) | w kolejce |  |
+| Tworzenie wyzwalacza SpatiaLite za pomocą Menedżera baz danych nie działa | [#45420](https://github.com/qgis/QGIS/issues/45420) | [PR #45553](https://github.com/qgis/QGIS/pull/45553) | Nie |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Alessandro Pasotti](https://www.qcooperative.net/)
+Błędy naprawił [Alessandro Pasotti](https://www.qcooperative.net/)
 ### Poprawki błędów autorstwa Petera Petrika
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| QGIS 3.20 on Mac crashes when certain Qt signals are emitted | [#44182](https://github.com/qgis/QGIS/issues/44182) | [QGIS-Mac-Packager Commit bf925f311](https://github.com/qgis/QGIS-Mac-Packager/commit/bf925f3118a5d51080dfed46dddcb7cba3bbbc00) | n/a |  |
-| Unable to view LAS files written in WGS84 (EPSG:4326) coordinates | [#44755](https://github.com/qgis/QGIS/issues/44755) | duplicate of [#41765](https://github.com/qgis/QGIS/issues/41765) |  |  |
-| macOS: Symbol not found: \_\_cg_jpeg_resync_to_restart when reprojecting raster layer with GDAL warp on macOS | [#40164](https://github.com/qgis/QGIS/issues/40164) | nie | nie | Not an issue with the nightly (qgis-deps-0.9) anymore |
-| Menedżer źródeł danych nieprawidłowo identyfikuje zasięg rastra PostGIS w systemie macOS | [#43042](https://github.com/qgis/QGIS/issues/43042) | [PR #45322](https://github.com/qgis/QGIS/pull/45322) | queued |  |
-| icons not visible in the Layer Notes | [#44425](https://github.com/qgis/QGIS/issues/44425) | [PR #45332](https://github.com/qgis/QGIS/pull/45332) | n/a |  |
-| unable to open any ascii FLO-2D files in Mesh Layer | nie zgłoszono | [PR #45349](https://github.com/qgis/QGIS/pull/45349) | n/a |  |
-| encoding issue when using GRASS processing tool on macOS | [#41870](https://github.com/qgis/QGIS/issues/41870) | [PR #45399](https://github.com/qgis/QGIS/pull/45399) | Not critical - workaround exists |  |
-| Matplotlib QT backend imports not working on MacOS | [#45398](https://github.com/qgis/QGIS/issues/45398) | analiza problemu |  |  |
+| QGIS 3.20 na Macu ulega awarii po wyemitowaniu niektórych sygnałów Qt | [#44182](https://github.com/qgis/QGIS/issues/44182) | [QGIS-Mac-Packager — zmiana bf925f311](https://github.com/qgis/QGIS-Mac-Packager/commit/bf925f3118a5d51080dfed46dddcb7cba3bbbc00) | n/a |  |
+| Nie można wyświetlić plików LAS zapisanych we współrzędnych WGS84 (EPSG:4326) | [#44755](https://github.com/qgis/QGIS/issues/44755) | duplikat zgłoszenia [#41765](https://github.com/qgis/QGIS/issues/41765) |  |  |
+| macOS: Nie znaleziono symbolu: \_\_cg_jpeg_resync_to_restart podczas zmiany odwzorowania warstwy rastrowej za pomocą GDAL warp w systemie macOS | [#40164](https://github.com/qgis/QGIS/issues/40164) | nie | nie | Problem nie występuje już w kompilacji nocnej (qgis-deps-0.9) |
+| Menedżer źródeł danych nieprawidłowo identyfikuje zasięg rastra PostGIS w systemie macOS | [#43042](https://github.com/qgis/QGIS/issues/43042) | [PR #45322](https://github.com/qgis/QGIS/pull/45322) | w kolejce |  |
+| ikony niewidoczne w notatkach warstwy | [#44425](https://github.com/qgis/QGIS/issues/44425) | [PR #45332](https://github.com/qgis/QGIS/pull/45332) | n/a |  |
+| nie można otworzyć żadnych plików ASCII FLO-2D w warstwie siatki | nie zgłoszono | [PR #45349](https://github.com/qgis/QGIS/pull/45349) | n/a |  |
+| problem z kodowaniem podczas korzystania z narzędzia przetwarzania GRASS w systemie macOS | [#41870](https://github.com/qgis/QGIS/issues/41870) | [PR #45399](https://github.com/qgis/QGIS/pull/45399) | Nie jest krytyczny - istnieje obejście |  |
+| Importy backendu QT biblioteki Matplotlib nie działają w systemie MacOS | [#45398](https://github.com/qgis/QGIS/issues/45398) | analiza problemu |  |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Lutra Consulting (Peter Petrik)](https://www.lutraconsulting.co.uk/)
-### Bug fixes by Sandro Santilli
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+Błędy naprawione przez [Lutra Consulting (Peter Petrik)](https://www.lutraconsulting.co.uk/)
+### Poprawki błędów — Sandro Santilli
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| Make QgsGeos::prepareGeometry and QgsGeos::cacheGeos idempotent | nie zgłoszono | [PR #45147](https://github.com/qgis/QGIS/pull/45147) |  |  |
-| Add a distanceWithin method to the QgsGeometryEngine virtual class | nie zgłoszono | [PR #45057](https://github.com/qgis/QGIS/pull/45057) |  |  |
-| Allow calling testdata_pg.sh from any directory | nie zgłoszono | [PR #45378](https://github.com/qgis/QGIS/pull/45378) |  |  |
-| Make TestPyQgsPostgresProvider.testGeneratedColumns idempotent | nie zgłoszono | [PR #45415](https://github.com/qgis/QGIS/pull/45415) |  |  |
-| Improve PostgreSQL test DB setup documentation and script | nie zgłoszono | [PR #45413](https://github.com/qgis/QGIS/pull/45413) |  |  |
-| Add GEOS DistanceWithin API | [GEOS Ticket #1124](https://trac.osgeo.org/geos/ticket/1124) | [GEOS commit #ba10ba4508a](https://trac.osgeo.org/geos/changeset/ba10ba4508af887a1a78bbc632ab45d89ce3242c/git) | [GEOS Issue #472](https://github.com/libgeos/geos/issues/472) |  |
-| Make Postgres provider test idempotent | [#45417](https://github.com/qgis/QGIS/issues/45417) | [PR #45418](https://github.com/qgis/QGIS/pull/45418) |  |  |
-| Use GEOSDistanceWithin when available | nie zgłoszono | [PR #45340](https://github.com/qgis/QGIS/pull/45340) |  |  |
-| Reduce GEOS conversions and preparations of geometries | nie zgłoszono | [PR #45195](https://github.com/qgis/QGIS/pull/45195) |  |  |
-| More heuristics to determine whether to iterate over target source | nie zgłoszono | [PR #45339](https://github.com/qgis/QGIS/pull/45339) |  |  |
+| Zapewnij idempotentność metod QgsGeos::prepareGeometry i QgsGeos::cacheGeos | nie zgłoszono | [PR #45147](https://github.com/qgis/QGIS/pull/45147) |  |  |
+| Dodaj metodę distanceWithin do klasy wirtualnej QgsGeometryEngine | nie zgłoszono | [PR #45057](https://github.com/qgis/QGIS/pull/45057) |  |  |
+| Umożliw uruchamianie testdata_pg.sh z dowolnego katalogu | nie zgłoszono | [PR #45378](https://github.com/qgis/QGIS/pull/45378) |  |  |
+| Zapewnij idempotentność metody TestPyQgsPostgresProvider.testGeneratedColumns | nie zgłoszono | [Propozycja zmian #45415](https://github.com/qgis/QGIS/pull/45415) |  |  |
+| Poprawa dokumentacji i skryptu konfiguracji testowej DB PostgreSQL | nie zgłoszono | [Propozycja zmian #45413](https://github.com/qgis/QGIS/pull/45413) |  |  |
+| Dodanie API DistanceWithin w GEOS | [Zgłoszenie GEOS #1124](https://trac.osgeo.org/geos/ticket/1124) | [Zatwierdzenie w GEOS #ba10ba4508a](https://trac.osgeo.org/geos/changeset/ba10ba4508af887a1a78bbc632ab45d89ce3242c/git) | [Zgłoszenie GEOS #472](https://github.com/libgeos/geos/issues/472) |  |
+| Zapewnij idempotentność testu dostawcy Postgres | [#45417](https://github.com/qgis/QGIS/issues/45417) | [Propozycja zmian #45418](https://github.com/qgis/QGIS/pull/45418) |  |  |
+| Używaj GEOSDistanceWithin, gdy jest dostępna | nie zgłoszono | [Propozycja zmian #45340](https://github.com/qgis/QGIS/pull/45340) |  |  |
+| Ogranicz liczbę konwersji i operacji przygotowania geometrii w GEOS | nie zgłoszono | [Propozycja zmian #45195](https://github.com/qgis/QGIS/pull/45195) |  |  |
+| Więcej heurystyk do określania, czy iterować po źródle docelowym | nie zgłoszono | [PR #45339](https://github.com/qgis/QGIS/pull/45339) |  |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Sandro Santilli](https://strk.kbt.io/)
-### Bug fixes by Loïc Bartoletti
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+Błędy naprawione przez [Sandra Santilliego](https://strk.kbt.io/)
+### Poprawki błędów autorstwa Loïca Bartolettiego
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| More const in geometry | Not reported / performance | [PR #45217](https://github.com/qgis/QGIS/pull/45217) |  |  |
-| QgsFeature::setId improve documentation with a warning | [#44898](https://github.com/qgis/QGIS/issues/44898) | [PR #45189](https://github.com/qgis/QGIS/pull/45189) | [PR #45229](https://github.com/qgis/QGIS/pull/45229) |  |
-| Geometry Checker: Enlarge FeatureID | [#44250](https://github.com/qgis/QGIS/issues/44250) | [PR #45191](https://github.com/qgis/QGIS/pull/45191) | [PR #45229](https://github.com/qgis/QGIS/pull/45229) |  |
-| VertexTool. Fixes move vertex on Z layer if CRS are differents (with Vincent Cloarec) | Not reported | [PR #45020](https://github.com/qgis/QGIS/pull/45020) | Not backported. Introduce new methods. |  |
-| Fix Z/M dimension URI via DB Manager. | [#34894](https://github.com/qgis/QGIS/issues/34894) | [PR #45223](https://github.com/qgis/QGIS/pull/45223) | [PR #45304](https://github.com/qgis/QGIS/pull/45304) |  |
-| \[FIX\] GeometryValidator init curve support | Not reported | [PR #45272](https://github.com/qgis/QGIS/pull/45272) |  |  |
-| Compile fails, \'None\' is not a member of \'QgsField::ConfigurationFlags\' | [#44681](https://github.com/qgis/QGIS/issues/44681) | Wontfix / not a bug |  |  |
-| Union fails when using a point and a polygon layer | [#44801](https://github.com/qgis/QGIS/issues/44801) | Difference between GEOS 3.8 and 3.9 |  |  |
-| Rings order in MultiPolygon WKT string may leave overlapping parts when deleting holes (native:deleteholes) | [#44424](https://github.com/qgis/QGIS/issues/44424) | Wontfix for now. We can use Geos to fix the issue, but will remove Z/M and segmentize arc. |  |  |
+| Szersze użycie const w geometrii | Nie zgłoszono / wydajność | [PR #45217](https://github.com/qgis/QGIS/pull/45217) |  |  |
+| QgsFeature::setId: uzupełnienie dokumentacji o ostrzeżenie | [#44898](https://github.com/qgis/QGIS/issues/44898) | [PR #45189](https://github.com/qgis/QGIS/pull/45189) | [PR #45229](https://github.com/qgis/QGIS/pull/45229) |  |
+| Kontrola geometrii: powiększenie FeatureID | [#44250](https://github.com/qgis/QGIS/issues/44250) | [PR #45191](https://github.com/qgis/QGIS/pull/45191) | [PR #45229](https://github.com/qgis/QGIS/pull/45229) |  |
+| VertexTool. Poprawka przesuwania wierzchołka na warstwie Z, gdy układy współrzędnych są różne (wspólnie z Vincentem Cloarekiem) | Nie zgłoszono | [PR #45020](https://github.com/qgis/QGIS/pull/45020) | Nie przeniesiono do starszej wersji. Wprowadza nowe metody. |  |
+| Poprawka wymiarów Z/M w URI przy korzystaniu z DB Manager. | [#34894](https://github.com/qgis/QGIS/issues/34894) | [PR #45223](https://github.com/qgis/QGIS/pull/45223) | [PR #45304](https://github.com/qgis/QGIS/pull/45304) |  |
+| \[POPRAWKA\] Obsługa krzywych podczas inicjalizacji GeometryValidator | Nie zgłoszono | [PR #45272](https://github.com/qgis/QGIS/pull/45272) |  |  |
+| Kompilacja kończy się niepowodzeniem, \'None\' nie jest elementem \'QgsField::ConfigurationFlags\' | [#44681](https://github.com/qgis/QGIS/issues/44681) | Nie zostanie naprawione / to nie błąd |  |  |
+| Operacja sumy nie działa przy użyciu warstwy punktowej i warstwy poligonowej | [#44801](https://github.com/qgis/QGIS/issues/44801) | Różnica między GEOS 3.8 a 3.9 |  |  |
+| Kolejność pierścieni w ciągu WKT typu MultiPolygon może powodować pozostawienie nakładających się części podczas usuwania dziur (native:deleteholes) | [#44424](https://github.com/qgis/QGIS/issues/44424) | Na razie nie będzie poprawki. Możemy użyć Geos do rozwiązania problemu, ale spowoduje to usunięcie Z/M i podział łuku na odcinki. |  |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Loïc Bartoletti](https://www.oslandia.com/)
+Błędy naprawił [Loïc Bartoletti](https://www.oslandia.com/)
 ### Poprawki błędów autorstwa Denisa Rouzauda
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| Regression: trying to run the multipart to singleparts algorithm throws a python error | [#45331](https://github.com/qgis/QGIS/issues/45331) | [PR #45348](https://github.com/qgis/QGIS/pull/45348) |  |  |
+| Regresja: próba uruchomienia algorytmu konwersji geometrii wieloczęściowych na geometrie jednoczęściowe powoduje błąd Pythona | [#45331](https://github.com/qgis/QGIS/issues/45331) | [PR #45348](https://github.com/qgis/QGIS/pull/45348) |  |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Denis Rouzaud](https://www.opengis.ch/)
+Błędy naprawił [Denis Rouzaud](https://www.opengis.ch/)
 ### Poprawki błędów autorstwa Juliena Cabiecesa
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| Styles in database not working for postgres provider and non-geometric layers | [#44749](https://github.com/qgis/QGIS/issues/44749) | [PR #45075](https://github.com/qgis/QGIS/pull/45075) | [PR #45102](https://github.com/qgis/QGIS/pull/45102) |  |
-| \"Layer notes\" icon is not displayed when copy-pasting a style | [#44692](https://github.com/qgis/QGIS/issues/44692) | [PR #45302](https://github.com/qgis/QGIS/pull/45302) | no need |  |
-| Ambiguous JSON errors | [#42832](https://github.com/qgis/QGIS/issues/42832) | Failed to reproduce |  |  |
-| Attribute table: missing features when copying/pasting from scratch layer | [#42798](https://github.com/qgis/QGIS/issues/42798) | Can't reproduce (Closed) |  |  |
-| Form view shows wrong image attachments when scrolling through features | [#42705](https://github.com/qgis/QGIS/issues/42705) | Już naprawiono |  |  |
-| Build Virtual Raster tool creates an additional layer when selecting and reordering layers | [#44270](https://github.com/qgis/QGIS/issues/44270) | [PR #45092](https://github.com/qgis/QGIS/pull/45092) | [PR #45102](https://github.com/qgis/QGIS/pull/45102) |  |
-| Attachment widget options are reset when you reopen the field widget properties | [#45089](https://github.com/qgis/QGIS/issues/45089) | Duplikat |  |  |
-| Cleared feature attributes not acting like they have been cleared, and preventing saving of layer | [#39146](https://github.com/qgis/QGIS/issues/39146) | [PR #45176](https://github.com/qgis/QGIS/pull/45176) | [PR #45292](https://github.com/qgis/QGIS/pull/45292) |  |
-| \[Postgres\] default value displayed instead of NULL | [#45198](https://github.com/qgis/QGIS/issues/45198) | [PR #45199](https://github.com/qgis/QGIS/pull/45199) | [PR #45291](https://github.com/qgis/QGIS/pull/45291) |  |
-| a feature copy/paste sets a NULL field to its \"default value\" in a geopackage | [#44544](https://github.com/qgis/QGIS/issues/44544) | Question: Do we evaluate default value on NULL field when copy-pasting feature ? |  |  |
-| QGIS expression builder can not resolve PostgreSQL text arrays correctly | [#45290](https://github.com/qgis/QGIS/issues/45290) | [PR #45321](https://github.com/qgis/QGIS/pull/45321) |  |  |
+| Style w bazie danych nie działają w przypadku dostawcy postgres i warstw bez geometrii | [#44749](https://github.com/qgis/QGIS/issues/44749) | [PR #45075](https://github.com/qgis/QGIS/pull/45075) | [PR #45102](https://github.com/qgis/QGIS/pull/45102) |  |
+| Ikona \"Notatki warstwy\" nie jest wyświetlana po skopiowaniu i wklejeniu stylu | [#44692](https://github.com/qgis/QGIS/issues/44692) | [PR #45302](https://github.com/qgis/QGIS/pull/45302) | nie ma potrzeby |  |
+| Niejednoznaczne błędy JSON | [#42832](https://github.com/qgis/QGIS/issues/42832) | Odtworzenie nie powiodło się |  |  |
+| Tabela atrybutów: brakujące obiekty podczas kopiowania i wklejania z warstwy tymczasowej | [#42798](https://github.com/qgis/QGIS/issues/42798) | Nie można odtworzyć (Zamknięte) |  |  |
+| Widok formularza wyświetla niewłaściwe załączniki graficzne podczas przewijania obiektów | [#42705](https://github.com/qgis/QGIS/issues/42705) | Już naprawiono |  |  |
+| Narzędzie Buduj wirtualny raster tworzy dodatkową warstwę podczas wybierania warstw i zmiany ich kolejności | [#44270](https://github.com/qgis/QGIS/issues/44270) | [PR #45092](https://github.com/qgis/QGIS/pull/45092) | [PR #45102](https://github.com/qgis/QGIS/pull/45102) |  |
+| Ustawienia widżetu załącznika są resetowane po ponownym otwarciu właściwości widżetu pola | [#45089](https://github.com/qgis/QGIS/issues/45089) | Duplikat |  |  |
+| Atrybuty obiektów po wyczyszczeniu zachowują się tak, jakby nie zostały wyczyszczone, i uniemożliwiają zapis warstwy | [#39146](https://github.com/qgis/QGIS/issues/39146) | [PR #45176](https://github.com/qgis/QGIS/pull/45176) | [PR #45292](https://github.com/qgis/QGIS/pull/45292) |  |
+| \[Postgres\] wartość domyślna wyświetlana zamiast NULL | [#45198](https://github.com/qgis/QGIS/issues/45198) | [PR #45199](https://github.com/qgis/QGIS/pull/45199) | [PR #45291](https://github.com/qgis/QGIS/pull/45291) |  |
+| kopiowanie i wklejanie obiektu ustawia pole o wartości NULL na jego \"wartość domyślną\" w GeoPackage | [#44544](https://github.com/qgis/QGIS/issues/44544) | Pytanie: Czy obliczamy wartość domyślną dla pola o wartości NULL podczas kopiowania i wklejania obiektu ? |  |  |
+| Kreator wyrażeń QGIS nie potrafi poprawnie interpretować tablic tekstowych PostgreSQL | [#45290](https://github.com/qgis/QGIS/issues/45290) | [PR #45321](https://github.com/qgis/QGIS/pull/45321) |  |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Julien Cabieces](https://www.oslandia.com/)
+Błędy naprawił [Julien Cabieces](https://www.oslandia.com/)
 ### Poprawki błędów autorstwa Nyalla Dawsona
-| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Remark |
+| Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmianę do wersji 3.16 (GitHub) | Uwaga |
 | --- | --- | --- | --- | --- |
-| Don\'t reset mesh layer styling when changing data source for layer | [#45391](https://github.com/qgis/QGIS/issues/45391) | [PR #45392](https://github.com/qgis/QGIS/pull/45392) | N/A |  |
-| Fix crash when rendering clipped features and clipped shape results | [#45190](https://github.com/qgis/QGIS/issues/45190) | [Commit 6a4cdb36](https://github.com/qgis/QGIS/commit/6a4cdb36c91085c5bb1544fb02da1f83467a29d7) | [PR #45422](https://github.com/qgis/QGIS/pull/45422) |  |
-| Fix crash when using map label tools with projects containing vector tile layers | [#44486](https://github.com/qgis/QGIS/issues/44486) | [PR #45311](https://github.com/qgis/QGIS/pull/45311) | [PR #45390](https://github.com/qgis/QGIS/pull/45390) |  |
-| Fix symbol sizes in Meters at Scale cannot be negative | [#45298](https://github.com/qgis/QGIS/issues/45298) | [Commit 360351a](https://github.com/qgis/QGIS/commit/360351a02704c370545fb8f92c0bdafbdfa35b2e) | Not suitable for backport |  |
-| Fix overwriting default style of geopackage layers | [#42811](https://github.com/qgis/QGIS/issues/42811) | [Commit eef6939b96](https://github.com/qgis/QGIS/commit/eef6939b96407b3d050988be4a0eeb692ffc5b68) | [PR #45107](https://github.com/qgis/QGIS/pull/45107) |  |
-| Fix hang when rendering lines with dash patterns with all 0 values | [#41994](https://github.com/qgis/QGIS/issues/41994) | [Commit f4e2e900](https://github.com/qgis/QGIS/commit/f4e2e900eed16633ef0198f7b9a9152f395e173a) | [PR #45107](https://github.com/qgis/QGIS/pull/45107) |  |
-| Update default toolbar locations | nie zgłoszono | [Commit 77be95feac](https://github.com/qgis/QGIS/commit/77be95feac7391e58f6bd487f30e09ed8ed63651) | N/A |  |
-| Don\'t overwrite existing data defined property expressions when an interactive map tool is used to move/rotate/edit labels | [PR #45279](https://github.com/qgis/QGIS/pull/45279) | [Commit b30c17f0](https://github.com/qgis/QGIS/commit/b30c17f07d00850597d8bb1b2cfb1f454498b391) | N/A |  |
-| Fix crash on exit with CAD dock open | nie zgłoszono | [Commit 1fb21f69f](https://github.com/qgis/QGIS/commit/1fb21f69fede05cabb8f1d27a8ad24564ae16f3d) | N/A |  |
-| Fix rule based symbology doesn\'t work for columns with \'-\' in name | [#44379](https://github.com/qgis/QGIS/issues/44379) | [Commit 51fa9840](https://github.com/qgis/QGIS/commit/51fa9840248135a7fe7ee181b7d645f3c591c9cc) | [Commit 797367dde](https://github.com/qgis/QGIS/commit/797367dde65d6ab06f39f5c4636c2127c67aa9d1) |  |
-| Avoid hangs when drawing symbol icons using inappropriate sizes in map units | [#41149](https://github.com/qgis/QGIS/issues/41149) | [PR #45233](https://github.com/qgis/QGIS/pull/45233) | Not suitable for backport |  |
-| Fix inappropriate display of z/m values in cad dock when non-z/m layer is selected | nie zgłoszono | [Commit 55a76d1d](https://github.com/qgis/QGIS/commit/55a76d1d867c32f52ae4bd38ed671d44aa3ae92e) | N/A |  |
-| Implement more responsive cancelation of map render for maps using complex effects | [#41149](https://github.com/qgis/QGIS/issues/41149) | [PR #45212](https://github.com/qgis/QGIS/pull/45212) | Not suitable for backport |  |
-| Allow CAD dock to be used for geographic CRS, but only allow the x/y/z/m constraints to be set | nie zgłoszono | [PR #45185](https://github.com/qgis/QGIS/pull/45185) | Not suitable for backport |  |
-| Fix crash when opening symbology properties of a layer set to embedded renderer which is not compatible with embedded renderers | [#45159](https://github.com/qgis/QGIS/issues/45159) | [PR #45193](https://github.com/qgis/QGIS/pull/45193) | N/A |  |
-| Fix QgsMapToolCapture coordinates when associated with a non-vector layer where the layer CRS != canvas CRS | nie zgłoszono | [PR #45183](https://github.com/qgis/QGIS/pull/45183) | N/A |  |
-| Fix geometry generator rendering outside of vector layers | [#39159](https://github.com/qgis/QGIS/issues/39159) | [PR #45165](https://github.com/qgis/QGIS/pull/45165) | Not suitable for backport |  |
-| Fix color customisation is lost when configuring renderers using geometry generators | [#38377](https://github.com/qgis/QGIS/issues/38377) | [PR #45166](https://github.com/qgis/QGIS/pull/45166) | Not suitable for backport |  |
-| Fix rendering of interpolated line symbol layer outside of vector layers | [#45028](https://github.com/qgis/QGIS/issues/45028) | [PR #45164](https://github.com/qgis/QGIS/pull/45164) | N/A |  |
-| Fix QgsGeometry.fromPolygonXY docs | [#45099](https://github.com/qgis/QGIS/issues/45099) | [Commit 3d599fe4](https://github.com/qgis/QGIS/commit/3d599fe4b5574e7c916133171e097163cae51e32) | N/A |  |
-| Fix digitizing features using CAD dock when layer CRS != canvas CRS | nie zgłoszono | [PR #45108](https://github.com/qgis/QGIS/pull/45108) | N/A |  |
-| Fix offset background when drawing rotated text | [#44907](https://github.com/qgis/QGIS/issues/44907) | [PR #45425](https://github.com/qgis/QGIS/pull/45425) | pending |  |
-| Correctly escape complex source strings in processing history log | [#45403](https://github.com/qgis/QGIS/issues/45403) | [PR #45426](https://github.com/qgis/QGIS/pull/45426) | pending |  |
-| Fix handling of ADF files in browser | nie zgłoszono | [PR #45393](https://github.com/qgis/QGIS/pull/45393) | Not suitable for backport |  |
+| Nie resetuj stylu warstwy siatki przy zmianie źródła danych warstwy | [#45391](https://github.com/qgis/QGIS/issues/45391) | [PR #45392](https://github.com/qgis/QGIS/pull/45392) | N/A |  |
+| Naprawiono awarię podczas renderowania przyciętych obiektów i wynikowych przyciętych kształtów | [#45190](https://github.com/qgis/QGIS/issues/45190) | [Zmiana 6a4cdb36](https://github.com/qgis/QGIS/commit/6a4cdb36c91085c5bb1544fb02da1f83467a29d7) | [PR #45422](https://github.com/qgis/QGIS/pull/45422) |  |
+| Naprawiono awarię podczas korzystania z narzędzi do etykiet mapy w projektach zawierających warstwy kafelków wektorowych | [#44486](https://github.com/qgis/QGIS/issues/44486) | [PR #45311](https://github.com/qgis/QGIS/pull/45311) | [PR #45390](https://github.com/qgis/QGIS/pull/45390) |  |
+| Naprawiono brak możliwości ustawiania ujemnych rozmiarów symboli w metrach w skali mapy | [#45298](https://github.com/qgis/QGIS/issues/45298) | [Zmiana 360351a](https://github.com/qgis/QGIS/commit/360351a02704c370545fb8f92c0bdafbdfa35b2e) | Nie nadaje się do przeniesienia do starszej wersji |  |
+| Naprawiono nadpisywanie domyślnego stylu warstw GeoPackage | [#42811](https://github.com/qgis/QGIS/issues/42811) | [Zatwierdzenie eef6939b96](https://github.com/qgis/QGIS/commit/eef6939b96407b3d050988be4a0eeb692ffc5b68) | [PR #45107](https://github.com/qgis/QGIS/pull/45107) |  |
+| Naprawiono zawieszanie się podczas renderowania linii ze wzorami kreskowania, w których wszystkie wartości wynoszą 0 | [#41994](https://github.com/qgis/QGIS/issues/41994) | [Zatwierdzenie f4e2e900](https://github.com/qgis/QGIS/commit/f4e2e900eed16633ef0198f7b9a9152f395e173a) | [PR #45107](https://github.com/qgis/QGIS/pull/45107) |  |
+| Zaktualizowano domyślne rozmieszczenie pasków narzędzi | nie zgłoszono | [Zatwierdzenie 77be95feac](https://github.com/qgis/QGIS/commit/77be95feac7391e58f6bd487f30e09ed8ed63651) | N/A |  |
+| Zapobieżono nadpisywaniu istniejących wyrażeń właściwości definiowanych przez dane podczas przesuwania/obracania/edycji etykiet za pomocą interaktywnego narzędzia mapy | [PR #45279](https://github.com/qgis/QGIS/pull/45279) | [Zatwierdzenie b30c17f0](https://github.com/qgis/QGIS/commit/b30c17f07d00850597d8bb1b2cfb1f454498b391) | N/A |  |
+| Naprawiono awarię przy zamykaniu programu z otwartym panelem CAD | nie zgłoszono | [Zatwierdzenie 1fb21f69f](https://github.com/qgis/QGIS/commit/1fb21f69fede05cabb8f1d27a8ad24564ae16f3d) | N/A |  |
+| Naprawiono niedziałającą symbolizację opartą na regułach dla kolumn z \'-\' w nazwie | [#44379](https://github.com/qgis/QGIS/issues/44379) | [Zatwierdzenie 51fa9840](https://github.com/qgis/QGIS/commit/51fa9840248135a7fe7ee181b7d645f3c591c9cc) | [Zatwierdzenie 797367dde](https://github.com/qgis/QGIS/commit/797367dde65d6ab06f39f5c4636c2127c67aa9d1) |  |
+| Zapobieżono zawieszaniu się programu podczas rysowania ikon symboli o nieodpowiednich rozmiarach w jednostkach mapy | [#41149](https://github.com/qgis/QGIS/issues/41149) | [PR #45233](https://github.com/qgis/QGIS/pull/45233) | Nie nadaje się do przeniesienia do starszej wersji |  |
+| Naprawiono nieprawidłowe wyświetlanie wartości z/m w panelu CAD po wybraniu warstwy bez z/m | nie zgłoszono | [Zmiana 55a76d1d](https://github.com/qgis/QGIS/commit/55a76d1d867c32f52ae4bd38ed671d44aa3ae92e) | N/A |  |
+| Zaimplementowano szybszą reakcję na anulowanie renderowania map wykorzystujących złożone efekty | [#41149](https://github.com/qgis/QGIS/issues/41149) | [PR #45212](https://github.com/qgis/QGIS/pull/45212) | Nie nadaje się do przeniesienia do starszej wersji |  |
+| Umożliwiono korzystanie z panelu CAD w geograficznych układach współrzędnych, ale z możliwością ustawiania tylko ograniczeń x/y/z/m | nie zgłoszono | [PR #45185](https://github.com/qgis/QGIS/pull/45185) | Nie nadaje się do przeniesienia do starszej wersji |  |
+| Naprawiono awarię podczas otwierania właściwości symbolizacji warstwy, dla której ustawiono osadzony moduł renderujący, mimo że warstwa nie jest zgodna z osadzonymi modułami renderującymi | [#45159](https://github.com/qgis/QGIS/issues/45159) | [PR #45193](https://github.com/qgis/QGIS/pull/45193) | N/A |  |
+| Poprawiono współrzędne QgsMapToolCapture przy powiązaniu z warstwą niewektorową, gdy układ współrzędnych warstwy != układ współrzędnych widoku mapy | nie zgłoszono | [PR #45183](https://github.com/qgis/QGIS/pull/45183) | N/A |  |
+| Naprawiono renderowanie generatora geometrii poza warstwami wektorowymi | [#39159](https://github.com/qgis/QGIS/issues/39159) | [PR #45165](https://github.com/qgis/QGIS/pull/45165) | Nie nadaje się do przeniesienia do starszej wersji |  |
+| Naprawiono utratę niestandardowych ustawień koloru podczas konfigurowania mechanizmów renderujących korzystających z generatorów geometrii | [#38377](https://github.com/qgis/QGIS/issues/38377) | [PR #45166](https://github.com/qgis/QGIS/pull/45166) | Nie nadaje się do przeniesienia do starszej wersji |  |
+| Naprawiono renderowanie warstwy symbolu linii interpolowanej poza warstwami wektorowymi | [#45028](https://github.com/qgis/QGIS/issues/45028) | [PR #45164](https://github.com/qgis/QGIS/pull/45164) | N/A |  |
+| Poprawiono dokumentację QgsGeometry.fromPolygonXY | [#45099](https://github.com/qgis/QGIS/issues/45099) | [Zmiana 3d599fe4](https://github.com/qgis/QGIS/commit/3d599fe4b5574e7c916133171e097163cae51e32) | N/A |  |
+| Naprawiono digitalizację obiektów za pomocą panelu CAD, gdy układ współrzędnych warstwy != układ współrzędnych widoku mapy | nie zgłoszono | [PR #45108](https://github.com/qgis/QGIS/pull/45108) | N/A |  |
+| Naprawiono przesunięcie tła podczas rysowania obróconego tekstu | [#44907](https://github.com/qgis/QGIS/issues/44907) | [PR #45425](https://github.com/qgis/QGIS/pull/45425) | oczekuje |  |
+| Poprawiono stosowanie sekwencji ucieczki w złożonych ciągach źródłowych w dzienniku historii przetwarzania | [#45403](https://github.com/qgis/QGIS/issues/45403) | [PR #45426](https://github.com/qgis/QGIS/pull/45426) | oczekuje |  |
+| Naprawiono obsługę plików ADF w przeglądarce | nie zgłoszono | [PR #45393](https://github.com/qgis/QGIS/pull/45393) | Nie nadaje się do przeniesienia do starszej wersji |  |
 
-These bug fixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://www.qgis.org/)
+Naprawy tych błędów sfinansowała [QGIS.ORG (dzięki darowiznom i członkostwom wspierającym)](https://www.qgis.org/)
 
-Bugs fixed by [Nyall Dawson](https://north-road.com/)
+Błędy naprawił [Nyall Dawson](https://north-road.com/)
 
 {{<content-end >}}

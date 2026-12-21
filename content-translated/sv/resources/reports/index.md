@@ -9,30 +9,30 @@ type: page
 
 ---
 {{<content-start >}}
-# Daily Reports
-We generate reports on a daily basis to monitor the status of QGIS Server.
+# Dagliga rapporter
+Vi skapar dagligen rapporter för att övervaka statusen för QGIS Server.
 ## OGC-certifiering
-QGIS Server 3.28 is currently certified for WMS 1.3.0 (see [OGC Reference Implementation](http://www.opengeospatial.org/resource/products)).
+QGIS Server 3.28 är för närvarande certifierad för WMS 1.3.0 (se [OGC:s referensimplementation](http://www.opengeospatial.org/resource/products)).
 
 ![](qgis_server_wms_ogc_badge.png)
 
-In order to detect regressions, OGC tests are run daily basis **master** branch. Reports are generated for several OGC testsuites:
-- WMS 1.3.0 : http://test.qgis.org/ogc_cite/wms_130/
-- OGC API Features (aka WFS 3) : http://test.qgis.org/ogc_cite/ogcapif/
-- WFS 1.1.0 : http://test.qgis.org/ogc_cite/wfs_110/
+För att upptäcka regressioner körs OGC-tester dagligen på grenen **master**. Rapporter skapas för flera OGC-testsviter:
+- WMS 1.3.0: http://test.qgis.org/ogc_cite/wms_130/
+- OGC API Features (även kallat WFS 3): http://test.qgis.org/ogc_cite/ogcapif/
+- WFS 1.1.0: http://test.qgis.org/ogc_cite/wfs_110/
 
-Latest reports are [WMS 1.3.0](http://test.qgis.org/ogc_cite/wms_130/latest/report.html) and [WFS 1.1.0](http://test.qgis.org/ogc_cite/wfs_110/latest/report.html).
+De senaste rapporterna är [WMS 1.3.0](http://test.qgis.org/ogc_cite/wms_130/latest/report.html) och [WFS 1.1.0](http://test.qgis.org/ogc_cite/wfs_110/latest/report.html).
 ## Prestanda
-At the moment, two tools are available to test and generate performance reports.
+För närvarande finns två verktyg för att testa prestanda och skapa prestandarapporter.
 
-The first one is [MS-Perfs](https://github.com/camptocamp/ms_perfs) which supports comparison of QGIS Server with other map servers (like GeoServer or MapServer). Reports are generated weekly and available [here](http://test.qgis.org/perf_test/ms_perf/).
+Det första är [MS-Perfs](https://github.com/camptocamp/ms_perfs), som stöder jämförelser mellan QGIS Server och andra kartservrar, exempelvis GeoServer och MapServer. Rapporter skapas varje vecka och finns [här](http://test.qgis.org/perf_test/ms_perf/).
 
-The second one is [Graffiti](https://github.com/pblottiere/graffiti), which supports comparing versions of QGIS Server and/or specific project options (parallel rendering, trust option, and so on). Reports are also generated daily, and are available [at](http://test.qgis.org/perf_test/graffiti/). Note that [QGIS-Server-PerfSuite](https://github.com/Oslandia/QGIS-Server-PerfSuite) provides the deployment infrastructure to run Graffiti in continuous integration.
+Det andra är [Graffiti](https://github.com/pblottiere/graffiti), som kan jämföra versioner av QGIS Server och/eller särskilda projektalternativ, exempelvis parallell rendering och tillitsalternativet. Rapporter skapas också dagligen och finns [här](http://test.qgis.org/perf_test/graffiti/). [QGIS-Server-PerfSuite](https://github.com/Oslandia/QGIS-Server-PerfSuite) tillhandahåller infrastrukturen för att köra Graffiti i kontinuerlig integration.
 ## Säkerhet
-A global overview of our security can be found using the [OpenSSF Scorecard report tool](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
+En övergripande bild av vår säkerhet finns i [OpenSSF Scorecard-rapporten](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
 
-This gives a quick overview of the best practices used in QGIS project. Some practices are however not applicable to a desktop GUI, like Fuzz testing, or Pinned Dependencies.
+Detta ger en snabb överblick över bästa praxis i QGIS-projektet. Vissa metoder, som fuzztestning och låsta beroenden, är dock inte tillämpliga på ett grafiskt skrivbordsgränssnitt.
 
-Security is a permanent process, more details about our security approach are available on [our dedicated page](/resources/support/security/).
+Säkerhetsarbete pågår ständigt. Mer information finns på [vår särskilda sida](/resources/support/security/).
 
 {{<content-end >}}

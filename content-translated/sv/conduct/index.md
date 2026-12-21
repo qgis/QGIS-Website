@@ -22,7 +22,7 @@ Ditt arbete kommer att användas av andra människor, och du kommer i din tur at
 ## Var respektfull
 Vi kommer inte alla att hålla med hela tiden, men oenighet är ingen ursäkt för dåligt uppförande och dåliga manér. Vi kan alla uppleva viss frustration då och då, men vi kan inte tillåta att den frustrationen förvandlas till en personlig attack. Det är viktigt att komma ihåg att en gemenskap där människor känner sig obekväma eller hotade inte är en produktiv gemenskap. Medlemmar i QGIS-gemenskapen bör vara respektfulla när de har att göra med andra medlemmar såväl som med personer utanför QGIS-gemenskapen.
 ## Var försiktig med vilka ord du väljer
-Vi är en grupp yrkesverksamma och vi uppträder professionellt. Var vänlig mot andra. Förolämpa eller nedvärdera inte andra deltagare. Trakasserier och annat exkluderande beteende är inte acceptabelt. Detta inkluderar, men är inte begränsat till:
+Vi är en yrkesgemenskap och uppträder professionellt. Var vänlig mot andra. Förolämpa eller nedvärdera inte andra deltagare. Trakasserier och annat exkluderande beteende är oacceptabelt. Detta omfattar bland annat följande:
 - Våldsamma hot eller språkbruk riktade mot en annan person.
 - Sexistiska, rasistiska eller på annat sätt diskriminerande skämt och språkbruk.
 - Lägga upp sexuellt explicit eller våldsamt material.

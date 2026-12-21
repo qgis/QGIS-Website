@@ -7,61 +7,65 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/italy_turin1.jpg
-title: The Research Institute for Geo-hydrological Protection of Turin —— Aerial photo
-  archive management
+title: Turins forskningsinstitut för geohydrologiskt skydd – hantering av flygfotografiska
+  arkiv
 type: case-study
 
 ---
 {{<content-start >}}
-# The Research Institute for Geo-hydrological Protection of Turin —— Aerial photo archive management
+# Turins forskningsinstitut för geohydrologiskt skydd – hantering av flygfotografiska arkiv
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2013</span>
+  <span>01 januari 2013</span>
 </p>
 
-The Research Institute for Geo-hydrological Protection of Turin (IRPI), member of the Italian National Research Council (CNR), started its activities in 1970. The skills gathered since its foundation concern various following investigation sectors, e.g. the study of geological and hydrogeological features of the Alpine-Po river system (Northern Italy) or the monitoring, prediction and prevention of natural disasters. These tasks are carried out by the employment of a multidisciplinary approach including hearth sciences, engineering and geomatic.
+Institutet för geohydrologiskt skydd i Turin (IRPI), som tillhör Italiens nationella forskningsråd (CNR), inledde sin verksamhet 1970. Sedan grundandet har institutet byggt upp kunskap inom flera områden, bland annat geologiska och hydrogeologiska förhållanden i Alpes–Pos avrinningssystem i norra Italien samt övervakning, prognoser och förebyggande av naturkatastrofer. Arbetet bedrivs tvärvetenskapligt med geovetenskap, teknik och geomatik.
 
-In order to carry out exhaustive researches and studies, in addition to field survey, modelling and historical records analysis, aerial photograms are employed. Their use varies, from "simple" visual analyses to complex processing as stereoplotting or image segmentation.
+För att genomföra grundliga undersökningar och studier används flygbilder tillsammans med fältmätningar, modellering och analys av historiska dokument. Användningen sträcker sig från enkla visuella analyser till komplex bearbetning som stereokartering och bildsegmentering.
 
-The institute, for the explained purposes, keeps in its archive about 170000, recent and historical, photograms —— the oldest one dating back to 1920s (Figure 1) —— covering, in different years, the Po basin or part of it. Some photograms cover other basins in northern Italy. In addition the archives keeps flight plans of the described photograms (Figure 1).
+För dessa ändamål förvarar institutet omkring 170 000 nya och historiska flygbilder i sitt arkiv. Den äldsta är från 1920-talet (figur 1). Bilderna täcker vid olika tidpunkter hela eller delar av Pos avrinningsområde. Vissa täcker andra avrinningsområden i norra Italien. Arkivet innehåller även flygningarnas färdplaner för de beskrivna flygbilderna (figur 1).
 
 <figure>
 <img src="../images/italy_turin1.jpg" class="align-left" alt="italy_turin1.jpg" />
-<figcaption>1929 photogram (left) and 1954 flight plan (right).</figcaption>
+<figcaption>Flygbild från 1929 (vänster) och flygplan från 1954 (höger).</figcaption>
 </figure>
 
-## Archive management
-In order to cope with such amount of data a GIS approach was adopted. First each flight plan, showing photograms' footprints, was scanned, georeferenced and digitized in shapefile format. Then photograms were scanned, at 600 DpI, and files were named according to a code including map sheet, year of acquisition, strip number, photogram's serial number and code of property (IRPI's or external).
 
-Each footprint in digitized flight plan was provided, in its attributes, with the previous codes in order to link shapefile to scanned photograms, by the use of eVis plugin (Horning et al, 2009), and to allow a user friendly interface to search and refer to (Figure 2). Data concerning photogram code were stored in attribute table fields than, by field calculator, a "Link" field was created storing photograms' file paths.
+## Arkivhantering
+För att hantera denna datamängd valde vi att använda GIS. Först skannades varje flygplan med bildavtryck, georefererades och digitaliserades i shape-format. Därefter skannades flygbilderna med 600 dpi och filerna fick namn enligt en kod som innehöll kartblad, insamlingsår, stråknummer, bildens löpnummer och en ägarkod för IRPI eller en extern ägare.
+
+Varje bildavtryck i den digitaliserade flygplanen fick dessa koder i sina attribut. Därmed kunde shape-filen länkas till de skannade flygbilderna med eVis-insticksmodulen (Horning m.fl. 2009), vilket gav ett lättanvänt gränssnitt för sökning och visning (figur 2). Bildkoderna lagrades i attributtabellens fält. Med fältkalkylatorn skapades sedan fältet ”Link” med sökvägarna till bildfilerna.
 
 <figure>
 <img src="../images/italy_turin2.jpg" class="align-left" alt="italy_turin2.jpg" />
-<figcaption>Photogram display (eVis Plugin)</figcaption>
+<figcaption>Visning av flygbild (eVis-insticksmodulen)</figcaption>
 </figure>
 
-Moreover, due to the amount of searchable data a geographical search interface was developed. Thanks to the graphical modeler (in Processing, formerly SEXTANTE, plugin) capabilities, the developed tool, by different selection masks and input boxes, allows the user to select among three layers (administrative boundaries, map sheets and rivers), find a feature by querying its table and employ it to spatially query a digitized flight plan with the purpose of selecting photograms' footprints intersecting the selected feature (Figure 3). With this procedure, is then possible to point out selected photogram and simply display them with the previously described tool or extract, by their filenames and path, photograms' files for further processing.
+
+På grund av mängden sökbara data utvecklades också ett geografiskt sökgränssnitt. Med det grafiska modelleringsverktyget i Processing, tidigare SEXTANTE, skapades ett verktyg med urval och inmatningsrutor. Användaren kan välja mellan tre lager (administrativa gränser, kartblad och floder), söka fram ett objekt i dess tabell och använda det för en rumslig fråga mot en digitaliserad flygplan. Då väljs de bildavtryck som överlappar objektet (figur 3). De valda bilderna kan sedan visas med det tidigare verktyget eller hämtas ut med filnamn och sökvägar för vidare bearbetning.
 
 <figure>
 <img src="../images/italy_turin3.jpg" class="align-left" alt="italy_turin3.jpg" />
-<figcaption>Graphic modeler scheme used in the selection tool (in background: purple polygons-map sheets; labeled orange polygons-photogram footprints; brown polygons-municipalities administrative borders)</figcaption>
+<figcaption>Schema från det grafiska modelleringsverktyget som används i urvalsverktyget. I bakgrunden visas kartblad i lila, bildavtryck i orange med etiketter och kommungränser i brunt.</figcaption>
 </figure>
 
-The photogram collection is of great interest both in research (e.g. Godone et al, 2014) and professional environments (Figure 4). Now thanks to the described procedures and tools the collection is fully accessible and since 2009 the photograms were employed in several projects both internal and external to the Institute. QGIS features and plugins allowed developing tools and procedures to optimize photogram archive both in the implementation of its management and in its exploitation.
+
+Samlingen av flygbilder är mycket intressant både för forskning (t.ex. Godone m.fl. 2014) och för yrkesverksamma (figur 4). Tack vare metoderna och verktygen ovan är samlingen nu fullt tillgänglig och sedan 2009 har bilderna använts i flera projekt inom och utanför institutet. QGIS funktioner och insticksmoduler gjorde det möjligt att utveckla verktyg och rutiner som förbättrar både hanteringen och användningen av flygbildsarkivet.
 
 <figure>
 <img src="../images/italy_turin4.jpg" class="align-left" alt="italy_turin4.jpg" />
-<figcaption>Pie chart showing different area of interest employing photograms in year 2013</figcaption>
+<figcaption>Diagram över olika intresseområden där flygbilder användes 2013</figcaption>
 </figure>
+
 
 ## Referenser
 - Godone D., Garbarino M., Sibona E., Garnero G., Godone F. (2014) "Progressive fragmentation of a traditional Mediterranean landscape by hazelnut plantations: The impact of CAP over time in the Langhe region (NW Italy)", Land use policy, ISSN: 0264-8377
 - Horning N., Koy K., Ersts P. (2009) "eVis (v1.1.0) User\'s Guide. American Museum of Natural History, Center for Biodiversity and Conservation" Available from <http://biodiversityinformatics.amnh.org/>
 
 ## Länkar
-- Aerial photo archive website: <http://www.irpi.to.cnr.it/index_en.php?page=aerofototeca_en>
+- Flygbildsarkivets webbplats: <http://www.irpi.to.cnr.it/index_en.php?page=aerofototeca_en>
 
 ## Författare
 <figure>
@@ -69,13 +73,13 @@ The photogram collection is of great interest both in research (e.g. Godone et a
 <figcaption>Danilo Godone</figcaption>
 </figure>
 
-Danilo Godone is a Postdoc grant holder, at Turin University, studying geomatic contribution in landslide, glacier and, more generally, natural disasters monitoring. He is a member of NATRISK —— Research Centre on Natural Risks in Mountain and Hilly Environments, in the same University. He acts as a freelance consultant in the same topics, too.
+Danilo Godone har ett postdoktoralt stipendium vid universitetet i Turin och studerar hur geomatik bidrar till övervakning av jordskred, glaciärer och naturkatastrofer i allmänhet. Han ingår i NATRISK, universitetets forskningscentrum för naturrisker i bergs- och kullandskap, och arbetar även som fristående konsult inom samma områden.
 
 <figure>
 <img src="../images/italy_turinaut2.jpg" class="align-left" width="120" alt="italy_turinaut2.jpg" />
 <figcaption>Franco Godone</figcaption>
 </figure>
 
-Franco Godone is a specialized technician at Research Institute for Geo-hydrological Protection of Turin (IRPI-CNR) since 1972. He is involved in topographical and aerophotogrammetrical surveys and data analysis in the alpine regions.
+Franco Godone är specialiserad tekniker vid Institutet för geohydrologiskt skydd i Turin (IRPI-CNR) sedan 1972. Han arbetar med topografiska och flygfotogrammetriska mätningar och dataanalys i alpregionerna.
 
 {{<content-end >}}

@@ -12,15 +12,15 @@ Zaproponowano użycie następującego zestawu oprogramowania: QGIS, GRASS GIS, g
 Po obszernych testach metodyki i trzech latach jej praktycznego stosowania przy przygotowywaniu planu operacyjnego dla gminy Pinhel można stwierdzić, że proponowane rozwiązania alternatywne pozwalają zastąpić oprogramowanie własnościowe zwykle używane do tego zadania, przynosząc przy tym wiele korzyści. Weryfikacja wyników pokazuje, że mimo względnej prostoty modelu koncepcyjnego jego zdolność predykcyjna jest całkiem dobra, a implementacja modelu w otwartym oprogramowaniu nie wpływa negatywnie na wyniki — wręcz przeciwnie.
 > ![](./images/portugal_pinhel1.jpg){.align-right}
 
-![Forest Fire Hazard and Risk Maps of Pinhel, implemented with Open Source Software.](./images/portugal_pinhel2.jpg){.align-right}
+![Mapy zagrożenia i ryzyka pożarów lasów dla Pinhel, opracowane przy użyciu otwartego oprogramowania.](./images/portugal_pinhel2.jpg){.align-right}
 
 W drugim etapie podjęto próbę przyspieszenia tego procesu, wykorzystując modele do utworzenia przepływu pracy wykonującego szeroki zestaw zadań niemal bez udziału człowieka. Ten drugi etap polegał zasadniczo na automatyzacji całej procedury opisanej w praktycznym poradniku, który powstał w pierwszym etapie. Taka automatyzacja mogłaby skrócić czas intensywnej pracy specjalisty zamierzającego co roku opracowywać plany ochrony lasów z kilku godzin do zaledwie kilku minut, podczas których udział człowieka sprowadza się do wyboru danych wejściowych i wskazania miejsca, w którym chcemy zapisać dane wyjściowe.
 
-![Interface of the Sextante Model to calculate the Probability of the Forest Fire Hazard.](./images/portugal_pinhel3.png){.align-right}
+![Interfejs modelu Sextante do obliczania prawdopodobieństwa zagrożenia pożarowego lasów.](./images/portugal_pinhel3.png){.align-right}
 
 W ramach drugiego etapu wykorzystaliśmy wersję oprogramowania Sextante napisaną w Pythonie, która działa w integracji z QGIS i łączy w jednym interfejsie szeroki zestaw niezależnych aplikacji (GRASS GIS, SAGA GIS, OTB, R, GDAL/OGR, Pymorph, LASTools, skrypty Pythona itp.), udostępniając użytkownikom QGIS rozbudowany zestaw narzędzi do geoprzetwarzania. Oprócz integracji tych aplikacji z QGIS Sextante oferuje narzędzie do tworzenia modeli wykorzystujących moduły dowolnego z integrowanych programów. Stworzyliśmy więc model automatyzujący proces opracowywania map zagrożenia i ryzyka pożarów lasów z wykorzystaniem narzędzi GRASS, SAGA, fTools i MMQGIS.
 
-![Part of the model developed for automation of the production of cartography for Forest Fire Hazard and Risk.](./images/portugal_pinhel4.png){.align-right}
+![Część modelu opracowanego w celu automatyzacji tworzenia map zagrożenia i ryzyka pożarów lasów.](./images/portugal_pinhel4.png){.align-right}
 
 Dotychczasowe wyniki są bardzo obiecujące, ponieważ już teraz można automatycznie tworzyć mapy zagrożenia i ryzyka \[2\]. Wersja Sextante napisana w Pythonie jest jeszcze bardzo nowa i intensywnie rozwijana, dlatego istnieją pewne problemy, które trzeba rozwiązać, aby można było ukończyć modele. Z pewnością nastąpi to już wkrótce, biorąc pod uwagę dynamikę rozwoju projektu Sextante. W dalszych pracach zamierzamy również automatycznie stosować symbolizację do wyników oraz przygotowywać w kompozytorze wydruków QGIS końcowe układy gotowe do eksportu i/lub druku. Po zakończeniu drugiego etapu i przeprowadzeniu wystarczającej liczby testów pozwalających zweryfikować uzyskane wyniki zamierzamy udostępnić model bezpłatnie i w sposób otwarty.
 ## Wnioski

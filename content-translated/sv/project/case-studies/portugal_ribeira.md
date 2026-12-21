@@ -7,59 +7,62 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_ribeira1.png
-title: QGIS and GRASS for modelling ecological corridors for wolves in North Portugal
+title: QGIS och GRASS för modellering av ekologiska korridorer för vargar i norra
+  Portugal
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS for modelling ecological corridors for wolves in North Portugal
+# QGIS och GRASS för modellering av ekologiska korridorer för vargar i norra Portugal
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2012</span>
+  <span>01 juli 2012</span>
 </p>
 
-The Iberian wolf is a sub-species of the gray wolf that exists only in north of Portugal and Spain, with small isolated groups in the south of Douro river. During the last century, it suffered a high regression, being a "vulnerable" species in Spain and "endangered" in Portugal. Nowadays, there are only around 300 wolves in Portugal, due to the high persecution, destruction and fragmentation of the habitat.
+Den iberiska vargen är en underart av vargen som bara finns i norra Portugal och Spanien, med små isolerade grupper söder om floden Douro. Under förra århundradet minskade stammen kraftigt. Arten betraktas som sårbar i Spanien och hotad i Portugal. I dag finns bara omkring 300 vargar i Portugal till följd av förföljelse samt förstörelse och fragmentering av livsmiljöerna.
 
 <figure>
 <img src="../images/portugal_ribeira1.png" class="align-right" alt="portugal_ribeira1.png" />
-<figcaption>Study area in Portugal</figcaption>
+<figcaption>Studieområdet i Portugal</figcaption>
 </figure>
 
-Ribeira de Pena is a municipality in the Vila Real district in the north of Portugal. It is a rural municipality, characterized by agriculture, grazing livestock, forest, mountains, valleys and diverse fauna, along with low human density, that provides shelter and food for wolves. Located in a zone of transition between the harsh and mountainous Trás-os-Montes and the verdant Minho, Ribeira de Pena is one of the municipalities that can work like an ecological corridor between areas with higher wolf concentration in the north with lower concentration in the south.
 
-I started using GIS software during my biology course, and more often during my master thesis. At that time I used mainly proprietary software. After I finished my master degree, I lost access to the proprietary software.
+Ribeira de Pena är en kommun i distriktet Vila Real i norra Portugal. Det är en landsbygdskommun med jordbruk, betesdjur, skogar, berg, dalar och varierad fauna. Den låga befolkningstätheten och landskapet ger vargarna skydd och föda. Kommunen ligger i övergångszonen mellan det karga och bergiga Trás-os-Montes och det grönskande Minho. Den kan fungera som en ekologisk korridor mellan områden med fler vargar i norr och färre i söder.
 
-Meanwhile, I entered in the new world of Linux. After that I was contacted to help some researchers to model ecological corridors for wolves in Ribeira de Pena, using GIS, since they never worked with this kind of software. Because I was already using Linux instead of windows, my first problem was which software to use. Then I heard about QGIS and decided to give it a try, although it seemed very simplistic and incomplete, when compared to what I already knew. I quickly realized how mistaken I was, and got really enthusiastic with the analytical capabilities QGIS provided, specially with GRASS integration.
+Jag började använda GIS-program under min biologiutbildning och använde dem oftare under mitt masterarbete. Då använde jag främst proprietära program. När jag avslutat masterutbildningen förlorade jag tillgången till dem.
 
-To model the ecological corridors, we used the QGIS along with the GRASS plugin. We used several geographic information along with presence data of the species to model the ecological corridors. Here are some of the functions of both QGIS and GRASS used in this case, just to name a few:
-- plugin Interpolation in QGIS: to create a Digital Elevation Model
-- r.watershed in GRASS: to create water streams from DEM
-- r.grow.distance in GRASS: generates a raster map layer of distance to features in input layer
-- r.reclass in GRASS: to reclassify map layers
-- r.slope.aspect.slope in GRASS: to calculate the slope from the DEM
-- r.mapcalculator in GRASS: to calculate some simple map algebra
-- r.cost.coord in GRASS: creates a raster map showing the cumulative cost of moving between different geographic locations on an input raster map whose cell category values represent cost
-- r.drain in GRASS: Traces a flow through an elevation model on a raster map — the one used to create the corridors
+Under tiden hade jag börjat använda Linux. Jag blev sedan kontaktad av forskare som behövde hjälp att modellera ekologiska korridorer för vargar i Ribeira de Pena med GIS, eftersom de aldrig hade arbetat med sådana program. Jag använde redan Linux i stället för Windows och behövde först välja program. Jag hörde talas om QGIS och bestämde mig för att prova, trots att det först verkade enkelt och ofullständigt jämfört med vad jag kände till. Jag insåg snart hur fel jag hade och blev entusiastisk över QGIS analysmöjligheter, särskilt integrationen med GRASS.
 
-With this work we obtained a map with the potential ecological corridors for wolf in Ribeira de Pena municipality. These are areas to be considered by the city council technicians when planning conservation measures for the species. These corridors are of extreme importance because they can connect the fragile wolf packs in Vila Real in the south with those in the north, which are continuous with those from Peneda-Gerês and Spain far more stable. It is from particular importance those corridors that cross human settlements, like small villages, cities and roads. These areas must be considered critical for wolf conservation, and applied measures to reduce human impact in this species.
+För att modellera de ekologiska korridorerna använde vi QGIS tillsammans med GRASS-insticksmodulen. Vi kombinerade geografisk information med uppgifter om artens förekomst. Här är några av funktionerna i QGIS och GRASS som vi använde:
+- Insticksmodulen Interpolation i QGIS: skapar en digital höjdmodell
+- r.watershed i GRASS: skapar vattendrag från en höjdmodell
+- r.grow.distance i GRASS: skapar ett rasterlager med avstånd till objekten i indatalagret
+- r.reclass i GRASS: omklassificerar kartlager
+- r.slope.aspect.slope i GRASS: beräknar lutningen från höjdmodellen
+- r.mapcalculator i GRASS: utför enkel kartalgebra
+- r.cost.coord i GRASS för att skapa ett raster över den sammanlagda kostnaden för att förflytta sig mellan geografiska platser i ett inraster vars cellvärden anger kostnaden.
+- r.drain i GRASS: följer ett flöde genom en höjdmodell på ett raster, det som används för att skapa korridorerna
+
+Arbetet gav en karta över möjliga ekologiska korridorer för varg i kommunen Ribeira de Pena. Kommunens handläggare bör ta hänsyn till dessa områden när de planerar bevarandeåtgärder. Korridorerna är mycket viktiga eftersom de kan förena de sårbara vargflockarna i Vila Real i söder med flockarna längre norrut, som hänger samman med de betydligt stabilare bestånden i Peneda-Gerês och Spanien. Särskilt viktiga är korridorer som korsar bebyggelse, små byar, städer och vägar. Dessa områden måste betraktas som kritiska för vargens bevarande och lämpliga åtgärder vidtas.
 
 <figure>
 <img src="../images/portugal_ribeira2.png" class="align-right" style="width:100.0%" alt="portugal_ribeira2.png" />
-<figcaption>Ecological corridors and critical conservation areas for wolves in northern Portugal.</figcaption>
+<figcaption>Ekologiska korridorer och kritiska bevarandeområden för varg i norra Portugal.</figcaption>
 </figure>
 
-## Slutsats
-Both QGIS and plugin GRASS are very intuitive with user-friendly interface, with all essential functions to perform most analysis. For what I could see, QGIS and GRASS perform equally as well as the proprietary programs I was most familiar with from college days, with the big advantage of free open-source software, usable in every computer or notebook without licenses, constant upgrades and the ultimate advantage to contribute to it\'s improvement and/or tip the developers about some essential function.
 
-Changing to Linux and then to QGIS and GRASS was one of my best calls, and although there can be some missing issues, easily resolved in the future with the developers, I don\'t regret my decision and advise everyone to use them.
+## Slutsats
+Både QGIS och GRASS-insticksmodulen är intuitiva och har användarvänliga gränssnitt med alla viktiga funktioner för de flesta analyser. Såvitt jag kunde se fungerade QGIS och GRASS lika bra som de proprietära program jag kände bäst från studietiden. De fria programmen med öppen källkod kan dessutom användas på alla datorer utan licenser, uppdateras ständigt och ger möjlighet att bidra till förbättringar eller tipsa utvecklarna om viktiga funktioner.
+
+Bytet till Linux och sedan till QGIS och GRASS var ett av mina bästa beslut. Även om vissa funktioner kan saknas går det att lösa tillsammans med utvecklarna framöver. Jag ångrar mig inte och rekommenderar alla att använda programmen.
 ## Skapare
 <figure>
 <img src="../images/portugal_ribeiraaut.png" class="align-left" height="200" alt="portugal_ribeiraaut.png" />
 <figcaption>Monica Almeida</figcaption>
 </figure>
 
-This article was contributed in July 2012 by Monica Almeida. She is conservation biologist working in an non-governmental organization in the preservation of wolf in Portugal.
+Artikeln skrevs i juli 2012 av Monica Almeida. Hon är naturvårdsbiolog och arbetar i en icke-statlig organisation med att bevara vargen i Portugal.
 
 {{<content-end >}}

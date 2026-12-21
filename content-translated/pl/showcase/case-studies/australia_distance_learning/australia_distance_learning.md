@@ -8,7 +8,7 @@ Uniwersytet Południowego Queensland (USQ) to regionalna uczelnia położona w p
 
 Prowadzenie kształcenia zarówno na kampusie, jak i na odległość wiąże się z wieloma wyzwaniami technologicznymi. Prowadzenie kursu GIS wymaga ich przezwyciężenia. Co roku na podstawowy kurs GIS zapisuje się średnio 300-350 studentów. Około 80% z nich studiuje na odległość.
 
-![USQ Main Campus Map created using QGIS](./images/australia_distance_learning1.png){.align-center}
+![Mapa głównego kampusu USQ utworzona w QGIS](./images/australia_distance_learning1.png){.align-center}
 ## QGIS na Uniwersytecie Południowego Queensland
 Kształcenie w zakresie GIS jest niepełne bez praktycznych umiejętności przetwarzania danych. Jednak nauczenie praktycznych umiejętności GIS studentów uczących się na odległość nie jest łatwe ze względu na problemy z dostępem do internetu, koszty licencji na oprogramowanie i zgodność z różnymi systemami operacyjnymi komputerów.
 
@@ -20,7 +20,7 @@ Tradycyjną metodę nauczania opartą na instrukcjach „krok po kroku” zastą
 
 Średnio 93% studentów uczestniczących w kursie korzystało z oprogramowania QGIS i materiałów dydaktycznych. Dobrowolne opinie przekazało 51% użytkowników QGIS. Wyniki (rysunek 2) pokazują, że większość (82%) studentów oceniła oprogramowanie QGIS i materiały do ćwiczeń praktycznych jako od „pomocnych” do „bardzo pomocnych” w nauce GIS. Większość pozostałych uznała je za „zadowalające”.
 
-![Students response graph](./images/australia_distance_learning2.png){.align-center}
+![Wykres odpowiedzi studentów](./images/australia_distance_learning2.png){.align-center}
 
 Wśród odpowiedzi na pytanie *\"jakie były najlepsze aspekty tego kursu\"* znalazły się:
 - *Szczegółowość nagranych materiałów audiowizualnych dotyczących QGIS.*

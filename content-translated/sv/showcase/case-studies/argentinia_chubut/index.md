@@ -3,64 +3,64 @@ author: 'Prof. Alberto Vázquez & Mauro Novara '
 categories:
 - Fallstudier
 date: '2011-09-01'
-description: 'In our region, Argentinean Patagonia, we have very few references about
-  the application of GIS in High School for the construction of geographical knowledge
-  as a mean to face territorial and environmental issues. '
+description: I vår region, argentinska Patagonien, finns mycket få referenser till
+  hur GIS används i gymnasiet för att bygga geografisk kunskap som ett sätt att möta
+  territoriella och miljömässiga frågor.
 draft: 'true'
 heroImage: ''
 tags:
-- education
-- argentina
-- case-study
-- showcase
+- utbildning
+- Argentina
+- fallstudie
+- exempel
 thumbnail: argentinia_thumbnail.png
-title: 'QGIS at high school: the urban green spaces in Rada Tilly coastal town, Chubut
-  province, Argentina'
+title: 'QGIS i gymnasiet: urbana grönområden i kuststaden Rada Tilly, provinsen Chubut,
+  Argentina'
 type: showcase/case-studies
 
 ---
 {{<content-start classes="notification is-light" >}}
 ## Introduktion
-In our region, Argentinean Patagonia, we have very few references about the application of GIS in High School for the construction of geographical knowledge as a mean to face territorial and environmental issues. The case of the urban green spaces in Rada Tilly coastal town analyzed by QGIS, tends to demonstrate a methodology of an academic exercise that can project, with important reaches, as formative instances related to the geographical reasoning in students of 12th grade of the Abraham Lincoln School.
+I vår region, argentinska Patagonien, finns få exempel på hur GIS används på gymnasiet för att bygga geografisk kunskap och hantera territoriella och miljörelaterade frågor. Analysen av grönområdena i kuststaden Rada Tilly med QGIS visar hur en akademisk övning kan utvecklas till ett viktigt inslag i arbetet med att forma det geografiska tänkandet hos elever i årskurs 12 på Abraham Lincoln School.
 
-We started by the observation (inventory), digitizing the cadastral blocks and the green areas (tree´s canopy) using Google Earth satellite images. As a conceptual framework, we lectured about cartographic design, satellite images reading and interpretation, and specially, location analysis to contrast the situation (in m^2^) of the urban green spaces by inhabitant in Rada Villa coastal town, with values suggested by the World Health Organization, WHO (a minimum of 9 m^2^ of green areas, by person, in urban areas).
+Vi började med att inventera och digitalisera fastighetskvarteren och grönområdena (trädens kronor) med hjälp av satellitbilder från Google Earth. Som begreppslig ram gick vi igenom kartografisk utformning samt läsning och tolkning av satellitbilder. Vi betonade särskilt lägesanalys för att jämföra grönområdenas yta per invånare (i m^2^) i kuststaden Rada Villa med Världshälsoorganisationens (WHO) riktvärde på minst 9 m^2^ grönyta per invånare i städer.
 ## Om projektet
 Huvudsyftet med projektet var att föreläsa för elever i 12:e klass, i genomförandet av GIS som ett verktyg för att optimera och förbättra hanteringen av geografisk information, och för att ge ett stöd till beslutsprocessen.
 
 **Särskilda mål:**
-- Student´s appropriation of a local issue (the Rada Tilly´s green areas related the 9 m^2^ by inhabitant proposed by WHO) from a geographical perspective through GIS tools.
+- Eleverna tog sig an en lokal fråga, Rada Tillys grönområden i förhållande till WHO:s föreslagna 9 m^2^ per invånare, ur ett geografiskt perspektiv med hjälp av GIS-verktyg.
 - Användning av GIS som ett tekniskt verktyg för att bekräfta social-rumsliga hypoteser.
-- Verification of the viability of capture, processing, storage, analysis, recovery and updating of spatial data using a FOSS QGIS.
+- Kontroll av om insamling, bearbetning, lagring, analys, hämtning och uppdatering av geografiska data är genomförbara med den fria programvaran QGIS.
 
 **Metodik:**
 
-To generate the project we continue the following methodology:
+För att genomföra projektet följer vi denna metod:
 - Praktiska och teoretiska lektioner; framförallt genom användandet av QGIS och fördelen av urbana grönområden och dess geografiska konsekvenser.
 - Kartografisk modellering, definiering av vektorlager, utveckling av GIS-databaser.
 - Fältarbeten (trädens registrerade data och GPS-positioner)
-- Vector digitizing of urban cadastral blocks and the tree´s canopies, using a Google Earth (GeoEye) image. In order to consider the amount inhabitants by cadastral block, we assigned an average value of 4 inhabitants by plot.
-- Results presentation through thematic cartography.
+- Vi vektoriserade urbana fastighetskvarter och trädkronor med hjälp av en bild från Google Earth (GeoEye). För att uppskatta antalet invånare per fastighetskvarter använde vi ett genomsnitt på 4 invånare per fastighet.
+- Presentation av resultaten med tematisk kartografi.
 
-![Attribute table of "blocks" vector layer](argentinia_chubut1.png)
+![Attributtabell för vektorlagret ”kvarter”](argentinia_chubut1.png)
 ## Slutsats
-Based in the projection of an average value of 4 inhabitants by cadastral plot, we estimated that the current (2010) urban population Rada Tilly would go up to around 9.600 inhabitants. These people reside in 209 blocks and they represent 157.6 hectares. The average population density would be of 61 inhabitants by hectare.
+Med ett genomsnitt på 4 invånare per fastighet uppskattade vi att Rada Tillys stadsbefolkning 2010 var omkring 9 600 invånare. De bodde i 209 kvarter som omfattade 157,6 hektar. Den genomsnittliga befolkningstätheten beräknades till 61 invånare per hektar.
 
-The total inventoried green areas grow up to 150.736 m^2^ (15 hectares). Reason why we can consider that the green area by inhabitant in the study area is 15.7 m^2^ (the WHO suggested value is 9 m^2^ of green area by inhabitant). This value proves a very favorable situation, as far as the environmental benefits, that trees offer to the inhabitants in this marine coastal town.
+De inventerade grönområdena omfattar sammanlagt 150 736 m^2^ (15 hektar). Det motsvarar 15,7 m^2^ grönyta per invånare i undersökningsområdet. WHO:s föreslagna värde är 9 m^2^ per invånare. Värdet visar att situationen är mycket gynnsam när det gäller de miljöfördelar som träden ger invånarna i kuststaden.
 
-![Distribution of urban green spaces (green) and population density by blocks (white to brown) at Rada Tilly coastal town, Chubut Provinc, Argentina.](./images/argentinia_chubut2.png){.align-right}
+![Fördelning av urbana grönområden (grönt) och befolkningstäthet per kvarter (vitt till brunt) i kuststaden Rada Tilly, provinsen Chubut, Argentina.](./images/argentinia_chubut2.png){.align-right}
 
-Although the project was an academic exercise of High School, we deeply value the inventory´s results obtained by QGIS. Students worked with all academic rigor and seriousness, showing appropriation of the thematic (urban green spaces) and also of the tool (QGIS). It was a very enriching experience for them and also for the educational staff involved.
+Även om projektet var en skolövning på gymnasienivå värdesätter vi resultaten av inventeringen i QGIS högt. Eleverna arbetade med akademisk noggrannhet och stort allvar och visade att de hade tillägnat sig både ämnet (urbana grönområden) och verktyget (QGIS). Det var en mycket givande erfarenhet för både dem och den berörda skolpersonalen.
 
-After the project experience we can assure that the FOSS QGIS is an extremely recommendable alternative for capture, processing, storage, analysis, recovery and updating of spatial data, in fast and efficient form. We have such a positive impression of the software that we will start the use of QGIS in our university courses, replacing GIS Proprietary software that we have being using.
+Erfarenheterna från projektet visar att fria QGIS är ett mycket bra alternativ för snabb och effektiv insamling, bearbetning, lagring, analys, hämtning och uppdatering av geografiska data. Vi har ett så positivt intryck av programmet att vi kommer att börja använda QGIS på våra universitetskurser och ersätta den proprietära GIS-programvara som vi hittills har använt.
 ## Författare
 Denna artikel skrevs i september 2011 av Mauro Novara och Alberto Vázquez från Argentina.
 
 ![Mauro Novara](argentinia_chubutaut1.png)
 
-Mauro Novara is Professor of Territorial Information Systems course. Lecturer and researcher of National University of Patagonia San Juan Bosco, Faculty of Humanities and Social Sciences. Geography Department. Comodoro Rivadavia, Chubut Province, Argentina.
+Mauro Novara är professor på kursen i territoriella informationssystem samt lärare och forskare vid geografiinstitutionen, fakulteten för humaniora och samhällsvetenskap, Universidad Nacional de la Patagonia San Juan Bosco i Comodoro Rivadavia, provinsen Chubut, Argentina.
 
 ![Alberto Vázquez](argentinia_chubutaut2.png)
 
-Prof. Alberto Vázquez is a graduate teaching assistant of Territorial Information Systems course. National University of Patagonia San Juan Bosco, Faculty of Humanities and Social Sciences. Geography Department. Comodoro Rivadavia, Chubut Province, Argentina.
+Professor Alberto Vázquez är undervisningsassistent med universitetsexamen på kursen i territoriella informationssystem vid geografiinstitutionen, fakulteten för humaniora och samhällsvetenskap, Universidad Nacional de la Patagonia San Juan Bosco i Comodoro Rivadavia, provinsen Chubut, Argentina.
 
 {{<content-end >}}

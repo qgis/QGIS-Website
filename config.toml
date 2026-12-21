@@ -1121,6 +1121,8 @@ sectionPagesMenu = 'main'
     [languages.sv]
     locale = "sv"
     weight = 2
+    contentDir = "content-translated/sv"
+
 [module]
   # English (base language) - only original content
   [[module.mounts]]

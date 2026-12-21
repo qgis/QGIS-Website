@@ -3,12 +3,12 @@ author: ''
 categories:
 - Studia przypadków
 date: '2015-04-01'
-description: Stories from our users around the world.
+description: Historie naszych użytkowników z całego świata.
 draft: 'true'
 heroImage: ''
 tags:
-- case-study
-- showcase
+- studium-przypadku
+- przykłady-zastosowań
 thumbnail: ''
 title: Przykłady użycia QGIS
 type: showcase

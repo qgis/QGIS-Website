@@ -9,7 +9,7 @@ Dostęp do map rastrowych/wektorowych za pośrednictwem usługi Web Mapping Serv
 ## Wykorzystanie QGIS
 QGIS udostępnia narzędzie do łączenia się z dowolną usługą WMS i uzyskiwania do niej dostępu. Połączenie WMS opiera się na prostym adresie URL, a po jego nawiązaniu mapę można zobaczyć w widoku mapy QGIS. Jeśli zapiszemy mapę widocznego zasięgu z widoku mapy QGIS jako jpg (Plik \> Zapisz jako obraz), zostanie utworzony plik georeferencyjny zawierający informacje o współrzędnych geograficznych danego obszaru. Na przykład sample.jpg jest mapą, a sample.jpgw zawiera współrzędne. Oznacza to, że pobrany obraz ma georeferencję. Możemy ręcznie pobierać kafelki w układzie siatki i korzystać z nich później offline. Ręczne pobieranie jest możliwe, jeśli obszar jest bardzo mały lub wystarczą obrazy o niskiej rozdzielczości.
 
-![QGIS with WMS tiles](./images/india_pune1.png){.align-left}
+![QGIS z kafelkami WMS](./images/india_pune1.png){.align-left}
 ## Konsola Pythona
 W „Konsoli Pythona” napisano krótki skrypt, korzystając z pomocy dostępnej w podręczniku PyQGIS Developer Cookbook na oficjalnej stronie internetowej QGIS. Skrypt składa się zasadniczo z 4 następujących elementów:
 1. Współrzędne X,Y lewego górnego i prawego dolnego narożnika pierwszego kafelka
@@ -19,7 +19,7 @@ W „Konsoli Pythona” napisano krótki skrypt, korzystając z pomocy dostępne
 
 Skrypt działa w dwóch prostych pętlach for, które wyznaczają zasięg mapy w widoku mapy QGIS i przechodzą przez wiersze/kolumny. Po ustawieniu zasięgu mapa jest wczytywana w QGIS. Przed zapisaniem mapy jako jpg w katalogu wskazanym przez użytkownika wprowadzono opóźnienie wynoszące 3 sekundy (zależne od połączenia internetowego). Po wykonaniu skryptu wszystkie kafelki utworzone w katalogu można bezpośrednio wczytać w QGIS lub przygotować jedną mozaikę, wybierając Raster \> Różne \> Złącz lub Buduj raster wirtualny (katalog). Oba narzędzia tworzą mozaikę, ale podstawowa różnica polega na tym, że narzędzie Złącz tworzy obraz niezależny od kafelków, natomiast raster wirtualny tworzy odwołania do wszystkich poszczególnych kafelków (kafelki są wymagane).
 
-![Python script and directory where tiles are stored](./images/india_pune2.png){.align-left}
+![Skrypt w Pythonie i katalog, w którym przechowywane są kafelki](./images/india_pune2.png){.align-left}
 
 Ograniczeniem tej metody jest to, że zmiany mapy po stronie serwera nie będą widoczne na mapie offline (pobranej mapie). W takim przypadku użytkownik będzie musiał powtórzyć proces i wygenerować nową mapę offline. Drugim ograniczeniem jest to, że utworzona mapa offline będzie miała format obrazu; nie można jej użyć do tworzenia map tematycznych ani klasyfikacji obrazów. Przy dodatkowym nakładzie pracy niektóre mapy użytkowania terenu można przekształcić do postaci wektorowej, z pewną utratą danych.
 ## Zakres

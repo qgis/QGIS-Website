@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: lokal
   render: länk
 date: '2016-09-25'
-description: At the beginning of August this year, we put out a call for applications
-  in our newly launched grant programme.…
+description: I början av augusti i år utlyste vi ansökningar till vårt nystartade
+  bidragsprogram. …
 externalLink: https://blog.qgis.org/2016/09/25/update-on-the-qgis-grant-programme/
-title: Update on the QGIS Grant Programme
+title: Uppdatering om QGIS bidragsprogram
 
 ---

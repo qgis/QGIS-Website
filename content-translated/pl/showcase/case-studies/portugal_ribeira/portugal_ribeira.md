@@ -5,7 +5,7 @@ draft: 'true'
 # QGIS i GRASS w modelowaniu korytarzy ekologicznych dla wilków w północnej Portugalii
 Wilk iberyjski jest podgatunkiem wilka szarego występującym wyłącznie na północy Portugalii i Hiszpanii, z niewielkimi, odizolowanymi grupami na południe od rzeki Duero. W ciągu ostatniego stulecia jego populacja znacznie się zmniejszyła; w Hiszpanii ma status „narażonego”, a w Portugalii — „zagrożonego”. Obecnie w Portugalii żyje jedynie około 300 wilków, co jest skutkiem intensywnego tępienia oraz niszczenia i fragmentacji siedlisk.
 
-![Study area in Portugal](./images/portugal_ribeira1.png){.align-right}
+![Obszar badań w Portugalii](./images/portugal_ribeira1.png){.align-right}
 
 Ribeira de Pena to gmina w dystrykcie Vila Real na północy Portugalii. Jest to gmina wiejska, którą charakteryzują rolnictwo, wypas zwierząt gospodarskich, lasy, góry, doliny i zróżnicowana fauna, a także niewielka gęstość zaludnienia. Warunki te zapewniają wilkom schronienie i pożywienie. Położona w strefie przejściowej między surowym, górzystym Trás-os-Montes a zielonym Minho, Ribeira de Pena jest jedną z gmin, które mogą pełnić funkcję korytarza ekologicznego między obszarami o większym zagęszczeniu wilków na północy a obszarami o mniejszym zagęszczeniu na południu.
 
@@ -21,11 +21,11 @@ Do modelowania korytarzy ekologicznych użyliśmy QGIS wraz z wtyczką GRASS. Wy
 - r.slope.aspect.slope w GRASS: do obliczania nachylenia na podstawie NMT
 - r.mapcalculator w GRASS: do wykonywania prostych działań algebry map
 - r.cost.coord w GRASS: tworzy mapę rastrową przedstawiającą skumulowany koszt przemieszczania się między różnymi lokalizacjami geograficznymi na wejściowej mapie rastrowej, w której wartości kategorii komórek reprezentują koszt
-- r.drain in GRASS: Traces a flow through an elevation model on a raster map \---- the one used to create the corridors
+- r.drain w GRASS: Wyznacza ścieżkę spływu przez model wysokościowy na mapie rastrowej \---- to narzędzie wykorzystano do tworzenia korytarzy
 
 W wyniku tej pracy uzyskaliśmy mapę potencjalnych korytarzy ekologicznych dla wilków w gminie Ribeira de Pena. Są to obszary, które pracownicy techniczni urzędu gminy powinni uwzględnić przy planowaniu działań ochronnych dla tego gatunku. Korytarze te mają ogromne znaczenie, ponieważ mogą łączyć słabe watahy wilków w Vila Real na południu z watahami na północy, które z kolei pozostają w łączności ze znacznie stabilniejszymi watahami z Peneda-Gerês i Hiszpanii. Szczególnie ważne są korytarze przecinające ludzkie osiedla, takie jak małe wsie i miasta, oraz drogi. Obszary te należy uznać za kluczowe dla ochrony wilka i zastosować tam środki ograniczające wpływ człowieka na ten gatunek.
 
-![Ecological corridors and critical conservation areas for wolves in northern Portugal.](./images/portugal_ribeira2.png){.align-right width="100.0%"}
+![Korytarze ekologiczne i obszary kluczowe dla ochrony wilków w północnej Portugalii.](./images/portugal_ribeira2.png){.align-right width="100.0%"}
 ## Wnioski
 Zarówno QGIS, jak i wtyczka GRASS są bardzo intuicyjne, mają przyjazny interfejs oraz wszystkie niezbędne funkcje do przeprowadzenia większości analiz. Z tego, co mogłam zaobserwować, QGIS i GRASS sprawdzają się równie dobrze jak programy własnościowe, które najlepiej znałam z czasów studiów, a przy tym mają ogromne zalety wolnego i otwartego oprogramowania: możliwość korzystania na dowolnym komputerze stacjonarnym lub laptopie bez licencji, stałe aktualizacje, a przede wszystkim możliwość udziału w ich ulepszaniu i/lub zgłaszania programistom pomysłów na istotne funkcje.
 

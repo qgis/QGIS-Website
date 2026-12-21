@@ -37,7 +37,7 @@ Graficzny projektant modeli, zintegrowany z najnowszą wersją QGIS (2.8.1 w chw
 
 Model wykorzystuje różne otwarte oprogramowanie i biblioteki (GRASS, GDAL, QGIS), co pokazuje przydatność QGIS jako uproszczonego i ujednoliconego interfejsu dla różnorodnych narzędzi GFOSS (wolnego i otwartego oprogramowania geoprzestrzennego) (rys. 1).
 
-![(Fig. 1) Screenshot from the geoprocessing model.](./images/italy_igag1.png){.align-right}
+![(Rys. 1) Zrzut ekranu modelu geoprzetwarzania.](./images/italy_igag1.png){.align-right}
 
 Model przyjmuje na wejściu (rys. 2):
 - Plik Shapefile z warstwicami, zawierający pole z wartościami wysokości;
@@ -46,7 +46,7 @@ Model przyjmuje na wejściu (rys. 2):
 - Poligonowy plik Shapefile, z którego zostaną wyodrębnione obiekty przecinające obszary o nachyleniu większym niż 15 stopni;
 - Nazwę wynikowej warstwy poligonowej.
 
-![(Fig. 2) Model input form (left) and execution log (right).](./images/italy_igag2.png){.align-right}
+![(Rys. 2) Formularz danych wejściowych modelu (po lewej) i dziennik wykonania (po prawej).](./images/italy_igag2.png){.align-right}
 
 Po uruchomieniu model wykonuje następujące operacje:
 - Narzędzie GRASS v.to.rast.attribute przekształca warstwice w raster, przyjmując na wejściu plik Shapefile z warstwicami, nazwę pola z oraz rozdzielczość rastra;
@@ -62,7 +62,7 @@ gdzie A to tymczasowy raster nachylenia wygenerowany przez gdaldem;
 
 Wynikiem jest warstwa poligonowa z obszarami podatnymi na utratę stateczności z powodu nachylenia większego niż 15 stopni, automatycznie wyodrębnionymi z mapy tematycznej, takiej jak poligonowa warstwa osuwisk (rys. 3) lub mapa litologiczna.
 
-![(Fig. 3) The model output (in red) shows highly unstable areas extracted from a landslides layer (orange).](./images/italy_igag3.png){.align-right}
+![(Rys. 3) Wynik działania modelu (na czerwono) przedstawia obszary o bardzo niskiej stateczności wyodrębnione z warstwy osuwisk (na pomarańczowo).](./images/italy_igag3.png){.align-right}
 ## Wnioski
 Praca ta wyraźnie pokazuje, że otwarte narzędzia GIS, takie jak QGIS, GRASS czy GDAL/OGR, można z powodzeniem wykorzystywać do analiz przestrzennych i przetwarzania danych na potrzeby badań mikrozonacji sejsmicznej pierwszego poziomu. W tym przykładzie QGIS posłużył jako uproszczony i ujednolicony interfejs dla różnych wysokiej jakości narzędzi GFOSS; graficzny Projektant modeli pozwala intuicyjnie tworzyć modele geoprzetwarzania, które można łatwo udostępniać jako przenośne, wieloplatformowe narzędzia niewymagające drogich licencji na oprogramowanie. Narzędzie wykorzystuje możliwości modelowania w QGIS do graficznego łączenia różnych algorytmów oraz definiowania parametrów wejściowych i wyjściowych, pozostawiając oprogramowaniu zarządzanie pośrednimi danymi wynikowymi. Korzystanie z algorytmów GRASS nie wymaga definiowania ani używania bazy danych i zestawu map GRASS, co znacznie upraszcza projektowanie modelu. Dalszy rozwój obejmuje utworzenie pakietu narzędzi i modeli opartych na otwartym oprogramowaniu, które będzie można wykorzystać do uproszczenia i przyspieszenia analiz przestrzennych niezbędnych w badaniach mikrozonacji sejsmicznej.
 ## Odniesienia

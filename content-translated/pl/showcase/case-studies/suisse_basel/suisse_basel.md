@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# QGIS \-\-- an interesting instrument for forestry planning concepts at local and regional level
+# QGIS \-\-- interesujące narzędzie do opracowywania koncepcji planowania leśnego na poziomie lokalnym i regionalnym
 Lasy pokrywają niemal 35% powierzchni Szwajcarii. Zmieniające się wymagania wobec lasów i zła sytuacja finansowa przedsiębiorstw leśnych w Szwajcarii doprowadziły około piętnastu lat temu do opracowania nowej koncepcji planowania leśnego. Koncepcja ta wprowadziła wyraźne rozróżnienie między planowaniem na poziomie władz a planowaniem na poziomie właścicieli1. Jako nowe biuro planowania leśnego guaraci działa przede wszystkim w regionie Bazylei (Szwajcaria) na obu wspomnianych poziomach planowania. Niniejsze studium przypadku omawia wykorzystanie QGIS na poziomie właściciela lasu. Na tym poziomie do opracowania planu urządzenia lasu wymagany jest prosty, dynamiczny i kompatybilny system informacji geograficznej. Plan ten obejmuje około 1000 ha lasów, będzie obowiązywał przez około 20 lat i jest wdrażany przez lokalnego zarządcę lasu. Obszar znajduje się w regionie Bazylei (zob. Mapy Google).
 ## Jak wykorzystano QGIS
 W całym procesie planowania QGIS wykorzystano do następujących czterech zadań:
@@ -11,7 +11,7 @@ W całym procesie planowania QGIS wykorzystano do następujących czterech zada�
 - Analiza. Obliczono powierzchnie poszczególnych kategorii zabiegów. Na podstawie wybranych obiektów liniowych, takich jak tory kolejowe czy drogi, wyznaczono za pomocą bufora odpowiednie lasy ochronne.
 - Drukowanie i eksport. Kompozytor wydruków posłużył do przygotowania układu mapy. Mapę wyeksportowano do plików PDF i plików graficznych.
 
-![Extract of the forestry measurements map](./images/suisse_basel1.jpg){.align-right}
+![Fragment mapy zabiegów leśnych](./images/suisse_basel1.jpg){.align-right}
 ## Wnioski
 QGIS jest interesującym narzędziem zarówno dla małych biur planistycznych, takich jak guaraci, jak i dla zarządców oraz właścicieli lasów. Można go wykorzystywać w pracy zawodowej, a przedstawiony wynik doceniły wszystkie zaangażowane strony. Do wspomnianych zadań obecna wersja QGIS 1.4 „Enceladus” oferuje wszystkie niezbędne narzędzia GIS. Najważniejszymi zaletami QGIS są intuicyjny interfejs użytkownika i zgodność z różnymi formatami plików. Jest to idealne narzędzie do projektów, które z jednej strony opierają się na istniejących danych geograficznych, a z drugiej wymagają pozyskiwania nowych danych. Podręcznik użytkownika jest pomocny i łatwy do zrozumienia. Zarówno pod względem technicznym, jak i finansowym QGIS jest interesującą alternatywą dla innego oprogramowania GIS.
 ## Perspektywy

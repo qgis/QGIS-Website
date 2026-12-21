@@ -8,16 +8,16 @@ type: page
 {{<content-start classes="content narrow" >}}
 # Przewodnik po identyfikacji wizualnej
 ## Wersja 1.0
-This is our QGIS Visual Style Guide. This document defines standards for the use of the our visual identity. It proposes a modernization of the QGIS brand to make it stronger, more visible and more adaptable to a broad range of use cases.
+Oto nasza księga identyfikacji wizualnej QGIS. Dokument ten określa standardy stosowania naszej identyfikacji wizualnej. Proponuje unowocześnienie marki QGIS, aby stała się silniejsza, bardziej widoczna i łatwiejsza do dostosowania do szerokiego zakresu zastosowań.
 
-The Visual Style Guide is a living document, initiated with the goal of developing a consistent message and image for QGIS. It is a "living" document because we expect it to expand as we cover more use cases where visual consistency is important and can be described using simpler rules. The standards and simple policies described here are designed to maintain the uniformity of presentation necessary for successful promotion and marketing efforts for the QGIS project.
+Księga identyfikacji wizualnej to stale rozwijany dokument, który powstał z myślą o wypracowaniu spójnego przekazu i wizerunku QGIS. Jest to „żywy” dokument, ponieważ przewidujemy jego rozbudowę w miarę uwzględniania kolejnych zastosowań, w których spójność wizualna jest ważna i można ją opisać za pomocą prostszych reguł. Opisane tutaj standardy i proste zasady mają zapewnić jednolitą prezentację, niezbędną do skutecznych działań promocyjnych i marketingowych projektu QGIS.
 
-Our visual identity symbolizes QGIS's strength, promise of quality and competence. Proper treatment of logo, fonts and color ensures that QGIS will be recognized and stand out amid communications clutter. Graphic standards are a visual expression of QGIS and should serve as the base for our overall communications strategy.
+Nasza identyfikacja wizualna symbolizuje siłę QGIS, obietnicę jakości i kompetencje. Właściwe stosowanie logo, czcionek i kolorów zapewnia rozpoznawalność QGIS i wyróżnia go w szumie informacyjnym. Standardy graficzne są wizualnym wyrazem QGIS i powinny stanowić podstawę naszej ogólnej strategii komunikacji.
 
-This first version of the Graphic Style Guide outlines the core elements of the new QGIS logo. Future versions will focus on branding assets and how to spread the QGIS brand across the web, mobile devices and printed materials.
+Ta pierwsza wersja księgi identyfikacji wizualnej przedstawia podstawowe elementy nowego logo QGIS. Przyszłe wersje skupią się na materiałach identyfikujących markę oraz na tym, jak promować markę QGIS w internecie, na urządzeniach mobilnych i w materiałach drukowanych.
 ## Logotyp
 ### Oryginał
-![Main logo](visual/main_logo.png) ![Main logo monochrome](visual/main_logo_monochrome.png)
+![Główne logo](visual/main_logo.png) ![Główne logo monochromatyczne](visual/main_logo_monochrome.png)
 
 **Pobierz plik logo**
 
@@ -29,17 +29,17 @@ This first version of the Graphic Style Guide outlines the core elements of the 
 
 [`PNG monochrome logo`](visual/qgis-logo-monochrome.png)
 
-The new QGIS logo is presented here. Keeping the core elements of the original QGIS logo (Q letter with an arrow through it), this new version intends to be sharp and scalable, introducing simpler and bolder shapes.
+Tutaj przedstawiamy nowe logo QGIS. Zachowując podstawowe elementy oryginalnego logo QGIS (literę Q ze strzałką przechodzącą przez nią), nowa wersja ma być wyrazista i skalowalna dzięki prostszym i mocniej zarysowanym kształtom.
 
 Proponowane zmiany wymienione są poniżej.
-- The existing spirit is preserved but the logo is bold
+- Zachowano dotychczasowy charakter, ale logo ma wyrazistą formę
 - Usunięte cienie
 - Q jest sans-serif
 - Strzałka staje się częścią litery Q
-- The QGIS logo text is based on the free & libre Trueno Bold font.
+- Tekst logo QGIS oparto na bezpłatnej i wolnej czcionce Trueno Bold.
 
 ### Minimalne
-![Minimal](visual/minimal.png)
+![Logo minimalistyczne](visual/minimal.png)
 
 **Pobierz minimalne logo**
 
@@ -47,7 +47,7 @@ Proponowane zmiany wymienione są poniżej.
 
 [`PNG 128px`](visual/qgis-icon128.png) [`PNG 64px`](visual/qgis-icon64.png) [`PNG 32px`](visual/qgis-icon32.png)
 
-![Minimal black](visual/minimal_black.png)
+![Czarne logo minimalistyczne](visual/minimal_black.png)
 
 **Pobierz minimalne czarne**
 
@@ -55,32 +55,32 @@ Proponowane zmiany wymienione są poniżej.
 
 [`PNG black 128px`](visual/qgis-icon-black128.png) [`PNG black 64px`](visual/qgis-icon-black64.png) [`PNG black 32px`](visual/qgis-icon-black32.png)
 
-![Minimal green](visual/minimal_green.png)
+![Zielone logo minimalistyczne](visual/minimal_green.png)
 
-**Download minimal green**
+**Pobierz zielone logo minimalistyczne**
 
 [`SVG green 128px`](visual/qgis-icon-green128.svg) [`SVG green 64px`](visual/qgis-icon-green64.svg) [`SVG green 32px`](visual/qgis-icon-green32.svg)
 
 [`PNG green 128px`](visual/qgis-icon-green128.png) [`PNG green 64px`](visual/qgis-icon-green64.png) [`PNG green 32px`](visual/qgis-icon-green32.png)
 
-![Minimal white](visual/minimal_white.png)
+![Wersja minimalistyczna w bieli](visual/minimal_white.png)
 
-**Download minimal white**
+**Pobierz wersję minimalistyczną w bieli**
 
 [`SVG white 128px`](visual/qgis-icon-white128.svg) [`SVG white 64px`](visual/qgis-icon-white64.svg) [`SVG white 32px`](visual/qgis-icon-white32.svg)
 
 [`PNG white 128px`](visual/qgis-icon-white128.png) [`PNG white 64px`](visual/qgis-icon-white64.png) [`PNG white 32px`](visual/qgis-icon-white32.png)
 ## Typografia
 ### Czcionki Trueno
-Trueno is a free Font Library serif font. In order to embed it, please use
+Trueno to wolna czcionka szeryfowa z serwisu Font Library. Aby ją osadzić, użyj
 ```
 <link rel="stylesheet" media="screen" href="https://fontlibrary.org/face/trueno" type="text/css"/>
 ```
-in the site header
+w nagłówku witryny
 
 {{<table >}}
 
-| Name | Font-family |:-------:|:----------------------:|------------| | Trueno Ultra light | 'TruenoUltraLight' | | Trueno Regular | 'TruenoRegular' | | Trueno Bold | 'TruenoBold' |
+| Nazwa | Rodzina czcionek |:-------:|:----------------------:|------------| | Trueno Ultra light | 'TruenoUltraLight' | | Trueno Regular | 'TruenoRegular' | | Trueno Bold | 'TruenoBold' |
 
 {{</table >}}
 ## Kolor
@@ -91,7 +91,7 @@ in the site header
 
 {{<column-start class="is-one-third" >}}
 
-![Dark green](visual/dark_green.png)
+![Ciemna zieleń](visual/dark_green.png)
 
 {{<column-end >}}
 
@@ -103,7 +103,7 @@ HEX: #589632<br />RGB: 88, 150, 50<br />CMYK: 70.53, 18.84, 100, 3.7
 
 {{<columns-end >}}
 
-The QGIS Dark Green color to be used for every logo element in the monochrome version. It can also be used as background, primary headline or text color.
+Ciemnozielony kolor QGIS należy stosować do wszystkich elementów logo w wersji monochromatycznej. Można go także używać jako koloru tła, głównego tytułu lub tekstu.
 
 **Jasnozielony**
 
@@ -111,7 +111,7 @@ The QGIS Dark Green color to be used for every logo element in the monochrome ve
 
 {{<column-start class="is-one-third" >}}
 
-![Light green](visual/light_green.png)
+![Jasna zieleń](visual/light_green.png)
 
 {{<column-end >}}
 
@@ -123,17 +123,17 @@ HEX: #93b023<br />RGB: 147, 176, 35<br />CMYK: 50.62, 12.6, 100, 0.86
 
 {{<columns-end >}}
 
-The QGIS Light Green color to be used for content of lesser importance. It can be used as secondary background, text or links color.
+Jasnozielony kolor QGIS jest przeznaczony do treści o mniejszym znaczeniu. Można go używać jako dodatkowego koloru tła, tekstu lub linków.
 
 **Gradient**
 
 ![Gradient](visual/gradient.png)
 
-The two primary colors are used as a vertical linear gradient in the logo, and this gradient can be used for website and printed materials background
+Dwa kolory podstawowe tworzą w logo pionowy gradient liniowy, który można stosować jako tło strony internetowej i materiałów drukowanych
 
 **Paleta kolorów**
 
-![Dark green palette](visual/dark_green_palette.png) ![Light green palette](visual/light_green_palette.png)
+![Paleta ciemnej zieleni](visual/dark_green_palette.png) ![Paleta jasnej zieleni](visual/light_green_palette.png)
 ### Drugorzędne kolory
 **Żółty**
 
@@ -141,7 +141,7 @@ The two primary colors are used as a vertical linear gradient in the logo, and t
 
 {{<column-start class="is-one-third" >}}
 
-![Lemon](visual/lemon.png)
+![Cytrynowy](visual/lemon.png)
 
 {{<column-end >}}
 
@@ -159,7 +159,7 @@ HEX: #f0e64a<br />RGB: 240, 230, 74<br />CMYK: 11, 0, 79, 0
 
 {{<column-start class="is-one-third" >}}
 
-![Orange](visual/orange.png)
+![Pomarańczowy](visual/orange.png)
 
 {{<column-end >}}
 
@@ -175,6 +175,6 @@ HEX: #ee7913<br />RGB: 238, 121, 19<br />CMYK: 0, 62, 96, 0
 
 **Paleta kolorów**
 
-![Lemon palette](visual/lemon_palette.png) ![Orange palette](visual/orange_palette.png)
+![Paleta koloru cytrynowego](visual/lemon_palette.png) ![Paleta koloru pomarańczowego](visual/orange_palette.png)
 
 {{<content-end >}}

@@ -7,58 +7,60 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/uruguay_mides1.png
-title: Use of QGIS at the Ministry of Social Development of Uruguay (MIDES)
+title: Användning av QGIS vid Uruguays ministerium för social utveckling (MIDES)
 type: case-study
 
 ---
 {{<content-start >}}
-# Use of QGIS at the Ministry of Social Development of Uruguay (MIDES)
+# Användning av QGIS vid Uruguays ministerium för social utveckling (MIDES)
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2016</span>
+  <span>01 mars 2016</span>
 </p>
 
 ## Introduktion
-The Ministry of Social Development of Uruguay ([MIDES,](http://www.mides.gub.uy/innovaportal/v/4376/3/innova.front/mision) , for its acronym in Spanish) is responsible for the national social policies. MIDES is also accountable for the coordination -at both sectoral and territorial levels- articulation, monitoring, supervision and evaluation of plans, programs and projects, within the areas of its competence, aiming at the consolidation of a progressive redistributive social policy.
+Uruguays ministerium för social utveckling ([MIDES,](http://www.mides.gub.uy/innovaportal/v/4376/3/innova.front/mision) efter den spanska förkortningen) ansvarar för den nationella socialpolitiken. MIDES ansvarar också för att samordna, sammanföra, följa upp, övervaka och utvärdera planer, program och projekt inom sina ansvarsområden, både sektorsvis och geografiskt, i syfte att befästa en progressiv och omfördelande socialpolitik.
 
-The National Division of Evaluation and Monitoring ([DINEM](http://dinem.mides.gub.uy/innovaportal/v/25948/11/innova.front/mision-y-cometidos) ) is a section of MIDES that oversees the monitoring and evaluation of plans, programs, actions, devices and social projects through the national territory. DINEM also produces and manages necessary information to improve their design and implementation.
+Den nationella avdelningen för utvärdering och uppföljning ([DINEM](http://dinem.mides.gub.uy/innovaportal/v/25948/11/innova.front/mision-y-cometidos)) är en del av MIDES och ansvarar för att övervaka och utvärdera planer, program, insatser, stödåtgärder och sociala projekt i hela landet. DINEM tar också fram och förvaltar den information som behövs för att förbättra deras utformning och genomförande.
 
-The [Department of Geography of DINEM](http://dinem.mides.gub.uy/innovaportal/v/25507/11/innova.front/departamento-de-geografia) is responsible for the production, management and analysis of geographical information,
-## QGIS at the Department of Geography of the DINEM
-Ever since the consolidation of the Department of Geography in 2012, we have tried to incorporate open source software to fulfill our duties. In particular, the management of an extensive field work, consisting in the annual implementation of approximately 40,000 visits to socially vulnerable households throughout the country. The objective was to conform a thorough georeferenced database of target households, in order to improve social policies implementation. Particularly, data was collected to enhance the scope of monetary transfer programs ([\"Asignaciones Familiares -- Plan de Equidad\"](https://www.bps.gub.uy/3540/plan-de-equidad.html) and [\"Tarjeta Uruguay Social\"](http://www.mides.gub.uy/innovaportal/v/55480/3/innova.front/tarjeta-uruguay-social-tus)). The survey form applied contemplates social, housing, and environmental aspects.
+[DINEM:s geografiska avdelning](http://dinem.mides.gub.uy/innovaportal/v/25507/11/innova.front/departamento-de-geografia) ansvarar för att ta fram, förvalta och analysera geografisk information.
+## QGIS vid DINEM:s geografiavdelning
+Sedan den geografiska avdelningen etablerades 2012 har vi försökt införliva program med öppen källkod i vårt arbete. Det gäller särskilt samordningen av ett omfattande fältarbete med omkring 40 000 årliga besök hos socialt utsatta hushåll i hela landet. Målet var att skapa en heltäckande georefererad databas över målgruppens hushåll för att förbättra genomförandet av socialpolitiken. Uppgifter samlades särskilt in för att förbättra räckvidden för program för ekonomiska transfereringar ([”Asignaciones Familiares – Plan de Equidad”](https://www.bps.gub.uy/3540/plan-de-equidad.html) och [”Tarjeta Uruguay Social”](http://www.mides.gub.uy/innovaportal/v/55480/3/innova.front/tarjeta-uruguay-social-tus)). Enkäten omfattade sociala aspekter, boendeförhållanden och miljöaspekter.
 
-Logistics to viabilize such fieldwork involved using statistical packages to manage the database generated, together with an intensive use of GIS to organize field trips and georeference relieved data.
+Logistiken kring fältarbetet krävde statistiska program för att hantera databasen, tillsammans med intensiv användning av GIS för att organisera fältbesöken och georeferera insamlade data.
 
 <figure>
 <img src="../images/uruguay_mides1.png" class="align-center" alt="uruguay_mides1.png" />
-<figcaption>QGIS at work: identifying houses on informal settlements to implement fieldwork</figcaption>
+<figcaption>QGIS i arbete: identifiering av hus i informella bosättningar inför fältbesök</figcaption>
 </figure>
 
-Although proprietary software was implemented when the working process started, the development of the tasks themselves gradually demanded it to be converted to open source software. As the process as a whole became more computerized -incorporating a workflow engine and a PostGIS geospatial database-, license requirements and benefits offered by free and open source software (FOSS) options encouraged us to make the change. In that way, as the QGIS project was refined (fewer bugs and more functionalities), we were able to satisfy our needs using QGIS. PostGIS associated tools allowed the workgroup to rapidly coordinate the tasks needed to viabilize daily field trips, together with subsequent analysis tasks on the same data fieldwork generated, shortly after it was relieved and digitized.
+
+När arbetet inleddes användes proprietär programvara, men arbetsuppgifternas utveckling gjorde det efter hand nödvändigt att gå över till program med öppen källkod. När hela processen blev mer datoriserad, med en arbetsflödesmotor och en geodatabas i PostGIS, fick licenskraven och fördelarna med fri programvara och öppen källkod oss att byta. Allteftersom QGIS förbättrades med färre fel och fler funktioner kunde vi tillgodose våra behov med det. Verktygen kring PostGIS gjorde det möjligt för arbetsgruppen att snabbt samordna det dagliga fältarbetet och därefter analysera de data som samlats in, kort efter insamlingen och digitaliseringen.
 
 <figure>
 <img src="../images/uruguay_mides2.png" class="align-center" alt="uruguay_mides2.png" />
-<figcaption>QGIS at work: Montevideo, Uruguay’s capital and most populated city, overlayed with PostGIS layer showing to-do visits (mostly composed of socially vulnerable households, in the outskirts of the city)</figcaption>
+<figcaption>QGIS i arbete: över Montevideo, Uruguays huvudstad och folkrikaste stad, visas ett PostGIS-lager med planerade besök, främst hos socialt utsatta hushåll i stadens utkanter.</figcaption>
 </figure>
 
-In addition to information management and field work implementation, we constantly use QGIS typical geospatial tools to produce tematic cartography, and in spatial analysis tasks. This last, as much about the data that the fieldwork generates, as with other ministry programs information, and frequently even to aid interinstitutional projects. With [\"qgis2web\"](https://plugins.qgis.org/plugins/qgis2web/) we were able to produce interactive maps, which have become the main way to communicate the results of such investigations. They allow human resources within other programs and agencies to easily and effectively manage higher amounts of information than with a collection of static maps, even when these resources are not used to reading spatial data.
+
+Utöver informationshantering och fältarbete använder vi ständigt QGIS geografiska verktyg för tematisk kartläggning och rumslig analys. Vi analyserar både data från fältarbetet och information från andra program inom ministeriet, ofta också till stöd för projekt mellan institutioner. Med [”qgis2web”](https://plugins.qgis.org/plugins/qgis2web/) kunde vi skapa interaktiva kartor, som har blivit det främsta sättet att förmedla resultaten av sådana undersökningar. De gör det möjligt för personal vid andra program och myndigheter att enkelt och effektivt hantera större informationsmängder än med en samling statiska kartor, även när de inte är vana vid att läsa rumsliga data.
 ## Slutsats
-QGIS has become a fundamental software to the Department of Geography at DINEM. It presents an excellent performance to work with heavy files and to interact with PostGIS and with our workflow engine. This allows us to have an excellent management of geographic data, which also makes for the production of basemaps and thematic cartographies of superior quality.
+QGIS har blivit ett grundläggande verktyg för DINEM:s geografiska avdelning. Det fungerar mycket bra med stora filer och tillsammans med PostGIS och vår arbetsflödesmotor. Det ger oss god geodatahantering och gör det möjligt att framställa baskartor och tematiska kartor av hög kvalitet.
 
-At the same time, extra features that are incorporated through plugins are of great value to us. For instance, the possibility of exporting \"leaflet\" map viewers, as well as incorporating high resolution satellite imagery directly into the GIS work area through "OpenLayers" to manually vectorize information, among others.
+Samtidigt är de extra funktioner som tillkommer genom insticksmoduler mycket värdefulla för oss. Vi kan till exempel exportera kartvisare i Leaflet och föra in satellitbilder med hög upplösning direkt i GIS-arbetsytan via ”OpenLayers” för att vektorisera information manuellt.
 
-This variety of options is precisely what has allowed us to develop the specific and at the same time very different technical solutions that programs and agencies have been needing through past years.As mentioned in this article, we can state that QGIS meets the necessary requirements to be used in public administration as desktop GIS software. Also it has been a cornerstone in helping this institution to set up a web map, offering general population much information about social issues ([SIG MIDES](https://mapas.mides.gub.uy/), OpenLayers based WEB GIS developed by the IT division).
+Det är just detta breda utbud som under de senaste åren har gjort det möjligt att utveckla de specifika och sinsemellan mycket olika tekniska lösningar som program och myndigheter behövt. Som framgår av artikeln uppfyller QGIS kraven för att användas som GIS på skrivbordet inom offentlig förvaltning. Det har också varit en grund för institutionens webbkarta, som ger allmänheten mycket information om sociala frågor ([SIG MIDES](https://mapas.mides.gub.uy/), ett webbaserat GIS byggt på OpenLayers och utvecklat av IT-avdelningen).
 ## Författare
-Guillermo D\'Angelo - Head of the Geography Department (DINEM-MIDES, Uruguay). Degree in Geography.
+Guillermo D’Angelo – chef för geografiavdelningen (DINEM-MIDES, Uruguay). Examen i geografi.
 
-Richard Detomasi - Adviser in Spatial Analysis Section of Geography Department (DINEM-MIDES, Uruguay). Ph.D. student in Social Sciences, Population Studies. Magister in Contemporary Studies of Latin America. Degree in Anthropological Sciences.
+Richard Detomasi – rådgivare vid enheten för rumslig analys på den geografiska avdelningen (DINEM-MIDES, Uruguay). Doktorand i samhällsvetenskap med inriktning på befolkningsstudier. Masterexamen i samtida Latinamerikastudier. Examen i antropologi.
 
-Martín Hahn - Adviser in Spatial Analysis Section of Geography Department (DINEM-MIDES, Uruguay). Bach. currently coursing Geography Degree.
+Martín Hahn – rådgivare vid enheten för rumslig analys på geografiavdelningen (DINEM-MIDES, Uruguay). Läser för närvarande en kandidatexamen i geografi.
 
-Despite the fact that the present article was written by the three above mentioned, there are more than a hundred people involved in the process described in it, so this work belongs mainly to them.
+Även om artikeln skrevs av de tre ovan nämnda medverkade över hundra personer i det beskrivna arbetet. Det är därför främst deras verk.
 
-Contact: <mapas@mides.gub.uy>
+Kontakt: <mapas@mides.gub.uy>
 
 {{<content-end >}}

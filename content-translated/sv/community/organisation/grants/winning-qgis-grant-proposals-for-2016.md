@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: lokal
   render: länk
 date: '2016-10-04'
-description: We are extremely pleased to announce the winning proposals for our 2016
-  QGIS.ORG grant programme. Funding for the programme was…
+description: Vi är mycket glada att kunna meddela de vinnande förslagen för QGIS.ORG:s
+  bidragsprogram 2016. Finansieringen av programmet var…
 externalLink: https://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/
-title: Winning QGIS Grant Proposals for 2016
+title: Beviljade QGIS-bidragsförslag 2016
 
 ---

@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: lokal
   render: länk
 date: '2024-05-08'
-description: Thanks to our generous donors and sustaining members, we are in the wonderful
-  position to be able to further extend…
+description: Tack vare våra generösa donatorer och stödjande medlemmar har vi glädjen
+  att kunna utöka …
 externalLink: https://blog.qgis.org/2024/05/08/qgis-grant-programme-2024-update/
-title: QGIS Grant Programme 2024 Update
+title: QGIS bidragsprogram 2024 – uppdatering
 
 ---

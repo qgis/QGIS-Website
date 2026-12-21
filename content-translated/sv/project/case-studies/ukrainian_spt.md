@@ -7,65 +7,66 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/ukraine_spt1.png
-title: Ukrainian open initiative of creating tools for spatial planning in the QGIS
-  environment
+title: Ukrainskt öppet initiativ för att skapa verktyg för fysisk planering i QGIS-miljön
 type: case-study
 
 ---
 {{<content-start >}}
-# Ukrainian open initiative of creating tools for spatial planning in the QGIS environment
+# Ukrainskt öppet initiativ för att skapa verktyg för fysisk planering i QGIS-miljön
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2022</span>
+  <span>31 december 2022</span>
 </p>
 
 ## Introduktion
-Formed in 2018, Julie\'s Data is a Ukrainian consulting agency delivering open-source solutions to broad public use. We focus mainly on strategic environmental assessment with GIS, urban planning, creating and teaching QGIS courses, and running the crowdsourcing project described below.
+Julie’s Data grundades 2018 och är en ukrainsk konsultbyrå som tillhandahåller lösningar med öppen källkod för bred offentlig användning. Vi arbetar främst med strategiska miljöbedömningar i GIS, stadsplanering, att skapa och hålla QGIS-kurser samt att driva det projekt med bidrag från allmänheten som beskrivs nedan.
 
-Working with local communities for the past few years, Julie\'s Data formed the concept of solving a particular array of public administration problems dictated by the lack of modern geodata management tools. One such problem - is the lack of high-quality, accessible, and legal local geospatial data from cadasters which enables communities to appear on the world investment map and allows them to form a healthy competition of proposals for sustainable development.
+Under de senaste åren har Julie’s Data arbetat med lokalsamhällen och utformat ett sätt att lösa vissa problem inom den offentliga förvaltningen som beror på bristen på moderna verktyg för geodatahantering. Ett sådant problem är bristen på högkvalitativa, tillgängliga och rättsligt giltiga lokala geodata från fastighetsregistren. Sådana data gör det möjligt för samhällena att synas på den globala investeringskartan och konkurrera på lika villkor med sina förslag till hållbar utveckling.
 
-In February 2022, two days before the full-scale Russian aggression, the Ukrainian government adopted a decree defining the mandatory structure of spatial planning databases - the primary source of filling and running cadastral systems.
+I februari 2022, två dagar före Rysslands fullskaliga angrepp, antog Ukrainas regering ett dekret som fastställde den obligatoriska strukturen för databaser för fysisk planering, den främsta källan för att fylla och driva fastighetsregistren.
 
-Following its open source attitude, at the beginning of June, Julie\'s Data (<https://juliesdata.com/>) launched a crowdsourcing initiative aimed to implement the above mentioned structure with open source tools and called to join everyone to the development of GIS-applied tools for spatial planning using QGIS.
-## Bringing spatial planning tools into life
-The initiative received significant feedback from the community - more than 100 applications from those who willed to join from various regions of Ukraine, including Kherson, Zaporizhzhia, Kharkiv, Chernihiv, Kyiv, Lviv, Ivano-Frankivsk, Poltava, and Vinnytsia regions.
+I linje med sin syn på öppen källkod startade Julie’s Data (<https://juliesdata.com/>) i början av juni ett initiativ med bidrag från allmänheten för att genomföra den beskrivna strukturen med verktyg med öppen källkod. Alla bjöds in att bidra till utvecklingen av GIS-baserade verktyg för fysisk planering med QGIS.
+## Verktyg för fysisk planering blir verklighet
+Initiativet fick stort gensvar från allmänheten. Över 100 personer från olika delar av Ukraina ville delta, bland annat från regionerna Cherson, Zaporizjzja, Charkiv, Tjernihiv, Kyiv, Lviv, Ivano-Frankivsk, Poltava och Vinnytsia.
 
-As a result, a group of 62 participants of various specialties was formed - architects, geodesists, surveyors, cartographers, GIS specialists, ecologists, scientists, representatives of local government, and others. The participants set a goal to create high-quality spatial planning tools (SPT for convenience) based on the approved geodatabase structure so that every interested person can use them freely and without unnecessary operational costs for solving their tasks - in professional urban planning, scientific, educational, or public activity. Therefore, it was decided to distribute future SPT under the terms of the CC BY-SA license.
+Resultatet blev en grupp med 62 deltagare med olika specialiteter, däribland arkitekter, geodeter, lantmätare, kartografer, GIS-specialister, ekologer, forskare och företrädare för lokala myndigheter. Målet var att skapa högkvalitativa verktyg för fysisk planering (SPT) utifrån den godkända geodatabasstrukturen. Då kan alla intresserade använda dem fritt och utan onödiga driftskostnader inom professionell stadsplanering, forskning, utbildning eller samhällsverksamhet. Därför beslöt gruppen att publicera kommande SPT under licensen CC BY-SA.
 
-For the SPT implementation, QGIS was chosen, as it satisfies the two main requirements of the participants: firstly - to ensure each participant has the opportunity to join the work without obstacles, and the second - to give everyone the ability to use the developed SPT without unnecessary barriers and costs. Most of the participants got acquainted with QGIS for the first time during the project and began to use QGIS in their professional work.
+QGIS valdes för att utveckla verktygen eftersom det uppfyller deltagarnas två viktigaste krav. Varje deltagare skulle kunna medverka utan hinder och alla skulle kunna använda de utvecklade verktygen utan onödiga hinder och kostnader. De flesta deltagarna lärde känna QGIS under projektet och började använda det i sitt yrkesarbete.
 
-The initiative group was coordinated by its organizers, with regular meetings where tasks, proposals, questions, and problems that arose during the work were discussed. Most of the communication was in the messenger chat, where constructive discussions were held between the participants in search of the truth.
+Initiativgruppen samordnades av organisatörerna, som höll regelbundna möten där uppgifter, förslag, frågor och problem som uppstod under arbetet diskuterades. Merparten av kommunikationen skedde i en meddelandechatt där deltagarna förde konstruktiva diskussioner för att komma fram till svar.
 
-The working group successfully implemented the database in PostgreSQL and GeoPackage formats and created forms for the classes (layers), including the rules for data integrity approved by requirements for the geospatial database, which were set up in QGIS. The symbol library with the rule-based symbology for each class (layers) was set up in the .qgs project file. Layer style settings for each layer were tested and saved into the geospatial database of the SPT.
+Arbetsgruppen genomförde databasstrukturen i PostgreSQL och GeoPackage och skapade formulär för klasserna (lagren), inklusive de regler för dataintegritet som godkänts i kraven på geodatabasen och som ställdes in i QGIS. Symbolbiblioteket med regelbaserad symbolik för varje klass (lager) konfigurerades i projektfilen .qgs. Varje lagers stilinställningar testades och sparades i verktygens geodatabas.
 
 <figure>
 <img src="../images/ukraine_spt1.png" class="align-left" alt="ukraine_spt1.png" />
-<figcaption><em>An example of the symbol library</em></figcaption>
+<figcaption><em>Ett exempel på symbolbiblioteket</em></figcaption>
 </figure>
 
-Current developments of the initiative group were presented on October 19, 2022, at the open webinar \"Free tools for the urban planning documentation development. Presentation of the first stage\", which gathered a broad audience of specialists and community representatives from all over Ukraine.
 
-During webinar project members shared their experience not only about participating in the project but also their own experience of using QGIS and their first achievements of urban planning documentation development with the help of created tools.
+Initiativgruppens aktuella resultat presenterades den 19 oktober 2022 vid det öppna webbinariet ”Kostnadsfria verktyg för att ta fram stadsplaneringsunderlag. Presentation av det första steget”, som samlade specialister och samhällsrepresentanter från hela Ukraina.
+
+Under webbinariet delade projektmedlemmarna både sina erfarenheter av att delta i projektet och av att använda QGIS samt sina första resultat från arbetet med stadsplaneringsunderlag med de verktyg som tagits fram.
 
 <figure>
 <img src="../images/ukraine_spt2.png" class="align-left" alt="ukraine_spt2.png" />
-<figcaption><em>An example of urban plan created with SPT</em></figcaption>
+<figcaption><em>Ett exempel på en stadsplan som skapats med SPT</em></figcaption>
 </figure>
 
-We understand that for the broad implementation of GIS into governance, Ukraine needs a solid open-source community. So, among other participants, we invited Anita Grazer, who shared her thoughts on how open-source solutions are used by the Austrian local governments and how they form a sustainable, resistant to challenges society.
 
-The opinions expressed at the webinar resonated with the listeners, as evidenced by more than 600 requests for obtaining an SPT from architects, land managers, representatives of local authorities, university teachers, and scientists. Anyone can get the current SPT by submitting a web form here: <https://juliesdata.com/form/zapit-na-otrimannya-bgd-mistobud>. The video recording of the webinar is available on YouTube (<https://youtu.be/ZRX1nI5Tkv0/>).
+Vi förstår att Ukraina behöver en stark gemenskap kring öppen källkod för att GIS ska kunna införas brett i förvaltningen. Bland andra bjöd vi därför in Anita Grazer, som berättade hur österrikiska lokala myndigheter använder lösningar med öppen källkod och hur dessa bidrar till ett hållbart samhälle med förmåga att möta utmaningar.
+
+De åsikter som framfördes under webbinariet vann gehör hos åhörarna. Det framgår av fler än 600 förfrågningar om att få verktygen från arkitekter, markförvaltare, företrädare för lokala myndigheter, universitetslärare och forskare. Alla kan få de aktuella verktygen genom att fylla i webbformuläret här: <https://juliesdata.com/form/zapit-na-otrimannya-bgd-mistobud>. Inspelningen av webbinariet finns på YouTube (<https://youtu.be/ZRX1nI5Tkv0/>).
 ## Slutsatser
-Our initiative continues its life and we invite everyone who wants to join it. The most important questions for the next stage are relationships between classes of the geospatial database, tools for topology rules verification, which are required by law, and also to develop a minimum set of SPT functionality for effective work with spatial documentation for local communities.
+Vårt initiativ lever vidare och vi bjuder in alla som vill delta. De viktigaste frågorna inför nästa steg gäller relationerna mellan geodatabasens klasser, verktyg för att kontrollera de topologiregler som lagen kräver samt att utveckla en minimiuppsättning funktioner för effektiv hantering av lokala samhällens planeringsunderlag.
 
-In these times of drastic changes, we see the fragility of societies built upon a centralized data infrastructure when the being of communities depends on the will of infrastructure owners.
+I dessa tider av omvälvande förändringar ser vi hur sårbara samhällen blir när de bygger på centraliserad datainfrastruktur och deras existens är beroende av infrastrukturägarnas vilja.
 
-We believe that our SPT will become one of the applied tools for freedom to explore, create spatial data, and be engaged in political decision-making.
+Vi tror att vårt SPT blir ett praktiskt verktyg som ger frihet att utforska och skapa geografiska data och delta i politiska beslut.
 ## Författare
-Yuliia Maksymova, candidate of technical sciences, assistant at the geoinformatics and photogrammetry department of KNUBA, co-founder and GIS specialist in Julie\'s Data, facebook page <https://www.facebook.com/profile.php?id=100006853998055>. email: <office@juliesdata.com>
+Yuliia Maksymova, teknologie kandidat, assistent vid KNUBA:s avdelning för geoinformatik och fotogrammetri, medgrundare och GIS-specialist på Julie’s Data. Facebooksida <https://www.facebook.com/profile.php?id=100006853998055>. E-post: <office@juliesdata.com>
 
-Oleksii Boiko, GIS specialist, co-founder at Julie\'s Data, email: <contact@juliesdata.com>.
+Oleksii Boiko, GIS-specialist och medgrundare av Julie’s Data, e-post: <contact@juliesdata.com>.
 
 {{<content-end >}}

@@ -7,62 +7,62 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/australia_snowyhydro1.jpg
-title: Using the processing toolbox to automate snow classification
+title: Automatisera snöklassificering med bearbetningsverktygslådan
 type: case-study
 
 ---
 {{<content-start >}}
-# Using the processing toolbox to automate snow classification
+# Automatisera snöklassificering med bearbetningsverktygslådan
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>August 01, 2014</span>
+  <span>01 augusti 2014</span>
 </p>
 
-Snowy Hydro Limited (SHL) is a peak electricity generator based in the Snowy Mountains of New South Wales, Australia. Despite owning a variety of generation assets across the country, Snowy Hydro Limited is best known for the custodianship of an iconic piece of Australian infrastructure, the Snowy Mountains Hydro Electric Scheme.
+Snowy Hydro Limited (SHL) producerar el för effekttoppar och har sin bas i Snowy Mountains i New South Wales i Australien. Företaget äger flera slags produktionsanläggningar runt om i landet men är mest känt som förvaltare av det välkända australiska infrastrukturprojektet Snowy Mountains Hydro Electric Scheme.
 
-The Snowy Mountains Hydro Electric Scheme, is made possible by seasonal snow falls in the New South Wales alpine region. Water from the spring snow melt is used to generate electricity addressing peak demand in the national electricity market, while also diverting water to the drier inland areas of South Eastern Australia for irrigation and agriculture.
+Vattenkraftsystemet i Snowy Mountains är möjligt tack vare säsongens snöfall i New South Wales alpina region. Vattnet från vårens snösmältning används för att producera el vid efterfrågetoppar på den nationella elmarknaden och leds också till de torrare inlandsområdena i sydöstra Australien för bevattning och jordbruk.
 
-Classifying snow cover over the winter months allows SHL to monitor the life cycle of the snow covered area, archive coverage areas for historical records, and provide coverage statistics to the hydrographic services team for water yield and storage forecasts.
+Genom att klassificera snötäcket under vintern kan SHL följa hur snötäckta områden förändras, arkivera utbredningen för framtida bruk och ge gruppen för hydrografiska tjänster statistik för prognoser över vattentillgång och lagring.
 
-<figure>
-<img src="../images/australia_snowyhydro1.jpg" class="align-center" height="43400" alt="images/australia_snowyhydro1.jpg" />
-<figcaption>Map 1.1 Snowy Water Catchment Map</figcaption>
-</figure>
-
+<figure> <img src="../images/australia_snowyhydro1.jpg" class="align-center" height="43400" alt="images/australia_snowyhydro1.jpg" /> <figcaption>Karta 1.1 över Snowy-systemets avrinningsområde</figcaption> </figure> 
 ## Bakgrund
-Each year during the winter months (1st June to the 31st October) SHL obtains as many cloud free images as possible from the MODIS Terra (EOS AM) satellite. These images are then ingested into an algorithm known as the Normalised Difference Snow Index (NDSI), which is used to indicate areas where snow is present. While this algorithm is not unique to any one particular sensor, the MODIS instrument was chosen due to its adequate spatial resolution and daily coverage of the project area (Map 1.1 Snowy Water Catchment).
-## Aim
-The aim of this project is to automate the NDSI workflow as a model in the QGIS processing toolbox. The required output is a vector polygon showing the snow covered extent within the Snowy Water Catchment, along with attribution describing the total area covered in square kilometres.
+Varje vinter, från 1 juni till 31 oktober, hämtar SHL så många molnfria bilder som möjligt från satelliten MODIS Terra (EOS AM). Bilderna matas sedan in i en algoritm som kallas Normalised Difference Snow Index (NDSI) och visar var det finns snö. Algoritmen är inte knuten till en viss sensor, men MODIS valdes för sin tillräckliga rumsliga upplösning och dagliga täckning av projektområdet (karta 1.1 över Snowys avrinningsområde).
+## Syfte
+Projektets syfte är att automatisera NDSI-arbetsflödet som en modell i QGIS bearbetningsverktygslåda. Resultatet ska vara en vektorpolygon som visar snötäckets utbredning i Snowys avrinningsområde, med attribut som anger den totala ytan i kvadratkilometer.
 ## Metod
-The NDSI algorithm itself is quite simple (show below in Formula 1.1 - Normalised Difference Snow Index (NDSI)) and the subsequent steps required to extract snow cover in a vector format also lends itself nicely to a processing toolbox model.
+Själva NDSI-algoritmen är ganska enkel (se formel 1.1, Normalised Difference Snow Index, nedan). Även de efterföljande stegen för att extrahera snötäcket i vektorformat lämpar sig väl för en modell i bearbetningsverktygslådan.
 
 <figure>
 <img src="../images/australia_snowyhydro8.png" alt="australia_snowyhydro8.png" />
-<figcaption>Formula 1.1 - Normalised Difference Snow Index (NDSI)</figcaption>
+<figcaption>Formel 1.1 – Normalised Difference Snow Index (NDSI)</figcaption>
 </figure>
 
-This NDSI algorithm will return results between -1 and 1, with the threshold for snow typically being values greater than 0.4. An example of the NDSI output is shown below (Map 1.3 - NDSI output), alongside a natural colour image (Map 1.2 - MODIS true colour) for the 13th July 2014. As seen from these images the NDSI output is very good at discriminating snow covered areas from other land cover types and clouds. It can however misclassify portions of large water bodies as snow, caused by water having absorption characteristics in the Near Infrared part of the spectrum. This characteristic of the NDSI indicates the need to incorporate a water mask at some stage in the model.
+
+NDSI-algoritmen ger värden mellan −1 och 1, där värden över 0,4 vanligen anger snö. Ett exempel på resultatet visas nedan (karta 1.3, NDSI-resultat) tillsammans med en bild i naturliga färger från den 13 juli 2014 (karta 1.2, MODIS i naturliga färger). Bilderna visar att NDSI-resultatet väl skiljer snötäckta områden från andra typer av marktäcke och moln. Delar av stora vattenförekomster kan dock felklassificeras som snö eftersom vatten har liknande absorptionsegenskaper i det nära infraröda spektrumet. Därför behöver en vattenmask införas i något steg av modellen.
 
 <figure>
 <img src="../images/australia_snowyhydro2.jpg" class="align-left" width="300" alt="australia_snowyhydro2.jpg" />
-<figcaption>Map 1.2 - MODIS true colour</figcaption>
+<figcaption>Karta 1.2 – MODIS i naturliga färger</figcaption>
 </figure>
+
 
 <figure>
 <img src="../images/australia_snowyhydro3.jpg" class="align-center" width="300" alt="australia_snowyhydro3.jpg" />
-<figcaption>Map 1.3 - NDSI output</figcaption>
+<figcaption>Karta 1.3 – NDSI-resultat</figcaption>
 </figure>
+
 
 <figure>
 <img src="../images/australia_snowyhydro4.jpg" class="align-left" width="300" alt="australia_snowyhydro4.jpg" />
-<figcaption>Map 1.4 - Recoded "Snow" vs "Non snow"</figcaption>
+<figcaption>Karta 1.4 – Omkodning till ”Snö” och ”Inte snö”</figcaption>
 </figure>
 
-The NDSI output is created with some very simple band map by using the GRASS module \"r.mapcalculator\". Once the NDSI grid was available the NDSI threshold of 0.4 needed to be applied and this would result in a boolean grid depicting \"Snow\" and \"Non snow\" areas. To get that classification another GRASS module \"r.recode\" was used and produced the result shown above in Map 1.4 Recoded 'Snow' vs 'Non Snow'.
 
-The recoded grid was then converted to a vector polygon dataset and the snow covered areas were extracted (shown below, Map 1.5 - Extracted snow). The snow covered areas were then clipped to the Snowy Water Catchment (shown below, Map - 1.6 Snow inside the SWC), then the large water bodies are masked out (shown below, Map 1.7 - Final snow covered area), and finally the area statistics for the snow covered area is generated.
+NDSI-resultatet skapas med en enkel bandberäkning i GRASS-modulen ”r.mapcalculator”. När NDSI-rastret var klart tillämpades tröskelvärdet 0,4, vilket gav ett booleskt raster med områdena ”Snö” och ”Inte snö”. För klassificeringen användes ytterligare en GRASS-modul, ”r.recode”, som gav resultatet i karta 1.4.
+
+Det omkodade rastret omvandlades sedan till ett dataset med vektorpolygoner och de snötäckta områdena extraherades (karta 1.5, Extraherad snö). Områdena klipptes därefter till Snowys avrinningsområde (karta 1.6, Snö inom SWC), stora vattenförekomster maskerades bort (karta 1.7, Slutlig snötäckt yta) och slutligen beräknades arealstatistik för snötäcket.
 
 <figure>
 <img src="../images/australia_snowyhydro5.jpg" class="align-left" width="300" alt="australia_snowyhydro5.jpg" />
@@ -79,16 +79,17 @@ The recoded grid was then converted to a vector polygon dataset and the snow cov
 <figcaption>Map 1.7 - Final snow covered area</figcaption>
 </figure>
 
-The output from the model is a vector polygon showing the snow covered area within the Snowy Water Catchment. The attributes of the polygon include the area covered by the snow and the percentage of the catchment that is covered. The model in its entirety can be seen below in \"Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model\".
+Modellen ger en vektorpolygon som visar den snötäckta ytan inom Snowys avrinningsområde. Polygonens attribut omfattar snötäckets areal och hur stor andel av avrinningsområdet som är täckt. Hela modellen visas nedan i ”Bild 1.1 – Modell för Normalised Difference Snow Index (NDSI) i QGIS bearbetningsverktygslåda”.
 
 <figure>
 <img src="../images/australia_snowyhydro.png" class="align-center" width="600" alt="australia_snowyhydro.png" />
-<figcaption>Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model</figcaption>
+<figcaption>Bild 1.1 – Modell för Normalised Difference Snow Index (NDSI) i QGIS bearbetningsverktygslåda</figcaption>
 </figure>
 
+
 ## Resultat/Slutsats
-The QGIS processing toolbox is a powerful way to automate a workflow such as this snow classification. The model shown above successfully automates the snow classification process, and delivers a GIS dataset that can be used for visualisation and input into further statistical applications. It successfully removes subjective user error associated with previous methods used by SHL, while providing a repeatable and consistent classification tool. Some seasonal results can be viewed here.
+QGIS bearbetningsverktygslåda är ett kraftfullt sätt att automatisera arbetsflöden som denna snöklassificering. Modellen ovan automatiserar klassificeringen och levererar ett GIS-dataset som kan användas för visualisering och som indata till ytterligare statistiska tillämpningar. Den undanröjer subjektiva användarfel som förekom med SHL:s tidigare metoder och ger ett konsekvent, upprepningsbart klassificeringsverktyg. Några säsongsresultat visas här.
 ### Skapare
-Andrew Jeffrey is a GIS Analyst with Snowy Hydro Limited based in Cooma NSW, Australia. He graduated from Charles Sturt University in Wagga Wagga with a Bachelor of Science (Bsc) majoring in Spatial Information Systems in 2004. While at Snowy Hydro Limited he has been able to provide spatial support to exciting projects such as the Cloud Seeding experiment, and day to day operations within the organisation.
+Andrew Jeffrey är GIS-analytiker vid Snowy Hydro Limited i Cooma i New South Wales, Australien. Han tog en kandidatexamen i naturvetenskap med inriktning mot rumsliga informationssystem vid Charles Sturt University i Wagga Wagga 2004. På Snowy Hydro Limited har han bidragit med geografiska analyser till bland annat ett försök med molnsådd och till den dagliga verksamheten.
 
 {{<content-end >}}

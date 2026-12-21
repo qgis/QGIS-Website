@@ -3,7 +3,7 @@ draft: 'true'
 
 ---
 # Wykorzystanie QGIS do mapowania gorących punktów różnorodności biologicznej i usług ekosystemowych (HABEaS)
-HABEaS \-\-- Hotspot Areas for Biodiversity and Ecosystem Services is an online geographic information system (WebGIS) that was created by the [Centre for Applied Ecology](http://www.isa.utl.pt/ceabn/content/2/123/homepage) ([Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Technical University of Lisbon), Worldwide Fund for Nature (WWF) and Faunalia.
+HABEaS \-\-- Gorące punkty różnorodności biologicznej i usług ekosystemowych to internetowy system informacji geograficznej (WebGIS), stworzony przez [Centrum Ekologii Stosowanej](http://www.isa.utl.pt/ceabn/content/2/123/homepage) ([Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Politechnika Lizbońska), Światowy Fundusz na rzecz Przyrody (WWF) i Faunalię.
 
 Głównym celem tej platformy jest zapewnienie swobodnego dostępu do szerokiego zakresu danych o różnorodności biologicznej i usługach ekosystemowych basenu Morza Śródziemnego, które były rozproszone w wielu podmiotach publicznych i prywatnych. Obecnie HABEaS WebGIS obejmuje południe Portugalii, ale do końca 2012/na początku 2013 roku zostanie rozszerzony na północ Portugalii, a także na kanton Tuzla w Bośni i Hercegowinie. W dłuższej perspektywie chcemy rozszerzyć zasięg tego narzędzia na cały basen Morza Śródziemnego.
 

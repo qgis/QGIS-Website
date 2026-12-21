@@ -11,10 +11,10 @@ type: page
 {{<rich-box-start id="binary-availability" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-#### About these dates and binary availability
-The dates below are **source code** release dates. Binary installers are built by the platform maintainers and normally follow soon after, usually within a few days.
+#### O podanych datach i dostępności pakietów binarnych
+Poniższe daty dotyczą wydań **kodu źródłowego**. Instalatory binarne są tworzone przez opiekunów poszczególnych platform i zazwyczaj pojawiają się wkrótce potem, zwykle w ciągu kilku dni.
 
-Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{< param "release" >}}**. Please see the [download page]({{< ref "download" >}}).
+Obecnie dostępne pakiety binarne: **LTR {{< param "ltrrelease" >}}** i **Najnowsze wydanie {{< param "release" >}}**. Zobacz [stronę pobierania]({{< ref "download" >}}).
 
 {{<rich-content-end >}}
 
@@ -22,57 +22,57 @@ Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{
 
 {{<roadmap >}}
 
-{{<button class="is-primary1 is-rounded" link="https://qgis.org/schedule.ics" text="Subscribe to the roadmap iCalendar" >}}
+{{<button class="is-primary1 is-rounded" link="https://qgis.org/schedule.ics" text="Subskrybuj harmonogram w formacie iCalendar" >}}
 
-Releases and development of QGIS follow a timebased schedule (roadmap).
-- Even version numbers (2.18, 3.2 etc) are release versions.
-- Odd version numbers (2.99, 3.1 etc) are development versions.
+Wydania i rozwój QGIS odbywają się zgodnie z harmonogramem określającym terminy (planem rozwoju).
+- Wersje o parzystych numerach (2.18, 3.2 itd.) są wersjami wydaniowymi.
+- Wersje o nieparzystych numerach (2.99, 3.1 itd.) są wersjami rozwojowymi.
 
-A new release will happen every four months. In the first three months, new development is taking place. In the last month before a release, a feature freeze is invoked and the final month is used for testing, bugfixing, translation and release preparations. When the release happens, a branch with an even release number is created and the master branch advances to the next odd version. After the release a call for packaging is issued.
+Nowe wydanie będzie publikowane co cztery miesiące. W pierwszych trzech miesiącach trwają prace nad nowymi funkcjami. W ostatnim miesiącu przed wydaniem następuje zamrożenie funkcji, a czas ten przeznacza się na testy, naprawianie błędów, tłumaczenie i przygotowania do wydania. W momencie publikacji wydania tworzona jest gałąź o parzystym numerze wydania, a gałąź główna przechodzi do kolejnej wersji nieparzystej. Po publikacji wydania ogłaszane jest wezwanie do pakietowania.
 
 Co trzecie wydanie (począwszy od 2.8) jest wydaniem długoterminowym (LTR), które jest wspierane aż do kolejnego wydania długoterminowego.
 ## Fazy rozwoju
-In the development phase, developers work on adding new features for the next release. Early adopters can use the nightly builds we have for all major platforms to see the development progress, do preliminary testing and provide bug reports and their thoughts to help with development.
+W fazie rozwoju programiści pracują nad dodawaniem nowych funkcji do następnego wydania. Użytkownicy chcący jak najwcześniej wypróbować nowości mogą korzystać z codziennie budowanego oprogramowania, które udostępniamy na wszystkie główne platformy, aby śledzić postępy prac, przeprowadzać wstępne testy oraz przesyłać raporty o błędach i swoje uwagi, pomagając w rozwoju.
 ## Zamrożenie
-In the feature freeze phase, new features are not allowed in anymore and the focus of everyone moves from enhancing QGIS to stabilizing it. This also turns the nightly builds effectively into [prereleases](#qgis-prereleases).
+W fazie zamrożenia funkcji nie można już dodawać nowych funkcji, a wszyscy skupiają się na stabilizacji QGIS zamiast na jego rozbudowie. W ten sposób codziennie budowane oprogramowanie staje się też w praktyce [wydaniami przedpremierowymi](#qgis-prereleases).
 
-**Users** should start extensive testing of these prereleases in their environment to verify that there are no issues, they wouldn’t want to see in the upcoming release. All such issues should be reported (see [Bugs, Features and Issues]({{< ref "resources/support/bug-reporting" >}})). Everything that goes unnoticed, will also end up in the next release. Only in case of serious problems backports to a latest release will occur. Therefore testing of the prereleases and reporting issues is very important.
+**Użytkownicy** powinni rozpocząć szeroko zakrojone testy tych wydań przedpremierowych w swoim środowisku, aby zweryfikować, czy nie występują problemy, których nie chcieliby widzieć w nadchodzącym wydaniu. Wszystkie takie problemy należy zgłaszać (zob. [Błędy, funkcje i problemy]({{< ref "resources/support/bug-reporting" >}})). Wszystko, co pozostanie niezauważone, trafi również do następnego wydania. Poprawki będą przenoszone do najnowszego wydania tylko w przypadku poważnych problemów. Dlatego testowanie wydań przedpremierowych i zgłaszanie problemów jest bardzo ważne.
 
-In the feature freeze, **developers** monitor the bugtracker and start working on fixing the reported issues and update the **visual changelog** with the features they added.
+W fazie zamrożenia funkcji **programiści** monitorują system zgłaszania błędów, zaczynają pracować nad rozwiązywaniem zgłoszonych problemów i aktualizują **wizualny dziennik zmian**, opisując dodane przez siebie funkcje.
 
-With the start of the feature freeze, the translation files will be updated so that **translators** can start their work. Note that this might be an incremental process as although the features are frozen, bug fixes might still introduce translation string changes.
+Wraz z rozpoczęciem zamrożenia funkcji pliki tłumaczeń zostaną zaktualizowane, aby **tłumacze** mogli rozpocząć pracę. Należy pamiętać, że proces ten może przebiegać stopniowo, ponieważ mimo zamrożenia funkcji poprawki błędów mogą nadal wprowadzać zmiany w tekstach do tłumaczenia.
 
-Two weeks before the release, a hard freeze is initiated after which only fixes to severe problems and regressions introduced after the feature freeze are allowed in.
+Dwa tygodnie przed wydaniem rozpoczyna się ścisłe zamrożenie, po którym dozwolone są już tylko poprawki poważnych problemów i regresji wprowadzonych po zamrożeniu funkcji.
 
-The release manager announces this on feature freeze.
+Menedżer wydania ogłasza to w momencie zamrożenia funkcji.
 ## Wydanie
-On major and minor release dates, the release branch is created and the release is tagged and tar balls are prepared. Point releases are just tagged and tar balls are created.
+W dniach publikacji wydań głównych i pobocznych tworzona jest gałąź wydania, wydanie jest oznaczane znacznikiem i przygotowywane są archiwa tar. Wydania poprawkowe są jedynie oznaczane znacznikiem i tworzone są dla nich archiwa tar.
 
-The packagers are notified that packaging can begin.
+Osoby przygotowujące pakiety są powiadamiane, że można rozpocząć pakietowanie.
 
-Once some packages are available the release can be announced and the website is updated accordingly.
+Gdy część pakietów jest już dostępna, można ogłosić wydanie, a strona internetowa jest odpowiednio aktualizowana.
 ## Harmonogram wydań
-The schedule is aligned to produce roughly the same dates for each year given our four-monthly releases with LTRs entering the LTR repo in late february.
+Harmonogram jest tak ułożony, aby terminy w każdym roku były zbliżone, przy zachowaniu czteromiesięcznego cyklu wydań i wprowadzaniu wydań LTR do repozytorium LTR pod koniec lutego.
 
-Beginning after 2.12 the development phase is always 12 weeks and the freeze phase is at least 5 weeks. Remainders are used to extend the freeze phase of LTR releases.
+Począwszy od wersji następującej po 2.12, faza rozwoju trwa zawsze 12 tygodni, a faza zamrożenia co najmniej 5 tygodni. Pozostały czas służy wydłużeniu fazy zamrożenia wydań LTR.
 
-Point releases will happen every month on the latest release branch, if there are backports. Beginning with the 3.28 release, point releases are only done with new latest releases.
+Wydania poprawkowe będą publikowane co miesiąc z gałęzi najnowszego wydania, jeśli przeniesiono do niej poprawki z nowszych wersji. Począwszy od wydania 3.28, wydania poprawkowe są publikowane tylko wraz z nowymi najnowszymi wydaniami.
 
-In the first four months after its release, a new LTR is also the current LR. In this phase, the new LTR doesn’t replace the previous LTR in the LTR repositories. This happens as soon as a new LR is released.
+Przez pierwsze cztery miesiące od publikacji nowe wydanie LTR jest również bieżącym wydaniem LR. Na tym etapie nowe wydanie LTR nie zastępuje poprzedniego wydania LTR w repozytoriach LTR. Następuje to dopiero po opublikowaniu nowego wydania LR.
 
-This schedule is also available as [“iCalendar”](https://qgis.org/schedule.ics).
-### Schedule
+Ten harmonogram jest również dostępny w formacie [„iCalendar”](https://qgis.org/schedule.ics).
+### Harmonogram
 {{< csv-table file="csv/schedule.csv" />}}
-### Event legend
-| Abbreviation | Opis |
+### Legenda wydarzeń
+| Skrót | Opis |
 | --- | --- |
 | LTR | Wydanie z długoterminowym wsparciem, początek nowej fazy rozwoju |
 | zw. | Wydanie zwykłe, początek nowej fazy rozwoju |
 | zamr. | Zamrożenie, koniec fazy rozwoju |
 | pkt. | Punktowe wydanie ostatniego wydania i gałęzi LTR |
-| EPR | Extra Point release |
-| <span class="rm-current"> current </span> | <span class="rm-current"> currently supported releases: {{< param "ltrrelease" >}} and {{< param "release" >}} </span> |
-| <span class="rm-next"> next </span> | <span class="rm-next"> next releases </span> |
+| EPR | Dodatkowe wydanie poprawkowe |
+| <span class="rm-current"> bieżące </span> | <span class="rm-current"> obecnie wspierane wydania: {{< param "ltrrelease" >}} i {{< param "release" >}} </span> |
+| <span class="rm-next"> nadchodzące </span> | <span class="rm-next"> nadchodzące wydania </span> |
 
 ## Położenie wydań wstępnych / conocnych kompilacji{#qgis-prereleases }
 | Platforma | Lokalizacja |

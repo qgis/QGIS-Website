@@ -2,7 +2,7 @@
 ButtonLink: download/
 ButtonText: Ladda ner
 HasBanner: true
-LabelText: Fri och öppen källkod
+LabelText: Fritt och med öppen källkod
 Reviewed: 1 June 2024
 Reviewer: Tim Sutton
 SupportedOS: Tillgänglig på Windows, Mac, Linux
@@ -23,17 +23,17 @@ type: page
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![Create map](../img/create.gif "Create maps")
+![Skapa karta](../img/create.gif "Skapa kartor")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Klassledande kartografi
-Upplev QGIS omfattande uppsättning designalternativ för att förverkliga dina kartografiska idéer.
+Ge liv åt dina kartografiska idéer med QGIS stora utbud av designalternativ.
 ###### Professionell kartproduktion
-Använd det intuitiva verktyget för layoutdesign för att producera högkvalitativa kartor i storformat.
+Använd det intuitiva verktyget för layoutdesign för att skapa högkvalitativa tryckta kartor i stort format.
 ###### Kraftfulla rapporteringsverktyg
-Create atlases and reports with maps, media and tabular content.
+Skapa atlaser och rapporter med kartor, medier och tabellinnehåll.
 
 {{<column-end >}}
 
@@ -43,17 +43,17 @@ Create atlases and reports with maps, media and tabular content.
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![Edit map](../img/edit.gif "Edit map")
+![Redigera karta](../img/edit.gif "Redigera karta")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Exceptionell digitaliseringskompetens
-Skapa och redigera punkter, linjer, polygoner och mesher med precision.
+###### Exceptionell skicklighet i digitalisering
+Skapa och redigera punkter, linjer, polygoner och nät med hög precision.
 ###### Avancerade konstruktionsverktyg
 Skapa geometrier med kurvor, CAD-liknande verktyg och ett stort antal geometriska transformationer.
 ###### Mycket anpassningsbara formulär
-Skapa användarvänliga formulär med hjälp av vår formulärdesigner.
+Skapa användarvänliga formulär med hjälp av formulärredigeraren.
 
 {{<column-end >}}
 
@@ -63,17 +63,17 @@ Skapa användarvänliga formulär med hjälp av vår formulärdesigner.
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![visualize map](../img/visualize.gif "visualize map")
+![Visualisera karta](../img/visualize.gif "Visualisera karta")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Omfattande analysverktyg
-Få insikter från dina data med hjälp av vårt omfattande utbud av hundratals analysverktyg.
+Upptäck nya insikter i dina data med vårt omfattande utbud av hundratals analysverktyg.
 ###### Automatiserade arbetsflöden för analys
-Kombinera analysverktyg visuellt för att enkelt skapa reproducerbara arbetsflöden.
-###### Utökad analysmiljö
-Utforska vårt mångsidiga utbud av insticksmoduler med analysverktyg från tredje part för utökade möjligheter.
+Kombinera enkelt analysverktyg visuellt för att skapa reproducerbara arbetsflöden.
+###### Utbyggbar analysmiljö
+Utforska vårt breda utbud av insticksmoduler från tredje part för utökade analysmöjligheter.
 
 {{<column-end >}}
 
@@ -83,13 +83,13 @@ Utforska vårt mångsidiga utbud av insticksmoduler med analysverktyg från tred
 
 {{<column-start class="is-flex-direction-column is-two-thirds rounded mb-4" >}}
 
-![share map](../img/share.gif "share map")
+![Dela karta](../img/share.gif "Dela karta")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
 ###### Stöd för branschledande format
-Övervinn utmaningarna med dataintegration med stöd för en mängd olika datakällor och format.
+Lös problem med dataintegrering med stöd för en mängd datakällor och format.
 ###### Standarder och interoperabilitet
 Förstärk din påverkan genom att utforska, använda och skapa webbtjänster baserade på branschstandarder.
 ###### Publicera ditt arbete
@@ -98,20 +98,20 @@ Utöka QGIS till molnet och mobila enheter för ökad tillgänglighet.
 {{<column-end >}}
 
 {{<columns-end >}}
-## Utöka dina kunskaper med hjälp av gemenskapens resurser
+## Utveckla dina kunskaper med hjälp av gemenskapens resurser
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column rounded" >}}
 
-![Create map](../img/plugs.jpg "Create map")
+![Skapa karta](../img/plugs.jpg "Skapa karta")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### 2000+ insticksprogram utvecklade av gemenskapen
-Utöka funktionaliteten i QGIS-programmet med tusentals kostnadsfria tilläggsfunktioner.
+### Över 2 000 insticksmoduler utvecklade av gemenskapen
+Utöka funktionerna i QGIS med tusentals kostnadsfria tillägg.
 
-[Go to plugins](https://plugins.qgis.org/)
+[Gå till insticksmodulerna](https://plugins.qgis.org/)
 
 {{<column-end >}}
 
@@ -121,15 +121,15 @@ Utöka funktionaliteten i QGIS-programmet med tusentals kostnadsfria tilläggsfu
 
 {{<column-start class="is-flex-direction-column rounded" >}}
 
-![International conference](../img/meetings.jpg "International conference")
+![Internationell konferens](../img/meetings.jpg "Internationell konferens")
 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
 ### Årlig internationell konferens
-Kom i kontakt med yrkesverksamma, entusiaster och QGIS-användare för nätverkande och kunskapsutbyte på vår årliga internationella användarkonferens.
+Knyt kontakter och dela kunskap med yrkesverksamma, entusiaster och QGIS-användare på vår årliga internationella användarkonferens.
 
-[Community meetings]({{< ref "community/organisation/meetings/user_meetings.md" >}})
+[Gemenskapens möten]({{< ref "community/organisation/meetings/user_meetings.md" >}})
 
 {{<column-end >}}
 
@@ -139,7 +139,7 @@ Kom i kontakt med yrkesverksamma, entusiaster och QGIS-användare för nätverka
 
 {{<column-start class="is-flex-direction-column rounded mb-4" >}}
 
-![Local user groups](../img/groups.jpg "Local user groups")
+![Lokala användargrupper](../img/groups.jpg "Lokala användargrupper")
 
 {{<column-end >}}
 
@@ -147,7 +147,7 @@ Kom i kontakt med yrkesverksamma, entusiaster och QGIS-användare för nätverka
 ### Lokala användargrupper och supportleverantörer
 Gå med i en gemenskap av likasinnade i din region.
 
-[Local groups list]({{< ref "community/groups.md" >}})
+[Lista över lokala grupper]({{< ref "community/groups.md" >}})
 
 {{<column-end >}}
 
@@ -163,7 +163,7 @@ Gå med i en gemenskap av likasinnade i din region.
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS Server
-Publish your QGIS projects and layers as OGC compatible WMS, WMTS, WFS and WCS services. Control which layers, attributes, layouts and coordinate systems are exported. QGIS server is considered as a reference implementation for WMS 1.3.
+Publicera dina QGIS-projekt och lager som OGC-kompatibla WMS-, WMTS-, WFS- och WCS-tjänster. Styr vilka lager, attribut, layouter och koordinatsystem som exporteras. QGIS Server betraktas som en referensimplementation av WMS 1.3.
 
 {{<rich-content-end >}}
 
@@ -177,10 +177,9 @@ Publish your QGIS projects and layers as OGC compatible WMS, WMTS, WFS and WCS s
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS Desktop
-Skapa, redigera, visualisera, analysera och publicera spatial
-information.
+Skapa, redigera, visualisera, analysera och publicera geografisk information.
 
-[Download]({{< ref "download.md" >}}) for Windows, Mac, Linux, BSD and Android.
+[Hämta]({{< ref "download.md" >}}) för Windows, Mac, Linux, BSD och Android.
 
 {{<rich-content-end >}}
 
@@ -198,9 +197,9 @@ information.
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS Webbklient
-Publicera dina QGIS-projekt på webben på ett enkelt sätt.
+Publicera enkelt dina QGIS-projekt på webben.
 
-Dra nytta av de kraftfulla funktionerna för symbologi, märkning och blandning för att imponera på världen med dina kartor.
+Dra nytta av de kraftfulla funktionerna för symbolik, etikettering och blandning för att visa världen dina kartor.
 
 [QGIS Web Client 2](https://github.com/qgis/qwc2)
 
@@ -216,9 +215,9 @@ Dra nytta av de kraftfulla funktionerna för symbologi, märkning och blandning 
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS på mobiler och surfplattor
-QGIS-upplevelsen stannar inte på skrivbordet. Olika touchoptimerade appar från tredje part gör att du kan ta med dig QGIS ut från kontoret.
+Du kan använda QGIS även utanför kontoret. Flera pekskärmsanpassade appar från tredje part låter dig ta med dig QGIS ut i fält.
 * [QField]({{< ref "download.md" >}})
-* [Mergin Maps mobil-app]({{< ref "download.md" >}})
+* [Mergin Maps mobilapp]({{< ref "download.md" >}})
 * [IntraMaps Roam]({{< ref "download.md" >}})
 
 {{<rich-content-end >}}
@@ -233,9 +232,9 @@ QGIS-upplevelsen stannar inte på skrivbordet. Olika touchoptimerade appar från
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Fallstudier
-Vi samlar inspirerande berättelser från våra användare som visar hur mångsidigt och kraftfullt QGIS-projektet är.
+Vi samlar inspirerande berättelser från användare som visar QGIS-projektets mångsidighet och kraft.
 
-[Find out more]({{< ref "project/case-studies.md" >}})
+[Läs mer]({{< ref "project/case-studies.md" >}})
 
 {{<rich-content-end >}}
 
@@ -250,10 +249,10 @@ Vi samlar inspirerande berättelser från våra användare som visar hur mångsi
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-third mb-6" >}}
-## Visning av kartor
-Demonstrationer av våra användares kreativitet, som visar de kraftfulla kartskapande funktionerna i QGIS.
+## Kartgalleri
+Exempel på användarnas kreativitet som visar hur kraftfullt QGIS är för att skapa kartor.
 
-[Gå till kartutställningen]({{< ref "project/overview/maps.md" >}})
+[Gå till kartgalleriet]({{< ref "project/overview/maps.md" >}})
 
 {{<column-end >}}
 
@@ -268,10 +267,10 @@ Demonstrationer av våra användares kreativitet, som visar de kraftfulla kartsk
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-third" >}}
-## Applikationens skärmdumpar
-Nedan visas några skärmdumpar från QGIS självt och ett urval av kartor som skapats med QGIS.
+## Skärmbilder av programmet
+Nedan finns några skärmbilder från QGIS och ett urval av kartor som skapats med QGIS.
 
-[Go to screenshots]({{< ref "project/overview/screenshots.md" >}})
+[Gå till skärmbilderna]({{< ref "project/overview/screenshots.md" >}})
 
 {{<column-end >}}
 

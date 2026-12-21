@@ -10,857 +10,857 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Ändringslogg för QGIS 2.14{#changelog214 }
-![image1](images/projects/596e7e353771d2802f065352548e512b8d902d83.png)
+![bild1](images/projects/596e7e353771d2802f065352548e512b8d902d83.png)
 
-Release date: 2016-02-26
+Releasedatum: 2016-02-26
 
-This is the changelog for the next release of QGIS - version 2.14 \'Essen\'. Essen was the host city to our developer meet ups in October 2012 and 2014.
+Detta är ändringsloggen för nästa utgåva av QGIS, version 2.14 ”Essen”. Essen stod värd för våra utvecklarträffar i oktober 2012 och 2014.
 
-**Långtidssupporterad version**
+**Långtidsversion**
 
-This is a special release since it is designated an \'LTR\' (Long Term Release). LTR releases will be supported with backported bug fixes for **one year**, and will be in permanent feature freeze (i.e. no new features will be added, only bug fixes and trivial updates). Note that we are in discussion to extend the term of our LTR releases to two years, but for technical reasons we will not do this until QGIS 3.2.
+Det här är en särskild utgåva eftersom den betecknas LTR (långtidsversion). LTR-utgåvor får bakåtporterade felrättningar under **ett år** och har permanent funktionsstopp. Endast felrättningar och mindre uppdateringar tillkommer. Vi diskuterar att förlänga stödtiden till två år, men av tekniska skäl gör vi det tidigast i QGIS 3.2.
 
-The purpose of LTR releases is to provide a stable and less frequently changing platform for enterprises and organizations that do not want to deal with updating user skills, training materials etc. more than once per year. The success of the LTR is very much down to you, our beloved users - we need your support to help funding bug fixes and making sure in your support contracts with support providers specify that any bug fixes done on your behalf are applied to the LTR branch as well as our normal development branch.
+Syftet med LTR-utgåvor är att ge företag och organisationer en stabil plattform som ändras mer sällan, så att de inte behöver uppdatera användarnas kunskaper och utbildningsmaterial mer än en gång per år. Långtidsversionens framgång beror till stor del på er användare. Vi behöver ert stöd för att finansiera felrättningar. Se också till att era avtal med supportleverantörer anger att fel som rättas åt er ska rättas både i LTR-grenen och i den vanliga utvecklingsgrenen.
 
-If an LTR is important to you, please consider also directly supporting the QGIS project, or encourage your commercial provider to use LTR as a basis for your enterprise solution so that everyone may benefit from a stable platform that is being continuously improved and refined. Note that for users and organizations that like to live on the frontier, our regular four-monthly releases will continue unabated.
+Om en LTR-version är viktig för dig kan du överväga att stödja QGIS-projektet direkt eller uppmuntra din kommersiella leverantör att använda LTR som grund för er företagslösning. Då kan alla dra nytta av en stabil plattform som ständigt förbättras. För användare och organisationer som vill ligga i framkant fortsätter våra ordinarie utgåvor var fjärde månad som vanligt.
 
-**New Features in QGIS 2.14 \'Essen\'**
+**Nya funktioner i QGIS 2.14 ”Essen”**
 
-If you are upgrading from QGIS 2.8 (our previous LTR version) you will find a great many new features in this release. We encourage you to peruse the changelogs for the intermediate non LTR [2.10](../visualchangelog210/) and [2.12](../visualchangelog212/) releases as this QGIS 2.14 includes all features published in those releases too. Note that 2.14 first enters the regular package repositories and will not immediately replace 2.8 in the LTR package repositories. That will happen when 2.16 is released.
+Om du uppgraderar från QGIS 2.8, vår förra LTR-version, hittar du många nya funktioner i denna utgåva. Läs gärna ändringsloggarna för mellanversionerna [2.10](../visualchangelog210/) och [2.12](../visualchangelog212/), som inte var långtidsversioner. QGIS 2.14 innehåller också alla funktioner som publicerades i dessa utgåvor. Observera att 2.14 först kommer till de vanliga paketförråden och inte genast ersätter 2.8 i LTR-förråden. Det sker när 2.16 släpps.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+När nya funktioner läggs till i programvara kan också nya fel uppstå. Om du stöter på problem med denna utgåva kan du registrera dem [i QGIS felrapporteringssystem](http://hub.qgis.org).
 
 **Tack**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete eller finansierar andra som gör det. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-QGIS is supported by donors and sponsors. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become an official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six-monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+QGIS får stöd av givare och sponsorer. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell sponsor för projektet kan du läsa mer på [vår sponsorsida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Genom att sponsra QGIS hjälper du oss att finansiera våra utvecklarträffar var sjätte månad, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över nuvarande sponsorer. Ett varmt tack till alla våra sponsorer!
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity. If you are able to support QGIS, you can [![donate here](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://qgis.org/en/site/getinvolved/donations.html)
+QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten. Om du kan stödja QGIS kan du [![Donera här](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://qgis.org/en/site/getinvolved/donations.html)
 
 {{<table-of-contents >}}
-## Aktuella QGIS-sponsorer
+## Nuvarande sponsorer för QGIS
 {{<fund type="changelog" >}}
 ## Allmänt
-### Feature: Changed behaviour of strpos function
-The strpos function behaviour has been altered, so that no match now results in a \"0\" value and a non-zero value means a match at the specified character position. In older QGIS versions, a \"-1\" value would mean no-match and other return values represented the character position - 1.
+### Funktion: Ändrat beteende för funktionen strpos
+Beteendet för strpos har ändrats så att utebliven träff nu ger värdet ”0” och ett värde som inte är noll anger en träff på den angivna teckenpositionen. I äldre QGIS-versioner betydde ”-1” att ingen träff hittades, och övriga returvärden angav teckenpositionen minus 1.
 
-Project files from earlier QGIS versions will need to be updated to reflect this change.
+Projektfiler från tidigare QGIS-versioner behöver uppdateras för att återspegla ändringen.
 
-![image47](images/entries/74ddb567a30e840405ca83656e76dd6476d00226.png.400x300_q85_crop.webp)
+![bild47](images/entries/74ddb567a30e840405ca83656e76dd6476d00226.png.400x300_q85_crop.webp)
 
-This feature was developed by Jürgen Fischer
-### Feature: Zoom to feature with right-click in attribute table
-You can now zoom to any feature from within the attribute table (without having to select it first) by right-clicking and selecting zoom to feature.
+Funktionen utvecklades av Jürgen Fischer
+### Funktion: Zooma till objekt via högerklick i attributtabellen
+Du kan nu zooma till ett valfritt objekt direkt från attributtabellen utan att först markera det. Högerklicka och välj att zooma till objektet.
 
-![image48](images/entries/7a400f577a7d554f309297f8a1af05a61e448a27.png.400x300_q85_crop.webp)
-### Feature: Speed and memory improvements
-- **Saving a set of selected features** from a large layer is now much faster
-- Updating only selected features using the **field calculator** is faster
-- **Faster zoom** to selected on large layers
-- Much faster `get_feature` expression function (especially when an indexed column in the referenced layer is used)
-- `SelectByAttribute` and `ExtractByAttribute` processing algorithms are orders of magnitude faster, and can take advantage of database indices created on an attribute
-- `PointsInPolygon` processing algorithm is many magnitudes faster
-- **Filtering the categories in a categorised renderer** (eg, only showing some categories and unchecking others) is much faster, as now only the matching features are fetched from the data provider
-- Significant **reduction in the memory** required for opening large vector layers
+![bild48](images/entries/7a400f577a7d554f309297f8a1af05a61e448a27.png.400x300_q85_crop.webp)
+### Funktion: Förbättrad hastighet och minnesanvändning
+- **Det går nu mycket snabbare att spara markerade objekt** från ett stort lager
+- Det går snabbare att uppdatera enbart markerade objekt med **fältkalkylatorn**
+- **Snabbare zoomning** till markerade objekt i stora lager
+- Mycket snabbare uttrycksfunktion `get_feature` (särskilt när en indexerad kolumn i det refererade lagret används)
+- Bearbetningsalgoritmerna `SelectByAttribute` och `ExtractByAttribute` är flera storleksordningar snabbare och kan dra nytta av databasindex som skapats för ett attribut
+- Bearbetningsalgoritmen `PointsInPolygon` är många gånger snabbare
+- **Filtrering av kategorierna i en kategoriserad renderare** går mycket snabbare. Om du till exempel bara visar vissa kategorier och avmarkerar andra hämtas nu enbart de objekt som matchar från dataleverantören
+- Betydligt **mindre minne** krävs för att öppna stora vektorlager
 
-### Feature: More expression variables
-During rendering, new variables will be available:
-- `@geometry_part_count`: The part count of the currently rendered geometry (interesting for multi-part features)
-- `@geometry_part_num`: 1-based index of the currently rendered geometry part
+### Funktion: Fler uttrycksvariabler
+Vid rendering blir följande nya variabler tillgängliga:
+- `@geometry_part_count`: Antal delar i den geometri som renderas (intressant för flerdelade objekt)
+- `@geometry_part_num`: Index för den geometridel som renderas, räknat från 1
 
-These are useful to apply different styles to different parts of multipart features:
-- `@map_extent_width`: The width of the currently rendered map in map units
-- `@map_extent_height`: The height of the currently rendered map in map units
-- `@map_extent_center`: The center point of the currently rendered map in map units
+Dessa är användbara för att tillämpa olika stilar på olika delar av flerdelade objekt:
+- `@map_extent_width`: Kartans aktuella bredd i kartenheter
+- `@map_extent_height`: Kartans aktuella höjd i kartenheter
+- `@map_extent_center`: Mittpunkten i den aktuella kartan, i kartenheter
 
-Variables relating to the operating system environment have also been added:
-- `@qgis_os_name`: eg \'Linux\',\'Windows\' or \'OSX\'
-- `@qgis_platform`: eg \'Desktop\' or \'Server\'
-- `@user_account_name`: current user\'s operating system account name
-- `@user_full_name`: current user\'s name from operating system account (if available)
+Dessutom har variabler för operativsystemets miljö lagts till:
+- `@qgis_os_name`: t.ex. 'Linux', 'Windows' eller 'OSX'
+- `@qgis_platform`: t.ex. 'Desktop' eller 'Server'
+- `@user_account_name`: den aktuella användarens kontonamn i operativsystemet
+- `@user_full_name`: den aktuella användarens namn från operativsystemets konto (om det är tillgängligt)
 
-![image49](images/entries/b2e29d9df21795416961b8b548f98078386eeecf.png.400x300_q85_crop.webp)
+![bild49](images/entries/b2e29d9df21795416961b8b548f98078386eeecf.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann (the OS and user related variables)
+Funktionen finansierades av Andreas Neumann (variablerna för operativsystem och användare)
 
-This feature was developed by Nyall Dawson, Matthias Kuhn
-### Feature: Better control over placement of map elements
-QGIS 2.14 has gained finer control over the placement of north arrows, scale bars and copyright notices on the main map canvas. You can now precisely set the position of these elements using a variety of units (including millimeters, pixels and percent).
+Funktionen utvecklades av Nyall Dawson och Matthias Kuhn
+### Funktion: Bättre kontroll över kartornas elementplacering
+I QGIS 2.14 går det att styra placeringen av norrpilar, skalstockar och upphovsrättsmeddelanden på den huvudsakliga kartduken mer exakt. Du kan ange elementens position med flera olika enheter, bland annat millimeter, pixlar och procent.
 
-![image50](images/entries/e2390ce8f4bc93ebf00228e1545b192315d2cb57.png.400x300_q85_crop.webp)
-### Feature: Paid bugfixing programme
-Prior to each release, we hold a paid bugfixing programme where we fund developers to clean up as many bugs as possible. We have decided to start including a report back on the paid bugfixing programme as part of our changelog report. Note that this list is **not exhaustive**.
-- Sandro Santilli: [Postgis Connection freeze if you press \"Set filter\" during loading of data](http://hub.qgis.org/issues/13141)
-- Sandro Santilli: [db_manager is unable to load rasters from connections with no dbname specified](http://hub.qgis.org/issues/10600)
-- Sandro Santilli: [Plugin layers do not work correctly with rotation](http://hub.qgis.org/issues/11900)
-- Sandro Santilli: Crash in QgsGeomColumnTypeThread stopping connection scan [#14140](http://hub.qgis.org/issues/14140) [#13806](http://hub.qgis.org/issues/13806)
-- Sandro Santilli: [Crash after bulk change of attribute value in shapefile](http://hub.qgis.org/issues/11422)
-- Sandro Santilli: [KMZ causes QGIS application crash (Mac)](http://hub.qgis.org/issues/13865)
-- Sandro Santilli: [QGIS 2.8.1 crash opening FileGDB (openGDB-Driver)](http://hub.qgis.org/issues/12416)
-- Sandro Santilli: [QGIS crashes when removing vertex of a multipart geometry](http://hub.qgis.org/issues/14188)
-- Sandro Santilli: [test -V -R qgis_analyzertest segfaults](http://hub.qgis.org/issues/14176)
-- Sandro Santilli: [output/bin/qgis_diagramtest segfaults](http://hub.qgis.org/issues/14212)
-- Sandro Santilli: Overflow on primary key with negative values; crashes QGIS when editing [#13958](http://hub.qgis.org/issues/13958) [#14262](http://hub.qgis.org/issues/14262)
-- Sandro Santilli: [PyQgsPostgresProvider test hangs in absence of test database](http://hub.qgis.org/issues/14269)
-- Sandro Santilli: [TestVectorLayerJoinBuffer hangs if database is not available](http://hub.qgis.org/issues/14308)
-- Nyall Dawson: [BLOCKER: Crash when opening layer properties dialog for geometryless vector layer](http://hub.qgis.org/issues/14116)
-- Nyall Dawson: Broken server side filtering for OGR, Oracle and Spatialite layers
-- Nyall Dawson: [BLOCKER: Bad polygon digitizing in master](http://hub.qgis.org/issues/14117)
-- Nyall Dawson: [BLOCKER: Heatmap with expression triggers segfault](http://hub.qgis.org/issues/14127)
-- Nyall Dawson: [BLOCKER: unchecking one sub-layer of a categorized symbology leads to no features being drawn](http://hub.qgis.org/issues/14118)
-- Nyall Dawson: [HIGH: A Multiband image(e.g. landsat5,7,8) cannot be displayed in windows8](http://hub.qgis.org/issues/13155)
-- Nyall Dawson: [BLOCKER: CurvePolygons not drawn](http://hub.qgis.org/issues/14028)
-- Nyall Dawson: [BLOCKER: \"Merge Attributes\" tool doesn\'t change values when they are typed](http://hub.qgis.org/issues/14146)
-- Nyall Dawson: [HIGH: Filter legend by content is broken when renderer contains duplicate symbols](http://hub.qgis.org/issues/14131)
-- Nyall Dawson: Fix issues with conversion of renderers to rule based renderer resulting in broken renderer
-- Nyall Dawson: Fix categorised renderer does not store changes to the source symbol
-- Nyall Dawson: [HIGH: Avoid crash with raster calculator and huge raster inputs](http://hub.qgis.org/issues/13336)
-- Nyall Dawson: [HIGH: \@value variable of simple symbol fill color wrongly gets modified in data-defined expression](http://hub.qgis.org/issues/14148)
-- Nyall Dawson: [HIGH: Editing Composer legend while filtered does not work](http://hub.qgis.org/issues/11459)
-- Nyall Dawson: [NORMAL: Deleting nodes - inconsistent behaviour](http://hub.qgis.org/issues/14168)
-- Nyall Dawson: Fix handling of time value in attributes
-- Nyall Dawson: Dialog tab order fixes
-- Nyall Dawson: [BLOCKER: crash when adding multiple files from browser panel](http://hub.qgis.org/issues/14223)
-- Nyall Dawson: [HIGH: Merge selected features tool corrupts data when columns are defined as \"hidden\"](http://hub.qgis.org/issues/14235)
-- Nyall Dawson: Correctly handle LongLong fields in merge attribute dialog
-- Nyall Dawson: Fix misleading display of calculation details in measure tool dialog (was misleading and inaccurate for many CRS/unit combinations)
-- Nyall Dawson: [NORMAL: max value for option \"increase size of small diagrams\" not sufficient](http://hub.qgis.org/issues/14282)
-- Nyall Dawson: [BLOCKER: Area not calculated correctly with OTF on](http://hub.qgis.org/issues/13209)
-- Nyall Dawson: [NORMAL: Incoherent lat/lon coordinates in a projected coordinate system project](http://hub.qgis.org/issues/9730)
-- Nyall Dawson: NORMAL: make the field calculator compute areas and lengths in units other than map units [#12939](http://hub.qgis.org/issues/12939) [#2402](http://hub.qgis.org/issues/2402) [#4857](http://hub.qgis.org/issues/4857)
-- Nyall Dawson: [NORMAL: different built-in tools calculate inconsistent polygon areas](http://hub.qgis.org/issues/4252)
-- Nyall Dawson: [NORMAL: In virtual fields \$area function computes always values using \"None/planimetric\" ellipsoid](http://hub.qgis.org/issues/12622)
-- Martin Dobias: raster layer drawn as garbage
-- Martin Dobias: HIGH: Multi-threaded rendering and OTF reprojection issues [#11441](http://hub.qgis.org/issues/11441) [#11746](http://hub.qgis.org/issues/11746)
-- Martin Dobias: [BLOCKER: Regression in \"save as\" dialog for shapefiles](http://hub.qgis.org/issues/14158)
-- Martin Dobias: Slow loading of attribute table in debug mode
-- Martin Dobias: [BLOCKER: Crash when changing renderer type](http://hub.qgis.org/issues/14164)
-- Martin Dobias: [HIGH: Custom python renderer issues #1](http://hub.qgis.org/issues/14025)
-- Martin Dobias: [HIGH: Custom python renderer issues #2](http://hub.qgis.org/issues/13973)
-- Martin Dobias: 2.5d renderer fixes
-- Martin Dobias: [HIGH: Long freeze when initializing snapping](http://hub.qgis.org/issues/12578)
-- Martin Dobias: [NORMAL: Loading of data-defined from xml](http://hub.qgis.org/issues/14177)
-- Martin Dobias: Fix DB manager to work with SpatiaLite \< 4.2
-- Martin Dobias: [NORMAL: Crash while rendering in debug mode](http://hub.qgis.org/issues/14369)
-- Martin Dobias: BLOCKER: Fix selection / identification in spatialite views [#14232](http://hub.qgis.org/issues/14232) [#14233](http://hub.qgis.org/issues/14233)
-- Martin Dobias: [BLOCKER: Fix drag&drop of spatialite tables](http://hub.qgis.org/issues/14237)
-- Jürgen Fischer:[Zoom to layer works incorrectly while layer editing](http://hub.qgis.org/issues/3155)
-- Jürgen Fischer:[Help viewer process running in the background with no help viewer (or even QGIS) open](http://hub.qgis.org/issues/8305)
-- Jürgen Fischer:[Spatialindex include path missing in some components](http://hub.qgis.org/issues/13197)
-- Jürgen Fischer:[compile fails attempting to generate qgsversion.h](http://hub.qgis.org/issues/13680)
-- Jürgen Fischer:[Edit widget configuration is stored twice](http://hub.qgis.org/issues/13960)
-- Jürgen Fischer:[Extra space in \"IS NOT\" operator makes the expression return wrong selection](http://hub.qgis.org/issues/13938)
-- Jürgen Fischer:[QGIS greadily allocates memory and crashes when editing moderately large shapefiles with the node tool](http://hub.qgis.org/issues/13963)
-- Jürgen Fischer:[French reprojection use ntf_r93.gsb (IGNF:LAMBE etc ..)](http://hub.qgis.org/issues/14101)
-- Jürgen Fischer:[Digitizing: \"Reuse last entered attribute values\" should not overwrite primary key column](http://hub.qgis.org/issues/14154)
-- Jürgen Fischer:[Issues in Case expression description](http://hub.qgis.org/issues/14189)
-- Jürgen Fischer:[shapefile vector writer: datetime field saved as date resulting in data loss of time](http://hub.qgis.org/issues/14190)
-- Jürgen Fischer:[Add help for some variable functions](http://hub.qgis.org/issues/14259)
-- Jürgen Fischer:[Virtual layers not working in Processing](http://hub.qgis.org/issues/14313)
-- Jürgen Fischer:[layer definition file load error](http://hub.qgis.org/issues/14340)
-- Jürgen Fischer:[QgsGeometry::fromWkb fails if WKB is different endian representation](http://hub.qgis.org/issues/14204)
-- Jürgen Fischer:[Debian build failure.](http://hub.qgis.org/issues/14248)
-- Jürgen Fischer:[PyQgsPostgresProvider test hangs in absence of test database](http://hub.qgis.org/issues/14269)
-- Jürgen Fischer:[wkb access out of bounds](http://hub.qgis.org/issues/14315)
-- Jürgen Fischer:[QGIS under Windows netCDF import reverses Y axis, Linux doesn\'t](http://hub.qgis.org/issues/14316) [OSGeo4W #483](https://trac.osgeo.org/osgeo4w/ticket/483)
-- Jürgen Fischer:[OSGEO4W: Running offline install crashes installer](https://trac.osgeo.org/osgeo4w/ticket/105)
-- Jürgen Fischer:[OSGEO4W: Dependencies are not tracking on Windows Server 2003 x64](https://trac.osgeo.org/osgeo4w/ticket/117)
-- Jürgen Fischer:[OSGEO4W: installation from local package don\'t check the dependencies](https://trac.osgeo.org/osgeo4w/ticket/151)
-- Jürgen Fischer:[OSGEO4W: Setup starts downloading and installing packages before showing you a list to choose from](https://trac.osgeo.org/osgeo4w/ticket/262)
-- Jürgen Fischer:[OSGEO4W: Using -a for Advanced selects two options (command line install)](https://trac.osgeo.org/osgeo4w/ticket/351)
-- Jürgen Fischer:[OSGEO4W: Infinite license download during quite installation of szip](https://trac.osgeo.org/osgeo4w/ticket/486)
-- Jürgen Fischer:Oracle provider deadlock
-- Jürgen Fischer:fix saga path setting
+![bild50](images/entries/e2390ce8f4bc93ebf00228e1545b192315d2cb57.png.400x300_q85_crop.webp)
+### Funktion: Program för betald felrättning
+Inför varje utgåva driver vi ett program för betald felrättning där vi finansierar utvecklare som kan rätta så många fel som möjligt. Vi har beslutat att börja redovisa arbetet med programmet i ändringsloggen. Observera att listan **inte är fullständig**.
+- Sandro Santilli: [PostGIS-anslutningen låser sig om du trycker på ”Set filter” när data läses in](http://hub.qgis.org/issues/13141)
+- Sandro Santilli: [db_manager kan inte läsa in raster från anslutningar utan angivet databasnamn](http://hub.qgis.org/issues/10600)
+- Sandro Santilli: [Insticksmodulernas lager fungerar inte korrekt vid rotation](http://hub.qgis.org/issues/11900)
+- Sandro Santilli: Krasch i QgsGeomColumnTypeThread när anslutningssökningen stoppas [#14140](http://hub.qgis.org/issues/14140) [#13806](http://hub.qgis.org/issues/13806)
+- Sandro Santilli: [Krasch efter massändring av attributvärde i shapefil](http://hub.qgis.org/issues/11422)
+- Sandro Santilli: [KMZ får QGIS att krascha (Mac)](http://hub.qgis.org/issues/13865)
+- Sandro Santilli: [QGIS 2.8.1 kraschar när FileGDB öppnas (openGDB-drivrutinen)](http://hub.qgis.org/issues/12416)
+- Sandro Santilli: [QGIS kraschar när ett hörn tas bort från en flerdelad geometri](http://hub.qgis.org/issues/14188)
+- Sandro Santilli: [test -V -R qgis_analyzertest ger ett segmenteringsfel](http://hub.qgis.org/issues/14176)
+- Sandro Santilli: [output/bin/qgis_diagramtest ger ett segmenteringsfel](http://hub.qgis.org/issues/14212)
+- Sandro Santilli: Överflöde i primärnyckeln vid negativa värden får QGIS att krascha vid redigering [#13958](http://hub.qgis.org/issues/13958) [#14262](http://hub.qgis.org/issues/14262)
+- Sandro Santilli: [Testet PyQgsPostgresProvider hänger sig om testdatabasen saknas](http://hub.qgis.org/issues/14269)
+- Sandro Santilli: [TestVectorLayerJoinBuffer hänger sig om databasen inte är tillgänglig](http://hub.qgis.org/issues/14308)
+- Nyall Dawson: [BLOCKERANDE: Krasch när lageregenskaper öppnas för ett vektorlager utan geometri](http://hub.qgis.org/issues/14116)
+- Nyall Dawson: Felaktig serverfiltrering för OGR-, Oracle- och SpatiaLite-lager
+- Nyall Dawson: [BLOCKERANDE: Fel vid digitalisering av polygoner i utvecklingsversionen](http://hub.qgis.org/issues/14117)
+- Nyall Dawson: [BLOCKERANDE: Värmekarta med uttryck ger segmenteringsfel](http://hub.qgis.org/issues/14127)
+- Nyall Dawson: [BLOCKERANDE: Om ett underlager avmarkeras i kategoriserad symbolik ritas inga objekt](http://hub.qgis.org/issues/14118)
+- Nyall Dawson: [HÖG: En flerbandsbild, till exempel Landsat 5, 7 eller 8, kan inte visas i Windows 8](http://hub.qgis.org/issues/13155)
+- Nyall Dawson: [BLOCKERANDE: CurvePolygons ritas inte](http://hub.qgis.org/issues/14028)
+- Nyall Dawson: [BLOCKERANDE: Verktyget ”Merge Attributes” ändrar inte värden när de skrivs in](http://hub.qgis.org/issues/14146)
+- Nyall Dawson: [HÖG: Filtrering av teckenförklaringen efter innehåll fungerar inte när renderaren innehåller dubbla symboler](http://hub.qgis.org/issues/14131)
+- Nyall Dawson: Rätta fel som gör att renderaren inte fungerar efter konvertering till en regelbaserad renderare
+- Nyall Dawson: Rätta att den kategoriserade renderaren inte sparar ändringar av källsymbolen
+- Nyall Dawson: [HÖG: Undvik krasch i rasterkalkylatorn med mycket stora rasterdata](http://hub.qgis.org/issues/13336)
+- Nyall Dawson: [HÖG: Variabeln @value för en enkel symbols fyllningsfärg ändras felaktigt i datadefinierade uttryck](http://hub.qgis.org/issues/14148)
+- Nyall Dawson: [HÖG: Det går inte att redigera layoutens teckenförklaring när den är filtrerad](http://hub.qgis.org/issues/11459)
+- Nyall Dawson: [NORMAL: Inkonsekvent beteende när noder tas bort](http://hub.qgis.org/issues/14168)
+- Nyall Dawson: Rätta hanteringen av tidsvärden i attribut
+- Nyall Dawson: Rätta tabbordningen i dialogrutor
+- Nyall Dawson: [BLOCKERANDE: Krasch när flera filer läggs till från bläddrarpanelen](http://hub.qgis.org/issues/14223)
+- Nyall Dawson: [HÖG: Verktyget för att slå samman markerade objekt skadar data när kolumner är inställda på ”hidden”](http://hub.qgis.org/issues/14235)
+- Nyall Dawson: Hantera LongLong-fält korrekt i dialogrutan för sammanslagning av attribut
+- Nyall Dawson: Rätta den missvisande visningen av beräkningsdetaljer i mätverktygets dialogruta, som var missvisande och felaktig för många kombinationer av koordinatreferenssystem och enheter
+- Nyall Dawson: [NORMAL: Maximivärdet för alternativet ”increase size of small diagrams” räcker inte](http://hub.qgis.org/issues/14282)
+- Nyall Dawson: [BLOCKERANDE: Arean beräknas fel när OTF är aktiverat](http://hub.qgis.org/issues/13209)
+- Nyall Dawson: [NORMAL: Inkonsekventa latitud- och longitudkoordinater i projekt med projicerat koordinatsystem](http://hub.qgis.org/issues/9730)
+- Nyall Dawson: NORMAL: Låt fältkalkylatorn beräkna areor och längder i andra enheter än kartenheter [#12939](http://hub.qgis.org/issues/12939) [#2402](http://hub.qgis.org/issues/2402) [#4857](http://hub.qgis.org/issues/4857)
+- Nyall Dawson: [NORMAL: Olika inbyggda verktyg beräknar polygonareor inkonsekvent](http://hub.qgis.org/issues/4252)
+- Nyall Dawson: [NORMAL: I virtuella fält beräknar funktionen $area alltid värden med ”None/planimetric” som ellipsoid](http://hub.qgis.org/issues/12622)
+- Martin Dobias: Rasterlagret visas som skräp
+- Martin Dobias: HÖG: Problem med flertrådad rendering och OTF-omprojektion [#11441](http://hub.qgis.org/issues/11441) [#11746](http://hub.qgis.org/issues/11746)
+- Martin Dobias: [BLOCKERANDE: Regression i dialogrutan ”Save As” för shapefiler](http://hub.qgis.org/issues/14158)
+- Martin Dobias: Långsam inläsning av attributtabellen i felsökningsläge
+- Martin Dobias: [BLOCKERANDE: Krasch när renderartypen ändras](http://hub.qgis.org/issues/14164)
+- Martin Dobias: [HÖG: Problem med egen renderare i Python, del 1](http://hub.qgis.org/issues/14025)
+- Martin Dobias: [HÖG: Problem med egen renderare i Python, del 2](http://hub.qgis.org/issues/13973)
+- Martin Dobias: Rättningar i 2,5D-renderaren
+- Martin Dobias: [HÖG: Långvarig låsning när fästning initieras](http://hub.qgis.org/issues/12578)
+- Martin Dobias: [NORMAL: Inläsning av datadefinierade egenskaper från XML](http://hub.qgis.org/issues/14177)
+- Martin Dobias: Rätta DB Manager för SpatiaLite äldre än 4.2
+- Martin Dobias: [NORMAL: Krasch vid rendering i felsökningsläge](http://hub.qgis.org/issues/14369)
+- Martin Dobias: BLOCKERANDE: Rätta markering och identifiering i SpatiaLite-vyer [#14232](http://hub.qgis.org/issues/14232) [#14233](http://hub.qgis.org/issues/14233)
+- Martin Dobias: [BLOCKERANDE: Rätta dra och släpp för SpatiaLite-tabeller](http://hub.qgis.org/issues/14237)
+- Jürgen Fischer: [Zoomning till lager fungerar felaktigt när lagret redigeras](http://hub.qgis.org/issues/3155)
+- Jürgen Fischer: [Hjälpvisarens process körs i bakgrunden trots att varken hjälpvisaren eller QGIS är öppet](http://hub.qgis.org/issues/8305)
+- Jürgen Fischer: [Sökvägen till Spatialindex inkluderingsfiler saknas i vissa komponenter](http://hub.qgis.org/issues/13197)
+- Jürgen Fischer: [Kompileringen misslyckas när qgsversion.h ska skapas](http://hub.qgis.org/issues/13680)
+- Jürgen Fischer: [Konfigurationen för redigeringswidgeten lagras två gånger](http://hub.qgis.org/issues/13960)
+- Jürgen Fischer: [Extra blanksteg i operatorn ”IS NOT” gör att uttrycket ger fel markering](http://hub.qgis.org/issues/13938)
+- Jürgen Fischer: [QGIS allokerar minne glupskt och kraschar när måttligt stora shapefiler redigeras med nodverktyget](http://hub.qgis.org/issues/13963)
+- Jürgen Fischer: [Fransk omprojektion använder ntf_r93.gsb (IGNF:LAMBE med flera)](http://hub.qgis.org/issues/14101)
+- Jürgen Fischer: [Digitalisering: ”Reuse last entered attribute values” bör inte skriva över primärnyckelkolumnen](http://hub.qgis.org/issues/14154)
+- Jürgen Fischer: [Problem i beskrivningen av Case-uttrycket](http://hub.qgis.org/issues/14189)
+- Jürgen Fischer: [Shapefilens vektorskrivare sparar datum- och tidsfält som datum, så att tidsinformationen går förlorad](http://hub.qgis.org/issues/14190)
+- Jürgen Fischer: [Lägg till hjälp för vissa variabelfunktioner](http://hub.qgis.org/issues/14259)
+- Jürgen Fischer: [Virtuella lager fungerar inte i Processing](http://hub.qgis.org/issues/14313)
+- Jürgen Fischer: [Fel vid inläsning av lagerdefinitionsfil](http://hub.qgis.org/issues/14340)
+- Jürgen Fischer: [QgsGeometry::fromWkb misslyckas om WKB har en annan byteordning](http://hub.qgis.org/issues/14204)
+- Jürgen Fischer: [Bygget för Debian misslyckas](http://hub.qgis.org/issues/14248)
+- Jürgen Fischer: [Testet PyQgsPostgresProvider hänger sig om testdatabasen saknas](http://hub.qgis.org/issues/14269)
+- Jürgen Fischer: [WKB-åtkomst utanför tillåtet intervall](http://hub.qgis.org/issues/14315)
+- Jürgen Fischer: [Vid import av netCDF i QGIS på Windows vänds y-axeln, vilket inte sker på Linux](http://hub.qgis.org/issues/14316) [OSGeo4W #483](https://trac.osgeo.org/osgeo4w/ticket/483)
+- Jürgen Fischer: [OSGeo4W: Installation utan nätanslutning får installationsprogrammet att krascha](https://trac.osgeo.org/osgeo4w/ticket/105)
+- Jürgen Fischer: [OSGeo4W: Beroenden följs inte i Windows Server 2003 x64](https://trac.osgeo.org/osgeo4w/ticket/117)
+- Jürgen Fischer: [OSGeo4W: Beroenden kontrolleras inte vid installation från lokala paket](https://trac.osgeo.org/osgeo4w/ticket/151)
+- Jürgen Fischer: [OSGeo4W: Installationsprogrammet börjar hämta och installera paket innan det visar listan att välja från](https://trac.osgeo.org/osgeo4w/ticket/262)
+- Jürgen Fischer: [OSGeo4W: -a för Advanced väljer två alternativ vid installation via kommandoraden](https://trac.osgeo.org/osgeo4w/ticket/351)
+- Jürgen Fischer: [OSGeo4W: Licensen hämtas oändligt vid tyst installation av szip](https://trac.osgeo.org/osgeo4w/ticket/486)
+- Jürgen Fischer: Oracle-leverantören hamnar i låst läge
+- Jürgen Fischer: Rätta inställningen för SAGA-sökvägen
 
-### Feature: Field calculator can be used to update feature\'s geometry
-The field calculator can now be used to update feature geometries using the result of a geometric expression. This is a handy shortcut to do operations such as apply a buffer to a group of selected features, and together with all the newly added geometry functions in 2.14 makes for a very handy way to manipulate your geometries!
+### Funktion: Fältkalkylatorn kan uppdatera objektets geometri
+Fältkalkylatorn kan nu uppdatera objektsgeometrier med resultatet av ett geometriskt uttryck. Det är en smidig genväg för åtgärder som att lägga en buffert runt en grupp markerade objekt. Tillsammans med alla nya geometrifunktioner i 2.14 ger det ett enkelt sätt att bearbeta geometrier!
 
-![image51](images/entries/ba37e2e778a2349c7099e09fcf648238090d8af4.png.400x300_q85_crop.webp)
+![bild51](images/entries/ba37e2e778a2349c7099e09fcf648238090d8af4.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: New expression functions in 2.14
-Lots of new expression functions have been added for version 2.14:
-- `relate`: performs a DE-9IM geometry relation by either returning the DE-9IM representation of the relationship between two geometries, or by testing whether the DE-9IM relationship matches a specified pattern.
-- the `make_point` function now accepts optional z and m values, and a new `make_point_m` function has been added for creation of PointM geometries.
-- `m` and `z` functions for retrieving the m and z values from a point geometry
-- new `make_line` and `make_polygon` functions, for creation of line and polygon geometries from a set of points
-- `reverse`, for reversing linestrings
-- `eval` function, which can evaluate a string as though it is an expression of its own
-- `translate` function, for translating geometries by an x/y offset
-- `darker` and `lighter` functions, which take a color argument and make it darker or lighter by a specified amount
-- `radians` and `degrees`: for converting angles between radians and degrees
-- `point_on_surface`: returns a point on the surface of a geometry
-- `exterior_ring`: returns the exterior ring for a polygon geometry
-- `is_closed`: returns true if a linestring is closed
-- new geometry accessor functions: `geometry_n` (returns a specific geometry from within a collection), `interior_ring_n` (returns an interior ring from within a polygon)
-- `num_geometries`: returns number of geometries inside a collection
-- `num_rings`: returns number of rings in a polygon geometry object
-- `num_interior_rings`: returns number of interior rings in a polygon
-- `nodes_to_points`, for converting every node in a geometry to a multipoint geometry
-- `segments_to_lines`, for converting every segment in a geometry to a multiline geometry
-- `closest_point`: returns closest point in a geometry to a second geometry
-- `shortest_line`: returns the shortest possible line joining two geometries
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Nya uttrycksfunktioner i 2.14
+Många nya uttrycksfunktioner har lagts till i version 2.14:
+- `relate`: utför en geometrirelation enligt DE-9IM genom att antingen returnera DE-9IM-representationen av förhållandet mellan två geometrier eller testa om förhållandet matchar ett angivet mönster.
+- Funktionen `make_point` tar nu valfria z- och m-värden, och den nya funktionen `make_point_m` skapar PointM-geometrier.
+- Funktionerna `m` och `z` hämtar m- och z-värden från en punktgeometri
+- De nya funktionerna `make_line` och `make_polygon` skapar linje- och polygongeometrier från en uppsättning punkter
+- `reverse` vänder på linjesträngar
+- Funktionen `eval` kan utvärdera en sträng som ett eget uttryck
+- Funktionen `translate` förskjuter geometrier i x- och y-led
+- Funktionerna `darker` och `lighter` gör en angiven färg mörkare eller ljusare med ett visst värde
+- `radians` och `degrees`: konverterar vinklar mellan radianer och grader
+- `point_on_surface`: returnerar en punkt på en geometris yta
+- `exterior_ring`: returnerar den yttre ringen i en polygongeometri
+- `is_closed`: returnerar sant om en linjesträng är sluten
+- Nya funktioner för att hämta geometrier: `geometry_n` (returnerar en viss geometri ur en samling), `interior_ring_n` (returnerar en inre ring i en polygon)
+- `num_geometries`: returnerar antalet geometrier i en samling
+- `num_rings`: returnerar antalet ringar i en polygongeometri
+- `num_interior_rings`: returnerar antalet inre ringar i en polygon
+- `nodes_to_points` konverterar varje nod i en geometri till en multipunktgeometri
+- `segments_to_lines` konverterar varje segment i en geometri till en multilinjegometri
+- `closest_point`: returnerar den punkt i en geometri som ligger närmast en annan geometri
+- `shortest_line`: returnerar den kortaste möjliga linjen mellan två geometrier
 
-`nodes_to_points` and `segments_to_lines` are intended for use with geometry generator symbology, eg to allow use of m and z values for nodes/lines with data defined symbology.
+`nodes_to_points` och `segments_to_lines` är avsedda för symbolik med geometrigeneratorn, till exempel för att använda m- och z-värden för noder och linjer med datadefinierad symbolik.
 
-Other improvements:
-- geometries and features can now be used in conditional functions. For instance, this allows expressions like `case when $geometry then ... else ...` and `case when get_feature(...) then ... else ...`
+Övriga förbättringar:
+- Geometrier och objekt kan nu användas i villkorsfunktioner. Det möjliggör till exempel uttryck som `case when $geometry then ... else ...` och `case when get_feature(...) then ... else ...`
 
-![image52](images/entries/98616590f44281e09aa24f6c30d7f668c8665c31.png.400x300_q85_crop.webp)
+![bild52](images/entries/98616590f44281e09aa24f6c30d7f668c8665c31.png.400x300_q85_crop.webp)
 ## Analysverktyg
-### Feature: More statistics available in merge attributes tool
-When using either the merge attribute values or merge features tool, there are additional summary statistics available which can be used to set the resultant attribute values. These include Q1, Q3, inter-quartile ranges, majority and minority values, and number of unique values, amongst others.
+### Funktion: Mer statistik i verktyget för sammanslagning av attribut
+När du använder verktyget för att slå samman attributvärden eller objekt finns fler sammanfattande statistiska mått som kan användas för att ange de resulterande attributvärdena. Bland dessa finns Q1, Q3, kvartilavstånd, vanligaste och minst vanliga värden samt antalet unika värden.
 
-![image27](images/entries/3820507f3bffdaab2bafe7285a8c51791f0b1fdb.png.400x300_q85_crop.webp)
+![bild27](images/entries/3820507f3bffdaab2bafe7285a8c51791f0b1fdb.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: z/m values are shown when using the identify tool
-The identify tool is now able to show any z or m value present in the identified features. If the feature is a line or polygon, the tool will show the vertex number and x/y/z/m for the nearest vertex to the identified point. The identify tool now also shows the number of parts and part number for collections.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Z- och M-värden visas med identifieringsverktyget
+Identifieringsverktyget kan nu visa alla z- eller m-värden i de identifierade objekten. Om objektet är en linje eller polygon visas hörnets nummer och x/y/z/m för det hörn som ligger närmast den identifierade punkten. För samlingar visar verktyget också antalet delar och delnumret.
 
-![image28](images/entries/c9813d351340f46e28e6a0cb576a4b2ca72466a9.png.400x300_q85_crop.webp)
+![bild28](images/entries/c9813d351340f46e28e6a0cb576a4b2ca72466a9.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Unified handling of distance and area units and coordinate formats
-In QGIS 2.14 the handling of various options regarding distance units, area units and coordinate display have been unified, simplified, and moved to Project Properties. This change brings numerous benefits, including:
-- The coordinate format specified in Project Properties is consistently used whenever a coordinate is displayed to the user, including the identify tool results and the status bar display.
-- The setting for distance and area units in Project Properties is respected for all distance and area calculations, including the measure tool, identify results, and use of the `$area`, `$length` and `$perimeter` functions.
-- Additional area units have been added, including square yards, acres, hectares and more.
-- Additional angular units have been added to the angle measurement tool, including rotations, minutes of arc and seconds of arc.
-- It\'s now possible to show the coordinates in latitude and longitude in the status bar even when using a projected CRS.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Enhetlig hantering av avstånds- och ytenheter samt koordinatformat
+I QGIS 2.14 har hanteringen av olika alternativ för avståndsenheter, areaenheter och koordinatvisning förenhetligats, förenklats och flyttats till projektegenskaperna. Ändringen ger många fördelar, bland annat:
+- Koordinatformatet som anges i projektegenskaperna används konsekvent när koordinater visas för användaren, även i identifieringsverktygets resultat och i statusfältet.
+- Inställningen för avstånds- och areaenheter i projektegenskaperna gäller för alla avstånds- och areaberäkningar, även i mätverktyget, identifieringsresultaten och funktionerna `$area`, `$length` och `$perimeter`.
+- Fler ytenheter har lagts till, bland annat kvadratyard, acre och hektar.
+- Vinkelmätningsverktyget har fått fler vinkelenheter, bland annat varv, bågminuter och bågsekunder.
+- Det går nu att visa koordinater som latitud och longitud i statusfältet även när ett projicerat koordinatreferenssystem används.
 
-![image29](images/entries/b086f236720ecb5cac0aa8bb7383275799affff4.png.400x300_q85_crop.webp)
+![bild29](images/entries/b086f236720ecb5cac0aa8bb7383275799affff4.png.400x300_q85_crop.webp)
 
-This feature was funded by QGIS sponsored bug fixing program
+Funktionen finansierades genom QGIS program för sponsrad felrättning
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-## Datakällor
-### Feature: Browser Improvements
-The QGIS Browser is a filesystem, OGC Web Services and Database Connection panel that lets you easily drag and drop any layer from the aforementioned sources into your map canvas (or into the DB Manager window). Two useful new improvements were added for this release:
-- **Paths can be selectively hidden from the browser panel** - this is useful to declutter your sources list and focus only on relevant directories.
-- **Load projects directly from the browser** - now you can drag and drop a whole project into the QGIS map canvas and it will be loaded.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+## Bläddraren
+### Funktion: Förbättringar av webbläsaren
+QGIS-bläddraren är en panel för filsystemet, OGC-webbtjänster och databasanslutningar. Därifrån kan du enkelt dra och släppa valfritt lager från dessa källor till kartduken eller fönstret för DB Manager. Två användbara förbättringar har lagts till i denna utgåva:
+- **Dölj valda sökvägar i webbläsarpanelen** – det förenklar listan över källor så att du kan fokusera på relevanta kataloger.
+- **Läs in projekt direkt från webbläsaren** – dra och släpp ett helt projekt på QGIS kartduk för att läsa in det.
 
-![image30](images/entries/8479ec7c4077c9602d6eacdb11d518bd55922074.png.400x300_q85_crop.webp)
+![bild30](images/entries/8479ec7c4077c9602d6eacdb11d518bd55922074.png.400x300_q85_crop.webp)
 
-This feature was developed by Nathan Woodrow
-## Datakällor
-### Feature: Cache WMS capabililies
-QGIS will now cache WMS `GetCapabilities` requests so that on subsequent use response times will be quicker when using that service. By default the cache period is 24 hours, but you can adjust this in the `Network` tab of the QGIS Settings dialog.
+Funktionen utvecklades av Nathan Woodrow
+## Dataleverantörer
+### Funktion: Cacha WMS-funktioner
+QGIS mellanlagrar nu WMS-anrop till `GetCapabilities` så att svarstiderna blir kortare nästa gång tjänsten används. Som standard är cacheperioden 24 timmar, men du kan ändra den på fliken `Network` i QGIS inställningsdialogruta.
 
-![image31](images/entries/743840449ddf09f45251e9710e9666cf4da86081.png.400x300_q85_crop.webp)
+![bild31](images/entries/743840449ddf09f45251e9710e9666cf4da86081.png.400x300_q85_crop.webp)
 
-This feature was developed by Jürgen Fischer
-### Feature: Curved geometry support expanded
-The delimited text provider now supports curved WKT strings, and the memory provider (eg \"temporary scratch\" layers) has gained full support for curved geometries. Additionally, if QGIS has been built using GDAL versions 2.0 and up then QGIS will fully support curved geometries in supported file types (eg GML files).
+Funktionen utvecklades av Jürgen Fischer
+### Funktion: Utökat stöd för böjda geometrier
+Leverantören för avgränsad text stöder nu böjda WKT-strängar, och minnesleverantören, till exempel för tillfälliga arbetslager, har fått fullt stöd för böjda geometrier. Om QGIS har byggts med GDAL 2.0 eller senare får QGIS dessutom fullt stöd för böjda geometrier i filtyper som stöds, till exempel GML.
 
-![image32](images/entries/79f4b8256ab3507b192277c4f14d3bb04423dc52.png.400x300_q85_crop.webp)
+![bild32](images/entries/79f4b8256ab3507b192277c4f14d3bb04423dc52.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Better handling of time and datetime fields
-QGIS 2.14 has improved handling of time and datetime field types, including:
-- PostgreSQL timestamp fields are correctly handled
-- The expression engine now has full support for time fields
-- The expression builder now shows preview calculation results for date, time, date time and interval calculations
-- Time fields are fully supported by vector file layers (depending on file format), PostgreSQL, MS SQL Server and temporary scratch layers
-- Saving layers to vector files will preserve time fields if supported by vector layer format (eg MapInfo .tab files)
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Bättre hantering av tids- och datum/tid-fält
+QGIS 2.14 hanterar fälttyperna tid och datum/tid bättre, bland annat på följande sätt:
+- PostgreSQLs tidsstämpelfält hanteras korrekt
+- Uttrycksmotorn har nu fullt stöd för tidsfält
+- Uttrycksbyggaren visar nu beräknade förhandsresultat för datum, tid, datum/tid och intervall
+- Tidsfält stöds fullt ut av PostgreSQL, MS SQL Server, tillfälliga arbetslager och vektorfillager vars format stöder dem
+- När lager sparas i vektorfiler bevaras tidsfälten om lagerformatet stöder dem (t.ex. MapInfo .tab-filer)
 
-![image33](images/entries/2511118cd31ca53892ef5764cf8e80d9491d131a.png.400x300_q85_crop.webp)
+![bild33](images/entries/2511118cd31ca53892ef5764cf8e80d9491d131a.png.400x300_q85_crop.webp)
 
-This feature was developed by Jürgen Fischer, Nyall Dawson
-### Feature: Z/M support in delimited text provider
-The delimited text provider has gained support for WKT strings containing Z and M coordinates. For example you can express a point with z and measure elements like this : `POINT ZM (1 1 5 60)`.
+Funktionen utvecklades av Jürgen Fischer och Nyall Dawson
+### Funktion: Stöd för Z och M i leverantören för avgränsad text
+Leverantören för avgränsad text har fått stöd för WKT-strängar med Z- och M-koordinater. Du kan till exempel ange en punkt med z- och m-värden så här: `POINT ZM (1 1 5 60)`.
 
-![image34](images/entries/41d5c223ac43b4f8f392894109414e9d053c9136.png.400x300_q85_crop.webp)
+![bild34](images/entries/41d5c223ac43b4f8f392894109414e9d053c9136.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Transaction groups for postgres editing
-A new option has been introduced to enable transactional editing.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Transaktionsgrupper för redigering i PostgreSQL
+Ett nytt alternativ har införts för att aktivera transaktionsbaserad redigering.
 
-When this option is enabled
-- All layers from the same database are put into a transaction group
-- When the first layer of a group is put into edit mode, all others are also put into edit mode automatically
-- When a layer is edited, the changes are sent to the database immediately, allowing triggers and constraints to be applied immediately
-- When one layer in a transaction group is committed, all layers are committed (database transaction)
-- When one layer in a transaction group is rolled back, all layers are rolled back (database transaction)
+När alternativet är aktiverat
+- läggs alla lager från samma databas i en transaktionsgrupp
+- sätts alla lager i redigeringsläge automatiskt när det första lagret i gruppen sätts i redigeringsläge
+- skickas ändringar av ett lager genast till databasen, så att utlösare och begränsningar kan tillämpas omedelbart
+- checkas ändringarna i alla lager in när ett lager i transaktionsgruppen checkas in (databastransaktion)
+- återställs alla lager när ett lager i transaktionsgruppen återställs (databastransaktion)
 
-This feature is currently **Experimental**. If you find any problems, please [report them](https://www.qgis.org/en/site/getinvolved/development/bugreporting.html).
+Den här funktionen är för närvarande **experimentell**. Om du hittar problem kan du [rapportera dem](https://www.qgis.org/en/site/getinvolved/development/bugreporting.html).
 
-This is only implemented for postgres databases at the moment.
+Det här är för närvarande bara implementerat för PostgreSQL-databaser.
 
-![image35](images/entries/bb8a03f09c9675985409cf4360308509830d38d4.png.400x300_q85_crop.webp)
+![bild35](images/entries/bb8a03f09c9675985409cf4360308509830d38d4.png.400x300_q85_crop.webp)
 
-This feature was funded by [SIGE](http://www.sige.ch/)
+Funktionen finansierades av [SIGE](http://www.sige.ch/)
 
-This feature was developed by [Matthias Kuhn, OPENGIS.ch, based on work by Sourcepole](https://opengis.ch)
-### Feature: Postgres provider PKI authentication
-The ability to use the QGIS Authentication Manager introduced in 2.12 has been extended to the PostGIS provider. This allows connecting to Postgres using basic or PKI authentication, with the credentials stored in the QGIS configuration. The new Postgres provider authentication can also be used in the DB manager.
+Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch, med utgångspunkt i arbete av Sourcepole](https://opengis.ch)
+### Funktion: PKI-autentisering för PostgreSQL-leverantören
+Möjligheten att använda QGIS autentiseringshanterare, som infördes i 2.12, har utökats till att omfatta PostGIS-leverantören. Du kan därmed ansluta till PostgreSQL med grundläggande autentisering eller PKI-autentisering och lagra inloggningsuppgifterna i QGIS-konfigurationen. Den nya autentiseringen för PostgreSQL-leverantören kan också användas i DB Manager.
 
-![image36](images/entries/6e8f65042bd5981e585812ce2d957d0c6055ba3f.jpg.400x300_q85_crop.webp)
+![bild36](images/entries/6e8f65042bd5981e585812ce2d957d0c6055ba3f.jpg.400x300_q85_crop.webp)
 
-This feature was funded by [Boundless Spatial](http://boundlessgeo.com)
+Funktionen finansierades av [Boundless Spatial](http://boundlessgeo.com)
 
-This feature was developed by Luigi Pirelli
-### Feature: Virtual layers
-Dynamic SQL queries can now be used on any kind of vector layers that QGIS is able to load, even if it the layer format itself has no support for SQL queries!
+Funktionen utvecklades av Luigi Pirelli
+### Funktion: Virtuella lager
+Dynamiska SQL-frågor kan nu användas på alla typer av vektorlager som QGIS kan läsa in, även om lagerformatet självt saknar stöd för SQL-frågor.
 
-A new kind of vector layer called \"virtual layer\" is now available for that purpose. These allow you to create a virtual layer by defining a query (including support for aggregates and joins) from other layers in your project. The resultant layer will be a live, dynamic view of the query result, so any changes to the source layers will be automatically and immediately reflected in the virtual layer!
+För detta finns nu en ny typ av vektorlager som kallas ”virtuellt lager”. Du kan skapa ett virtuellt lager genom att definiera en fråga från andra lager i projektet, med stöd för aggregeringar och kopplingar. Det resulterande lagret är en levande, dynamisk vy av frågeresultatet, så alla ändringar i källagren återspeglas automatiskt och omedelbart i det virtuella lagret!
 
-The supported SQL dialect is SQLite with Spatialite functions. QGIS expression functions can also be used in queries. Any kind of vector layers can be accessed in the query, including multiple layers from different data providers to make joins.
+SQL-dialekten som stöds är SQLite med Spatialite-funktioner. QGIS uttrycksfunktioner kan också användas i frågorna. Alla slags vektorlager kan nås i frågan, även flera lager från olika dataleverantörer så att du kan göra kopplingar.
 
-Support for virtual layers has also been added to DB Manager as well as to the Processing toolbox where a new \'Execute SQL\' tool is available.
+Stöd för virtuella lager har också lagts till i DB Manager och bearbetningsverktygslådan, där det nya verktyget Kör SQL finns.
 
-![image37](images/entries/58bc1a2fea31fe8d6ab70ff33c763c9ddac40ade.png.400x300_q85_crop.webp)
+![bild37](images/entries/58bc1a2fea31fe8d6ab70ff33c763c9ddac40ade.png.400x300_q85_crop.webp)
 
-This feature was funded by [MEDDE (French Ministry of Sustainable Development)](http://www.developpement-durable.gouv.fr)
+Funktionen finansierades av [MEDDE (Frankrikes ministerium för hållbar utveckling)](http://www.developpement-durable.gouv.fr)
 
-This feature was developed by [Hugo Mercier / Oslandia](http://oslandia.com)
-### Feature: More file extensions for GDAL and OGR providers file selectors
-For vector and raster files, QGIS relies on the GDAL/OGR library. It means that nearly any file format that can be opened by GDAL or OGR can be directly opened in QGIS. Until now, some file extensions were not added in the GDAL or OGR file selector, resulting in users believing that QGIS could not open or handle those file formats. To minimise this problem, some new extensions have been added to GDAL and OGR file selector filters:
+Funktionen utvecklades av [Hugo Mercier / Oslandia](http://oslandia.com)
+### Funktion: Fler filändelser i filväljare för GDAL- och OGR-leverantörer
+För vektor- och rasterfiler använder QGIS biblioteket GDAL/OGR. Det innebär att nästan alla filformat som GDAL eller OGR kan öppna också kan öppnas direkt i QGIS. Hittills har vissa filändelser saknats i GDAL:s och OGR:s filväljare, vilket fått användare att tro att QGIS inte kunde öppna eller hantera dessa format. För att minska problemet har några nya ändelser lagts till i filväljarnas filter för GDAL och OGR:
 
-**For vector files:**
-- .thf for EDIGEO French cadastre format
-- .ods for OpenDocument Spreadsheet LibreOffice format
-- .xls for Microsoft Excel format
-- .xlsx for Microsoft Excel OpenXML format
-- .xml for NAS - ALKIS format
-- .map for WAsP format
-- .pix for PCIDSK format
-- .gtm and.gtz for GPSTrackMaker format
-- .vfk for VFK format
-- .osm and .pbf for OpenStreetMap format
-- .sua for SUA format
-- .txt for OpenAir format
-- .xml for Planetary Data Systems TABLE format
-- .htf for Hydrographic Transfer Format
-- .svg for SVG format
-- .gen for ARCGEN
-- .sxf for Storage and eXchange Format
-- .pdf for Geospatial PDF vector format
-- .sgy and .segy for SEG-Y format
-- .seg, .seg1, .sp1, .uko, .ukooa for SEGUKOOA format
-- .ovf for VRT vector file format
-- .kmz for compressed KML (KMZ) format
-- .db3, .s3db, .sqlite3, .db3, .s3db, .sqlite3 for SQLite/Spatialite format
-- .sl3 for SQLite Spatial (FDO) format
+**För vektorfiler:**
+- .thf för franskt fastighetsregisterformat (EDIGEO)
+- .ods för kalkylbladsformatet OpenDocument för LibreOffice
+- .xls för Microsoft Excel-format
+- .xlsx för Microsoft Excel Open XML-format
+- .xml för NAS-ALKIS-format
+- .map för WAsP-format
+- .pix för PCIDSK-format
+- .gtm och .gtz för GPSTrackMaker-format
+- .vfk för VFK-format
+- .osm and .pbf för OpenStreetMap-format
+- .sua för SUA-format
+- .txt för OpenAir-format
+- .xml för Planetary Data Systems TABLE-format
+- .htf för Hydrographic Transfer Format
+- .svg för SVG-format
+- .gen för ARCGEN
+- .sxf för Storage and eXchange Format
+- .pdf för geospatialt PDF-vektorformat
+- .sgy and .segy för SEG-Y-format
+- .seg, .seg1, .sp1, .uko, .ukooa för SEGUKOOA-format
+- .ovf för VRT-vektorformat
+- .kmz för komprimerat KML-format (KMZ)
+- .db3, .s3db och .sqlite3 för SQLite/SpatiaLite-format
+- .sl3 för SQLite Spatial (FDO)-format
 - CouchDB Spatial (via URL)
 
-**For raster files:**
-- .ovr for vrt raster file format
+**För rasterfiler:**
+- .ovr för VRT-rasterformat
 
-![image38](images/entries/7a628a66f2f63454bd65fbedda309ff5a7d25f1e.png.400x300_q85_crop.webp)
+![bild38](images/entries/7a628a66f2f63454bd65fbedda309ff5a7d25f1e.png.400x300_q85_crop.webp)
 
-This feature was developed by [Médéric Ribreux](https://medspx.fr)
-### Feature: Use ST_RemoveRepeatedPoints for server-side simplification with PostGIS 2.2 (or newer) layers
-When using a PostGIS 2.2 instance, QGIS now uses the ST_RemoveRepeatedPoints function instead of the ST_SnapToGrid function to process server-side simplification, as described by [Paul Ramsey](http://blog.cartodb.com/smaller-faster/).
+Funktionen utvecklades av [Médéric Ribreux](https://medspx.fr)
+### Funktion: Använd ST_RemoveRepeatedPoints för förenkling på serversidan med PostGIS 2.2 eller senare
+När du använder en instans av PostGIS 2.2 använder QGIS nu funktionen ST_RemoveRepeatedPoints i stället för ST_SnapToGrid för förenkling på serversidan, enligt [Paul Ramseys beskrivning](http://blog.cartodb.com/smaller-faster/).
 
-This method will decrease the number of vertices of the geometries that QGIS needs to download from the server, which will increase rendering speed and save bandwith between QGIS and the PostgreSQL server.
+Metoden minskar antalet hörn i de geometrier som QGIS behöver hämta från servern. Det ökar renderingshastigheten och sparar bandbredd mellan QGIS och PostgreSQL-servern.
 
-![image39](images/entries/bea701efeedd257314f507dfb2689fbf95403095.png.400x300_q85_crop.webp)
+![bild39](images/entries/bea701efeedd257314f507dfb2689fbf95403095.png.400x300_q85_crop.webp)
 
-This feature was developed by [Michaël Douchin \@kimaidou](http://3liz.com)
-## Data management
-### Feature: Removal of SPIT plugin
-The \"SPIT\" plugin is no longer bundled with QGIS, as the plugin was unmaintained and has been surpassed by DB Manager and the processing database import algorithms.
+Funktionen utvecklades av [Michaël Douchin @kimaidou](http://3liz.com)
+## Datahantering
+### Funktion: Insticksmodulen SPIT tas bort
+Insticksmodulen ”SPIT” följer inte längre med QGIS. Den saknade underhåll och har ersatts av DB Manager och algoritmerna för databasimport i bearbetningsverktygen.
 
-![image40](images/entries/b496fc25b098575ece2a38ea5a601caf75bb51dc.png.400x300_q85_crop.webp)
+![bild40](images/entries/b496fc25b098575ece2a38ea5a601caf75bb51dc.png.400x300_q85_crop.webp)
 
-This feature was developed by Nathan Woodrow
-### Feature: DXF export: option to use title instead of name as DXF layer name in application and server
-![image41](images/entries/e09652676e15a883821ca9b269c03ab0239aacb3.png.400x300_q85_crop.webp)
+Funktionen utvecklades av Nathan Woodrow
+### Funktion: DXF-export: alternativ för att använda titel i stället för namn som DXF-lagernamn i programmet och servern
+![bild41](images/entries/e09652676e15a883821ca9b269c03ab0239aacb3.png.400x300_q85_crop.webp)
 
-This feature was funded by [City of Uster](http://gis.uster.ch/)
+Funktionen finansierades av [Staden Uster](http://gis.uster.ch/)
 
-This feature was developed by Jürgen Fischer
-### Feature: Geometry type can be overridden in the vector save as dialog
-This makes it possible to do things like save a geometryless table WITH a geometry type, so that geometries can then be manually added to rows. Previously this was only possible to do in QGIS by resorting to dummy joins or other workarounds.
+Funktionen utvecklades av Jürgen Fischer
+### Funktion: Geometritypen kan åsidosättas i dialogrutan Spara vektorlager som
+Du kan nu till exempel spara en tabell utan geometri med en geometrityp, så att du sedan kan lägga till geometrier manuellt på raderna. Tidigare krävdes tillfälliga kopplingar eller andra lösningar i QGIS för att göra detta.
 
-Additionally, options have been added for forcing the output file to be multi type, or include a z-dimension.
+Dessutom har alternativ lagts till för att tvinga utdatafilen att använda flerdelad geometrityp eller inkludera en z-dimension.
 
-![image42](images/entries/886630cb835b72865c5442a73a79b46cc5a7b60f.png.400x300_q85_crop.webp)
+![bild42](images/entries/886630cb835b72865c5442a73a79b46cc5a7b60f.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Vector joins are now saved within QLR layer-definition-files
-### Feature: External Resource widget
-A new form widget is now available. It is named \"External resource\" and it allows a more complete handling of attributes assigned to file paths storing. Here is a complete summary of the widget features:
-- You can set an **extension filter** to force the storing of fixed file formats. If a filter is set, the file selector will only show file names that are relevant to the filter (it is still possible to select any file by using \'\*\' character in the search field). Filter syntax is the same than [Qt widget QFileDialog::getOpenFileName](https://doc.qt.io/qt-4.8/qfiledialog.html#getOpenFileName).
-- You can set a **default path**. Each time a user triggers the widget, a file selector will open at the default path (if set). If no default path has been set, the file selector will use the last path selected from an \"External resource\" widget. If the widget has never been used, the file selector defaults to opening on the project path.
-- You can define and set **relative path storing**. Relative path storing will allow you to save only the part of the path which is after the default path (if default path is set) or the current project path. This is particularly useful when you want to save long paths into limited size attributes (like text attributes for Shapefiles which are limited to 254 characters), or for creating self-contained project and data file archives for distribution.
-- Another new feature to make the widget easier to use is that **file paths can now be displayed as hyperlinks**. Clicking the hyperlink will directly open the linked file from QGIS. You can configure this option to display the full path of the file or only its file name. The file will be opened using the default handler for that file format from your operating system.
-- You can also **use a URL instead of a file path**. The widget will interpret it as a URL and you will be able to open the linked web page directly in your default web browser.
-- You can choose to **store directory paths instead of file paths**.
-- There is an **integrated document viewer** in this widget. You can use it to display pictures or webpages directly into QGIS. The file chooser for the integrated viewer will benefit from all the above mentioned options.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Vektorsammanfogningar sparas nu i QLR-filer med lagerdefinitioner
+### Funktion: Widget för externa resurser
+En ny formulärwidget finns nu. Den heter ”External resource” och ger mer fullständig hantering av attribut som lagrar filsökvägar. Här följer en sammanfattning av widgetens funktioner:
+- Du kan ange ett **filändelsefilter** som begränsar lagringen till vissa filformat. Om ett filter är inställt visar filväljaren bara filnamn som matchar filtret. Det går fortfarande att välja valfri fil genom att använda tecknet ”*” i sökfältet. Filtersyntaxen är densamma som för [Qt-widgeten QFileDialog::getOpenFileName](https://doc.qt.io/qt-4.8/qfiledialog.html#getOpenFileName).
+- Du kan ange en **standardsökväg**. Varje gång en användare aktiverar widgeten öppnas filväljaren på standardsökvägen, om den är inställd. Om ingen standardsökväg har angetts används den senaste sökvägen som valts i en widget av typen ”External resource”. Om widgeten aldrig har använts öppnas filväljaren i projektets katalog.
+- Du kan ange att **relativa sökvägar ska lagras**. Då sparas bara den del av sökvägen som följer efter standardsökvägen, om en sådan finns, eller efter det aktuella projektets sökväg. Det är särskilt användbart när du vill spara långa sökvägar i attribut med begränsad längd, till exempel textattribut i shapefiler som är begränsade till 254 tecken, eller skapa självständiga arkiv med projekt- och datafiler för distribution.
+- En annan nyhet som gör widgeten enklare att använda är att **filsökvägar nu kan visas som hyperlänkar**. Om du klickar på länken öppnas filen direkt från QGIS. Du kan välja att visa hela sökvägen eller bara filnamnet. Filen öppnas med operativsystemets standardprogram för filformatet.
+- Du kan också **använda en URL i stället för en filsökväg**. Widgeten tolkar den som en URL och du kan öppna den länkade webbsidan direkt i din vanliga webbläsare.
+- Du kan välja att **lagra katalogsökvägar i stället för filsökvägar**.
+- Widgeten har en **inbyggd dokumentvisare**. Du kan visa bilder eller webbsidor direkt i QGIS. Filväljaren för dokumentvisaren har stöd för alla ovan nämnda alternativ.
 
-For more information on configuration options, you can use the tool tips of the configuration dialog box.
+Mer information om konfigurationsalternativen finns i konfigurationsdialogrutans verktygstips.
 
-The main aim of this new widget is to fix and improve the two existing \'File name\' and \'Photo\' widgets, and replace them with a single unified widget. For the moment, you can still use the old widgets but they will be deprecated and removed for QGIS 3.0. We recommend to switch your projects to use the new \'External Resource\' widget now.
+Huvudsyftet med den nya widgeten är att rätta och förbättra de två befintliga widgetarna ”File name” och ”Photo” och ersätta dem med en gemensam widget. Tills vidare kan du fortfarande använda de gamla widgetarna, men de kommer att fasas ut och tas bort i QGIS 3.0. Vi rekommenderar att du redan nu går över till den nya widgeten ”External Resource”.
 
-**This feature was developed by**:
+**Funktionen utvecklades av**:
 - [Denis Rouzaud](https://github.com/3nids)
-- Matthias Kuhn at [OPENGIS.ch](https://opengis.ch)
+- Matthias Kuhn på [OPENGIS.ch](https://opengis.ch)
 - [Médéric Ribreux](https://medspx.fr)
 
-![image43](images/entries/d20edab2103d774f548a55552ca2dbe20ac39e67.png.400x300_q85_crop.webp)
-### Feature: N:M relation editing
-This adds the possibility to manage data on a normalised relational database in N:M (many to many) relations. On the relation editor in a form, the tools to add, delete, link and unlink also work on the linking table if a relation is visualized as a N:M relation.
+![bild43](images/entries/d20edab2103d774f548a55552ca2dbe20ac39e67.png.400x300_q85_crop.webp)
+### Funktion: Redigering av N:M-relationer
+Det här gör det möjligt att hantera data i en normaliserad relationsdatabas med N:M-relationer (många till många). I relationens redigerare i ett formulär fungerar verktygen för att lägga till, ta bort, länka och avlänka även på kopplingstabellen om relationen visas som en N:M-relation.
 
-Configuration is done through the fields tab where on the relation a second relation can be chosen (if there is a suitable relation in terms of a second relation on the linking table).
+Konfigurationen görs på fältfliken, där du kan välja en andra relation för den första om det finns en lämplig relation i kopplingstabellen.
 
-**Limitations:**
+**Begränsningar:**
 
-QGIS is not a database management system.
+QGIS är inget databashanteringssystem.
 
-It is based on assumptions about the underlying database system. In particular:
-- it expects an `ON DELETE CASCADE` or similar measure on the second relation
-- it does not take care of setting the primary key when adding features. Either users need to be instructed to set them manually or - if it\'s a database derived value - the layers need to be in transaction mode
+QGIS utgår från vissa antaganden om det underliggande databassystemet. I synnerhet
+- förutsätter det att den andra relationen har `ON DELETE CASCADE` eller en liknande åtgärd
+- det anger inte primärnyckeln när objekt läggs till. Användarna måste antingen instrueras att ange den manuellt eller, om värdet härleds av databasen, måste lagren vara i transaktionsläge
 
-![image44](images/entries/9f033883617b01432aae23c35be54070c1a9f5b3.png.400x300_q85_crop.webp)
+![bild44](images/entries/9f033883617b01432aae23c35be54070c1a9f5b3.png.400x300_q85_crop.webp)
 
-This feature was funded by République et canton de Neuchâtel, Ville de Pully, Ville de Vevey
+Funktionen finansierades av République et canton de Neuchâtel, Ville de Pully och Ville de Vevey
 
-This feature was developed by [Matthias Kuhn](http://opengis.ch)
-## Digitising
-### Feature: Configurable rubber band color
-You can now set the rubber band width and color used for digitising.
+Funktionen utvecklades av [Matthias Kuhn](http://opengis.ch)
+## Digitalisering
+### Funktion: Konfigurerbar färg på hjälplinjen
+Du kan nu ange bredd och färg på hjälplinjen som används vid digitalisering.
 
-![image45](images/entries/40ef6c2f93c7697133ebede324fe9dafe40f42f0.png.400x300_q85_crop.webp)
-### Feature: Trace digitising tool
-The new trace digitising tool is an advanced digitising tool that allows you to digitise features in one layer by tracing features in another layer.
+![bild45](images/entries/40ef6c2f93c7697133ebede324fe9dafe40f42f0.png.400x300_q85_crop.webp)
+### Funktion: Verktyg för spårande digitalisering
+Det nya spårningsverktyget för digitalisering är ett avancerat verktyg som låter dig digitalisera objekt i ett lager genom att följa objekt i ett annat.
 
-The trace tool:
-- uses Dijkstra's shortest path algorithm to find traceable routes
-- can trace routes over multiple distinct features
-- can be used with Advanced Digitising tools (e.g. reshaping)
-- can be enabled and disabled by pressing **T** on your keyboard while digitising
-- is fast and easy to use
+Spårningsverktyget
+- använder Dijkstras algoritm för kortaste väg för att hitta rutter som kan följas
+- kan följa rutter över flera separata objekt
+- kan användas med verktygen för avancerad digitalisering (t.ex. omformning)
+- kan aktiveras och inaktiveras med **T** på tangentbordet under digitalisering
+- är snabbt och lätt att använda
 
-You can read more about this feature [here](http://www.lutraconsulting.co.uk/blog/2016/02/16/qgis-trace-digitising/) and with [this tutorial](http://www.lutraconsulting.co.uk/products/autotrace/TraceDigitising).
+Läs mer om funktionen i [den här artikeln](http://www.lutraconsulting.co.uk/blog/2016/02/16/qgis-trace-digitising/) och i [den här handledningen](http://www.lutraconsulting.co.uk/products/autotrace/TraceDigitising).
 
-This feature was funded by: The Royal Borough of Windsor and Maidenhead, Neath Port Talbot County Borough Council, Ujaval Gandhi, Surrey Heath Borough Council, Matias Arnold, Northumberland National Park Authority, Buccleuch Estates Limited, Countryscape
+Funktionen finansierades av The Royal Borough of Windsor and Maidenhead, Neath Port Talbot County Borough Council, Ujaval Gandhi, Surrey Heath Borough Council, Matias Arnold, Northumberland National Park Authority, Buccleuch Estates Limited och Countryscape
 
-![image46](images/entries/357ff84cf7685a2686a019ebe42f0012b495f79a.png.400x300_q85_crop.webp)
+![bild46](images/entries/357ff84cf7685a2686a019ebe42f0012b495f79a.png.400x300_q85_crop.webp)
 
-This feature was developed by [Lutra Consulting](http://www.lutraconsulting.co.uk)
+Funktionen utvecklades av [Lutra Consulting](http://www.lutraconsulting.co.uk)
 ## Etikettering
-### Feature: \"Cartographic\" placement mode for point labels
-In this placement mode, point label candidates are generated following ideal cartographic placement rules, eg label placements are prioritised in the order:
-- top right
-- top left
-- bottom right
-- bottom left
-- middle right
-- middle left
-- top, slightly right
-- bottom, slightly left
+### Funktion: Placeringsläget ”Cartographic” för punktetiketter
+I det här placeringsläget skapas förslag på punktetiketternas placering enligt idealiska kartografiska regler. Placeringarna prioriteras exempelvis i följande ordning:
+- uppe till höger
+- uppe till vänster
+- nere till höger
+- nere till vänster
+- mitten till höger
+- mitten till vänster
+- upptill, något åt höger
+- nedtill, något åt vänster
 
-(respecting the guidelines from Krygier and Wood (2011) and other cartographic master works)
+(enligt riktlinjerna från Krygier och Wood (2011) och andra framstående kartografiska verk)
 
-Placement priority can also be set for an individual feature using a data defined list of prioritised positions. This also allows for only certain placements to be used, so eg for coastal features you could prevent labels being placed over the land.
+Placeringsprioriteten kan också anges för ett enskilt objekt med en datadefinierad lista över prioriterade positioner. Du kan då begränsa vilka placeringar som används. För kustobjekt kan du till exempel förhindra att etiketter placeras över land.
 
-![image53](images/entries/23cdbb38f45b05ea930fbeec8ad461e2616ef2a9.png.400x300_q85_crop.webp)
+![bild53](images/entries/23cdbb38f45b05ea930fbeec8ad461e2616ef2a9.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Funktionen finansierades av Andreas Neumann
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Applying label distance from symbol bounds
-When this setting is active, the label distance applies from the bounds of the rendered symbol for a point instead of the point itself. It is especially useful when the symbol size is not fixed, eg if it is set by a data defined size or when using different symbols in a categorised renderer.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Etikettavstånd från symbolens gränser
+När inställningen är aktiv räknas etikettavståndet från gränserna för den renderade punktsymbolen i stället för från själva punkten. Det är särskilt användbart när symbolstorleken varierar, till exempel när storleken anges med data eller när olika symboler används i en kategoriserad renderare.
 
-Note that this setting is only available with the new Cartographic point label placement mode.
+Observera att inställningen endast är tillgänglig med det nya kartografiska placeringsläget för punktetiketter.
 
-![image54](images/entries/9469a985c317ec310e8506e27da5148cedbb93c0.png.400x300_q85_crop.webp)
+![bild54](images/entries/9469a985c317ec310e8506e27da5148cedbb93c0.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Funktionen finansierades av Andreas Neumann
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Control over label rendering order
-A new control for setting a label\'s \"z-index\" has been added to the labeling properties dialog. This control (which also accepts data-defined overrides for individual features) determines the order in which labels are rendered. Label layers with a higher z-index are rendered on top of labels from a layer with a lower z-index.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Styr ordningen för etikettrendering
+En ny kontroll för att ange en etiketts ”z-index” har lagts till i dialogrutan för etikettegenskaper. Kontrollen, som också godtar datadefinierade åsidosättningar för enskilda objekt, avgör i vilken ordning etiketterna renderas. Etiketter från ett lager med högre z-index renderas ovanpå etiketter från ett lager med lägre z-index.
 
-Additionally, the logic has been tweaked so that if 2 labels have matching z-indexes, then:
-- if they are from the same layer, a smaller label will always be drawn above a larger label
-- if they are from different layers, the labels will be drawn in the same order as the layers themselves (ie respecting the order set in the legend)
+Logiken har dessutom justerats så att följande gäller om två etiketter har samma z-index:
+- Om de kommer från samma lager ritas en mindre etikett alltid ovanför en större
+- Om de kommer från olika lager ritas etiketterna i samma ordning som lagren (enligt ordningen i teckenförklaringen)
 
-Diagrams can also have their z-index set (but not data defined) so that the order of labels and diagrams can be controlled.
+Även diagrammens z-index kan anges, dock inte databaserat, så att ordningen mellan etiketter och diagram kan styras.
 
-Note that this does *NOT* allow labels to be drawn below the features from other layers, it just controls the order in which labels are drawn on top of your map.
+Observera att detta *INTE* gör det möjligt att rita etiketter under objekt från andra lager. Det styr bara ordningen i vilken etiketterna ritas ovanpå kartan.
 
-![image55](images/entries/52f3e941b047714fbaf81adc7a226e4808a82d09.png.400x300_q85_crop.webp)
+![bild55](images/entries/52f3e941b047714fbaf81adc7a226e4808a82d09.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Actual rendered symbol is now considered as an obstacle for point feature labels
-Previously, only the point feature itself was treated as an obstacle for label candidates. If a large or offset symbol was used for the point, then labels were allowed to overlap this symbol without incurring the obstacle cost.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Den renderade symbolen räknas nu som hinder för punktetiketter
+Tidigare behandlades bara själva punktobjektet som ett hinder för möjliga etikettplaceringar. Om en stor eller förskjuten symbol användes för punkten fick etiketterna överlappa symbolen utan att det räknades som ett hinder.
 
-Now, the actual size and offset of the rendered symbol are considered when detecting whether a label collides with a point feature. The result is that QGIS now avoids drawing labels over point symbols in more circumstances.
+Nu beaktas den renderade symbolens faktiska storlek och förskjutning när QGIS upptäcker kollisioner mellan en etikett och ett punktobjekt. Därmed undviker QGIS i fler fall att rita etiketter över punktsymboler.
 
-![image56](images/entries/7d4d3117427f938ec3a5a4a1ed013e8e4445db60.png.400x300_q85_crop.webp)
+![bild56](images/entries/7d4d3117427f938ec3a5a4a1ed013e8e4445db60.png.400x300_q85_crop.webp)
 
-This feature was funded by City of Uster
+Funktionen finansierades av staden Uster
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-## Teckenförklaring för lager
-### Feature: Paste a style to multiple selected layers or to all layers in a legend group
-This feature adds the possibility to paste the style of one layer to a layer group or selected layers.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+## Lagerpanelen
+### Funktion: Klistra in en stil på flera lager
+Funktionen gör det möjligt att klistra in stilen från ett lager på en lagergrupp eller markerade lager.
 
-![image57](images/entries/63fd1bfff18a108796c400edf127367f30f93c4b.png.400x300_q85_crop.webp)
+![bild57](images/entries/63fd1bfff18a108796c400edf127367f30f93c4b.png.400x300_q85_crop.webp)
 
-This feature was developed by Salvatore Larosa
-### Feature: Filter legend by expression
-It is now possible to filter elements of the legend by an expression. It has been designed with the filtering of rule-based or categorized symbology in mind.
+Funktionen utvecklades av Salvatore Larosa
+### Funktion: Filtrera teckenförklaringen med ett uttryck
+Det går nu att filtrera delar av teckenförklaringen med ett uttryck. Funktionen har utformats för filtrering av regelbaserad eller kategoriserad symbologi.
 
-The legend filtering is available in the legend of the main application as well as for legend components of the QGIS composer.
+Filtreringen finns både i huvudprogrammets teckenförklaring och i teckenförklaringar i QGIS utskriftslayout.
 
-![image59](images/entries/8c957ae820bc98f0a23a7d660abd40264af6e31d.png.400x300_q85_crop.webp)
+![bild59](images/entries/8c957ae820bc98f0a23a7d660abd40264af6e31d.png.400x300_q85_crop.webp)
 
-This feature was funded by [Agence de l\'Eau Adour-Garonne (Adour-Garonne Water Agency)](http://www.eau-adour-garonne.fr)
+Funktionen finansierades av [Agence de l’Eau Adour-Garonne (vattenmyndigheten för Adour-Garonne)](http://www.eau-adour-garonne.fr)
 
-This feature was developed by [Hugo Mercier / Oslandia](http://oslandia.com)
-## Kartkomponerare
-### Feature: New options for filtering legend elements
-This introduces two new options to filter legend elements.
+Funktionen utvecklades av [Hugo Mercier / Oslandia](http://oslandia.com)
+## Kartlayout
+### Funktion: Nya alternativ för att filtrera teckenförklaringen
+Det här inför två nya alternativ för att filtrera delar av teckenförklaringen.
 
-The first, filter by expression, allows users to set an expression for filtering which features should be shown in the legend. Only symbols with a matching feature will be shown in the legend.
+Det första, filtrering med uttryck, låter dig ange ett uttryck för att filtrera vilka objekt som ska visas i teckenförklaringen. Bara symboler med ett matchande objekt visas.
 
-The second filter option allows a composer legend to be filtered to include only items which are contained within the current atlas polygon.
+Det andra alternativet filtrerar layoutens teckenförklaring så att bara objekt inom den aktuella atlaspolygonen visas.
 
-![image58](images/entries/cf32cc889370df205de51af684c4e683c3ec2dc4.png.400x300_q85_crop.webp)
+![bild58](images/entries/cf32cc889370df205de51af684c4e683c3ec2dc4.png.400x300_q85_crop.webp)
 
-This feature was developed by [Hugo Mercier (Oslandia)](http://oslandia.com/)
-### Feature: Additional paths for composer templates
-You can now define custom paths that should be used for QGIS to find composer templates. This means that you can for example put a bunch of templates in a network share and give your users access to that folder in addition to the local ones that exist on their own system. To manage the composer template search paths, look in `Settings -> Options -> Composer`
+Funktionen utvecklades av [Hugo Mercier (Oslandia)](http://oslandia.com/)
+### Funktion: Fler sökvägar för layoutmallar
+Du kan nu ange egna sökvägar där QGIS ska söka efter layoutmallar. Du kan till exempel lägga mallar på en nätverksresurs och ge användarna tillgång till den katalogen utöver de lokala mallarna på deras datorer. Hantera sökvägarna under `Settings -> Options -> Composer`.
 
-![image60](images/entries/bd36891d76ee01ee79e516b0167f403a89fa49de.png.400x300_q85_crop.webp)
+![bild60](images/entries/bd36891d76ee01ee79e516b0167f403a89fa49de.png.400x300_q85_crop.webp)
 
-This feature was developed by Nathan Woodrow
-### Feature: Multiple selection of compositions in manager
-The Composer Manager has gained support for managing multiple compositions at the same time. You can now open or delete multiple compositions at once by using the Ctrl key and selecting multiple compositions from the list.
+Funktionen utvecklades av Nathan Woodrow
+### Funktion: Markera flera layouter i hanteraren
+Layouthanteraren stöder nu hantering av flera layouter samtidigt. Du kan öppna eller ta bort flera layouter på en gång genom att hålla ned Ctrl och markera dem i listan.
 
-![image61](images/entries/2603b37c6a6ccec10f56f37951d9494cb44c8d0a.png.400x300_q85_crop.webp)
+![bild61](images/entries/2603b37c6a6ccec10f56f37951d9494cb44c8d0a.png.400x300_q85_crop.webp)
 
-This feature was developed by [Médéric Ribreux](https://medspx.fr)
-## Insticksprogram
-### Feature: Authentication system support for plugin manager
-Support for the new authentication system has been added to the plugin manager. This allows users to apply authentication configurations for connections to plugin repositories, and system administrators to create authenticated access to plugin repositories and/or the download packages of plugins.
+Funktionen utvecklades av [Médéric Ribreux](https://medspx.fr)
+## Insticksmoduler
+### Funktion: Stöd för autentiseringssystemet i hanteraren för insticksmoduler
+Den nya autentiseringsfunktionen har lagts till i hanteraren för insticksmoduler. Du kan använda autentiseringskonfigurationer för anslutningar till förråd med insticksmoduler. Systemadministratörer kan ge autentiserad åtkomst till förråden och till hämtning av deras paket.
 
-![image62](images/entries/7b66e68eb37b27b0ecabcab7d0656985e222e8c0.png.400x300_q85_crop.webp)
+![bild62](images/entries/7b66e68eb37b27b0ecabcab7d0656985e222e8c0.png.400x300_q85_crop.webp)
 
-This feature was funded by [Boundless Spatial](http://boundlessgeo.com)
+Funktionen finansierades av [Boundless Spatial](http://boundlessgeo.com)
 
-This feature was developed by Larry Shaffer
-## Geobearbetning
-### Feature: New algorithms in 2.14
-#### QGIS geoalgorithms:
-- Smooth: for smoothing line or polygon layers.
-- Reverse line direction.
+Funktionen utvecklades av Larry Shaffer
+## Bearbetning
+### Funktion: Nya algoritmer i 2.14
+#### QGIS-geobearbetningsalgoritmer:
+- Smooth: jämnar ut linje- eller polygonlager.
+- Vänder linjernas riktning.
 
-#### GDAL/OGR geoalgorithms:
-- gdal2tiles: builds a directory with TMS tiles, KMLs and simple web viewers.
-- gdal_retile: retiles a set of tiles and/or build tiled pyramid levels.
+#### GDAL/OGR-geobearbetningsalgoritmer:
+- gdal2tiles: skapar en katalog med TMS-rutor, KML-filer och enkla webbläsare.
+- gdal_retile: delar om ett antal rutor och bygger vid behov rutindelade pyramidnivåer.
 
-### Feature: Unit Tests Q/A
-To guarantee the long-term stability of the processing module, a new testing framework has been introduced.
+### Funktion: Enhetstester för kvalitetssäkring
+För att säkerställa bearbetningsmodulens långsiktiga stabilitet har ett nytt testramverk införts.
 
-Processing geo-algorithms are executed after every change which hits the QGIS source code and the result is compared to a control dataset to guarantee correct behavior. This gives an immediate feedback about possible regressions.
+Bearbetningens geoalgoritmer körs efter varje ändring i QGIS källkod och resultatet jämförs med en kontrolldatamängd för att säkerställa korrekt beteende. Det ger omedelbar återkoppling om möjliga regressioner.
 
-It is possible - and desired - that more tests are added. You can read more about [how to participate](https://www.opengis.ch/2016/02/04/increasing-the-stability-of-processing-algorithms/).
+Det går bra, och är önskvärt, att lägga till fler tester. Läs mer om [hur du kan bidra](https://www.opengis.ch/2016/02/04/increasing-the-stability-of-processing-algorithms/).
 
-![image63](images/entries/4121e58bd51cfe5c8b2c0cd14d1420eaeb1f4473.png.400x300_q85_crop.webp)
+![bild63](images/entries/4121e58bd51cfe5c8b2c0cd14d1420eaeb1f4473.png.400x300_q85_crop.webp)
 
-This feature was funded by [The QGIS Project](https://www.qgis.org)
+Funktionen finansierades av [QGIS-projektet](https://www.qgis.org)
 
-This feature was developed by [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
-### Feature: Improved toolbox
-The simplified interface has been removed, and a new and more user-friendly system of managing providers has been added. The algorithm search functionality now also searches in providers that are not active, and suggests activating them.
+Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
+### Funktion: Förbättrad verktygslåda
+Det förenklade gränssnittet har tagits bort och ett nytt, mer lättanvänt system för att hantera leverantörer har införts. Algoritmsökningen söker nu även hos leverantörer som inte är aktiva och föreslår att du aktiverar dem.
 
-![image64](images/entries/2a135d5384f592e77938c59c0563cc2d0f6c3ebf.jpg.400x300_q85_crop.webp)
+![bild64](images/entries/2a135d5384f592e77938c59c0563cc2d0f6c3ebf.jpg.400x300_q85_crop.webp)
 
-This feature was funded by [Boundless Spatial](http://boundlessgeo.com/)
+Funktionen finansierades av [Boundless Spatial](http://boundlessgeo.com/)
 
-This feature was developed by Víctor Olaya
-### Feature: Batch processes can be saved and later recovered from the batch processing interface
-![image65](images/entries/f8dec7fbc9e74dc3f4078f9710984d44b26c4fa3.jpg.400x300_q85_crop.webp)
-### Feature: More informative algorithm dialog
-A short description is now shown along with the algorithm parameters, making it easy to understand the purpose of the algorithm.
+Funktionen utvecklades av Víctor Olaya
+### Funktion: Batchprocesser kan sparas och hämtas senare
+![bild65](images/entries/f8dec7fbc9e74dc3f4078f9710984d44b26c4fa3.jpg.400x300_q85_crop.webp)
+### Funktion: Mer informativ algoritmdialog
+En kort beskrivning visas nu tillsammans med algoritmens parametrar, så att syftet med algoritmen blir lätt att förstå.
 
-Also, batch processes can be now started from the algorithm dialog, using the "Run as batch process..." button
+Du kan också starta batchbearbetning från algoritmdialogrutan med knappen ”Kör som batchprocess…”.
 
-![image66](images/entries/c4039a87ddc906921e5e3ce47f8c7aadc7ab2263.jpg.400x300_q85_crop.webp)
-### Feature: GRASS7 v.net modules
-QGIS 2.14 Processing now incorporates v.net GRASS modules (only for GRASS7). Those modules are a set of algorithms that perform on graph line vector layers (networks). [A graph](https://en.wikipedia.org/wiki/Graph_theory#Graph) is a set of vertices (or nodes or points) linked together with a set of edges (or arcs or lines). The set of edges is often called a network.
+![bild66](images/entries/c4039a87ddc906921e5e3ce47f8c7aadc7ab2263.jpg.400x300_q85_crop.webp)
+### Funktion: v.net-moduler i GRASS 7
+Bearbetningsverktyget i QGIS 2.14 innehåller nu GRASS-modulerna v.net, som bara finns för GRASS 7. Modulerna är en uppsättning algoritmer för linjevektorlager som representerar grafer (nätverk). [En graf](https://en.wikipedia.org/wiki/Graph_theory#Graph) är en mängd hörn, även kallade noder eller punkter, som förbinds av kanter, även kallade bågar eller linjer. Mängden kanter kallas ofta ett nätverk.
 
-Thanks to v.net modules, you can easily calculate the shortest path between a set of nodes on the network or even compute the [isochrone map](https://en.wikipedia.org/wiki/Isochrone_map) from a set of central points. you can also easily solve [the complex travelling salesman problem](https://en.wikipedia.org/wiki/Travelling_salesman_problem) from a network and a set of travel nodes.
+Med v.net-modulerna kan du enkelt beräkna den kortaste vägen mellan en uppsättning noder i nätverket eller skapa en [isokronkarta](https://en.wikipedia.org/wiki/Isochrone_map) från en uppsättning centrala punkter. Du kan också lösa [det komplexa handelsresandeproblemet](https://en.wikipedia.org/wiki/Travelling_salesman_problem) med hjälp av ett nätverk och en uppsättning besöksnoder.
 
-v.net algorithms often use a line vector layer (for the network) and a point layer which represents the nodes you want to use for the computation. Be sure to use a true graph line vector layer for the network layer (edges need to be connected on vertex without intersection between edges) to avoid problems. You can also use any network layer attribute for cost calculation (the content of the attribute is used to calculate the travel cost of the edge).
+V.net-algoritmer använder ofta ett linjevektorlager för nätverket och ett punktlager för de noder som ska ingå i beräkningen. Använd ett linjevektorlager som verkligen utgör en graf för att undvika problem. Kanterna måste vara förbundna i hörnen utan korsningar mellan kanterna. Du kan också använda ett valfritt attribut i nätverkslagret för att beräkna kostnaden för att färdas längs en kant.
 
-Here is a quick summary of the different algorithms that have been included into Processing:
-- v.net.alloc: Allocates subnets from nearest centres.
-- v.net.allpairs: Computes the shortest path between all pairs of nodes in the network.
-- v.net.arcs: Creates arcs from a file of points.
-- v.net.articulation: Computes the [articulation points](https://en.wikipedia.org/wiki/Biconnected_component) in the network.
-- v.net.bridge: Computes [bridges](https://en.wikipedia.org/wiki/Bridge_%28graph_theory%29) of the network.
-- v.net.centrality: Computes degree, centrality, betweenness, closeness and eigenvector centrality of each node of the network.
-- v.net.components: Computes strongly and weakly connected components in the network.
-- v.net.connect: Connects points (nodes) to nearest arcs in the network (and adds edges if necessary).
-- v.net.connectivity: Computes vertex connectivity between two sets of nodes in the network.
-- v.net.distance: Computes the shortest path via the network between two sets of nodes.
-- v.net.flow: Computes the maximum flow between two sets of nodes in the network.
-- v.net.iso: Computes the isochrone map of the network from a set of nodes.
-- v.net.nodes: Extracts nodes of a network/graph layer.
-- v.net.nreports: Reports information about the nodes.
-- v.net.path: Finds the shortest path on the network between two nodes.
-- v.net.report: Reports information about the edges of the network.
-- v.net.salesman: Computes the [travelling salesman path](https://en.wikipedia.org/wiki/Travelling_salesman_problem) from a set of nodes on the network.
-- v.net.spanningtree: Computes the [Spanning tree](https://en.wikipedia.org/wiki/Spanning_tree) of the network.
-- v.net.steiner: Creates [a Steiner tree](https://en.wikipedia.org/wiki/Steiner_tree_problem) for the network and given nodes.
-- v.net.visibility: Performs visibility graph construction.
+Här följer en kort sammanfattning av de olika algoritmer som har lagts till i bearbetningsverktyget:
+- v.net.alloc: Fördelar delnät efter närmaste centrum.
+- v.net.allpairs: Beräknar den kortaste vägen mellan alla nodpar i nätverket.
+- v.net.arcs: Skapar bågar från en fil med punkter.
+- v.net.articulation: Beräknar [artikulationspunkterna](https://en.wikipedia.org/wiki/Biconnected_component) i nätverket.
+- v.net.bridge: Beräknar [bryggor](https://en.wikipedia.org/wiki/Bridge_%28graph_theory%29) i nätverket.
+- v.net.centrality: Beräknar grad, centralitet, mellanliggandecentralitet, närhetscentralitet och egenvektorcentralitet för varje nod i nätverket.
+- v.net.components: Beräknar starkt och svagt sammanhängande komponenter i nätverket.
+- v.net.connect: Ansluter punkter (noder) till de närmaste bågarna i nätverket och lägger vid behov till kanter.
+- v.net.connectivity: Beräknar hörnsammanhängning mellan två uppsättningar noder i nätverket.
+- v.net.distance: Beräknar den kortaste vägen i nätverket mellan två uppsättningar noder.
+- v.net.flow: Beräknar det största flödet mellan två uppsättningar noder i nätverket.
+- v.net.iso: Beräknar nätverkets isokronkarta från en uppsättning noder.
+- v.net.nodes: Extraherar noder från ett nätverks- eller graflager.
+- v.net.nreports: Rapporterar information om noderna.
+- v.net.path: Hittar den kortaste vägen i nätverket mellan två noder.
+- v.net.report: Rapporterar information om nätverkets kanter.
+- v.net.salesman: Beräknar [den handelsresandes rutt](https://en.wikipedia.org/wiki/Travelling_salesman_problem) från en uppsättning noder i nätverket.
+- v.net.spanningtree: Beräknar ett [spännträd](https://en.wikipedia.org/wiki/Spanning_tree) för nätverket.
+- v.net.steiner: Skapar [ett Steinerträd](https://en.wikipedia.org/wiki/Steiner_tree_problem) för nätverket och de angivna noderna.
+- v.net.visibility: Skapar en siktgraf.
 
-Use the \"Help\" tab on each of the v.net Processing algorithm to read [the official GRASS7 documentation](https://grass.osgeo.org/grass70/manuals/topic_network.html) directly for more information.
+Använd fliken ”Help” för varje v.net-algoritm i bearbetningsverktyget för att läsa [den officiella dokumentationen för GRASS 7](https://grass.osgeo.org/grass70/manuals/topic_network.html) direkt.
 
-![image67](images/entries/655bbfccc4997a5a3e3d1f5c709da5277eef6000.png.400x300_q85_crop.webp)
+![bild67](images/entries/655bbfccc4997a5a3e3d1f5c709da5277eef6000.png.400x300_q85_crop.webp)
 
-This feature was developed by [Médéric Ribreux](https://medspx.fr)
-## Programmability
-### Feature: Redesign expression function editor
-With auto save
+Funktionen utvecklades av [Médéric Ribreux](https://medspx.fr)
+## Programmerbarhet
+### Funktion: Omformad redigerare för uttrycksfunktioner
+Med automatisk lagring
 
-![image68](images/entries/b42e959476310932713777f75f5eced4826df20a.png.400x300_q85_crop.webp)
-### Feature: Store python init code into the project
-Adds an option and code editor to store python form init code into the project (and the DB, since it\'s in the style section)
+![bild68](images/entries/b42e959476310932713777f75f5eced4826df20a.png.400x300_q85_crop.webp)
+### Funktion: Lagra Python-initieringskod i projektet
+Lägger till ett alternativ och en kodredigerare för att lagra Python-kod för formulärinitiering i projektet (och i databasen eftersom funktionen finns i stilavsnittet).
 
-![image69](images/entries/67bad1306d40aa9b32b64f4d025b77649ae2f775.png.400x300_q85_crop.webp)
-### Feature: New filtering and sorting options for QgsFeatureRequest
-QgsFeatureRequest now supports setting a maximum limit for the number of features returned. In many cases this limit is passed to the provider, resulting in significant performance gains when only a set number of features are required.
+![bild69](images/entries/67bad1306d40aa9b32b64f4d025b77649ae2f775.png.400x300_q85_crop.webp)
+### Funktion: Nya filter- och sorteringsalternativ för QgsFeatureRequest
+QgsFeatureRequest stöder nu en övre gräns för antalet objekt som returneras. I många fall skickas gränsen vidare till leverantören, vilket ger betydligt bättre prestanda när bara ett visst antal objekt behövs.
 
-Additionally, QgsFeatureRequest now supports setting ordering for returned features. Again, in many cases this ordering is delegated to the provider so that it is performed \"server side\" for optimal performance.
+Dessutom kan du nu ange ordningen för de returnerade objekten i QgsFeatureRequest. Även här delegeras sorteringen ofta till leverantören så att den utförs på serversidan för bästa prestanda.
 
-![image70](images/entries/6e136c8a4bdf4361b9307f88175369b62d4648d6.png.400x300_q85_crop.webp)
-### Feature: Custom feature form Python code options
-This feature adds more options to the custom feature form Python code:
-- load from file (with file picker widget)
-- load from the environment (i.e. a plugin or a Python init function)
-- directly enter the code in an input widget (new option)
+![bild70](images/entries/6e136c8a4bdf4361b9307f88175369b62d4648d6.png.400x300_q85_crop.webp)
+### Funktion: Alternativ för Python-kod i anpassade objektformulär
+Funktionen lägger till fler alternativ för anpassad Python-kod i objektformulär:
+- läs in från fil (med en widget för filval)
+- läs in från miljön (dvs. en insticksmodul eller en Python-initieringsfunktion)
+- ange koden direkt i en inmatningswidget (nytt alternativ)
 
-The configuration options, including the custom Python code entered in the dialog are stored in the project as well as in the style QML settings and can be exported/restored from a DB.
+Konfigurationsalternativen, inklusive den egna Python-kod som anges i dialogrutan, lagras i projektet och i stilinställningarna för QML. De kan också exporteras till och återställas från en databas.
 
-![image71](images/entries/65e82ab529ee1287c631712127e1ac75f78d05c6.png.400x300_q85_crop.webp)
+![bild71](images/entries/65e82ab529ee1287c631712127e1ac75f78d05c6.png.400x300_q85_crop.webp)
 
-This feature was funded by [ARPA Piemonte](http://www.arpa.piemonte.gov.it/)
+Funktionen finansierades av [ARPA Piemonte](http://www.arpa.piemonte.gov.it/)
 
-This feature was developed by [Alessandro Pasotti (ItOpen)](http://www.itopen.it)
-### Feature: New PyQGIS classes in 2.14
-### New core classes
+Funktionen utvecklades av [Alessandro Pasotti (ItOpen)](http://www.itopen.it)
+### Funktion: Nya PyQGIS-klasser i 2.14
+### Nya kärnklasser
 - [QgsAttributeEditorElement](https://qgis.org/api/classQgsAttributeEditorElement.html)
-  - abstract base class for any elements of a drag and drop form
+  - abstrakt basklass för alla element i ett dra-och-släpp-formulär
 - [QgsAttributeEditorContainer](https://qgis.org/api/classQgsAttributeEditorContainer.html)
   
-  \- container for attribute editors, used to group them visually in an attribute form
+  behållare för attributredigerare, används för att gruppera dem visuellt i ett attributformulär
 - [QgsAttributeEditorField](https://qgis.org/api/classQgsAttributeEditorField.html)
-  - element for loading a field\'s widget onto a form
+  - element som läser in en fältwidget i ett formulär
 - [QgsAttributeEditorRelation](https://qgis.org/api/classQgsAttributeEditorRelation.html)
-  - element for loading a relation editor widget onto a form
+  - element som läser in en relationsredigeringswidget i ett formulär
 - [QgsEditFormConfig](https://qgis.org/api/classQgsEditFormConfig.html)
-  - stores and sets configuration parameters for attribute editor forms
+  - lagrar och anger konfigurationsparametrar för formulär med attributredigerare
 - [QgsFeatureFilterProvider](https://qgis.org/api/classQgsFeatureFilterProvider.html)
   
-  \- provides an interface for modifying a QgsFeatureRequest in place to apply additional filters to the request
-- [QgsTracer](https://qgis.org/api/classQgsTracer.html) - provides graph creation and shortest path search for vector layers
+  ger ett gränssnitt för att ändra en QgsFeatureRequest direkt och lägga till filter i begäran
+- [QgsTracer](https://qgis.org/api/classQgsTracer.html) – skapar grafer och söker efter kortaste vägar för vektorlager
 - [QgsTransactionGroup](https://qgis.org/api/classQgsTransactionGroup.html)
-  - interface for grouping layers into single edit transactions
-- [QgsUnitTypes](https://qgis.org/api/classQgsUnitTypes.html) -helper functions for various unit types and conversions between units (eg distance and area units)
+  - gränssnitt för att gruppera lager i enskilda redigeringstransaktioner
+- [QgsUnitTypes](https://qgis.org/api/classQgsUnitTypes.html) – hjälpfunktioner för olika enhetstyper och omräkning mellan enheter, till exempel avstånds- och areaenheter
 - [QgsVirtualLayerDefinition](https://qgis.org/api/classQgsVirtualLayerDefinition.html)
-  - class for manipulating the definitions of virtual layers
+  - klass för att hantera definitioner av virtuella lager
 - [QgsVirtualLayerDefinitionUtils](https://qgis.org/api/classQgsVirtualLayerDefinitionUtils.html)
-  - helper utilities for working with QgsVirtualLayerDefinition objects
-- [Qgs25DRenderer](https://qgis.org/api/classQgs25DRenderer.html) -2.5D symbol renderer
+  - hjälpfunktioner för arbete med QgsVirtualLayerDefinition-objekt
+- [Qgs25DRenderer](https://qgis.org/api/classQgs25DRenderer.html) – symbolrenderare för 2,5D
 - [QgsGeometryGeneratorSymbolLayerV2](https://qgis.org/api/classQgsGeometryGeneratorSymbolLayerV2.html)
-  - geometry generator symbol layer
+  - symbollager för geometrigenerering
 - [QgsFeatureRequest.OrderByClause](https://qgis.org/api/classQgsFeatureRequest_1_1OrderByClause.html)
-  - class for specifying a field sort order for feature requests
+  - klass för att ange sorteringsordning för fält i objektbegäranden
 - [QgsFeatureRequest.OrderBy](https://qgis.org/api/classQgsFeatureRequest_1_1OrderBy.html)
-  - a prioritized list of order by clauses for sorting
+  - prioriterad lista med sorteringsvillkor
 
-### New GUI classes
-#### Reusable widgets:
+### Nya gränssnittsklasser
+#### Återanvändbara widgetar:
 - [QgsExternalResourceWidget](https://qgis.org/api/classQgsExternalResourceWidget.html)
   
-  \- widget for displaying a file path with a push button for an \"open file\" dialog, and optional display of pictures or HTML files
-- [QgsFileWidget](https://qgis.org/api/classQgsFileWidget.html) -widget for selecting a file or a folder
+  – widget som visar en filsökväg med en knapp för dialogrutan ”open file” och vid behov visar bilder eller HTML-filer
+- [QgsFileWidget](https://qgis.org/api/classQgsFileWidget.html) – widget för att välja en fil eller katalog
 - [QgsLegendFilterButton](https://qgis.org/api/classQgsLegendFilterButton.html)
   
-  \- tool button widget that allows enabling or disabling legend filter by contents of the map
+  – verktygsknapp för att aktivera eller inaktivera filtrering av teckenförklaringen efter kartans innehåll
 - [QgsMapCanvasTracer](https://qgis.org/api/classQgsMapCanvasTracer.html)
   
-  \- an extension of QgsTracer that provides extra functionality for interacting with map canvases
+  – en utökning av QgsTracer med ytterligare funktioner för kartdukar
 - [Qgs25DRendererWidget](https://qgis.org/api/classQgs25DRendererWidget.html)
-  - widget for setting properties for a 2.5D renderer
+  - widget för inställning av en 2,5D-renderare
 - [QgsColorWidgetAction](https://qgis.org/api/classQgsColorWidgetAction.html)
-  - widget action for embedding a color picker inside a menu
+  - widgetåtgärd för att bädda in en färgväljare i en meny
 
-#### Reusable dialogs:
+#### Återanvändbara dialogrutor:
 - [QgsStyleV2GroupSelectionDialog](https://qgis.org/api/classQgsStyleV2GroupSelectionDialog.html)
-  - dialog for grouping selections in a style
+  - dialogruta för att gruppera markeringar i en stil
 - [QgsGroupWMSDataDialog](https://qgis.org/api/classQgsGroupWMSDataDialog.html)
-  - dialog for setting properties for a WMS group
+  - dialogruta för att ange egenskaper för en WMS-grupp
 - [QgsOrderByDialog](https://qgis.org/api/classQgsOrderByDialog.html)
-  - dialog for specifying sort ordering of fields
+  - dialogruta för att ange fältens sorteringsordning
 
 ## QGIS Server
-### Feature: STARTINDEX param in WFS GetFeature Request
-`` `STARTINDEX `` is standard in WFS 2.0, but it\'s an extension for WFS 1.0 implemented in QGIS Server.
+### Funktion: Parametern STARTINDEX i WFS GetFeature-begäran
+`STARTINDEX` är standard i WFS 2.0, men en utökning för WFS 1.0 som implementerats i QGIS Server.
 
-`STARTINDEX` can be used to skip some features in the result set and in combination with `MAXFEATURES` provides for the ability to use WFS GetFeature to page through results. Note that `STARTINDEX=0` means start with the first feature, skipping none.
+Med `STARTINDEX` kan du hoppa över vissa objekt i resultatet. Tillsammans med `MAXFEATURES` gör det att du kan bläddra sida för sida i resultaten från WFS GetFeature. Observera att `STARTINDEX=0` betyder att du börjar med det första objektet utan att hoppa över något.
 
-This feature was developed by [3Liz](http://3liz.com)
-### Feature: showFeatureCount in GetLegendGraphic
-Add non-standard parameter **showFeatureCount** to add feature count in the legend. To activate it,**showFeatureCount** can be set to *TRUE* or *1*.
+Funktionen utvecklades av [3Liz](http://3liz.com)
+### Funktion: showFeatureCount i GetLegendGraphic
+Lägg till den icke-standardiserade parametern **showFeatureCount** för att visa antalet objekt i teckenförklaringen. Aktivera den genom att ange **showFeatureCount** till *TRUE* eller *1*.
 
-This feature needs a fake X server.
+Den här funktionen kräver en virtuell X-server.
 
-![image72](images/entries/95f13aa3a1f4cb4ca8cbf7ce30e6bb278e6b9cd8.png.400x300_q85_crop.webp)
+![bild72](images/entries/95f13aa3a1f4cb4ca8cbf7ce30e6bb278e6b9cd8.png.400x300_q85_crop.webp)
 
-This feature was developed by [3Liz](http://3liz.com)
-### Feature: Option to avoid rendering artefacts at edges of tiles
-![image73](images/entries/1ded32aa2bb962fde1b9f00b891b2a04406be621.png.400x300_q85_crop.webp)
-### Feature: Configuration checker in project properties
-To assist with configuring a project for QGIS Server, a new configuration checker has been added to project properties.
+Funktionen utvecklades av [3Liz](http://3liz.com)
+### Funktion: Alternativ för att undvika renderingsartefakter vid rutkanter
+![bild73](images/entries/1ded32aa2bb962fde1b9f00b891b2a04406be621.png.400x300_q85_crop.webp)
+### Funktion: Konfigurationskontroll i projektegenskaperna
+För att underlätta konfigurationen av projekt för QGIS Server har en ny konfigurationskontroll lagts till i projektegenskaperna.
 
-The checker tests for errors like:
-- duplicate names or short names used as OWS names
-- invalid OWS names
-- missing vector layer encodings
+Kontrollen söker efter fel som:
+- dubbla namn eller kortnamn som används som OWS-namn
+- ogiltiga OWS-namn
+- saknade kodningar för vektorlager
 
-![image74](images/entries/c548fc562785f400d3000e7ae1f61705c333026c.png.400x300_q85_crop.webp)
+![bild74](images/entries/c548fc562785f400d3000e7ae1f61705c333026c.png.400x300_q85_crop.webp)
 
-This feature was funded by [Ifremer](http://wwz.ifremer.fr/institut_eng/)
+Funktionen finansierades av [Ifremer](http://wwz.ifremer.fr/institut_eng/)
 
-This feature was developed by [3Liz](http://3liz.com)
-### Feature: WMS INSPIRE Capabilities
-In the project properties the user can:
-- activate INSPIRE capabilities
-- select the language for the service, from 24 EU official languages + 5 regional languages
-- choose the scenario for service metadata and specify their parameters
+Funktionen utvecklades av [3Liz](http://3liz.com)
+### Funktion: WMS INSPIRE-funktioner
+I projektegenskaperna kan du:
+- aktivera INSPIRE-funktioner
+- välja tjänstens språk bland 24 officiella EU-språk och 5 regionala språk
+- välja scenario för tjänstens metadata och ange deras parametrar
 
-The WMS 1.3.0 capabilities reflects the INSPIRE configuration.
+WMS 1.3.0-funktionsbeskrivningen återspeglar INSPIRE-konfigurationen.
 
-![image75](images/entries/4ee445bcb5e9eab3fb9bf2eda8f9b1b81bbe21c0.png.400x300_q85_crop.webp)
+![bild75](images/entries/4ee445bcb5e9eab3fb9bf2eda8f9b1b81bbe21c0.png.400x300_q85_crop.webp)
 
-This feature was developed by [3Liz](http://3liz.com)
-### Feature: Add short name to layers, groups and project
-A number of elements have both a **Name** and a **Title**. The Name is a text string used for machine-to-machine communication while the Title is for the benefit of humans. For example, a dataset might have the descriptive Title *Maximum Atmospheric Temperature* and be requested using the abbreviated Name *ATMAX*.
+Funktionen utvecklades av [3Liz](http://3liz.com)
+### Funktion: Lägg till kortnamn för lager, grupper och projekt
+Flera element har både ett **Name** och en **Title**. Namnet är en textsträng som används för kommunikation mellan maskiner, medan titeln är avsedd för människor. En datamängd kan till exempel ha den beskrivande titeln *Maximum Atmospheric Temperature* och begäras med det förkortade namnet *ATMAX*.
 
-Users can already set a title for layers and project. OpenGeospatial Web Services, OWS (WMS, WFS, WCS), name is based on the name used in the layer tree. This name is more a label for humans than a name for machine-to-machine communication.
+Användare kan redan ange en titel för lager och projekt. Namnet för webbtjänster (OWS) (WMS, WFS, WCS), bygger på namnet i lagerträdet. Det namnet fungerar mer som en etikett för människor än som ett namn för kommunikation mellan maskiner.
 
-To add the capability for users to define Name as a text string for machine-to-machine communication, this feature adds:
-- short name line edits to layer properties
-- WMS data dialog to layer tree group (short name, title, abstract)
-- short name line edits to project properties
-- add a regexp validator \"\^\[A-Za-z\]\[A-Za-z0-9.\_-\]\*\" to short name line edit accessible through a static method
-- add a TreeName element in the fullProjectSettings
+För att användare ska kunna ange namn som en textsträng för maskin-till-maskin-kommunikation lägger funktionen till:
+- textrutor för kortnamn i lageregenskaperna
+- dialogrutan WMS-data för grupper i lagerträdet (kortnamn, titel, sammanfattning)
+- textrutor för kortnamn i projektegenskaperna
+- en validerare med reguljärt uttryck `^[A-Za-z][A-Za-z0-9._-]*` för kortnamnsfältet, tillgänglig via en statisk metod
+- lägg till ett TreeName-element i fullProjectSettings
 
-If a short name has been set for layers, groups and project it is used by QGIS Sever as the layer name.
+Om ett kortnamn har angetts för lager, grupper och projekt använder QGIS Server det som lagernamn.
 
-![image76](images/entries/e2345455bda9f0ed3da5e1c2750d6e2239ab8a86.png.400x300_q85_crop.webp)
+![bild76](images/entries/e2345455bda9f0ed3da5e1c2750d6e2239ab8a86.png.400x300_q85_crop.webp)
 
-This feature was developed by [3Liz](http://3liz.com)
-## Symbologi
-### Feature: Size assistant for varying line width
-![image77](images/entries/1d891425b0e1b9927ced6aab3e0353aed92608de.png.400x300_q85_crop.webp)
-### Feature: Support for transparency in SVG color parameters
-Non-bundled SVGs must add:
+Funktionen utvecklades av [3Liz](http://3liz.com)
+## Symbolik
+### Funktion: Storleksassistent för varierande linjebredd
+![bild77](images/entries/1d891425b0e1b9927ced6aab3e0353aed92608de.png.400x300_q85_crop.webp)
+### Funktion: Stöd för transparens i SVG-färgparametrar
+Fristående SVG-filer måste lägga till:
 
 `fill-opacity="param(fill-opacity)"`
 
-and
+och
 
 `stroke-opacity="param(outline-opacity)"`
 
-to enable transparency support.
+för att aktivera stöd för transparens.
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Easy duplication of symbol layers
-A new \"duplicate\" button has been added to the symbol properties dialog, which allows symbol layers to be easily duplicated.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Enkel duplicering av symbollager
+En ny knapp för att duplicera har lagts till i dialogrutan för symbolegenskaper så att symbollager enkelt kan dupliceras.
 
-![image78](images/entries/a6e2ad682852a2fb8b635395ec75f83ef584621d.png.400x300_q85_crop.webp)
+![bild78](images/entries/a6e2ad682852a2fb8b635395ec75f83ef584621d.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: 2.5D Renderer
-This adds a configuration interface and renderer that makes it easy to put all the pieces together which are required to get a 2.5D effect.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: 2,5D-renderare
+Det här tillför ett konfigurationsgränssnitt och en renderare som gör det enkelt att kombinera allt som behövs för en 2,5D-effekt.
 
-It allows for configuring some of the styling and is meant to create an easy-to-use setup.
+Du kan konfigurera delar av stilen i ett gränssnitt som är avsett att vara lätt att använda.
 
-Since every part of the system is built around QGIS\' internal rendering and symbology engine, there is much to fine tune. To get all the possibilities, just change the renderer to a graduated, categorized or single symbol renderer upon creation and you will find full access to improve the style to your needs.
+Eftersom varje del av systemet bygger på QGIS interna motor för rendering och symbolik finns det många detaljer att finjustera. För att få tillgång till alla möjligheter kan du efter skapandet byta till en graderad eller kategoriserad renderare eller en renderare med en enda symbol. Då får du full tillgång till stilinställningarna och kan anpassa dem efter dina behov.
 
-**This feature was developed by**:
-- Matthias Kuhn at [OPENGIS.ch](https://opengis.ch)
+**Funktionen utvecklades av**:
+- Matthias Kuhn på [OPENGIS.ch](https://opengis.ch)
 
-**This feature was funded by**:
+**Funktionen finansierades av**:
 - Regional Council of Picardy
 - ADUGA
 - Ville de Nyon
 - Wetu GIT cc
 
-![image79](images/entries/8d66f8838011e7bc8fae540d56bf9ef6db20db68.jpg.400x300_q85_crop.webp)
-### Feature: Allow definition of rendering order for features
-When features are required to be rendered in a particular order, this can be specified by using an arbitrary expression.
+![bild79](images/entries/8d66f8838011e7bc8fae540d56bf9ef6db20db68.jpg.400x300_q85_crop.webp)
+### Funktion: Ange renderingsordning för objekt
+När objekt behöver renderas i en viss ordning kan du ange den med ett valfritt uttryck.
 
-This can be configured in the layer\'s symbology configuration dialog and can be a simple field or a complex expression.
+Du kan konfigurera detta i lagrets symbolikinställningar med ett enkelt fält eller ett komplext uttryck.
 
-It also provides control over ascending or descending order as well as whether NULLs are first or last.
+Du kan också styra om ordningen ska vara stigande eller fallande och om NULL-värden ska komma först eller sist.
 
-If possible, the request will be sent to the database (this depends on the complexity of the expression as well as the provider for the layer). If it is not possible to send the request to the database, the ordering will be performed on the local machine.
+Om möjligt skickas begäran till databasen. Det beror på uttryckets komplexitet och lagrets dataleverantör. Om begäran inte kan skickas till databasen utförs sorteringen lokalt.
 
-This is used by the 2.5D renderer to render features based on their distance from the \"camera\".
+2,5D-renderaren använder detta för att rendera objekt utifrån deras avstånd från ”kameran”.
 
-This is also available for plugins:
+Detta är också tillgängligt för insticksmoduler:
 
     layer.getFeatures( QgsFeatureRequest().setOrderBy( 'name' ) ) -- alphabetical by name
     
-**This feature was developed by**: Matthias Kuhn at [OPENGIS.ch](https://opengis.ch) **This feature was funded by**: Regional Council of Picardy, ADUGA, Ville de Nyon, Wetu GIT cc
+**Funktionen utvecklades av**: Matthias Kuhn på [OPENGIS.ch](https://opengis.ch) **Funktionen finansierades av**: Regional Council of Picardy, ADUGA, Ville de Nyon, Wetu GIT cc
 
-![image80](images/entries/e06cf21a35e070a28ce5b3b98c92f2fb1c1b881d.png.400x300_q85_crop.webp)
+![bild80](images/entries/e06cf21a35e070a28ce5b3b98c92f2fb1c1b881d.png.400x300_q85_crop.webp)
 
-This feature was developed by [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
-### Feature: Geometry generator symbols
-Geometry generator symbols allow using the expression engine to modify the geometry before rendering or even creating new geometries while rendering based on feature attributes.
+Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
+### Funktion: Symboler med geometrigenerator
+Symboler med geometrigenerator låter dig använda uttrycksmotorn för att ändra geometrin före rendering eller till och med skapa nya geometrier under renderingen utifrån objektens attribut.
 
-This can use all kinds of spatial operators like buffer, translate, intersect or extrude with parameters based on attributes only for the rendering without actually modifying the data in the source.
+Du kan använda alla slags rumsliga operatorer, som buffer, translate, intersect eller extrude, med attributbaserade parametrar enbart för renderingen utan att ändra källdata.
 ### Exempel
-#### Translate a geometry
-Used for the roof of the 2.5D renderer
+#### Förskjut en geometri
+Används för taket i 2,5D-renderaren
 
     translate( $geometry, 10, 10 )
     
-#### Fill style for polygon border
-This generates a polygon which represents the outline of the original polygon (Example image)
+#### Fyllnadsstil för polygonkant
+Det här skapar en polygon som motsvarar den ursprungliga polygonens kontur (exempelbild)
 
     difference( buffer( $geometry , 250 ), buffer( $geometry, -250 ) )
     
-Different symbol layers can contain different geometry generators, this allows displaying different versions of a geometry at the same time. The 2.5D renderer serves as an example.
+Olika symbollager kan innehålla olika geometrigeneratorer, så att flera versioner av en geometri kan visas samtidigt. 2,5D-renderaren är ett exempel.
 
-![image81](images/entries/b06b6bc93644c051c13de162b45d9486b7af769a.png.400x300_q85_crop.webp)
+![bild81](images/entries/b06b6bc93644c051c13de162b45d9486b7af769a.png.400x300_q85_crop.webp)
 
-This feature was funded by Regional Council of Picardy, ADUGA, Ville de Nyon, Wetu GIT cc
+Funktionen finansierades av Regional Council of Picardy, ADUGA, Ville de Nyon och Wetu GIT cc
 
-This feature was developed by [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
+Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
 ## Användargränssnitt
-### Feature: Attribute table can be refreshed
-An option to reload attributes within the attribute table is now available.
+### Funktion: Attributtabellen kan uppdateras
+Nu finns ett alternativ för att läsa in attributen på nytt i attributtabellen.
 
-![image82](images/entries/4623399cb1f63e2c6fa80c72a6aea17b6c63bb3e.png.400x300_q85_crop.webp)
-### Feature: Directly set renderer and class symbol colors from context menu in legend
-Shows a color wheel widget in the menu, which allows you to edit the color for a symbol interactively without even having to even open a single dialog!
+![bild82](images/entries/4623399cb1f63e2c6fa80c72a6aea17b6c63bb3e.png.400x300_q85_crop.webp)
+### Funktion: Ange färger för renderare och klassymboler direkt i teckenförklaringens snabbmeny
+Menyn visar ett färghjul där du kan redigera en symbols färg direkt utan att öppna någon dialogruta!
 
-![image83](images/entries/3159457a414ea61f8f40659af5c9561882a44fe1.png.400x300_q85_crop.webp)
+![bild83](images/entries/3159457a414ea61f8f40659af5c9561882a44fe1.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Edit legend symbols directly from layer tree
-This adds a new \"edit symbol\" item to the right-click menu for a renderer child legend item (eg categories for the categorised renderer). Selecting it opens a symbol editor dialog which allows for directly editing the class\'s symbol. It\'s much faster than opening the layer properties and going through the style tab. You can also double-click on a child item to open the symbol editor immediately.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Redigera symboler i teckenförklaringen direkt från lagerträdet
+En ny post, ”edit symbol”, läggs till i snabbmenyn för en underordnad post i renderarens teckenförklaring, till exempel en kategori i en kategoriserad renderare. När du väljer den öppnas en symbolredigerare där du kan redigera klassens symbol direkt. Det går mycket snabbare än att öppna lageregenskaperna och gå till stilfliken. Du kan också dubbelklicka på en underordnad post för att genast öppna symbolredigeraren.
 
-![image84](images/entries/e7b2447e329507f0b27e855111ffa038b1ccc353.png.400x300_q85_crop.webp)
+![bild84](images/entries/e7b2447e329507f0b27e855111ffa038b1ccc353.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-### Feature: Show/hide all legend items via the context menu
-Allows toggling on/off all the symbol items for categorized/graduated/rule-based layers via the right click menu on an item. Previously you\'d have to toggle each item manually one-by-one.
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
+### Funktion: Visa eller dölj alla poster i teckenförklaringen via snabbmenyn
+Du kan visa eller dölja alla symbolposter för kategoriserade, graderade eller regelbaserade lager via snabbmenyn för en post. Tidigare behövde du ändra varje post för sig.
 
-![image85](images/entries/c526cf9c28c92dde193490a2707c1fe2e0a58ea6.png.400x300_q85_crop.webp)
+![bild85](images/entries/c526cf9c28c92dde193490a2707c1fe2e0a58ea6.png.400x300_q85_crop.webp)
 
-This feature was developed by [Nyall Dawson](http://nyalldawson.net)
+Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
 
 {{<content-end >}}

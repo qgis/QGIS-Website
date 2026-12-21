@@ -2,7 +2,7 @@
 HasBanner: false
 draft: false
 sidebar: true
-title: QGIS Skärmbilder
+title: Skärmbilder från QGIS
 type: page
 
 ---

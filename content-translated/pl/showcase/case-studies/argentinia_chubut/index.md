@@ -1,21 +1,21 @@
 ---
-author: 'Prof. Alberto Vázquez & Mauro Novara '
+author: 'Prof. Alberto Vázquez i Mauro Novara '
 categories:
 - Studia przypadków
 date: '2011-09-01'
-description: 'In our region, Argentinean Patagonia, we have very few references about
-  the application of GIS in High School for the construction of geographical knowledge
-  as a mean to face territorial and environmental issues. '
+description: 'W naszym regionie, argentyńskiej Patagonii, mamy bardzo niewiele materiałów
+  na temat zastosowania GIS w szkole średniej do budowania wiedzy geograficznej jako
+  sposobu radzenia sobie z problemami przestrzennymi i środowiskowymi. '
 draft: 'true'
 heroImage: ''
 tags:
-- education
-- argentina
-- case-study
-- showcase
+- edukacja
+- argentyna
+- studium-przypadku
+- przykłady-zastosowań
 thumbnail: argentinia_thumbnail.png
-title: 'QGIS at high school: the urban green spaces in Rada Tilly coastal town, Chubut
-  province, Argentina'
+title: 'QGIS w szkole średniej: miejskie tereny zieleni w nadmorskim mieście Rada
+  Tilly, w prowincji Chubut w Argentynie'
 type: showcase/case-studies
 
 ---
@@ -41,13 +41,13 @@ Przy realizacji projektu stosowaliśmy następującą metodykę:
 - Wektoryzacja miejskich kwartałów ewidencyjnych i koron drzew na podstawie obrazu z Google Earth (GeoEye). Aby uwzględnić liczbę mieszkańców w poszczególnych kwartałach ewidencyjnych, przyjęliśmy średnio 4 mieszkańców na działkę.
 - Prezentacja wyników za pomocą map tematycznych.
 
-![Attribute table of "blocks" vector layer](argentinia_chubut1.png)
+![Tabela atrybutów warstwy wektorowej „kwartały”](argentinia_chubut1.png)
 ## Wnioski
 Przyjmując średnio 4 mieszkańców na działkę ewidencyjną, oszacowaliśmy, że obecna (2010) liczba ludności miejskiej Rada Tilly sięgałaby około 9.600 mieszkańców. Osoby te mieszkają w 209 kwartałach zajmujących 157.6 hektarów. Średnia gęstość zaludnienia wynosiłaby 61 mieszkańców na hektar.
 
 Łączna powierzchnia zinwentaryzowanych terenów zieleni sięga 150.736 m^2^ (15 hektarów). Możemy zatem uznać, że powierzchnia zieleni przypadająca na mieszkańca na badanym obszarze wynosi 15.7 m^2^ (wartość sugerowana przez WHO to 9 m^2^ zieleni na mieszkańca). Wartość ta świadczy o bardzo korzystnej sytuacji pod względem korzyści środowiskowych, jakie drzewa zapewniają mieszkańcom tego nadmorskiego miasta.
 
-![Distribution of urban green spaces (green) and population density by blocks (white to brown) at Rada Tilly coastal town, Chubut Provinc, Argentina.](./images/argentinia_chubut2.png){.align-right}
+![Rozmieszczenie miejskich terenów zieleni (kolor zielony) i gęstość zaludnienia w podziale na kwartały zabudowy (od bieli do brązu) w nadmorskim mieście Rada Tilly, w prowincji Chubut w Argentynie.](./images/argentinia_chubut2.png){.align-right}
 
 Choć projekt był ćwiczeniem dydaktycznym w szkole średniej, bardzo cenimy wyniki inwentaryzacji uzyskane za pomocą QGIS. Uczniowie pracowali z pełną naukową rzetelnością i powagą, wykazując się opanowaniem zarówno tematyki (miejskie tereny zieleni), jak i narzędzia (QGIS). Było to bardzo wzbogacające doświadczenie dla nich, a także dla zaangażowanej kadry nauczycielskiej.
 

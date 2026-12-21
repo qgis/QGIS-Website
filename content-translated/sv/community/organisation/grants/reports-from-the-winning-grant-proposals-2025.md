@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: lokal
   render: länk
 date: '2026-03-15'
-description: With the QGIS Grant Programme 2025, we were able to support 6 enhancement
-  proposals that improve the QGIS project. The…
+description: Med QGIS bidragsprogram 2025 kunde vi stödja 6 förbättringsförslag som
+  förbättrar QGIS-projektet. …
 externalLink: https://blog.qgis.org/2026/03/15/reports-from-the-winning-grant-proposals-2025/
-title: Reports from the winning grant proposals 2025
+title: Rapporter om beviljade bidragsförslag 2025
 
 ---

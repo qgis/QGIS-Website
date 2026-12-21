@@ -26,15 +26,15 @@ Please add (yourself) and or change
 
 -->
 
-Some sources: [http://app.wisemapping.com/c/maps/81444/edit](http://app.wisemapping.com/c/maps/81444/edit) and [http://docs.qgis.org/2.0/html/en/docs/qgis\_governance/](http://docs.qgis.org/2.0/html/en/docs/qgis_governance/)
+Några källor: [http://app.wisemapping.com/c/maps/81444/edit](http://app.wisemapping.com/c/maps/81444/edit) och [http://docs.qgis.org/2.0/html/en/docs/qgis\_governance/](http://docs.qgis.org/2.0/html/en/docs/qgis_governance/)
 ## Domäner
-**Main contact:** Gary
+**Huvudkontakt:** Gary
 ## Huvudserver
 {{<rich-list listLink="http://documentation.qgis.org" layoutClass="half" listTitle="Huvudserver" listSubtitle="http://documentation.qgis.org" >}}
 
-**Access:** Alessandro P, Werner M, Richard D, Frank W, Martin, Otto D, Gary S, Jurgen F, Tim S, Pirmin K
+**Åtkomst:** Alessandro P, Werner M, Richard D, Frank W, Martin, Otto D, Gary S, Jurgen F, Tim S, Pirmin K
 
-**Root:** Jurgen F
+**Rotanvändare:** Jurgen F
 
 **Sudo:** Richard D
 
@@ -42,15 +42,15 @@ Dokumentation och hemsida
 -
 {{<rich-list listLink="http://docs.qgis.org" layoutClass="half" listTitle="Dokumentation" listSubtitle="http://docs.qgis.org" >}}
 
-{{<rich-list listLink="http://new.qgis.org" layoutClass="half" listTitle="Hemsida" listSubtitle="http://new.qgis.org" >}}
+{{<rich-list listLink="http://new.qgis.org" layoutClass="half" listTitle="Webbplats" listSubtitle="http://new.qgis.org" >}}
 
-**Responsible:** Harrissou S, Richard D, Matteo G …
+**Ansvariga:** Harrissou S, Richard D, Matteo G …
 
 Github administration
 -
-{{<rich-list listLink="https://github.com/qgis" layoutClass="half" listTitle="GitHub repository" listSubtitle="https://github.com/qgis" >}}
+{{<rich-list listLink="https://github.com/qgis" layoutClass="half" listTitle="GitHub-arkiv" listSubtitle="https://github.com/qgis" >}}
 
-**Rights depending on sub project plz contact** Marco B, Alessandro P, Tim S, Richard D
+**Rättigheter beror på delprojektet, kontakta** Marco B, Alessandro P, Tim S, Richard D
 
 Flickr-grupper
 -
@@ -58,36 +58,36 @@ Flickr-grupper
 
 {{<rich-list listLink="http://www.flickr.com/groups/qgis-screenshots/" layoutClass="half" listTitle="Maps" listSubtitle="http://www.flickr.com/groups/qgis-screenshots/" >}}
 
-**Groupstarters:** Nathan W, Anita G, Matieu
+**Gruppgrundare:** Nathan W, Anita G, Matieu
 
 Mastodon
 -
 {{<rich-list listLink="https://fosstodon.org/@qgis" layoutClass="half" listTitle="Mastodon" listSubtitle="https://fosstodon.org/@qgis" >}}
 
-**Responsible:** Nathan W, Anita G
+**Ansvariga:** Nathan W, Anita G
 
 Facebook
 -
 {{<rich-list listLink="https://www.facebook.com/pages/QGIS-Quantum-GIS-/298112000235096" layoutClass="half" listTitle="Facebook" listSubtitle="https://www.facebook.com/pages/QGIS-Quantum-GIS-/298112000235096" >}}
 
-**Responsible:** Nathan W
+**Ansvariga:** Nathan W
 
 Ekonomi
 -
-**Responsible:** Andreas N
+**Ansvariga:** Andreas N
 
 IRC
 -
-**Responsible:** Jurgen F
+**Ansvariga:** Jurgen F
 
 Planet flöden
 -
-**Responsible:** Tim S, Marco B
+**Ansvariga:** Tim S, Marco B
 
-OLD Wiki and Redmine
+Tidigare wiki och Redmine
 -
 {{<rich-list listLink="https://issues.qgis.org/projects/qgis/issues" layoutClass="half" listTitle="Redmine" listSubtitle="https://issues.qgis.org/projects/qgis/issues" >}}
 
-**Responsible:** Pirmin K, Duivenvoorde R
+**Ansvariga:** Pirmin K, Duivenvoorde R
 
 {{<content-end >}}

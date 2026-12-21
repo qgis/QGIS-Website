@@ -9,7 +9,7 @@ Grupa studentów leśnictwa na studiach pierwszego stopnia na Uniwersytecie Zró
 ## Metodologia
 Wszystkie zebrane dane przetworzono w QGIS 2.6 i 2.8, przekształcono do układu ETRS89 / ETRS-LAEA i zapisano zgodnie z dyrektywą INSPIRE, aby spełnić normy UE. Zdefiniowano ogólny **dyskretny indeks wag** i zastosowano go do wszystkich danych wejściowych.
 
-![Figure 1: Workflow - Lynx habitat expert model](./images/europe_lynx1.png)
+![Rysunek 1: Przebieg pracy - model ekspercki siedlisk rysia](./images/europe_lynx1.png)
 
 **Opis przebiegu prac**
 - Obszar zainteresowania \[Etapy I -- II\]: Na podstawie obszarów wybranych parków narodowych, po dodaniu bufora o szerokości 10 kilometrów, utworzono minimalny prostokąt ograniczający \[α\] i przycięto go obrysem Dunaju (uzyskanym z danych Corine Land Cover 2006). W ramach wstępnego przygotowania do wszystkich dodatkowych danych zastosowano kolejne narzędzia przycinania \[β\] (rysunek 2)
@@ -45,7 +45,7 @@ Wszystkie zebrane dane przetworzono w QGIS 2.6 i 2.8, przekształcono do układu
     
 *Uwaga: Model dostępności terenu dla myśliwych ma wskazywać malejące prawdopodobieństwo dotarcia myśliwych na dany obszar wraz ze wzrostem odległości od dróg i nachylenia terenu*
 
-![Figure 2, 3 and 4](./images/europe_lynx2.png)
+![Rysunki 2, 3 i 4](./images/europe_lynx2.png)
 ## Wnioski
 Sądząc po wyniku końcowym (rysunek 3), wstępną analizę potencjalnych siedlisk można było uznać za wiarygodną i udaną, jednak co ważniejsze, samo podstawowe modelowanie okazało się mniej trudne, niż początkowo oczekiwano. Decyzja o dodaniu podmodelu dostępności terenu dla myśliwych pozwoliła nam uwzględnić dodatkowy wymiar oceny zagrożeń dla siedlisk, który można łatwo włączyć do istniejącego już scenariusza i wykorzystać do określenia potrzeb ochrony z uwzględnieniem np. rozwoju infrastruktury. Jednak niektórych kluczowych informacji o siedliskach, takich jak struktura lasu (uznanego przez nas za najbardziej odpowiednie siedlisko), nie można uzyskać z dostępnych zbiorów danych, co w połączeniu ze złożonym zachowaniem gatunku sprawia, że wynik należy traktować jako podstawowy i niepełny. Dodatkowe czynniki nieuwzględnione na tym etapie to śmiertelność na drogach, szorstkość terenu i szczegółowe dane o występowaniu zwierząt stanowiących zdobycz.
 

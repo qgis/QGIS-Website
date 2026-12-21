@@ -17,66 +17,68 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>February 01, 2015</span>
+  <span>01 februari 2015</span>
 </p>
 
-A case study to promote basic understanding of wildlife habitat modeling for students based on open source data.
+En fallstudie som främjar studenters grundläggande förståelse av modellering av vilda djurs livsmiljöer med hjälp av öppna data.
 ## Introduktion
-Challenged with the task of GIS based modeling for the first time, a working group of undergraduate forestry students of the University for Sustainable Development Eberswalde (HNEE) conducted literature research for habitat suitability and behavior of the Eurasian Lynx (*Lynx lynx*). In the module 'Applied GIS in Natural Resource Management', under the guidance of Prof. Mund, the students quickly discovered the subject's complexity, especially within regard to the adaptability of species to changing environments. With limited research published in English about lynx habitat on the Romanian side, we continued the project based on only freely available data sets and open-source software, aiming to establish conceptual knowledge of habitat modeling, strengthening skills on widely applied QGIS tools and to create a **basic expert model** in the process.
+En grupp skogsvetarstudenter vid University for Sustainable Development Eberswalde (HNEE) fick för första gången i uppgift att modellera med GIS och gick igenom litteratur om den europeiska lodjursartens (*Lynx lynx*) livsmiljöer och beteende. I kursmodulen ”Applied GIS in Natural Resource Management” upptäckte studenterna under ledning av professor Mund snabbt ämnets komplexitet, särskilt arternas förmåga att anpassa sig till förändringar i miljön. Eftersom få studier om lodjurets livsmiljö på den rumänska sidan fanns publicerade på engelska fortsatte vi projektet med enbart fritt tillgängliga dataset och program med öppen källkod. Målet var att bygga upp begreppsliga kunskaper om modellering av livsmiljöer, stärka färdigheterna i vanligt använda QGIS-verktyg och skapa en **grundläggande expertmodell**.
 ## Metodik
-All collected data was processed with QGIS 2.6 and 2.8, projected into ETRS89 / ETRS-LAEA and stored according to the INSPIRE directive to meet EU standards. An overall **discrete index of weights** was defined and applied to all input data.
+Alla insamlade data bearbetades i QGIS 2.6 och 2.8, projicerades till ETRS89 / ETRS-LAEA och lagrades enligt INSPIRE-direktivet för att uppfylla EU:s standarder. Ett övergripande **diskret viktindex** definierades och tillämpades på alla indata.
 
 <figure>
 <img src="../images/europe_lynx1.png" alt="europe_lynx1.png" />
-<figcaption>Figure 1: Workflow - Lynx habitat expert model</figcaption>
+<figcaption>Figur 1: Arbetsflöde – expertmodell för lodjurets livsmiljö</figcaption>
 </figure>
 
-**Workflow description**
-- Area of Interest \[Step I -- II\]: Based on selected national park areas and adding a 10 kilometer buffer, a minimum bounding box \[α\] was created and clipped with the outline of the river Danube (derived from Corine Land Cover 2006). Further clipping tools \[β\] were applied to all additional data as an initial preparation step (Figure 2)
-- Land Cover Suitability Model \[Step IX\]: \[γ\] Input III and IV were transformed into shape files using the inbuilt #Polygonize function. Corine Landcover (2006) data was reclassified using the field calculator to group land use classes and assign respective index values. Similar processing was applied to Hansen Forestcover data (2000), extracting only areas of cover equal or higher 75 %. Sub-model IX was produced by using the functions #Merge Shapes to combine III with IV and #Rasterize
 
-*Note: Land cover classes were grouped by possible lynx occurrence and human activity. Although technically of older origin, information related to forest cover values were integrated in order to indicate habitat improvement and as a general example for joining spatial data sets*
-- Habitat Suitability Model \[Step X\]: \[δ\] An Elevation Suitability Index was derived from the AsterDEM 2.0 \[VI\] and together with a Population Density Index \[V\] was integrated into the final habitat suitability model (Figure 3) by using the #Raster calculator
+**Beskrivning av arbetsflödet**
+- Intresseområde \[steg I–II\]: Utifrån utvalda nationalparksområden och en buffert på 10 kilometer skapades en minsta omslutande rektangel \[α\] som klipptes mot konturen av floden Donau enligt Corine Land Cover 2006. Ytterligare klippverktyg \[β\] tillämpades på alla övriga data som ett inledande förberedelsesteg (figur 2).
+- Modell för marktäckets lämplighet \[steg IX\]: \[γ\] Indata III och IV omvandlades till shape-filer med den inbyggda funktionen #Polygonize. Data från Corine Land Cover (2006) omklassificerades med fältkalkylatorn för att gruppera markanvändningsklasser och tilldela dem respektive indexvärde. Motsvarande bearbetning gjordes för Hansens skogsdata (2000), där endast områden med minst 75 % täckning extraherades. Delmodell IX skapades med funktionerna #Merge Shapes för att kombinera III och IV samt #Rasterize.
+
+*Obs! Marktäckeklasserna grupperades efter möjlig förekomst av lodjur och mänsklig aktivitet. Trots att skogsuppgifterna är äldre togs de med för att visa förbättring av livsmiljön och som ett allmänt exempel på hur rumsliga dataset kan sammanfogas.*
+- Modell för livsmiljöns lämplighet \[steg X\]: \[δ\] Ett höjdrelaterat lämplighetsindex togs fram från AsterDEM 2.0 \[VI\] och integrerades tillsammans med ett befolkningstäthetsindex \[V\] i den slutliga modellen med #Raster calculator (figur 3).
 
 ```
     Cover Suitability Model * Population Density Index * Elevation Suitability Index
 ```
-*Note:Defining forest (\>= 75 % cover) as best suitable and using the elevation data to reduce index values above assumed tree line is conceptually related to habitat of deer as the main prey*
-- Potential Hunter Accessibility Model \[Step XI\]: Applying the #Terrain analysis tool \[ε\], a slope layer was extracted from the DEM data and combined \[η\] with a road distance layer, which was produced by processing rasterized OSM road data within the #Proximity function and index values assigned using #Reclassify grid values
+*Obs! Att betrakta skog med minst 75 % täckning som mest lämplig och använda höjddata för att sänka indexvärdena ovanför den antagna trädgränsen bygger på livsmiljön för hjortdjur, lodjurets främsta byten.*
+- Modell för jägares möjliga tillgänglighet \[steg XI\]: Med #Terrain analysis \[ε\] togs ett lutningslager fram från höjdmodellen och kombinerades \[η\] med ett lager för avstånd till vägar. Det senare skapades genom att bearbeta rastrerade vägdata från OSM med #Proximity och tilldela indexvärden med #Reclassify grid values.
 
 ```
                           Slopelayer
     Road distance * ( 1 + ----------- )
                              100
 ```
-- Conservation Value Model \[Step XII\]: Is the result of the #Raster calculator function: (Figure 4)
+- Modellen för bevarandevärde \[steg XII\]: Resultatet av rasterkalkylatorns funktion (figur 4)
 
 ```
     (Habitat Suitability Model * Hunter Accessibility Model)
     --------------------------------------------------------
                            2
 ```
-*Note: The Hunter Accessibility Model shall indicate the decreasing likelihood of hunters accessing the area by further distance to roads and increasing slope*
+*Obs! Modellen för jägares tillgänglighet ska visa hur sannolikheten för att jägare når området minskar med ökat avstånd till vägar och brantare terräng.*
 
 <figure>
 <img src="../images/europe_lynx2.png" alt="europe_lynx2.png" />
-<figcaption>Figure 2, 3 and 4</figcaption>
+<figcaption>Figur 2, 3 och 4</figcaption>
 </figure>
 
-## Slutsats
-Looking at the final output (Figure 3), a plausible first potential habitat analysis appeared to be successful, yet more importantly, basic modeling itself turned out to be less difficult than initially expected. Our choice to add a sub-model for hunter accessibility allowed us to implement another dimension in terms of habitat risk assessment, which can be simply nested into the already existing scenario and used to determine protection necessities under aspects of e.g. infrastructure development. However, some crucial habitat information, such as forest structure (our highest habitat suitability) cannot be derived by available data sets and in combination with the complex species behavior, the result must therefore be understood as basic and incomplete. Additional factors not implemented at this stage are road mortality, terrain roughness and detailed prey occurrence.
 
-Besides its open source, free available character, QGIS software has been the subject of major developments in recent years. We made very positive experience with the integration of the tool box, allowing the use of various GRASS and SAGA tools, even for inexperienced users. No compatibility issues occurred despite changing frequently between different versions and the general absence of administrative restrictions can be a powerful advantage when working intuitively with data sets. We are looking forward seeing further improvements, especially in regards to the integrated model builder.
+## Slutsats
+Slutresultatet (figur 3) gav en rimlig första analys av potentiella livsmiljöer. Viktigare var att grundläggande modellering visade sig vara enklare än vi först trodde. Genom att lägga till en delmodell för jägares tillgänglighet kunde vi föra in ytterligare en dimension i riskbedömningen av livsmiljön. Den kan infogas i det befintliga scenariot och användas för att bedöma skyddsbehov vid exempelvis infrastrukturutveckling. Vissa avgörande uppgifter, som skogens struktur där lämpligheten är högst, går dock inte att härleda ur tillgängliga data. Med artens komplexa beteende i åtanke måste resultatet ses som grundläggande och ofullständigt. Ytterligare faktorer som ännu inte ingår är dödlighet på vägar, terrängens ojämnhet och bytesdjurens detaljerade förekomst.
+
+Utöver att QGIS är fritt och har öppen källkod har programmet utvecklats mycket de senaste åren. Vi har mycket goda erfarenheter av den integrerade verktygslådan, som gör det möjligt även för ovana användare att använda olika GRASS- och SAGA-verktyg. Vi stötte inte på några kompatibilitetsproblem trots täta versionsbyten, och avsaknaden av administrativa begränsningar är en stor fördel när man arbetar fritt med dataset. Vi ser fram emot fortsatta förbättringar, särskilt av den integrerade modellbyggaren.
 ## Referenser
 - Kaczensky, P., Chapron, G.,von Avrx, M., Huber, D., Andrén, H. & Linnell, J. (December 2012): Status, management and distribution of large carnivores in Europe. Document European Commission.
 - Schadt, S., Revilla, E., Wiegand, T., Knauer, F., Kaczensky, P., Breitenmoser, U., Bufka, L., Cerveny, J., Koubek, P., Huber, T., Stanisa, C. & Trepl, L. (2002): Assessing the suitability of central European landscapes for the reintroduction of Eurasian lynx. Article Journal of Applied Ecology.
-- Salvatori, V. (2004): Conservation areas for large carnivores in the Carpathian Mountains. PhD Thesis.
+- Salvatori, V. (2004): Conservation areas for large carnivores in the Carpathian Mountains. Doktorsavhandling.
 - Podgórski, T., Schmidt, K., Kowalczyk, R. & Gulczyñska, A. (2008): Microhabitat selection by Eurasian lynx and its implications for species conservation. Acta Theriologica 53: 97--110.
-- Boutros, D. (March 2002): Characterization and assessment of suitability of Eurasian lynx (Lynx lynx) den sites. KORA Report No. 12e, Diploma thesis.
+- Boutros, D. (mars 2002): Characterization and assessment of suitability of Eurasian lynx (Lynx lynx) den sites. KORA Report nr 12e, examensarbete.
 
 ### Författare
-Angela Dichte, Luca Ehrminger, Silvana Garcia Travesi Reyes, Tobias Hoppe and David Winger are fourth semester students of the study program International Forest Ecosystem Management B.Sc., Anne Gnilke respectively German Forestry and Henri Hiltunen is an exchange student from Mikkeli University of Applied Sciences, Finland. Prof. Mund is lecturing GIS and Remote Sensing at HNE Eberswalde since 2010 and provided guidance and technical support to the project.
+Angela Dichte, Luca Ehrminger, Silvana Garcia Travesi Reyes, Tobias Hoppe och David Winger går fjärde terminen på kandidatprogrammet International Forest Ecosystem Management, medan Anne Gnilke studerar tyskt skogsbruk. Henri Hiltunen är utbytesstudent från Mikkeli University of Applied Sciences i Finland. Professor Mund har undervisat i GIS och fjärranalys vid HNE Eberswalde sedan 2010 och gav projektet vägledning och tekniskt stöd.
 
-Please contact Luca.Ehrminger(at)hnee.de, David.Winger(at)hnee.de, or Prof.Dr.Jan-Peter Mund: Jan-Peter.Mund(at)hnee.de for further information.
+Kontakta Luca.Ehrminger(at)hnee.de, David.Winger(at)hnee.de eller professor Jan-Peter Mund på Jan-Peter.Mund(at)hnee.de för mer information.
 
 {{<content-end >}}

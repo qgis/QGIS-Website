@@ -8,22 +8,22 @@ type: page
 ---
 {{<content-start >}}
 # Ersättning för utvecklarmöten
-The QGIS project holds twice-yearly developer meetings, typically somewhere in Europe. The purpose of the meetings is to provide face-to-face time for developers. It is a forum for presenting new ideas, planning, putting heads together to solve problems and so on.
+QGIS-projektet håller utvecklarmöten två gånger om året, vanligtvis någonstans i Europa. Syftet är att ge utvecklarna tid att träffas personligen. Mötena ger utrymme för att presentera nya idéer, planera arbetet och gemensamt lösa problem.
 
-We use funding from our [Sustaining Membership Program Overview]({{< ref "/funding/membership.md" >}}) to facilitate the event, with co-funding from the host who usually supplies the venue and the infrastructure for hosting the meeting. Individual developers also co-fund the event by donating their time and in many cases financially supporting their visit to the meeting directly.
+Vi använder medel från [Översikt över programmet för stödjande medlemmar]({{< ref "/funding/membership.md" >}}) för att möjliggöra evenemanget. Värden medfinansierar vanligtvis genom att tillhandahålla lokal och infrastruktur. Enskilda utvecklare medfinansierar också mötet genom att lägga ned tid och ofta själva bekosta sitt deltagande.
 
-Need a refund for QGIS HF expenses?
+Behöver du ersättning för utgifter för QGIS hackmöte (HF)?
 -
-If you are a contributor to the project (to either code, documentation, translation, or infrastructure), you think your participation to the HF will be useful for the project, and you do not have funds to cover for travelling and lodging, you can [apply for refund](https://goo.gl/forms/YKm5fo7ll5GfQEJI3), at least 40 days in advance
-1. When applying, please let us know (i) an estimate of the total amount required, and (ii) how your participation will contribute to QGIS
-2. Later applications (<40 days) will be taken into account, based on the budget available and the priorities of the PSC
-3. Please note that our funds are limited, so we’ll generally not be able to refund all participants
-4. Core devs (anyone with direct commit rights to the repository) and psc members will have priority on the allocation of funds
-5. At least 30 days in advance, PSC will communicate a decision to all those who applied
-6. The refund will be sent to your bank account after the HF, on the basis of the bills actually paid and sent to our Treasurer.
+Om du bidrar till projektet med kod, dokumentation, översättning eller infrastruktur, bedömer att ditt deltagande i kodträffen skulle vara till nytta för projektet och saknar medel för resan kan du [ansöka om ersättning](https://goo.gl/forms/YKm5fo7ll5GfQEJI3) minst 40 dagar i förväg.
+1. Ange i ansökan dels det uppskattade totalbeloppet, dels hur ditt deltagande bidrar till QGIS.
+2. Senare ansökningar (mindre än 40 dagar i förväg) behandlas utifrån tillgänglig budget och PSC:s prioriteringar.
+3. Våra medel är begränsade, så vi kan i regel inte ersätta alla deltagare.
+4. Kärnutvecklare (alla med direkt incheckningsrätt i arkivet) och medlemmar i styrkommittén har företräde när medlen fördelas.
+5. Minst 30 dagar i förväg meddelar styrkommittén sitt beslut till alla som ansökt.
+6. Ersättningen betalas till ditt bankkonto efter hackmötet, utifrån de faktiska utlägg som styrks med kvitton och skickas till vår kassör.
 
-In case of doubt
+Vid tveksamhet
 -
-The project steering committee shall provide arbitration for any query, complaint or appeal relating to funding requests by individual developers. In the event that the PSC is called apon to arbitrate, a resolution shall be proposed and the PSC members shall vote using the -1 / 0 / +1 system to indicate dissent, indifference and assent respectively. In the event of a tie-break, the PSC Chairman shall make the final decision. The decision made by the PSC shall be final.
+Projektets styrkommitté ska avgöra frågor, klagomål och överklaganden som rör enskilda utvecklares finansieringsansökningar. När PSC ombeds avgöra ett ärende ska ett beslutsförslag läggas fram och ledamöterna rösta enligt systemet −1, 0 och +1 för att ange avslag, neutralitet respektive bifall. Vid lika röstetal fattar PSC:s ordförande det slutliga beslutet. PSC:s beslut är slutgiltigt.
 
 {{<content-end >}}

@@ -7,62 +7,62 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/italy_cesena1.png
-title: QGIS to describe the Cesena's Wall
+title: QGIS för att beskriva stadsmuren i Cesena
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS to describe the Cesena\'s Wall
+# QGIS beskriver stadsmuren i Cesena
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>October 30, 2015</span>
+  <span>30 oktober 2015</span>
 </p>
 
-The ECAMPUS UNIVERSITY was created as an online University and recognized by the MIUR (Italian Ministry of Education, University and Research) by the Ministerial Decree of 30 January 2006. It was formed with the aim of providing access to university through its eLearning platform to young people, professionals, entrepreneurs, executives and business and cultural actors in order to contribute to the labor market. The headquarters, also known as Milan International Campus, or Campus of Novedrate, is located in the ex IBM training center of Novedrate (Como, Italy), on a campus in the quiet green Brianza.
+ECAMPUS UNIVERSITY grundades som ett nätuniversitet och erkändes av MIUR, Italiens ministerium för utbildning, universitet och forskning, genom ett ministerdekret den 30 januari 2006. Syftet var att ge unga, yrkesverksamma, företagare, chefer och aktörer inom näringsliv och kultur tillgång till universitetsutbildning via en plattform för nätbaserat lärande och därigenom bidra till arbetsmarknaden. Huvudkontoret, även kallat Milan International Campus eller Campus of Novedrate, ligger i IBMs tidigare utbildningscentrum i Novedrate (Como, Italien), i den lugna och grönskande Brianza-regionen.
 
-The University has 5 Virtual faculties: Engineering, Economics, Psychology, Arts, Law. THE HISTORICAL MAPS AND THE QGIS PROJECT The City Wall characterizes the city of Cesena. Its scorpion shape divides the historic center from the newly zone.
+Universitetet har fem nätbaserade fakulteter för teknik, ekonomi, psykologi, konst och juridik. **De historiska kartorna och QGIS-projektet** Stadsmuren präglar Cesena. Dess skorpionform skiljer den historiska stadskärnan från det nyare området.
 
-The historical cartographic documents describe its evolution and its destructions. The QGIS program allow me to compare different historical maps, because it permit to transfer all the maps in the same Reference System, with the georeferencing plugin. As a reference the open layer Google Satellite and the open layer Open Street Map have been used to refer all the historical maps to the Reference System EPSG: 3857 (Web Mercator or Pseudo Mercator).
+De historiska kartorna beskriver murens utveckling och rivningar. I QGIS kan jag jämföra kartorna eftersom insticksmodulen för georeferering gör det möjligt att föra över dem till samma referenssystem. Som referens använde jag kartlagren Google Satellite och OpenStreetMap för att föra alla historiska kartor till referenssystemet EPSG:3857 (Web Mercator eller Pseudo-Mercator).
 
-QGIS has been a fundamental tool to elaborate, analyze, compare these georeferenced maps through the vectorial layers or shapefiles, in which I memorized all the elements ofthe maps, such as roads, buildings, parks and gardens, City Wall, the ancient fortified towers and the ancient City Gates. I used puntual, linear and polygonal layers. I compared these layers through the analysis, research, geoprocessing, geometry and data management tools (Fig. 1).
+QGIS var ett grundläggande verktyg för att bearbeta, analysera och jämföra de georefererade kartorna med vektorlager eller shape-filer. I dem lagrade jag kartornas olika element, såsom vägar, byggnader, parker, trädgårdar, stadsmuren, de gamla befästa tornen och stadsportarna. Jag använde punkt-, linje- och polygonlager och jämförde dem med verktygen för analys, sökning, geobearbetning, geometri och datahantering (figur 1).
 
 <figure>
 <img src="../images/italy_cesena1.png" style="width:100.0%" alt="italy_cesena1.png" />
-<figcaption>Fig. 1 Concept Map of the QGIS project</figcaption>
+<figcaption>Figur 1: Konceptkarta över QGIS-projektet</figcaption>
 </figure>
-
-Using this tools, I got informations about:
-- The precision of the Leonardo Da Vinci\'s topographic survey, realized in 1502, such as how many points of this survey are correct (Fig. 2);
-- The Cesena Wall\'s Development from the Roman Age to the 15th Century;
-- The Cesena Wall\'s Demolitions from the 19th Century to the Early 20th Century;
-- The morphological changes of the City Wall, such as the demolitions of its ancient fortified towers and its ancient City Gates;
-- The Cesena\'s Urban Progress from the 16th Century to the Present;
+ 
+Med dessa verktyg fick jag information om:
+- Precisionen i Leonardo da Vincis topografiska mätning från 1502, till exempel hur många av mätningens punkter som stämmer (figur 2),
+- Hur Cesenamuren utvecklades från romartiden till 1400-talet;
+- Rivningarna av Cesenamuren från 1800-talet till början av 1900-talet;
+- Stadsmurens förändrade form, till exempel rivningen av dess gamla befästa torn och stadsportar;
+- Cesenas stadsutveckling från 1500-talet till nutid;
 
 <figure>
 <img src="../images/italy_cesena2.png" style="width:100.0%" alt="italy_cesena2.png" />
-<figcaption>Fig. 2: Openlayer Google Satellite overlapped by the informations recorded in different layers: the present City Wall in black, the Leonardo Da Vinci's topographic survey of the City Wall in orange, the Leonardo Da Vinci's points of survey in yellow and the present ancient City Gates in red.</figcaption>
+<figcaption>Figur 2: Google Satellite i ett OpenLayers-lager med information från olika lager ovanpå. Den nuvarande stadsmuren visas i svart, Leonardo da Vincis uppmätning av muren i orange, hans mätpunkter i gult och de kvarvarande gamla stadsportarna i rött.</figcaption>
 </figure>
-
-There are lots of QGIS tools, and I used some of these to create:
-- Links that connected each section of the linear layer of the present City Wall to photos, which represent the actual state of conservation;
-- A map of Cesena in the 19th Century through the print composer;
-- A 3D Model of Cesena with qgis2threejs plugin (Fig. 3);
+ 
+Det finns många verktyg i QGIS och jag använde några av dem för att skapa:
+- Länkar från varje avsnitt i linjelagret för den nuvarande stadsmuren till foton som visar dess aktuella bevarandetillstånd;
+- En karta över Cesena på 1800-talet med utskriftslayouten;
+- En 3D-modell av Cesena med insticksmodulen qgis2threejs (figur 3);
 
 <figure>
 <img src="../images/italy_cesena3.png" style="width:100.0%" alt="italy_cesena3.png" />
-<figcaption>Fig. 3: The 3D model of the present City Wall and Cesena's buildings inside and outside the Wall. The ancient fortified towers and the ancient City Gates are indicated.</figcaption>
+<figcaption>Figur 3: 3D-modell av den nuvarande stadsmuren och byggnaderna innanför och utanför muren i Cesena. De gamla befästa tornen och stadsportarna är utmärkta.</figcaption>
 </figure>
-
+ 
 ## Slutsats
-The historical maps are important documents even if its precision cannot be compared to the precision of the actual cartographic document, and they are very communicative representations also for those who are not specialists on geographic representations. QGIS was the only means that allowed me to use the numerical content of the historical maps according to an effective and meaningful representation.
+Historiska kartor är viktiga dokument även om deras precision inte kan jämföras med dagens kartor. De förmedlar mycket också till personer utan kunskap om kartografi. QGIS var det enda verktyget som lät mig använda kartornas numeriska innehåll för en tydlig och meningsfull presentation.
 ## Bibliografiskt index
-De historiska kartorna är tagna från:
+De historiska kartorna hämtades från:
 - \"Costruzione, alterazione e recupero del centro storico di Cesena\", Ballardini, Cantori, Pezzi, Righetti, Tossani, Bruno Ghigi Editore, 1977
 - \"La cinta muraria di Cesena\", Pino Montalti, Edizioni Panini, 1986
 
-Den historiska informationen är tagen från:
+De historiska uppgifterna hämtades från:
 - \"La cartografia in Italia: nuovi metodi e nuovi strumenti dal Settecento ad Oggi\", Andrea Cantile, IGM Firenze, 2007
 - \"Lineamenti di storia della cartografia italiana, volume secondo, dal Seicento al Novecento\" Andrea Cantile, Geoweb, 2013
 - \"I rilievi cartografici di Leonardo per Cesena ed Urbino contenuti nel manoscritto \'L\' dell\'Istituto di Francia\", Nando De Toni, G. Barbéra Editore, 1965
@@ -70,6 +70,6 @@ Den historiska informationen är tagen från:
 - \"La cartografia dall\'antichità fino al XVIII secolo\", Carlo Monti, Maggioli Editore, 2011
 
 ## Skapare
-Camilla Fabbri has a bachelor\'s degree in Civil and Environmental Engineering. She has developed her dissertation on historical cartography of the Cesena Wall using the QGIS program with the Supervisor Alessandra Borghi, who is the University Teacher of Topography and Theoretical Mechanics of the bachelor\'s degree in Civil and Environmental Engineering in the eCampus University.
+Camilla Fabbri har en kandidatexamen i civil- och miljöteknik. Hon skrev sitt examensarbete om historisk kartografi över stadsmuren i Cesena med hjälp av QGIS. Handledare var Alessandra Borghi, universitetslärare i topografi och teoretisk mekanik på kandidatprogrammet i civil- och miljöteknik vid eCampus University.
 
 {{<content-end >}}

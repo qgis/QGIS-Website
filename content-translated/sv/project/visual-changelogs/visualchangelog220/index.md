@@ -4,177 +4,177 @@ draft: false
 releaseDate: '2014-02-22'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 2.2
+title: Ändringslogg för QGIS 2.2
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.2{#changelog22 }
-Release date: 2014-02-22
+# Ändringslogg för QGIS 2.2{#changelog22 }
+Utgivningsdatum: 2014-02-22
 
-Change log for the next release of QGIS 2.2.0. The emphasis on this release has been very much on polish and performance - we have added many new features, tweaks and enhancements to make the user interface more consistent and professional looking (and hopefully easier to use). The composer (used for creating print ready maps) has had a lot of work done to it to make it a more viable platform for creating great cartographic outputs.
+Ändringslogg för nästa utgåva av QGIS, 2.2.0. Tyngdpunkten i denna utgåva ligger på finslipning och prestanda. Vi har lagt till många nya funktioner och gjort justeringar och förbättringar för att ge gränssnittet ett mer enhetligt och professionellt utseende och förhoppningsvis göra det enklare att använda. Kartutläggaren, som används för att skapa utskriftsklara kartor, har bearbetats ingående för att bli ett bättre verktyg för att skapa avancerade kartografiska produkter.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+När nya funktioner läggs till i programvara kan också nya fel uppstå. Om du stöter på problem med denna utgåva kan du registrera dem [i QGIS felrapporteringssystem](http://hub.qgis.org).
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som frivilligt lägger ned tid och arbete eller finansierar sådana insatser.
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-Tii sist vill vi tacka alla officiella sponsorer för deras ovärderliga finansiella bidrag till detta projekt:
-- GOLD Sponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [G.A.I.A. mbH, Germany](http://www.gaia-mbh.de/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
+Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
+- GULDSsponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
+- SILVERsponsor: [G.A.I.A. mbH, Tyskland](http://www.gaia-mbh.de/)
+- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
+- Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
+En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag till projektet finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
 
-If you would like to make a donation or sponsor our project, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. QGIS is Free software and you are under no obligation to do so. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Om du vill ge ett bidrag eller sponsra projektet kan du läsa mer på vår [sponsringssida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). QGIS är fri programvara och du har ingen skyldighet att bidra. Sponsring av QGIS hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning.
 
 {{<table-of-contents >}}
-## Applikations- och Projektalternativ
-### Funktion: Stöd för mätningar i nautiska mil
-For you seafaring folks out there, you can now measure distances using nautical miles. To enable this, use the `Settings -> Options -> Map Tools` option panel.
+## Program- och projektalternativ
+### Funktion: Stöd för mätning i nautiska mil
+För alla sjöfarare går det nu att mäta avstånd i nautiska mil. Aktivera detta i alternativpanelen `Inställningar -> Alternativ -> Kartverktyg`.
 
-![image1](images/entries/e1115ca7d43ec24fceaee93f976848583148724f.webp)
-## Datakällor
-### Feature: One to many relations support
-This release sports the ability to define 1:n relations. The relations are defined in the project properties dialog. Once relations exist for a layer, a new user interface element in the form view (e.g. when identifying a feature and opening its form) will list the related entities. This provides a powerful way to express e.g. the inspection history on a length of pipeline or road segment. You can find out more about relations support [here](http://blog.vitu.ch/10112013-1201/qgis-relations).
+![bild1](images/entries/e1115ca7d43ec24fceaee93f976848583148724f.webp)
+## Dataleverantörer
+### Funktion: Stöd för en-till-många-relationer
+I denna utgåva går det att definiera 1:n-relationer. Relationerna definieras i dialogrutan för projektegenskaper. När det finns relationer för ett lager visas de relaterade entiteterna i en ny gränssnittskomponent i formulärvyn, till exempel när du identifierar ett objekt och öppnar dess formulär. Det är ett kraftfullt sätt att exempelvis visa inspektionshistoriken för en ledningssträcka eller ett vägavsnitt. Läs mer om relationsstödet [här](http://blog.vitu.ch/10112013-1201/qgis-relations).
 
-![image2](images/entries/0e5e0d1b9dfafe9d64dd5b79866877980f03d099.webp)
-### Feature: DXF Export tool
-A new tool for exporting DXF\'s has been added to the `Project` menu
+![bild2](images/entries/0e5e0d1b9dfafe9d64dd5b79866877980f03d099.webp)
+### Funktion: Verktyg för DXF-export
+Ett nytt verktyg för att exportera DXF-filer har lagts till på menyn `Projekt`
 
-![image3](images/entries/452e7692b5b8d2704b4d31067265eb71986d969f.webp)
-### Feature: Paste as new vector layer
-It is a common activity in a GIS to create a sub-selection and then to create a new layer from the selection. In QGIS you can already do `save selection as` to save a layer from your selection, and now offers functionality that allows you to create a new file or memory layer from whatever is in your clipboard. Simply select some features, copy them to your clipboard and then do `Edit -> Paste features as` and choose either `New vector layer` or `New memory layer` from the submenu. The best part of this new feature is that if you have some Well Known Text (WKT) features in your clipboard from another app, you can simply paste them into QGIS as a new layer now.
+![bild3](images/entries/452e7692b5b8d2704b4d31067265eb71986d969f.webp)
+### Funktion: Klistra in som nytt vektorlager
+Det är vanligt i GIS att göra ett delurval och sedan skapa ett nytt lager från urvalet. I QGIS kan du redan använda `spara urval som` för att spara ett lager från ditt urval. Nu kan du även skapa en ny fil eller ett minneslager från innehållet i urklipp. Markera några objekt, kopiera dem till urklipp och välj sedan `Redigera -> Klistra in objekt som` och antingen `Nytt vektorlager` eller `Nytt minneslager` i undermenyn. Det fina med den nya funktionen är att du också kan klistra in objekt i Well Known Text-format (WKT) från en annan app som ett nytt lager i QGIS.
 
-![image4](images/entries/636db14446809f9e284013113a7b881868591ed3.webp)
-### Feature: WMS legend graphic in table of contents and composer
-Prior to QGIS 2.2 the WMS data provider was not able to display a legend in the table of contents\' layer list. Similarly no legend could be displayed in the map composer. QGIS 2.2 addresses both of these issues.
+![bild4](images/entries/636db14446809f9e284013113a7b881868591ed3.webp)
+### Funktion: WMS-teckenförklaring i innehållsförteckningen och utskriftslayouten
+Före QGIS 2.2 kunde WMS-datakällan inte visa någon teckenförklaring i lagerlistan. Inte heller i kartutläggaren kunde någon teckenförklaring visas. QGIS 2.2 löser båda problemen.
 
-Clicking on the layer\'s legend will open a frame with the legend at full resolution. The legend will display contextual information based on your current scale. The WMS legend will be shown only if the WMS server has GetLegendGraphic capability. Legend resolution can be modified changing Canvas & Legend options.
+Om du klickar på lagrets teckenförklaring öppnas en ram med teckenförklaringen i full upplösning. Den visar sammanhangsberoende information utifrån aktuell skala. WMS-teckenförklaringen visas bara om WMS-servern stöder GetLegendGraphic. Upplösningen kan ändras i alternativen för kartvy och teckenförklaring.
 
-![image5](images/entries/6e7cd4849824a802558c0e029f605145d5c885aa.webp)
-## Digitising
-### Feature: Fill ring digitizing tool
-This new tool is used to cut holes in polygons and automatically fill them with new features. If you hold down `Ctrl` when finalising the feature, the attributes will be taken from parent feature.
+![bild5](images/entries/6e7cd4849824a802558c0e029f605145d5c885aa.webp)
+## Digitalisering
+### Funktion: Digitaliseringsverktyg för att fylla ringar
+Det nya verktyget skär ut hål i polygoner och fyller dem automatiskt med nya objekt. Om du håller ned `Ctrl` när du slutför objektet hämtas attributen från det överordnade objektet.
 
-![image6](images/entries/a8c671765578b660cb5d33cca51efa66ecdb17a4.webp)
+![bild6](images/entries/a8c671765578b660cb5d33cca51efa66ecdb17a4.webp)
 ## Allmänt
-### Feature: Recent expressions saved
-The expression builder will now remember the last 20 used expressions.
+### Funktion: Spara senaste uttrycken
+Uttrycksbyggaren minns nu de 20 senast använda uttrycken.
 
-![image7](images/entries/90a6b4d181fb2dc7699402d17c1f31522c4f3409.webp)
-### Feature: Paste WKT from clipboard
-QGIS can now paste and create a new feature based on WKT that is found in the clipboard. Simply copy some WKT and paste into a editable layer. You can also create a new layer by selecting `Edit -> Paste As -> New Memory Layer`
-## Kartkomponerare
-### Feature: Zebra map border improvements
-You can now set the colours of the `Zebra` border on the map element in the map composer.
+![bild7](images/entries/90a6b4d181fb2dc7699402d17c1f31522c4f3409.webp)
+### Funktion: Klistra in WKT från urklipp
+QGIS kan nu klistra in och skapa ett nytt objekt utifrån WKT i urklipp. Kopiera helt enkelt WKT och klistra in det i ett redigerbart lager. Du kan också skapa ett nytt lager genom att välja `Redigera -> Klistra in som -> Nytt minneslager`
+## Kartlayout
+### Funktion: Förbättrad zebrarand runt kartan
+Du kan nu ange färgerna för kartobjektets `Zebra`-ram i utskriftslayouten.
 
-![image8](images/entries/682c36e3ac96b491e2e0a99a7ff9d94b9e0dc4e5.webp)
-### Feature: Element rotation support
-Every type of element in the composer can now be rotated, including scale bars, tables and legends. For example you can rotate a label on the composition so that it fits into your page layout better (as illustrated). Resizing of rotated elements has also been improved.
+![bild8](images/entries/682c36e3ac96b491e2e0a99a7ff9d94b9e0dc4e5.webp)
+### Funktion: Stöd för rotation av element
+Alla typer av element i kartutläggaren kan nu roteras, däribland skalstockar, tabeller och teckenförklaringar. Du kan till exempel rotera en etikett i layouten så att den passar bättre i sidlayouten, som i bilden. Storleksändring av roterade element har också förbättrats.
 
-![image9](images/entries/700e0999552bc2e2bb2cef86ed14240b05f1da4e.webp)
-### Feature: Composer scale added and ruler improvements
-The appearance of rulers has been improved by adjusting the scale logic and by adding smaller ruler divisions, and by making vertical rulers use rotated text. There is also a new composer action for hiding/showing rulers. You can now quickly zoom to 100% page scale using the new `Zoom to 100%` tool on the toolbar. The composer window now lets you quickly switch the page scaling via a new scale combobox in the status bar. In addition a new indicator has been added to show you the precise pixel position of your cursor. The `Close` and `Help` buttons have been removed from the bottom of the composer window to give you the maximum amount of screen space for working with your compositions.
+![bild9](images/entries/700e0999552bc2e2bb2cef86ed14240b05f1da4e.webp)
+### Funktion: Skala i utskriftslayouten och förbättrade linjaler
+Linjalerna har fått ett förbättrat utseende med justerad logiken för skalor, finare gradering och roterad text på de lodräta linjalerna. Det finns också en ny åtgärd i kartutläggaren för att dölja och visa linjalerna. Med det nya verktyget `Zooma till 100%` i verktygsfältet kan du snabbt visa sidan i skala 1:1. Du kan nu också snabbt ändra sidskalan med en ny kombinationsruta i statusfältet. En ny indikator visar markörens exakta pixelposition. Knapparna `Stäng` och `Hjälp` har tagits bort från nederkanten av kartutläggarens fönster för att ge layoutarbetet så mycket skärmutrymme som möjligt.
 
-![image10](images/entries/8b148acf4ef24204b42f14ee7cec43d57c87911a.webp)
-### Feature: World file generation
-In the composer you can now create georefenced maps! Simply ensure that you choose the correct map element in the `Composition tab` and then export your map as a PNG file. An accompanying world file will be written, allowing you to load your exported composition in QGIS as a raster layer.
+![bild10](images/entries/8b148acf4ef24204b42f14ee7cec43d57c87911a.webp)
+### Funktion: Skapa världsfil
+Nu kan du skapa georefererade kartor i kartutläggaren. Välj rätt kartelement på fliken `Layout` och exportera sedan kartan som en PNG-fil. En tillhörande världsfil skapas, så att du kan läsa in den exporterade layouten som ett rasterlager i QGIS.
 
-![image11](images/entries/d5887511afbe8379f9e240c3763f6b68766cac88.webp)
-### Feature: Working with multiple items
-Support has been added for moving and resizing multiple items simultaneously. You can now hold shift while resizing to maintain an item\'s ratio while resizing, or hold control to resize from the item\'s centre. Shortcut key also apply to moving items, so holding shift while moving an item constrains the movement to horizontal or vertical movement, and holding control temporarily disables item snapping. You can also hold shift while pressing a cursor key to shift all selected items by a larger amount.
-### Feature: Atlas enhancements
-You can now preview the individual pages of the map atlas that will be generated in composer. While in atlas preview mode you can output the current page without outputting the entire atlas. You can also tweak the map extent or scale for each feature while previewing the atlas page. Atlas map settings have been moved from the atlas panel to the map properties panel, so now more than one map can be controlled by the atlas generation. There\'s a new option to automatically centre an overview map, which comes in handy when creating atlas based maps. More context information is now available so that you can adjust your symbology based on whether the feature is the current atlas feature or not. See [this article for more info](http://nathanw.net/2013/12/02/waiting-for-qgis-22-highlighting-current-atlas-feature/).
+![bild11](images/entries/d5887511afbe8379f9e240c3763f6b68766cac88.webp)
+### Funktion: Arbeta med flera objekt
+Det går nu att flytta och ändra storlek på flera element samtidigt. Håll ned Skift när du ändrar storlek för att behålla elementets proportioner eller Ctrl för att ändra storleken från mitten. Kortkommandona gäller även när du flyttar element. Med Skift nedtryckt begränsas förflyttningen till vågrätt eller lodrätt läge och med Ctrl nedtryckt inaktiveras snäppning tillfälligt. Du kan också hålla ned Skift och trycka på en piltangent för att flytta alla markerade element ett längre steg.
+### Funktion: Förbättringar av atlasen
+Du kan nu förhandsvisa de enskilda sidorna i kartatlasen som skapas i kartutläggaren. I atlasens förhandsvisningsläge kan du skriva ut eller exportera den aktuella sidan utan att behandla hela atlasen. Du kan också justera kartans utbredning eller skala för varje objekt när du förhandsvisar sidan. Atlasens kartinställningar har flyttats från atlaspanelen till panelen med kartans egenskaper, så att atlasen nu kan styra flera kartor. Ett nytt alternativ centrerar automatiskt en översiktskarta, vilket är användbart när du skapar atlasbaserade kartor. Mer sammanhangsinformation finns nu tillgänglig så att du kan anpassa symboliken efter om objektet är det aktuella atlasobjektet. Läs mer i [den här artikeln](http://nathanw.net/2013/12/02/waiting-for-qgis-22-highlighting-current-atlas-feature/).
 
-![image12](images/entries/fe668e5f257efec81db855a91fc7d6febc221261.webp)
-### Feature: Improved item selection
-You can now select more then one item by clicking and dragging a box to select them, and there\'s shortcuts for adding to a selection (holding shift while dragging), subtracting from a selection (hold control while dragging) and switching to \"within\" selection mode (hold alt while dragging). Shift clicking an already selected item will remove it from the selection. There\'s also shortcuts and menu items for selecting all items, clearing a selection, and inverting a selection. It\'s also possible now to select items which are hidden below other items by control-clicking an item, or by using \"Select next item above/below\" in the new composer Edit menu.
-### Feature: Better navigation of compositions
-QGIS 2.2 includes many improvements to help you navigate your compositions. You can now zoom in or out from a composition by using the mouse scroll wheel. A dedicated pan tool has been added which allows you to drag the composition around, and you can also switch immediately to pan mode by holding the space bar or the by holding the mouse scroll wheel. There\'s also a new zoom tool which allows you to precisely zoom to a specific area of your composition. You can also switch to zoom mode at any time by pressing and holding control-space and drawing a zoom region on the composition.
-### Feature: Improved styling of pages and shapes
-You can now control the style of the composition background using the full range of QGIS\' symbology options. It\'s now possible to export compositions with a transparent (or semi-transparent) background. Shape items (rectangles, triangles and ellipses) can also be styled using the same options as polygon map layers. You can even style the page background or shapes by using data defined settings based on the current atlas feature! There\'s also a new option for rounding the corners of rectangle shapes.
+![bild12](images/entries/fe668e5f257efec81db855a91fc7d6febc221261.webp)
+### Funktion: Förbättrad objektmarkering
+Du kan nu markera flera element genom att dra en ruta runt dem. Det finns kortkommandon för att lägga till i urvalet (håll ned Skift medan du drar), ta bort från urvalet (håll ned Ctrl medan du drar) och växla till läget \"inuti\" (håll ned Alt medan du drar). Om du Skift-klickar på ett redan markerat element tas det bort från urvalet. Det finns också kortkommandon och menyalternativ för att markera alla element, rensa urvalet och invertera det. Du kan även markera element som döljs under andra element genom att Ctrl-klicka på ett element eller välja \"Markera nästa element ovanför/nedanför\" på den nya menyn Redigera i kartutläggaren.
+### Funktion: Bättre navigering i layouter
+QGIS 2.2 innehåller många förbättringar som gör det enklare att navigera i layouter. Du kan nu zooma in och ut med mushjulet. Ett särskilt panoreringsverktyg låter dig dra layouten, och du kan växla direkt till panorering genom att hålla ned blanksteg eller musens mittknapp. Ett nytt zoomverktyg låter dig zooma exakt till ett visst område i layouten. Du kan också när som helst växla till zoomläge genom att hålla ned Ctrl och blanksteg och rita ett zoomområde i layouten.
+### Funktion: Förbättrad stilhantering för sidor och former
+Du kan nu styra layoutens bakgrund med alla QGIS alternativ för symbolik. Det går att exportera layouter med genomskinlig eller delvis genomskinlig bakgrund. Formelement som rektanglar, trianglar och ellipser kan också formges med samma alternativ som polygonlager. Du kan till och med styra sidbakgrunden eller formerna med datadefinierade inställningar utifrån det aktuella atlasobjektet! Det finns också ett nytt alternativ för att avrunda rektanglarnas hörn.
 ## QGIS Server
-### Feature: WCS Support added to QGIS Server
-QGIS-Server already supports standards : Web Map Service (WMS version 1.3.0 and 1.1.1) and Web Feature Service (WFS version 1.0.0) and Web Feature Service with Transaction (WFS-T). With this new release of QGIS, you can now serve raster layers using the Web Coverage Service (WCS version 1.0.0)) standard.
+### Funktion: WCS-stöd i QGIS Server
+QGIS Server stöder redan standarderna Web Map Service (WMS version 1.3.0 och 1.1.1), Web Feature Service (WFS version 1.0.0) och Web Feature Service med transaktioner (WFS-T). I denna utgåva av QGIS kan du även tillhandahålla rasterlager enligt standarden Web Coverage Service (WCS version 1.0.0).
 
-![image13](images/entries/b93abbe00e7a32ffb06144ac839619ab50521e5c.webp)
-## Symbologi
-### Feature: Gradient fill support
-The new gradient fill feature lets you create even better cartography than ever before. The feature has numerous options providing for great flexibility in how you apply gradients to your features. These include:
-- Two colour or ramp based fills
-- Canvas or object based origin for your gradients
-- Gradients originating from the centroid of a feature
-- Conical, linear and radial gradient types
-- Data defined options (to use an expression or a table column) for all gradient properties.
+![bild13](images/entries/b93abbe00e7a32ffb06144ac839619ab50521e5c.webp)
+## Symbolik
+### Funktion: Stöd för gradientfyllning
+Med den nya toningsfyllningen kan du skapa ännu bättre kartografi. Funktionen har många alternativ som ger stor frihet när du använder toningar i dina objekt. Bland alternativen finns:
+- Fyllning med två färger eller färggradient
+- Gradienternas ursprung i kartduken eller objektet
+- Gradienter med ursprung i ett objekts centroid
+- Koniska, linjära och radiella gradienttyper
+- Datadefinierade alternativ (uttryck eller tabellkolumn) för alla gradientegenskaper.
 
-Read more about how to use gradient fills [here](http://nyalldawson.net/2014/01/waiting-for-qgis-2-2-gradient-fills/).
+Läs mer om hur du använder toningsfyllningar [här](http://nyalldawson.net/2014/01/waiting-for-qgis-2-2-gradient-fills/).
 
-![image14](images/entries/7c4cb6c7ce981ca88b27cd2ae55bc4e503a1234f.webp)
-### Feature: Label support for palleted rasters
-Rasters that use a fixed colour pallette (typical for e.g. a land cover map) can now have category labels assigned which will be shown in the map legend and in the composer legend.
+![bild14](images/entries/7c4cb6c7ce981ca88b27cd2ae55bc4e503a1234f.webp)
+### Funktion: Etikettstöd för palettraster
+För raster med en fast färgpalett, som en marktäckekarta, kan du nu ange kategorietiketter som visas i kartans och kartutläggarens teckenförklaringar.
 
-![image15](images/entries/232d60f2aa3accb19eb4da3a08b75ad4c15d068a.webp)
-### Feature: Colour ramps can be inverted
-A new option has been added to symbology dialogs that deal with colour ramps to allow you to invert the colour ramp when it is created.
+![bild15](images/entries/232d60f2aa3accb19eb4da3a08b75ad4c15d068a.webp)
+### Funktion: Färggradienter kan inverteras
+Ett nytt alternativ i dialogrutorna för symbologi med färggradienter låter dig invertera gradienten när den skapas.
 
-![image16](images/entries/3b1e65705f751bb468cc6495267633d613edbe34.webp)
-### Feature: Copy and Paste in Rule based renderer
-In the rule based renderer, you can now right click on a rule and then copy and paste the rule as a new rule.
+![bild16](images/entries/3b1e65705f751bb468cc6495267633d613edbe34.webp)
+### Funktion: Kopiera och klistra in i regelbaserad rendering
+I den regelbaserade renderaren kan du nu högerklicka på en regel och kopiera och klistra in den som en ny regel.
 
-![image17](images/entries/8e69ef57ed6ae838e813d798312d7d1e39913749.webp)
-### Feature: On the fly feature generalisation
-QGIS 2.2 introduces support for on the fly feature generalisation. This can improve rendering times when drawing many complex features at small scales. This feature can be enabled or disabled in the layer settings. There is also a new global setting that enables generalisation by default for newly added layers. **Note:** Feature generalisation may introduce artefacts into your rendered output in some cases. These may include slivers between polygons and inaccurate rendering when using offset based symbol layers.
+![bild17](images/entries/8e69ef57ed6ae838e813d798312d7d1e39913749.webp)
+### Funktion: Generalisera objekt direkt
+QGIS 2.2 har stöd för att generalisera objekt vid rendering. Det kan minska renderingstiden när många komplexa objekt ritas i liten skala. Funktionen kan aktiveras eller inaktiveras i lageregenskaperna. Det finns också en ny global inställning som aktiverar generalisering som standard för nya lager. **Obs!** Generalisering kan i vissa fall ge artefakter i det renderade resultatet, till exempel smala springor mellan polygoner och felaktig rendering med förskjutna symbollager.
 
-![image18](images/entries/baa801841f58883d93d0ea6ecb5363da963e4ee2.webp)
-### Feature: Anchor points can be set for marker layers
-When defining symbology with marker layers (e.g. a point layer symbolized with SVG markers) you can now specify what part of the image should correspond to the \'anchor point\'. For example you can indicate that the bottom-left corner of the image should coincide with the position of the feature. You can also use the `data defined properties` to have this property set at render time based on an attribute in the data table for that layer (or an arbitrary expression).
+![bild18](images/entries/baa801841f58883d93d0ea6ecb5363da963e4ee2.webp)
+### Funktion: Ankarpunkter kan anges för markörlager
+När du definierar symbolik med markörlager, till exempel ett punktlager med SVG-markörer, kan du nu ange vilken del av bilden som ska motsvara \"ankarpunkten\". Du kan till exempel ange att bildens nedre vänstra hörn ska sammanfalla med objektets position. Med `datadefinierade egenskaper` kan du också ställa in egenskapen vid rendering utifrån ett attribut i lagrets datatabell eller ett valfritt uttryck.
 
-![image19](images/entries/ecac63dad2e0da0702b2fe5bc361d68f0c0c6a0f.webp)
-### Feature: Thematic maps based on expressions
-Categorized and Graduated thematic maps can now be created using the result of an expression. In the properties dialog for vector layers the attribute chooser has been augmented with an expression builder. So now you no longer need to write the classification attribute to a new column in your attribute table if you want the classification attribute to be a composite of multiple fields, or a formula of some sort.
+![bild19](images/entries/ecac63dad2e0da0702b2fe5bc361d68f0c0c6a0f.webp)
+### Funktion: Tematiska kartor baserade på uttryck
+Kategoriserade och graderade temakartor kan nu skapas utifrån resultatet av ett uttryck. I dialogrutan med vektorlagrets egenskaper har attributväljaren fått en uttrycksbyggare. Du behöver därför inte längre skriva klassificeringsattributet till en ny kolumn i attributtabellen när det består av flera fält eller en formel.
 
-![image20](images/entries/cc5cad88da77d1868e394a115606f4b1e6ee8c29.webp)
-### Feature: Expression support in symbol diagrams for size and attributes
-You can now use an expression to define the size and attributes when using the diagramming capabilities of QGIS. For more info see the Pull Request here [Pull 1039](https://github.com/qgis/QGIS/pull/1039)
+![bild20](images/entries/cc5cad88da77d1868e394a115606f4b1e6ee8c29.webp)
+### Funktion: Uttrycksstöd för storlek och attribut i symboldiagram
+Du kan nu använda ett uttryck för att ange storlek och attribut för diagram i QGIS. Läs mer i [Pull 1039](https://github.com/qgis/QGIS/pull/1039)
 
-![image21](images/entries/547b5058efeca906c00ee65ee2504f2669ff52f9.webp)
-### Feature: Else rule in rule based renderer
-The Rule based renderer now supports a ELSE rule that will be run if none of the other rules on that level match. Else rules can be nested just like any other rules.
+![bild21](images/entries/547b5058efeca906c00ee65ee2504f2669ff52f9.webp)
+### Funktion: Annars-regel i regelbaserad rendering
+Den regelbaserade renderaren stöder nu en ELSE-regel som körs när ingen annan regel på samma nivå matchar. Else-regler kan kapslas precis som andra regler.
 
-An example might be:
+Ett exempel kan vara:
 
-| `type = 'water' (style grey)` | `ELSE (style red)`
+| `type = 'water' (grå stil)` | `ELSE (röd stil)`
 
-![image22](images/entries/4c38bdd63e64274d22e6a57a6541920ed47bc4be.webp)
-### Feature: Inner stroke support for polygons
-Support has been added for polygon strokes to be limited to the interior of the polygon (so that it does not overflow into a neighbouring polygon).
+![bild22](images/entries/4c38bdd63e64274d22e6a57a6541920ed47bc4be.webp)
+### Funktion: Stöd för inre polygonkonturer
+Det finns nu stöd för att begränsa polygonsträck till polygonens insida så att de inte går över i en angränsande polygon.
 
-More information on this feature can be found on the [second part of this article](http://nyalldawson.net/2014/01/qgis-two-neat-features-in-2-2/).
+Mer information om funktionen finns i [den andra delen av artikeln](http://nyalldawson.net/2014/01/qgis-two-neat-features-in-2-2/).
 
-![image23](images/entries/81597f0bc2b848fe39e078a2684c57d44fbda79d.webp)
+![bild23](images/entries/81597f0bc2b848fe39e078a2684c57d44fbda79d.webp)
 ## Användargränssnitt
-### Feature: Improved properties dialogs
-All our properties dialogs have had their main property menus updated so they look slicker with a inverse coloured side bar. This is purely cosmetic but should make it easier to know what your current context is in a dialog.
+### Funktion: Förbättrade egenskapsdialoger
+Huvudmenyerna i alla våra egenskapsdialogrutor har fått ett modernare utseende med en inverterad färg på sidofältet. Ändringen är rent visuell men bör göra det lättare att se var i dialogrutan du befinner dig.
 
-![image24](images/entries/9d817847f89a3ea7836f86ddff3317040543a78f.webp)
-### Feature: Expression dialog improvements
-We have made some tweaks to the expression dialog - power users can now hide the operator buttons. There are also now splitters between the function list and function help areas, and between the expression and function list area. See the [original pull request](https://github.com/qgis/QGIS/pull/1073) for details.
+![bild24](images/entries/9d817847f89a3ea7836f86ddff3317040543a78f.webp)
+### Funktion: Förbättrad uttrycksdialog
+Vi har justerat uttrycksdialogen. Avancerade användare kan nu dölja operatorknapparna. Det finns också avdelare mellan funktionslistan och funktionshjälpen samt mellan uttrycket och funktionslistan. Se [den ursprungliga pull-begäran](https://github.com/qgis/QGIS/pull/1073) för detaljer.
 
-![image25](images/entries/150ae30a6d905e008131c28e4befe862f1bf8ed6.webp)
-### Feature: New keybindings
-We have updated the keyboard shortcuts in QGIS to make it more efficient to carry out repetitive tasks.
-- `ctrl-d` - Remove selected layers in table of contents
-- `>` - Select next vertex when using the node tool
-- `<` - Select previous vertex when using the node tool
-- `Delete` or `Backspace` - delete the selected features (you can undo these actions), or a node when using the nodetool.
-- `F5` updates the canvas (instead of ctrl-r)
+![bild25](images/entries/150ae30a6d905e008131c28e4befe862f1bf8ed6.webp)
+### Funktion: Nya kortkommandon
+Vi har uppdaterat kortkommandona i QGIS för att göra återkommande uppgifter effektivare.
+- `Ctrl+D` – Ta bort markerade lager i innehållsförteckningen
+- `>` – Markera nästa hörn med nodverktyget
+- `<` – Markera föregående vertex när nodverktyget används
+- `Delete` eller `Backspace` – ta bort markerade objekt (åtgärden kan ångras) eller ett hörn med nodverktyget.
+- `F5` uppdaterar kartduken (i stället för Ctrl+R)
 
-See also [Issue 9094](http://hub.qgis.org/issues/9094) and [Pull Request 1010](https://github.com/qgis/QGIS/pull/1010) for more details.
+Se även [Ärende 9094](http://hub.qgis.org/issues/9094) och [Pull-begäran 1010](https://github.com/qgis/QGIS/pull/1010) för mer information.
 
-![image26](images/entries/e8766bfccf2da60b09acde28f5d766eb3d76cec9.webp)
+![bild26](images/entries/e8766bfccf2da60b09acde28f5d766eb3d76cec9.webp)
 
 {{<content-end >}}

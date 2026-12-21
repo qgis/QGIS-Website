@@ -3,16 +3,17 @@ author: Edward Crowther
 categories:
 - Studia przypadków
 date: '2015-04-01'
-description: The Danish Demining Group (DDG), the specialised mine action unit of
-  the Danish Refugee Council, has been working in Afghanistan since 1999, undertaking
-  humanitarian mineclearance, unexploded ordnance (UXO) disposal and mine risk education.
+description: Duńska Grupa Rozminowywania (DDG), wyspecjalizowana jednostka Duńskiej
+  Rady ds. Uchodźców zajmująca się działaniami przeciwminowymi, działa w Afganistanie
+  od 1999 roku, prowadząc rozminowywanie humanitarne, unieszkodliwianie niewybuchów
+  (UXO) oraz edukację o zagrożeniach minowych.
 draft: 'true'
 heroImage: ''
 tags:
-- humanitarian
-- afghanistan
-- case-study
-- showcase
+- pomoc-humanitarna
+- afganistan
+- studium-przypadku
+- przykłady-zastosowań
 thumbnail: afghanistan3.jpg
 title: Danish Demining Group wykorzystuje QGIS w Afganistanie
 type: showcase/case-studies
@@ -24,13 +25,13 @@ Danish Demining Group (DDG), wyspecjalizowana jednostka Duńskiej Rady ds. Uchod
 
 W Afganistanie działania związane z rozminowywaniem koordynuje Centrum Koordynacji Działań Przeciwminowych w Afganistanie (MACCA), które gromadzi i rozpowszechnia informacje geoprzestrzenne o znanych zagrożeniach (polach minowych, polach bitew, zadaniach „punktowego” usuwania niewybuchów (UXO)) oraz aktualizuje te informacje w miarę postępów rozminowywania. MACCA regularnie udostępnia nowe pliki Shapefile z tymi „poligonami zagrożeń”, a organizacje zajmujące się rozminowywaniem mogą na ich podstawie oceniać stan rozminowania na swoich obszarach działania. DDG testuje wykorzystanie QGIS w organizacji, aby zastąpić drogie oprogramowanie komercyjne, z którego korzystała w przeszłości.
 
-![Digital elevation models allow DDG to get an idea of the location of a minefield](afghanistan1.png)
+![Numeryczne modele terenu pozwalają DDG zorientować się w położeniu pola minowego](afghanistan1.png)
 
-The use of geospatial data is most useful in the planning and survey phases. In Afghanistan, security problems and rugged terrain mean that physical re-survey of known sites is not always easy. Instead, the use of a mixture of data satellite or aerial photography underlays, digitized Soviet-era topographic maps, hazard shapefiles and digital elevation models allow DDG to get an idea of the location of a minefield in relation to the terrain and surrounding natural and physical features before sending in a survey team. QGIS plugins add useful capabilities, like the ability to visualise terrain in 3D. The attached screenshot above made using the plugin Qgis2threejs shows an area just south of the Darulaman Palace in Kabul, with active minefields (along the ridgelines on the left) shown in red over a Soviet topographic raster layer combined with SRTM data. Minefields already cleared show as light green.
+Dane geoprzestrzenne są najbardziej przydatne na etapach planowania i rozpoznania. W Afganistanie problemy z bezpieczeństwem i trudny teren sprawiają, że ponowne rozpoznanie znanych miejsc w terenie nie zawsze jest łatwe. Zamiast tego połączenie podkładów ze zdjęć satelitarnych lub lotniczych, zdigitalizowanych map topograficznych z czasów radzieckich, plików Shapefile z obszarami niebezpiecznymi oraz numerycznych modeli terenu pozwala DDG zorientować się w położeniu pola minowego względem terenu oraz otaczających obiektów naturalnych i antropogenicznych przed wysłaniem zespołu rozpoznawczego. Wtyczki QGIS dodają przydatne możliwości, takie jak wizualizacja terenu w 3D. Zamieszczony powyżej zrzut ekranu, wykonany przy użyciu wtyczki Qgis2threejs, przedstawia obszar tuż na południe od pałacu Darulaman w Kabulu. Na radzieckiej topograficznej warstwie rastrowej połączonej z danymi SRTM zaznaczono na czerwono nadal zaminowane pola minowe (wzdłuż grzbietów po lewej stronie). Pola minowe już rozminowane zaznaczono na jasnozielono.
 
-![Active hazardous areas shown in red. Hazardous areas already cleared show as light green.](afghanistan2.jpg)
+![Obszary nadal niebezpieczne zaznaczono na czerwono. Obszary już oczyszczone z niebezpiecznych pozostałości zaznaczono na jasnozielono.](afghanistan2.jpg)
 
-Kabul University's campus is still contaminated with suspected hazardous areas thought to comprise of air-dropped bombs or similar ordnance. While not posing any immediate threat to students or staff, these hazards will require eventual clearance to allow future construction within an educational institution vital to Afghanistan's future development. The hazards are also notable as among the last significant remaining hazardous areas in the Kabul metropolitan area. By using QGIS to combine the hazard polygons from earlier surveys with highly accurate aerial photography provided by the USGS, discrepancies can be noted e.g. where the polygons do not match the shape of the buildings, as evident in the northwest part of the campus which can direct survey teams to places to first conduct a more accurate re-survey.
+Na terenie kampusu Uniwersytetu Kabulskiego nadal znajdują się obszary podejrzewane o obecność bomb lotniczych lub podobnych środków bojowych. Choć nie stanowią one bezpośredniego zagrożenia dla studentów ani pracowników, trzeba będzie je ostatecznie oczyścić, aby umożliwić przyszłe prace budowlane na terenie uczelni o kluczowym znaczeniu dla przyszłego rozwoju Afganistanu. Obszary te zasługują również na uwagę jako jedne z ostatnich pozostałych większych obszarów niebezpiecznych w aglomeracji kabulskiej. Łącząc w QGIS poligony obszarów niebezpiecznych z wcześniejszych rozpoznań z bardzo dokładnymi zdjęciami lotniczymi udostępnionymi przez USGS, można zauważyć rozbieżności, np. tam, gdzie poligony nie odpowiadają kształtom budynków, co widać w północno-zachodniej części kampusu. Może to wskazać zespołom rozpoznawczym miejsca, w których w pierwszej kolejności należy przeprowadzić ponowne, dokładniejsze rozpoznanie.
 
 QGIS dobrze współpracuje również z danymi zbieranymi podczas prac terenowych za pomocą ręcznych odbiorników GPS firmy Garmin, co pozwala tworzyć mapy rozminowania z lokalizacjami znalezionych i zniszczonych min.
 

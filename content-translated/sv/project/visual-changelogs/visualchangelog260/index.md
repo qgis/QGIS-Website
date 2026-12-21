@@ -4,198 +4,198 @@ draft: false
 releaseDate: '2014-10-31'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 2.6
+title: Ändringslogg för QGIS 2.6
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.6{#changelog26 }
-Release date: 2014-10-31
+# Ändringslogg för QGIS 2.6{#changelog26 }
+Utgivningsdatum: 2014-10-31
 
-Change log for the next release of QGIS 2.6.0. We have added many new features, tweaks and enhancements to make the most popular Free desktop GIS even more feature filled and useful.
+Ändringslogg för nästa utgåva av QGIS, 2.6.0. Vi har lagt till många nya funktioner och gjort justeringar och förbättringar för att göra det populära fria GIS-programmet för skrivbordet ännu mer mångsidigt och användbart.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+När nya funktioner läggs till i programvara kan också nya fel uppstå. Om du stöter på problem med denna utgåva kan du registrera dem [i QGIS felrapporteringssystem](http://hub.qgis.org).
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som frivilligt lägger ned tid och arbete eller finansierar sådana insatser.
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-Tii sist vill vi tacka alla officiella sponsorer för deras ovärderliga finansiella bidrag till detta projekt:
-- **GOLD Sponsor: Asia Air Survey, Japan** <http://www.asiaairsurvey.com/>
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.eschenlaub.de/)
+Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
+- **Guldsponsor: Asia Air Survey, Japan** <http://www.asiaairsurvey.com/>
+- Silversponsor: [Sourcepole AG, Schweiz](http://www.sourcepole.com/)
+- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Bronssponsor: [Lutra Consulting, Storbritannien](http://www.lutraconsulting.co.uk/)
+- Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
+- Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
+- Bronssponsor: [www.openrunner.com, Frankrike](http://www.openrunner.com)
+- Bronssponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Tyskland](http://www.eschenlaub.de/)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become an official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag till projektet finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell projektsponsor kan du läsa mer på vår [sponsringssida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Sponsringen hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning.
 
-If you enjoy using QGIS, please consider making a donation to support the project - either [financial](https://qgis.org/en/site/getinvolved/donations.html) or of [your time and skills](https://qgis.org/en/site/getinvolved/index.html)! Lastly we would like to also take a moment to encourage you to fund a [special campaign](http://blog.vitu.ch/10102014-1046/crowdfunding-initiative-automated-testing) by one of our QGIS developers to get a working test suite for QGIS so that we can improve out quality assurance process and deliver you the best possible releases.
+Om du tycker om att använda QGIS får du gärna stödja projektet med ett [ekonomiskt bidrag](https://qgis.org/en/site/getinvolved/donations.html) eller genom att bidra med [tid och kunskap](https://qgis.org/en/site/getinvolved/index.html)! Vi vill också uppmuntra dig att stödja en utvecklares [särskilda insamling](http://blog.vitu.ch/10102014-1046/crowdfunding-initiative-automated-testing) för en fungerande testsvit för QGIS. Det skulle förbättra kvalitetssäkringen och hjälpa oss att leverera så bra utgåvor som möjligt.
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
 
 {{<table-of-contents >}}
 ## Allmänt
-### Feature: Project filename in properties
-You can now see the full path for the QGIS project file in the project properties dialog.
+### Funktion: Projektfilnamn i egenskaperna
+Du kan nu se hela sökvägen till projektfilen för QGIS i dialogrutan för projektegenskaper.
 
 ![](images/entries/8662dc4a69298f603dd9038d1199ab16fd25f786.webp)
-### Feature: Allow removing last point while measuring via del/backspace keys
-Now when you are measuring areas and distances, you can remove unwanted vertices from your measurement line using the delete or backspace keys.
+### Funktion: Ta bort sista mätpunkten med Delete eller Backspace
+När du mäter areor och avstånd kan du nu ta bort oönskade hörn från mätlinjen med Delete eller Backspace.
 
 ![](images/entries/ed471908937cb068e2f004e7b3311f2bdf307042.webp)
-### Feature: select related feature on the canvas from the relation reference widget
-### Feature: Editor widgets
-We have made a number of improvements to the editor widgets:
-- new edit widget for date/time capable of setting null dates
-- filter line edit
-- Proper handling of NULL values for edit widgets
-- Photo widget preserves NULL value
-- Web widget preserves NULL value
-- Attribute table can distinguish between 0 and NULL
-- Add suffix support for range widget
+### Funktion: Markera relaterat objekt på kartduken från relationsreferenswidgeten
+### Funktion: Redigeringswidgetar
+Vi har gjort flera förbättringar av redigeringswidgetarna:
+- ny datum-/tid-widget som kan ange null-datum
+- filtertextrad
+- Korrekt hantering av NULL-värden i redigeringswidgetar
+- Fotowidgeten bevarar NULL-värdet
+- Webbwidgeten bevarar NULL-värdet
+- Attributtabellen kan skilja mellan 0 och NULL
+- Stöd för suffix i intervallwidgeten
 
 ![](images/entries/78fd27b2cf736f37bdf97694a5018f29c609c6cb.webp)
-### Feature: Optionally use just a subset of fields from the joined layer
-You can now use just a subset of related fields when creating a vector join.
+### Funktion: Använd vid behov bara en delmängd av fälten från det kopplade lagret
+Du kan nu använda en delmängd av de relaterade fälten när du skapar en vektorkoppling.
 
 ![](images/entries/14023cf2ee768960d9c4a43da6e2a1624d10b3c3.webp)
-### Feature: Expression field (virtual fields)
-Sometimes you want to have an attribute that is calculated and that is always \'fresh\' - reflecting the current state of the feature properties. Now you can add virtual fields to your table which are based on an expression.
+### Funktion: Uttrycksfält (virtuella fält)
+Ibland behövs ett beräknat attribut som alltid är aktuellt och återspeglar objektets nuvarande egenskaper. Nu kan du lägga till virtuella fält i tabellen som bygger på ett uttryck.
 
 ![](images/entries/5fe53ad54b8d0cf8b7a22b90e733a421bb929506.webp)
-### Feature: Actions can now have an associated icon
-When creating a custom action for a vector layer, you can now define an icon to be used for the action too.
+### Funktion: Åtgärder kan nu ha en ikon
+När du skapar en egen åtgärd för ett vektorlager kan du nu också ange en ikon för åtgärden.
 
 ![](images/entries/e7bd5b306e3a72cc111a81f86a053b42679aa2f8.webp)
-### Feature: Additional expressions types and options
-- Allow using `+` for string concatenation.
-- New keyword: `attribute( feature, attribute_name )` - gets the specified attribute from a feature.
-- New keyword: `$currentfeature` - returns the current feature.
-- New keyword: `$atlasfeature` - returns the atlas feature.
-- New keyword: `getFeature` - gets a matching feature from a layer.
+### Funktion: Ytterligare uttryckstyper och alternativ
+- Tillåt `+` för sammanfogning av strängar.
+- Nytt nyckelord: `attribute( feature, attribute_name )` – hämtar det angivna attributet från ett objekt.
+- Nytt nyckelord: `$currentfeature` – returnerar det aktuella objektet.
+- Nytt nyckelord: `$atlasfeature` – returnerar atlasobjektet.
+- Nytt nyckelord: `getFeature` – hämtar ett matchande objekt från ett lager.
 
 ![](images/entries/e2e079bec87be65ccc97055251fc2544be91aaab.webp)
-### Feature: Classes within graduated and categorised renderers can be toggled
-You can now choose to disable certain classes in graduated and categorised renderers without actually removing them.
+### Funktion: Klasser i graderade och kategoriserade renderare kan aktiveras och inaktiveras
+Du kan nu inaktivera vissa klasser i graderade och kategoriserade renderare utan att ta bort dem.
 
 ![](images/entries/84d11c6d978775d92f6a1902092795735d1f32b3.webp)
-### Feature: Legend improvements
-The second phase of the legend / table of contents overhaul has been completed. This includes:
-- API cleanup (for developers)
-- Visibility groups of map layers in layer tree. This new toolbar button allows quick changes between the groups of layers that should be visible.
-- Ability to manage layer groups from the legend toolbar
-- The new legend filter option on the legend toolbar will remove legend items for any classes which are not currently in the view extent. This is an awesome improvement as it ensures that your map legend does not contain entries for items not currently in the map view. It is available in the main map legend and in map composer and for WMS layers.
-- Rule-based renderer legends can now be displayed in a pseudo-tree
+### Funktion: Förbättrad teckenförklaring
+Den andra fasen av omarbetningen av teckenförklaringen och innehållsförteckningen är klar. Den omfattar:
+- Rensning av API:t (för utvecklare)
+- Synlighetsgrupper för kartlager i lagerträdet. Den nya knappen i verktygsfältet gör det snabbt att växla mellan grupper av synliga lager.
+- Hantera lagergrupper från verktygsfältet för teckenförklaringen
+- Det nya filtret i teckenförklaringens verktygsfält tar bort poster för klasser som inte finns inom den aktuella kartvyn. Teckenförklaringen innehåller då inga poster för objekt som inte syns på kartan. Funktionen finns i kartans huvudsakliga teckenförklaring, i kartutläggaren och för WMS-lager.
+- Teckenförklaringar för regelbaserad rendering kan nu visas som ett pseudoträd
 
 ![](images/entries/363048a7d08ac76d35463abbef514c65031922e7.webp)
-## Datakällor
-### Feature: DXF export improvements
-- tree view and attribute selection for layer assigment in dialog
-- support fill polygons/HATCH
-- represent texts as MTEXT instead of TEXT (including font, slant and weight)
-- support for RGB colors when there\'s no exact color match
-- använder AutoCAD 2000 DXF (R15) istället för R12
-- remove R18 test methods
+## Dataleverantörer
+### Funktion: Förbättrad DXF-export
+- Trädvy och attributval för lagertilldelning i dialogrutan
+- stöd för polygonfyllningar/HATCH
+- återge text som MTEXT i stället för TEXT (inklusive typsnitt, lutning och vikt)
+- stöd för RGB-färger när en exakt färgmatchning saknas
+- Använd AutoCAD 2000 DXF (R15) i stället för R12
+- Ta bort testmetoder för R18
 
 ![](images/entries/4f615505e3fd6ec0b619278e42ecc5a3e79ac827.webp)
-## Kartkomponerare
-### Feature: Control over hiding print composer items from prints/exports
-We have added a checkbox and data defined button for controlling whether an item is excluded from composer exports/printouts. If the item is unchecked it will be visible at composition design time only.
+## Kartlayout
+### Funktion: Styr döljning av layoutobjekt vid utskrift och export
+Vi har lagt till en kryssruta och en knapp för datadefiniering som styr om ett element ska uteslutas från export och utskrift i kartutläggaren. Om rutan inte är markerad visas elementet bara när du utformar layouten.
 
 ![](images/entries/f334447d13ee49a6c4c5cb4322e3f12824643416.webp)
-### Feature: Control over page printing for empty composer frames
-For table or HTML frames, a checkbox now controls whether the containing page should be exported when the frame is empty.
+### Funktion: Styr sidutskrift för tomma layoutramar
+För tabell- och HTML-ramar styr en kryssruta nu om sidan ska exporteras när ramen är tom.
 
 ![](images/entries/1500ba6abdf5b314c760ebfc63e460731dcc5110.webp)
-### Feature: Item tree panel
-The item tree panel in the map composer allows for selection of items, hiding/showing items, toggling lock status of items and double-clicking to edit item id. You can also use drag and drop to reorder items.
+### Funktion: Panel med objektträd
+Panelen med elementträdet i kartutläggaren låter dig markera element, dölja och visa dem samt låsa och låsa upp dem. Dubbelklicka för att redigera elementets id. Du kan också dra och släppa elementen för att ändra ordningen.
 
 ![](images/entries/52b70bdf87d21a13c00798458bab6347dddd7910.webp)
-### Feature: More control over appearance of composer arrow/line items
-- Lines can be styled using line symbol style dialog
-- Arrow head fill and outline colors can be user defined
-- Arrow head outline width can be user defined
+### Funktion: Mer kontroll över pilar och linjer i utskriftslayouten
+- Linjer kan formges i dialogrutan för linjesymboler
+- Fyllnings- och konturfärger för pilspetsar kan anges av användaren
+- Konturbredden för pilspetsar kan anges av användaren
 
 ![](images/entries/49757b3cc09839edb8af38f1cb1317458f279110.webp)
-### Feature: Data defined control of composer items
-Many properties of composer items can now be controlled using data binding. These include:
-- Transparency and blend mode.
-- Elementrotation.
-- Map scale, extents and rotation.
-- Atlas feature margin.
-- Item size and position.
-- Page size, orientation and number of pages.
+### Funktion: Datadefinierad styrning av layoutobjekt
+Många egenskaper hos layoutobjekt kan nu styras med databindning. Dessa omfattar:
+- Opacitet och blandningsläge.
+- Elementets rotation.
+- Kartskala, utbredning och rotation.
+- Marginal för atlasobjekt.
+- Objektstorlek och position.
+- Sidstorlek, orientering och antal sidor.
 
 ![](images/entries/9f321489cd9c90eb4d66e577680fc5467756e58e.webp)
-### Feature: Composer images can be specifed as remote URLS
-Picture items in the map composer now support remote urls as a picture source. This source can also be data defined.
+### Funktion: Ange layoutbilder med externa webbadresser
+Bildobjekt i kartlayouten stöder nu externa webbadresser som bildkälla. Källan kan också anges med data.
 
 ![](images/entries/05cd7008c231df3b3af874753b840669a605cb0f.webp)
-### Feature: Composer Table improvements
-- You can now set table header and content font colors.
-- Tables can now be split across multiple frames, allowing their content to be distributed over columns or over different pages.
-- Added option show headers on first frame, all frames, or no frames.
-- Allow manual control of column widths.
-- New options for table source, including current atlas feature and child features from a relation.
-- Choice of behaviour for empty tables, include hiding the entire table, showing empty cells, or displaying a set message in the table body.
-- Added a checkbox to filter table features to those which intersect the current atlas feature.
-- Added checkbox to remove duplicate rows from table.
+### Funktion: Förbättrade tabeller i utskriftslayouten
+- Du kan nu ange teckenfärger för tabellrubriker och tabellinnehåll.
+- Tabeller kan nu delas över flera ramar så att innehållet fördelas över kolumner eller olika sidor.
+- Nytt alternativ för att visa rubriker i första ramen, alla ramar eller inga ramar.
+- Ange kolumnbredder manuellt.
+- Nya alternativ för tabellkälla, däribland aktuellt atlasobjekt och underordnade objekt i en relation.
+- För tomma tabeller kan du dölja hela tabellen, visa tomma celler eller visa ett angivet meddelande i tabellkroppen.
+- En kryssruta har lagts till för att filtrera tabellobjekten till dem som skär det aktuella atlasobjektet.
+- En kryssruta har lagts till för att ta bort dubblerade rader ur tabellen.
 
-Note that tables in existing projects are not automatically updated to the new table format which supports these features, and tables must be readded to a composition for the new settings to appear.
+Observera att tabeller i befintliga projekt inte automatiskt uppdateras till det nya tabellformatet med stöd för dessa funktioner. Du måste lägga till tabellerna på nytt i layouten för att de nya inställningarna ska visas.
 
 ![](images/entries/9ccb75b2110daf0c95a3fba31ac18144c1345f0e.webp)
-### Feature: Composer improvements
-The map composer (used to prepare printable map compositions) has received a number of improvements in QGIS 2.6.
-- You can now change the secondary fill color for scalebars
-- Holding shift while drawing line/arrow items constrains drawing to horizontal, vertical or 45 degree angles
-- Holding shift while drawing other new items constrains them to squares, holding alt causes item to be drawn from the center
-- Right click no longer locks/unlocks items, this is now handled by the new items panel. Locked items can no longer be selected from the composer canvas, allowing for interaction with items below them.
-- Holding alt while pressing cursor keys results in a 1px movement for items
-- Removed the destructive \'Load from template\' menu item, replace with a new non-destructive \'Add items from template\' action
+### Funktion: Förbättringar i kartutläggaren
+Kartlayouten, som används för att förbereda utskrivbara kartor, har fått flera förbättringar i QGIS 2.6.
+- Du kan nu ändra den sekundära fyllningsfärgen för skalstockar
+- Om du håller ned Skift när du ritar linjer eller pilar begränsas ritningen till horisontella, vertikala eller 45 graders vinklar
+- Om du håller ned Skift när du ritar andra nya objekt begränsas de till kvadrater. Med Alt nedtryckt ritas objektet från mitten
+- Högerklick låser och låser inte längre upp element. Det sköts nu i den nya elementpanelen. Låsta element kan inte längre markeras i kartutläggarens arbetsyta, vilket gör det möjligt att arbeta med elementen under dem.
+- Med Alt nedtryckt flyttar piltangenterna objekten en pixel i taget
+- Det gamla alternativet för att läsa in från mall ersätts av åtgärden Lägg till objekt från mall, som bevarar befintliga objekt
 
 ![](images/entries/a7267ed637121bc9be70c5fa0afd2a63f9790bc7.webp)
-### Feature: Improved item snapping
-Snapping thresholds are now set in pixels, allowing for finer movement and resizing of items when zoomed in to a composition. Items within a group are no longer used for auto snap lines.
+### Funktion: Förbättrad snäppning av objekt
+Tröskelvärdena för snäppning anges nu i pixlar, vilket ger finare kontroll när du flyttar och ändrar storlek på element i en inzoomad layout. Element i en grupp används inte längre för automatiska snäpplinjer.
 
 ![](images/entries/8e43479380c28942345f3d9500dd956bd13f43e8.webp)
-### Feature: Multiple overviews for a map item
-Sometimes it is useful to be able to show more than one overview frame for a map frame. For example if you want to show where your map is in local, regional and global context, using multiple overview maps can help you to achieve this. As of QGIS 2.6 you can now achieve this by assigning as many maps as you like to the \'overview\' role in your composition.
+### Funktion: Flera översikter för ett kartobjekt
+Ibland behövs flera översiktsramar för en kartvy, till exempel för att visa var kartan ligger lokalt, regionalt och globalt. Från QGIS 2.6 kan du göra detta genom att ge valfritt antal kartor rollen \"översikt\" i layouten.
 
 ![](images/entries/88b55cc5f5e7cfb62486fe3b4867b7133ae66953.webp)
-### Feature: HTML item improvements
-There are a number of useful new options for the HTML composer item:
-- Option for manual entry of HTML source
-- QGIS expressions within HTML source can be evaluated prior to rendering HTML content
-- Data defined URL for HTML source
-- Allow for creating a user stylesheet to override HTML styles
+### Funktion: Förbättrade HTML-objekt
+HTML-objektet i utskriftslayouten har fått flera användbara alternativ:
+- Alternativ för att ange HTML-källan manuellt
+- QGIS-uttryck i HTML-källan kan utvärderas innan HTML-innehållet renderas
+- Datadefinierad webbadress för HTML-källan
+- Skapa en egen stilmall som åsidosätter HTML-stilar
 
 ![](images/entries/7ed388f0c775b738648b2bd6eb6be0a75fa5816a.webp)
-### Feature: Composer map grid improvements
-- You can now have multiple grids with different properties.
-- You can mix reprojected grids and Lat/Long grids.
-- You can use standard QGIS symbology grid lines etc.
-- There is a new frame/annotations only grid style. Selecting this style causes only the frame and annotations to be drawn, with no grid lines or other markings over the map.
-- There are now options for controlling which side of a map item the frame is drawn on.
-- There are new tick styles for frames, with inner ticks, outer ticks and both inner and outer tick options.
-- We have made improvements to grid annotations, including many new formats for annotations.
-- Grid annotations now use the typographically correct prime and double prime symbols for grid annotations.
+### Funktion: Förbättrade rutnät i layoutkartor
+- Du kan nu ha flera rutnät med olika egenskaper.
+- Du kan blanda omprojicerade rutnät och latitud-/longitudrutnät.
+- Du kan använda vanliga QGIS-symbollinjer för rutnätet.
+- En ny rutnätsstil visar endast ram och koordinatetiketter. Med den stilen ritas inga rutnätslinjer eller andra markeringar över kartan.
+- Det finns nu alternativ för att styra på vilken sida av kartobjektet ramen ritas.
+- Ramar har nya markeringstyper med markeringar på insidan, utsidan eller båda sidor.
+- Vi har förbättrat rutnätsannoteringarna och lagt till många nya format.
+- Rutnätsannoteringar använder nu de typografiskt korrekta tecknen för prim och dubbelprim.
 
 ![](images/entries/eeb61d7da3d3f95283b1bb47545cbdff9cc334ae.webp)
-## Geobearbetning
-### Feature: On-line collection of models and scripts
-Models and scripts can be downloaded from the online collection and installed directly from the Processing interface. The collection will be expanded with new scripts and models provided by Processing users.
+## Bearbetning
+### Funktion: Samling av modeller och skript på nätet
+Modeller och skript kan hämtas från nätets samling och installeras direkt från bearbetningsgränssnittet. Samlingen kommer att utökas med nya skript och modeller från användare av bearbetningsverktyget.
 
 ![](images/entries/23e357ca0e559a33a7872206b306c0b1fbdb4b7d.webp)
-### Feature: New modeler implementation
-The modeler has been rewritten, and now provides extra functionality such as allowing nested models with no depth limit. Models are now stored as JSON files. Backwards compatibility is kept, so all models can still be used. You can also now drag and drop items from the inputs and algorithms onto the modeler graph.
+### Funktion: Ny implementation av modellverktyget
+Modellredigeraren har skrivits om och har fått fler funktioner, bland annat stöd för nästlade modeller utan djupbegränsning. Modeller lagras nu som JSON-filer. Bakåtkompatibiliteten har behållits så att alla modeller fortfarande kan användas. Du kan också dra och släppa objekt från indata och algoritmer till modellredigerarens diagram.
 
 ![](images/entries/72bb8beaf97133424d1e68da67ae6fe79ea6faf6.webp)
-## Programmability
-### Feature: API changes for QGIS widgets
-In order to normalise the naming of QGIS widgets, some minor API changes have been made. Almost all edit widgets were renamed by adding \"Wrapper\" at the end of their names. In particular this concerns:
+## Programmerbarhet
+### Funktion: API-ändringar för QGIS-widgetar
+För att normalisera namngivningen av QGIS-komponenter har några mindre API-ändringar gjorts. Nästan alla redigeringskomponenter har bytt namn genom att \"Wrapper\" lagts till sist i namnet. Det gäller särskilt följande:
 - QgsCheckboxWidget -\> QgsCheckboxWidgetWrapper
 - QgsClassificationWidget -\> QgsClassificationWidgetWrapper
 - QgsColorWidget -\> QgsColorWidgetWrapper
@@ -212,70 +212,70 @@ In order to normalise the naming of QGIS widgets, some minor API changes have be
 - QgsWebviewWidget -\> QgsWebviewWidgetWrapper
 
 ## QGIS Server
-### Feature: Enhancements of searching with GetFeatureInfo request
+### Funktion: Förbättrad sökning med GetFeatureInfo
 <https://github.com/qgis/QGIS/commit/8888c5f0c0e0ffdf23453a20addf6abaf125845d>
-### Feature: Add a precision setting for GetFeatureInfo geometry attributes
-## Symbologi
-### Feature: Better random colour choice
-We have improved the random colour algorithm for classified renderer so that the colours generated are more visually distinct from each other.
+### Funktion: Lägg till en precisionsinställning för geometrattribut i GetFeatureInfo
+## Symbolik
+### Funktion: Bättre slumpmässigt färgval
+Vi har förbättrat algoritmen för slumpmässiga färger i den klassificerade renderaren så att färgerna som skapas skiljer sig tydligare från varandra.
 
 ![](images/entries/ec29c9d6eb23d01b4dbbae32a6e20fe0b1f48198.webp)
-### Feature: Symbology user interface improvements
-- Where possible, properties of symbol layer are maintained when changing symbol layer type.
-- Added an edit button for shapeburst and gradient color ramps.
-- Automatic update of label and neighboring ranges boundaries.
-- Classes are automatically converted from categorised and graduated classes when switching to rule based renderer.
-- Added units and number of decimal places to graduated renderer labels.
-- Improved responsiveness to changes in color ramp, inverted colour ramp, and other options in GUI.
-- Retain symbol when switching between simple, graduated, categorized, and other renderers.
-- Improved labelling of StdDev calculation mode.
+### Funktion: Förbättrat gränssnitt för symbolik
+- När du byter typ av symbollager behålls lagrets egenskaper där det är möjligt.
+- En redigeringsknapp för formtoningar och färgtoningar har lagts till.
+- Automatisk uppdatering av etiketter och gränser mellan angränsande intervall.
+- Klasser från kategoriserade och graderade renderare omvandlas automatiskt när du byter till regelbaserad rendering.
+- Enheter och antal decimaler har lagts till för den graderade renderarens etiketter.
+- Gränssnittet reagerar snabbare på ändringar av färgtoning, inverterad färgtoning och andra alternativ.
+- Behåll symbolen när du växlar mellan enkel, graderad, kategoriserad och annan rendering.
+- Förbättrad etikettering av beräkningsläget StdDev.
 
 ![](images/entries/08305d5131c28c45b400662267ff0d174ef9c8ce.webp)
 ## Användargränssnitt
-### Feature: Syntax highlighting code editor
-For python script editors, expression builder, filter window, composer HTML and CSS editors
+### Funktion: Kodredigerare med syntaxmarkering
+För Python-skriptredigerare, uttrycksbyggaren, filterfönstret samt HTML- och CSS-redigerarna i layouten
 
 ![](images/entries/54b470a064d65d6d65aa66a8feece43ba8cbf6c4.webp)
-### Feature: Color palettes
-You can now define your own custom color palettes for use in QGIS.
-- Custom user global color palette (in options dialog).
-- Per project color palette (in project properties dialog).
-- Colors are shown in color button menus and new color picker dialog.
-- You can import/export colors to a GPL palette file.
+### Funktion: Färgpaletter
+Du kan nu definiera egna färgpaletter för QGIS.
+- Egen global användarpalett (i dialogrutan med alternativ).
+- Färgpalett per projekt (i dialogrutan för projektegenskaper).
+- Färger visas i färgknapparnas menyer och i den nya färgväljaren.
+- Du kan importera och exportera färger till en GPL-palettfil.
 
 ![](images/entries/a156f408d7a87fc930095c8fd68e9fba0fc0a817.webp)
-### Feature: New color picker dialog
-There is a new custom QGIS color picker dialog. Features include:
-: - Sliders for hue, saturation, value, red, green, blue color components.
-  - Alpha slider.
-  - Option to copy/paste html color codes (in a variety of formats).
-  - Before/after color preview, with alpha preview.
-  - Interactive 2D color ramp widget.
-  - Hue wheel/triangle widget.
-  - Editable color palettes, including the ability to create new palettes and import/export colors to a GPL palette file.
-  - Live color sampler with option to sample over a set radius (OS support dependant).
-  - Supports interaction with other apps via drag and drop of colors (OS support dependant).
-  - Option to disable the dialog and use the native picker dialog instead.
+### Funktion: Ny färgväljardialog
+QGIS har en ny egen dialogruta för färgval. Den innehåller bland annat:
+: - Reglage för nyans, mättnad, ljushet samt rött, grönt och blått.
+  - Alfareglage.
+  - Alternativ för att kopiera och klistra in HTML-färgkoder i olika format.
+  - Förhandsvisning av färgen före och efter ändring, inklusive alfa.
+  - Interaktiv widget för tvådimensionell färggradient.
+  - Widget med nyanshjul och triangel.
+  - Redigerbara färgpaletter med möjlighet att skapa nya och importera och exportera färger till GPL-palettfiler.
+  - Direkt färgprovtagning med valfri radie, beroende på operativsystemets stöd.
+  - Stöd för att dra och släppa färger till och från andra program, beroende på operativsystemets stöd.
+  - Alternativ för att inaktivera dialogrutan och i stället använda den inbyggda färgväljaren.
 
 ![](images/entries/7189c0fe2d1ff3fdc63c531a02f74b5d32b70bfd.webp)
-### Feature: Single select feature tool merged into select by rectangle
-We have merged the single selection tool into the rectangle tool. If you want to select a single feature, simply enable the rectangle tool and then single click (rather than dragging a rectangle) a feature.
+### Funktion: Verktyget för att markera ett enskilt objekt har slagits samman med rektangelverktyget
+Verktyget för enskild markering har slagits samman med rektangelverktyget. För att markera ett enda objekt aktiverar du rektangelverktyget och klickar på objektet i stället för att dra en rektangel.
 
 ![](images/entries/f8a68fcdfcaa59e6162185acb5c92edb9145c881.webp)
-### Feature: Add layer to map canvas behaviour
-In many of QGIS\' dialogs that generate a new layer, the \'Add layer to map canvas\' checkbox is now checked by default so that the new layer automatically gets added to the map.
+### Funktion: Ändrat beteende när lager läggs till i kartvyn
+I många av QGIS dialogrutor för att skapa lager är kryssrutan \"Lägg till lager i kartvyn\" nu markerad som standard. Det nya lagret läggs då automatiskt till på kartan.
 
 ![](images/entries/f36f5912d2422a439d67b1a743fe81588e709dfb.webp)
-### Feature: Add icon size 48 and 64
-For those using QGIS on touch devices (or if you just like big, chunky icons), you can now set the icons up to 64 x 64 pixels in size.
+### Funktion: Ikonstorlekarna 48 och 64 pixlar
+För dig som använder QGIS på en pekskärm eller föredrar stora ikoner går det nu att ange ikonstorlekar upp till 64 × 64 pixlar.
 
 ![](images/entries/3be3f51da2f54a8395f054f757f9fae1948a6103.webp)
-### Feature: New colour buttons
-This is probably one of the most useful new features in QGIS 2.6 -especially if you are involved a lot in cartography work. The colour button used everywhere in QGIS has been enhanced, with drop down menus, colour swatches, default colours, etc. Click on the drop down item to the right of the colour button to see the quick options. Click on the button to the left of the colour widget to see a standard colour chooser dialog.
+### Funktion: Nya färgknappar
+En av de mest användbara nyheterna i QGIS 2.6 för kartografiskt arbete är den förbättrade färgknappen, som används genomgående i QGIS. Den har nu rullgardinsmenyer, färgrutor, standardfärger med mera. Klicka på rullgardinsmenyn till höger om färgknappen för snabblalternativen. Klicka på knappen till vänster för att öppna den vanliga dialogrutan för färgval.
 
 ![](images/entries/54c211513bc86d00a5bce01a17476481937e0fbe.webp)
-### Feature: Context menu for identify tool
-When using the identify tool, you can now right click on the canvas to use the identify tool in context mode. In the menu that appears you can define which feature types you wish to identify (all all if you like).
+### Funktion: Snabbmeny för identifieringsverktyget
+När du använder identifieringsverktyget kan du nu högerklicka i kartvyn för att använda det i kontextläge. I menyn som visas kan du välja vilka objekttyper du vill identifiera, även alla på en gång.
 
 ![](images/entries/c395c2ce4964826458a721a8a3f89cb7dc2853b5.webp)
 

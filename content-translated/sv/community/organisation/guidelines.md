@@ -10,144 +10,132 @@ type: page
 ---
 {{<content-start >}}
 
-QGIS Trademark and brand guidelines
+Riktlinjer för QGIS varumärke och grafiska profil
 =
-We’re thrilled that you want to refer to either the QGIS project or the QGIS.ORG association and sincerely appreciate your help in spreading the word.
+Vi är glada att du vill hänvisa till QGIS-projektet eller föreningen QGIS.ORG och uppskattar verkligen din hjälp med att sprida informationen.
 
-This page aims to provide you with all the information and resources you need to correctly use the QGIS brand assets.
+Den här sidan ger dig den information och de resurser du behöver för att använda QGIS varumärkesmaterial korrekt.
 
-**Trademark Goals:** Our main aim is to encourage those who do business using QGIS name and logo to:
-* not misrepresent or bring disrepute to the QGIS project
-* not present the QGIS project as their own work
-* participate actively in the project and help us to improve QGIS
+**Varumärkesmål:** Vi vill framför allt uppmuntra dem som använder QGIS namn och logotyp i sin verksamhet att
+* inte ge en missvisande bild av QGIS-projektet eller skada dess anseende
+* inte framställa QGIS-projektet som sitt eget arbete
+* delta aktivt i projektet och hjälpa oss att förbättra QGIS
 
-**Trademark Protection:** The QGIS name and logo are protected under European law from unauthorized and confusing uses of the trademark. You can find our trademark information at [EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222).
+**Varumärkesskydd:** QGIS namn och logotyp skyddas enligt europeisk lag mot otillåten och förväxlingsbar användning av varumärket. Information om vårt varumärke finns hos [EUIPO](https://euipo.europa.eu/eSearch/#details/trademarks/017228222).
 
-QGIS trademarks, service marks, logos and designs, as well as other works of authorship that are eligible for copyright protection (collectively termed “Marks”) are valuable assets that QGIS.ORG needs to protect. QGIS.ORG does not permit all uses of QGIS Marks. QGIS.ORG provides these Trademark Usage Guidelines (“Guidelines”) to assist you in properly using our Marks in the specific cases that we do permit. The strength of our Marks depends, in part, upon consistent and appropriate use. We ask that you properly use and credit our Marks in accordance with these Guidelines. We reserve the right to change these Guidelines at any time solely at our discretion.
+QGIS varumärken, tjänstemärken, logotyper och utformningar samt andra verk som kan omfattas av upphovsrätt (gemensamt kallade ”kännetecken”) är värdefulla tillgångar som QGIS.ORG behöver skydda. QGIS.ORG tillåter inte all användning av QGIS kännetecken. QGIS.ORG tillhandahåller dessa riktlinjer för varumärkesanvändning (”riktlinjerna”) som hjälp för att använda kännetecknen korrekt i de särskilda fall vi tillåter. Kännetecknens styrka beror delvis på att de används konsekvent och korrekt. Vi ber dig använda och ange våra kännetecken enligt riktlinjerna. Vi förbehåller oss rätten att när som helst ändra riktlinjerna efter eget gottfinnande.
 
-These Guidelines should be followed along with all QGIS’s rules and policies, posted on QGIS.ORG website or otherwise.
+Dessa riktlinjer ska följas tillsammans med alla QGIS regler och policyer som publicerats på QGIS.ORG eller på annat håll.
 ## Användargrupper
-QGIS.ORG permits official [QGIS user groups]({{< ref "/community/groups" >}}), to modify the QGIS logo and use the modified QGIS logo for non-commercial communications and projects. This permission is subject to continued compliance with these Guidelines, QGIS Trademark Guidelines and all other rules and policies. QGIS reserves the right to cancel or change this permission at any time at its sole discretion. If you would like to use a modified version of the QGIS logo, please submit your artwork for approval at trademark@qgis.org. Upon approval, you will receive a license agreement to sign before you may begin using the artwork.
+QGIS.ORG tillåter officiella [QGIS-användargrupper]({{< ref "/community/groups" >}}) att ändra QGIS-logotypen och använda den ändrade logotypen i icke-kommersiell kommunikation och verksamhet. Tillståndet förutsätter fortsatt efterlevnad av dessa riktlinjer, QGIS varumärkesriktlinjer och alla övriga regler och policyer. QGIS förbehåller sig rätten att när som helst ändra eller återkalla tillståndet efter eget gottfinnande. Om du vill använda en ändrad version av QGIS-logotypen ska du skicka originalbilden för godkännande till trademark@qgis.org. När den har godkänts får du ett licensavtal att underteckna innan du får börja använda bilden.
 
-QGIS.ORG also permits official user groups, to register a QGIS Top Level Domain (e.g. qgis.ch, qgis.dk etc.) according to the rules further down in this document.
-## Examples of use that do not require permission
-In cases of fair use, you may use or refer to QGIS trademark without explicit permission from QGIS.ORG. The following are examples of such permitted usages:
-* **Books, articles, tutorials**: If you write articles, books, blog articles, tutorials, study materials for university, and similar, you do not need a permission to cite QGIS name and use the logo in the content you produce.
-
-{{<rich-box-start icon="💭" layoutClass="tips" >}}
-
-{{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-We require you to **give attribution** to the QGIS project and reference the project website somewhere in your book, article, etc. This could be a short paragraph in the Introduction or Preface. Avoid anything that may give the impression that your work is an official QGIS product.
-
-{{<rich-content-end >}}
-
-{{<rich-box-end >}}
-* **Courses, training**: If you present a course on QGIS, in either an academic, free, or commercial context, you can use the logo and the name ‘QGIS’ in course material.
+QGIS.ORG tillåter också officiella användargrupper att registrera en QGIS-toppdomän (till exempel qgis.ch och qgis.dk) enligt reglerna längre ned i dokumentet.
+## Exempel på användning som inte kräver tillstånd
+Vid tillåten användning får du använda eller hänvisa till varumärket QGIS utan uttryckligt tillstånd från QGIS.ORG. Här är några exempel på sådan användning:
+* **Böcker, artiklar och handledningar**: Om du skriver artiklar, böcker, blogginlägg, handledningar, studiematerial för högskolan och liknande behöver du inget tillstånd för att nämna QGIS och använda logotypen i ditt material.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-Please routinely explain in your course materials that QGIS is free and open source software, and actively encourage anyone to contribute, directly or indirectly, to the project.
+##### Obs!
+Du måste **ange QGIS-projektet som källa** och hänvisa till projektets webbplats någonstans i din bok, artikel eller liknande. Det kan vara ett kort stycke i inledningen eller förordet. Undvik allt som kan ge intrycket att ditt arbete är en officiell QGIS-produkt.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Services**: If you provide services (support, development) for QGIS, you can use QGIS trademark to describe or advertise your services or products relating to QGIS, provided this is done in a way that is not misleading (such as presenting the QGIS project as your own work). See the requirements for product names below.
-* **Linking**: If you use the QGIS logo on a website linking to our websites ([https://QGIS.org](https://QGIS.org)) or any of our domains, or github, you do not need special permission.
-* **Merchandise**: You can make t-shirts, desktop wallpapers, caps, or other merchandise with QGIS trademark for non-commercial usage. You can also make merchandise with QGIS trademark for commercial usage provided that you truthfully advertise to customers which part of the selling price, if any, will be donated to the QGIS project. See our donations page for more information on how to donate to the QGIS project.
-
-## Examples of use requiring permission
-Some uses of our trademark require the user to obtain permission. If you need permission, please fill out [our form](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
+* **Kurser, utbildning**: Om du håller en kurs om QGIS inom akademisk, kostnadsfri eller kommersiell verksamhet får du använda logotypen och namnet ”QGIS” i kursmaterialet.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Note
-Obtaining permission is not a formal endorsement of your QGIS related project and doesn’t constitute a statement on the quality of your service.
+##### Obs!
+Förklara gärna regelbundet i ditt kursmaterial att QGIS är fri programvara med öppen källkod och uppmuntra aktivt alla att bidra direkt eller indirekt till projektet.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Product names**: If you plan to market a QGIS-based product or service to the public using a trademark or name that includes the word “QGIS”, such as “YourCompany QGIS” you are required to apply for and obtain a permission from the QGIS Project Steering Committee (QGIS-PSC). This is true whether or not you apply to register your trademark with a government. When developing and advertising QGIS-based products, we ask you to follow these guidelines:
-  1. **Don’t present your work as our work**: If you provide a customized QGIS version, make it clear that your offer is a derivative product, and not the official QGIS version. Do this by adding your company or brand name to the product name and accompanying text explaining that your product is a derivative as needed.
-  2. **Don’t present our work as your work**: Give credit to the QGIS project where due. Don’t hide the fact that your product is based on QGIS.
-  3. **Good product name examples include**:
+* **Tjänster**: Om du tillhandahåller tjänster för QGIS, såsom support eller utveckling, får du använda QGIS varumärke för att beskriva eller marknadsföra dina QGIS-relaterade tjänster eller produkter, förutsatt att det inte är vilseledande, till exempel genom att du framställer QGIS-projektet som ditt eget arbete. Se kraven på produktnamn nedan.
+* **Länkning**: Om du använder QGIS-logotypen på en webbplats som länkar till våra webbplatser ([https://QGIS.org](https://QGIS.org)), någon av våra domäner eller GitHub behöver du inget särskilt tillstånd.
+* **Profilprodukter**: Du får tillverka t-tröjor, skrivbordsbakgrunder, kepsar och andra produkter med QGIS varumärke för icke-kommersiellt bruk. Du får också tillverka produkter med QGIS varumärke för kommersiellt bruk om du sanningsenligt upplyser kunderna om hur stor del av försäljningspriset som doneras till QGIS-projektet, om någon. På vår donationssida finns mer information om hur du donerar till QGIS-projektet.
+
+## Exempel på användning som kräver tillstånd
+För viss användning av vårt varumärke krävs tillstånd. Om du behöver tillstånd, fyll i [vårt formulär](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
+
+{{<rich-box-start icon="💭" layoutClass="tips" >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+##### Obs!
+Ett beviljat tillstånd innebär inget formellt godkännande av ditt QGIS-relaterade projekt och säger inget om kvaliteten på din tjänst.
+
+{{<rich-content-end >}}
+
+{{<rich-box-end >}}
+* **Produktnamn**: Om du planerar att marknadsföra en QGIS-baserad produkt eller tjänst till allmänheten med ett varumärke eller namn som innehåller ordet ”QGIS”, till exempel ”YourCompany QGIS”, måste du ansöka om och få tillstånd från QGIS projektstyrkommitté (QGIS-PSC). Det gäller oavsett om du ansöker om registrering av varumärket hos en myndighet. När du utvecklar och marknadsför QGIS-baserade produkter ber vi dig följa dessa riktlinjer:
+  1. **Framställ inte ditt arbete som vårt**: Om du tillhandahåller en anpassad version av QGIS ska du tydliggöra att det är en härledd produkt och inte den officiella QGIS-versionen. Lägg till ditt företags- eller varumärkesnamn i produktnamnet och förklara vid behov i den medföljande texten att produkten är härledd.
+  2. **Ge inte sken av att vårt arbete är ditt**: Ge QGIS-projektet erkännande där det är befogat. Dölj inte att din produkt bygger på QGIS.
+  3. **Exempel på bra produktnamn**:
      * YourCompany QGIS
      * YourCompany Desktop/Suite powered by QGIS
      * YourBrand powered by QGIS
      * YourBrand based on QGIS
-  4. **Bad product name examples include**:
+  4. **Exempel på olämpliga produktnamn**:
      * YourCompany GIS
      * QGIS special edition
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Referring to QGIS
-When referring to QGIS please do not undermine the validity of the main QGIS project. We prefer that you refer to our software packages as “Official Packages” and not “Community Releases” or similar. If you create your own packages, please make it clear that these are derivative packages and not created or endorsed by the QGIS project.
+##### Hänvisningar till QGIS
+När du hänvisar till QGIS ber vi dig att inte undergräva det huvudsakliga QGIS-projektets giltighet. Vi föredrar att våra programvarupaket kallas ”Officiella paket” och inte ”Gemenskapens utgåvor” eller liknande. Om du skapar egna paket ska du tydligt ange att de är härledda paket som QGIS-projektet varken har skapat eller godkänt.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Domain names and websites**: Proper use of our Marks on websites to name or accurately describe QGIS’s products, services or technology is permitted. The use of our Marks should not be misleading or likely to cause confusion as to whether the website is sponsored by or affiliated with QGIS or whether the products, services or technology are offered by QGIS. QGIS Reserves the right to request you to remove our mark from your domain name, web site or publication if we deem it’s use to be inappropriate.
-  1. **Companies, products, and commercial projects cannot use a qgis.tld (top level domain)**: Any principal or secondary level domain name, with or without commercial intent, should not be identical to or virtually identical to any of our Marks.
-  2. **Companies, products, and commercial projects should preferably not to use \*\*\*\*qgis\*\*\*\*.xxxx**: The website owner should not register any domain name containing our Marks and should not claim any trademark or similar proprietary rights in the domain name. For example, “QGIStech.com”, “QGIS-group.com”, “QGISexperts.com” are not allowed without asking for permission. Any violation of this policy may result in legal action. The website should otherwise comply with domain name registry policies and applicable laws regarding trademark infringement and dilution.
-  3. **Exceptions**:
-     * QGIS.ORG voting members should use their country TLD (QGIS.ch, QGIS.dk, …)
-     * Non-commercial projects can use qgis.xxxxx (qgis.tutorials would fall into this category if the tutorials are free) but should ask for permission before registering the domain. QGIS.ORG may register the domain and point it to the name servers provided by the requestor or instruct the requestor to do so.
+* **Domännamn och webbplatser**: Du får använda våra kännetecken på webbplatser för att namnge eller korrekt beskriva QGIS produkter, tjänster eller teknik. Användningen får inte vilseleda eller skapa förvirring om huruvida webbplatsen sponsras av eller är knuten till QGIS eller om produkterna, tjänsterna eller tekniken erbjuds av QGIS. QGIS förbehåller sig rätten att begära att du tar bort vårt kännetecken från ditt domännamn, din webbplats eller din publikation om vi bedömer användningen som olämplig.
+  1. **Företag, produkter och kommersiella projekt får inte använda qgis.tld (toppdomän)**: Inget domännamn på första eller andra nivån bör vara identiskt eller närmast identiskt med något av våra kännetecken, oavsett kommersiellt syfte.
+  2. **Företag, produkter och kommersiella projekt bör helst inte använda \*\*\*\*qgis\*\*\*\*.xxxx**: Webbplatsens ägare bör inte registrera domännamn som innehåller våra kännetecken eller göra anspråk på varumärkesrätt eller liknande ensamrätt till domännamnet. Exempelvis är ”QGIStech.com”, ”QGIS-group.com” och ”QGISexperts.com” inte tillåtna utan tillstånd. Överträdelser kan leda till rättsliga åtgärder. Webbplatsen bör i övrigt följa domänregistrens regler och tillämpliga lagar om varumärkesintrång och urvattning.
+  3. **Undantag**:
+     * Röstberättigade medlemmar i QGIS.ORG bör använda sitt lands toppdomän (QGIS.ch, QGIS.dk, …)
+     * Icke-kommersiella projekt får använda qgis.xxxxx (qgis.tutorials hör hit om handledningarna är gratis), men bör be om tillstånd innan domänen registreras. QGIS.ORG kan registrera domänen och peka den mot namnservrarna som den sökande anger eller be den sökande att göra det.
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Referring to QGIS
-Permission is not a formal endorsement from the QGIS project and doesn’t imply anything about quality of the service.
+##### Hänvisningar till QGIS
+Tillstånd innebär inget formellt stöd från QGIS-projektet och säger inget om tjänstens kvalitet.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Social Media**: Any and all use of our Marks in connection with account names, profiles, avatars or handles on social media platforms is subject to the same guidelines set forth herein as for other uses. The use of any of our Marks in an account name, profile name, as an avatar, or in a handle on social media platforms requires a permission request.
+* **Sociala medier**: All användning av våra kännetecken i kontonamn, profiler, avatarer eller användarnamn på plattformar för sociala medier omfattas av samma riktlinjer som övrig användning. För att använda något av våra kännetecken i ett kontonamn, profilnamn, en avatar eller ett användarnamn på sociala medier måste du ansöka om tillstånd.
 
-## Prohibited Trademark uses
-QGIS does not permit using any of our Marks in the following manner:
-* as part of your own trademark;
-* to identify non-QGIS products, services or technology;
-* in a manner likely to cause confusion between products, services or technology of QGIS and those of another entity;
-* in a manner that inaccurately implies that QGIS sponsors or endorses or otherwise is affiliated with your own activities, products, services or technology;
-* in a manner that disparages QGIS or its products, services or technology;
-* in connection with products, services or activities which, in our judgment, may diminish goodwill in our Marks;
-* in connection with any unlawful activities or to encourage unlawful activities.
+## Förbjuden användning av varumärket
+QGIS tillåter inte att våra varumärken används på följande sätt:
+* som en del av ditt eget varumärke
+* för att beteckna produkter, tjänster eller teknik som inte hör till QGIS
+* på ett sätt som sannolikt skapar förväxling mellan QGIS produkter, tjänster eller teknik och en annan aktörs
+* på ett sätt som felaktigt antyder att QGIS sponsrar, stöder eller på annat sätt är knutet till din egen verksamhet, dina produkter, tjänster eller din teknik
+* på ett sätt som nedvärderar QGIS eller dess produkter, tjänster eller teknik
+* i samband med produkter, tjänster eller aktiviteter som enligt vår bedömning kan skada anseendet hos våra varumärken
+* i samband med olaglig verksamhet eller för att uppmuntra sådan verksamhet.
 
-## Examples of unacceptable uses
-1. **Fake affiliation/endorsement**: You cannot use the QGIS trademark in anyway that suggests an affiliation with or endorsement by the QGIS project or community, if the same is not true.
-2. **Company names**: You cannot use QGIS trademark in a company or commercial organization name.
-3. **Confusingly similar trademarks**: You cannot use a name that is confusingly similar to QGIS trademark.
+## Exempel på oacceptabel användning
+1. **Falsk anknytning eller rekommendation**: Du får inte använda QGIS varumärke på ett sätt som antyder anknytning till eller stöd från QGIS-projektet eller gemenskapen om det saknar grund.
+2. **Företagsnamn**: Du får inte använda QGIS varumärke i namnet på ett företag eller en kommersiell organisation.
+3. **Förväxlingsbara varumärken**: Du får inte använda ett namn som kan förväxlas med QGIS varumärke.
 
-## If in doubt, find out!
-Many questions are answered in the FAQ below. If you are unable to locate an answer to your question, please contact our Financial and Marketing Advisor (trademark@qgis.org).
+## Är du osäker? Fråga oss!
+Många frågor besvaras i frågorna och svaren nedan. Om du inte hittar svaret på din fråga kan du kontakta vår rådgivare för ekonomi och marknadsföring (trademark@qgis.org).
 ## Rapportera in en överträdelse
-If you know of people, organizations or companies using the QGIS name or logo as part of a trademark without a permission, or if you see references to QGIS without the proper attributions, please feel free to let them know about our trademark. We would appreciate if you could notify us through a mail to our Financial and Marketing Advisor (trademark@qgis.org).
+Om du känner till personer, organisationer eller företag som använder QGIS namn eller logotyp som en del av ett varumärke utan tillstånd, eller om du ser hänvisningar till QGIS utan korrekt källangivelse, får du gärna informera dem om vårt varumärke. Vi uppskattar om du också meddelar vår rådgivare för ekonomi och marknadsföring via e-post (trademark@qgis.org).
 ## Vanliga Frågor
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _When do I have to show proper attribution?_
+**F:** _När måste jag ange korrekt källa?_
 
-**A:** Whenever and however you use the term QGIS in print, on the internet, or in audio broadcasts, you should always give proper attribution to QGIS project. For more information see “Trademark Attribution.”
-
-{{<rich-content-end >}}
-
-{{<rich-box-end >}}
-
-{{<rich-box-start >}}
-
-{{<rich-content-start themeClass="coloring-1" >}}
-
-**Q:** _I am registering or have registered a trademark with my country’s trademark authority. Do I still need a permission?_
-
-**A:** Yes, assuming your trademark includes the element QGIS and it is being used in connection with software-related goods and services. Please note, the permission applies to the QGIS trademark whether or not they are registered with a trademark authority. If you are using the term QGIS as a trademark (whether or not registered), you need to apply for a permission.
+**S:** När och hur du än använder beteckningen QGIS i tryck, på internet eller i ljudsändningar bör du alltid ange QGIS-projektet som källa. Se ”Angivelse av varumärket” för mer information.
 
 {{<rich-content-end >}}
 
@@ -157,21 +145,9 @@ If you know of people, organizations or companies using the QGIS name or logo as
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _I am a commercial entity (for example, a company, partnership or sole proprietor, profit or non-profit) selling software-related goods or services and using the word “QGIS” in the entity’s name. Do I need to apply for a permission?_
+**F:** _Jag håller på att registrera eller har registrerat ett varumärke hos mitt lands varumärkesmyndighet. Behöver jag ändå tillstånd?_
 
-**A:** Using QGIS in the entity’s name is not permitted because you are using QGIS as part of a trademark in connection with software-related goods or services. Software-related goods are computer programs and systems, or packages bundling software with tools, utilities, hardware, etc. Software-related services are services that deploy, document, facilitate the use of, or enhance computer programs and systems. Even if you don’t use QGIS as part of the entity’s name, if the entity has a product or service (whether sold or given away for free) that uses “QGIS” in its name, you still need a permission for the use of the word QGIS in the name of the products or services.
-
-{{<rich-content-end >}}
-
-{{<rich-box-end >}}
-
-{{<rich-box-start >}}
-
-{{<rich-content-start themeClass="coloring-1" >}}
-
-**Q:** _If I get a permission for my trademark, will QGIS refuse to grant similar permissions to marks that are the same as, or confusingly similar to, my mark?_
-
-**A:** No, QGIS will not attempt to ensure exclusivity or protect marks from infringement. QGIS considers the protection of trademarks against infringement to be the responsibility of the trademark owner. QGIS is not a dispute resolution authority, and does not become involved in disputes between trademark owners.
+**S:** Ja, om ditt varumärke innehåller QGIS och används i samband med programvarurelaterade varor och tjänster. Tillståndet gäller QGIS-varumärket oavsett om det är registrerat hos en varumärkesmyndighet. Om du använder beteckningen QGIS som varumärke måste du ansöka om tillstånd, oavsett om det är registrerat.
 
 {{<rich-content-end >}}
 
@@ -181,9 +157,33 @@ If you know of people, organizations or companies using the QGIS name or logo as
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**Q:** _Trademark Registration Consent: My organization has applied to register a trademark for software-related goods or services that includes QGIS as an element. The application was rejected for confusing similarity to QGIS trademark. If I have trademark usage permission, will QGIS consent to my registration?_
+**F:** _Jag företräder en kommersiell verksamhet (till exempel ett företag, ett handelsbolag eller en enskild näringsidkare, med eller utan vinstsyfte) som säljer programvarurelaterade varor eller tjänster och använder ordet ”QGIS” i verksamhetens namn. Måste jag ansöka om tillstånd?_
 
-**A:** No. The QGIS trademark usage permission is not a consent for the registration of other trademarks. To protect the QGIS mark from dilution, we do not consent to the registration of trademarks found to be confusingly similar to the QGIS mark.
+**S:** QGIS får inte användas i verksamhetens namn eftersom du då använder QGIS som en del av ett varumärke för programvarurelaterade varor eller tjänster. Programvarurelaterade varor är datorprogram och system eller paket som innehåller programvara tillsammans med verktyg, hjälpprogram, maskinvara med mera. Programvarurelaterade tjänster omfattar distribution och dokumentation av datorprogram och system samt tjänster som underlättar användningen av dem eller förbättrar dem. Även om QGIS inte ingår i verksamhetens namn behöver du tillstånd att använda ordet QGIS i namnet på en produkt eller tjänst, oavsett om den säljs eller erbjuds gratis.
+
+{{<rich-content-end >}}
+
+{{<rich-box-end >}}
+
+{{<rich-box-start >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+
+**F:** _Om jag får tillstånd för mitt varumärke, vägrar QGIS då att ge motsvarande tillstånd för varumärken som är identiska med eller förväxlingsbart lika mitt?_
+
+**S:** Nej, QGIS försöker inte säkerställa ensamrätt eller skydda kännetecken mot intrång. QGIS anser att det är varumärkesägarens ansvar att skydda varumärket mot intrång. QGIS är ingen instans för tvistlösning och medlar inte i sådana tvister.
+
+{{<rich-content-end >}}
+
+{{<rich-box-end >}}
+
+{{<rich-box-start >}}
+
+{{<rich-content-start themeClass="coloring-1" >}}
+
+**F:** _Medgivande till varumärkesregistrering: Min organisation har ansökt om att registrera ett varumärke för programvarurelaterade varor eller tjänster som innehåller QGIS. Ansökan avslogs eftersom varumärket ansågs förväxlingsbart med QGIS varumärke. Om jag har tillstånd att använda varumärket, medger QGIS då registreringen?_
+
+**S:** Nej. Tillstånd att använda QGIS varumärke innebär inget medgivande till registrering av andra varumärken. För att skydda QGIS-varumärket mot urvattning medger vi inte registrering av varumärken som bedöms vara förväxlingsbart lika QGIS-varumärket.
 
 {{<rich-content-end >}}
 

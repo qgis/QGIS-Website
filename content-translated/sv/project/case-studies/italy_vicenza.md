@@ -7,66 +7,69 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/italy_vicenza1.png
-title: Using QGIS for urban planning in the municipality of Montecchio Maggiore, Vicenza,
-  Italy
+title: Användning av QGIS för stadsplanering i kommunen Montecchio Maggiore, Vicenza,
+  Italien
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS for urban planning in the municipality of Montecchio Maggiore, Vicenza, Italy
+# Användning av QGIS för stadsplanering i kommunen Montecchio Maggiore, Vicenza, Italien
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>May 01, 2012</span>
+  <span>1 maj 2012</span>
 </p>
 
-Montecchio Maggiore is a small town in the middle west of Vicenza (about 24.000 population). And as many other italian municipality it manages the town planning; in particular the urban planning and what we call "recovery plan" aka PDR —— Piani Di Recupero. This urbanistic tool is dedicated to the historical area in the center of the town and it requires a specific study: building state of conservation, intended use, particular historical notice via survey and restitution to produce planimetric and prospectus graphics. For this purpose it has used QGIS in addition to Postgresql/Postgis database, PHP code and Libreoffice suite, QCAD (LibreCAD).
+Montecchio Maggiore är en mindre stad väster om Vicenza med omkring 24 000 invånare. Liksom många andra italienska kommuner ansvarar den för stadsplaneringen, däribland de så kallade återhämtningsplanerna (Piani di Recupero, PDR). Detta planeringsverktyg gäller stadens historiska centrum och kräver en särskild undersökning av byggnadernas skick, avsedda användning och historiska särdrag genom inventering och dokumentation som underlag för plan- och fasadritningar. För detta användes QGIS tillsammans med databasen PostgreSQL/PostGIS, PHP-kod, LibreOffice och QCAD (LibreCAD).
 ## Uppgiften
 <figure>
 <img src="../images/italy_vicenza1.png" class="align-right" alt="italy_vicenza1.png" />
-<figcaption>Workflow Schema</figcaption>
+<figcaption>Schema över arbetsflödet</figcaption>
 </figure>
 
-Ett schema som förklarar arbetsflödet:
 
-Every building data was retrieved via survey and written in paper schedule. Once in office the data were inputed into the Postgresql/Postgis database via PHP form using canonical web browser (Firefox, Iceweasel as well). In a second moment the shape of every building was draw with QGIS and linked to the survey table via id key field (PostgreSQL/Postgis view).
+Ett schema förtydligar arbetsflödet:
 
-Samtidigt ritades byggnadsfasaderna i QCAD (LibreCAD).
+Uppgifter om varje byggnad samlades in vid en inventering och skrevs in på pappersblanketter. På kontoret matades uppgifterna in i PostgreSQL/PostGIS via ett PHP-formulär i en vanlig webbläsare, Firefox eller Iceweasel. Därefter ritades varje byggnads form i QGIS och länkades till inventeringstabellen via ett id-nyckelfält (en PostgreSQL/PostGIS-vy).
 
-PDR:en (piani di recupero) måste följa strikta regler som kräver en bestämd grafik:
-- Nuvarande status
-- Projektstatus
-- Avsedd användning (nuvarande)
-- Avsedd användning (projekt)
-- Type of intervention admitted
+Samtidigt ritades byggnadernas fasader i QCAD (LibreCAD).
 
-For every graphic thematic maps were produced using the attribute and data retrieve during the survey (for the present state) and data modified during the study and design fase.
+PDR måste följa strikta regler som kräver särskilda ritningar:
+- Nuvarande skick
+- Planerat skick
+- Nuvarande användning
+- Planerad användning
+- Typ av tillåten åtgärd
 
-Thus a photo was linked to every building facilitating the design and analisys in the gis project (using the "action" feature). The SQL tools (pgquery, postgis manager, dbmanager et al.) allowed to obtain very sophisticated query immediately viewable in the map canvas such as: volume calculation split by building intended use, standards area calculation in percentage of the total planning area and other minor queries. All useful items for the design and planning study otherwise not possible without a very strength tool like gis (and QGIS in particular).
+För varje ritning skapades temakartor med attribut och uppgifter från inventeringen för att visa nuvarande skick samt med uppgifter som ändrats under utredningen och projekteringen.
+
+En bild länkades till varje byggnad med funktionen ”Åtgärder” för att underlätta utformning och analys i GIS-projektet. SQL-verktygen, till exempel pgquery, PostGIS Manager och DB Manager, gjorde det möjligt att göra avancerade frågor och genast visa resultaten i kartvyn. Bland annat kunde byggnadsvolymer beräknas efter avsedd användning och standardytor som andel av hela planområdet. Detta var värdefullt för planeringsarbetet och skulle vara svårt utan ett kraftfullt GIS som QGIS.
 
 <figure>
 <img src="../images/italy_vicenza2.png" class="align-right" alt="italy_vicenza2.png" />
-<figcaption>QGIS project with building data viewing</figcaption>
+<figcaption>QGIS-projekt med visning av byggnadsdata</figcaption>
 </figure>
 
-Finally a synthesis report for every building were produced using libreoffice suite. The report consists in a schedule summarise with photo, cartography extract which localize the building in the contest and data of the present state.
+
+Till sist skapades en sammanfattande rapport för varje byggnad i LibreOffice. Rapporten innehåller en sammanfattning med foto, ett kartutsnitt som visar byggnadens läge i området och uppgifter om dess nuvarande skick.
 
 <figure>
 <img src="../images/italy_vicenza3.png" class="align-right" alt="italy_vicenza3.png" />
-<figcaption>QGIS print composer for final graphic layout</figcaption>
+<figcaption>QGIS utskriftskompositör för den slutliga grafiska layouten</figcaption>
 </figure>
 
-## Slutsats
-The strength of QGIS is the very user friendly interface coupled with the several tools it offers. The connection with vary data formats (shape files, spatialite db, postgresql/postgis db,\...) facilitates and increases the interoperability between different worlds. And thus the freedom offered by the free software (QGIS, PHP, Libreoffice, QCAD) stimulates and open new horizons.
 
-And last but not least: we worked on different platform (Windows 7 64 bit, Windows xp 32 bit, Debian server and Debian client) but we never encountered insurmountable problems.
+## Slutsats
+QGIS styrka är det mycket användarvänliga gränssnittet och de många verktygen. Stödet för olika dataformat, som shape-filer, SpatiaLite och PostgreSQL/PostGIS, underlättar och förbättrar interoperabiliteten mellan olika miljöer. Friheten med de fria programmen QGIS, PHP, LibreOffice och QCAD öppnar också nya möjligheter.
+
+Vi arbetade på flera plattformar, Windows 7 med 64 bitar, Windows XP med 32 bitar, Debian-server och Debian-klient, utan att stöta på några oöverstigliga problem.
 ## Skapare
 <figure>
 <img src="../images/italy_vicenzaaut.png" class="align-left" height="200" alt="italy_vicenzaaut.png" />
 <figcaption>Flavio Rigolon</figcaption>
 </figure>
 
-This article was contributed May 2012 by Flavio Rigolon. He lives in Vicenza (Italy) and works in Montecchio Maggiore municipality as SIT manager. He has migrated almost all the gis data from proprietary to free platform (QGIS, Postgresql/Postgis, Spatialite). He is a member of GFOSS.it (Associazione Italiana per l\'Informazione Geografica Libera) since 2007 and was a member of the GFOSS.it board from 2010 to 2012.
+Artikeln skrevs i maj 2012 av Flavio Rigolon. Han bor i Vicenza och är chef för kommunens geografiska informationssystem i Montecchio Maggiore. Han har flyttat nästan alla GIS-data från proprietära till fria plattformar som QGIS, PostgreSQL/PostGIS och SpatiaLite. Han har varit medlem i GFOSS.it (Associazione Italiana per l’Informazione Geografica Libera) sedan 2007 och satt i dess styrelse 2010–2012.
 
 {{<content-end >}}

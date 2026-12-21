@@ -10,16 +10,16 @@ type: page
 ---
 {{<content-start >}}
 # Tack för att du valde QGIS!
-## Din nybakade kopia av QGIS laddas ner.
+## Din nya kopia av QGIS hämtas.
 {{<progress-bar autoHideAfter="60000" >}}
 
 {{<rich-box-start icon="⬇️" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Övervaka din nedladdning
-Nedladdningar kan ta en stund. Vänligen **övervaka framstegen** med hjälp av din **nedladdningshanterare**.
+##### Följ nedladdningen
+Hämtningen kan ta en stund. Följ **förloppet** i din **hämtningshanterare**.
 
-If your download didn't start, you can manually download QGIS from the [QGIS.org hosted downloads](https://download.qgis.org/downloads/).
+Om hämtningen inte startade kan du hämta QGIS manuellt från [QGIS.orgs nedladdningssida](https://download.qgis.org/downloads/).
 
 {{<rich-content-end >}}
 
@@ -31,9 +31,9 @@ If your download didn't start, you can manually download QGIS from the [QGIS.org
 ## Ditt stöd är avgörande för att QGIS ska fortsätta att förbättras
 Vår programvara är, och kommer alltid att vara, tillgänglig kostnadsfritt om den laddas ner från QGIS.org.
 
-Projektet är ett resultat av en enorm insats och ett socialt bidrag från många medlemmar i samhället som frivilligt ställer upp med sin tid och expertis. Dessutom har många företag, myndigheter och kommersiella enheter bidragit till utvecklingen av QGIS. De gör detta antingen för att säkerställa att QGIS uppfyller deras specifika behov eller för att bidra till och påskynda den enorma sociala påverkan som realiseras genom att göra ett verktyg som QGIS fritt tillgängligt. Vårt mål är att förbättra samhället genom välinformerat spatialt beslutsfattande. Om du har möjlighet ber vi dig att stödja vårt arbete.
+Projektet är resultatet av stora gemensamma insatser från många medlemmar som frivilligt bidrar med sin tid och expertis. Dessutom har många företag, myndigheter och kommersiella verksamheter bidragit till utvecklingen av QGIS.
 
-Oavsett om du väljer att donera eller inte hoppas vi att du tycker om att använda vårt kärleksarbete och uppmuntrar dig att dela och sprida din nedladdade kopia långt och brett så att andra också kan njuta av den.
+Oavsett om du väljer att donera eller inte hoppas vi att du har glädje av att använda det vi har skapat. Vi uppmuntrar dig att dela din nedladdade kopia så att fler kan få nytta av den.
 
 Våra allra bästa hälsningar!
 
@@ -51,7 +51,7 @@ Våra allra bästa hälsningar!
 
 {{<rich-content-start >}}
 
-![QGIS Developers 1st meeting](qgis_1st_conference.png "QGIS Developers 1st meeting")
+![QGIS-utvecklarnas första möte](qgis_1st_conference.png "QGIS-utvecklarnas första möte")
 
 {{<rich-content-end >}}
 
@@ -60,24 +60,24 @@ Våra allra bästa hälsningar!
 {{<rich-box-start icon="🛟" layoutClass="tips mt-6 mb-6" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Tips för första lanseringen
-If you have any questions while starting QGIS, welcome to our complete guide to installing for the first time. [Installation guide]({{< ref "resources/installation-guide" >}})
+##### Tips inför första starten
+Om du har frågor när du börjar använda QGIS kan du läsa vår fullständiga guide till den första installationen. [Installationsguide]({{< ref "resources/installation-guide" >}})
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-## Vad kommer härnäst?
-För test- och inlärningssyften finns [en exempeldataset] (https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
+## Vad händer nu?
+För test- och inlärningssyften finns [en exempeldataset](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
 
-Du kan också titta på ärendena - det finns många inspirerande berättelser där.
+Du kan också titta på fallstudierna. Där finns många inspirerande berättelser.
 
 {{<rich-box-start layoutClass="has-right" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Fallstudier
-Vi samlar inspirerande berättelser från verkliga användare som visar hur mångsidig och kraftfull QGIS-lösningen är
+Vi samlar inspirerande berättelser från användare som visar hur mångsidigt och kraftfullt QGIS är
 
-[Find out more]({{< ref "project/case-studies.md" >}})
+[Läs mer]({{< ref "project/case-studies.md" >}})
 
 {{<rich-content-end >}}
 
@@ -95,13 +95,13 @@ Vi samlar inspirerande berättelser från verkliga användare som visar hur mån
 ### Lokala användargrupper
 Gå med i en gemenskap av likasinnade i din region.
 
-[Local groups list]({{< ref "community/groups.md" >}})
+[Lista över lokala grupper]({{< ref "community/groups.md" >}})
 
 {{<rich-content-end >}}
 
 {{<rich-right-start >}}
 
-![Local user groups](../project/img/groups.jpg "Local user groups")
+![Lokala användargrupper](../project/img/groups.jpg "Lokala användargrupper")
 
 {{<rich-right-end >}}
 

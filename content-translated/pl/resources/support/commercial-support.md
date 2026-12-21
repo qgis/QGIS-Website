@@ -8,20 +8,20 @@ type: page
 ---
 {{<content-start >}}
 # Wsparcie komercyjne
-Do you plan to use QGIS in your company or organization, but worry about whether there is commercial support available? Are you looking for a developer to add features you need or fix bugs you encounter? Here is an alphabetical list of support contractors.
+Planujesz używać QGIS w swojej firmie lub organizacji, ale martwisz się, czy dostępne jest wsparcie komercyjne? Szukasz programisty, który doda potrzebne ci funkcje lub naprawi napotkane błędy? Oto alfabetyczna lista dostawców wsparcia.
 
-Organizations marked with an <span class="tag is-success"><span class="icon"><i class="fas fa-check-circle"></i></span><span>Active Contributor</span></span> badge have contributed to QGIS within the last 12 months and are also listed in our [Contributing Organizations](/community/contributors/organisations/) page. Organizations with an <span class="tag is-warning"><span class="icon"><i class="fas fa-clock"></i></span><span>Inactive Contributor</span></span> badge have contributed to QGIS in the past but not recently.
+Organizacje oznaczone odznaką <span class="tag is-success"><span class="icon"><i class="fas fa-check-circle"></i></span><span>Aktywny współtwórca</span></span> wniosły wkład w rozwój QGIS w ciągu ostatnich 12 miesięcy i są również wymienione na naszej stronie [Organizacje współtworzące](/community/contributors/organisations/). Organizacje z odznaką <span class="tag is-warning"><span class="icon"><i class="fas fa-clock"></i></span><span>Nieaktywny współtwórca</span></span> wnosiły wkład w rozwój QGIS w przeszłości, ale nie ostatnio.
 
 {{<rich-box-start icon="🦸" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Uwaga
-We take responsibility for the accuracy, reliability or completeness of the provided information for **Core contributors** only.
+Bierzemy odpowiedzialność za dokładność, wiarygodność lub kompletność podanych informacji wyłącznie w odniesieniu do **głównych współtwórców**.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-## Commercial Support Providers
+## Dostawcy wsparcia komercyjnego
 {{<commercial-support dataFile="core_contributors" >}}
 
 {{<commercial-support dataFile="contributors" >}}

@@ -13,12 +13,12 @@ type: page
 {{<rich-box-start icon="💁" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Do you want to organize a new meeting?
-We organize events on the [QGIS wiki](https://github.com/qgis/QGIS/wiki#qgis-hackfests).
+##### Vill du ordna ett nytt möte?
+Vi organiserar evenemang på [QGIS wiki](https://github.com/qgis/QGIS/wiki#qgis-hackfests).
 
-**Annual User Conference:** We hold an annual user conference with talks and presentations covering a broad range of topics that are presented by users, showcasing how they use QGIS to solve their day to day analysis needs.
+**Årlig användarkonferens:** Varje år ordnar vi en användarkonferens med föredrag och presentationer om många olika ämnen. Användarna visar hur de använder QGIS för sina dagliga analysbehov.
 
-**QGIS Open Day:** On the last Friday of every month we hold an informal virtual meeting to engage with the awesome QGIS community. The agenda is dependent on the community and encourages a culture of collaboration and self-organisation - you can add topics that interest you on the event page, or get in touch with the event organisers if you are interested in facilitating a session.
+**QGIS öppna dag:** Den sista fredagen varje månad håller vi ett informellt digitalt möte med den fantastiska QGIS-gemenskapen. Gemenskapen formar dagordningen och främjar samarbete och självorganisering. Lägg till ämnen som intresserar dig på evenemangssidan eller kontakta arrangörerna om du vill leda ett pass.
 
 {{<rich-content-end >}}
 

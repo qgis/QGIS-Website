@@ -7,56 +7,60 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/nigeria_jos1.jpg
-title: Amurum forest reserve habitat and avifauna mapping with QGIS in Nigeria
+title: Kartläggning av livsmiljöer och fågelfauna i Amurum Forest Reserve i Nigeria
+  med QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Amurum forest reserve habitat and avifauna mapping with QGIS in Nigeria
+# Kartläggning av livsmiljöer och fågelfauna i Amurum Forest Reserve i Nigeria med QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2011</span>
+  <span>31 december 2011</span>
 </p>
 
-Amurum forest reserve is located near the city of Jos, Plateau state, Nigeria. It was established in conjunction with the initiation of the A.P. Leventis Ornithological Research Institute (APLORI) for the purpose of natural conservation, education and research. APLORI is hosted by the Department of Zoology at the University of Jos. Yearly a group of approximately eight highly motivated students from all over Nigeria obtain training in conservation biology, statistics (with R) and as of 2011 GIS as well. During two weeks in December 2011 we studied basic GIS concepts and applied those with QGIS for various conservation purposes. In this article we describe the way in which we used QGIS to map the habitats and its determinants of Amurum reserve and how the basic habitat maps were used to obtain strata for the purpose of efficiently determining the spatial distribution of the avifauna including the biodiversity.
+Amurumskogens reservat ligger nära staden Jos i delstaten Plateau i Nigeria. Det inrättades tillsammans med A.P. Leventis Ornithological Research Institute (APLORI) för naturvård, utbildning och forskning. APLORI finns vid zoologiska institutionen vid University of Jos. Varje år får omkring åtta motiverade studenter från hela Nigeria utbildning i bevarandebiologi, statistik med R och sedan 2011 även GIS. Under två veckor i december 2011 studerade vi grundläggande GIS-begrepp och tillämpade dem i QGIS för olika naturvårdsändamål.
 
 <figure>
 <img src="../images/nigeria_jos1.jpg" class="align-right" alt="nigeria_jos1.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Utbildningsgruppen</figcaption>
 </figure>
 
-## Mapping elevation, hill shade, slope and habitats
-1) Mapping elevation and groundtruthing: We downloaded (free) elevation data originating from the NASA Shuttle Radar Topographic Mission (SRTM) for the area in which Amurum is located. (Information about the global elevation data set can be found here: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>).
-2) The GdalTools were used to merge original data sets and to clip a smaller area containing the reserve so that the raster data sets remained relatively small. By means of GPS we collected elevations at various locations in the reserve.
-3) Overall, the elevations of the SRTM data set corresponded well to the gps-collected elevations. Terrain models in GdalTools were used to calculate hills hades and slopes for the area. These variables are important from an ecological point of view because they are strongly associated with the type of habitat.
+
+## Kartläggning av höjd, terrängskuggning, lutning och livsmiljöer
+1) Kartläggning av höjd och fältkontroll: Vi hämtade kostnadsfria höjddata från NASA:s Shuttle Radar Topographic Mission (SRTM) för området kring Amurum. Information om den globala höjddatabasen finns här: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>.
+2) Med GdalTools slogs de ursprungliga dataseten samman och ett mindre område kring reservatet klipptes ut för att hålla rasterfilerna små. Med GPS mätte vi höjden på flera platser i reservatet.
+3) Höjderna i SRTM-datasetet stämde överlag väl med GPS-mätningarna. Med terrängmodellerna i GdalTools beräknades terrängskuggning och lutning för området. Dessa variabler är ekologiskt viktiga eftersom de har stark koppling till typen av livsmiljö.
 
 <figure>
 <img src="../images/nigeria_jos2.jpg" class="align-right" alt="nigeria_jos2.jpg" />
-<figcaption>QGIS screenshot</figcaption>
+<figcaption>Skärmbild från QGIS</figcaption>
 </figure>
 
-4) Since we intended to develop a good-looking map, we interpolated the original (clipped) elevation map to obtain a higher resolution map. We used the warp tool in GdalTools. By means of the contour tool we obtained smooth contour lines.
-5) Coordinates of the boundary of the reserve were obtained by walking along the boundaries of the reserve with a GPS. The waypoints and tracks stored in the GPS were smoothly imported using the GPS Tools. The imported waypoints and tracks were used to construct a polygon shapefile. The tracks inside the reserve were mapped in a similar fashion.
-6) We were able to quickly and precisely construct a habitat map of Amurum using a Google satellite image which we got into the workspace with the Openlayers plugin. The reserve has three types of distinct habitat: Savannah, Gallery forest and Rocky outcrop. On the basis of the satellite image we used the editor to draw polygons demarcating the three habitats. Setting the snapping options correctly allowed the construction of non-overlapping polygons.
 
-## Mapping bird distributions and diversity
-The habitat maps were used to generate random locations. The area of the various types of habitat were used to generate a number of locations proportional to the surface of each habitat type (stratification).
+4) För att få en mer lättläst karta interpolerade vi den ursprungliga, utklippta höjdkartan till högre upplösning. Vi använde skevningsverktyget i GdalTools. Med verktyget för höjdkurvor fick vi jämna kurvor.
+5) Reservatsgränsens koordinater samlades in genom att gå längs gränsen med GPS. Brytpunkter och spår från GPS-enheten importerades enkelt med GPS-verktygen och användes för att skapa en polygon i en shape-fil. Stigarna inne i reservatet kartlades på liknande sätt.
+6) Vi kunde snabbt och noggrant skapa en karta över Amurums livsmiljöer med en satellitbild från Google som vi lade till i arbetsytan med OpenLayers-insticksmodulen. Reservatet har tre tydliga livsmiljöer, savann, galleriskog och klipphällar. Med satellitbilden som underlag ritade vi polygoner runt de tre miljöerna i redigeraren. Genom att ställa in fästningen rätt kunde vi undvika överlappande polygoner.
+
+## Kartläggning av fåglars utbredning och mångfald
+Kartorna över livsmiljöer användes för att generera slumpmässiga platser. Antalet platser för varje typ av livsmiljö anpassades till dess yta (stratifiering).
 
 <figure>
 <img src="../images/nigeria_jos3.jpg" class="align-right" alt="nigeria_jos3.jpg" />
 <figcaption>Training Group</figcaption>
 </figure>
 
-The random points in fTools were used for this purpose. All the locations were visited during two mornings by four groups of students (2 per group) giving a total of 38 random locations dispersed throughout the reserve. The observation data were entered in a spreadsheet and analyzed using R. In addition, the Shannon-Wiener diversity index was calculated using R. After merging the location file with the resulting observation data it was exported as a csv file which was loaded into QGIS using the "Add delimited text layer" tool. On the basis of the above mentioned layers a map was constructed presenting some of the most important landscape features and avian diversity of the Amurum reserve.
+För detta använde vi verktyget för slumpmässiga punkter i fTools. Fyra studentgrupper med två personer i varje besökte samtliga platser under två förmiddagar. Totalt besöktes 38 slumpmässiga platser utspridda i reservatet. Observationerna fördes in i ett kalkylblad och analyserades med R. Vi beräknade också Shannon–Wieners diversitetsindex i R. När platsfilen hade slagits samman med observationerna exporterades den som CSV och lästes in i QGIS med verktyget ”Lägg till avgränsat textlager”. Utifrån lagren skapades en karta som visar några av Amurumreservatets viktigaste landskapselement och fåglarnas mångfald.
 ## Slutsats
-Overall, the course was a great success. We - a group of students with no previous GIS experience —— enjoyed working with QGIS a lot. Within just two weeks time we were able to develop an extremely useful map of the reserve. Amongst others, the extents of the various habitats were determined which allows for stratification and thus for better estimates of abundances of various kinds of organisms. Basically we are now able to do better ecological research using QGIS as an open source platform.
+Kursen blev en stor framgång. Vi var en grupp studenter utan tidigare GIS-erfarenhet och uppskattade verkligen att arbeta med QGIS. På bara två veckor kunde vi ta fram en mycket användbar karta över reservatet. Bland annat fastställdes livsmiljöernas utbredning, vilket möjliggör stratifiering och bättre uppskattningar av olika organismers förekomst. Nu kan vi bedriva bättre ekologisk forskning med QGIS som plattform med öppen källkod.
 
 <figure>
 <img src="../images/nigeria_jos4.png" class="align-right" alt="nigeria_jos4.png" />
-<figcaption>QGIS map: Diversity of Amurum Forest Reserve</figcaption>
+<figcaption>QGIS-karta: mångfalden i Amurums skogsreservat</figcaption>
 </figure>
+
 
 ## Författare
 Abengowe Elmond Chiadikaobi, Adeyanju Temidayo Esther, Akiemen Nerioya, Albert Malangale Tauje, Azi Abok Joel, Echude Daniel, Eelke Folmer, Nwaogu Chima Josiah, Onoja Joseph Daniel, Yadok Biplang Godwill

@@ -15,7 +15,7 @@ QGIS utvecklas av ett team av engagerade volontärer, företag och organisatione
 
 Vi är beroende av sponsring och donationer för en stor del av vår finansiering. Om du vill stödja oss är donationer mycket välkomna. Donationer kan göras genom elektronisk överföring, med kreditkort eller PayPal.
 
-Donationer till QGIS kan vara avdragsgilla i vissa länder. Vänligen kontakta ditt lokala skattekontor för mer information. Om du vill göra skatteavdrag som ett tyskt företag eller en tysk organisation, vänligen donera genom [German QGIS user group] (https://qgis.de/doku.php/verein/spenden). De kan utfärda en betalningsbekräftelse som en skattebefriad tysk förening.
+Donationer till QGIS kan vara avdragsgilla i vissa länder. Vänligen kontakta ditt lokala skattekontor för mer information. Om du vill göra skatteavdrag som ett tyskt företag eller en tysk organisation, vänligen donera genom [German QGIS user group](https://qgis.de/doku.php/verein/spenden). De kan utfärda en betalningsbekräftelse som en skattebefriad tysk förening.
 
 {{<rich-box-start layoutClass="mt-6" >}}
 
@@ -32,8 +32,8 @@ Skapa ett återkommande stödjande medlemskap.
 {{<rich-box-start layoutClass="has-right mt-6" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-## Stripe Donation
-We use the [stripe.com](https://stripe.com) service to receive credit card donations. Note that the payment fees at Stripe are substantially lower than at Paypal - so we would appreciate it, if you could use Stripe instead of PayPal. No signup needed.
+## Donation via Stripe
+Vi använder [stripe.com](https://stripe.com) för att ta emot donationer med kreditkort. Stripes betalningsavgifter är betydligt lägre än PayPals, så vi uppskattar om du använder Stripe. Du behöver inte registrera dig.
 
 {{<rich-content-end >}}
 
@@ -49,7 +49,7 @@ We use the [stripe.com](https://stripe.com) service to receive credit card donat
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Payrexx Donation
-We also use the [payrexx.com](https://payrexx.com) service to receive credit card donations. Note that the payment fees at Payrexx are substantially lower than at Paypal - so we would appreciate it, if you could use [Stripe](#stripe-donation) or Payrexx instead of PayPal. No signup needed.
+Vi använder också [payrexx.com](https://payrexx.com) för att ta emot donationer med kreditkort. Payrexx har betydligt lägre betalningsavgifter än PayPal, så vi uppskattar om du använder [Stripe](#stripe-donation) eller Payrexx. Du behöver inte registrera dig.
 
 {{<rich-content-end >}}
 
@@ -65,7 +65,7 @@ We also use the [payrexx.com](https://payrexx.com) service to receive credit car
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Banköverföring
-Use the details below to make a donation via international money transfer:
+Använd uppgifterna nedan för att donera via en internationell banköverföring:
 
 {{<rich-content-end >}}
 
@@ -73,7 +73,7 @@ Use the details below to make a donation via international money transfer:
 
 {{<pre-block textClasses="donatbox" >}}
 
-Account name: QGIS.ORG Address: Via Geinas 2 CH-7031 Laax BIC/SWIFT: POFICHBEXXX IBAN: CH09 0900 0000 9146 3839 8 Reference: Donation QGIS Currency: EUR Bank name: PostFinance AG Bank address: Mingerstrasse 20 3030 Berne Switzerland VAT-number: CHE-489.853.176
+Kontonamn: QGIS.ORG Adress: Via Geinas 2 CH-7031 Laax BIC/SWIFT: POFICHBEXXX IBAN: CH09 0900 0000 9146 3839 8 Referens: Donation QGIS Valuta: EUR Banknamn: PostFinance AG Bankadress: Mingerstrasse 20 3030 Berne Switzerland Momsnummer: CHE-489.853.176
 
 {{</pre-block >}}
 
@@ -117,7 +117,7 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 #### Upprätthållande av kärninfrastruktur
 * Den officiella webbplatsen QGIS.org, ett centralt nav för allt som rör QGIS.
 * Vårt system för problemspårning för effektiv rapportering av buggar och funktioner.
-* The continuous integration system, ensuring code quality and stability through automated tests.
+* Systemet för kontinuerlig integration säkerställer kodens kvalitet och stabilitet genom automatiserade tester.
 
 {{<rich-content-end >}}
 
@@ -129,7 +129,7 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 #### Programvaruutveckling & QA
 * Kontinuerligt förbättra och paketera QGIS för olika operativsystem, så att det blir tillgängligt för fler användare över hela världen.
 * Åtgärda buggar och andra problem snabbt, vilket förbättrar användarupplevelsen.
-* Manage pull requests and conduct thorough code reviews, ensuring the highest standards of software development.
+* Hantera pullbegäranden och genomför noggranna kodgranskningar för att säkerställa högsta standard i programutvecklingen.
 
 {{<rich-content-end >}}
 
@@ -153,7 +153,7 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 #### Stärka våra volontärer
 * Mentorskap för nya bidragsgivare, främjande av en välkomnande och produktiv gemenskap.
 * Översättning av QGIS till flera språk, vilket gör programvaran verkligt global.
-* Running the QGIS grant system, enabling focused work on significant improvements and innovations that are often challenging for volunteers to undertake on their own.
+* Driva QGIS bidragssystem, som möjliggör koncentrerat arbete med större förbättringar och innovationer som ofta är svåra för frivilliga att genomföra på egen hand.
 
 {{<rich-content-end >}}
 
@@ -163,7 +163,7 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 
 {{<rich-content-start themeClass="coloring-1" >}}
 #### Främja samarbete och kunskapsutbyte
-* Organizing and supporting contributor meetings and QGIS conferences, essential for knowledge exchange, collaboration, and the collective advancement of the QGIS project.
+* Ordna och stödja möten för bidragsgivare och QGIS-konferenser, som är viktiga för kunskapsutbyte, samarbete och QGIS-projektets gemensamma utveckling.
 
 {{<rich-content-end >}}
 

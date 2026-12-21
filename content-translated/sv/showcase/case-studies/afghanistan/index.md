@@ -3,16 +3,16 @@ author: Edward Crowther
 categories:
 - Fallstudier
 date: '2015-04-01'
-description: The Danish Demining Group (DDG), the specialised mine action unit of
-  the Danish Refugee Council, has been working in Afghanistan since 1999, undertaking
-  humanitarian mineclearance, unexploded ordnance (UXO) disposal and mine risk education.
+description: Danish Demining Group (DDG), den danska flyktingrådets specialenhet för
+  minröjning, har arbetat i Afghanistan sedan 1999 med humanitär minröjning, omhändertagande
+  av oexploderad ammunition och utbildning om minrisker.
 draft: 'true'
 heroImage: ''
 tags:
-- humanitarian
-- afghanistan
-- case-study
-- showcase
+- humanitärt arbete
+- Afghanistan
+- fallstudie
+- exempel
 thumbnail: afghanistan3.jpg
 title: Danish Demining Group använder QGIS i Afghanistan
 type: showcase/case-studies
@@ -24,13 +24,13 @@ The Danish Demining Group (DDG), the specialised mine action unit of the Danish 
 
 In Afghanistan, mineclearance activities are coordinated through the Mine Action Coordination Centre for Afghanistan (MACCA), who collect and disseminate geospatial information on known hazards (minefields, battlefields, 'spot' UXO tasks), and update this information as clearance progresses. New shapefiles of these 'hazard polygons' are issued by the MACCA on a regular basis, and mineclearance organisations can use these to assess the situation of mineclearance in their areas of operation. DDG is trialling the use of QGIS within the organization to replace the expensive commercial softwares it has used in the past.
 
-![Digital elevation models allow DDG to get an idea of the location of a minefield](afghanistan1.png)
+![Digitala höjdmodeller ger DDG en uppfattning om var ett minfält ligger](afghanistan1.png)
 
-The use of geospatial data is most useful in the planning and survey phases. In Afghanistan, security problems and rugged terrain mean that physical re-survey of known sites is not always easy. Instead, the use of a mixture of data satellite or aerial photography underlays, digitized Soviet-era topographic maps, hazard shapefiles and digital elevation models allow DDG to get an idea of the location of a minefield in relation to the terrain and surrounding natural and physical features before sending in a survey team. QGIS plugins add useful capabilities, like the ability to visualise terrain in 3D. The attached screenshot above made using the plugin Qgis2threejs shows an area just south of the Darulaman Palace in Kabul, with active minefields (along the ridgelines on the left) shown in red over a Soviet topographic raster layer combined with SRTM data. Minefields already cleared show as light green.
+Geografiska data är särskilt användbara i planerings- och undersökningsfaserna. I Afghanistan gör säkerhetsproblem och oländig terräng att det inte alltid är lätt att undersöka kända platser på nytt. DDG kan med hjälp av satellit- eller flygbilder, digitaliserade topografiska kartor från sovjettiden, shapefiler över riskområden och digitala höjdmodeller få en bild av minfältens läge i förhållande till terrängen och omgivande natur- och landskapsdetaljer innan ett undersökningsteam skickas ut. Insticksmoduler för QGIS ger användbara funktioner, som möjligheten att visualisera terräng i 3D. Skärmbilden ovan, skapad med insticksmodulen Qgis2threejs, visar ett område strax söder om Darulamanpalatset i Kabul. Aktiva minfält längs åsryggarna till vänster visas i rött över ett sovjetiskt topografiskt rasterlager kombinerat med SRTM-data. Redan röjda minfält visas i ljusgrönt.
 
-![Active hazardous areas shown in red. Hazardous areas already cleared show as light green.](afghanistan2.jpg)
+![Aktiva riskområden visas i rött. Områden som redan röjts visas i ljusgrönt.](afghanistan2.png)
 
-Kabul University's campus is still contaminated with suspected hazardous areas thought to comprise of air-dropped bombs or similar ordnance. While not posing any immediate threat to students or staff, these hazards will require eventual clearance to allow future construction within an educational institution vital to Afghanistan's future development. The hazards are also notable as among the last significant remaining hazardous areas in the Kabul metropolitan area. By using QGIS to combine the hazard polygons from earlier surveys with highly accurate aerial photography provided by the USGS, discrepancies can be noted e.g. where the polygons do not match the shape of the buildings, as evident in the northwest part of the campus which can direct survey teams to places to first conduct a more accurate re-survey.
+Kabuluniversitetets campus har fortfarande misstänkt förorenade riskområden som tros innehålla flygbomber eller liknande ammunition. De utgör inget omedelbart hot mot studenter eller personal, men behöver så småningom röjas för att möjliggöra framtida byggnation vid en utbildningsinstitution som är viktig för Afghanistans utveckling. De hör också till de sista större kvarvarande riskområdena i Kabulområdet. Genom att i QGIS kombinera riskområdenas polygoner från tidigare undersökningar med mycket noggranna flygbilder från USGS kan man upptäcka avvikelser, exempelvis där polygonerna inte följer byggnadernas form i campus nordvästra del. Det kan hjälpa undersökningsteam att välja platser för en första, noggrannare undersökning.
 
 QGIS synkar också väl med uppgifter som samlats in från fältverksamheten med hjälp av handhållen Garmin GPS. Dessa uppgifter bidrar till skapandet av klareringskartor där hittade och förstörda minor visas.
 
@@ -41,6 +41,6 @@ The use of QGIS, along with a renewed interest in data analysis, has spurred new
 ## Skapare
 ![Edward Crowther](afghanistan3.jpg)
 
-Edward Crowther is Deputy Country Director at Danish Demining Group Afghanistan. Prior to joining DDG in Afghanistan, Edward worked with the humanitarian mineclearance agency The HALO Trust in Angola and Sri Lanka. He holds an MSc in Development Studies from the University of London's School of Oriental and African Studies.
+Edward Crowther är biträdande landschef för Danish Demining Group i Afghanistan. Innan han började på DDG i Afghanistan arbetade han med den humanitära organisationen The HALO Trust i Angola och Sri Lanka. Han har en masterexamen i utvecklingsstudier från School of Oriental and African Studies vid University of London.
 
 {{<content-end >}}

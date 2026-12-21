@@ -17,40 +17,32 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2012</span>
+  <span>01 juli 2012</span>
 </p>
 
 ![](../images/india_hyderabad1.png)
 
-The National Institute of Rural Development (NIRD) is an Apex institute of Ministry of Rural Development, Government of India. Headquarter is located at Hyderabad city of India and it has three sub centres at Guwahati, Jaipur and Patna city. Jaipur city is capital of Rajasthan State (North Western side of country). The NIRD Jaipur Centre is actively involved in short (mostly 5 days including one-day handheld GPS survey and local visit) residential GIS trainings for middle level government officials of North Indian States. Reputed NGOs and Scholars are also trained if interested. Trainings are fully sponsored by NIRD and participants are to bear only their travel expenses. The author is working in NIRD Jaipur centre as an Assistant Professor and coordinating GIS and Watershed related trainings at the centre. Initially at the time of his posting at Headquarter of NIRD at Hyderabad, he was involved in GIS trainings with commercial software like ArcGIS and ERDAS. After getting opportunity of a two days training on QuantumGIS at IIT Madras in 2009, it was felt that the Open Source GIS can fulfil the need of Rural Development sector of India. The version learnt in training was QGIS 1.0.2. The training feedback was provided to seniors and it was recommended to introduce QGIS in further trainings but apprehensions were there in accepting the software in mainstream of trainings. Software was then pursued for the personal use for one year and its new versions were checked for the enhanced functionalities. During this whenever author was course coordinator in training, he used QGIS in trainings for introduction and feedbacks.
+National Institute of Rural Development (NIRD) är ett centralt institut under Indiens ministerium för landsbygdsutveckling. Huvudkontoret ligger i Hyderabad och tre undercentrum finns i Guwahati, Jaipur och Patna. Jaipur är huvudstad i Rajasthan i nordvästra Indien. NIRD:s centrum i Jaipur ordnar korta GIS-internatkurser för tjänstemän på mellannivå från de nordindiska delstaterna. Kurserna varar oftast fem dagar, inklusive en dag med handhållen GPS och ett lokalt studiebesök. Även etablerade ideella organisationer och forskare deltar om de är intresserade. NIRD bekostar kurserna helt och deltagarna betalar bara resorna. Jag arbetar som biträdande professor vid centret i Jaipur och samordnar utbildningar om GIS och avrinningsområden. När jag först tjänstgjorde vid NIRD:s huvudkontor i Hyderabad höll jag GIS-utbildningar med kommersiella program som ArcGIS och ERDAS. Efter en tvådagarskurs i QuantumGIS vid IIT Madras 2009 insåg vi att GIS med öppen källkod kunde tillgodose landsbygdsutvecklingens behov i Indien. Versionen på kursen var QGIS 1.0.2. Jag rapporterade erfarenheterna till mina chefer och rekommenderade att QGIS skulle användas i kommande utbildningar, men det fanns tvekan inför att införa programmet. Under ett år använde jag det därför privat och granskade nya funktioner i kommande versioner. När jag samordnade kurser använde jag QGIS för introduktion och återkoppling.
 ## QGIS används i alla GIS-utbildningar
-<figure>
-<img src="../images/india_hyderabad2.jpg" class="align-right" alt="india_hyderabad2.jpg" />
-<figcaption>QGIS training course at NIRD Jaipur Centre</figcaption>
-</figure>
+<figure> <img src="../images/india_hyderabad2.jpg" class="align-right" alt="india_hyderabad2.jpg" /> <figcaption>QGIS-kurs vid NIRD:s centrum i Jaipur</figcaption> </figure> 
+Sedan NIRD:s centrum i Jaipur grundades används enbart QuantumGIS i centrets GIS-utbildningar. På kurserna rekommenderar vi att distrikten och lägre administrativa nivåer i Indien avstår från att köpa kommersiell GIS-programvara om det saknas ett verkligt behov. Pengarna kan då i stället användas till GPS-enheter och datorer.
 
-Since creation of NIRD Jaipur centre, only QuantumGIS is being used for all GIS trainings at the centre. Further it is being messaged and advised in all trainings that no commercial GIS software should be purchased at District (administrative unit in India after Nation and State) and below, if real requirement is not felt and this saving may be used for purchase of hardware like GPSs, computers etc.
+Varför just QGIS när det också finns program som uDig, MapWindow, gvSIG och GRASS? QGIS är ett projekt som genomgått OSGeos inkubationsprocess, är mindre komplicerat och utvecklas snabbt av en stor gemenskap av användare och utvecklare. Dessutom hade jag själv erfarenhet av det. Med version 1.8 kan programmet tillgodose behoven hos dem som arbetar med landsbygdsutveckling på lokal nivå i Indien, både för dagens frågor och för framtida önskemål.
 
-There is a question why QGIS only when other software like uDig, MapWindow, gvSIG, GRASS are also there. The answer lies in the facts that QGIS is an OSGeo incubated project, less complex, its development is very fast and associated with huge community of users and developers and lastly authors expertise. With its latest version of 1.8, software is capable of satisfying the all needs of grass root rural development executors in India with satisfying the present queries and wishes for future.
+Under kurserna används programmet främst för avrinningsområden och Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS), två centrala markanknutna program för Indiens regering. I övningarna används lokala raster- och vektordata med öppen tillgång. Deltagarna uppmuntras att ta med egna data eller data från sina myndigheter. Utbildningen sker i en sal med 15 datorer med i5-processor, 8 GB RAM och Windows 7. Varje kurs har 20–30 deltagare.
 
-The applications of software during training are generally concentrated on Watershed and Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS) as these two are land based flagships of Government of India. Local Open Source Raster and Vector data are used in exercises. Participants are encouraged to come with their own or departmental data if available to work. Training is provided in lab equipped with 15 computers of i5, 8GB RAM and Windows7 OS. Per training number of trainees remains between 20-30.
+<figure> <img src="../images/india_hyderabad3.png" class="align-right" alt="india_hyderabad3.png" /> <figcaption>Genomförda QGIS-utbildningar och deltagare</figcaption> </figure> 
+Kurserna omfattar en grundläggande introduktion till GIS och QGIS, de viktigaste verktygsfälten, insticksmodulernas struktur, georeferering, skapande och redigering av vektordata, klippning av raster och vektorer, sammanslagning, terränganalys, höjdkurvor, konvertering mellan CSV och shape-filer och mellan shape och KML, GPS-data, interpolering, tabellredigering och frågor, fältkalkylatorn, utskriftskompositören och grundläggande vektoranalys. Utöver länkar till hjälptexter har vi skapat en LinkedIn-grupp för stöd efter kurserna.
 
-<figure>
-<img src="../images/india_hyderabad3.png" class="align-right" alt="india_hyderabad3.png" />
-<figcaption>Conducted QGIS training courses and participants</figcaption>
-</figure>
-
-General topics covered are basic introduction to the GIS and QGIS software , major tool bars, plug-in structure, geo-referencing, creation/editing of vector data, clip (Raster/Vector), merge, terrain analysis, contours, .csv to .shp layer, .shp to .kml and vice versa, handling GPS data, Interpolation, table editing/query, field calculator, print composer etc. and some basic analysis on vector data. Apart from introduction to various help links available, a LinkedIn group for participants has been created for post training support.
-
-Number of QGIS-based trainings conducted by author with participants' details is shown in the table:
-## Lyckades
-Every month training is conducted with 20-30 participants so this number is increasing every month. Training feedbacks are remaining very positive and encouraging. Certificates are provided to the participants after completion of training. Presently handouts are being supplied to the participants in hard copy and tutorial, software and practice data in soft copies but plan is there to create DVDs containing screen-recorded lectures/demo of various topics in Hindi and English language. In future certificate and diploma programmes may also be initiated.
+Antalet QGIS-utbildningar som författaren genomfört, med uppgifter om deltagarna, visas i tabellen:
+## Resultat
+Varje månad hålls utbildningar med 20–30 deltagare och antalet fortsätter att öka. Återkopplingen är mycket positiv och uppmuntrande. Efter kursen får deltagarna intyg. Nu får de utdelat material på papper och handledningar, programvara och övningsdata i digital form. Vi planerar att skapa dvd-skivor med skärminspelade föreläsningar och demonstrationer på hindi och engelska. I framtiden kan även utbildningar med certifikat och diplom bli aktuella.
 ## Skapare
 <figure>
 <img src="../images/india_hyderabadaut.png" class="align-left" alt="india_hyderabadaut.png" />
 <figcaption>H K Solanki</figcaption>
 </figure>
 
-This article was contributed in July 2012 by H K Solanki, Assistant professor, NIRD Jaipur centre, Website: <http://www.nird.org.in>
+Artikeln skrevs i juli 2012 av H K Solanki, biträdande professor vid NIRD:s centrum i Jaipur. Webbplats: <http://www.nird.org.in>
 
 {{<content-end >}}

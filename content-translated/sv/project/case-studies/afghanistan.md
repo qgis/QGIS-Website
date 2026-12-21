@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>April 1, 2015</span>
+  <span>1 april 2015</span>
 </p>
 
 The Danish Demining Group (DDG), the specialised mine action unit of the Danish Refugee Council, has been working in Afghanistan since 1999, undertaking humanitarian mineclearance, unexploded ordnance (UXO) disposal and mine risk education. DDG Afghanistan delivers humanitarian mine action to save life, strengthen the sense of safety through risk education and help remove obstacles to the productive use of resources, helping to realise Afghanistan's development potential. Since the start of operations in Afghanistan, DDG has removed over 24,000 landmines and over 940,000 pieces of UXO. Currently, DDG is working in the northern provinces of Balkh and Samangan, and the central provinces of Kabul, Parwan and Panjshir.
@@ -50,6 +50,6 @@ The use of QGIS, along with a renewed interest in data analysis, has spurred new
 <figcaption>Edward Crowther</figcaption>
 </figure>
 
-Edward Crowther is Deputy Country Director at Danish Demining Group Afghanistan. Prior to joining DDG in Afghanistan, Edward worked with the humanitarian mineclearance agency The HALO Trust in Angola and Sri Lanka. He holds an MSc in Development Studies from the University of London's School of Oriental and African Studies.
+Edward Crowther är biträdande landschef för Danish Demining Group i Afghanistan. Innan han började på DDG i Afghanistan arbetade han med den humanitära organisationen The HALO Trust i Angola och Sri Lanka. Han har en masterexamen i utvecklingsstudier från School of Oriental and African Studies vid University of London.
 
 {{<content-end >}}

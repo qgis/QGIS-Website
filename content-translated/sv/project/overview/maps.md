@@ -1,9 +1,9 @@
 ---
 HasBanner: false
-description: Amazing maps created using QGIS
+description: Fantastiska kartor skapade med QGIS
 draft: false
 sidebar: true
-title: QGIS Maps
+title: QGIS-kartor
 type: page
 
 ---

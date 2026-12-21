@@ -3,16 +3,16 @@ author: Radoslaw Guzinski
 categories:
 - Studia przypadków
 date: '2015-04-01'
-description: Enabling the Use of Earth Observation Data for Integrated Water Resource
-  Management in Africa
+description: Umożliwienie wykorzystania danych z obserwacji Ziemi do zintegrowanego
+  zarządzania zasobami wodnymi w Afryce
 draft: 'true'
 heroImage: ''
 tags:
-- water
-- case-study
-- showcase
+- woda
+- studium-przypadku
+- przykłady-zastosowań
 thumbnail: wois.png
-title: Water Observation and Information System
+title: System obserwacji i informacji o wodach
 type: showcase/case-studies
 
 ---
@@ -26,11 +26,11 @@ Ponadto zintegrowany Panel algorytmów, znany wcześniej jako SEXTANTE, umożliw
 
 Kluczową zaletą Panelu algorytmów jest możliwość płynnego korzystania z funkcji różnych dostawców algorytmów do przetwarzania i analizy danych. Pozwala to tworzyć modele automatycznego przetwarzania, a za pomocą wtyczki QGIS opracowanej w ramach projektu TIGER-NET — łączyć kolejno algorytmy różnych dostawców w łańcuchy przetwarzania obsługiwane przez kreatory. Funkcję tę wykorzystano do utworzenia biblioteki ustandaryzowanych procedur przetwarzania (wraz z instrukcjami), służących do wykonywania typowych, lecz złożonych zadań związanych z analizą danych z obserwacji Ziemi w gospodarowaniu zasobami wodnymi.
 
-![The WOIS graphical user interface, including the embedded workflow library (center) and wizard-based processing workflow (right)](africa_tiger1.jpg)
+![Graficzny interfejs użytkownika WOIS z osadzoną biblioteką procedur przetwarzania (pośrodku) i procedurą przetwarzania opartą na kreatorze (po prawej)](africa_tiger1.jpg)
 
 Operacyjne i praktyczne zastosowanie WOIS do wspierania zintegrowanego gospodarowania zasobami wodnymi w Afryce zaprezentowano na przykładzie serii demonstracji dostosowanych do potrzeb poszczególnych użytkowników, obejmujących szeroki zakres zagadnień i produktów informacyjnych. Dotyczą one: jakości wody w jeziorach; monitorowania powodzi; degradacji gruntów i charakterystyki pokrycia terenu; kartowania zbiorników wodnych oraz modelowania hydrologicznego. Demonstracje te składają się z kilku etapów. Najpierw opracowuje się dostosowane do potrzeb, kompleksowe procedury przetwarzania dla zamówionych produktów i zastosowań. Następnie procedury te wykorzystuje się do wytwarzania produktów dla rozległych obszarów i długich okresów, zgodnie z potrzebami użytkowników. Na ostatnim etapie, w ścisłym dialogu z użytkownikami, ocenia się zarówno procedury przetwarzania (tj. ich stabilność, wydajność i łatwość obsługi), jak i uzyskane produkty.
 
-![Sentinel-1 flood monitoring of Caprivi flood plain, Namibia.](africa_tiger2.jpg)
+![Monitorowanie powodzi na równinie zalewowej Caprivi w Namibii z wykorzystaniem danych Sentinel-1.](africa_tiger2.jpg)
 ## Wnioski
 Prace nad WOIS stanowią udany przykład modelu rozwoju opartego na współpracy i potrzebach użytkowników. Funkcje systemu projektowano, rozwijano i oceniano na przykładach wskazanych przez użytkowników, aby wykazać rzeczywisty wpływ systemu na usprawnienie gospodarki wodnej i planów zintegrowanego gospodarowania zasobami wodnymi. WOIS wdrożono już w głównych afrykańskich instytucjach zarządzających dorzeczami, w kilku afrykańskich ministerstwach i agencjach, a także w organizacjach badawczych i humanitarnych. System będzie zatem nadal rozwijany w odpowiedzi na kolejne potrzeby użytkowników dotyczące nowych funkcji i ulepszeń funkcjonalnych, a także w związku z ogólnym doskonaleniem oprogramowania, algorytmów i metod.
 

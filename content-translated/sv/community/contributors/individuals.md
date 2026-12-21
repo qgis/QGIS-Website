@@ -3,8 +3,8 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Celebrating the developers and contributors who help build QGIS through
-  their code contributions and collaborative efforts.
+subtitle: Vi hyllar de utvecklare och bidragsgivare som bygger QGIS genom kodbidrag
+  och samarbete.
 title: Individuella bidragsgivare
 type: page
 
@@ -15,9 +15,9 @@ type: page
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Individuella bidragsgivare
-This list features individuals who contribute to QGIS, based on their activity (commits) on GitHub.
+Den här listan visar personer som bidrar till QGIS utifrån deras aktivitet (kodändringar) på GitHub.
 
-**Special Recognition:** Look for the 👑 and ⭐ icons highlighting our **QGIS Project Founder** and **Honorary PSC Members** who have made extraordinary contributions to the project beyond commit numbers.
+**Särskilt erkännande:** Leta efter ikonerna 👑 och ⭐ som markerar **QGIS-projektets grundare** och **hedersmedlemmarna i PSC**. De har gjort extraordinära insatser för projektet som inte återspeglas i antalet incheckningar.
 
 {{<rich-content-end >}}
 

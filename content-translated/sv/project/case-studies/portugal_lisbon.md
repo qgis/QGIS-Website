@@ -7,46 +7,47 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_lisbon1.jpg
-title: Using QGIS to Map Hotspot Areas for Biodiversity and Ecosystem Services (HABEaS)
+title: Användning av QGIS för att kartlägga särskilt viktiga områden för biologisk
+  mångfald och ekosystemtjänster (HABEaS)
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS to Map Hotspot Areas for Biodiversity and Ecosystem Services (HABEaS)
+# Användning av QGIS för att kartlägga särskilt viktiga områden för biologisk mångfald och ekosystemtjänster (HABEaS)
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2012</span>
+  <span>01 januari 2012</span>
 </p>
 
-HABEaS —— Hotspot Areas for Biodiversity and Ecosystem Services is an online geographic information system (WebGIS) that was created by the [Centre for Applied Ecology](http://www.isa.utl.pt/ceabn/content/2/123/homepage) ([Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Technical University of Lisbon), Worldwide Fund for Nature (WWF) and Faunalia.
+HABEaS (Hotspot Areas for Biodiversity and Ecosystem Services) är ett geografiskt informationssystem på nätet (WebGIS) som skapades av [Centre for Applied Ecology](http://www.isa.utl.pt/ceabn/content/2/123/homepage) vid [Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Tekniska universitetet i Lissabon, tillsammans med Världsnaturfonden (WWF) och Faunalia.
 
-The main goal of this platform is to provide free access to a wide variety of data on biodiversity and ecosystem services for the Mediterranean Basin that was scattered across a number of public and private entities. Presently HABEaS WebGIS covers the south of Portugal, but by the end of 2012/early 2013 it will be expanded to the north of Portugal and also to the Tuzla Canton in Bosnia & Herzegovina. In the long run we want to expand this tool to the entire Mediterranean Basin.
+Plattformens främsta mål är att ge fri tillgång till många slags data om biologisk mångfald och ekosystemtjänster i Medelhavsområdet som tidigare var spridda hos offentliga och privata aktörer. HABEaS WebGIS täcker nu södra Portugal men ska till slutet av 2012 eller början av 2013 utvidgas till norra Portugal och kantonen Tuzla i Bosnien och Hercegovina. På längre sikt vill vi täcka hela Medelhavsområdet.
 
 ![](../images/portugal_lisbon1.jpg)
 
-Since the main goal of this tool is to promote free and easy access to information on biodiversity and ecosystem services we decided to use only free and open source software, that any person or entity can use regardless of their location or financial constraints. The website where HABEaS WebGIS is hosted on a server that runs Debian Linux and was developed with Drupal CMS. PostgreSQL/PostGIS was used to store the data and QGIS was used to process and analyze the GIS that we obtained from several entities. We used both QGIS\'s native tools but also GRASS GIS and SAGA GIS tools through the GRASS plugin and SEXTANTE Toolbox.
+Eftersom verktyget ska främja fri och enkel tillgång till information om biologisk mångfald och ekosystemtjänster valde vi enbart fria program med öppen källkod som alla kan använda oavsett plats eller ekonomiska resurser. Webbplatsen för HABEaS WebGIS finns på en server med Debian Linux och utvecklades med innehållshanteringssystemet Drupal. PostgreSQL/PostGIS användes för att lagra data och QGIS för att bearbeta och analysera de geografiska data vi fick från olika aktörer. Vi använde både QGIS egna verktyg och verktyg från GRASS GIS och SAGA GIS via GRASS-insticksmodulen och SEXTANTE:s verktygslåda.
 
 ![](../images/portugal_lisbon2.jpg)
 
-The geographic information contained in HABEaS has also been used by WWF to provide support for the identification of High Conservation Value Forests (HCVF) in the south of Portugal, which is a mandatory step for landowners that want their forests to receive Forest Stewardship Council (FSC) Certification.
+WWF har också använt HABEaS geografiska information för att stödja identifieringen av skogar med höga bevarandevärden (HCVF) i södra Portugal. Det är ett obligatoriskt steg för markägare som vill få sina skogar certifierade av Forest Stewardship Council (FSC).
 
 ![](../images/portugal_lisbon3.jpg)
 
-To determine which conservation values occure in each property we used SEXTANTE Modeller to create a script that intersects all HABEaS layers with the boundaries of the property. Using the same tool we were also able to create a script that automatically calculates the amount of carbon that is currently stored in each property.
+För att avgöra vilka bevarandevärden som finns på varje fastighet använde vi SEXTANTE:s modellbyggare för att skapa ett skript som skär alla HABEaS-lager mot fastighetsgränserna. Med samma verktyg skapade vi också ett skript som automatiskt beräknar hur mycket kol som för närvarande lagras på varje fastighet.
 
 ![](../images/portugal_lisbon4.jpg)
 ## Slutsatser
-QGIS is easy to use and has very powerful geoprocessing capabilities. The integration of GRASS GIS and SAGA GIS tools through SEXTANTE Toolbox allowed us to perform a number of complex spatial analyzes and to pipeline them using SEXTANTE Modeler. It was also very easy to produce high quality maps with the new Print Composer and to export them in SVG format for further editing with Inkscape which is a powerful open source vector graphics editor.
+QGIS är lättanvänt och har kraftfulla verktyg för geobearbetning. Genom att integrera verktyg från GRASS GIS och SAGA GIS via SEXTANTE kunde vi utföra flera komplexa rumsliga analyser och länka dem till arbetsflöden i SEXTANTE Modeler. Det var också enkelt att skapa kartor av hög kvalitet med den nya utskriftskompositören och exportera dem i SVG-format för vidare redigering i Inkscape, en kraftfull vektorgrafikredigerare med öppen källkod.
 
-In general, our experience with QGIS has been very positive, the software runs smoothly and the community is very active and supportive. Reported bugs are usually resolved shortly after being reported by users and QGIS developers are always willing to listen to "end user\'s" needs and suggestions.
+Våra erfarenheter av QGIS är överlag mycket goda. Programmet fungerar smidigt och gemenskapen är aktiv och hjälpsam. Rapporterade fel brukar rättas kort efter att användarna har anmält dem och QGIS utvecklare lyssnar alltid på slutanvändarnas behov och förslag.
 ## Skapare
 <figure>
 <img src="../images/portugal_lisbonaut.jpg" class="align-left" height="200" alt="portugal_lisbonaut.jpg" />
 <figcaption>Filipe Dias</figcaption>
 </figure>
 
-Filipe Dias is a PhD student at the Center for Applied Ecology (Instituto Superior de Agronomia, Techinical University of Lisbon) and a consultant of the Mediterranean Programme of World Wide Fund for Nature (WWF).
+Filipe Dias är doktorand vid Center for Applied Ecology (Instituto Superior de Agronomia, Tekniska universitetet i Lissabon) och konsult åt Världsnaturfondens (WWF) Medelhavsprogram.
 
 {{<content-end >}}

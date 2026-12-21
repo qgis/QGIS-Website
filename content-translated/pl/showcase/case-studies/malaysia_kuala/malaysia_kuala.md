@@ -16,7 +16,7 @@ Badanie wskazało zalety i wady dostosowywania modułu oraz duże zaangażowanie
 
 Ostatecznie departament zaczął promować pakiet QGIS-GRASS zamiast samego QGIS, ponieważ uznano, że oferuje on największe możliwości i jest najbardziej pomocny w zadaniach związanych z planowaniem miast, takich jak usuwanie błędów topologii i przezwyciężanie ograniczeń domyślnych standardowych danych wejściowych. To był dopiero początek.
 
-![Northern Project Office get QGIS training](./images/malaysia_kuala2.png){.align-right}
+![Szkolenie z QGIS dla Północnego Biura Projektowego](./images/malaysia_kuala2.png){.align-right}
 
 Aby zebrać w jednym miejscu i udostępniać wyniki prac nad wykorzystaniem QGIS do planowania miast, które mogłyby znaleźć zastosowanie również w innych dziedzinach związanych z analizą przestrzenną, autor założył nieoficjalny blog „QGIS MALAYSIA” pod adresem <http://www.qgismalaysia.blogspot.com>, mający pomóc w stworzeniu społeczności QGIS w Malezji. Wydaje się, że instytucje zewnętrzne bardziej interesują się QGIS niż sam JPBD. Na ich prośbę JPBD przeprowadził szkolenia z QGIS dla Departamentu Pożarnictwa i Bezpieczeństwa oraz Ministerstwa Edukacji, które później przekonało się, że QGIS stanie się jego faktycznym narzędziem GIS.
 

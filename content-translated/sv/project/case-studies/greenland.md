@@ -7,35 +7,35 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/QGreenland.webp
-title: 'QGreenland: A Greenland GIS package'
+title: 'QGreenland: ett GIS-paket för Grönland'
 type: case-study
 
 ---
 {{<content-start >}}
-# QGreenland: A Greenland GIS package
-QGreenland is a free geospatial data package to support interdisciplinary Greenland-focused research, teaching, decision making, and collaboration. QGreenland combines key datasets into a unified, all-in-one GIS analysis and visualization environment for offline and online use with QGIS. QGreenland is designed with the interdisciplinary geoscience research community in mind, though datasets cover many topics (e.g., glaciology, roads and buildings, satellite imagery, oceanography, environmental management, and more).
+# QGreenland: ett GIS-paket för Grönland
+QGreenland är ett kostnadsfritt paket med geodata för tvärvetenskaplig forskning, undervisning, beslutsfattande och samarbete med fokus på Grönland. QGreenland samlar viktiga dataset i en gemensam miljö för GIS-analys och visualisering i QGIS, både med och utan nätanslutning. Det är utformat för den tvärvetenskapliga geovetenskapliga forskningen, men data täcker många ämnen, till exempel glaciologi, vägar och byggnader, satellitbilder, oceanografi och miljöförvaltning.
 ## Om projektet
-QGreenland development began in 2019 and is led by the National Snow and Ice Data Center, within the University of Colorado Boulder Cooperative Institute for Research in Environmental Sciences. QGreenland was inspired by the Antarctic-focused package, Quantarctica, but applying a different approach to development. The FAIR data principles (findable, accessible, interoperable, reproducible) are foundational to the QGreenland effort. QGreenland is built using free and open software, with development tools and workflows fully documented on GitHub. The QGreenland data package includes complete metadata and clear information about the original data sources. To the best of our ability, we aim to include data that are already free and publicly archived.
+Utvecklingen av QGreenland började 2019 och leds av National Snow and Ice Data Center vid University of Colorado Boulders Cooperative Institute for Research in Environmental Sciences. QGreenland inspirerades av det Antarktisinriktade paketet Quantarctica men utvecklas på ett annat sätt. FAIR-principerna, som innebär att data ska vara sökbara, tillgängliga, interoperabla och reproducerbara, ligger till grund för arbetet. QGreenland byggs med fri programvara och öppen källkod. Utvecklingsverktygen och arbetsflödena dokumenteras på GitHub. Datapaketet innehåller fullständiga metadata och tydlig information om ursprungliga datakällor. Vi strävar efter att så långt det är möjligt inkludera data som redan är fria och offentligt arkiverade.
 
-![QGreenland v3.0 interface showing Arctic sea routes, bathymetry, and various thematic data layers](../images/V3Screenshot.webp)
+![QGreenland v3.0 med arktiska sjövägar, bottentopografi och olika tematiska datalager](../images/V3Screenshot.webp)
 
-*Figure 1: QGreenland v3.0 interface showing Arctic sea routes, bathymetry, and various thematic data layers*
+*Figur 1: QGreenland v3.0 med arktiska sjövägar, bottentopografi och olika tematiska datalager*
 
-QGreenland is a research and education tool. QGreenland has a wide range of research and decision-making applications, including planning field work, synthesizing and analyzing data, and creating data and map visuals and figures. QGreenland is also used in high school to graduate classrooms and within classes that focuses on a wide range of topics, including GIS skills, polar climate, data skills, hydrology and physical sciences, and more. The QGreenland project includes tutorials for beginner GIS users and other QGreenland uses, curriculum activities, and inspiring resources to explore Greenland-focused geospatial data.
+QGreenland är ett verktyg för forskning och utbildning. Det har många användningsområden inom forskning och beslutsfattande, till exempel planering av fältarbete, sammanställning och analys av data samt framställning av kartor, figurer och datavisualiseringar. QGreenland används också i undervisning från gymnasiet till forskarutbildningen, inom ämnen som GIS-kunskaper, polarklimat, datahantering, hydrologi och naturvetenskap. Projektet innehåller handledningar för nya GIS-användare och andra användningsområden för QGreenland, undervisningsövningar och inspirerande material för att utforska geodata om Grönland.
 
-During 2019-2025, the QGreenland team has released three main versions, with total downloads of more than 20,000. QGreenland is funded by the National Science Foundation and benefits from the generous efforts of a wide range of collaborators.
+Under 2019–2025 släppte QGreenland-teamet tre huvudversioner med sammanlagt över 20 000 nedladdningar. QGreenland finansieras av National Science Foundation och drar nytta av engagerade insatser från många samarbetspartner.
 
-![QGreenland supports teaching GIS, easy data access, visualizations, and serves as a research tool](../images/QGreenland.webp)
+![QGreenland stöder GIS-undervisning, ger enkel åtkomst till data och visualiseringar samt fungerar som forskningsverktyg](../images/QGreenland.webp)
 
-*Figure 2: QGreenland supports teaching GIS, easy data access, visualizations, and serves as a research tool*
+*Figur 2: QGreenland stöder GIS-undervisning, ger enkel åtkomst till data och visualiseringar samt fungerar som forskningsverktyg*
 ## Länkar
-- QGreenland website: https://qgreenland.org/
-- QGreenland GitHub: https://github.com/nsidc/qgreenland
-- QGreenland DataONE Data Portal: https://search.dataone.org/portals/QGreenland/About
+- QGreenlands webbplats: https://qgreenland.org/
+- QGreenland på GitHub: https://github.com/nsidc/qgreenland
+- QGreenlands dataportal hos DataONE: https://search.dataone.org/portals/QGreenland/About
 - National Snow and Ice Data Center: https://nsidc.org/
-- Similar resource for Antarctica: https://qgis.org/project/case-studies/antarctica/
+- Motsvarande resurs för Antarktis: https://qgis.org/project/case-studies/antarctica/
 
 ## Författare
-This case study was contributed by the QGreenland Team, including Twila Moon, deputy lead scientist, Trey Stafford, software developer, and Robyn Marowitz, software developer, all at the National Snow and Ice Data Center, Cooperative Institute for Research in Environmental Sciences, University of Colorado Boulder.
+Fallstudien har lämnats av QGreenland-teamet, däribland Twila Moon, biträdande vetenskaplig ledare, samt programutvecklarna Trey Stafford och Robyn Marowitz. Alla arbetar vid National Snow and Ice Data Center, Cooperative Institute for Research in Environmental Sciences, University of Colorado Boulder.
 
 {{<content-end >}}

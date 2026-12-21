@@ -7,51 +7,55 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_coimbra1.png
-title: Using open source tools for characterization of a landscape. The LecosS plugin
+title: Karakterisering av ett landskap med verktyg med öppen källkod. Insticksmodulen
+  LecosS
 type: case-study
 
 ---
 {{<content-start >}}
-# Using open source tools for characterization of a landscape. The LecosS plugin
+# Karakterisering av ett landskap med verktyg med öppen källkod. Insticksmodulen LecosS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2014</span>
+  <span>01 juli 2014</span>
 </p>
 
-This case study results from the final draft of the Graduate Geographic Information Systems taught by GeoPoint. We proposed to study a landscape using Landscape Ecology plugin (LecoS) in QGIS 2.01 Dufour. The study was conduted in a region of central Portugal, Municipality of Coimbra, with an total area of 31940ha and it has geographic coordinates 40°12\'11.84\" North, 8°24\'37.15\" West. Because the new administrative reorganization this municipality are divided into 18 parishes, which are mostly urban areas (Figure 1).
+Fallstudien kommer från avslutningsarbetet på GeoPoints forskarutbildning i geografiska informationssystem. Vi föreslog en landskapsstudie med insticksmodulen Landscape Ecology (LecoS) i QGIS 2.01 Dufour. Studien genomfördes i kommunen Coimbra i centrala Portugal. Kommunen omfattar totalt 31 940 hektar och ligger vid 40°12'11,84" nordlig bredd och 8°24'37,15" västlig längd. Efter den nya administrativa indelningen har kommunen 18 församlingar, främst i stadsområden (figur 1).
 
 <figure>
 <img src="../images/portugal_coimbra1.png" class="align-left" alt="portugal_coimbra1.png" />
-<figcaption>Geographic location of the municipality of Coimbra.</figcaption>
+<figcaption>Coimbras geografiska läge.</figcaption>
 </figure>
 
-The characterization of a landscape is conducted using quantitative indices designed by landscape metrics. These indices are then used to describe the structural characteristics of landscape, to document the change and their relationship with the occurrence of several species or group of species (Turner et al, 2001;. Olsen et al, 2007;. Fidalgo et al. , 2009). The number of metrics is extremely large and can be calculated at the landscape level, class and stain (Turner et al, 2001;. Fidalgo et al, 2009.). Metrics can be calculated from the Corine Land Cover, Land use (COS 90 and COS2006) or maps of Land cover produced by us. According to Martin Jung (2012), the Landscape Ecology Stistics (Lecos) is a module of QGIS used to calculate landscape metrics in raster layers. The result can be available in CSV format.
+
+Landskap karakteriseras med kvantitativa index som bygger på landskapsmått. Indexen beskriver landskapets strukturella egenskaper, dokumenterar förändringar och deras samband med förekomsten av arter eller artgrupper (Turner m.fl. 2001, Olsen m.fl. 2007, Fidalgo m.fl. 2009). Det finns mycket många mått som kan beräknas på landskaps-, klass- och fläcknivå (Turner m.fl. 2001, Fidalgo m.fl. 2009). De kan beräknas från Corine Land Cover, markanvändningskartor (COS 90 och COS2006) eller egna kartor över marktäcket.
 ## Metoder
-Landscape metrics was calculated using the Corine Land Cover (CLC) of the years 1990 and 2006. For this purpose it was necessary to transform the coverages in raster format with cell size 50x50 meters. We use r.to.raster tool the Grass Gis module that were present in processing toolbox and the CLC classification level used it´s the first. After transform coverages we calculate the metrics in Landscape Ecology plugin (LecoS) using the graphical modeler (Figure 2).
+Landskapsmåtten beräknades med Corine Land Cover (CLC) för 1990 och 2006. Först behövde kartlagren omvandlas till raster med cellstorleken 50 × 50 meter. Vi använde GRASS GIS-verktyget r.to.rast i bearbetningsverktygslådan och den första klassificeringsnivån i CLC. Därefter beräknade vi måtten med insticksmodulen Landscape Ecology (LecoS) i det grafiska modelleringsverktyget (figur 2).
 
 <figure>
 <img src="../images/portugal_coimbra3.png" class="align-left" alt="portugal_coimbra3.png" />
-<figcaption>Landscape metrics calculated for diferent years (1990 and 2006).</figcaption>
+<figcaption>Beräknade landskapsmått för 1990 och 2006.</figcaption>
 </figure>
 
-We calculate land cover area, Landscape Proportion, edge density, Number of patches, Greatest patch area, Smallest patch area , Mean patch distance and the Effective mesh size (Table 1). Measures of diversity of the landscape were calculated the Shannon index, Uniformity and the Simpson index.
+
+Vi beräknade marktäckets areal, landskapsandel, kanttäthet, antal fläckar, största och minsta fläckarea, genomsnittligt avstånd mellan fläckar och effektiv maskstorlek (tabell 1). Landskapets mångfald beräknades med Shannons index, jämnhet och Simpsons index.
 ## Resultat
-From analysis of the landscape metrics calculated it was found that there was an increase in the degree of human disturbance and therefore a greater fragmentation of uses between 1990 and 2006. The number of patches of "Forest Semi Natural areas" and "Agricultural areas" decreased between 1990 and 2006 (Table 1). This metric can give us some indication of ecological processes increasing or decreasing relationships between populations and habitats (Viana and Aranha, 2008). Also of note is the average distance between spots, one measure that allows us to understand the degree of landscape fragmentation, the decline of "Forest and Semi Natural areas" 1990 to 2006 at the expense of increased "Artificial areas" (Table 1).
+Analysen av landskapsmåtten visade att den mänskliga påverkan ökade och att markanvändningen blev mer fragmenterad mellan 1990 och 2006. Antalet fläckar med ”Skog och halvnaturliga områden” och ”Jordbruksområden” minskade under perioden (tabell 1). Måttet kan ge en antydan om ekologiska processer som stärker eller försvagar sambanden mellan populationer och livsmiljöer (Viana och Aranha 2008). Även medelavståndet mellan fläckarna är ett mått på landskapets fragmentering. Skog och halvnaturliga områden minskade mellan 1990 och 2006 till förmån för anlagda områden (tabell 1).
 
 <figure>
 <img src="../images/portugal_coimbra2.png" class="align-left" alt="portugal_coimbra2.png" />
-<figcaption>Model to calculate landscape metrics in 1990.</figcaption>
+<figcaption>Modell för beräkning av landskapsmått 1990.</figcaption>
 </figure>
 
-From 1990 to 2006 diversity increased, however it is known that this result is directly related to the transfer between land cover, in particular loss of "Agricultural areas" and "Forest and Semi Natural areas". The same happened with uniformity.
+
+Mångfalden ökade mellan 1990 och 2006, men resultatet är direkt kopplat till förändringar i marktäckets fördelning, särskilt minskningen av ”Jordbruksområden” och ”Skog och halvnaturliga områden”. Detsamma gällde jämnheten.
 ## Slutsats
-It was possible to determine the landscape metrics using the LecoS plugin noting that the study area presents problems of fragmentation due to the high degree of human disturbance. QGIS proved to be quite intuitive and very practical in the calculation of landscape metrics in the absence of any constraint. It is indeed a robust and viable compared to proprietary software solution. In the future we intend to apply this method to areas that have problems with invasive species to study their behavior in the landscape.
+Med insticksmodulen LecoS gick det att beräkna landskapsmåtten och konstatera att studieområdet är fragmenterat till följd av stor mänsklig påverkan. QGIS visade sig vara intuitivt och praktiskt för dessa beräkningar utan några begränsningar. Det är en robust och användbar lösning jämfört med proprietär programvara. I framtiden vill vi tillämpa metoden på områden med problem med invasiva arter för att studera deras beteende i landskapet.
 ## Referenser
 - Fidalgo, B., R. Salas, et al. (2009). \"Estimation of plant diversity in a forested mosaic landscape: the role of landscape, habitat and patch features.\" Revista Latinoamericana de Recursos Naturales 5 (2): 65-73.
 - Viana, Hélder; Aranha, José (2008) - Estudo da alteração da cobertura do solo no Parque Nacional da Peneda Gerês (1995 e 2007). Análise temporal dos padrões espaciais e avaliação quantitativa da estrutura da paisagem. X Encontro de Utilizadores de Sistemas de Informação Geográfica, 14 a 16 de Maio de 2008 -- Oeiras.
-- Martin Jung (2012) LecoS - A QGIS plugin to conduct landscape ecology statistics, <http://plugins.qgis.org/plugins/LecoS>.
+- Martin Jung (2012) LecoS – en QGIS-insticksmodul för landskapsekologisk statistik, <http://plugins.qgis.org/plugins/LecoS>.
 - Olsen, L., V. Dale, et al. (2007). \"Landscape patterns as indicators of ecological change at Fort Benning, Georgia, USA.\" Landscape and urban planning 79: 137-149.
 - Turner, M. G., R. Gardner, et al. (2001). Landscape ecology in theory and practice: pattern and process. New York.
 
@@ -61,6 +65,6 @@ It was possible to determine the landscape metrics using the LecoS plugin noting
 <figcaption>André Duarte</figcaption>
 </figure>
 
-This article was contributed July 2014 by André Duarte. He has an Engineering Degree in Forest Resources and Master of Forestry Resources from the Escola Superior Agrária de Coimbra. Graduate in Geographic Information Systems by Geopoint. Currently collaborates with Grupo Portucel Soporcel.
+Artikeln skrevs i juli 2014 av André Duarte. Han har ingenjörsexamen och masterexamen inom skogliga resurser från Escola Superior Agrária de Coimbra samt examen i geografiska informationssystem från Geopoint. Han samarbetar för närvarande med Grupo Portucel Soporcel.
 
 {{<content-end >}}

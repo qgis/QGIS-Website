@@ -10,11 +10,13 @@ type: page
 
 Goodies
 =
-Om du är ett fan av QGIS kanske du vill besöka vår butik så att du kan köpa några minnessaker för att visa upp ditt favorit-Desktop GIS. Vi har ett antal fantastiska t-shirts, muggar, huvtröjor, kepsar och mycket mer, så besök gärna en av våra butiker nedan!
+Om du gillar QGIS kan du besöka vår butik och köpa minnessaker som visar vilket skrivbords-GIS du föredrar. Vi har fina t-tröjor, muggar, huvtröjor, kepsar och mycket mer. Besök gärna någon av våra butiker nedan!
 
 Genom att köpa QGIS-kläder kan du inte bara visa upp att du använder QGIS, för varje såld t-shirt ges en provision till QGIS-projektet.
 
-{{< columns-start >}} {{< column-start class="is-flex-direction-column is-one-third">}}
+{{<columns-start >}}
+
+{{<column-start class="is-flex-direction-column is-one-third" >}}
 ## Spreadshirt
 Vi samarbetar med Spreadshirt. De producerar lokalt och skickar produkterna till alla länder i världen.
 
@@ -22,13 +24,53 @@ Vi samarbetar med Spreadshirt. De producerar lokalt och skickar produkterna till
 
 {{<column-end >}}
 
-{{< column-start class="is-flex-direction-column is-two-thirds">}} {{< columns-start >}} {{< column-start>}} ![QGIS hoodie](img/hoodie.jpg) {{< column-end>}} {{< column-start>}} ![QGIS tshirt](img/qgis-heart-logo.jpg) {{< column-end>}} {{< columns-end >}}
+{{<column-start class="is-flex-direction-column is-two-thirds" >}}
 
-{{< columns-start >}} {{< column-start>}} ![QGIS-muggar](img/qgis-q-logo.jpg) {{< column-end >}} {{< column-start>}} ![QGIS-termos](img/thermos.jpg) {{< column-end >}} {{< column-start>}} ![QGIS-märke](img/qgis-q.jpg) {{< column-end>}} {{< columns-end >}}
+{{<columns-start >}}
 
-{{< column-end >}} {{< columns-end >}}
+{{<column-start >}}
 
-{{< columns-start >}} {{< column-start class="is-flex-direction-column is-one-third">}}
+![QGIS-hoodie](img/hoodie.jpg)
+
+{{<column-end >}}
+
+{{<column-start >}}
+
+![QGIS-t-shirt](img/qgis-heart-logo.jpg)
+
+{{<column-end >}}
+
+{{<columns-end >}}
+
+{{<columns-start >}}
+
+{{<column-start >}}
+
+![QGIS-muggar](img/qgis-q-logo.jpg)
+
+{{<column-end >}}
+
+{{<column-start >}}
+
+![QGIS-termos](img/thermos.jpg)
+
+{{<column-end >}}
+
+{{<column-start >}}
+
+![QGIS-skylt](img/qgis-q.jpg)
+
+{{<column-end >}}
+
+{{<columns-end >}}
+
+{{<column-end >}}
+
+{{<columns-end >}}
+
+{{<columns-start >}}
+
+{{<column-start class="is-flex-direction-column is-one-third" >}}
 ## Redbubble
 Några mer kreativa och roliga (men inofficiella) designer finns i Red Bubble-butiken.
 
@@ -36,10 +78,48 @@ Några mer kreativa och roliga (men inofficiella) designer finns i Red Bubble-bu
 
 {{<column-end >}}
 
-{{< column-start class="is-flex-direction-column is-two-thirds">}} {{< columns-start >}} {{< column-start>}} ![QGIS hoodie](img/redbubble1.jpg) {{< column-end>}} {{< column-start>}} ![QGIS tshirt](img/redbubble2.jpg) {{< column-end>}} {{< columns-end >}}
+{{<column-start class="is-flex-direction-column is-two-thirds" >}}
 
-{{< columns-start >}} {{< column-start>}} ![QGIS-muggar](img/redbubble3.jpg) {{< column-end >}} {{< column-start>}} ![QGIS-termos](img/redbubble4.jpg) {{< column-end >}} {{< column-start>}} ![QGIS-märke](img/redbubble5.jpg) {{< column-end>}} {{< columns-end >}}
+{{<columns-start >}}
 
-{{< column-end >}} {{< columns-end >}}
+{{<column-start >}}
+
+![QGIS-hoodie](img/redbubble1.jpg)
+
+{{<column-end >}}
+
+{{<column-start >}}
+
+![QGIS-t-shirt](img/redbubble2.jpg)
+
+{{<column-end >}}
+
+{{<columns-end >}}
+
+{{<columns-start >}}
+
+{{<column-start >}}
+
+![QGIS-muggar](img/redbubble3.jpg)
+
+{{<column-end >}}
+
+{{<column-start >}}
+
+![QGIS-termos](img/redbubble4.jpg)
+
+{{<column-end >}}
+
+{{<column-start >}}
+
+![QGIS-skylt](img/redbubble5.jpg)
+
+{{<column-end >}}
+
+{{<columns-end >}}
+
+{{<column-end >}}
+
+{{<columns-end >}}
 
 {{<content-end >}}

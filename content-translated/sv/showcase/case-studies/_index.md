@@ -3,14 +3,14 @@ author: ''
 categories:
 - Fallstudier
 date: '2015-04-01'
-description: Stories from our users around the world.
+description: Berättelser från våra användare världen över.
 draft: 'true'
 heroImage: ''
 tags:
-- case-study
-- showcase
+- fallstudie
+- exempel
 thumbnail: ''
-title: QGIS Fallstudier
+title: Fallstudier med QGIS
 type: showcase
 
 ---

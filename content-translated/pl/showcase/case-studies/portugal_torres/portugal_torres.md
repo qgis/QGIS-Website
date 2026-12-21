@@ -15,13 +15,13 @@ W 2008 roku wpadliśmy na pomysł wykorzystania technologii GIS do wsparcia bada
 ## Oprogramowanie, z którego korzystaliśmy
 QGIS stanowił podstawę całego projektu. Dane wczytywano bezpośrednio do QGIS, a następnie edytowano i przetwarzano, aby uzyskać pożądane wyniki. Interfejs GRASS dostępny w QGIS pozwolił nam przeprowadzić złożone analizy przestrzenne rastrów, aby uzyskać model ryzyka potrzebny do planowania prac terenowych i przyszłych poszukiwań. Ponadto umożliwił nam importowanie warstw PostGIS i ich wizualizację w QGIS.
 
-![Vector point data editing and visualization](./images/portugal_torres2.jpg){.align-right}
+![Edycja i wizualizacja wektorowych danych punktowych](./images/portugal_torres2.jpg){.align-right}
 
-The choice for QGIS was also encouraged by the multi platform support. The institution has three distinct facilities, and each of those facilities has different systems \---- we have Mac, Windows PC and Linux PC, therefore it\'s of extreme importance that we have the freedom to install the software on any machine we want so we don\'t get stuck to a particular computer.
+Do wyboru QGIS zachęciła nas również obsługa wielu platform. Instytucja ma trzy odrębne placówki, a w każdej z nich używa się innych systemów \---- mamy komputery Mac oraz komputery PC z systemami Windows i Linux, dlatego niezwykle ważna jest dla nas swoboda instalowania oprogramowania na dowolnym komputerze, aby nie być przywiązanym do jednej konkretnej maszyny.
 
-![Paleontological Risk Map](./images/portugal_torres3.jpg){.align-right}
+![Mapa ryzyka paleontologicznego](./images/portugal_torres3.jpg){.align-right}
 ## Wnioski
-The overall experience with QGIS can only be rated has being very good and recommendable. From our point of view, the main advantage of QGIS is that it\'s not just a GIS software --\-- it\'s a productivity suite for spatial data. It allowed us to take advantage of other powerful tools within a single work environment. From QGIS you can work with GRASS, with PostGIS, with GPS data, with webservices and with tens of useful plug-ins developed by users worldwide. The user friendly interface is also a big advantage, especially if you have to train first time users has we\'ve done. The easyness of the interface makes production of maps an everyday task and brought people closer to spatial approaches \[3\].
+Ogólnie pracę z QGIS możemy ocenić jedynie jako bardzo dobrą i godną polecenia. Z naszego punktu widzenia główną zaletą QGIS jest to, że nie jest to tylko oprogramowanie GIS --\-- to pakiet narzędzi do wydajnej pracy z danymi przestrzennymi. Pozwolił nam korzystać z innych zaawansowanych narzędzi w jednym środowisku pracy. Z poziomu QGIS można pracować z GRASS, PostGIS, danymi GPS, usługami sieciowymi oraz dziesiątkami przydatnych wtyczek opracowanych przez użytkowników z całego świata. Przyjazny interfejs jest również dużą zaletą, zwłaszcza gdy trzeba szkolić początkujących użytkowników, tak jak my to robiliśmy. Prostota interfejsu sprawia, że tworzenie map staje się codziennym zadaniem, i przybliżyła ludziom podejście przestrzenne \[3\].
 ## Odniesienia
 - \[1\] www.alt-shn.org (tylko w języku portugalskim)
 - \[2\] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.

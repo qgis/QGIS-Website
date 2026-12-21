@@ -7,41 +7,43 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/tanzania_udzungwa1.jpg
-title: Using QGIS for wildlife training in Tanzania
+title: QGIS för utbildning om vilda djur i Tanzania
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS for wildlife training in Tanzania
+# QGIS för utbildning om vilda djur i Tanzania
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2012</span>
+  <span>01 mars 2012</span>
 </p>
 
 ## Introduktion
-Working in southern Tanzania, the Udzungwa Elephant Project (UEP) is using QGIS for its training in wildlife research and conservation. In February 2012, it held a two-day workshop for the Ecology and Protection (anti-poaching) staff of the Udzungwa Mountains National Park, along with members of the Udzungwa Ecological Monitoring Centre.
-## About the Training
-Trainees used their own laptops and were provided with the installer for QGIS 1.7.3 along with key data layers covering the National Park: protected area boundaries, scanned topographic maps, a DEM, roads, ranger posts, and habitat types.
+Udzungwa Elephant Project (UEP) arbetar i södra Tanzania och använder QGIS i sin utbildning inom forskning om och bevarande av vilda djur. I februari 2012 anordnade projektet en tvådagars workshop för personalen vid avdelningen för ekologi och skydd (bekämpning av tjuvjakt) i nationalparken Udzungwabergen samt för medlemmar i Udzungwa Ecological Monitoring Centre.
+## Om utbildningen
+Deltagarna använde sina egna bärbara datorer och fick installationsprogrammet för QGIS 1.7.3 samt viktiga datalager för nationalparken, däribland skyddsområdets gränser, skannade topografiska kartor, en digital höjdmodell, vägar, rangerstationer och naturtyper.
 
 <figure>
 <img src="../images/tanzania_udzungwa1.jpg" class="align-right" alt="tanzania_udzungwa1.jpg" />
-<figcaption>QGIS Udzungwa</figcaption>
+<figcaption>QGIS i Udzungwa</figcaption>
 </figure>
 
-By the end of the two days, everyone was able to add GPS download data, create and edit new layers, save map projects, design print composers, and save graphics files for inclusion in reports and presentations —— this last feature is specially useful in using GIS to help in normal workflows. Even during the course, National Park staff were using the GIS to view the GPS locations of new-reported elephant carcass locations —— the result of poaching —— and to start planning responses.
 
-QGIS offered us several attractions: not only is it completely free, but its open source nature makes it responsive to particular development needs; it runs well on older computers and has a relatively small installer; and in general we have found it user-friendly for newcomers to GIS.
+Efter två dagar kunde alla lägga till data från GPS-enheter, skapa och redigera nya lager, spara kartprojekt, utforma utskriftslayouter och spara grafikfiler för rapporter och presentationer. Den sista möjligheten är särskilt användbar när GIS ska stödja det dagliga arbetet. Redan under kursen använde nationalparkens personal GIS för att visa GPS-positionerna för nyligen rapporterade elefantkadaver efter tjuvjakt och börja planera insatser.
 
-The Udzungwa Elephant Project is based next to Tanzania\'s Udzungwa Mountains National Park, a range of evergreen forested mountains reaching over 2,500 metres. It studies the ecology of elephants in and around the mountains, with the aim of understanding how elephants move between different Tanzanian parks and reserves, and how such corridors might be maintained while reducing crop damage caused by elephants. More widely, elephants are a \"flagship species\" for the conservation of the incredible wildlife and landscapes of southern Tanzania.
+QGIS hade flera fördelar för oss. Det är helt kostnadsfritt och eftersom källkoden är öppen kan programmet anpassas till särskilda utvecklingsbehov. Det fungerar bra på äldre datorer och har ett förhållandevis litet installationspaket. Överlag har vi också upplevt att det är lättanvänt för personer som är nya inom GIS.
+
+Udzungwa Elephant Project har sin bas intill nationalparken Udzungwabergen i Tanzania, en bergskedja med ständigt grön skog som når över 2 500 meter. Projektet studerar elefanternas ekologi i och omkring bergen för att förstå hur de förflyttar sig mellan olika parker och reservat i Tanzania och hur sådana korridorer kan bevaras samtidigt som skador på grödor minskas. I ett vidare perspektiv är elefanterna en ”symbolart” för bevarandet av södra Tanzanias enastående djurliv och landskap.
 
 <figure>
 <img src="../images/tanzania_udzungwa2.jpg" class="align-right" alt="tanzania_udzungwa2.jpg" />
-<figcaption>QGIS Udzungwa 2</figcaption>
+<figcaption>QGIS i Udzungwa 2</figcaption>
 </figure>
 
-Special thanks to the US Fish and Wildlife Service African Elephant Fund for supporting this training.
+
+Särskilt tack till US Fish and Wildlife Service African Elephant Fund för stödet till utbildningen.
 ## Länkar
 - <http://www.facebook.com/pages/Udzungwa-Elephant-Project/157164174392263>
 - <http://udzungwa.wildlifedirect.org/2012/02/10/qgis-training-for-park-staff/>
@@ -53,6 +55,7 @@ Special thanks to the US Fish and Wildlife Service African Elephant Fund for sup
 <figcaption>Nick McWilliam</figcaption>
 </figure>
 
-This article was contributed in March 2012 by Nick McWilliam. UK-based, he has been visiting Tanzania since 1996 to work with GIS in National parks and Game Reserves, with an emphasis on training, low-cost systems, and using GIS to help in applied research, management and conservation. He also volunteers with the NGO MapAction, providing GIS support to humanitarian organisations in emergencies, and previously worked with the British Antarctic Survey, United Nations, Royal Geographical Society, and as a GIS Lecturer.
+
+Artikeln bidrog Nick McWilliam med i mars 2012. Han är baserad i Storbritannien och har besökt Tanzania sedan 1996 för att arbeta med GIS i nationalparker och viltreservat, med tonvikt på utbildning, kostnadseffektiva system och användning av GIS inom tillämpad forskning, förvaltning och bevarande. Han arbetar också ideellt för organisationen MapAction och ger GIS-stöd till humanitära organisationer vid nödsituationer. Tidigare arbetade han med British Antarctic Survey, FN och Royal Geographical Society samt som GIS-lärare.
 
 {{<content-end >}}

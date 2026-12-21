@@ -4,60 +4,60 @@ draft: false
 releaseDate: '2018-10-26'
 section: projekt
 sidebar: true
-title: Changelog for QGIS 3.4
+title: Dziennik zmian QGIS 3.4
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.4{#changelog34 }
-![image0](images/entries/splash34vs.webp)
+# Dziennik zmian QGIS 3.4{#changelog34 }
+![obraz0](images/entries/splash34vs.webp)
 
-Release date: 2018-10-26
+Data wydania: 2018-10-26
 
-The first long-term release (LTR) of QGIS 3. QGIS 3.4 just released. After five consolidation point releases (3.4.5) it will replace the previous LTR in the package repositories in February 2019 (see [release schedule]({{< ref "resources/roadmap#release-schedule" >}})). This is a giant leap forward for the project - our first Long Term Release based on the 3.x platform. For users moving over from the 2.18 LTR there is a huge list of new features and impactful changes in this new LTR version. Please bear in mind that 3.x plugins are incompatible with 2.x plugins so review your plugin usage carefully - and if possible help to migrate old plugins to the new platform. If you have not already done so, take a look at the changelogs from [Version 3.0](../visualchangelog30) and [Version 3.2](../visualchangelog32) to understand the full scope of changes in the 3.4 release.
+Pierwsze wydanie z długoterminowym wsparciem (LTR) QGIS 3. Właśnie ukazał się QGIS 3.4. Po pięciu wydaniach poprawkowych stabilizujących tę wersję (3.4.5) zastąpi ona poprzednie wydanie LTR w repozytoriach pakietów w lutym 2019 roku (zobacz [harmonogram wydań]({{< ref "resources/roadmap#release-schedule" >}})). To ogromny krok naprzód dla projektu - nasze pierwsze wydanie z długoterminowym wsparciem oparte na platformie 3.x. Użytkownicy przechodzący z wersji 2.18 LTR znajdą w nowej wersji LTR mnóstwo nowych funkcji i istotnych zmian. Pamiętaj, że wtyczki do wersji 3.x są niezgodne z wtyczkami do wersji 2.x, więc dokładnie przyjrzyj się używanym wtyczkom - a jeśli możesz, pomóż przenieść stare wtyczki na nową platformę. Jeśli jeszcze nie znasz dzienników zmian [wersji 3.0](../visualchangelog30) i [wersji 3.2](../visualchangelog32), zajrzyj do nich, aby poznać pełny zakres zmian w wydaniu 3.4.
 
 **Podziękowania**
 
 Chcielibyśmy podziękować programistom, autorom dokumentacji, testerom i wszystkim licznym osobom, które poświęcają swój czas i wysiłek w ramach wolontariatu (lub finansują pracę innych). W imieniu społeczności QGIS mamy nadzieję, że to wydanie przypadnie Wam do gustu! Jeśli chcesz poświęcić czas, przekazać pieniądze lub w inny sposób zaangażować się w ulepszanie QGIS, zajrzyj na [qgis.org](https://qgis.org) i pomóż nam!
 
-QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list]({{< ref "/funding/donate/donors.md" >}}). If you would like to become an official sustaining member, please visit [our sustaining members page]({{< ref "/funding/membership.md" >}}) for details. Supporting QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current supporters is provided below - our very great thank you to all of our supporters!
+QGIS jest wspierany przez darczyńców i członków wspierających. Aktualną listę darczyńców, którzy przekazali na projekt duże i małe kwoty, znajdziesz na naszej [liście darczyńców]({{< ref "/funding/donate/donors.md" >}}). Jeśli chcesz zostać oficjalnym członkiem wspierającym, odwiedź [naszą stronę członków wspierających]({{< ref "/funding/membership.md" >}}), aby poznać szczegóły. Wspierając QGIS, pomagasz nam finansować odbywające się co sześć miesięcy spotkania programistów, utrzymywać infrastrukturę projektu i finansować prace nad poprawianiem błędów. Pełną listę osób i organizacji, które obecnie nas wspierają, zamieszczamy poniżej - wszystkim serdecznie dziękujemy!
 
 {{<fund type="active" >}}
 
 QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za jego używanie  - w rzeczywistości chcemy zachęcić ludzi aby go używano wszędzie,  niezależnie od statusu finansowego i społecznego - wierzymy, że wyposażanie ludzi w narzędzia do podejmowania decyzji przestrzennych doprowadzi do ulepszenia społeczeństwa dla całej ludzkości.
 
-![image1](images/projects/750d7d9b7e9dbd498202c4b1288a0cbceb1cd65b.png)
+![obraz1](images/projects/750d7d9b7e9dbd498202c4b1288a0cbceb1cd65b.png)
 
 {{<table-of-contents >}}
 ## General
-### Feature: Flatpak
-QGIS is now available as a flatpak application on [flathub](https://flathub.org/apps/search/qgis) Flatpak (formerly xdg-app) is a software utility for software deployment, package management, and application virtualization for Linux desktop computers. It allows users to install different QGIS versions on linux without having to recompile or use Docker. It is a full package with all libraries included, and it uses its own user profile locations. So you\'ll need some disk space and new habits working with flatpak, but it rocks!
+### Funkcja: Flatpak
+QGIS jest teraz dostępny jako aplikacja Flatpak w serwisie [flathub](https://flathub.org/apps/search/qgis). Flatpak (dawniej xdg-app) to narzędzie do wdrażania oprogramowania, zarządzania pakietami i wirtualizacji aplikacji na komputerach z systemem Linux i środowiskiem graficznym. Pozwala użytkownikom instalować różne wersje QGIS w systemie Linux bez konieczności ponownej kompilacji lub korzystania z Dockera. Jest to kompletny pakiet zawierający wszystkie biblioteki, który korzysta z własnych lokalizacji profili użytkownika. Praca z Flatpakiem wymaga więc trochę miejsca na dysku i nowych przyzwyczajeń, ale jest świetny!
 
-[![image28](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)
+[![obraz28](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)
 
-This feature was funded by [Aleix Pol](https://github.com/aleixpol)
+Tę funkcję sfinansował [Aleix Pol](https://github.com/aleixpol)
 
-This feature was developed by [Aleix Pol](https://github.com/aleixpol)
-### Feature: SVG files can be embedded in projects and symbols
-Allows SVG images for symbology, labels, etc to be directly embedded inside a project file (or QML style, or QPT print template!) by encoding the svg as a standard base64 string.
+Tę funkcję opracował [Aleix Pol](https://github.com/aleixpol)
+### Funkcja: Osadzanie plików SVG w projektach i symbolach
+Umożliwia osadzanie obrazów SVG używanych w symbolizacji, etykietach itp. bezpośrednio w pliku projektu (lub w stylu QML albo szablonie wydruku QPT!) przez zakodowanie obrazu SVG jako standardowego ciągu znaków base64.
 
-Additionally, embeded files can be extracted from projects and symbols and saved back to disk based SVG files.
+Ponadto osadzone pliki można wyodrębnić z projektów i symboli, a następnie zapisać ponownie jako pliki SVG na dysku.
 
-This feature was funded by [SMEC/SJ](http://smec.com)
+Tę funkcję sfinansowano ze środków [SMEC/SJ](http://smec.com)
 
 Tę funkcję opracował [Nyall Dawson](https://north-road.com)
-### Feature: OpenCL based acceleration
+### Funkcjonalność: Przyspieszenie z użyciem OpenCL
 Ta funkcja została sfinansowana przez [QGIS.org](https://qgis.org)
 
-This feature was developed by [Alessandro Pasotti](https://qgis.org)
+Tę funkcjonalność opracował [Alessandro Pasotti](https://qgis.org)
 ## Wyrażenia
-### Feature: New expression functions and variables
-Many new expression functions have been added in QGIS 3.4. These include many handy functions for working with and manipulating arrays and maps (dictionary) objects.
-- **json_to_map**: Converts a JSON encoded string value to a map (dictionary) type object
-- **map_to_json**: Converts a map (dictionary) type object to a JSON encoded string value
-- **hstore_to_map**: Converts a hstore value to a map (dictionary) type object
-- **map_to_hstore**: Converts a map (dictionary) type object to a hstore value
-- **array_foreach** : Loops over an array and executes an expression on each item in the array, returning a new array containing each calculated value
+### Funkcjonalność: Nowe funkcje i zmienne wyrażeń
+W QGIS 3.4 dodano wiele nowych funkcji wyrażeń. Wśród nich jest wiele przydatnych funkcji do pracy z tablicami i obiektami typu mapa (słownik) oraz do ich przekształcania.
+- **json_to_map**: Konwertuje ciąg znaków zakodowany w formacie JSON na obiekt typu mapa (słownik)
+- **map_to_json**: Konwertuje obiekt typu mapa (słownik) na ciąg znaków zakodowany w formacie JSON
+- **hstore_to_map**: Konwertuje wartość hstore na obiekt typu mapa (słownik)
+- **map_to_hstore**: Konwertuje obiekt typu mapa (słownik) na wartość hstore
+- **array_foreach** : Przechodzi w pętli przez tablicę i oblicza wyrażenie dla każdego jej elementu, zwracając nową tablicę zawierającą wszystkie obliczone wartości
 - **array_filter** : Filtruje tablicę zgodnie z wyrażeniem
 - **raster_value**: Zwraca wartość pobraną z warstwy rastrowej w określonym punkcie
 - **to_dms**: Przekształca wartość liczbową w ciąg znaków w formacie stopnie, minuty, sekundy
@@ -346,7 +346,7 @@ Tę funkcję opracował [Matteo Ghetta (Faunalia)](https://www.faunalia.eu)
 ### Nowość: nowy algorytm \'Piksele rastra na poligony\'
 Ten algorytm przekształca warstwę rastrową w warstwę wektorową, w której każdemu pikselowi rastra odpowiada obiekt poligonowy, a jedno pole zawiera wartość kanału rastra.
 
-This feature was funded by [SMEC/SJ](http://smec.com)
+Tę funkcję sfinansowano ze środków [SMEC/SJ](http://smec.com)
 
 Tę funkcję opracował [Nyall Dawson](https://north-road.com)
 ### Nowość: algorytm grupowania metodą k-średnich
@@ -423,7 +423,7 @@ Tę funkcję sfinansowała firma [North Road](https://north-road.com)
 
 Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com)
 ### Nowość: Otoczka wklęsła oparta na k sąsiadach
-This feature was funded by <https://qgis.org>
+Tę funkcję sfinansowano dzięki <https://qgis.org>
 
 Tę funkcję opracowali [Detlev Neumann, Rudi von Staden](https://qgis.org)
 ### Funkcja: Skrypty Pythona implementujące algorytmy uruchamiają teraz algorytm po przeciągnięciu i upuszczeniu lub dwukrotnym kliknięciu w przeglądarce
@@ -660,7 +660,7 @@ A oto sposób dodania jej do menedżera pamięci podręcznej QGIS Server.
 
 `servercache = PyServerCache(server_iface) server_iface.registerServerCache(servercache, 100)`
 
-This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
+Tę funkcję sfinansował [Ifremer](https://wwz.ifremer.fr/)
 
 Tę funkcję opracowała firma [3Liz](https://3liz.com)
 ### Funkcja: Obsługa WMTS 1.0.0
@@ -676,7 +676,7 @@ Aby zarządzać pamięcią podręczną kafelków, trzeba zainstalować wtyczkę 
 
 [![obraz34](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)
 
-This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
+Tę funkcję sfinansował [Ifremer](https://wwz.ifremer.fr/)
 
 Tę funkcję opracowała firma [3Liz](https://3liz.com)
 ### Funkcja: Możliwość określenia minimalnej skali dla WMTS

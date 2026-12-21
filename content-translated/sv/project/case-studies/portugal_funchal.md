@@ -7,47 +7,50 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_funchal1.jpg
-title: 'Using a free GIS at Jaime Moniz Secondary School: QGIS'
+title: 'Ett fritt GIS på Jaime Moniz gymnasieskola: QGIS'
 type: case-study
 
 ---
 {{<content-start >}}
-# Using a free GIS at Jaime Moniz Secondary School: QGIS
+# Ett fritt GIS på Jaime Moniz gymnasieskola: QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2011</span>
+  <span>1 mars 2011</span>
 </p>
 
-There will be democratic teaching in our schools or education communities when we generalize the use of Open Source software. This demands not only a change in people\'s way of thinking (sometimes molded by advertising), but also a sustainable management of expenses and, indirectly, fighting against software piracy. These advantages which are inherent to the philosophy of the Open Source software will be the model to follow if we want a quality education without boundaries or dependencies of any kind. From this perspective, class 35 of the 12th grade belonging to the technological course of territory and environment at Jaime Moniz Secondary School, uses QGIS to develop activities proposed in Geographical Information Systems, Applied Information Systems and during their training period. Within the range of options of free GIS, there were three underlying reasons for the choice of Open Source selection: the user friendly and intuitive approach, supported by online information provided by forums; the several software plug-ins and the quality of the product in its final stage. (One should bear in mind that these academic works were done by students who belong to a very young age group.)
-## The Project —— Expectation
-Expectation was the most dominating feeling in the firth lessons! The group of students had only a theoretical and somewhat vague knowledge about the issue of GIS. It was, therefore, necessary to link practical activities to that theoretical knowledge - at first, through the gathering of geographical information by using a support map, within the school\'s perimeter, and later, by using a GPS, concerning the area surrounding the school. In figures 1 and 2 it is possible to view some of the activities developed in class.
+Undervisningen i våra skolor och utbildningsgemenskaper blir demokratisk när vi använder program med öppen källkod på bred front. Det kräver ändrade tankesätt, ibland formade av reklam, och hållbar kostnadshantering. Det bidrar också indirekt till att motverka programvarupirater. Dessa fördelar med öppen källkod ger en förebild för en utbildning av hög kvalitet utan gränser eller beroenden. Med detta synsätt använder klass 35 i årskurs 12 på den tekniska utbildningen inom territorium och miljö vid Jaime Moniz Secondary School QGIS för att genomföra föreslagna aktiviteter.
+## Projektet – förväntningar
+Förväntan var den dominerande känslan under de första lektionerna! Studentgruppen hade bara vaga teoretiska kunskaper om GIS. Därför behövde teorin kopplas till praktiska aktiviteter, först genom att samla in geografisk information med en underlagskarta inom skolområdet och sedan med GPS i området runt skolan. Figurerna 1 och 2 visar några av aktiviteterna från undervisningen.
 
 <figure>
 <img src="../images/portugal_funchal1.jpg" class="align-right" alt="portugal_funchal1.jpg" />
-<figcaption>Distribution of dustbins (green) and garden benches (yellow) at Jaime Moniz Secondary School</figcaption>
+<figcaption>Fördelning av papperskorgar (grönt) och parkbänkar (gult) vid Jaime Moniz Secondary School</figcaption>
 </figure>
 
-At present, some students are still using the QGIS to make different work plans during their training period. In figure 3, a student\'s work stands out: it is related to the distribution regarding the number of the inhabitants of Santo António, including a placement proposal for recycle containers, in a parish of Funchal.
+
+Några studenter använder fortfarande QGIS för att göra olika arbetsplaner under sin praktik. Figur 3 visar ett studentarbete om befolkningens fördelning i Santo António, en församling i Funchal, med ett förslag på placering av återvinningsbehållare.
 
 <figure>
 <img src="../images/portugal_funchal2.jpg" class="align-right" alt="portugal_funchal2.jpg" />
-<figcaption>Functional map of an area in the old part of the town of Funchal, surrounding Jaime Moniz Secondary School</figcaption>
+<figcaption>Funktionskarta över ett område i Funchals äldre stadsdelar kring Jaime Moniz Secondary School</figcaption>
 </figure>
 
-## Decision for QGIS
-Generally speaking, QGIS allured the students: "to accomplish basic functions of GIS through exercise associations of graphic and non-graphic elements"; "to upload alphanumeric data"; "use functions of spacial analysis"; "to make thematic maps"; "to make a Digital Elevation Model" and, last but not least, "to recognize the relevance of a free GIS for the analysis of geographical information, as well for the sustainable management of the territory". These theoretical and practical purposes are achieved together along with other goals, extremely important in the education context, such as: "creating a diversified educational experience"; "being in contact with local reality" and "developing a constructive, positive and critical mind".
-## From the class room to the education community
-The idea of creating a website: <http://www.sig-na-jaime-moniz.webnode.pt> implied two main purposes: "spreading the word about project works done by the students" and, simultaneously, "show the importance of Open Source QGIS for the accomplishment of these school works". At present, the website is a motivation source for the follow up of the whole teaching process.
+
+## Valet av QGIS
+På det hela taget lockade QGIS studenterna att ”utföra grundläggande GIS-funktioner genom att koppla samman grafiska och icke-grafiska element”, ”läsa in alfanumeriska data”, ”använda funktioner för rumslig analys”, ”skapa temakartor”, ”skapa en digital höjdmodell” och ”inse betydelsen av ett fritt GIS för analys av geografisk information och hållbar markförvaltning”. De teoretiska och praktiska målen nås tillsammans med andra viktiga utbildningsmål, som ”att skapa en varierad lärmiljö”, ”vara i kontakt med lokala förhållanden” och ”utveckla en …”
+## Från klassrummet till utbildningsgemenskapen
+Att skapa en webbplats, <http://www.sig-na-jaime-moniz.webnode.pt>, hade två huvudsyften, att ”sprida information om studenternas projektarbeten” och samtidigt ”visa betydelsen av QGIS med öppen källkod för skolarbetena”. Webbplatsen motiverar nu till fortsatt undervisningsarbete.
 
 <figure>
 <img src="../images/portugal_funchal3.jpg" class="align-right" alt="portugal_funchal3.jpg" />
-<figcaption>Placement proposal for recycle containers in the parish of Santo António</figcaption>
+<figcaption>Förslag på placering av återvinningsbehållare i församlingen Santo António</figcaption>
 </figure>
 
+
 ## Slutsats
-In a flashback analysis of the whole process, I feel that the idea of using QGIS, as a tool, to accomplish some teaching purposes, was an excellent choice. At first, its use involved a lot of expectation. I had never used GIS before and, therefore, I was learning and teaching at the same time. The fact that the GIS turned out to be extremely user friendly together, with the information available online, was a blessing for me. Moreover, the school did not have to pay for another software license nor it was dependent on license renewals, which substantially improved the teaching quality, without any extra expenses. At present, students use QGIS almost on their own to accomplish their different work plans. I hope the final result shows the amount of effort involved in the whole learning process.
+När jag ser tillbaka på processen tycker jag att det var ett utmärkt val att använda QGIS för undervisningen. Till en början var förväntningarna stora. Jag hade aldrig använt GIS och lärde mig därför samtidigt som jag undervisade. Det var till stor hjälp att programmet visade sig vara så användarvänligt och att det fanns information på nätet. Skolan behövde inte heller betala för ytterligare en programlicens eller vara beroende av licensförnyelser. Det förbättrade undervisningens kvalitet avsevärt utan extra kostnader. Nu använder studenterna QGIS nästan helt på egen hand för att genomföra sina olika …
 ## Referenser
 - <http://sitio.dgidc.min-edu.pt>
 - <http://www.sres.pt/?page=drgc_loc_atend&separador=6&buttons=1>
@@ -59,6 +62,6 @@ In a flashback analysis of the whole process, I feel that the idea of using QGIS
 <figcaption>Fátima Vale</figcaption>
 </figure>
 
-This article was elaborated in March 2011 by Fátima Vale with the support of Luís Antunes (supervisor of the students in the DRIGOT). In that moment, she is teacher in the Jaime Moniz Secondary School and supervisor teacher during the training period of students in the different Institutions.
+Artikeln skrevs i mars 2011 av Fátima Vale med stöd av Luís Antunes, handledare för studenterna vid DRIGOT. Hon är lärare vid Jaime Moniz Secondary School och handledare under studenternas praktik vid olika institutioner.
 
 {{<content-end >}}

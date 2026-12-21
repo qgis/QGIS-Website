@@ -10,404 +10,404 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Ändringslogg för QGIS 2.12{#changelog212 }
-![image1](images/projects/3648539707d0789903fdfedac3705584f12fa6ac.png)
+![bild1](images/projects/3648539707d0789903fdfedac3705584f12fa6ac.png)
 
-Release date: 2015-10-23
+Releasedatum: 2015-10-23
 
-This is the change log for the next release of QGIS - version 2.12.0 \'Lyon\' - host city to our developer meet up in April 2012.
+Det här är ändringsloggen för nästa QGIS-utgåva, version 2.12.0 ”Lyon”, efter staden som stod värd för utvecklarmötet i april 2012.
 
-**New Features in QGIS 2.12 \'Lyon\'**
+**Nya funktioner i QGIS 2.12 ”Lyon”**
 
-This is the next release in our 4-monthly release series. It gives you access to the new features we have been working on and represents the \'cutting edge\' of QGIS development.
+Detta är nästa utgåva i serien med utgåvor var fjärde månad. Den ger dig tillgång till de nya funktioner vi arbetat med och ligger i framkant av QGIS-utvecklingen.
 
-QGIS \'Lyon\' is jam-packed with awesome new features. Special highlights are support for rule based labelling, rule based styling of attribute tables, and advanced geometry checker, support for digitising curve based geometries, better authentication management and much, much more! QGIS 2.12 also has many bug fixes and memory leaks addressed. The features provided in QGIS 2.12 will be included in the next LTR release (slated for release in 2016), so using this release provides you with an excellent opportunity to test new features that will make their way into the next LTR.
+QGIS ”Lyon” är fullspäckat med fina nya funktioner. Särskilt märks stödet för regelbaserad etikettering och stilformatering av attributtabeller, en avancerad geometrikontroll, stöd för att digitalisera kurvbaserade geometrier och bättre hantering av autentisering. QGIS 2.12 innehåller också många felrättningar och åtgärdade minnesläckor. Funktionerna i QGIS 2.12 kommer att ingå i nästa LTR-version, som planeras till 2016. Denna utgåva ger dig därför ett utmärkt tillfälle att testa de nya funktionerna i nästa långtidsversion.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org). If you are working in a production environment where you wish to be more conservative about rolling out new features to your users, we also provide a Long Term Release (LTR) version of QGIS. The current LTR is version 2.8.3 and is available at [download.qgis.org](http://download.qgis.org).
+När nya funktioner läggs till i programvara kan också nya fel uppstå. Om du stöter på problem med denna utgåva kan du registrera dem [i QGIS felrapporteringssystem](http://hub.qgis.org). Om du arbetar i en produktionsmiljö där du vill införa nya funktioner mer försiktigt för användarna erbjuder vi också en långtidsversion (LTR) av QGIS. Den aktuella LTR-versionen är 2.8.3 och finns på [download.qgis.org](http://download.qgis.org).
 
 **Tack**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som frivilligt lägger ned tid och arbete eller finansierar sådana insatser.
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-Tii sist vill vi tacka alla officiella sponsorer för deras ovärderliga finansiella bidrag till detta projekt:
-- **GOLD Sponsor:** [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- SILVER Sponsor: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [WhereGroup GmbH & Co. KG, Germany](http://wheregroup.com/)
-- BRONZE Sponsor: [Nicholas Pearson Associates, UK](http://www.npaconsult.co.uk/)
-- BRONZE Sponsor: [QGIS Poland, Poland](http://qgis-polska.org/)
-- BRONZE Sponsor: [www.terrelogiche.com, Italy](http://www.terrelogiche.com/)
-- BRONZE Sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
-- BRONZE Sponsor: [Gaia3D, South Korea](http://www.gaia3d.com/)
-- BRONZE Sponsor: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
-- BRONZE Sponsor: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
-- BRONZE Sponsor: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
-- BRONZE Sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
-- BRONZE Sponsor: [GIS-Support, Poland](http://www.gis-support.com/)
-- BRONZE Sponsor: [ADLARES GmbH, Germany](http://www.adlares.com/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
-- BRONZE Sponsor: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
-- BRONZE Sponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
-- BRONZE Sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
-- BRONZE Sponsor: [MappingGIS, Spain](http://www.mappinggis.com/)
-- BRONZE Sponsor: [GIS3W, italy](http://www.gis3w.it/)
+Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
+- **Guldsponsor:** [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
+- Silversponsor: [AGH University of Science and Technology, Kraków, Polen](http://www.agh.edu.pl/en)
+- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Office of Public Works, Irland](http://www.opw.ie/)
+- Silversponsor: [Sourcepole AG, Schweiz](http://www.sourcepole.com/)
+- Bronssponsor: [Lutra Consulting, Storbritannien](http://www.lutraconsulting.co.uk/)
+- Bronssponsor: [WhereGroup GmbH & Co. KG, Tyskland](http://wheregroup.com/)
+- Bronssponsor: [Nicholas Pearson Associates, Storbritannien](http://www.npaconsult.co.uk/)
+- Bronssponsor: [QGIS Poland, Polen](http://qgis-polska.org/)
+- Bronssponsor: [www.terrelogiche.com, Italien](http://www.terrelogiche.com/)
+- Bronssponsor: [GeoSynergy, Australien](http://www.geosynergy.com.au/)
+- Bronssponsor: [Gaia3D, Sydkorea](http://www.gaia3d.com/)
+- Bronssponsor: [Royal Borough of Windsor and Maidenhead, Storbritannien](http://www.rbwm.gov.uk/)
+- Bronssponsor: [Chartwell Consultants Ltd, Kanada](http://www.chartwell-consultants.com/)
+- Bronssponsor: [Trage Wegen vzw, Belgien](http://www.tragewegen.be/)
+- Bronssponsor: [GFI - Gesellschaft fr Informations technologie mbH, Tyskland](http://www.gfi-gis.de/)
+- Bronssponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
+- Bronssponsor: [GIS-Support, Polen](http://www.gis-support.com/)
+- Bronssponsor: [ADLARES GmbH, Tyskland](http://www.adlares.com/)
+- Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
+- Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
+- Bronssponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
+- Bronssponsor: [Avioportolano Italia, Italien](http://www.avioportolano.it/)
+- Bronssponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Polen](http://www.wggios.agh.edu.pl/en)
+- Bronssponsor: [Urbsol, Australien](http://www.urbsol.com.au/)
+- Bronssponsor: [MappingGIS, Spanien](http://www.mappinggis.com/)
+- Bronssponsor: [GIS3W, Italien](http://www.gis3w.it/)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell sponsor för projektet kan du läsa mer på [vår sponsorsida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Genom att sponsra QGIS hjälper du oss att finansiera våra utvecklarträffar var sjätte månad, underhålla projektets infrastruktur och bekosta felrättningar.
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
 
 {{<table-of-contents >}}
 ## Allmänt
-### Feature: New welcome screen
-Instead of simply showing a blank, white canvas, QGIS will now show you a list of your most recent projects, along with thumbnails to make it quick and easy to dive back into the work you left off in your last session.
+### Funktion: Ny välkomstskärm
+I stället för en tom, vit kartduk visar QGIS nu en lista över dina senaste projekt med miniatyrbilder, så att du snabbt kan fortsätta där du slutade förra gången.
 
-**This feature was developed by:** Matthias Kuhn at [OPENGIS.ch](http://www.opengis.ch)
+**Funktionen utvecklades av:** Matthias Kuhn på [OPENGIS.ch](http://www.opengis.ch)
 
-![image11](images/entries/30f2ab32f4ae0d135a26b6a6ddb6705f0f6dd74a.webp)
-### Feature: Ongoing improvements to code quality
-Through the use of the address sanitizer library, hundreds of memory leaks have been identified and fixed. Automated code scans using Coverity Scan have been regularly used to identify potential issues, and our Coverity defect density is now impressively low at just 0.02 defects per 1000 lines of code. The library of automated unit tests has also grown significantly during 2.12, resulting in more regressions being identified and fixed immediately. In 2.12 we also added continuous testing on OSX, so that every commit is tested against the unit test suite on both Linux and OSX platforms.
+![bild11](images/entries/30f2ab32f4ae0d135a26b6a6ddb6705f0f6dd74a.webp)
+### Funktion: Fortlöpande förbättringar av kodkvaliteten
+Med biblioteket AddressSanitizer har hundratals minnesläckor identifierats och rättats. Automatiska kodgranskningar med Coverity Scan har regelbundet använts för att hitta potentiella problem. Antalet fel enligt Coverity är nu imponerande lågt, bara 0,02 fel per 1 000 kodrader. Biblioteket med automatiska enhetstester har också vuxit betydligt under arbetet med 2.12, vilket har gjort att fler regressioner kunnat upptäckas och rättas omedelbart. I 2.12 lade vi också till kontinuerlig testning på OS X, så att varje incheckning testas med enhetstestsviten på både Linux och OS X.
 
-![image12](images/entries/774d1839283f357009c64811bd000e2f8ad97c7a.webp)
-### Feature: Advanced settings editor
-A new panel has been added to the settings dialog that lets you edit any of the options already defined in your your profile. This is intended for power users only as you could experience unexpected behaviour in QGIS if you change these settings without fully understanding what you are doing.
+![bild12](images/entries/774d1839283f357009c64811bd000e2f8ad97c7a.webp)
+### Funktion: Avancerad inställningsredigerare
+En ny panel i inställningsdialogrutan låter dig redigera alla alternativ som redan har definierats i din profil. Den är endast avsedd för avancerade användare eftersom ändringar som görs utan full förståelse för inställningarna kan leda till oväntat beteende i QGIS.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Funktionen utvecklades av:** Matthias Kuhn på [OpenGIS](http://www.opengis.ch/)
 
-![image13](images/entries/6d59988bf11726192579915cff18f2b81e3f9c8f.webp)
-### Feature: Mutually exclusive layer tree groups
-With this feature, you can create layer groups where only one layer in the group may be visible at any time. The feature can be toggled individually for groups in layer tree view context menu.
+![bild13](images/entries/6d59988bf11726192579915cff18f2b81e3f9c8f.webp)
+### Funktion: Ömsesidigt uteslutande lagergrupper
+Med den här funktionen kan du skapa lagergrupper där bara ett lager i taget får vara synligt. Funktionen kan slås på och av för varje grupp i lagerträdets snabbmeny.
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Funktionen utvecklades av:** Martin Dobias på [Lutra Consulting](http://www.lutraconsulting.co.uk/) på underentreprenad åt [Gis3W](http://www.gis3w.it/)
 
-**This feature was funded by:** Tuscany Region (Italy) - SITA (CIG: 63526840AE)
+**Den här funktionen finansierades av:** Regionen Toscana (Italien) – SITA (CIG: 63526840AE)
 
-![image14](images/entries/5c68a4deab4d6058d05d3129fec89c6f9abb8530.webp)
-### Feature: Filtering for field values in expression widget
-When creating an expression that uses values from a field, you can now filter the field values preview panel.
+![bild14](images/entries/5c68a4deab4d6058d05d3129fec89c6f9abb8530.webp)
+### Funktion: Filtrera fältvärden i uttryckswidgeten
+När du skapar ett uttryck som använder värden från ett fält kan du nu filtrera panelen med förhandsvisade fältvärden.
 
-**This feature was developed by:** Salvatore Larosa
+**Den här funktionen utvecklades av:** Salvatore Larosa
 
-![image15](images/entries/5d41174bdf2a059d41824590520857002a70a056.webp)
-### Feature: User Interface Theme support
-QGIS 2.12 now supports user interface theming support which you can use to customise the appearance of window backgrounds, buttons etc. By default we ship with two themes: **Default** and **Night mapping**. The latter is a dark theme which some people may prefer if they find that light themes cause eye strain. If you know a little CSS you can create your own custom themes fairly easily too\...
+![bild15](images/entries/5d41174bdf2a059d41824590520857002a70a056.webp)
+### Funktion: Stöd för teman i användargränssnittet
+QGIS 2.12 stöder nu teman för användargränssnittet som du kan använda för att anpassa bland annat fönsterbakgrunder och knappar. Som standard medföljer två teman, **Default** och **Night mapping**. Det senare är ett mörkt tema som vissa kanske föredrar om ljusa teman anstränger ögonen. Med lite kunskaper i CSS kan du också ganska enkelt skapa egna teman ...
 
-Find out more about theming support by reading [Nathan Woodrow\'s blog article](http://nathanw.net/2015/08/29/ui-theme-support-now-core-in-qgis/).
+Läs mer om temastödet i [Nathan Woodrows bloggartikel](http://nathanw.net/2015/08/29/ui-theme-support-now-core-in-qgis/).
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Funktionen utvecklades av:** [Nathan Woodrow](http://nathanw.net/)
 
-![image16](images/entries/2ec302b12a3b0db8e7a66465afccb227bc543a3e.webp)
-### Feature: New expression functions in 2.12
-A set of functions for \"fuzzy matching\" have been added. These include functions for finding the similarity of two strings and also for performing phonetic matching between strings, and allow you to perform filters for records which \"nearly match\" a specified string.
+![bild16](images/entries/2ec302b12a3b0db8e7a66465afccb227bc543a3e.webp)
+### Funktion: Nya uttrycksfunktioner i 2.12
+En uppsättning funktioner för ”ungefärlig matchning” har lagts till. Här finns funktioner för att hitta likheter mellan två strängar och för att matcha strängar efter uttal. De gör det möjligt att filtrera poster som ”nästan matchar” en angiven sträng.
 
-More geometry based functions have been added, including:
-- `num_points(geom)` for calculating the number of nodes in a geometry
-- `area(geom)`, `length(geom)` and `perimeter(geom)`, for calculating the area, length and perimeter of any geometry object. Previously only calculation of the area, length and perimeter of the current feature\'s geometry was possible.
-- `start_point(geom)`, `end_point(geom)`, `point_n(geom, n)`, for retrieving the first, last and numbered points from a geometry
-- `make_point(x,y)`, for manual creation of a point geometry
-- `x(geom)`, `y(geom)` functions which return the x and y coordinate for point geometries or the centroid x/y for non-point geometries
+Fler geometribaserade funktioner har lagts till, bland annat:
+- `num_points(geom)` beräknar antalet noder i en geometri
+- `area(geom)`, `length(geom)` och `perimeter(geom)` för att beräkna area, längd och omkrets för valfritt geometriobjekt. Tidigare kunde bara arean, längden och omkretsen för det aktuella objektets geometri beräknas.
+- `start_point(geom)`, `end_point(geom)`, `point_n(geom, n)` hämtar den första, sista respektive angivna punkten från en geometri
+- `make_point(x,y)` skapar en punktgeometri manuellt
+- Funktionerna `x(geom)` och `y(geom)` returnerar x- och y-koordinaterna för punktgeometrier eller koordinaterna för centroiden för andra geometrier
 
-A new `project_color` function has been added, which allows you to retrieve a color from the project\'s color scheme by name. This lets you create \'linked colors\', where the color of symbol or labeling components can be bound to a color in the project\'s color scheme. Update the color in the scheme, and all the linked colors will be automatically refreshed to match!
+En ny funktion, `project_color`, har lagts till. Den hämtar en färg från projektets färgschema med hjälp av namnet. Det gör att du kan skapa ”länkade färger” där färgen för symbol- eller etikettkomponenter binds till en färg i projektets färgschema. När du uppdaterar färgen i schemat uppdateras alla länkade färger automatiskt så att de stämmer överens!
 
-Additionally, some very useful expressions have been ported from the expressions+ plugin, including:
-- `color_part`: allows retreival of a specific color component (eg red, hue, alpha) from a color
-- `set_color_part`: allows a specific color component to be overridden, eg alter the alpha value (opacity) of a color
-- `day_of_week`: returns the day of week as a number from a date
+Dessutom har några användbara uttryck flyttats från insticksmodulen expressions+, bland annat:
+- `color_part`: hämtar en viss färgkomponent, till exempel röd, nyans eller alfa, från en färg
+- `set_color_part`: låter dig ändra en viss färgkomponent, till exempel alfavärdet (opaciteten)
+- `day_of_week`: returnerar veckodagen som ett tal från ett datum
 
-Additionally, the context help for expression functions has been improved for better readability.
+Kontexthjälpen för uttrycksfunktioner har också förbättrats för att bli lättare att läsa.
 
-![image17](images/entries/b56f529af78b2d970f057c2c25ba89b87a85ce85.webp)
-### Feature: Variables in expressions
-You can now define custom variables for use in expressions. Variables can be defined at the application global level, project level, layer level and composition level. Just like CSS cascading rules, variables can be overwritten - eg, a project level variable will overwrite any application level variables set. You can use these variables to build text strings or other custom expressions. For example in composer creating a label with this content:
+![bild17](images/entries/b56f529af78b2d970f057c2c25ba89b87a85ce85.webp)
+### Funktion: Variabler i uttryck
+Du kan nu definiera egna variabler som används i uttryck. Variabler kan definieras globalt för programmet och på projekt-, lager- och layoutnivå. Precis som med kaskadregler i CSS kan variabler åsidosättas. En variabel på projektnivå åsidosätter till exempel en variabel som angetts på programnivå. Du kan använda variablerna för att bygga textsträngar eller andra egna uttryck. I layoutverktyget kan du till exempel skapa en etikett med följande innehåll:
 
-`This map was made using QGIS [% @qgis_version %].` `The project file for this map is: [% @project_path %]`
+`Den här kartan skapades med QGIS [% @qgis_version %].` `Projektfilen för den här kartan är: [% @project_path %]`
 
-Will render the label like this:
+Återger etiketten så här:
 
-`This map was made using QGIS 2.12.` `The project file for this map is: /gis/qgis-user-conference-2015.qgs`
+`Den här kartan skapades med QGIS 2.12.` `Projektfilen för den här kartan är: /gis/qgis-user-conference-2015.qgs`
 
-You can manage global variables from the `Settings -> Options` menu, and project level variables from `Project properties` (including adding your own custom variables).
+Du kan hantera globala variabler via menyn `Inställningar -> Alternativ` och projektvariabler via `Projektegenskaper`, där du också kan lägga till egna variabler.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image18](images/entries/19aca1d680543a4013c53ba80406bdd5ebff88c5.webp)
+![bild18](images/entries/19aca1d680543a4013c53ba80406bdd5ebff88c5.webp)
 ## Analysverktyg
-### Feature: Added number of vertices to derived fields in identify tool
-Using the identify tool on a line feature will now show the number of vertices in the feature as an additional derived attribute.
-### Feature: Raster alignment tool
-This new tool in qgis_analysis library is able to take several rasters as input and:
-- reproject to the same CRS
-- resample to the same cell size and offset in the grid
-- clip to a region of interest
-- rescale values when required
+### Funktion: Antal hörn som härlett fält i identifieringsverktyget
+När du använder identifieringsverktyget på ett linjeobjekt visas nu antalet hörn i objektet som ett extra härlett attribut.
+### Funktion: Verktyg för rasterjustering
+Det nya verktyget i biblioteket qgis_analysis kan ta emot flera raster som indata och:
+- projicera om dem till samma koordinatreferenssystem
+- sampla om dem till samma cellstorlek och förskjutning i rutnätet
+- klippa dem till ett intresseområde
+- skala om värdena vid behov
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Kartoza](http://kartoza.com/)
+**Funktionen utvecklades av:** Martin Dobias på [Lutra Consulting](http://www.lutraconsulting.co.uk/) på underentreprenad åt [Kartoza](http://kartoza.com/)
 
-**This feature was funded by:** [DFAT](http://dfat.gov.au) for the [InaSAFE project](http://inasafe.org/)
+**Funktionen finansierades av:** [DFAT](http://dfat.gov.au) för [InaSAFE-projektet](http://inasafe.org/)
 
-![image2](images/entries/c613bb210ba0e85eb3b479ab79cd895827c22602.webp)
-### Feature: Geometry Checker and Geometry Snapper plugins
-Two new plugins (which you need to manually enable in the plugin manager) are available for validating and correcting geometries. The **Geometry Checker** plugin (pictured right) will check and correct your vector dataset for a number of different types of systematic errors and attempt to resolve them for you. After resolving an error, the error list is automatically updated so that if, for example, fixing one error also resolves other errors, all the errors are removed from the issue list.
+![bild2](images/entries/c613bb210ba0e85eb3b479ab79cd895827c22602.webp)
+### Funktion: Insticksmodulerna Geometry Checker och Geometry Snapper
+Två nya insticksmoduler för validering och rättning av geometrier finns tillgängliga. Du behöver aktivera dem manuellt i hanteraren för insticksmoduler. Insticksmodulen **Geometry Checker** (till höger i bilden) kontrollerar vektordata för flera typer av systematiska fel och försöker rätta dem. När ett fel har rättats uppdateras fellistan automatiskt. Om rättningen av ett fel också löser andra fel tas alla dessa bort från listan.
 
-With the **Geometry Snapper** tool you can align the edges and vertices of one vector layer to the edges and vertices of a second layer using a user defined tolerance.
+Med verktyget **Geometry Snapper** kan du anpassa kanter och hörn i ett vektorlager till kanter och hörn i ett annat lager med en tolerans som du anger.
 
-**This feature was developed by:** Sandro Mani at [Sourcepole AG](http://www.sourcepole.ch/)
+**Funktionen utvecklades av:** Sandro Mani på [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Canton of Solothurn](http://www.sogis.so.ch/)
+**Funktionen finansierades av:** [Kanton Solothurn](http://www.sogis.so.ch/)
 
-![image3](images/entries/319136e65a51c7a8d76adac7aef89806db170c2e.webp)
-## Applikations- och Projektalternativ
-### Feature: Encrypted password management
-QGIS 2.12 introduces a new authentication system (see [PR 2330, QEP 14](https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/qep-14-authentication-system.rst)). Here\'s what is included:
-- Master-password-encrypted authentication configurations stored in an SQLite database
-- Authentication method plugin architecture (like data providers)
-- Basic auth method plugin
-- Basic plugin integrated with PostGIS and OWS provider connections
-- Inline with current username/password setup (still fully functional)
-- SSL server connection configurations (save exceptions or custom configs for SSL connection errors)
+![bild3](images/entries/319136e65a51c7a8d76adac7aef89806db170c2e.webp)
+## Program- och projektalternativ
+### Funktion: Krypterad lösenordshantering
+QGIS 2.12 introducerar ett nytt autentiseringssystem (se [PR 2330, QEP 14](https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/qep-14-authentication-system.rst)). Det omfattar följande:
+- Autentiseringskonfigurationer krypterade med ett huvudlösenord och lagrade i en SQLite-databas
+- Arkitektur för insticksmoduler med autentiseringsmetoder (liknande den för dataleverantörer)
+- Insticksmoduler för grundläggande autentisering
+- Insticksmodulen för grundläggande autentisering är integrerat med PostGIS- och OWS-anslutningar
+- Fungerar parallellt med den befintliga inställningen för användarnamn och lösenord (som fortfarande fungerar fullt ut)
+- Konfigurationer för SSL-serveranslutningar (spara undantag eller egna inställningar för SSL-anslutningsfel)
 
-PKI authentication related:
-- Import extra Certificate Authorities, intermediate cert issuers and personal identity bundles
-- Manage certificate components like in Firefox
-- Authentication method plugins for PEM and PKCS#12 bundles on disk, and for stored personal identities
-- Integrated with OWS provider connections (PostGIS and other databases will take a bit more work)
+Relaterat till PKI-autentisering:
+- Importera ytterligare certifikatutfärdare, mellanliggande utfärdare och paket med personliga identiteter
+- Hantera certifikatens delar på samma sätt som i Firefox
+- Insticksmoduler för autentiseringsmetoder för PEM- och PKCS#12-paket på disken samt för lagrade personliga identiteter
+- Integrerat med OWS-leverantörsanslutningar (PostGIS och andra databaser kräver lite mer arbete)
 
-For shared project scenarios, including a network drive setup, you can edit the authentication configuration (authcfg) ID to something that is shared across users.
+För delade projekt, även sådana på en nätverksenhet, kan du ändra ID:t för autentiseringskonfigurationen (authcfg) till ett värde som delas av användarna.
 
-Since the authcfg ID is embedded in the project file, each user just needs to make an auth config that has their specific credentials for that resource, then edit the ID (upon creation of config or after) to the same ID in the project file. Then, when the resource loads, the same configuration will be queried on everyone\'s QGIS, just with their respective credentials for the authentication method used.
+Eftersom authcfg-ID:t finns i projektfilen behöver varje användare bara skapa en autentiseringskonfiguration med sina egna inloggningsuppgifter för resursen och sedan ändra dess ID till samma ID som i projektfilen, antingen när konfigurationen skapas eller senare. När resursen läses in hämtar varje användares QGIS då samma konfiguration med användarens egna uppgifter för den aktuella autentiseringsmetoden.
 
-For the Handle Bad Layers dialog, users can Add/Edit/Remove auth configs within the dialog and have the data source URI updated to match. So, in the scenario of a shared project, the user could immediately add an appropriate new auth config (and see exactly what shared authcfg ID should be used) upon project loading .
+I dialogrutan för att hantera felaktiga lager kan du lägga till, redigera och ta bort autentiseringskonfigurationer och låta datakällans URI uppdateras så att den stämmer. När ett delat projekt läses in kan användaren alltså genast lägga till en lämplig konfiguration och se exakt vilket gemensamt authcfg-ID som ska användas.
 
-Currently, the master password auto-set can be set via Python, or by way of a custom C++ plugin, on launch setups using a call to `QgsAuthManager::instance()->setMasterPassword( "mypassword", true )`, or by QGIS_AUTH_PASSWORD_FILE environment variable to set the path to a file with the master password.
+För närvarande kan huvudlösenordet anges automatiskt vid start via Python eller en egen insticksmodul i C++ med anropet `QgsAuthManager::instance()->setMasterPassword( "mypassword", true )`. Du kan också använda miljövariabeln QGIS_AUTH_PASSWORD_FILE för att ange sökvägen till en fil med huvudlösenordet.
 
-**Note:** for Server, you can also use QGIS_AUTH_DB_DIR_PATH to set the path to a qgis-auth.db directory and QGIS_AUTH_PASSWORD_FILE to set the path to a file with the master password on the server.
+**Obs:** För Server kan du också använda QGIS_AUTH_DB_DIR_PATH för att ange sökvägen till en katalog med qgis-auth.db och QGIS_AUTH_PASSWORD_FILE för att ange sökvägen till en fil med huvudlösenordet på servern.
 
-PKI example docs: <https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/extras/auth-system/pkiuser.rst>
+Dokumentation med PKI-exempel: <https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/extras/auth-system/pkiuser.rst>
 
-**This feature was developed by:** Larry Shaffer
+**Funktionen utvecklades av:** Larry Shaffer
 
-**This feature was funded by:** [Boundless Spatial, Inc.](http://boundlessgeo.com/)
+**Funktionen finansierades av:** [Boundless Spatial, Inc.](http://boundlessgeo.com/)
 
-![image4](images/entries/d6c9305a8dcaea3a5a6c039dec40d50e0caf23ff.webp)
-## Datakällor
-### Feature: Improvements to PostGIS connections in browser
-The QGIS browser now supports additional functionality for PostGIS connections, including the ability to **create, rename and delete schemas**, **support for renaming and truncating layers** and to **copy tables from one schema to an other**.
+![bild4](images/entries/d6c9305a8dcaea3a5a6c039dec40d50e0caf23ff.webp)
+## Bläddraren
+### Funktion: Förbättrade PostGIS-anslutningar i bläddraren
+QGIS-bläddraren stöder nu fler funktioner för PostGIS-anslutningar, bland annat att **skapa, byta namn på och ta bort scheman**, **byta namn på och tömma lager** samt **kopiera tabeller från ett schema till ett annat**.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-**Table copying by:** Jürgen Fischer at [norBIT GmbH](http://www.norbit.de/)
+**Tabellkopiering av:** Jürgen Fischer på [norBIT GmbH](http://www.norbit.de/)
 
-![image5](images/entries/00820dbcf67c97b61154e7e1f41af0397009b548.webp)
-## Datakällor
-### Feature: PostGIS provider improvements
-The following improvements were made to the PostGIS provider:
-- performance improvements for rule based renderer for PostGIS layers
-- added support for compound keys on views
+![bild5](images/entries/00820dbcf67c97b61154e7e1f41af0397009b548.webp)
+## Dataleverantörer
+### Funktion: Förbättrad PostGIS-leverantör
+Följande förbättringar har gjorts av PostGIS-leverantören:
+- bättre prestanda för regelbaserad rendering av PostGIS-lager
+- stöd för sammansatta nycklar i vyer
 
-**Compound keys developed by:** Jürgen Fischer at [norBIT GmbH](http://www.norbit.de/)
+**Stödet för sammansatta nycklar utvecklades av:** Jürgen Fischer på [norBIT GmbH](http://www.norbit.de/)
 
-![image6](images/entries/bc56564581d97034137956cd27e945b3d3ceb3df.webp)
-## Data management
-### Feature: DBManager Improvements
-There have been a number of improvements to the DB Manager tool:
-- In the DB Manager you can now export your data to any OGR supported data format instead of the Shapefile only that was available in the previous version.
-- Oracle Spatial is now supported in the DBManager
-- When importing data into a table you can use the new **import only selected features** option to restrict what will be imported.
-- New query windows are now created as tabs to reduce the number of dialogs
+![bild6](images/entries/bc56564581d97034137956cd27e945b3d3ceb3df.webp)
+## Datahantering
+### Funktion: Förbättringar av DB Manager
+Verktyget DB Manager har fått flera förbättringar:
+- I DB Manager kan du nu exportera data till alla format som OGR stöder. I föregående version gick det bara att exportera till shapefiler.
+- DB Manager stöder nu Oracle Spatial
+- När du importerar data till en tabell kan du begränsa importen med det nya alternativet **importera endast markerade objekt**.
+- Nya frågefönster skapas nu som flikar för att minska antalet dialogrutor
 
-![image7](images/entries/daa22cc4517b58f2457d78781d4dbab12663ce9d.webp)
-### Feature: Conditional formatting for attribute table cells
-This is a major improvement to QGIS\'s attribute table rendering support. You can now style table cells according to rules. For example you can colour all cells with a population of less than 50 000 in red. The option is enabled via a new icon on the table toolbar at the top right of the attribute table window. You can read more about this feature on [Nathan Woodrow\'s blog article](http://nathanw.net/2015/08/20/mixing-a-bit-of-excel-into-qgis-conditional-formatted-table-cells/).
+![bild7](images/entries/daa22cc4517b58f2457d78781d4dbab12663ce9d.webp)
+### Funktion: Villkorsstyrd formatering av celler i attributtabellen
+Det här är en stor förbättring av hur QGIS återger attributtabeller. Du kan nu formatera tabellceller enligt regler. Du kan till exempel färga alla celler med ett invånarantal under 50 000 röda. Alternativet aktiveras med en ny ikon i tabellens verktygsfält högst upp till höger i attributtabellens fönster. Läs mer om funktionen i [Nathan Woodrows bloggartikel](http://nathanw.net/2015/08/20/mixing-a-bit-of-excel-into-qgis-conditional-formatted-table-cells/).
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Funktionen utvecklades av:** [Nathan Woodrow](http://nathanw.net/)
 
-![image8](images/entries/ae9afefda043d31ef7718528d506d98e90e7a1f7.webp)
-### Feature: Support for relative paths in widgets
-For the following edit widget types:
+![bild8](images/entries/ae9afefda043d31ef7718528d506d98e90e7a1f7.webp)
+### Funktion: Stöd för relativa sökvägar i widgetar
+För följande typer av redigeringswidgetar:
 - Filnamn
 - Foto
 - Webbvy
 
-If the path which is selected with the file browser is located in the same directory as the .qgs project file or below, paths are converted to relative paths. This increases portability of a QGIS project with multimedia information attached.
+Om sökvägen som väljs i filbläddraren finns i samma katalog som projektfilen .qgs eller i en underkatalog konverteras den till en relativ sökväg. Det gör QGIS-projekt med bifogade multimedieuppgifter lättare att flytta.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Funktionen utvecklades av:** Matthias Kuhn på [OpenGIS](http://www.opengis.ch/)
 
-**This feature was funded by:** [Alta ehf](http://www.alta.is/)
+**Funktionen finansierades av:** [Alta ehf](http://www.alta.is/)
 
-![image9](images/entries/fcf703990b5cb743ffa5cc7778cb151022ff2d20.webp)
-## Digitising
-### Feature: Digitising improvements
-In QGIS 2.10 we mentioned that there is a new geometry architecture for QGIS but that not all features were supported in the digitising tools. With QGIS 2.12 we now have editing support for the **creation of curves / \'circular strings\`**. Note again that you need to be using a data provider (e.g. PostGIS, GML or WFS) that supports curves. These improvements to the digitising tools were also added in QGIS 2.12:
-- tool to add circular strings with two points and radius
-- tool to add circular strings with start point, curve point and end point
-- allow escape to cancel drawing new features
-- display a node table when editing using node tool, allowing you to manually enter the exact x and y coordinates for nodes, as well as the z and m values (depending on layer type)
+![bild9](images/entries/fcf703990b5cb743ffa5cc7778cb151022ff2d20.webp)
+## Digitalisering
+### Funktion: Förbättrad digitalisering
+I QGIS 2.10 nämnde vi den nya geometriarkitekturen i QGIS, men digitaliseringsverktygen hade ännu inte stöd för alla funktioner. I QGIS 2.12 finns nu redigeringsstöd för **att skapa kurvor eller cirkelbågssträngar**. Du behöver fortfarande en dataleverantör med stöd för kurvor, till exempel PostGIS, GML eller WFS. Följande förbättringar av digitaliseringsverktygen infördes också i QGIS 2.12:
+- verktyg för att lägga till cirkelsträngar med två punkter och en radie
+- verktyg för att lägga till cirkelsträngar med startpunkt, kurvpunkt och slutpunkt
+- tillåt att Escape avbryter ritning av nya objekt
+- visa en nodtabell vid redigering med nodverktyget, så att du manuellt kan ange exakta x- och y-koordinater samt z- och m-värden beroende på lagertyp
 
-Additionally, more of the geometry editing and modification tools were updated to work correctly with layers containing z or m dimensions.
+Dessutom har fler verktyg för redigering och ändring av geometrier uppdaterats så att de fungerar korrekt med lager som har z- eller m-dimensioner.
 
-**This feature was developed by:** Marco Hugentobler at [Sourcepole AG](http://www.sourcepole.ch/)
+**Funktionen utvecklades av:** Marco Hugentobler på [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Canton of Solothurn](http://www.sogis.so.ch/)
+**Funktionen finansierades av:** [Kanton Solothurn](http://www.sogis.so.ch/)
 
-![image10](images/entries/215ead2dd5e43e394d47169a7fd82aa5cc08b6b6.webp)
+![bild10](images/entries/215ead2dd5e43e394d47169a7fd82aa5cc08b6b6.webp)
 ## Etikettering
-### Feature: Data defined quadrant when in \"around point\" mode
-Its now possible to specify a data defined quadrant when a point label is set to the Around Point placement mode. This allows you to manually override the quadrant placement for a specific label while allowing the remaining labels to fall back to automatic placement.
+### Funktion: Datadefinierad kvadrant i läget ”around point”
+Du kan nu ange kvadranten med data när en punktetikett placeras i läget Around Point. Det gör att du manuellt kan åsidosätta kvadrantplaceringen för en viss etikett medan övriga etiketter placeras automatiskt.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Läs mer i [den här artikeln](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image19](images/entries/27a58b65cf449505c92cc6c8470a93d1f09893a1.webp)
-### Feature: Draw only labels which fit inside polygons
-An option has been added to polygon layers to only draw labels which fit completely within polygon features.
+![bild19](images/entries/27a58b65cf449505c92cc6c8470a93d1f09893a1.webp)
+### Funktion: Rita bara etiketter som ryms i polygoner
+Ett alternativ har lagts till för polygonlager så att endast etiketter som ryms helt inom polygonobjekten ritas.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image20](images/entries/5c8461abe3aa5483c3243c0f145940b0d5fd1310.webp)
-### Feature: Control priority of labeling obstacles
-In 2.12 it\'s now possible to specify the priority for labeling obstacles. This allows you to make labels prefer to overlap features from certain layers rather than others. The priority can also be data defined so that certain features are more likely to be covered than others. You can also use data defined expressions or fields to control whether a specific feature in layer will act as an obstacle for labels.
+![bild20](images/entries/5c8461abe3aa5483c3243c0f145940b0d5fd1310.webp)
+### Funktion: Styr prioriteten för etiketthinder
+I 2.12 kan du ange prioritet för hinder vid etikettering. Det gör att du kan styra vilka lagers objekt etiketterna helst får överlappa. Prioriteten kan också styras av data så att vissa objekt oftare täcks än andra. Med datadefinierade uttryck eller fält kan du även styra om ett visst objekt i lagret ska fungera som hinder för etiketter.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image21](images/entries/f07a082bd4e62f059788c18a9de353107b8bdc44.webp)
-### Feature: New options to control how polygon layers act as obstacles
-New options have been added to control how labels should be placed to avoid overlapping the features in polygon layers. The options are to either avoid placing labels over polygon interiors or avoid placing them over polygon boundaries. Avoiding placing labels over boundaries is useful for regional boundary layers, where the features cover an entire area. In this case it\'s impossible to avoid placing labels within these features and it looks much better to avoid placing them over the boundaries between features instead. The result is better cartographic placement of labels in this situation.
+![bild21](images/entries/f07a082bd4e62f059788c18a9de353107b8bdc44.webp)
+### Funktion: Nya alternativ för hur polygonlager fungerar som hinder
+Nya alternativ styr hur etiketter placeras för att undvika att överlappa objekt i polygonlager. Du kan undvika att placera etiketter över polygonernas inre eller över deras gränser. Det senare är användbart för regionala gränslager där objekten täcker ett helt område. Då är det omöjligt att placera etiketterna utanför objekten, och det ser mycket bättre ut om de i stället undviker gränserna mellan dem. Det ger en bättre kartografisk placering av etiketterna i sådana fall.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Läs mer i [den här artikeln](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image22](images/entries/e37943c654080e33219acb5e519970cf748c87bf.webp)
-### Feature: Data defined control over label priority
-This often-requested feature allows users to set the priority for individual labels. In past releases QGIS allowed setting the label priority for an entire layer, but there was no option to control the priority of features within a layer. Now, you can use a data defined expression or field to prioritize labeling certain features over others within a layer!
+![bild22](images/entries/e37943c654080e33219acb5e519970cf748c87bf.webp)
+### Funktion: Datadefinierad styrning av etikettprioritet
+Den här efterfrågade funktionen låter dig ange prioritet för enskilda etiketter. I tidigare versioner av QGIS kunde du ange etikettprioritet för ett helt lager, men inte för enskilda objekt inom lagret. Nu kan du använda ett datadefinierat uttryck eller fält för att prioritera etiketter för vissa objekt framför andra i samma lager!
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details
+Läs mer i [den här artikeln](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image23](images/entries/bd185cde38420f50fb540d742d178768d28ac577.webp)
-### Feature: Option for obstacle-only layers
-This allows users to set a layer as just an obstacle for other layer\'s labels without rendering any labels of its own. It means that a non-labelled layer can act as an obstacle for the labels in other layers, so they will be discouraged from drawing labels over the features in the obstacle layer, and allows for improved automatic label placement by preventing overlap of labels and features from other layers.
+![bild23](images/entries/bd185cde38420f50fb540d742d178768d28ac577.webp)
+### Funktion: Alternativ för lager som enbart fungerar som hinder
+Du kan ange att ett lager enbart ska fungera som hinder för andra lagers etiketter utan att rita några egna. Ett lager utan etiketter kan då hindra andra lagers etiketter från att placeras över dess objekt. Det förbättrar den automatiska placeringen genom att minska överlappningen mellan etiketter och objekt från andra lager.
 
-In the screenshot you can see that the Streets have the option \"Discourage other labels from covering features in this layer\" enabled. The red labels derived from polygon geometries are thus placed to avoid intersection with the street axis. You have to enable \"Horizontal\" or \"Free\" on the polygon layer in order to achieve proper results.
+På skärmbilden ser du att alternativet ”Discourage other labels from covering features in this layer” är aktiverat för Streets. De röda etiketterna från polygongeometrier placeras därför så att de undviker gatans mittlinje. Du måste aktivera ”Horizontal” eller ”Free” för polygonlagret för att få rätt resultat.
 
-Note, that it is also possible to both label a layer, but also act as obstacle layer, by enabling the checkbox \"Discourage labels from covering features\" in the \"rendering\" tab of the label settings.
+Du kan också både förse ett lager med etiketter och låta det fungera som hinder genom att markera ”Discourage labels from covering features” på fliken ”rendering” i etikettinställningarna.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Läs mer i [den här artikeln](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image24](images/entries/de1eae1359ce92045d51c6fa9bc3f014a3f3ae67.webp)
-### Feature: Rule-based labeling
-Labels on features can now be styled using rules to add even more control over placement and styling of labels. Just like the rule based cartographic rendering, label rules can be nested to allow for extremely flexible styling options. For example you can render labels differently based on the size of the feature they will be rendered into (as illustrated in the screenshot).
+![bild24](images/entries/de1eae1359ce92045d51c6fa9bc3f014a3f3ae67.webp)
+### Funktion: Regelbaserad etikettering
+Etiketter på objekt kan nu formateras enligt regler, vilket ger ännu bättre kontroll över placering och stil. Precis som vid regelbaserad kartografisk rendering kan etikettregler kapslas för att ge mycket flexibla stilalternativ. Du kan till exempel visa etiketter med olika stil beroende på storleken på objektet de placeras i, som på skärmbilden.
 
-See [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) for more details
+Läs mer i det här [blogginlägget](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/)
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Funktionen utvecklades av:** Martin Dobias på [Lutra Consulting](http://www.lutraconsulting.co.uk/) på underentreprenad åt [Gis3W](http://www.gis3w.it/)
 
-**This feature was funded by:** Tuscany Region (Italy) - SITA (CIG: 63526840AE)
+**Den här funktionen finansierades av:** Regionen Toscana (Italien) – SITA (CIG: 63526840AE)
 
-![image25](images/entries/8846f57f0395e7f6b2543a92a5c55b67e8b19923.webp)
-## Kartkomponerare
-### Feature: Atlas navigation improvements
-You can now set a field or expression as the \"page name\" for atlas compositions. A page number combobox has been added to the atlas toolbar, which shows both a list of available page numbers and names. This allows you to jump directly to a specific page within your atlas.
+![bild25](images/entries/8846f57f0395e7f6b2543a92a5c55b67e8b19923.webp)
+## Kartlayout
+### Funktion: Förbättrad atlasnavigering
+Du kan nu ange ett fält eller uttryck som ”sidnamn” för atlaslayouter. En kombinationsruta för sidnummer har lagts till i atlasverktygsfältet och visar både tillgängliga sidnummer och namn. Därmed kan du gå direkt till en viss sida i atlasen.
 
-The page name can also be used within symbology and labeling expressions to allow advanced styling of atlas features based on their page name.
+Sidnamnet kan också användas i uttryck för symbologi och etiketter för att möjliggöra avancerad stil i atlasobjekt utifrån deras sidnamn.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image26](images/entries/bbf6147ef8be9d209fa188d6c524bce9d13d5ba8.webp)
-### Feature: Custom format for grid annotations
-Composer map grid annotations can now be formatted in custom formats, which are evaluated using the expression engine. Now you utilise whatever esoteric grid numbering format your maps require!
+![bild26](images/entries/bbf6147ef8be9d209fa188d6c524bce9d13d5ba8.webp)
+### Funktion: Anpassat format för rutnätsannoteringar
+Annoteringar för kartans rutnät i layouten kan nu formateras i egna format som utvärderas av uttrycksmotorn. Du kan därmed använda de särskilda format för rutnätsnumrering som kartorna kräver!
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image27](images/entries/a6cd03594ca802015ef4a5bf7806cc1ce291214b.webp)
-### Feature: Multiline text handling and automatic text wrapping in composer attribute tables
-Composer attribute tables now include full support for multi line strings. Control over the vertical alignment of text within a cell has also been added, along with options for wrapping text on certain characters or automatically calculating text wrapping to fit the size of columns. To enforce automatic text wrapping with automatic row heights, set the column width to a fixed size.
+![bild27](images/entries/a6cd03594ca802015ef4a5bf7806cc1ce291214b.webp)
+### Funktion: Flerradstext och automatisk radbrytning i layouternas attributtabeller
+Layoutens attributtabeller har nu fullt stöd för flerradiga strängar. Du kan också styra textens lodräta justering i en cell och välja radbrytning vid vissa tecken eller låta texten brytas automatiskt efter kolumnbredden. För att få automatisk radbrytning med automatiska radhöjder anger du en fast kolumnbredd.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Funktionen finansierades av:** [Staden Uster](http://gis.uster.ch/)
 
-![image28](images/entries/db66b56f79949779ea32126bd22f2f1c9d4b55e6.webp)
-### Feature: Advanced customisation of cell background color
-This change allows users to set differing colors for alternating rows and columns, first/last row/column and header row within composer attribute tables.
+![bild28](images/entries/db66b56f79949779ea32126bd22f2f1c9d4b55e6.webp)
+### Funktion: Avancerad anpassning av cellernas bakgrundsfärg
+Ändringen låter dig ange olika färger för alternerande rader och kolumner, första och sista raden eller kolumnen samt rubrikraden i layouternas attributtabeller.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [Ville de Morges](http://www.morges.ch/)
+**Funktionen finansierades av:** [Ville de Morges](http://www.morges.ch/)
 
-![image29](images/entries/68266f6b11599dfa226952455ca150448a5d082a.webp)
-### Feature: Add fit page to contents option and options for cropping exports to contents
-A new option has been added in the composition panel to resize a composition to its contents, with optional extra margins if required.
+![bild29](images/entries/68266f6b11599dfa226952455ca150448a5d082a.webp)
+### Funktion: Anpassa sidan och beskär exporter efter innehållet
+Ett nytt alternativ i layoutpanelen ändrar en layouts storlek så att den passar innehållet, med valfria extra marginaler.
 
-Composer exports can also be cropped to their contents. If selected, this option will make the images output by composer include only the area of the composition with content. There\'s also an option for margins to add around the item bounds if required.
+Exporter från layouten kan också beskäras efter innehållet. Om du väljer detta alternativ innehåller bilderna från layoutverktyget bara den del av layouten som har innehåll. Vid behov kan du också lägga till marginaler runt objektens gränser.
 
-If the composition includes a single page, then the output will be sized to include EVERYTHING on the composition. If it\'s a multi-page composition, then each page will be cropped to only include the area of that page with items.
+Om layouten har en enda sida anpassas resultatet så att allt på layouten kommer med. Om layouten har flera sidor beskärs varje sida så att bara den del som innehåller objekt kommer med.
 
-A new image export options dialog has been added to facilitate this, which also includes handy shortcuts for overriding the print resolution or exported image dimensions.
+En ny dialogruta för bildexport har lagts till som stöd för detta. Den innehåller också genvägar för att åsidosätta utskriftsupplösningen eller den exporterade bildens mått.
 
-**Sponsored by:** [NIWA](https://www.niwa.co.nz/)
+**Sponsrat av:** [NIWA](https://www.niwa.co.nz/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image30](images/entries/38572cf4aa662cc4463c2a29f3d5ca38aa382632.webp)
-### Feature: Force vector layers to render as a raster images
-A new option has been added under the layer properties, rendering tab to force a vector layer to render as a raster. Extremely detailed layers (eg polygon layers with a huge number of nodes) can cause composer exports in PDF/SVG format to be huge as all nodes are included in the exported file. This can also make the resultant file very slow to work with or open in external programs. Now, you can force these layers to be rasterised on a layer-by-layer basis, so that the exported files won\'t have to include all the nodes contained in these layers. The end result is smaller file sizes and PDFs/SVGs which are faster to open.
+![bild30](images/entries/38572cf4aa662cc4463c2a29f3d5ca38aa382632.webp)
+### Funktion: Tvinga vektorlager att renderas som rasterbilder
+På fliken för rendering i lageregenskaperna finns nu ett alternativ för att tvinga ett vektorlager att renderas som raster. Mycket detaljerade lager, till exempel polygonlager med väldigt många noder, kan göra exporter från layouten till PDF eller SVG enormt stora eftersom alla noder inkluderas i filen. Det kan också göra den färdiga filen mycket långsam att öppna eller arbeta med i externa program. Nu kan du välja rasterisering för varje lager så att de exporterade filerna slipper innehålla alla lagrens noder. Resultatet blir mindre filer och PDF- och SVG-filer som går snabbare att öppna.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image31](images/entries/0127fe10ecae31dbcd133492c93f33b0d569dcba.webp)
-### Feature: Data defined control over map layers and style presets
-A new data defined control has been added for the map layers and style presets to show in a composer map. The map layers data defined expression should result in a \| (pipe) delimited list of layer names which will be shown in the map, or the style preset data defined expression should result in the name of an existing style preset.
+![bild31](images/entries/0127fe10ecae31dbcd133492c93f33b0d569dcba.webp)
+### Funktion: Datadefinierad styrning av kartlager och stilmallar
+Ny datadefinierad styrning har lagts till för vilka kartlager och stilmallar som visas på en karta i layouten. Det datadefinierade uttrycket för kartlager ska ge en lista med lagernamn åtskilda av lodstreck (|) som ska visas på kartan. Uttrycket för stilmallen ska ge namnet på en befintlig stilmall.
 
-Using this control over map layers allows for \"layer-based\" atlases, where the map layers should change between atlas pages instead of or in combination with the map extent changing. An example could be an atlas looping over different administrative units and at the same time looping over several historic maps or aerial images.
+Med denna styrning av kartlager kan du skapa ”lagerbaserade” atlaser där kartlagren ändras mellan atlassets sidor, i stället för eller samtidigt som kartans utbredning ändras. Ett exempel är en atlas som går igenom olika administrativa enheter och samtidigt växlar mellan flera historiska kartor eller flygbilder.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Funktionen finansierades av:** [Staden Uster](http://gis.uster.ch/)
 
-![image32](images/entries/a8dc3b35df4020897e39c81bd22a469ab5ea6225.webp)
-### Feature: Option to hide pages from view/export
-There\'s now an option to hide the display of pages while editing and exporting compositions. This option is useful for compositions which aren\'t intended for print and are not bound by any preset page sizes. You can hide the pages, then add and resize items in any way you desire without the visual distraction of page boundaries!
+![bild32](images/entries/a8dc3b35df4020897e39c81bd22a469ab5ea6225.webp)
+### Funktion: Alternativ för att dölja sidor vid visning och export
+Nu kan du dölja sidorna när du redigerar och exporterar layouter. Det är användbart för layouter som inte är avsedda för utskrift och inte begränsas av förinställda sidstorlekar. Du kan dölja sidorna och sedan lägga till och ändra storlek på objekten som du vill utan att sidgränserna stör!
 
-**Sponsored by:** [NIWA](https://www.niwa.co.nz/)
+**Sponsrat av:** [NIWA](https://www.niwa.co.nz/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
-## Insticksprogram
-### Feature: Update of the GRASS plugin
-The GRASS plugin was updated to enable support for GRASS 7. GRASS layers can be browsed and loaded from the QGIS browser or browser panel. GRASS vector data can be edited directly within QGIS. The project contains the following work packages:
-- Plugin library upgrade and multi version build
-- QGIS browser and browser panel integration
-- Support for mapsets, modules and shell to allow data analysis
-- vector editing
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
+## Insticksmoduler
+### Funktion: Uppdatering av GRASS-insticksmodulen
+GRASS-insticksmodulen har uppdaterats med stöd för GRASS 7. Du kan bläddra bland och läsa in GRASS-lager från QGIS-bläddraren eller bläddrarpanelen. Vektordata från GRASS kan redigeras direkt i QGIS. Projektet omfattar följande arbetspaket:
+- Uppgradering av insticksbiblioteket och bygge för flera versioner
+- Integrering av QGIS webbläsare och webbläsarpanel
+- Stöd för kartuppsättningar, moduler och kommandoskal för dataanalys
+- vektorredigering
 
-For both GRASS 6 and GRASS 7 users you will find that the integration between GRASS and QGIS is much more seamless. You can create GRASS layers directly in the QGIS Browser panel, style GRASS vector layers using standard QGIS styling tools and use familiar QGIS digitising tools to create new vector geometries in a GRASS mapset.
+För både GRASS 6- och GRASS 7-användare är integreringen mellan GRASS och QGIS nu mycket smidigare. Du kan skapa GRASS-lager direkt i QGIS bläddrarpanel, formatera vektorlager från GRASS med vanliga stilverktyg i QGIS och använda välbekanta digitaliseringsverktyg i QGIS för att skapa nya vektorgeometrier i en GRASS-kartsamling.
 
-See also [QGIS GRASS Plugin Upgrade project page](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/) and [progress report](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/progress.html)
+Se även [projektets sida för uppgradering av QGIS GRASS-insticksmodul](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/) och [lägesrapporten](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/progress.html)
 
-**This feature was developed by:** [Radim Blazek](http://www.gissula.eu/)
+**Funktionen utvecklades av:** [Radim Blazek](http://www.gissula.eu/)
 
-**This feature was funded by:** Crowd funding, see [project page](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/)
+**Funktionen finansierades genom:** gräsrotsfinansiering, se [projektsidan](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/)
 
-![image33](images/entries/fb9ac25e9ca6c5e4030167e289435e995f5af8f5.webp)
-## Programmability
-### Feature: Map tools moved from app-\>gui
-This change allows reuse of map tools from within PyQGIS scripts and Python plugins.
+![bild33](images/entries/fb9ac25e9ca6c5e4030167e289435e995f5af8f5.webp)
+## Programmerbarhet
+### Funktion: Kartverktyg flyttade från app till gui
+Ändringen gör att kartverktygen kan återanvändas i PyQGIS-skript och Python-insticksmoduler.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Funktionen utvecklades av:** Matthias Kuhn på [OpenGIS](http://www.opengis.ch/)
 
-**This feature was funded by:** [SIGE](http://www.sige.ch/)
-### Feature: Editing layers via \`with edit(layer):\`
-Example:
+**Funktionen finansierades av:** [SIGE](http://www.sige.ch/)
+### Funktion: Redigera lager med `with edit(layer):`
+Exempel:
 
     from qgis.core import edit
     
@@ -416,92 +416,92 @@ Example:
        f[0]=5
        layer.updateFeature(f)
     
-This will automatically call commitChanges() in the end. If any exception occurs, it will rollBack() all the changes.
+Det här anropar automatiskt commitChanges() när det är klart. Om ett undantag uppstår anropas rollBack() för alla ändringar.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
-### Feature: New API for labeling engine (QgsLabelingEngineV2)
-The idea is to make the engine more flexible compared to QgsPalLabeling implementation:
-> - abstract dealing with text labels / diagrams from the engine itself
-> - allow multiple types of labels per layer
-> - support custom label providers (e.g. implemented by plugins)
-> - make the labeling engine independent from map rendering engine
-> - make it easier to auto-test the labeling engine and its components
+**Funktionen utvecklades av:** Matthias Kuhn på [OpenGIS](http://www.opengis.ch/)
+### Funktion: Nytt API för etiketteringsmotorn (QgsLabelingEngineV2)
+Syftet är att göra motorn mer flexibel än implementationen i QgsPalLabeling:
+> - skilja hanteringen av textetiketter och diagram från själva motorn
+> - tillåta flera typer av etiketter per lager
+> - stödja egna etikettleverantörer (till exempel i insticksmoduler)
+> - göra etikettmotorn oberoende av kartrenderingsmotorn
+> - göra det enklare att automatiskt testa etikettmotorn och dess komponenter
 
-See [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) for more details
+Läs mer i det här [blogginlägget](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/)
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Funktionen utvecklades av:** Martin Dobias på [Lutra Consulting](http://www.lutraconsulting.co.uk/) på underentreprenad åt [Gis3W](http://www.gis3w.it/)
 
-**This feature was funded by:** Tuscany Region (Italy) - SITA (CIG: 63526840AE)
-### Feature: Open scripts in external editor
-Pythonistas rejoice - you can now open your scripts in an external editor using the new button added to the console.
+**Den här funktionen finansierades av:** Regionen Toscana (Italien) – SITA (CIG: 63526840AE)
+### Funktion: Öppna skript i en extern redigerare
+Du kan nu öppna dina skript i en extern redigerare med den nya knappen i Python-konsolen.
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Funktionen utvecklades av:** [Nathan Woodrow](http://nathanw.net/)
 
-![image34](images/entries/78acf0058f4306bf408a58df3762dff5986633a7.webp)
-### Feature: New classes for PyQGIS programs
-A new class QgsStringUtils has been added which allows PyQGIS scripts to utilise the new fuzzy matching algorithms added in 2.12. These include functions for finding the Levenshtein edit distance between two strings and for calculating the soundex phonetic representation of a string. These algorithms have been highly optimized for performance, so they are ready for you to start fuzzy matching across millions of strings!
+![bild34](images/entries/78acf0058f4306bf408a58df3762dff5986633a7.webp)
+### Funktion: Nya klasser för PyQGIS-program
+Den nya klassen QgsStringUtils låter PyQGIS-skript använda de nya algoritmerna för ungefärlig matchning som tillkom i 2.12. Här finns funktioner för att hitta Levenshteins redigeringsavstånd mellan två strängar och beräkna en strängs fonetiska Soundex-representation. Algoritmerna har optimerats kraftigt för prestanda och är redo att användas för ungefärlig matchning av miljontals strängar!
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 ## QGIS Server
-### Feature: QGIS Server Python API
-QGIS Server is now packed as a library with an initial (but growing) API and Python bindings. With the new API we have a set of Python tests for the server main component and for the server plugins. Invoking the server from Python is now as easy as:
+### Funktion: Python-API för QGIS Server
+QGIS Server paketeras nu som ett bibliotek med ett inledande API som byggs ut, samt Python-bindningar. Med det nya API:et har vi en uppsättning Python-tester för serverns huvudkomponent och dess insticksmoduler. Att anropa servern från Python är nu så enkelt som:
 
     from qgis.server import QgsServer
     headers, body =  QgsServer().handleRequest(my_query_string)
     
-For more information see [this article](http://www.itopen.it/qgis-server-binding-news/)
+Mer information finns i [den här artikeln](http://www.itopen.it/qgis-server-binding-news/)
 
-**This work has been developed and funded by**: Alessandro Pasotti at [ItOpen](http://www.itopen.it/)
-### Feature: getMap in dxf format
-It is now possible to retrieve the result of a GetMap WMS request in DXF format. It supports the same features and options as available in QGIS desktop. With the same limitations.
+**Arbetet utvecklades och finansierades av:** Alessandro Pasotti på [ItOpen](http://www.itopen.it/)
+### Funktion: getMap i DXF-format
+Nu går det att hämta resultatet av en GetMap-begäran till WMS i DXF-format. Det har samma funktioner, alternativ och begränsningar som i QGIS för skrivbordet.
 
 | Sample URL: | `http://yourserver.org/cgi-bin/qgismapserver.fcgi?` | `map=/path/to/your/projectfile.qgs&` | `SERVICE=WMS&` | `VERSION=1.3.0&` | `REQUEST=GetMAP&` | `FORMAT=application/dxf&` | `FORMAT_OPTIONS=SCALE:500;MODE:SYMBOLLAYERSYMBOLOGY&` | `FILE_NAME=youroutputfilename.dxf&` | `CRS=EPSG:EPSG:21781&` | `BBOX=695558.73070825,244430.77224034,697158.88528251,245722.25976142&` | `WIDTH=1042&` | `HEIGHT=841&` | `LAYERS=yourdxfexportlayers`
 
-See also [QGIS as OGC data server](http://docs.qgis.org/2.18/en/docs/user_manual/working_with_ogc/ogc_server_support.html#dxf-export) for all the available options.
+Se även [QGIS som OGC-dataserver](http://docs.qgis.org/2.18/en/docs/user_manual/working_with_ogc/ogc_server_support.html#dxf-export) för alla tillgängliga alternativ.
 
-In the screenshot you see QGIS Web Client on the left with the DXF export functionality (utilizing QGIS server) and the same extent viewed in Autodesk TrueView on the right.
+På skärmbilden ser du QGIS Web Client med DXF-export (via QGIS Server) till vänster och samma geografiska utbredning i Autodesk TrueView till höger.
 
-**This feature was developed by:** Marco Hugentobler [Sourcepole AG](http://www.sourcepole.ch/)
+**Funktionen utvecklades av:** Marco Hugentobler, [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Funktionen finansierades av:** [Staden Uster](http://gis.uster.ch/)
 
-![image35](images/entries/beb2e9c00102c67ae703eac097ffba8866379609.webp)
-## Symbologi
-### Feature: Export thumbnails from style manager
-Style manager now allows you to export selected style thumbnails as either SVG or PNG images.
+![bild35](images/entries/beb2e9c00102c67ae703eac097ffba8866379609.webp)
+## Symbolik
+### Funktion: Exportera miniatyrbilder från stilhanteraren
+Med stilhanteraren kan du nu exportera miniatyrbilder av markerade stilar som SVG- eller PNG-bilder.
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Funktionen utvecklades av:** [Nathan Woodrow](http://nathanw.net/)
 
-![image36](images/entries/8861a040751804f6c2691ee4d93d410efd6d99ac.webp)
-### Feature: New option for limiting size in mm when using map unit sizes
-Previously only the option to limit the scale range of the map unit sizes was available. Now you can also choose to limit the corresponding rendered size in mm.
+![bild36](images/entries/8861a040751804f6c2691ee4d93d410efd6d99ac.webp)
+### Funktion: Nytt alternativ för att begränsa storleken i millimeter vid användning av kartenheter
+Tidigare kunde du bara begränsa skaleintervallet för storlekar angivna i kartenheter. Nu kan du också begränsa den motsvarande renderade storleken i mm.
 
-![image37](images/entries/b822235ddb09b4184b926bf2e0acc5c892147d0b.webp)
-### Feature: Improvements to displacement renderer
-- Allow tolerance in mm/pixels for displacement renderer
-- Allow setting transparency for colors
-- Concentric ring placement mode (allows for more compact display than only with rings)
+![bild37](images/entries/b822235ddb09b4184b926bf2e0acc5c892147d0b.webp)
+### Funktion: Förbättrad förskjutningsrenderare
+- Tillåt tolerans i mm eller pixlar för förskjutningsrenderaren
+- Tillåt inställning av färgernas opacitet
+- Placeringsläge med koncentriska ringar (ger en kompaktare visning än enbart ringar)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image38](images/entries/33b5f15429279a7ec75dd1f6a2e01b1a7df789ca.webp)
-### Feature: All color ramps can now be edited
-In QGIS 2.12 \"edit\" buttons have been added next to every color ramp choice. This allows you to easily edit an existing color ramp without having to create a new ramp and overwrite the existing one.
+![bild38](images/entries/33b5f15429279a7ec75dd1f6a2e01b1a7df789ca.webp)
+### Funktion: Alla färggradienter kan nu redigeras
+I QGIS 2.12 har knappar för redigering lagts till bredvid varje val av färgramp. Du kan då enkelt redigera en befintlig färgramp utan att skapa en ny ramp och skriva över den befintliga.
 
-![image39](images/entries/6ca1426e6e9bfd5500b08fb2185ae50a77258892.webp)
-### Feature: Improved handling of SVG marker outlines
-QGIS 2.12 fixes a number of issues regarding the handling of outlines within SVG marker and SVG fill symbols.
+![bild39](images/entries/6ca1426e6e9bfd5500b08fb2185ae50a77258892.webp)
+### Funktion: Förbättrad hantering av konturer för SVG-markörer
+QGIS 2.12 rättar flera problem med konturer i SVG-markörer och SVG-fyllnadssymboler.
 
-Previous versions of QGIS would render the outlines at a significantly smaller size than set, and drawing SVGs with outline sizes in map units was broken.
+Tidigare QGIS-versioner ritade konturerna betydligt mindre än angivet, och ritning av SVG-bilder med konturstorlekar i kartenheter fungerade inte.
 
-These issues have been fixed in QGIS 2.12, but as a result you may need to update your project symbology if you\'ve previously set oversized outlines for your symbols to overcome these bugs. In the image you see QGIS 2.12 vs QGIS 2.10 SVG markers in the symbol layer dialogs.
+Dessa problem har rättats i QGIS 2.12. Om du tidigare har gjort symbolernas konturer extra stora för att kompensera för felen kan du därför behöva uppdatera projektets symbolik. Bilden visar SVG-markörer i dialogrutorna för symbollager i QGIS 2.12 jämfört med QGIS 2.10.
 
-![image40](images/entries/a678d22393345b4fcc07b5bd023babe383151b46.webp)
-### Feature: Add pixels as option for all symbology size unit choices
-For all size input widgets there is now a third option \"pixel\", next to \"mm\" and \"map units\". This concerns symbol sizes, stroke widths, dash sizes, offsets, etc. This may help, if you design for screens and not for print output.
+![bild40](images/entries/a678d22393345b4fcc07b5bd023babe383151b46.webp)
+### Funktion: Lägg till pixlar som storleksenhet för all symbologi
+För alla storleksfält finns nu ett tredje alternativ, ”pixel”, utöver ”mm” och ”map units”. Det gäller symbolstorlekar, linjebredder, strecklängder, förskjutningar med mera. Det kan vara till hjälp när du utformar för skärm i stället för utskrift.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
-![image41](images/entries/cbc683061bcc06764361ab79874f1020ccfe8eb7.webp)
+![bild41](images/entries/cbc683061bcc06764361ab79874f1020ccfe8eb7.webp)
 
 {{<content-end >}}

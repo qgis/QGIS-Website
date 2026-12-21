@@ -5,11 +5,11 @@ draft: 'true'
 # Praca z QGIS w infrastrukturze danych przestrzennych stanu Jalisco w Meksyku
 Instituto de Información Territorial del Estado de Jalisco to instytucja rządowa założona w 1998 roku w celu wymiany informacji geograficznej między organami administracji stanu Jalisco w Meksyku.
 
-![Exploring the data with its online viewer](./images/mexico_jalisco1.jpg){.align-right}
+![Przeglądanie danych w przeglądarce online](./images/mexico_jalisco1.jpg){.align-right}
 
 Przez lata instytucja zgromadziła ogromne ilości informacji w różnych formatach, między innymi SHP, DWG, DXF, GeoTIFF i ECW. Chcieliśmy więc, aby wszystkie te informacje były dostępne, uporządkowane i zapisane we wspólnym formacie, co pozwoliłoby je udostępniać i wyświetlać przez internet.
 
-![Connecting to the Spatial Data Infrastructure with WMS](./images/mexico_jalisco2.jpg){.align-right}
+![Łączenie się z infrastrukturą danych przestrzennych za pomocą WMS](./images/mexico_jalisco2.jpg){.align-right}
 
 Tak powstał Sistema de Información Territorial Estatal en Línea, którego głównym celem było zbudowanie infrastruktury danych przestrzennych umożliwiającej naszym organom administracji wymianę tego rodzaju informacji na potrzeby własnych projektów dotyczących zdrowia, bezpieczeństwa czy mobilności.
 ## Wybór QGIS
@@ -17,7 +17,7 @@ Zdecydowałem się użyć Mapserver i PostgreSQL z rozszerzeniem PostGIS, aby ud
 ## Do czego używamy QGIS
 W naszej instytucji używamy QGIS do sprawdzania danych rastrowych i wektorowych pochodzących od organów administracji przed ich publikacją, a po ich integracji ponownie używaliśmy go do testowania utworzonych przez nas usług sieciowych. Przeprowadziliśmy też wiele analiz przestrzennych w QGIS, pobierając dane bezpośrednio z naszej przestrzennej bazy danych PostgreSQL, a następnie eksportujemy wyniki do plików Shapefile.
 
-![Connecting to the Spatial Data Infrastructure with WFS](./images/mexico_jalisco3.jpg){.align-right}
+![Łączenie się z infrastrukturą danych przestrzennych za pomocą WFS](./images/mexico_jalisco3.jpg){.align-right}
 
 Zachęcamy naszych użytkowników do pobrania QGIS i bezpośredniego łączenia się z naszym Sistema de Información Territorial Estatal en Línea, głównie dlatego, że QGIS w pełni obsługuje standardy OGC i oferuje wiele interesujących funkcji, takich jak narzędzia geoprzetwarzania, które pozwalają im wykonywać interesujące ich analizy — a wszystko to całkowicie bezpłatnie.
 ## Wnioski

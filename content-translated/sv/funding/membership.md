@@ -36,7 +36,7 @@ I framtiden hoppas vi kunna utöka dessa aktiviteter i takt med att finansiering
 
 {{<rich-content-start themeClass="coloring-2" >}}
 ### € 27,000+
-Flagship Member (e.g. for companies larger than 100 employees, federal governmental organizations)
+Flaggskeppsmedlem (t.ex. företag med fler än 100 anställda eller statliga myndigheter)
 
 {{<rich-content-end >}}
 
@@ -50,7 +50,7 @@ Flagship Member (e.g. for companies larger than 100 employees, federal governmen
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 9,000+
-Large Member (e.g. for larger cities, provinces or companies up to 100 employees)
+Stor medlem (t.ex. större städer, regioner eller företag med upp till 100 anställda)
 
 {{<rich-content-end >}}
 
@@ -64,7 +64,7 @@ Large Member (e.g. for larger cities, provinces or companies up to 100 employees
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 3,000+
-Medium Member (e.g. for universities, medium size cities or companies up to 50 employees)
+Medelstor medlem (t.ex. universitet, medelstora städer eller företag med upp till 50 anställda)
 
 {{<rich-content-end >}}
 
@@ -78,7 +78,7 @@ Medium Member (e.g. for universities, medium size cities or companies up to 50 e
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 500+
-Small Member (e.g. for smaller cities or companies up to 10 employees)
+Liten medlem (t.ex. mindre städer eller företag med upp till 10 anställda)
 
 {{<rich-content-end >}}
 
@@ -92,9 +92,9 @@ Understödjande medlemskap gäller i ett år, varefter det kan fortsätta med en
 
 Medlemsavgifterna godkänns eller ändras av QGIS generalförsamling. De definieras som minimiavgifter per kategori, men den stödjande medlemmen kan välja att betala mer än minimibeloppet om de så önskar.
 
-Eftersom QGIS.ORG är ett globalt projekt och olika företag, icke-statliga organisationer eller statliga organisationer har olika ekonomiska medel, har vi inga obligatoriska medlemsnivåer. Stödjande medlemmar väljer själva vilken nivå de har råd med.
+Eftersom QGIS.ORG är ett globalt projekt och företag, ideella organisationer och myndigheter har olika ekonomiska förutsättningar finns inga obligatoriska medlemsnivåer. Stödmedlemmar väljer själva den nivå de har råd med.
 
-Godkännande av stödjande medlemmar ska vara föremål för styrelsens bedömning och godkännande, som förbehåller sig rätten att godkänna eller avslå ansökningar om stödjande medlemskap och löpande stödmedlemskap efter vad som anses lämpligt.
+Styrelsen beslutar om godkännande av stödmedlemmar och förbehåller sig rätten att efter egen bedömning godkänna eller avslå ansökningar om stödmedlemskap och fortsatt stödmedlemskap.
 ## Förmåner för stödjande medlemskap
 Att stödja QGIS-projektet som en stödjande medlem ger följande fördelar:
 
@@ -106,7 +106,7 @@ Att stödja QGIS-projektet som en stödjande medlem ger följande fördelar:
 
 {{<rich-content-start themeClass="coloring-4 rich-content-text" >}}
 #### Offentligt erkännande
-Alla stödjande medlemmar och donatorer kommer att listas på projektets [Medlemssida] ({{< ref "/funding/membership.md" >}}), ordnade efter medlemskategori med en länk tillbaka till den stödjande medlemmens organisations- eller företagswebbplats och deras logotyp i storlek enligt deras medlemskategori.
+Alla stödjande medlemmar och donatorer kommer att listas på projektets [Medlemssida]({{< ref "/funding/membership.md" >}}), ordnade efter medlemskategori med en länk tillbaka till den stödjande medlemmens organisations- eller företagswebbplats och deras logotyp i storlek enligt deras medlemskategori.
 
 {{<rich-content-end >}}
 
@@ -124,7 +124,7 @@ Alla stödjande medlemmar och donatorer kommer att listas på projektets [Medlem
 
 {{<rich-content-start themeClass="coloring-4 rich-content-text" >}}
 #### Förbättrad programvarukvalitet
-Contributions from sustaining memberships aid in resolving bugs and issues promptly, resulting in a better user experience.
+Bidrag från stödmedlemmar hjälper till att snabbt lösa fel och ärenden, vilket ger en bättre användarupplevelse.
 
 {{<rich-content-end >}}
 
@@ -160,7 +160,7 @@ Flaggskeppsmedlemmar, stora och medelstora stödmedlemmar kommer att ha sin logo
 
 {{<rich-content-start themeClass="coloring-4" >}}
 #### Utvalda i Programuppdateringar
-Sustaining members are highlighted in the visual changelogs of QGIS software releases, showcasing their ongoing commitment to supporting the project.
+Stödmedlemmarna uppmärksammas i de visuella ändringsloggarna för QGIS-utgåvor, som visar deras fortsatta stöd till projektet.
 
 {{<rich-content-end >}}
 
@@ -296,7 +296,7 @@ Tidigare stödmedlemmar listas separat under en period av två år för att uppm
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Engångsbetalningar
-Donations can be of any amount, via direct transfers to our bank account (SEPA payment), credit card payment (through stripe.com) or Paypal (information available at [Donations]({{< ref "/funding/donate.md" >}}) page). Even a small donation can make a difference and help us to reach important project goals!
+Du kan donera valfritt belopp genom direktöverföring till vårt bankkonto (SEPA-betalning), kortbetalning (via stripe.com) eller PayPal (se sidan om [donationer]({{< ref "/funding/donate.md" >}})). Även en liten donation kan göra skillnad och hjälpa oss att nå viktiga projektmål!
 
 {{<rich-content-end >}}
 
@@ -306,7 +306,7 @@ Donations can be of any amount, via direct transfers to our bank account (SEPA p
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Om "öronmärkt" finansiering
-We regret that we do not accept ‘earmarked’ funding as it creates many administrative issues. If you are interested in funding specific aspects of QGIS development, we encourage you to allocate additional human resources to the project, e.g. hiring a developer, or participating in our bug fixing initiative.
+Vi beklagar att vi inte tar emot öronmärkt finansiering eftersom det medför många administrativa problem. Om du vill finansiera specifika delar av QGIS-utvecklingen uppmuntrar vi dig att tillföra projektet arbetskraft, till exempel genom att anlita en utvecklare eller delta i vårt arbete med att rätta fel.
 
 {{<rich-content-end >}}
 
@@ -316,7 +316,7 @@ We regret that we do not accept ‘earmarked’ funding as it creates many admin
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ##### Varning
-Acceptance of sustaining membership applications is at the discretion of the QGIS PSC. We reserve the right to decline offers of sustaining members if the membership organisation or party seems to be at odds with the ethos of our project. For example offers from marketing companies that have nothing to do with GIS / spatial services, or offers where we have reason to believe the presence of the sustaining member logo and marketing materials on our site and other materials will degrade the experience of our users will be declined.
+Ansökningar om stödjande medlemskap bedöms av QGIS PSC. Vi förbehåller oss rätten att tacka nej om medlemsorganisationen eller parten verkar strida mot projektets värderingar. Det kan till exempel gälla erbjudanden från marknadsföringsföretag utan anknytning till GIS eller geografiska tjänster, eller erbjudanden där vi har skäl att tro att medlemslogotypen och marknadsföringsmaterialet på vår webbplats och i annat material skulle försämra användarnas upplevelse.
 
 {{<rich-content-end >}}
 

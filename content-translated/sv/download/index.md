@@ -17,15 +17,15 @@ type: page
 ## Innan nedladdningen startar
 Vår programvara är, och kommer alltid att vara, tillgänglig kostnadsfritt om den laddas ner från QGIS.org.
 
-Projektet är ett resultat av en enorm insats och ett socialt bidrag från många medlemmar i samhället som frivilligt ställer upp med sin tid och expertis. Dessutom har många företag, myndigheter och kommersiella enheter bidragit till utvecklingen av QGIS. De gör detta antingen för att säkerställa att QGIS uppfyller deras specifika behov eller för att bidra till och påskynda den enorma sociala påverkan som realiseras genom att göra ett verktyg som QGIS fritt tillgängligt. Vårt mål är att förbättra samhället genom välinformerat spatialt beslutsfattande. Om du har möjlighet ber vi dig att stödja vårt arbete.
+Projektet är resultatet av stora gemensamma insatser från många medlemmar som frivilligt bidrar med sin tid och expertis. Dessutom har många företag, myndigheter och kommersiella verksamheter bidragit till utvecklingen av QGIS.
 
-Oavsett om du väljer att donera eller inte hoppas vi att du tycker om att använda vårt kärleksarbete och uppmuntrar dig att dela och sprida din nedladdade kopia långt och brett så att andra också kan njuta av den.
+Oavsett om du väljer att donera eller inte hoppas vi att du har glädje av att använda det vi har skapat. Vi uppmuntrar dig att dela din nedladdade kopia så att fler kan få nytta av den.
 
 Våra allra bästa hälsningar!
 
 {{<paragraph-start textClasses="is-size-7 has-text-weight-medium" >}}
 
-Donations to QGIS might be tax-deductible in some countries. Please refer to your local tax office for details. If you want to tax-deduct as a German company or organization, please donate through the [German QGIS user group](https://qgis.de/doku.php/verein/spenden). They can issue a payment confirmation as a tax-exempt German association.
+Donationer till QGIS kan vara avdragsgilla i vissa länder. Kontakta din lokala skattemyndighet för mer information. Om du vill göra avdrag som tyskt företag eller tysk organisation ska du donera via [den tyska QGIS-användargruppen](https://qgis.de/doku.php/verein/spenden). De kan utfärda ett donationsintyg.
 
 {{<paragraph-end >}}
 
@@ -51,9 +51,9 @@ Donations to QGIS might be tax-deductible in some countries. Please refer to you
 ## macOS
 {{<download-macos >}}
 
-Official All-in-one, signed and notarized installers for macOS. [Learn more]({{< ref "resources/installation-guide#binary-packages-installers" >}}).
+Officiella, signerade och notariserade allt-i-ett-installationsprogram för macOS. [Läs mer]({{< ref "resources/installation-guide#binary-packages-installers" >}}).
 
-Alternatively, it is also possible to install QGIS via MacPorts, see the [MacPorts Installing Instructions]({{< ref "resources/installation-guide/#macports" >}})
+Du kan också installera QGIS via MacPorts. Se [installationsanvisningarna för MacPorts]({{< ref "resources/installation-guide/#macports" >}}).
 
 {{<platform-content-end >}}
 
@@ -61,7 +61,7 @@ Alternatively, it is also possible to install QGIS via MacPorts, see the [MacPor
 
 {{<platform-content-start platform="linux" >}}
 ## Linux
-GNU/Linux is a Free operating system built on the same principles that QGIS is built on. We provide installers for many flavors of GNU/Linux binary packages (including rpm and deb packages). Please select your choice of distro below:
+GNU/Linux är ett fritt operativsystem som bygger på samma principer som QGIS. Vi tillhandahåller installationsprogram för binärpaket för många GNU/Linux-varianter, däribland rpm- och deb-paket. Välj distribution nedan:
 - [Debian/Ubuntu]({{< ref "resources/installation-guide#debian--ubuntu" >}})
 - [Fedora]({{< ref "resources/installation-guide#fedora" >}})
 - [NixOS]({{< ref "resources/installation-guide#nixos" >}})
@@ -72,43 +72,43 @@ GNU/Linux is a Free operating system built on the same principles that QGIS is b
 - [Flatpak]({{< ref "resources/installation-guide#flatpak" >}})
 - [Spack]({{< ref "resources/installation-guide#spack" >}})
 
-[Linux Installation Instructions]({{< ref "resources/installation-guide#linux" >}})
+[Installationsanvisningar för Linux]({{< ref "resources/installation-guide#linux" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="bsd" >}}
 ## BSD
-[BSD Installation Instructions]({{< ref "resources/installation-guide#freebsd" >}})
+[Installationsanvisningar för BSD]({{< ref "resources/installation-guide#freebsd" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="container" >}}
-## Container Images
-[Container Images Installation Instructions]({{< ref "resources/installation-guide#container-images" >}})
+## Containeravbilder
+[Installationsanvisningar för containeravbilder]({{< ref "resources/installation-guide#container-images" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="mobile" >}}
-## Mobile and tablet
+## Mobil och surfplatta
 {{<mobile-downloads >}}
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="source" >}}
-## Source Code
-QGIS is open source software available under the terms of the **GNU General Public License** meaning that its source code can be downloaded through 'tarballs' or the git repository.
+## Källkod
+QGIS är fri programvara med öppen källkod som omfattas av **GNU General Public License**. Det innebär att källkoden kan hämtas som tar-arkiv eller från Git-arkivet.
 
-QGIS Source Code is available [here (latest release)](/downloads/qgis-latest.tar.bz2) and [here (long term release)](/downloads/qgis-latest-ltr.tar.bz2)
+Källkoden till QGIS finns [här (senaste utgåvan)](/downloads/qgis-latest.tar.bz2) och [här (senaste långtidssupportutgåvan)](/downloads/qgis-latest-ltr.tar.bz2)
 
 Se installationsguiden för hur du kompilerar QGIS från källkod för de olika plattformarna: [här](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
 
-You can also obtain the source code by cloning or forking our [GitHub repository](https://github.com/qgis/QGIS).
+Du kan också hämta källkoden genom att klona eller skapa en förgrening av vårt [GitHub-arkiv](https://github.com/qgis/QGIS).
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="example" >}}
-## Example Datasets
-För test- och inlärningssyften finns [en exempeldataset] (https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
+## Exempeldatauppsättningar
+För test- och inlärningssyften finns [en exempeldataset](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
 
 {{<platform-content-end >}}
 

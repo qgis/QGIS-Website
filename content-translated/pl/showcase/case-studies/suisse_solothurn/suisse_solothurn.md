@@ -30,11 +30,11 @@ Jedną z najważniejszych kwestii związanych z desktopowym systemem GIS jest py
 
 SO!DATA zawiera inwentaryzację modeli danych w formie czytelnej dla człowieka, a użytkownik niebędący ekspertem GIS może korzystać z tej bazy danych, aby znaleźć potrzebne informacje.
 
-![\"SO!GIS Layer\" plugin developed at the Canton of Solothurn](./images/suisse_solothurn2.png){.align-right}
+![Wtyczka \"SO!GIS Layer\" opracowana w kantonie Solothurn](./images/suisse_solothurn2.png){.align-right}
 
-To remove the need for end users to interact directly with PostGIS connections and table selection dialogs, a plugin has been developed in python. The plugin is called \"SO!GIS Layer\" (see Figure 1). The plugin connects to the SO!GIS PostGIS repository, gets the information of all published geospatial data layers from SO!DATA and offers the user a GUI to find the data layers they need. With this infrastructure in place, our users are happy \-\-- they can prepare for geoprocessing, editing and map composing in an individual way.
+Aby użytkownicy końcowi nie musieli bezpośrednio obsługiwać połączeń z PostGIS i okien dialogowych wyboru tabel, opracowano wtyczkę w języku Python. Wtyczka nazywa się \"SO!GIS Layer\" (zob. rysunek 1). Łączy się z repozytorium PostGIS SO!GIS, pobiera z SO!DATA informacje o wszystkich opublikowanych warstwach danych geoprzestrzennych i udostępnia użytkownikowi graficzny interfejs do wyszukiwania potrzebnych warstw danych. Dzięki tej infrastrukturze nasi użytkownicy są zadowoleni \-\-- mogą na swój sposób przygotować się do geoprzetwarzania, edycji i komponowania map.
 
-![\"SO!GIS Suche\" plugin developed at the Canton of Solothurn](./images/suisse_solothurn3.png){.align-right}
+![Wtyczka \"SO!GIS Suche\" opracowana w kantonie Solothurn](./images/suisse_solothurn3.png){.align-right}
 
 Kolejna potrzebna nam wtyczka QGIS, którą stworzyliśmy, nosi nazwę \'SO!GIS Suche\'. Umożliwia wyszukiwanie lokalizacji, takich jak gminy, adresy czy działki ewidencyjne (zob. rysunek 2). Dzięki temu użytkownik może bardzo łatwo przejść do interesującego go obszaru.
 

@@ -9,28 +9,28 @@ type: page
 ---
 {{<content-start >}}
 # Fallstudier
-> **Want to showcase your QGIS project?** [Submit your case study](#submit-your-case-study) and inspire the community with your success story.
+> **Vill du visa upp ditt QGIS-projekt?** [Skicka in din fallstudie](#submit-your-case-study) och inspirera gemenskapen med din berättelse.
 
 {{<usecases >}}
 _______
 {{<rich-box-start icon="🙋" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Submit Your Case Study
-Share your QGIS success story with the community! We welcome case study submissions that showcase real-world applications and inspire other users.
-### Option 1: Direct Contribution
-1. **Create your case study** - Add a new markdown file under `content/project/case-studies/` in the [QGIS Website repository](https://github.com/qgis/QGIS-Website/)
-2. **Follow the template** - Use existing case studies as a structural guide
-3. **Optimize images** - Add visuals to the `images/` folder in `.webp` format for optimal performance
-4. **Submit via PR** - Create a pull request with your contribution
+## Skicka in en fallstudie
+Dela din framgångsberättelse om QGIS med gemenskapen! Vi välkomnar fallstudier som visar verkliga tillämpningar och inspirerar andra användare.
+### Alternativ 1: Bidra direkt
+1. **Skapa din fallstudie** – Lägg till en ny Markdown-fil under `content/project/case-studies/` i [QGIS webbplatsarkiv](https://github.com/qgis/QGIS-Website/)
+2. **Följ mallen** – Använd befintliga fallstudier som vägledning för strukturen
+3. **Optimera bilderna** – Lägg till bilder i mappen `images/` i formatet `.webp` för bästa prestanda
+4. **Skicka in via en pullbegäran** – Skapa en pullbegäran med ditt bidrag
 
-### Option 2: Submit via Issue
-1. **Open an issue** - Create a new issue in the [QGIS Website repository](https://github.com/qgis/QGIS-Website/issues)
-2. **Share your story** - Write your case study text directly in the issue description
-3. **Attach media** - Upload images, screenshots, or other relevant files to the issue
-4. **Let us handle the rest** - Our team will format and integrate your submission
+### Alternativ 2: Skicka in via ett ärende
+1. **Öppna ett ärende** – Skapa ett nytt ärende i [QGIS webbplatsarkiv](https://github.com/qgis/QGIS-Website/issues)
+2. **Dela din berättelse** – Skriv fallstudien direkt i ärendebeskrivningen
+3. **Bifoga material** – Ladda upp bilder, skärmbilder eller andra relevanta filer till ärendet
+4. **Låt oss sköta resten** – Vårt team formaterar och infogar ditt bidrag
 
-Your case study demonstrates QGIS capabilities and helps grow our community knowledge base.
+Din fallstudie visar vad QGIS kan göra och hjälper till att bygga upp vår gemensamma kunskapsbas.
 
 {{<rich-content-end >}}
 

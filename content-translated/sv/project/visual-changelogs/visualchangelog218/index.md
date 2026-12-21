@@ -10,263 +10,263 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Ändringslogg för QGIS 2.18{#changelog218 }
-![image1](images/projects/ac3b0a08203e87505a823b0d8a0895d44489f916.png)
+![bild1](images/projects/ac3b0a08203e87505a823b0d8a0895d44489f916.png)
 
-Release date: 2016-10-21
+Utgivningsdatum: 2016-10-21
 
-This is the last release in the 2.x series. The current Long Term Release (LTR) remains version 2.14.x. This release provides incremental improvements over our previous release. The majority of activity is currently focussed towards the development of QGIS 3.0 which is our next generation release planned for the end of the first quarter of 2017.
+Detta är den sista utgåvan i 2.x-serien. Den aktuella långtidsutgåvan (LTR) är fortfarande version 2.14.x. Den här utgåvan innehåller stegvisa förbättringar jämfört med föregående utgåva. Merparten av arbetet är nu inriktat på utvecklingen av QGIS 3.0, vår nästa generations utgåva som planeras till slutet av första kvartalet 2017.
 
 **Tack**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete eller finansierar andra som gör det. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-QGIS is supported by donors and sponsors. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+QGIS får stöd av givare och sponsorer. En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell projektsponsor kan du besöka vår [sponsringssida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Sponsringen hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning. Nedan finns en fullständig lista över aktuella sponsorer. Ett varmt tack till alla våra sponsorer!
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
 
 {{<table-of-contents >}}
-## Sponsorer för QGIS-version 2.18.0
-Årligen får vi också stöd från olika organisationer som uppskattar det arbete vi gör och vill underlätta en hållbar utveckling av det arbete som går in i projektet. Dessa sponsorer listas nedan med vårt tack!
+## Sponsorer för QGIS version 2.18.0
+Varje år får vi också stöd från organisationer som uppskattar vårt arbete och vill underlätta projektets fortsatta utveckling. Nedan listar vi dessa sponsorer och tackar dem för deras stöd!
 
 {{<fund type="changelog" relativeImgPath=true >}}
 ## Allmänt
-### Feature: Automatic links in identify results
-Any `http` or `mailto` links within attribute values will now automatically be converted to clickable links within the identify results panel.
+### Funktion: Automatiska länkar i identifieringsresultat
+Alla `http`- och `mailto`-länkar i attributvärden omvandlas nu automatiskt till klickbara länkar i panelen med identifieringsresultat.
 
-![image58](images/entries/eab95eb0acb92a68edeee71a13ea23d77b88d307.png.400x300_q85_crop.webp)
+![bild58](images/entries/eab95eb0acb92a68edeee71a13ea23d77b88d307.png.400x300_q85_crop.webp)
 
-This feature was developed by [Sandro Mani (Sourcepole)](https://sourcepole.ch/)
-### Feature: Mouse wheel over color dialog sliders
-In QGIS 2.18 you can now scroll the mouse wheel over any of the sliders within the color picker dialog to increment the value by small amounts. This is a handy shortcut for small tweaks to color components.
+Funktionen utvecklades av [Sandro Mani (Sourcepole)](https://sourcepole.ch/)
+### Funktion: Använd mushjulet över färgdialogens reglage
+I QGIS 2.18 kan du nu använda mushjulet över valfritt reglage i dialogrutan för färgval för att öka eller minska värdet i små steg. Det är ett smidigt kortkommando för mindre justeringar av färgkomponenterna.
 
-![image59](images/entries/ab472e2c8270ba64bee64bbbf8c9f5104edc79de.gif)
+![bild59](images/entries/ab472e2c8270ba64bee64bbbf8c9f5104edc79de.gif)
 
-This feature was funded by [Nyall Dawson (North Road)](http://north-road.com)
+Funktionen finansierades av [Nyall Dawson (North Road)](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Add custom color schemes to color button drop down menu
-QGIS 2.18 adds the ability for users to set whether a user created color scheme should show up in the color button drop-down menus. This setting is controlled through the color picker dialog, on the lists tab. Just add a new color scheme, then from the scheme menu tick the new \"show in buttons\" option. It\'s a handy shortcut if you have sets of common palettes and want them to be instantly available through the color menu.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Lägg till egna färgscheman i färgknappens rullgardinsmeny
+I QGIS 2.18 kan användare välja om ett eget färgschema ska visas i färgknapparnas rullgardinsmenyer. Inställningen finns på fliken Listor i dialogrutan för färgval. Lägg till ett nytt färgschema och markera sedan det nya alternativet \"Visa i knappar\" i schemats meny. Det är ett smidigt sätt att göra vanliga färgpaletter direkt tillgängliga via färgmenyn.
 
-![image60](images/entries/9453954d199c4950d7aecf153b6d5e53f820ff19.PNG.400x300_q85_crop.webp)
+![bild60](images/entries/9453954d199c4950d7aecf153b6d5e53f820ff19.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Symbologi
-### Feature: Color picker is now embedded in layer style panel
-In QGIS 2.18 clicking a color button inside the layer style panel causes the color picker dialog to be opened inside the style panel itself rather than as a separate dialog. This allows for interactive modification of colors with immediate preview of the result.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+## Symbolik
+### Funktion: Färgväljaren finns nu i panelen för lagerstilar
+När du klickar på en färgknapp i panelen för lagerstil i QGIS 2.18 öppnas färgväljaren i själva panelen. Det gör att du kan ändra färger interaktivt och direkt förhandsvisa resultatet.
 
-![image42](images/entries/3af7533f5148810d0c26a221d7acdccaf1d7a835.png.400x300_q85_crop.webp)
+![bild42](images/entries/3af7533f5148810d0c26a221d7acdccaf1d7a835.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Etikettering
-### Feature: Substitution list support for labeling
-Adds the ability to specify a list of text substitutes to make which apply to label text. Eg abbrevating street types.
+### Funktion: Stöd för ersättningslistor för etiketter
+Gör det möjligt att ange en lista med textersättningar för etiketterna, till exempel för att förkorta typer av gatunamn.
 
-Users can export and import lists of substitutes to make reuse and sharing easier.
+Du kan exportera och importera listor med ersättningar för att lättare återanvända och dela dem.
 
-![image43](images/entries/a73aec5fad4c5e39800e462bbac6dd2597f98cba.png.400x300_q85_crop.webp)
+![bild43](images/entries/a73aec5fad4c5e39800e462bbac6dd2597f98cba.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Improved line label placement algorithm
-The parallel labeling mode for line layers has been greatly improved, with a new algorithm which avoids placing labels over jagged parts of the feature geometries.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Förbättrad algoritm för placering av linjeetiketter
+Läget för parallell etikettering av linjelager har förbättrats avsevärt med en ny algoritm som undviker att placera etiketter över taggiga delar av objektens geometrier.
 
-![image44](images/entries/5b77d12263e0dabfb0649f27d92188613796f409.png.400x300_q85_crop.webp)
+![bild44](images/entries/5b77d12263e0dabfb0649f27d92188613796f409.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Funktionen finansierades av Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Label polygons using curved labels along perimeter
-This adds a new mode for labeling polygons where the perimeter of the polygon is labeled using curved labeling.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Etikettera polygoner med böjda etiketter längs omkretsen
+Det här lägger till ett nytt sätt att etiketterera polygoner med böjda etiketter längs polygonens omkrets.
 
-![image45](images/entries/c7a28cf09a0f1646210faaae85a56c2209ee15e9.PNG.400x300_q85_crop.webp)
+![bild45](images/entries/c7a28cf09a0f1646210faaae85a56c2209ee15e9.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Rendering
-### Feature: Preview of raster tiles (WMTS and XYZ layers)
-In previous versions of QGIS, users had to wait until download of all tiles of a layer has finished in order to view the resulting map. This has now been fixed and the tiles show up in map canvas immediately as they get downloaded, improving the user experience by greatly lowering the time until something is shown. Moreover, previously downloaded tiles from lower or higher resolutions may be used for the preview functionality in the areas where the tiles with correct resolution have not been downloaded yet.
+### Funktion: Förhandsvisning av rasterrutor (WMTS- och XYZ-lager)
+I tidigare versioner av QGIS behövde användarna vänta tills alla kartplattor för ett lager hade hämtats innan kartan kunde visas. Nu visas plattorna i kartvyn så snart de hämtas, vilket förkortar väntetiden innan något visas. Tidigare hämtade plattor med lägre eller högre upplösning kan dessutom användas för förhandsvisning i områden där plattorna med rätt upplösning ännu inte har hämtats.
 
-![image46](images/entries/007bf6d09a1f67e0c0c4ee71d48081185c0c5c84.gif)
+![bild46](images/entries/007bf6d09a1f67e0c0c4ee71d48081185c0c5c84.gif)
 
-This feature was funded by [Land Information New Zealand](http://www.linz.govt.nz/)
+Funktionen finansierades av [Land Information New Zealand](http://www.linz.govt.nz/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
-### Feature: Cancellable rendering of rasters (WMS, WMTS, WCS and XYZ layers)
-This enhancement improves user experience when working with raster layers coming from remote servers. Previously one would need to wait until downloads are fully complete in order to be able to zoom or pan the map again, because the user interface would stay frozen in the meanwhile. This is now fixed by the fact that the rendering of raster layers can be cancelled any time.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+### Funktion: Avbrytbar rendering av raster (WMS-, WMTS-, WCS- och XYZ-lager)
+Den här förbättringen gör det enklare att arbeta med rasterlager från fjärrservrar. Tidigare behövde man vänta tills hämtningen var klar innan man kunde zooma eller flytta kartan igen, eftersom gränssnittet var låst under tiden. Nu kan renderingen av rasterlager avbrytas när som helst.
 
-This feature was funded by [Land Information New Zealand](http://www.linz.govt.nz/)
+Funktionen finansierades av [Land Information New Zealand](http://www.linz.govt.nz/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
-## Data Management
-### Feature: Add flag to only copy selected features
-The offline editing plugins is a default plugin that ships with QGIS and allows you to offline a remote dataset (e.g. from a database), edit it in the field, and then resynchonise it when you get back to your office. This extends the offline editing possibilities to only work on subset of large layers.
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+## Datahantering
+### Funktion: Lägg till en flagga för att bara kopiera markerade objekt
+Insticksmodulen för offlineredigering följer med QGIS och låter dig hämta en fjärrdatamängd för offlinearbete, till exempel från en databas, redigera den i fält och sedan synkronisera den när du är tillbaka på kontoret. Nu går det även att arbeta offline med bara en delmängd av stora lager.
 
-![image47](images/entries/ec977674f356d5376d19be49534818a4cc830c64.png.400x300_q85_crop.webp)
+![bild47](images/entries/ec977674f356d5376d19be49534818a4cc830c64.png.400x300_q85_crop.webp)
 
-This feature was funded by DB Fahrwegdienste GmbH
+Funktionen finansierades av DB Fahrwegdienste GmbH
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-## Forms and Widgets
-### Feature: Allow controlling labels for individual edit widgets
-Allow controlling labels for individual edit widgets in a form. In the drag and drop designer, a double click on an item will allow controlling if the label should be shown for each item individually.
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+## Formulär och komponenter
+### Funktion: Styr etiketter för enskilda redigeringswidgetar
+Det går att styra etiketterna för enskilda redigeringskomponenter i ett formulär. I dra och släpp-redigeraren kan du dubbelklicka på ett objekt för att ange om dess etikett ska visas.
 
-In addition it is possible to configure if the link/unlink buttons are shown in relation reference widget, which is useful to hide in 1:n relations where a child can\'t exist without its parents.
+Du kan dessutom ställa in om knapparna för att länka och avlänka ska visas i komponenten för relationsreferenser. Det är användbart att dölja dem i 1:n-relationer där ett barn inte kan finnas utan sina föräldrar.
 
-![image48](images/entries/6d827c6b286f137ec9de1d97a15c745764494d0a.png.400x300_q85_crop.webp)
+![bild48](images/entries/6d827c6b286f137ec9de1d97a15c745764494d0a.png.400x300_q85_crop.webp)
 
-This feature was funded by [Kanton Zug, GIS-Fachstelle](http://geo.zg.ch/)
+Funktionen finansierades av [Kanton Zug, GIS-Fachstelle](http://geo.zg.ch/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Feature: Conditional visibility for tabs and group boxes
-This adds a new configuration option to conditionally show or hide tabs and groupboxes in drag and drop designer forms.
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+### Funktion: Villkorsstyrd visning av flikar och grupprutor
+Ett nytt konfigurationsalternativ gör att flikar och grupprutor i dra-och-släpp-formulär kan visas eller döljas beroende på villkor.
 
-Configuration is done via a double click in the designer tree in the fields configuration interface.
+Dubbelklicka i redigerarens träd i fältkonfigurationen för att göra inställningen.
 
-An expression can be entered to control the visibility. The expression will be re-evaluated everytime values in the form change and the tab or groupbox shown/hidden accordingly.
+Du kan ange ett uttryck som styr synligheten. Uttrycket utvärderas på nytt varje gång värden i formuläret ändras och fliken eller grupprutan visas eller döljs därefter.
 
-![image49](images/entries/8adda1d639ba9b46b15f8a70b38c6cfd407d2515.png.400x300_q85_crop.webp)
+![bild49](images/entries/8adda1d639ba9b46b15f8a70b38c6cfd407d2515.png.400x300_q85_crop.webp)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Feature: Client side default field values
-Allows an expression to be set for a vector layer field which is used to evaluate a default value for this field. Default value expressions can utilise properties of the feature which exist at the time of calling, such as digitized geometries. Expression variables can also be used in default value expressions, making it easy to eg insert a user\'s name, the current datetime, project path, etc.
+Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+### Funktion: Standardvärden för fält på klientsidan
+För ett fält i ett vektorlager kan du ange ett uttryck som beräknar fältets standardvärde. Uttrycken kan använda de egenskaper hos objektet som finns när uttrycket anropas, till exempel digitaliserade geometrier. Du kan också använda uttrycksvariabler i standardvärdesuttrycken, vilket gör det enkelt att till exempel infoga användarens namn, aktuellt datum och klockslag eller projektets sökväg.
 
-![image50](images/entries/49a9d8a5c38f04d96cf37ad190a97dd4dc4b5025.png.400x300_q85_crop.webp)
+![bild50](images/entries/49a9d8a5c38f04d96cf37ad190a97dd4dc4b5025.png.400x300_q85_crop.webp)
 
-This feature was funded by DB Fahrwegdienste GmbH
+Funktionen finansierades av DB Fahrwegdienste GmbH
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Kartkomponerare
-### Feature: True North Arrows
-QGIS 2.18 adds support for orienting north arrows in the composer to True North. Previously all arrows were aligned to grid north, which is unsuitable for polar regions or non-north up projections (such as some South African projection systems). Now, you can choose to orient arrows to either grid north or true north. There\'s also an optional offset angle, which can be used to specify a grid convergence to make your arrows orient to magnetic north!
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+## Kartlayout
+### Funktion: Pilar för geografiskt norr
+QGIS 2.18 har stöd för att rikta norrpilar i kartutläggaren mot geografiskt norr. Tidigare riktades alla pilar mot kartnorr, vilket är olämpligt för polarområden och projektioner där norr inte ligger uppåt, som vissa sydafrikanska projektionssystem. Nu kan du välja kartnorr eller geografiskt norr. Du kan också ange en valfri avvikelsevinkel för meridiankonvergensen för att rikta pilarna mot magnetiskt norr!
 
-![image51](images/entries/b36b83066c2361e4a9647ee830b55b01a04ce4c5.png.400x300_q85_crop.webp)
+![bild51](images/entries/b36b83066c2361e4a9647ee830b55b01a04ce4c5.png.400x300_q85_crop.webp)
 
-This feature was funded by [Norwegian Polar Institute\'s Quantarctica project](http://quantarctica.npolar.no)
+Funktionen finansierades av [Norska polarinstitutets projekt Quantarctica](http://quantarctica.npolar.no)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Geobearbetning
-### Feature: Point on surface algorithm
-This new algorithm is similar to the centroids algorithm, but where a centroid may fall outside its corresponding feature the \'Point on surface\' algorithm is guaranteed to create a point which is inside the corresponding polygon feature (or touching the corresponding line feature for line layers).
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+## Bearbetning
+### Funktion: Algoritm för punkt på yta
+Den nya algoritmen liknar algoritmen för centroider, men en centroid kan hamna utanför sitt objekt. Algoritmen \"Punkt på yta\" garanterar att punkten hamnar inuti motsvarande polygonobjekt eller på motsvarande linjeobjekt för linjelager.
 
-![image52](images/entries/133a854441e2ade7bec91a48e9a1f1d4b1d012ac.png.400x300_q85_crop.webp)
+![bild52](images/entries/133a854441e2ade7bec91a48e9a1f1d4b1d012ac.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Processing dissolve algorithm accepts multiple fields
-The dissolve algorithm now allows you to dissolve based on more than one field value. In previous QGIS versions a dissolve could only group features by a single field value.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Upplösningsalgoritmen stöder flera fält
+Algoritmen Lös upp kan nu lösa upp objekt utifrån värden i flera fält. I tidigare QGIS-versioner kunde den bara gruppera objekt efter värdet i ett enda fält.
 
-![image53](images/entries/a75b372f431c98592bdaccbc0bf4e90654969fa2.PNG.400x300_q85_crop.webp)
+![bild53](images/entries/a75b372f431c98592bdaccbc0bf4e90654969fa2.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Optimised processing clip algorithm
-The processing clip algorithm has been optimised for common use scenarios, resulting in dramatic speedups for clipping operations. For example:
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Optimerad klippningsalgoritm
+Bearbetningsalgoritmen för klippning har optimerats för vanliga användningsfall, vilket ger dramatiska hastighetsökningar. Till exempel:
 
-**Clipping a roads layer with 1 million lines against 2 polygons**
+**Klippning av ett väglager med en miljon linjer mot 2 polygoner**
 
-| **Earlier versions:** 5 mins 30 seconds | **QGIS 2.18:** 10 seconds
+| **Tidigare versioner:** 5 min 30 sek | **QGIS 2.18:** 10 sek
 
-**Clipping a 5 million point address layer against 2 polygons**
+**Klippning av ett adresslager med 5 miljoner punkter mot 2 polygoner**
 
-| **Earlier versions:** 50 minutes | **QGIS 2.18:** 30 seconds
+| **Tidigare versioner:** 50 minuter | **QGIS 2.18:** 30 sekunder
 
-![image54](images/entries/f975cb641b319e952264dc1e706deafdfd2b7496.png.400x300_q85_crop.webp)
+![bild54](images/entries/f975cb641b319e952264dc1e706deafdfd2b7496.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Bounding boxes algorithm
-This new algorithm calculates the bounding box (envelope) of each feature in the input layer.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Algoritm för begränsningsrutor
+Den nya algoritmen beräknar begränsningsrutan (höljet) för varje objekt i indatalagret.
 
-![image55](images/entries/398557f0cfe897a227fea70ceef700f9ab048e2d.png.400x300_q85_crop.webp)
+![bild55](images/entries/398557f0cfe897a227fea70ceef700f9ab048e2d.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Merge connected lines algorithm
-This algorithm joins all the connected parts of MultiLineString geometries into single LineString geometries. If any parts of the input MultiLineString geometries are not connected, the resultant geometry will be a MultiLineString containing any lines which could be merged and any non-connected line parts.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Algoritm för att sammanfoga anslutna linjer
+Algoritmen sammanfogar alla sammanhängande delar av MultiLineString-geometrier till enskilda LineString-geometrier. Om några delar av indatans MultiLineString-geometrier inte hänger samman blir resultatet en MultiLineString som innehåller både de linjer som kunde sammanfogas och de delar som inte hänger samman.
 
-![image56](images/entries/7ebf10a71a1c3f28d48a2c19f7ad1f08ca75bf80.PNG.400x300_q85_crop.webp)
+![bild56](images/entries/7ebf10a71a1c3f28d48a2c19f7ad1f08ca75bf80.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Geometry boundary algorithm
-This new algorithm returns the closure of the combinatorial boundary of the input geometries (ie the topological boundary of the geometry). For instance, a polygon geometry will have a boundary consisting of the linestrings for each ring in the polygon, and a line geometry will have a boundary consisting of the start and end points of the line. This algorithm is only valid for polygon or line layers.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+### Funktion: Algoritm för geometrigränser
+Den nya algoritmen returnerar slutningen av indatageometrierna i kombinatorisk mening, det vill säga geometrins topologiska gräns. En polygons gräns består till exempel av linjerna för varje ring i polygonen, medan en linjes gräns består av dess start- och slutpunkter. Algoritmen fungerar bara för polygon- och linjelager.
 
-![image57](images/entries/907b7b5c36af36547f10f33f65e9655a5cbe5a67.png.400x300_q85_crop.webp)
+![bild57](images/entries/907b7b5c36af36547f10f33f65e9655a5cbe5a67.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Datakällor
-### Feature: Native support of XYZ tile layers
-Raster tiles in XYZ format are now natively supported within WMS data providers, allowing users to display basemaps from other sources without requiring third-party plugins like QuickMapServices or OpenLayers anymore.
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+## Dataleverantörer
+### Funktion: Inbyggt stöd för XYZ-rutlager
+Rasterplattor i XYZ-format stöds nu direkt av WMS-datakällorna. Det gör att användare kan visa baskartor från andra källor utan tredjepartsinsticksmoduler som QuickMapServices eller OpenLayers.
 
-To add connections to XYZ layers, just open browser dock widget, look for item called \"Tile Server (XYZ)\" and right click it to get a popup menu with \"New connection\" action. You will be asked for URL, in which `{x}`, `{y}`, `{z}` will be replaced by the actual tile numbers according to the current map view. For example, to add OpenStreetMap base map, one may use this URL: `http://c.tile.openstreetmap.org/{z}/{x}/{y}.png`
+För att lägga till anslutningar till XYZ-lager öppnar du panelen Bläddrare, letar upp posten \"Kartplatteserver (XYZ)\" och högerklickar på den för att välja \"Ny anslutning\". Du får ange en URL där `{x}`, `{y}` och `{z}` ersätts med kartplattornas faktiska nummer utifrån den aktuella kartvyn. För att lägga till OpenStreetMaps baskarta kan du till exempel använda denna URL: `http://c.tile.openstreetmap.org/{z}/{x}/{y}.png`
 
-The data provider also supports encoding of XYZ tile numbers into \"quadkeys\" used by Bing. Simply use `{q}` instead of `{x}`, `{y}` and `{z}` in the URL.
+Datakällan stöder också kodning av XYZ-kartplattornas nummer till de \"quadkeys\" som Bing använder. Använd helt enkelt `{q}` i stället för `{x}`, `{y}` och `{z}` i URL:en.
 
-![image61](images/entries/f69a3601e9201e38f9a561d40807512035da2298.gif)
+![bild61](images/entries/f69a3601e9201e38f9a561d40807512035da2298.gif)
 
-This feature was funded by [Lutra Consulting](http://www.lutraconsulting.co.uk/)
+Funktionen finansierades av [Lutra Consulting](http://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ## QGIS Server
-### Feature: Possibility to segmentize feature info geometry in server
-Necessary for geometries that contain curves (CircularArc, CompoundCurve, CurvePolygon), but the web client (e.g. QGIS Web Client) can\'t handle the display of these geometry types.
+### Funktion: Segmentera geometri i objektsvar på servern
+Det behövs för geometrier som innehåller kurvor (CircularArc, CompoundCurve, CurvePolygon), eftersom webbklienten, till exempel QGIS Web Client, inte kan visa dessa geometrityper.
 
-This feature can be enabled in the \"OWS server\" tab in the \"Project Properties\" dialogue.
+Funktionen kan aktiveras på fliken ”OWS-server” i dialogrutan ”Projektegenskaper”.
 
-![image62](images/entries/f4b9cf3ba10669b933eb3f3a5c401f675ad76533.png.400x300_q85_crop.webp)
+![bild62](images/entries/f4b9cf3ba10669b933eb3f3a5c401f675ad76533.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Funktionen finansierades av Andreas Neumann
 
-This feature was developed by [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
-## Insticksprogram
-### Feature: DB Manager: Add the ability to update SQL Layer
-With this feature the user can update the layer datasource if it\'s based on an SQL request.
+Funktionen utvecklades av [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
+## Insticksmoduler
+### Funktion: DB Manager: uppdatera SQL-lager
+Med den här funktionen kan användaren uppdatera lagrets datakälla om den bygger på en SQL-fråga.
 
-This feature was funded by [Ifremer](http://wwz.ifremer.fr)
+Funktionen finansierades av [Ifremer](http://wwz.ifremer.fr)
 
-This feature was developed by [3Liz](http://3liz.com)
-## Programmability
-### Feature: Expose GEOS linear referencing function to QgsGeometry
-A new function `QgsGeometry::lineLocatePoint()` has been added for retrieving the distance along a linestring to the nearest position on the linestring to a given point.
+Funktionen utvecklades av [3Liz](http://3liz.com)
+## Programmerbarhet
+### Funktion: Gör GEOS linjära referensfunktion tillgänglig i QgsGeometry
+En ny funktion, `QgsGeometry::lineLocatePoint()`, har lagts till för att hämta avståndet längs en linje till den punkt på linjen som ligger närmast en angiven punkt.
 
-This feature was funded by [North Road](http://north-road.com)
+Funktionen finansierades av [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Feature: New PyQGIS classes in 2.18
-### New core classes
-- [QgsAnnotation](https://qgis.org/api/classQgsAnnotation.html) - an interface for annotation items which are drawn over a map
-- [QgsFeedback](https://qgis.org/api/classQgsFeedback.html) - a base class for feedback objects to be used for cancellation of something running in a worker thread
-- [QgsOptionalExpression](https://qgis.org/api/classQgsOptionalExpression.html) - an expression with an additional enabled flag
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
+## Funktion: Nya PyQGIS-klasser i 2.18
+### Nya kärnklasser
+- [QgsAnnotation](https://qgis.org/api/classQgsAnnotation.html) – ett gränssnitt för annotationsobjekt som ritas ovanpå en karta
+- [QgsFeedback](https://qgis.org/api/classQgsFeedback.html) – en basklass för återkopplingsobjekt som används för att avbryta arbete i en arbetstråd
+- [QgsOptionalExpression](https://qgis.org/api/classQgsOptionalExpression.html) – ett uttryck med en extra aktiveringsflagga
 
-### New GUI classes, Reusable widgets
-- [QgsExpressionLineEdit](https://qgis.org/api/classQgsExpressionLineEdit.html) - includes a line edit for entering expressions together with a button to open the expression creation dialog. This widget is designed for use in contexts where no layer fields are available for use in an expression and space is constrained.
-- [QgsTabWidget](https://qgis.org/api/classQgsTabWidget.html) - similar to QTabWidget but with additional methods to temporarily hide/show tabs
+### Nya gränssnittsklasser, återanvändbara widgetar
+- [QgsExpressionLineEdit](https://qgis.org/api/classQgsExpressionLineEdit.html) – innehåller ett textfält för uttryck och en knapp för att öppna dialogrutan där uttryck skapas. Komponenten är avsedd för sammanhang där lagerfält saknas och utrymmet är begränsat.
+- [QgsTabWidget](https://qgis.org/api/classQgsTabWidget.html) – liknar QTabWidget men har ytterligare metoder för att tillfälligt dölja och visa flikar
 
-## Feature: New expression functions
-QGIS 2.18 adds several new expression functions, including functions for angle/distance interpolation.
-- `line_merge`: merges a MultiLineString geometry into connected LineStrings
-- `boundary`: returns a geometry\'s topological boundary, ie for polygons this is a MultiLineString representing the polygon\'s rings
-- `angle_at_vertex`: returns the average (bisector) angle to a geometry at a specified vertex index
-- `distance_to_vertex`: returns distance along geometry to a specified vertex index
-- `line_interpolate_angle`: calculates the angle parallel to a geometry at the specified distance along the geometry
-- `line_interpolate_point`: returns a point on line at distance
-- `line_locate_point`: returns distance along line to nearest line location closest to specified point
+## Funktion: Nya uttrycksfunktioner
+QGIS 2.18 lägger till flera nya uttrycksfunktioner, bland annat för interpolering av vinkel och avstånd.
+- `line_merge`: sammanfogar en multilinjegometri till sammanhängande linjesträngar
+- `boundary`: returnerar geometrins topologiska rand, för polygoner en multilinjegometri som representerar polygonens ringar
+- `angle_at_vertex`: returnerar medelvinkeln (bisektrisens vinkel) för en geometri vid ett angivet hörnindex
+- `distance_to_vertex`: returnerar avståndet längs geometrin till ett angivet hörnindex
+- `line_interpolate_angle`: beräknar vinkeln längs geometrin vid angivet avstånd
+- `line_interpolate_point`: returnerar en punkt på linjen vid angivet avstånd
+- `line_locate_point`: returnerar avståndet längs linjen till den punkt på linjen som ligger närmast den angivna punkten
 
-This feature was funded by Andreas Neumann
+Funktionen finansierades av Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 
 {{<content-end >}}

@@ -12,9 +12,9 @@ type: page
 {{<content-start >}}
 # Certification Programme
 ## QGIS-certifikat
-Letar du efter kurser med det officiella QGIS-certifikatet? På [QGIS Certification Programme website] (https://certification.qgis.org/) kan du utforska en interaktiv karta för att hitta organisationer i ditt land som erbjuder certifierad QGIS-utbildning och hitta kommande kurser som ger ett officiellt QGIS-certifikat.
+Letar du efter kurser som ger officiellt QGIS-certifikat? På [QGIS certifieringsprograms webbplats](https://certification.qgis.org/) kan du utforska en interaktiv karta för att hitta organisationer i ditt land som erbjuder certifierad QGIS-utbildning och hitta kommande kurser som ger ett officiellt QGIS-certifikat.
 
-![Studenter med certifiering](../students_with_certificate.webp "Studenter med certifiering")
+![Studenter med certifikat](../students_with_certificate.webp "Studenter med certifikat")
 ## Bli en QGIS-certifierad utbildningsorganisation
 Deltar din organisation aktivt i QGIS-communityn och erbjuder högkvalitativa utbildningar med QGIS? Överväg då att ansöka till **QGIS Certification Programme**. Som medlem kommer du att kunna utfärda det officiella QGIS-certifikatet till deltagare i dina kurser, workshops och utbildningar. Varje certifikat bidrar med 20 euro till QGIS.
 ### Certifieringsprocess
@@ -23,7 +23,7 @@ QGIS-certifieringsprogrammet är utformat för att främja både samhällsengage
 * Utveckling/engagemang för QGIS
 * Bidrag till QGIS-dokumentation och utbildningsmaterial
 * Översättning av QGIS-material
-* Skapa insticksprogram
+* Skapa en insticksmodul
 * Inlämning av felrapporter
 * Finansiellt stöd för utveckling av nya funktioner
 * Ekonomiska bidrag till och sponsring av QGIS
@@ -40,6 +40,6 @@ PSC kommer att fatta det slutliga beslutet. Om du accepteras som en QGIS-certifi
 
 Om du blir godkänd måste du betala en certifieringsavgift på 20 euro till QGIS-projektet för varje certifikat du utfärdar. Detta skapar en mekanism för ekonomiskt stöd till projektet. Betalningar för certifikat görs antingen med kreditkortstransaktioner online eller på begäran med vanlig faktura och SEPA-banköverföring. Betalningar kan hanteras i omgångar för många certifikat samtidigt.
 
-Du kan ansöka via [QGIS Certification Programme-webbplatsen] (https://certification.qgis.org/).
+Du kan ansöka via [QGIS certifieringsprograms webbplats](https://certification.qgis.org/).
 
 {{<content-end >}}

@@ -7,41 +7,42 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/quantarctica.jpg
-title: 'Quantarctica: Ett Antarktiskt GIS-verktyg'
+title: 'Quantarctica: ett GIS-paket för Antarktis'
 type: case-study
 
 ---
 {{<content-start >}}
-# Quantarctica: Ett Antarktiskt GIS-verktyg
+# Quantarctica: ett GIS-paket för Antarktis
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>August 01, 2013</span>
+  <span>01 augusti 2013</span>
 </p>
 
-Quantarctica is a collection of Antarctic geographical datasets, such as base maps, satellite imagery, glaciology and geophysics data from data centres around the world, prepared for viewing in QGIS. The package is developed by the Norwegian Polar Institute, as a tool for the research community, for classrooms and for operational use in Antarctica — freely available for non-commercial purposes.
+Quantarctica är en samling geografiska datauppsättningar för Antarktis, till exempel baskartor, satellitbilder samt glaciologiska och geofysiska data från datacentraler runt om i världen, förberedda för visning i QGIS. Norska polarinstitutet utvecklar paketet som ett verktyg för forskare, undervisning och praktiskt arbete i Antarktis. Det är fritt tillgängligt för icke-kommersiellt bruk.
 ## Om projektet
 <figure>
 <img src="../images/quantarctica.jpg" class="align-right" alt="quantarctica.jpg" />
-<figcaption>Screenshot from Quantarctica, showing one of the subglacial lakes datasets.</figcaption>
+<figcaption>Skärmbild från Quantarctica som visar en av datamängderna över sjöar under glaciärerna.</figcaption>
 </figure>
 
-Quantarctica (QGIS + Antarctica) was first developed for in-house use at the Norwegian Polar Institute, as a tool for our glaciologists. There was a need for a low or no cost complete GIS with essential datasets — ready-to-use, easy-to-use, functionality rich and with offline capabilities. QGIS seemed to be a perfect choice of GIS for the collected datasets.
+Quantarctica (QGIS + Antarktis) utvecklades först för internt bruk vid Norska polarinstitutet som ett verktyg för våra glaciologer. Det behövdes ett komplett GIS till låg eller ingen kostnad, med viktiga datauppsättningar, som var färdigt att använda, lättanvänt, funktionsrikt och kunde köras utan nätanslutning. QGIS verkade vara ett perfekt GIS för de insamlade uppgifterna.
 
 Quantarctica har använts för att undersöka geografiska data från kontinentala till lokala skalor, för visning av vetenskapliga projektdata ovanpå baskartan eller med andra vetenskapliga datakällor, samt förbereda kartor för publikationer och förslag. Quantarctica har hittills visat sig vara ett bra verktyg, och ett mycket bra alternativ och komplement till andra program som används av forskarna. Den har gett nya möjligheter för våra forskare i deras dagliga arbete.
 
 <figure>
 <img src="../images/quantarctica2.jpg" class="align-left" style="width:100.0%" alt="quantarctica2.jpg" />
-<figcaption>Quantarctica is also useful when navigating on the Antarctic ice shelves thanks to the GPS tracking capabilities within QGIS.</figcaption>
+<figcaption>Quantarctica är också användbart vid navigering på Antarktis shelfisar tack vare GPS-spårningen i QGIS.</figcaption>
 </figure>
 
-Sen Quantarctica först började användas av våra glaciologer för tre år sedan, så har det varit många förfrågningar i forskarsamhället utanför institutet att dela med sig av denna produkt. Vi började därför utveckla en offentlig och förbättrad version för att ersätta den interna versionen. Efter fälttester i Antarktis, och tilläggandet av nya relevanta dataset, var Quantarctica version 1.0 äntligen klar och gjordes tillgänglig för nerladdning i juli 2013.
 
-Quantarctica is to be all about community effort. With contributions we aim to expand with data from other disciplines, such as oceanography, atmospheric sciences, geology and biology, and hope and believe that this tool can be useful for the Antarctic community — as a complete Antarctic GIS package.
+Sedan våra glaciologer började använda Quantarctica för tre år sedan har många inom forskarsamhället utanför institutet bett oss att dela med oss av produkten. Vi började därför utveckla en offentlig och förbättrad version som skulle ersätta den interna. Efter fälttester i Antarktis och tillägg av nya relevanta datamängder blev Quantarctica 1.0 slutligen klart och gjordes tillgängligt för nedladdning i juli 2013.
+
+Quantarctica bygger på gemensamma insatser. Med bidrag vill vi utöka samlingen med data från andra discipliner, till exempel oceanografi, atmosfärsvetenskap, geologi och biologi. Vi hoppas och tror att verktyget kan bli till nytta för Antarktisforskare som ett komplett GIS-paket för Antarktis.
 ## Länkar
-- Quantarctica website: <https://www.npolar.no/quantarctica/>
-- Norwegian Polar Institute: <https://www.npolar.no/en/>
+- Quantarcticas webbplats: <https://www.npolar.no/quantarctica/>
+- Norska polarinstitutet: <https://www.npolar.no/en/>
 
 ## Författare
 <figure>
@@ -49,6 +50,6 @@ Quantarctica is to be all about community effort. With contributions we aim to e
 <figcaption>Anders Skoglund and Kenichi Matsuoka</figcaption>
 </figure>
 
-Denna artikel skrevs i augusti 2013 av Anders Skoglund (vänster), GIS-specialist, och Kenichi Matsuoka (höger), glaciolog, båda arbetar på det Norska Polarinstitutet.
+Artikeln skrevs i augusti 2013 av Anders Skoglund (vänster), GIS-specialist, och Kenichi Matsuoka (höger), glaciolog, båda vid Norska polarinstitutet.
 
 {{<content-end >}}

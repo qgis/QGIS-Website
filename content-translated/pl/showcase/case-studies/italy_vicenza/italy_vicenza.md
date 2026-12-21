@@ -3,9 +3,9 @@ draft: 'true'
 
 ---
 # Wykorzystanie QGIS w planowaniu urbanistycznym w gminie Montecchio Maggiore, Vicenza, Włochy
-Montecchio Maggiore is a small town in the middle west of Vicenza (about 24.000 population). And as many other italian municipality it manages the town planning; in particular the urban planning and what we call "recovery plan" aka PDR \-\-- Piani Di Recupero. This urbanistic tool is dedicated to the historical area in the center of the town and it requires a specific study: building state of conservation, intended use, particular historical notice via survey and restitution to produce planimetric and prospectus graphics. For this purpose it has used QGIS in addition to Postgresql/Postgis database, PHP code and Libreoffice suite, QCAD (LibreCAD).
+Montecchio Maggiore to małe miasto w środkowo-zachodniej części obszaru Vicenzy (około 24.000 mieszkańców). Podobnie jak wiele innych włoskich gmin zajmuje się planowaniem przestrzennym miasta, w szczególności planowaniem urbanistycznym i tak zwanym „planem odnowy”, czyli PDR \-\-- Piani Di Recupero. To narzędzie urbanistyczne jest przeznaczone dla zabytkowego obszaru w centrum miasta i wymaga szczegółowego opracowania: określenia stanu zachowania budynków, ich przeznaczenia oraz istotnych informacji historycznych w drodze inwentaryzacji i opracowania jej wyników w celu sporządzenia rysunków rzutów i elewacji. W tym celu gmina korzystała z QGIS, a także z bazy danych Postgresql/Postgis, kodu PHP, pakietu Libreoffice i programu QCAD (LibreCAD).
 ## Zadanie
-![Workflow Schema](./images/italy_vicenza1.png){.align-right}
+![Schemat przebiegu pracy](./images/italy_vicenza1.png){.align-right}
 
 Schemat wyjaśni przebieg prac:
 
@@ -24,11 +24,11 @@ Dla każdego opracowania graficznego przygotowano mapy tematyczne, wykorzystują
 
 W ten sposób z każdym budynkiem powiązano zdjęcie, co ułatwiało projektowanie i analizę w projekcie GIS (z wykorzystaniem funkcji „akcje”). Narzędzia SQL (pgquery, postgis manager, dbmanager i inne) pozwalały wykonywać bardzo zaawansowane zapytania, których wyniki były od razu widoczne w obszarze mapy, takie jak: obliczanie objętości budynków w podziale według ich przeznaczenia, obliczanie powierzchni terenów objętych standardami planistycznymi jako procentu całkowitej powierzchni obszaru objętego planem oraz inne, prostsze zapytania. Wszystkie te elementy były przydatne w pracach projektowych i planistycznych, których bez tak potężnego narzędzia jak GIS (a w szczególności QGIS) nie dałoby się przeprowadzić.
 
-![QGIS project with building data viewing](./images/italy_vicenza2.png){.align-right}
+![Projekt QGIS z widokiem danych budynków](./images/italy_vicenza2.png){.align-right}
 
 Na koniec dla każdego budynku przygotowano raport podsumowujący za pomocą pakietu LibreOffice. Raport ma postać karty zbiorczej ze zdjęciem, wycinkiem mapy pokazującym położenie budynku na tle otoczenia oraz danymi o stanie istniejącym.
 
-![QGIS print composer for final graphic layout](./images/italy_vicenza3.png){.align-right}
+![Kompozytor wydruków QGIS do przygotowania końcowego układu graficznego](./images/italy_vicenza3.png){.align-right}
 ## Wnioski
 Mocną stroną QGIS jest bardzo przyjazny interfejs użytkownika w połączeniu z licznymi narzędziami, które oferuje. Możliwość korzystania z różnych formatów danych (plików Shapefile, baz danych SpatiaLite, baz danych PostgreSQL/PostGIS,\...) ułatwia i zwiększa interoperacyjność między różnymi środowiskami. Swoboda, jaką daje wolne oprogramowanie (QGIS, PHP, LibreOffice, QCAD), pobudza więc do działania i otwiera nowe horyzonty.
 

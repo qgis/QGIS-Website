@@ -8,34 +8,34 @@ type: page
 ---
 {{<content-start >}}
 # Vår integritetspolicy
-## QGIS Feed and Analytics Dashboard
-The **QGIS Feed Analytics Dashboard** ([https://analytics.qgis.org](https://analytics.qgis.org)) collects minimal, non-identifiable usage data to help improve the QGIS project. When QGIS checks for news updates from the [QGIS Feed Website](https://feed.qgis.org), the following information is recorded:
-- **Date of request** (rounded to the nearest day)
-- **QGIS version** in use
-- **User's country** (determined from the IP address, which is immediately discarded)
-- **Operating system platform**
+## Instrumentpanel för QGIS-flöden och analys
+På **QGIS instrumentpanel för flödesanalys** ([https://analytics.qgis.org](https://analytics.qgis.org)) samlas minimala, icke identifierande användningsdata in för att förbättra QGIS-projektet. När QGIS söker efter nyheter på [QGIS Feed-webbplatsen](https://feed.qgis.org) registreras följande information:
+- **Datum för begäran** (avrundat till närmaste dag)
+- **QGIS-version** som används
+- **Användarens land** (avgörs utifrån IP-adressen, som omedelbart kastas)
+- **Operativsystemets plattform**
 
-No persistent or personally identifiable information is stored or shared. The IP address is used only to determine the country and is not retained. Data is aggregated hourly into summary tables by date, country, QGIS version, and platform. This helps the QGIS team understand usage patterns and prioritize development efforts.
+Ingen beständig eller personligt identifierbar information lagras eller delas. IP-adressen används bara för att avgöra landet och sparas inte. Data sammanställs varje timme i tabeller efter datum, land, QGIS-version och plattform. Det hjälper QGIS-teamet att förstå användningsmönster och prioritera utvecklingsarbetet.
 
-**Participation is optional:** Users can disable the news feed feature in QGIS at any time.
+**Deltagandet är frivilligt:** Användare kan när som helst inaktivera nyhetsflödet i QGIS.
 
-For questions or concerns, please contact the QGIS Project Steering Committee at [info@qgis.org](mailto:info@qgis.org).
-## QGIS Plugins Analytics Dashboard
-The **QGIS Plugins Analytics Dashboard** ([https://plugins-analytics.qgis.org](https://plugins-analytics.qgis.org)) collects minimal, non-identifiable data whenever a plugin is downloaded from the QGIS Plugins Manager or the [QGIS Plugins Website](https://plugins.qgis.org). The following information is recorded:
-- **Date of download** (rounded to the nearest day)
-- **Plugin version** downloaded
-- **User's country** (determined from the IP address, which is immediately discarded)
+Vid frågor eller funderingar, kontakta QGIS-projektets styrgrupp på [info@qgis.org](mailto:info@qgis.org).
+## Analysinstrumentpanel för QGIS-insticksmoduler
+**Analysinstrumentpanelen för QGIS-insticksmoduler** ([https://plugins-analytics.qgis.org](https://plugins-analytics.qgis.org)) samlar in minimala, icke identifierande data när en insticksmodul hämtas från QGIS insticksmodulhanterare eller [QGIS webbplats för insticksmoduler](https://plugins.qgis.org). Följande information registreras:
+- **Datum för hämtning** (avrundat till närmaste dag)
+- **Version av insticksmodulen** som hämtats
+- **Användarens land** (avgörs utifrån IP-adressen, som omedelbart kastas)
 
-No persistent or personally identifiable information is stored or shared. The IP address is used only to determine the country and is not retained.
-- **Download activity** has been recorded since **16 July 2024**
-- **Per-country statistics** have been collected since **30 May 2024**
+Ingen beständig eller personligt identifierbar information lagras eller delas. IP-adressen används bara för att avgöra landet och sparas inte.
+- **Hämtningsaktivitet** har registrerats sedan **16 juli 2024**
+- **Statistik per land** har samlats in sedan **30 maj 2024**
 
-Plugin popularity is calculated using the formula:
+Insticksmodulernas popularitet beräknas med formeln:
 ```
 downloads * (1 + (rating_score / (rating_votes + 0.01) / 3))
 ```
-This data helps the QGIS team understand plugin usage and improve the plugin ecosystem.
+Dessa data hjälper QGIS-teamet att förstå hur insticksmoduler används och förbättra deras ekosystem.
 
-For any questions or concerns, please contact the QGIS Project Steering Committee at [info@qgis.org](mailto:info@qgis.org).
+Vid frågor eller funderingar, kontakta QGIS-projektets styrgrupp på [info@qgis.org](mailto:info@qgis.org).
 
 {{<content-end >}}

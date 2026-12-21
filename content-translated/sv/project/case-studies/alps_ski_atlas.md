@@ -7,41 +7,41 @@ featured: true
 section: projekt
 sidebar: true
 thumbnail: images/alps_ski_atlas_1.webp
-title: Ski Atlas of the Alps
+title: Skidatlas över Alperna
 type: case-study
 
 ---
 {{<content-start >}}
-# Ski Atlas of the Alps
-As a ski enthusiast, I have repeatedly accessed and studied ski area maps, as provided by various resorts, in order to plan my downhills or to understand the features of the various resorts. Maps have always fascinated me, in the rich, clear and immersive manner in which they provide various levels of information. So, when the time came to decide on an MYP (Middle Year Project) topic in high school, I looked for a project on mapping. I resorted to researching online and asking experienced professionals in the field. I learned that GIS is the technology used to create maps and I quickly combined this with my love for skiing. At this point, I had only a general idea of the content I wanted to create. However, a GIS professional told me about a website that collects geographical data about ski resorts, including pistes and lift facilities, rich with data like areas, lengths, types, etc. So, I decided to create a ski map atlas, showing resort details.
-## Research
-Initially, I tried to learn as much as I can about GIS technology. Learning what GIS is, data formats, projections, tools, symbols was very demanding, but also absolutely fascinating. I then looked for suitable software options. Discovering QGIS was a milestone for me and I quickly decided to use it for my work, since it combined everything I needed. Learning how to use it was also a huge step, I used available tutorials and asked for guidance from professionals. The data website that I used is www.opensnowmap.org, an impressive work! This site holds and presents ski facilities' data and offers them for download in geojson format. So, now I had both the tools and the data.
-## Project work
-I downloaded the data and started exploring their nature. I concluded that I could create a map atlas of resorts, every map presenting a separate resort. To complete the map, I would present them with statistical data about the resort facilities. This would also require some spreadsheet work, to create statistics from the data. This planning and testing consumed a great deal of my project work and was very demanding, however things were made easier by using QGIS, with its friendly GUI and its abundance of tools. The full world dataset is very large, and I quickly realized that I would have to reduce my geographical extent of work. I chose the Alps area and decided to pick the largest 100 resorts, using the total ski pistes' length as my criterion.
+# Skidatlas över Alperna
+Som skidentusiast har jag ofta hämtat och studerat kartor från olika skidanläggningar för att planera mina åk eller få en bild av anläggningarnas utbud. Kartor har alltid fascinerat mig genom sitt rika, tydliga och levande sätt att förmedla information på olika nivåer. När det var dags att välja ämne för ett MYP-projekt (Middle Year Project) på gymnasiet sökte jag därför efter ett projekt om kartläggning. Jag sökte information på nätet och frågade erfarna yrkespersoner. Jag fick veta att GIS är tekniken som används för att skapa kartor och kombinerade den snart med mitt skidintresse. Då hade jag bara en allmän uppfattning om vad jag ville skapa. En GIS-specialist tipsade dock om en webbplats med geografiska data om skidanläggningar, däribland pister och liftar, med uppgifter om exempelvis ytor, längder och typer. Jag bestämde mig därför för att skapa en skidatlas som visar anläggningarnas detaljer.
+## Undersökning
+Till en början försökte jag lära mig så mycket som möjligt om GIS-teknik. Att sätta sig in i GIS, dataformat, projektioner, verktyg och symboler var krävande men också oerhört fascinerande. Sedan letade jag efter lämpliga program. Upptäckten av QGIS blev en milstolpe och jag bestämde mig snabbt för att använda det eftersom det samlade allt jag behövde. Att lära mig programmet var också ett stort steg. Jag använde tillgängliga handledningar och bad yrkespersoner om vägledning. Jag hämtade data från www.opensnowmap.org, ett imponerande arbete! Webbplatsen samlar och visar data om skidanläggningar och erbjuder dem för nedladdning i GeoJSON-format. Nu hade jag både verktygen och uppgifterna.
+## Projektarbete
+Jag laddade ned uppgifterna och började undersöka dem. Jag kom fram till att jag kunde skapa en kartatlas där varje karta visar en skidanläggning. För att komplettera kartorna ville jag visa statistik om anläggningarnas utrustning och utbud. Det krävde också arbete i ett kalkylblad för att ta fram statistiken. Planeringen och testningen tog en stor del av projekttiden och var krävande, men QGIS användarvänliga gränssnitt och stora utbud av verktyg gjorde arbetet lättare. Den globala datamängden är mycket stor, så jag insåg snart att jag behövde begränsa området. Jag valde Alperna och bestämde mig för att ta med de 100 största anläggningarna utifrån pisternas sammanlagda längd.
 
-The major tasks in my work were:
-- Research for software, data, tools
-- Geographical data manipulation with QGIS
-- Managing descriptive data, in order to create statistics
-- Designing the presentation of the maps and data
-- Automated creation of multiple maps, including the statistical data
-- Creating a single map atlas file, including text and instructions
-- Combining everything into a publication file
+De viktigaste uppgifterna i mitt arbete var:
+- Söka efter programvara, data och verktyg
+- Bearbeta geografiska data med QGIS
+- Hantera beskrivande data för att skapa statistik
+- Utforma presentationen av kartorna och uppgifterna
+- Automatisera skapandet av flera kartor med statistiska data
+- Skapa en enda kartatlasfil med text och instruktioner
+- Sammanföra allt i en publikationsfil
 
 ![alps_ski_atlas_1](../images/alps_ski_atlas_1.webp)
-### QGIS working setup
+### Arbetsmiljö i QGIS
 ![alps_ski_atlas_2](../images/alps_ski_atlas_2.webp)
-### The Layout setup for the atlas
+### Layoutens inställningar för atlasen
 ![alps_ski_atlas_3](../images/alps_ski_atlas_3.webp)
-## My Inspiration
-My statement in the final outcome of my work sums up my inspiration and my work: "The Alps, renowned for their breathtaking scenery and extensive skiing opportunities, have long been a magnet for winter sports enthusiasts. Understanding the spatial distribution, characteristics, and accessibility of ski areas within this mountainous region requires a nuanced approach to data collection and mapping symbols, colors, and labels were employed to represent various attributes, such as difficulty levels of slopes, amenities, and the size of ski areas.
+## Min inspiration
+Min beskrivning i slutprodukten sammanfattar min inspiration och mitt arbete: ”Alperna är kända för sitt storslagna landskap och sina många möjligheter till skidåkning och har länge lockat vintersportentusiaster. För att förstå skidanläggningarnas geografiska fördelning, egenskaper och tillgänglighet i detta bergsområde krävs en nyanserad metod för datainsamling och kartläggning. Symboler, färger och etiketter användes för att visa olika egenskaper, exempelvis pisternas svårighetsgrad, serviceutbud och anläggningarnas storlek.
 
-Being so amazed by the beauty and the unique shapes of the Mountains in the Alps, I created this book, which like the subtitle says, includes maps of the Top 100 biggest Ski Areas in the Alps. The book, not only contains the maps of these top 100 Ski areas, but it also contains some statistical data on each of the Ski Areas. Statistical data consist of the length, the maximum height, as well as the amount of runs and lifts that the Ski Area has. To create these maps, I researched and found information in different sources on the internet, and also learned how to use QGIS at a certain level. The biggest part of the book is created with QGIS, so learning how to use it is of utmost importance.
+Så fascinerad av Alpernas skönhet och bergens unika former skapade jag den här boken, som enligt undertiteln innehåller kartor över de 100 största skidanläggningarna i Alperna. Boken innehåller också statistik om varje anläggning, däribland pistlängd, högsta höjd samt antal nedfarter och liftar. För att skapa kartorna sökte jag information i olika källor på nätet och lärde mig också att använda QGIS på en viss nivå. Större delen av boken skapades med QGIS, så det var mycket viktigt att lära sig programmet.
 
-As a result, this book was created, to work as a guide for each and every individual that might sometime need it, and help with presenting some of the most interesting and wonderful information about the Largest Ski areas in Europe."
-## Download the Atlas
-The Atlas is available at the following link (72MB). Please, download and have a look! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
+Boken skapades därför för att fungera som en vägledning för alla som kan behöva den och för att förmedla några av de mest intressanta och fantastiska uppgifterna om Europas största skidanläggningar.”
+## Hämta atlasen
+Atlasen finns på följande länk (72 MB). Hämta den gärna och ta en titt! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
 ## Författare
-My name is Nikos Michas, I am a final year high school student (2025-26). I live in Athens, Greece. I love technology, machines, computers, games. I love nature, sports music, as much as maths and physics. I inspire to become an engineer.
+Jag heter Nikos Michas och går sista året på gymnasiet (2025–2026). Jag bor i Aten i Grekland. Jag älskar teknik, maskiner, datorer och spel. Jag älskar naturen, sport och musik lika mycket som matematik och fysik. Jag strävar efter att bli ingenjör.
 
 {{<content-end >}}

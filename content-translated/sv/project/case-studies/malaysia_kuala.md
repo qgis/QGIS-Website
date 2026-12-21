@@ -7,56 +7,58 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/malaysia_kuala1.png
-title: QGIS at the Federal Department of Town and Country Planning, Peninsular Malaysia
+title: QGIS vid den federala myndigheten för stads- och landsplanering på Malackahalvön
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS at the Federal Department of Town and Country Planning, Peninsular Malaysia
+# QGIS vid den federala myndigheten för stads- och landsplanering på Malackahalvön
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2012</span>
+  <span>01 januari 2012</span>
 </p>
 
 ## Introduktion
-The Federal Department of Town and Country Planning, Peninsular Malaysia (JPBD) is a federal agency that advises matters on town and country planning. The scope of administration for the department however is limited to Peninsular Malaysia as Sabah and Sarawak in East Malaysia have their respective town planning agencies. Town and country planning is on the concurrent list in the Federal Legislation, thus, at the federal level, JPBD advises the Housing and Local Government Minister from which JPBD gets its patronage as well as to advise the National Physical Planning Council chaired by the Prime Minister. At the state level, the state director advises the State Planning Committee chaired by the Chief Minister. At the local level, JPBD advises local planning authorities on planning matters by being involved in the preparation of mandatory development plans. At Headquarters, the National Physical Plan Division prepares the National Physical Plan while four regional project offices assist in the preparation of State Structure Plans, District Local Plans and Special Area Plans. As public agencies were traditionally established base on their specialization, JPBD is the custodian of landuse information.
+Den federala avdelningen för stads- och landsbygdsplanering i västra Malaysia (JPBD) är en myndighet som ger råd i planeringsfrågor. Dess ansvarsområde omfattar bara Malackahalvön eftersom Sabah och Sarawak i östra Malaysia har egna planeringsmyndigheter. Stads- och landsbygdsplanering är ett delat ansvarsområde enligt den federala lagstiftningen. På federal nivå ger JPBD därför råd till bostads- och kommunministern, som avdelningen sorterar under, och till det nationella fysiska planeringsrådet, som leds av premiärministern. På delstatsnivå ger delstatsdirektören råd till planeringskommittén under delstatsministern. Lokalt medverkar JPBD i arbetet med obligatoriska utvecklingsplaner och ger råd till planeringsmyndigheterna. Vid huvudkontoret utarbetar avdelningen för nationell fysisk planering den nationella planen, medan fyra regionala projektkontor hjälper till med delstaternas strukturplaner, distriktens lokala planer och planer för särskilda områden. Eftersom myndigheterna traditionellt har bildats utifrån sina specialområden är JPBD ansvarig för information om markanvändning.
 ## Projektet
-QGIS was first introduced to the Malaysian Open Source community as a viable alternative to proprietary GIS for public agencies by JPBD at the Malaysian Government Open Source Conference (MyGOSSCON) in 2009 and to the Malaysian GIS community at the 4th National GIS Conference and Exhibition (NGIS) in 2010. JPBD has traditionally been a user of proprietary GIS thus the introduction of QGIS was a real eye opener not only from the point-of-view of Open Source Software (OSS), what more, OSS GIS. Open source philosophy was different thus QGIS felt alien, unsure and unsafe, not surprisingly the idea to use QGIS did not receive much support internally, in fact, it faced resistance in 2010 from the top managment all the way down to the support group.
+JPBD presenterade först QGIS som ett fungerande alternativ till proprietära GIS för offentliga myndigheter för Malaysias gemenskap för öppen källkod på Malaysian Government Open Source Conference (MyGOSSCON) 2009 och för GIS-gemenskapen på den fjärde nationella GIS-konferensen och utställningen (NGIS) 2010. JPBD hade traditionellt använt proprietära GIS. QGIS gav därför nya insikter om program med öppen källkod, särskilt GIS. Den annorlunda utvecklingsfilosofin gjorde att QGIS kändes främmande och osäkert. Förslaget att använda QGIS fick svagt internt stöd och mötte 2010 motstånd från såväl ledningen som supportgruppen.
 
 <figure>
 <img src="../images/malaysia_kuala1.png" class="align-right" alt="malaysia_kuala1.png" />
-<figcaption>MyGOSSCON, 2009</figcaption>
+<figcaption>MyGOSSCON 2009</figcaption>
 </figure>
 
-On the opposite side, request for technical talks on QGIS came from other technical agencies which JPBD gave to the Ministry of Works and the Department of Irrigation and Drainage. Other works to promote QGIS from JPBD came in the form of newsletter articles on QGIS to the Open Source Competency Centre (OSCC) at the Prime Minister\'s Department and articles introducing QGIS to the Survey Department\'s GIS Bulletin and the Ministry of Natural Resource\'s Public Sector GeoSpatial Bulletin. In the meantime, JPBD researched on developing a slope analysis module for QGIS\'s Windows and Ubuntu version.
 
-The study highlighted pros and cons of customizing a module and the high level of commitment from the management needed to ensure its continual success and adoption. In 2011, JPBD began to further research on QGIS more as an analytical tool rather than a mapping tool in order to pioneer untapped modules or new approaches at exploiting QGIS.
+Samtidigt efterfrågade andra fackmyndigheter tekniska föredrag om QGIS, som JPBD höll för ministeriet för offentliga arbeten och avdelningen för bevattning och dränering. JPBD främjade också QGIS genom artiklar i nyhetsbrevet från Open Source Competency Centre (OSCC) vid premiärministerns departement, i lantmäteriavdelningens GIS-bulletin och i naturresursministeriets geospatiala bulletin för offentlig sektor. Under tiden undersökte JPBD möjligheten att utveckla en lutningsanalysmodul för QGIS på Windows och Ubuntu.
 
-The department eventually promoted the QGIS-GRASS package instead of merely QGIS as it was found to be most powerful and helpful for town planning purposes such as cleaning topology error and overcoming limitations of the default standard inputs. That was merely the beginning.
+Studien belyste för- och nackdelarna med att anpassa en modul och hur stort engagemang från ledningen som krävs för att den ska fungera och fortsätta användas. År 2011 började JPBD undersöka QGIS vidare som analysverktyg för att hitta nya användningsområden för moduler och nya arbetssätt.
+
+Avdelningen började till slut förespråka kombinationen QGIS och GRASS eftersom den var särskilt användbar i stadsplaneringen, bland annat för att rätta topologifel och övervinna begränsningar i de vanliga standardindata. Det var bara början.
 
 <figure>
 <img src="../images/malaysia_kuala2.png" class="align-right" alt="malaysia_kuala2.png" />
-<figcaption>Northern Project Office get QGIS training</figcaption>
+<figcaption>Det norra projektkontoret får QGIS-utbildning</figcaption>
 </figure>
 
-In order to centralize and share findings in the use of QGIS for town planning purpose which could also be use in other fields dealing with spatial analysis, an unofficial blog established by the author called "QGIS MALAYSIA" at <http://www.qgismalaysia.blogspot.com> was made to generate a QGIS community in Malaysia. External agencies seem to have more interest in QGIS than JPBD itself and upon their request, JPBD gave QGIS training to the Fire and Safety Department as well as to the Ministry of Education whom later was convinced QGIS will be their de facto GIS tool.
 
-Hearing this, JPBD\'s Research and Development Division took the initiative and requested for QGIS training and subsequently 12 persons were trained. Word of mouth (a godsend thing, though at times, extremely detrimental) spread that QGIS was indeed user-friendly, easy to use and at par with proprietary GIS in mapping task and could take on proprietary GIS when optimized with GRASS modules.
+För att samla och dela erfarenheter av QGIS i stadsplanering, som också kan användas inom andra områden med rumslig analys, startade författaren den inofficiella bloggen ”QGIS MALAYSIA” på <http://www.qgismalaysia.blogspot.com>. Syftet var att skapa en QGIS-gemenskap i Malaysia. Externa myndigheter verkade mer intresserade av QGIS än JPBD självt. På deras begäran utbildade JPBD brand- och säkerhetsavdelningen samt utbildningsministeriet, som senare bestämde sig för att använda QGIS som sitt huvudsakliga GIS-verktyg.
 
-Interest in QGIS stirred and in 2012, with the support of all project office directors, an all-out effort was undertaken by the National Landuse Information Division that spearheaded QGIS to train the 4 project offices as they hold the greatest number of GIS users. By the end of 2012, it is anticipated that at least 320 staff throughout JPBD will use QGIS which accounts for approximately 90 % of GIS users in the department.
+När JPBD:s forsknings- och utvecklingsavdelning fick höra detta tog den initiativ till en QGIS-utbildning där 12 personer deltog. Ryktet spreds, till både glädje och ibland förtret, att QGIS var lättanvänt, jämförbart med proprietära GIS för kartläggning och kunde mäta sig med dem när GRASS-moduler användes.
 
-That is not all. States town planning departments have also requested QGIS training such as Perak including strong interest from poorer states like Perlis and Kelantan. If this catches on, it is anticipated that the use of QGIS may dominate states planning departments and even extend to local planning authorities, many of which are not wealthy. In the meantime, JPBD is seriously studying the use of the QGIS-PosgreSQL-PostGIS package for every planning office\'s client GIS-geodatabase server structure to serve as the foundation of JPBD\'s integrated landuse (iPLAN) network.
-## Outcome from using QGIS
-- On the assumption of RM10,000 per proprietary GIS licence, the use of 320 QGIS installations will help save the federal government RM3,200,000;
-- A total eradication of pirate GIS and increasing trust and confidence in the use of OSS in general and specifically OSS GIS;
-- QGIS training has been simplier to manage. This means cross-learning between staff, divisions, public agencies and even local planning authorities that use QGIS can be more effective because the GIS used is uniform;
-- The use of QGIS helps towards synergy with a PostgreSQL-PostGIS geodatabase which the department is planning to use as the foundation of landuse geodatabase throughout Peninsular Malaysia.
-- It has been faster to process data verification and clean topology error.
-- Users become more courageous and begin to venture into Google Maps and other Internet sources for secondary information;
-- QGIS being user-friendly encourages users to be more adventureous and explore the many plugins available to their advantage and make their task easier.
-- Ett komplext verktyg som GIS blir en tillgång istället för en börda.
+Intresset för QGIS växte och 2012 gjorde den nationella avdelningen för markanvändningsinformation, med stöd från alla projektkontorens chefer, en stor satsning på att utbilda de fyra projektkontoren där flest GIS-användare fanns. Vid slutet av 2012 väntades minst 320 anställda inom JPBD använda QGIS, vilket motsvarade omkring 90 % av avdelningens GIS-användare.
+
+Även delstaternas planeringsavdelningar, bland annat Perak, har efterfrågat QGIS-utbildning. Intresset är stort också i fattigare delstater som Perlis och Kelantan. Om utvecklingen fortsätter kan QGIS bli dominerande inom delstaternas planering och nå lokala planeringsmyndigheter, varav många har begränsade resurser. JPBD undersöker samtidigt möjligheten att använda QGIS, PostgreSQL och PostGIS i varje planeringskontors klient- och geodatabaslösning som grund för det integrerade markanvändningsnätverket iPLAN.
+## Resultat av att använda QGIS
+- Om en licens för proprietär GIS-programvara kostar 10 000 RM innebär 320 QGIS-installationer en besparing på 3 200 000 RM för den federala regeringen;
+- Piratanvändningen av GIS-programvara upphör helt och förtroendet för fri programvara med öppen källkod i allmänhet, och GIS med öppen källkod i synnerhet, ökar;
+- QGIS-utbildningarna har blivit enklare att organisera. Personalen kan lära mer av varandra över avdelnings- och myndighetsgränser, även tillsammans med lokala planeringsmyndigheter, eftersom alla använder samma GIS.
+- QGIS fungerar väl tillsammans med den geografiska databasen PostgreSQL/PostGIS, som avdelningen planerar att använda som grund för en databas över markanvändningen i västra Malaysia.
+- Det har gått snabbare att verifiera data och rätta topologifel.
+- Användarna blir modigare och börjar söka kompletterande information i Google Maps och andra internetkällor;
+- QGIS är lättanvänt och uppmuntrar användarna att utforska de många insticksmodulerna för att förenkla arbetet.
+- GIS, som är ett komplext verktyg, blir ett stöd i arbetet.
 
 ## Skapare
 <figure>
@@ -64,6 +66,6 @@ That is not all. States town planning departments have also requested QGIS train
 <figcaption>Abbas Abdul Wahab</figcaption>
 </figure>
 
-This article was contributed in January 2012 by Abbas Abdul Wahab. Abbas graduated as a town planner from Gloucestershire College of Arts & Design, United Kingdom in 1980 and has a Masters of Science in GIS & Geomatic Engineering from Putra University Malaysia in 2002. He is currently the Head of the National Landuse Information Unit at the National Landuse Information Division of the Federal Department of Town & Country Planning, Peninsular Malaysia.
+Artikeln skrevs i januari 2012 av Abbas Abdul Wahab. Han utbildade sig till stadsplanerare vid Gloucestershire College of Arts & Design i Storbritannien 1980 och tog en masterexamen i GIS och geomatisk teknik vid Putra University Malaysia 2002. Han leder enheten för nationell markanvändningsinformation vid den federala avdelningen för stads- och landsbygdsplanering i västra Malaysia.
 
 {{<content-end >}}

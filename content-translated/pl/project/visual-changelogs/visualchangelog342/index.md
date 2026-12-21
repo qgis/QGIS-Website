@@ -30,7 +30,7 @@ QGIS jest wspierany przez darczyńców i członków wspierających. Aktualną li
 
 {{<fund type="active" level="flagship" >}}
 
-[Click here to see all of our sustaining members]({{< ref "/funding/membership/members.md" >}})
+[Kliknij tutaj, aby zobaczyć wszystkich naszych członków wspierających]({{< ref "/funding/membership/members.md" >}})
 
 QGIS jest wolnym oprogramowaniem i nie masz obowiązku płacić za korzystanie z niego - wręcz przeciwnie, chcemy zachęcać ludzi na całym świecie do korzystania z niego niezależnie od ich sytuacji finansowej czy statusu społecznego - wierzymy, że udostępnianie ludziom narzędzi do podejmowania decyzji przestrzennych przyczyni się do stworzenia lepszego społeczeństwa dla całej ludzkości.
 ## Styl
@@ -70,17 +70,17 @@ Umożliwia ustawienie w etykietach listy niestandardowych odstępów tabulacji z
 
 ![](images/entries/fb24a7593018d5732f9e3b64a68912e38d431dd3.png)
 
-This feature was funded by City of Freiburg im Breisgau
+Tę funkcję sfinansowało miasto Fryburg Bryzgowijski
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Nowość: Obsługa właściwości tła CSS w module renderującym etykiety/tekst
 QGIS obsługuje teraz właściwości CSS background-color i background-image w etykietach HTML.
-- Backgrounds are supported for block items (e.g. `<div>`) or inline items (e.g. `<span>`)
+- Tła są obsługiwane dla elementów blokowych (np. `<div>`) lub elementów w wierszu (np. `<span>`)
 - W przypadku obrazów zapis CSS powinien mieć postać background-image: url(xx). Obsługiwane są ścieżki do plików lokalnych, linki http lub osadzona zawartość base64
 - Tła nie są obsługiwane dla tekstu wzdłuż krzywej
 - Tła HTML są zawsze renderowane nad dowolnym kształtem tła etykiety, a pod cieniami/buforami
 
-This feature was funded by City of Freiburg im Breisgau
+Tę funkcję sfinansowało miasto Fryburg Bryzgowijski
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Funkcja: Obsługa marginesów CSS dla elementów blokowych w etykietach HTML
@@ -91,7 +91,7 @@ W QGIS dodano obsługę właściwości marginesów CSS dla elementów blokowych 
 - Marginesy można określać za pomocą zapisu "margin-left: 5pt; margin-right: 10pt" itd. lub "margin: 5pt 0pt 10pt 0pt"
 - Wartości ujemne są obsługiwane TYLKO dla dolnego marginesu (ze względu na ograniczenia Qt)
 
-This feature was funded by City of Freiburg im Breisgau
+Tę funkcję sfinansowało miasto Fryburg Bryzgowijski
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Funkcja: Obsługa właściwości CSS line-height w etykietach HTML
@@ -99,7 +99,7 @@ W QGIS dodano obsługę właściwości CSS line-height w etykietach formatowanyc
 
 Obsługuje właściwość line-height wyrażoną w punktach lub procentach, np. "line-height: 40pt" lub "line-height: 40%"
 
-This feature was funded by City of Freiburg im Breisgau
+Tę funkcję sfinansowało miasto Fryburg Bryzgowijski
 
 Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ## Siatka
@@ -169,32 +169,32 @@ Tę funkcję opracował [Nyall Dawson](https://github.com/nyalldawson)
 ### Funkcja: Działanie po dwukrotnym kliknięciu elementu układu
 API QGIS rozszerzono o zdarzenie podwójnego kliknięcia elementów układu wydruku, co umożliwia wprowadzanie w przyszłości bardziej zaawansowanych funkcji (np. edycji elementu po dwukrotnym kliknięciu).
 
-This feature was developed by [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
+Tę funkcję opracował [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ### Funkcja: Usprawnione tworzenie elementów opartych na węzłach w układzie
 Zmieniono zachowanie narzędzi układu podczas digitalizacji kształtów, aby lepiej odpowiadało dotychczasowemu sposobowi pracy z narzędziami digitalizacji, co pozwala użytkownikom usuwać błędnie wprowadzone wierzchołki kształtów.
 
 ![](images/entries/65a754c47bc5d678e9716fc168d3802a96b04a2e.gif)
 
-This feature was developed by [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
+Tę funkcję opracował [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ### Funkcja: Stosowanie rozmiaru strony układu do wszystkich stron
 W panelu właściwości strony dla układów wielostronicowych dodano nowy przycisk "Zastosuj do wszystkich stron", aby użytkownicy mogli sprawniej zmieniać właściwości złożonych układów.
 
 ![](images/entries/17edee9a6187866ed824fe92134f088e32327056)
 
-This feature was developed by [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
+Tę funkcję opracował [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ### Funkcja: Nowy parametr jakości eksportu układu do JPG
 Do ustawień eksportu układów wydruku do obrazów JPEG/JPG dodano nowy parametr jakości, aby zapewnić użytkownikom większą kontrolę nad ustawieniami eksportu.
 
 ![](images/entries/ddc1fa979771c938ec22dabcadefda2cd79aa96b)
 
-This feature was developed by [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
+Tę funkcję opracował [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ## Wektoryzacja
 ### Funkcja: Podświetlanie płaszczyzny przecięcia przy przycinaniu/wydłużaniu
 Zmieniono wygląd i zachowanie funkcji Przytnij/wydłuż, aby lepiej odpowiadały sposobowi obsługi narzędzi zaawansowanej digitalizacji, tak aby granice geometrii były wyraźniej widoczne dla użytkowników.
 
 ![](images/entries/afff864bb555fcfba93b700cf4f63c7e2eb65390)
 
-This feature was developed by [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
+Tę funkcję opracował [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ## Zarządzanie danymi
 ### Funkcja: Włączenie przyciągania w Georeferencji
 Do interfejsu Georeferencji dodano panel zaawansowanej digitalizacji i ustawienia przyciągania, aby zapewnić użytkownikom większą kontrolę nad punktami odniesienia podczas wyrównywania zestawów danych.
@@ -243,7 +243,7 @@ Do panelu narzędzi przetwarzania dodano nowe natywne algorytmy usprawniające o
 
 ![](images/entries/a61da0150028588dafa6e2fb98c0f71d628bdd29.png)
 
-This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
+Tę funkcję opracował [Alexander Bruy](https://github.com/alexbruy)
 ### Funkcja: Treść wyświetlana po najechaniu kursorem na wykresy punktowe oparta na wyrażeniach
 Nowe ustawienia algorytmu przetwarzania „Wykres punktowy warstwy wektorowej” umożliwiają użytkownikom opcjonalne dodawanie tekstu wyświetlanego po najechaniu kursorem za pomocą wyrażeń QGIS.
 
@@ -271,7 +271,7 @@ W przypadku algorytmów przetwarzania służących do naprawy wynikami są:
 
 Ta funkcja została sfinansowana przez QGIS (Grant OpenSource 2023) i Oslandia
 
-This feature was developed by [Jacky Volpes](https://github.com/Djedouas)
+Tę funkcję opracował [Jacky Volpes](https://github.com/Djedouas)
 ### Funkcja: Dodanie tytułu, tytułów osi i osi logarytmicznych do wykresów
 Algorytmy tworzenia wykresów w sekcji „Wykresy” narzędzi przetwarzania zostały rozszerzone o nowe funkcje.
 
@@ -312,20 +312,20 @@ Dodano nowy algorytm przetwarzania dla zestawów danych siatkowych, który ekspo
 ![](images/entries/9c057e645861d7ac5f6e83128845095e60c9cf35)
 
 Tę funkcję opracował [Jan Caha](https://github.com/JanCaha)
-## Profile Plots
+## Wykresy profili
 ### Funkcja: Własna tolerancja dla warstw wektorowych
 Użytkownicy mogą zdefiniować własną tolerancję, dodając właściwość `custom tolerance` do właściwości wysokościowych warstwy. Po ustawieniu zastąpi ona globalny parametr tolerancji zdefiniowany w widżecie profilu wysokościowego.
 
 ![](images/entries/235450d3d9a4e73de42c567c3fc7120b31b5185f)
 
-This feature was developed by [Jean Felder](https://github.com/ptitjano)
+Tę funkcję opracował [Jean Felder](https://github.com/ptitjano)
 ## Źródła danych
 ### Funkcja: Wykonywanie zapytań SQL z menu kontekstowego warstwy
 Użytkownicy mogą teraz wykonywać zapytania SQL na obsługiwanych warstwach bezpośrednio z drzewa warstw projektu.
 
 ![](images/entries/17dd1deefc986be713c4c6b007ed345dbde449d2)
 
-This feature was developed by [Jürgen Fischer](https://github.com/jef-n)
+Tę funkcję opracował [Jürgen Fischer](https://github.com/jef-n)
 ### Funkcja: Dostawca rastrów Postgres - zapisywanie stylu rastra w bazie danych
 Ten PR umożliwia zapisywanie stylów rastrów w bazie danych PostGIS.
 
@@ -374,14 +374,14 @@ Dodano również nowe ustawienia QGIS, aby programiści mogli łatwiej dostosowa
 
 ![](images/entries/e5590d57719aa11a7cdefd0014fa56ea830c535c.png)
 
-This feature was developed by [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
+Tę funkcję opracował [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ## Ważniejsze poprawki
-### Feature: Bug fixes by Even Rouault (Spatialys)
+### Funkcja: Poprawki błędów autorstwa Evena Rouaulta (Spatialys)
 | Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Umożliwienie używania dodatkowych pól w danych uwierzytelniających połączenia z magazynem w chmurze (a być może ogólniej w danych uwierzytelniających GDAL) | [#60174](https://github.com/qgis/QGIS/issues/60174) | [GDAL PR 11699](https://github.com/OSGeo/gdal/pull/11699) | N/A |
 | Dodanie metody geometryColumnName() dla dostawców WFS i OAPIF | [#60055](https://github.com/qgis/QGIS/issues/60055) | [PR #60191](https://github.com/qgis/QGIS/pull/60191) | N/A |
-| OAPIF: wyrażenie CQL filtra warstwy nie jest używane w żądaniu | [#60092](https://github.com/qgis/QGIS/issues/60092) | Not a bug |  |
+| OAPIF: wyrażenie CQL filtra warstwy nie jest używane w żądaniu | [#60092](https://github.com/qgis/QGIS/issues/60092) | To nie jest błąd |  |
 | Dodanie obsługi eksportu/konwersji do plików .gpkg.zip | [#59959](https://github.com/qgis/QGIS/issues/59959) | [PR #60202](https://github.com/qgis/QGIS/pull/60202) | N/A |
 | WMS-T z wartością czasu YYYY | [#60264](https://github.com/qgis/QGIS/issues/60264) | [PR #60290](https://github.com/qgis/QGIS/pull/60290) | [PR #60307](https://github.com/qgis/QGIS/pull/60307) |
 | Narzędzie GDAL „Przytnij raster warstwą maski” nie działa, gdy podano warstwę GeoPackage ze znakami diakrytycznymi (akcentami) w nazwie | [#59573](https://github.com/qgis/QGIS/issues/59573) | Pobieżna analiza |  |
@@ -393,9 +393,9 @@ This feature was developed by [Yoann Quenach de Quivillic](https://github.com/Yo
 | QgsMapLayer::publicSource(): dodaj maskowanie/usuwanie danych uwierzytelniających GDAL | [#60292](https://github.com/qgis/QGIS/issues/60292) | [PR #60384](https://github.com/qgis/QGIS/pull/60384) | [PR #60400](https://github.com/qgis/QGIS/pull/60400) |
 | QgsLayoutExporter: unikaj wypisywania komunikatu błędu GDAL "BŁĄD 6: Sterownik PNG nie obsługuje dostępu w trybie aktualizacji do istniejących zestawów danych." | [PR #60208](https://github.com/qgis/QGIS/pull/60208) | [GDAL PR 11708](https://github.com/OSGeo/gdal/pull/11708) | N/A |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
-This feature was developed by [Even Rouault (Spatialys)](https://www.spatialys.com/)
+Tę funkcję opracował [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funkcja: Poprawki błędów autorstwa Alessandra Pasottiego (QCooperative)
 | Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.40 (GitHub) |
 | --- | --- | --- | --- |
@@ -416,15 +416,15 @@ This feature was developed by [Even Rouault (Spatialys)](https://www.spatialys.c
 | Nowe połączenia z usługami OGC zawieszają się w profilach z połączeniami PostGIS | [#60335](https://github.com/qgis/QGIS/issues/60335) | [PR #60495](https://github.com/qgis/QGIS/pull/60495) | Do zrobienia |
 | [Regresja] Żądania API OGC-Features nie wysyłają nagłówka Authorization w wersji v3.40.3 | [#60473](https://github.com/qgis/QGIS/issues/60473) | [PR #60511](https://github.com/qgis/QGIS/pull/60511) | Do zrobienia |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Alessandro Pasotti (QCooperative)](https://www.qcooperative.net/)
-### Feature: Bug fixes by Julien Cabieces (Oslandia)
+### Funkcja: Poprawki błędów autorstwa Juliena Cabiecesa (Oslandia)
 | Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Qt6: skrypt migracji wymusza użycie modułów Qt, których nie obejmuje qgis.PyQt | [#59351](https://github.com/qgis/QGIS/issues/59351) | [PR #60280](https://github.com/qgis/QGIS/pull/60280) | [PR #60298](https://github.com/qgis/QGIS/pull/60298) |
-| Nie można utworzyć archiwum ZIP ani wyeksportować do PDF/obrazu | [#59911](https://github.com/qgis/QGIS/issues/59911) | Not a bug | N/A |
-| Metoda addTopologicalPoints w QgisVectorLayerEditUtils powoduje nakładanie się geometrii | [#58350](https://github.com/qgis/QGIS/issues/58350) | Not a bug | N/A |
+| Nie można utworzyć archiwum ZIP ani wyeksportować do PDF/obrazu | [#59911](https://github.com/qgis/QGIS/issues/59911) | To nie jest błąd | N/A |
+| Metoda addTopologicalPoints w QgisVectorLayerEditUtils powoduje nakładanie się geometrii | [#58350](https://github.com/qgis/QGIS/issues/58350) | To nie jest błąd | N/A |
 | QGIS nigdy nie powinien odpytywać połączeń PostGIS/WMS/WFS/itp. bez wyraźnego żądania | [#58303](https://github.com/qgis/QGIS/issues/58303) | Nie można odtworzyć | N/A |
 | Maskowanie etykiet nie działa przy etykietowaniu opartym na regułach | [#46402](https://github.com/qgis/QGIS/issues/46402) | [PR #60325](https://github.com/qgis/QGIS/pull/60325) | [PR #60458](https://github.com/qgis/QGIS/pull/60458) |
 | [Clang] Usuń część ostrzeżeń o użyciu niezalecanych elementów | Nie zgłoszono | [PR #60428](https://github.com/qgis/QGIS/pull/60428) | N/A |
@@ -433,29 +433,29 @@ Tę funkcję opracował [Alessandro Pasotti (QCooperative)](https://www.qcoopera
 | Adnotacja SIP oznaczająca element jako niezalecany powoduje awarię QGIS | Niezgłoszony problem w SIP | [SIP PR #67](https://github.com/Python-SIP/sip/pull/67) | N/A |
 | Maskowanie etykiet nie działa przy etykietowaniu opartym na regułach | [#46402](https://github.com/qgis/QGIS/issues/46402) | [PR #60490](https://github.com/qgis/QGIS/pull/60490) | [PR #60509](https://github.com/qgis/QGIS/pull/60509) |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
-### Feature: Bug fixes by Jacky Volpes (Oslandia)
+### Funkcja: poprawki błędów autorstwa Jacky’ego Volpesa (Oslandia)
 | Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Sortowanie symbolizacji opartej na regułach ze wszystkimi polami w legendzie, gdy zaznaczono opcję tylko powiązanych map | [#60383](https://github.com/qgis/QGIS/issues/60383) | [PR #60536](https://github.com/qgis/QGIS/pull/60536) |  |
 | Naprawa błędnych wyników sprawdzania nakładania się obiektów QgsRange i obiektów klas pochodnych (zakres int, zakres dat...) | nie zgłoszono | [PR #60139](https://github.com/qgis/QGIS/pull/60139) | [PR #60532](https://github.com/qgis/QGIS/pull/60532) |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Jacky Volpes (Oslandia)](https://oslandia.com/en/)
-### Feature: Bug fixes by Nyall Dawson (North Road)
+### Funkcja: poprawki błędów autorstwa Nyalla Dawsona (North Road)
 | Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| Naprawa wycieków pamięci w kodzie wczytywania definicji warstwy | nie zgłoszono | [PR #60650](https://github.com/qgis/QGIS/pull/60650) | pending |
-| Naprawa ignorowania nadpisań opartych na danych w formacie tekstu legendy | [#60628](https://github.com/qgis/QGIS/issues/60628) | [PR #60632](https://github.com/qgis/QGIS/pull/60632) | pending |
+| Naprawa wycieków pamięci w kodzie wczytywania definicji warstwy | nie zgłoszono | [PR #60650](https://github.com/qgis/QGIS/pull/60650) | oczekuje |
+| Naprawa ignorowania nadpisań opartych na danych w formacie tekstu legendy | [#60628](https://github.com/qgis/QGIS/issues/60628) | [PR #60632](https://github.com/qgis/QGIS/pull/60632) | oczekuje |
 | Poprawka stałej normalizacyjnej w jądrze czwartego stopnia | [#60616](https://github.com/qgis/QGIS/issues/60616) | [PR #60631](https://github.com/qgis/QGIS/pull/60631) | [PR #60633](https://github.com/qgis/QGIS/pull/60633) |
 | Naprawa nieprawidłowej kompilacji "field IN (...) or field NOT IN (...)" | nie zgłoszono | [PR #60630](https://github.com/qgis/QGIS/pull/60630) | N/A |
 | Liczne poprawki wycieków pamięci | nie zgłoszono | [PR #60629](https://github.com/qgis/QGIS/pull/60629) | [PR #60651](https://github.com/qgis/QGIS/pull/60651) |
 | [stac] Dostosowanie kolejnych części API do używania unique_ptr | nie zgłoszono | [PR #60627](https://github.com/qgis/QGIS/pull/60627) | N/A |
-| Naprawiono powolne działanie znacznika w postaci obrazu rastrowego | [#51273](https://github.com/qgis/QGIS/issues/51273) | [PR #60604](https://github.com/qgis/QGIS/pull/60604) | too risky |
-| Naprawiono zawieszanie się programu, gdy projekt z dużą liczbą warstw zawiera złączenia do tych samych warstw | [#55026](https://github.com/qgis/QGIS/issues/55026) | [PR #60577](https://github.com/qgis/QGIS/pull/60577) | pending |
+| Naprawiono powolne działanie znacznika w postaci obrazu rastrowego | [#51273](https://github.com/qgis/QGIS/issues/51273) | [PR #60604](https://github.com/qgis/QGIS/pull/60604) | zbyt ryzykowne |
+| Naprawiono zawieszanie się programu, gdy projekt z dużą liczbą warstw zawiera złączenia do tych samych warstw | [#55026](https://github.com/qgis/QGIS/issues/55026) | [PR #60577](https://github.com/qgis/QGIS/pull/60577) | oczekuje |
 | Usunięto niektóre przyczyny spowolnienia aplikacji, gdy w panelu dziennika sieci/bazy danych widocznych jest wiele zapytań | nie zgłoszono | [PR #60576](https://github.com/qgis/QGIS/pull/60576) | [PR #60583](https://github.com/qgis/QGIS/pull/60583) |
 | Poprawiono kolejność renderowania warstw symbolu dla podsymbolu wypełnionego znacznika/wypełnionej linii/strzałki | nie zgłoszono | [PR #60575](https://github.com/qgis/QGIS/pull/60575) | [PR #60613](https://github.com/qgis/QGIS/pull/60613) |
 | Kształt znacznika w postaci romboidalnej gwiazdy nie jest zamknięty | nie zgłoszono | [PR #60574](https://github.com/qgis/QGIS/pull/60574) | [PR #60579](https://github.com/qgis/QGIS/pull/60579) |
@@ -467,7 +467,7 @@ Tę funkcję opracował [Jacky Volpes (Oslandia)](https://oslandia.com/en/)
 | Poprawki dla warstw ze złożonym układem współrzędnych | [#55173](https://github.com/qgis/QGIS/issues/55173) | [PR #60548](https://github.com/qgis/QGIS/pull/60548) | [PR #60557](https://github.com/qgis/QGIS/pull/60557) |
 | [oracle] Naprawa dodawania obiektów z atrybutami o wartości NULL | nie zgłoszono | [PR #60540](https://github.com/qgis/QGIS/pull/60540) | [PR #60566](https://github.com/qgis/QGIS/pull/60566) |
 | [ams] Naprawiono awarię występującą, gdy identyfikatory warstw nie tworzą ciągłej sekwencji | [#60483](https://github.com/qgis/QGIS/issues/60483) | [PR #60520](https://github.com/qgis/QGIS/pull/60520) | [PR #60538](https://github.com/qgis/QGIS/pull/60538) |
-| Naprawiono wklejanie niezapisanych zmian jako tymczasowych warstw roboczych | [#38913](https://github.com/qgis/QGIS/issues/38913) | [PR #60474](https://github.com/qgis/QGIS/pull/60474) | too risky |
+| Naprawiono wklejanie niezapisanych zmian jako tymczasowych warstw roboczych | [#38913](https://github.com/qgis/QGIS/issues/38913) | [PR #60474](https://github.com/qgis/QGIS/pull/60474) | zbyt ryzykowne |
 | Bardziej szczegółowe komunikaty o błędach parsowania wyrażeń, gdy nie znaleziono funkcji | nie zgłoszono | [PR #60472](https://github.com/qgis/QGIS/pull/60472) | [PR #60475](https://github.com/qgis/QGIS/pull/60475) |
 | Naprawiono błąd, przez który efekty rysowania czasami powodowały renderowanie bez wygładzania krawędzi | nie zgłoszono | [PR #60453](https://github.com/qgis/QGIS/pull/60453) | [PR #60468](https://github.com/qgis/QGIS/pull/60468) |
 | Kolejne poprawki obsługi zawartości SVG w postaci danych osadzonych | [#60427](https://github.com/qgis/QGIS/issues/60427) | [PR #60448](https://github.com/qgis/QGIS/pull/60448) | [PR #60452](https://github.com/qgis/QGIS/pull/60452) |
@@ -478,23 +478,23 @@ Tę funkcję opracował [Jacky Volpes (Oslandia)](https://oslandia.com/en/)
 | [sensorthings] Napraw błąd uniemożliwiający działanie dostawcy z metodą konfiguracji oauth2 | [#60407](https://github.com/qgis/QGIS/issues/60407) | [PR #60419](https://github.com/qgis/QGIS/pull/60419) | [PR #60425](https://github.com/qgis/QGIS/pull/60425) |
 | [sensorthings] zezwól na usuwanie rozwinięć tylko od końca tabeli | [#59532](https://github.com/qgis/QGIS/issues/59532) | [PR #60403](https://github.com/qgis/QGIS/pull/60403) | [PR #60405](https://github.com/qgis/QGIS/pull/60405) |
 | [sensorthings] Usuń opcję uwierzytelniania podstawowego | [#59721](https://github.com/qgis/QGIS/issues/59721) | [PR #60376](https://github.com/qgis/QGIS/pull/60376) | [PR #60421](https://github.com/qgis/QGIS/pull/60421) |
-| [sensorthings] Udostępnij geometrię dla encji Datastream | [#59525](https://github.com/qgis/QGIS/issues/59525) | [PR #60375](https://github.com/qgis/QGIS/pull/60375) | too risky |
+| [sensorthings] Udostępnij geometrię dla encji Datastream | [#59525](https://github.com/qgis/QGIS/issues/59525) | [PR #60375](https://github.com/qgis/QGIS/pull/60375) | zbyt ryzykowne |
 | [sensorthings] Ukryj pola pośredniczące dla pól interwałowych w kreatorze filtrów | [#59528](https://github.com/qgis/QGIS/issues/59528) | [PR #60374](https://github.com/qgis/QGIS/pull/60374) | [PR #60457](https://github.com/qgis/QGIS/pull/60457) |
-| [sensorthings] Udostępnij wybór typów geometrii innych niż poligonowe dla encji MultiDatastream | [#59719](https://github.com/qgis/QGIS/issues/59719) | [PR #60373](https://github.com/qgis/QGIS/pull/60373) | too risky |
+| [sensorthings] Udostępnij wybór typów geometrii innych niż poligonowe dla encji MultiDatastream | [#59719](https://github.com/qgis/QGIS/issues/59719) | [PR #60373](https://github.com/qgis/QGIS/pull/60373) | zbyt ryzykowne |
 | [sensorthings] Nie zezwalaj na rozwijanie z powrotem do bazowego typu encji | [#59722](https://github.com/qgis/QGIS/issues/59722) | [PR #60372](https://github.com/qgis/QGIS/pull/60372) | [PR #60398](https://github.com/qgis/QGIS/pull/60398) |
-| Gdy warstwa zmienia się z nieprzestrzennej na przestrzenną, aktualizuj warstwy widoku mapy | [#59723](https://github.com/qgis/QGIS/issues/59723) | [PR #60371](https://github.com/qgis/QGIS/pull/60371) | too risky |
+| Gdy warstwa zmienia się z nieprzestrzennej na przestrzenną, aktualizuj warstwy widoku mapy | [#59723](https://github.com/qgis/QGIS/issues/59723) | [PR #60371](https://github.com/qgis/QGIS/pull/60371) | zbyt ryzykowne |
 | Zapewniono deterministyczność rozwiązań etykietowania | nie zgłoszono | [PR #60369](https://github.com/qgis/QGIS/pull/60369) | [PR #60388](https://github.com/qgis/QGIS/pull/60388) |
-| Usunięto zbędne ustawianie zakresu warstwy dla wektorów | [#60112](https://github.com/qgis/QGIS/issues/60112) | [PR #60367](https://github.com/qgis/QGIS/pull/60367) | too risky |
+| Usunięto zbędne ustawianie zakresu warstwy dla wektorów | [#60112](https://github.com/qgis/QGIS/issues/60112) | [PR #60367](https://github.com/qgis/QGIS/pull/60367) | zbyt ryzykowne |
 | Zastosowano przycisk wyboru czcionki w widżetach adnotacji zamiast pełnego widżetu formatowania tekstu | nie zgłoszono | [PR #60354](https://github.com/qgis/QGIS/pull/60354) | [PR #60368](https://github.com/qgis/QGIS/pull/60368) |
 | Naprawiono wyświetlanie nieprawidłowego kodu HTML adnotacji podczas przełączania się między adnotacjami przez klikanie | nie zgłoszono | [PR #60333](https://github.com/qgis/QGIS/pull/60333) | [PR #60365](https://github.com/qgis/QGIS/pull/60365) |
 | Przekazano transformację prostokąta ograniczającego bibliotece PROJ | [#59821](https://github.com/qgis/QGIS/issues/59821) | [PR #60331](https://github.com/qgis/QGIS/pull/60331) | [PR #60439](https://github.com/qgis/QGIS/pull/60439) |
 | Naprawiono logikę aktualizacji postępu w zadaniu indeksowania PDAL | nie zgłoszono | [PR #60312](https://github.com/qgis/QGIS/pull/60312) | [PR #60315](https://github.com/qgis/QGIS/pull/60315) |
 | Naprawiono obsługę wielu kolejnych tabulatorów podczas renderowania tekstu HTML | [#60098](https://github.com/qgis/QGIS/issues/60098) | [PR #60299](https://github.com/qgis/QGIS/pull/60299) | [PR #60422](https://github.com/qgis/QGIS/pull/60422) |
-| Jawnie zablokowano wywołania initQgis i exitQgis z poziomu aplikacji | [#60025](https://github.com/qgis/QGIS/issues/60025) | [PR #60297](https://github.com/qgis/QGIS/pull/60297) | too risky |
+| Jawnie zablokowano wywołania initQgis i exitQgis z poziomu aplikacji | [#60025](https://github.com/qgis/QGIS/issues/60025) | [PR #60297](https://github.com/qgis/QGIS/pull/60297) | zbyt ryzykowne |
 | Naprawiono błąd mogący spowodować (mało prawdopodobną) awarię w algorytmie otoczki wklęsłej | [#59778](https://github.com/qgis/QGIS/issues/59778) | [PR #60296](https://github.com/qgis/QGIS/pull/60296) |  |
-| Przechwytywanie błędów transformacji w QgsWFSProvider::getCapabilities | [#60622](https://github.com/qgis/QGIS/issues/60622) | [PR #60653](https://github.com/qgis/QGIS/pull/60653) | pending |
+| Przechwytywanie błędów transformacji w QgsWFSProvider::getCapabilities | [#60622](https://github.com/qgis/QGIS/issues/60622) | [PR #60653](https://github.com/qgis/QGIS/pull/60653) | oczekuje |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funkcja: Poprawki błędów wprowadzone przez Alexandra Bruya (QCooperative)
@@ -522,17 +522,17 @@ Tę funkcję opracował [Nyall Dawson (North Road)](https://north-road.com/)
 | Alias nie jest eksportowany przez algorytm „Eksportuj do arkusza kalkulacyjnego” przy użyciu widżetu „Relacja wartości” | [#59403](https://github.com/qgis/QGIS/issues/59403) | [PR#60542](https://github.com/qgis/QGIS/pull/60542) | [PR#60544](https://github.com/qgis/QGIS/pull/60544) |
 | Rozmiar obrazu tworzonego przez „Utwórz raster o stałej wartości” różni się od rozmiaru obrazu z narzędzia „Rasteryzuj” | [#43547](https://github.com/qgis/QGIS/issues/43547) | [PR#60587](https://github.com/qgis/QGIS/pull/60587) | [PR#60608](https://github.com/qgis/QGIS/pull/60608) |
 | [przeglądarka] „edytuj” wiele połączeń naraz? | [#31928](https://github.com/qgis/QGIS/issues/31928) | [PR#60639](https://github.com/qgis/QGIS/pull/60639) | [PR#60648](https://github.com/qgis/QGIS/pull/60648) |
-| Usuń WSZYSTKIE odwołania do wtyczki | [#56808](https://github.com/qgis/QGIS/issues/56808) | Not a bug |  |
+| Usuń WSZYSTKIE odwołania do wtyczki | [#56808](https://github.com/qgis/QGIS/issues/56808) | To nie jest błąd |  |
 | native:savefeatures — nie można określić warstwy wyjściowej | [#56517](https://github.com/qgis/QGIS/issues/56517) | Nie można odtworzyć |  |
 | Kalkulator rastra narzędzi przetwarzania nie działa w graficznym Projektancie modeli przetwarzania | [#37831](https://github.com/qgis/QGIS/issues/37831) | Nie można odtworzyć problemu, naprawiono w natywnym algorytmie |  |
 | [przetwarzanie] Kalkulator rastra w osadzonym modelu nie może odwoływać się do wejścia osadzonego modelu | [#42825](https://github.com/qgis/QGIS/issues/42825) | Nie można odtworzyć problemu, naprawiono w natywnym algorytmie |  |
 | Kalkulator rastra w graficznym Projektancie modeli odwraca definicje warstw przy każdym otwarciu programu | [#33338](https://github.com/qgis/QGIS/issues/33338) | Nie można odtworzyć problemu, naprawiono w natywnym algorytmie |  |
 | Projektant modeli i Kalkulator rastra nie wykonują obliczeń | [#32753](https://github.com/qgis/QGIS/issues/32753) | Nie można odtworzyć problemu, naprawiono w natywnym algorytmie |  |
-| Cieniowanie nie jest tworzone po użyciu opcji Zapisz plik jako | [#57247](https://github.com/qgis/QGIS/issues/57247) | Not a bug |  |
+| Cieniowanie nie jest tworzone po użyciu opcji Zapisz plik jako | [#57247](https://github.com/qgis/QGIS/issues/57247) | To nie jest błąd |  |
 | Dostosowywanie: narzędzia zaznaczone za pomocą selektora widżetów pozostają zaznaczone nawet po anulowaniu okna dialogowego | [#23199](https://github.com/qgis/QGIS/issues/23199) | [PR#60643](https://github.com/qgis/QGIS/pull/60643) | [PR#60678](https://github.com/qgis/QGIS/pull/60678) |
 | Wyłączenie domyślnych akcji dla tabel nieprzestrzennych | [#57916](https://github.com/qgis/QGIS/issues/57916) | [PR#60657](https://github.com/qgis/QGIS/pull/60657) | [PR#60670](https://github.com/qgis/QGIS/pull/60670) |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Autorem tej funkcji jest [Alexander Bruy (QCooperative)](https://www.qcooperative.net/)
 ### Funkcja: Poprawki błędów autorstwa Mathieu Pellerina (OPENGIS)
@@ -554,16 +554,16 @@ Autorem tej funkcji jest [Alexander Bruy (QCooperative)](https://www.qcooperativ
 | Tekst adnotacji niesformatowanych w HTML jest usuwany przy każdej zmianie ustawienia | [#59804](https://github.com/qgis/QGIS/issues/59804) | [PR #60222](https://github.com/qgis/QGIS/pull/60222) | [PR #60334](https://github.com/qgis/QGIS/pull/60334) |
 | `outputCrs` jest nieznanym argumentem nazwanym w QgsRasterCalculator | [#59890](https://github.com/qgis/QGIS/issues/59890) | [PR #60218](https://github.com/qgis/QGIS/pull/60218) | - |
 | Nieprawidłowy układ współrzędnych po zapisie w QgsRasterCalculator | [#59898](https://github.com/qgis/QGIS/issues/59898) | [PR #60214](https://github.com/qgis/QGIS/pull/60214) | [PR #60253](https://github.com/qgis/QGIS/pull/60253) |
-| Wyrażenie oparte na danych określające „odległość między tabulatorami” w etykietach wydaje się nie działać | [#60004](https://github.com/qgis/QGIS/issues/60004) | [PR #60211](https://github.com/qgis/QGIS/pull/60211) | Not needed |
+| Wyrażenie oparte na danych określające „odległość między tabulatorami” w etykietach wydaje się nie działać | [#60004](https://github.com/qgis/QGIS/issues/60004) | [PR #60211](https://github.com/qgis/QGIS/pull/60211) | Niepotrzebne |
 | Awaria QGIS z powodu błędnego zasięgu / nieprawidłowego układu współrzędnych w algorytmach tworzenia XYZ | [#60069](https://github.com/qgis/QGIS/issues/60069) | [PR #60199](https://github.com/qgis/QGIS/pull/60199) | [PR #60220](https://github.com/qgis/QGIS/pull/60220) |
 | Pole wyboru „Tylko zaznaczone obiekty” jest błędnie wyłączone / włączone, mimo że warstwa zawiera / nie zawiera zaznaczonych obiektów | [#60108](https://github.com/qgis/QGIS/issues/60108) | [PR #60197](https://github.com/qgis/QGIS/pull/60197) | [PR #60306](https://github.com/qgis/QGIS/pull/60306) |
 | Projektant modeli - iteracja po obiektach nie działa | [#60131](https://github.com/qgis/QGIS/issues/60131) | [PR #60194](https://github.com/qgis/QGIS/pull/60194) | [PR #60300](https://github.com/qgis/QGIS/pull/60300) |
 | Zmiany w formularzu nie są domyślnie stosowane | [#60181](https://github.com/qgis/QGIS/issues/60181) | [PR #60192](https://github.com/qgis/QGIS/pull/60192) | [PR #60591](https://github.com/qgis/QGIS/pull/60591) |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Mathieu Pellerin (OPENGIS)](https://opengis.ch/)
-### Feature: Bug fixes by Stefanos Natsis (LutraConsulting)
+### Funkcja: Poprawki błędów autorstwa Stefanosa Natsisa (LutraConsulting)
 | Tytuł błędu | URL zgłoszenia w issues.qgis.org (jeśli zgłoszono) | Adres URL commitu (Github) | Commit przenoszący zmiany do wersji 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Chmura punktów - konwersja LAZ do COPC.LAZ: utrata informacji o układzie współrzędnych w pliku COPC.LAZ | [#59662](https://github.com/qgis/QGIS/issues/59662) | [hobuinc/untwine PR #189](https://github.com/hobuinc/untwine/pull/189) | - |
@@ -571,7 +571,7 @@ Tę funkcję opracował [Mathieu Pellerin (OPENGIS)](https://opengis.ch/)
 | Untwine nie działa, jeśli ścieżka zawiera szwedzkie znaki | [#57913](https://github.com/qgis/QGIS/issues/57913) | [hobuinc/untwine PR #191](https://github.com/hobuinc/untwine/pull/191) | - |
 | Po wczytaniu siatki w bieżącej wersji gałęzi master panel stylizacji warstw nie nadaje się do użytku | [#60083](https://github.com/qgis/QGIS/issues/60083) | Już naprawiono | - |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Stefanos Natsis (LutraConsulting)](https://www.lutraconsulting.co.uk/)
 ### Funkcja: Poprawki błędów autorstwa Loïca Bartolettiego (Oslandia)
@@ -580,7 +580,7 @@ Tę funkcję opracował [Stefanos Natsis (LutraConsulting)](https://www.lutracon
 | Dodaj opcję CMAKE umożliwiającą całkowite wyłączenie Pythona | security@ | [PR #60463](https://github.com/qgis/QGIS/pull/60463) | - |
 | Umożliw przyciąganie punktu w innym układzie współrzędnych | [#59792](https://github.com/qgis/QGIS/issues/59792) | [PR #60456](https://github.com/qgis/QGIS/pull/60456) | [PR #60478](https://github.com/qgis/QGIS/pull/60478) |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Loïc Bartoletti (Oslandia)](https://oslandia.com/en/)
 ### Funkcja: Poprawki błędów autorstwa Germána Carrilla (OPENGIS)
@@ -589,7 +589,7 @@ Tę funkcję opracował [Loïc Bartoletti (Oslandia)](https://oslandia.com/en/)
 | Przenoszenie klas symbolizacji metodą „przeciągnij i upuść” działa nieprawidłowo <br> Nie można przenosić elementów legendy podczas klasyfikacji <br> Metoda „przeciągnij i upuść” w klasyfikacji chmury punktów jest myląca | [#50823](https://github.com/qgis/QGIS/issues/50823) <br> [#55267](https://github.com/qgis/QGIS/issues/55267) <br> [#60559](https://github.com/qgis/QGIS/issues/60559) | [PR #60546](https://github.com/qgis/QGIS/pull/60546) | [PR #60750](https://github.com/qgis/QGIS/pull/60750) |
 | (Nadal) nie można zmienić kolejności poddiagramów w oknie dialogowym diagramów skumulowanych | [#60596](https://github.com/qgis/QGIS/issues/60596) | [PR #60600](https://github.com/qgis/QGIS/pull/60600) | [PR #61126](https://github.com/qgis/QGIS/pull/61126) |
 
-This feature was funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Tę funkcję sfinansowała [QGIS.ORG (z darowizn i składek członków wspierających)](https://qgis.org/)
 
 Tę funkcję opracował [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 

@@ -3,7 +3,7 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Explore our global community of QGIS individual contributors
+subtitle: Upptäck vår globala gemenskap av enskilda QGIS-bidragsgivare
 title: Karta över bidragsgivare
 type: page
 
@@ -11,19 +11,19 @@ type: page
 {{<content-start >}}
 
 {{<contributors-map >}}
-## About This Map
-This interactive map displays the geographic distribution of QGIS contributors around the world. Each marker represents a contributor, with the size indicating their level of contribution to the project.
+## Om kartan
+Den här interaktiva kartan visar hur QGIS-bidragsgivare är fördelade över världen. Varje markör motsvarar en bidragsgivare och storleken visar hur mycket denne har bidragit till projektet.
 ### Funktioner
-- **3D Globe View**: An animated, rotating globe that gradually reveals contributors
-- **Interactive Markers**: Click on any contributor to see detailed contribution statistics
-- **Contribution Categories**: View contributions broken down by thematic areas (Core, Documentation, Websites)
+- **3D-glob**: En animerad, roterande glob visar gradvis bidragsgivarna
+- **Interaktiva markörer**: Klicka på en bidragsgivare för att se detaljerad bidragsstatistik
+- **Bidragskategorier**: Visa bidragen uppdelade efter område (kärnan, dokumentationen, webbplatserna)
 
 ### Datakälla
-Contributor data is automatically generated from GitHub repositories and includes contributions to:
-- QGIS Core
+Uppgifter om bidragsgivare skapas automatiskt från GitHub-arkiv och omfattar bidrag till:
+- QGIS-kärnan
 - QGIS Dokumentation
-- QGIS Websites and related projects
+- QGIS webbplatser och relaterade projekt
 
-*Note: Only contributors with publicly available location data are shown on the map.*
+*Obs! Endast bidragsgivare med offentligt tillgängliga platsuppgifter visas på kartan.*
 
 {{<content-end >}}

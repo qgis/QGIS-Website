@@ -6,9 +6,9 @@ draft: 'true'
 ## Wprowadzenie
 Laboratorium Geografii Eksperymentalnej i Stosowanej (LEAG) jest częścią Wyższej Szkoły Zarządzania w Hotelarstwie i Biznesie, sp. z o.o. w Brnie w Czechach (Vysoká škola obchodní a hotelová, s.r.o.), która oferuje studia w zakresie turystyki oraz zarządzania biznesem i hotelarstwem. LEAG zajmuje się modelowaniem społeczno-ekonomicznych procesów przestrzennych, analizą wzorców przestrzennych oraz opisywaniem i monitorowaniem rzeczywistości miejscowości i regionów.
 
-![QGIS while modeling 3D objects (interpolation), terrain analysis](./images/czech_brno1.jpg){.align-right}
+![QGIS podczas modelowania obiektów 3D (interpolacja), analiza terenu](./images/czech_brno1.jpg){.align-right}
 
-LEAG plays important role in academic research held in College of Business and Hotel Management. The need of spatial modeling requires also excellent software. The philosophy of minimum cost and maximum efficiency led to choice of open source solutions. This step resulted in using core open source SW such as LibreOffice, GIMP, Inkscape and QGIS. QGIS does not stand alone --\-- we use MapWindow, OpenJump, gvSIG, SAGA and others. But QGIS plays the major role.
+LEAG odgrywa ważną rolę w badaniach naukowych prowadzonych w Wyższej Szkole Biznesu i Hotelarstwa. Modelowanie przestrzenne wymaga również doskonałego oprogramowania. Filozofia minimalnych kosztów i maksymalnej wydajności doprowadziła do wyboru otwartych rozwiązań. Krok ten zaowocował wykorzystaniem podstawowego otwartego oprogramowania, takiego jak LibreOffice, GIMP, Inkscape i QGIS. QGIS nie jest jedynym narzędziem --\-- używamy MapWindow, OpenJump, gvSIG, SAGA i innych. Jednak to QGIS odgrywa główną rolę.
 ## Wykorzystanie QGIS
 QGIS jest głównym oprogramowaniem i pozostaje nim w bieżących wersjach (ze względu na „eksperymentalny” charakter LEAG używamy najnowszych niestabilnych wydań zamiast wersji LTS) z kilku powodów:
 - Graficzny interfejs użytkownika (zbliżony do produktów komercyjnych)
@@ -26,9 +26,9 @@ QGIS jest używany w połączeniu z innymi otwartymi programami. Na przykład os
 
 QGIS jest również świetnym narzędziem edukacyjnym. College of Business and Hotel Management oferuje studentom przedmioty takie jak „Systemy informacji geograficznej I i II” czy „Wybrane zagadnienia z podstaw geoinformatyki”, na których QGIS jest główną platformą do nauki korzystania z GIS i tworzenia wysokiej jakości map. Niedawno QGIS był głównym programem wykorzystywanym podczas Dnia GIS, który odbył się na naszej uczelni w listopadzie 2010 roku.
 
-![Using diagrams comparing population between two censuses](./images/czech_brno2.jpg){.align-right}
+![Wykorzystanie diagramów do porównania liczby ludności w dwóch spisach powszechnych](./images/czech_brno2.jpg){.align-right}
 ## Wnioski
-With no cost and high efficiency the Laboratory on Experimental and Applied Geography produces high-quality analysis, maps and visualizations. Using QGIS large databases are being created and further testing of new functions are being done. Finally, one of the highest impact of using QGIS could be seen in education \-\-- QGIS is the first software, which is presented to students. During regular workshops students learn how to legally work with QGIS and how to create their own maps.
+Bez ponoszenia kosztów i z dużą wydajnością Laboratorium Geografii Eksperymentalnej i Stosowanej opracowuje wysokiej jakości analizy, mapy i wizualizacje. Za pomocą QGIS tworzone są duże bazy danych i prowadzone są dalsze testy nowych funkcji. Wreszcie, jeden z najważniejszych efektów wykorzystania QGIS można dostrzec w edukacji \-\-- QGIS jest pierwszym programem prezentowanym studentom. Podczas regularnych warsztatów studenci uczą się, jak legalnie pracować z QGIS i jak tworzyć własne mapy.
 ## Autor
 ![Jakub Trojan](./images/czech_brnoaut.jpg){.align-left height="200px"}
 
