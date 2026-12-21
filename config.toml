@@ -1117,6 +1117,10 @@ sectionPagesMenu = 'main'
     weight = 2
     contentDir = "content-translated/pl"
 
+
+    [languages.sv]
+    locale = "sv"
+    weight = 2
 [module]
   # English (base language) - only original content
   [[module.mounts]]
@@ -1197,3 +1201,14 @@ sectionPagesMenu = 'main'
     target = "content"
     [module.mounts.sites.matrix]
       languages = ["pl"]
+
+  [[module.mounts]]
+    source = "content-translated/sv"
+    target = "content"
+    [module.mounts.sites.matrix]
+      languages = ["sv"]
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+    [module.mounts.sites.matrix]
+      languages = ["sv"]
