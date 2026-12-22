@@ -1,17 +1,17 @@
 {
   "nodes": {
-    "nixpkgs-26-05": {
+    "nixpkgs-26-11": {
       "locked": {
-        "lastModified": 1795745122,
-        "narHash": "sha256-Gja9/QSid9d+cZFxkfouWo1V75Sm04sSFXQ9ZpwERXs=",
+        "lastModified": 1796121032,
+        "narHash": "sha256-ktTR7WJl5cgkvMsqlU7QSa49E9jg8R6MwjbjVrbWNc4=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "2ced669bc364aaadc953d5891c0d3edb6f521a00",
+        "rev": "3fa8acbc070dd90e4fca0ddf94ed5d7a891c889b",
         "type": "github"
       },
       "original": {
         "owner": "NixOS",
-        "ref": "nixos-26.05",
+        "ref": "nixos-26.11",
         "repo": "nixpkgs",
         "type": "github"
       }
@@ -34,19 +34,20 @@
     },
     "nixpkgs-version": {
       "inputs": {
-        "nixpkgs-26-05": "nixpkgs-26-05",
+        "nixpkgs-26-11": "nixpkgs-26-11",
         "nixpkgs-unstable": "nixpkgs-unstable"
       },
       "locked": {
-        "lastModified": 1795914529,
-        "narHash": "sha256-Nloqrn7FWSG/0DxydvVavRuD4LhcnzgZfM79W7JsjBw=",
+        "lastModified": 1796191989,
+        "narHash": "sha256-DSrwRdQETzs/BYUt1VdOSAGMS8fU220J9Og2d+Rd/vM=",
         "owner": "QGIS",
         "repo": "qgis-nixpkgs-version",
-        "rev": "1481768651c3994b67ca578911fad6e0353f4a38",
+        "rev": "7dcd9e996393b1978a0ede0f641e80a1eb22255f",
         "type": "github"
       },
       "original": {
         "owner": "QGIS",
+        "ref": "upgrade_to_26_11",
         "repo": "qgis-nixpkgs-version",
         "type": "github"
       }
@@ -54,17 +55,17 @@
     "qgis-website-theme": {
       "flake": false,
       "locked": {
-        "lastModified": 1795511117,
-        "narHash": "sha256-Iz6kgiY3O9R87x3PC0dE0QcHpT88LuViJCiPVjRwx6E=",
+        "lastModified": 1796286099,
+        "narHash": "sha256-gCbBUIws1zbQVztJ0xnow0cCC9rPCbW0YDTwxbT67vw=",
         "owner": "qgis",
         "repo": "QGIS-Hugo-Website-Theme",
-        "rev": "def2d4441dede594f18159e1c0b6fa60cab1ce72",
+        "rev": "af8d76c3a7236323e4f5416ada3f1f89af033adc",
         "type": "github"
       },
       "original": {
         "owner": "qgis",
         "repo": "QGIS-Hugo-Website-Theme",
-        "rev": "def2d4441dede594f18159e1c0b6fa60cab1ce72",
+        "rev": "af8d76c3a7236323e4f5416ada3f1f89af033adc",
         "type": "github"
       }
     },
@@ -72,7 +73,7 @@
       "inputs": {
         "nixpkgs": [
           "nixpkgs-version",
-          "nixpkgs-26-05"
+          "nixpkgs-26-11"
         ],
         "nixpkgs-version": "nixpkgs-version",
         "qgis-website-theme": "qgis-website-theme"
