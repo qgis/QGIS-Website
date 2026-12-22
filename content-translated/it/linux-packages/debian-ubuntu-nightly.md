@@ -5,12 +5,12 @@ aliases:
 draft: false
 sidebar: true
 subtitle: Pacchetti della build notturna di QGIS per Debian e Ubuntu
-title: Debian / Ubuntu Nightly Packages
+title: Pacchetti notturni per Debian / Ubuntu
 type: page
 
 ---
 {{<content-start >}}
-# Debian / Ubuntu Nightly Packages
+# Pacchetti notturni per Debian / Ubuntu
 Sfoglia e scarica i pacchetti della build notturna di QGIS per le distribuzioni Debian e Ubuntu.
 
 {{<linux-packages-explorer distribution="debian_ubuntu_nightly" >}}

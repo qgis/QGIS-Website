@@ -23,12 +23,12 @@ type: showcase/case-studies
 ## Introduzione
 Nella nostra regione, Patagonia argentina, abbiamo pochissimi riferimenti circa l'applicazione del GIS nella scuola superiore per la costruzione della conoscenza geografica come strumento per affrontare problematiche territoriali ed ambientali. Il caso degli spazi verdi urbani nella città costiera Rada Tilly, analizzato con QGIS, tende a dare prova di una metodologia di un'esercitazione di tipo accademico con importanti risultati, come istanze formative legate al ragionamento geografico in studenti del 12° grado della Scuola Abraham Lincoln.
 
-We started by the observation (inventory), digitizing the cadastral blocks and the green areas (tree´s canopy) using Google Earth satellite images. As a conceptual framework, we lectured about cartographic design, satellite images reading and interpretation, and specially, location analysis to contrast the situation (in m^2^) of the urban green spaces by inhabitant in Rada Villa coastal town, with values suggested by the World Health Organization, WHO (a minimum of 9 m^2^ of green areas, by person, in urban areas).
+Abbiamo iniziato con l'osservazione (inventario), digitalizzando gli isolati catastali e le aree verdi (chioma degli alberi) con le immagini satellitari di Google Earth. Come quadro concettuale, abbiamo tenuto lezioni sulla progettazione cartografica, sulla lettura e interpretazione delle immagini satellitari e, in particolare, sull'analisi di localizzazione, per confrontare la situazione (in m^2^) degli spazi verdi urbani per abitante nella cittadina costiera di Rada Tilly con i valori suggeriti dall'Organizzazione Mondiale della Sanità, OMS (un minimo di 9 m^2^ di aree verdi per persona nelle aree urbane).
 ## Informazioni sul progetto
 L'obiettivo principale dell'esperienza era quello di dare lezioni agli studenti del 12° grado, nella costruzione di un GIS come strumento per ottimizzare e migliorare la gestione delle informazioni spaziali e fornire un supporto al processo decisionale.
 
 **Obiettivi specifici:**
-- Student´s appropriation of a local issue (the Rada Tilly´s green areas related the 9 m^2^ by inhabitant proposed by WHO) from a geographical perspective through GIS tools.
+- Appropriazione, da parte degli studenti, di una questione locale (le aree verdi di Rada Tilly rispetto ai 9 m^2^ per abitante proposti dall'OMS) da una prospettiva geografica attraverso gli strumenti GIS.
 - Utilizzo di GIS come strumento tecnico per la verifica di ipotesi socio-spaziale.
 - Verifica della fattibilità dell'acquisizione, processamento, conservazione, analisi, recupero ed aggiornamento di dati spaziali mediante un FOSS QGIS.
 
@@ -45,7 +45,7 @@ Per creare il progetto proseguiamo la seguente metodologia:
 ## Conclusione
 Basandoci sulla proiezione di un valore medio di 4 abitanti per particella catastale, abbiamo stimato che l'attuale (2010) la popolazione urbana di Rada Tilly sarebbe aumentata a circa 9.600 abitanti. Queste persone risiedono in 209 isolati e rappresentano 157.6 ettari. La densità media della popolazione sarebbe di 61 abitanti per ettaro.
 
-The total inventoried green areas grow up to 150.736 m^2^ (15 hectares). Reason why we can consider that the green area by inhabitant in the study area is 15.7 m^2^ (the WHO suggested value is 9 m^2^ of green area by inhabitant). This value proves a very favorable situation, as far as the environmental benefits, that trees offer to the inhabitants in this marine coastal town.
+Il totale delle aree verdi inventariate arriva a 150.736 m^2^ (15 ettari). Per questo possiamo considerare che l'area verde per abitante nell'area di studio è di 15,7 m^2^ (il valore suggerito dall'OMS è di 9 m^2^ di area verde per abitante). Questo valore indica una situazione molto favorevole per i benefici ambientali che gli alberi offrono agli abitanti di questa cittadina costiera.
 
 ![Distribution of urban green spaces (green) and population density by blocks (white to brown) at Rada Tilly coastal town, Chubut Provinc, Argentina.](./images/argentinia_chubut2.png){.align-right}
 

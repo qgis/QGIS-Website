@@ -7,12 +7,12 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/europe_lynx1.png
-title: Analys av Lodjurshabitat i södra Karpaterna
+title: Analys av lodjurens livsmiljö i södra Karpaterna
 type: case-study
 
 ---
 {{<content-start >}}
-# Analys av Lodjurshabitat i södra Karpaterna
+# Analys av lodjurens livsmiljö i södra Karpaterna
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>

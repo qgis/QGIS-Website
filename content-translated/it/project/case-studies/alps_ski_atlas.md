@@ -7,41 +7,41 @@ featured: true
 section: progetto
 sidebar: true
 thumbnail: images/alps_ski_atlas_1.webp
-title: Ski Atlas of the Alps
+title: Atlante sciistico delle Alpi
 type: case-study
 
 ---
 {{<content-start >}}
-# Ski Atlas of the Alps
-As a ski enthusiast, I have repeatedly accessed and studied ski area maps, as provided by various resorts, in order to plan my downhills or to understand the features of the various resorts. Maps have always fascinated me, in the rich, clear and immersive manner in which they provide various levels of information. So, when the time came to decide on an MYP (Middle Year Project) topic in high school, I looked for a project on mapping. I resorted to researching online and asking experienced professionals in the field. I learned that GIS is the technology used to create maps and I quickly combined this with my love for skiing. At this point, I had only a general idea of the content I wanted to create. However, a GIS professional told me about a website that collects geographical data about ski resorts, including pistes and lift facilities, rich with data like areas, lengths, types, etc. So, I decided to create a ski map atlas, showing resort details.
-## Research
-Initially, I tried to learn as much as I can about GIS technology. Learning what GIS is, data formats, projections, tools, symbols was very demanding, but also absolutely fascinating. I then looked for suitable software options. Discovering QGIS was a milestone for me and I quickly decided to use it for my work, since it combined everything I needed. Learning how to use it was also a huge step, I used available tutorials and asked for guidance from professionals. The data website that I used is www.opensnowmap.org, an impressive work! This site holds and presents ski facilities' data and offers them for download in geojson format. So, now I had both the tools and the data.
-## Project work
-I downloaded the data and started exploring their nature. I concluded that I could create a map atlas of resorts, every map presenting a separate resort. To complete the map, I would present them with statistical data about the resort facilities. This would also require some spreadsheet work, to create statistics from the data. This planning and testing consumed a great deal of my project work and was very demanding, however things were made easier by using QGIS, with its friendly GUI and its abundance of tools. The full world dataset is very large, and I quickly realized that I would have to reduce my geographical extent of work. I chose the Alps area and decided to pick the largest 100 resorts, using the total ski pistes' length as my criterion.
+# Atlante sciistico delle Alpi
+Per la mia passione per lo sci, ho consultato e studiato più volte le mappe delle aree sciistiche fornite dai vari comprensori, per pianificare le discese o per capire le caratteristiche dei diversi comprensori. Le mappe hanno sempre esercitato su di me un grande fascino, per il modo ricco, chiaro e coinvolgente in cui offrono vari livelli di informazione. Così, quando al liceo è arrivato il momento di scegliere l'argomento del MYP (Middle Year Project), ho cercato un progetto di cartografia. Ho fatto ricerche online e ho chiesto a professionisti esperti del settore. Ho scoperto che il GIS è la tecnologia usata per creare mappe e l'ho subito unita alla mia passione per lo sci. A quel punto avevo solo un'idea generale del contenuto che volevo creare. Un professionista del GIS mi ha però parlato di un sito web che raccoglie dati geografici sui comprensori sciistici, comprese piste e impianti di risalita, ricco di dati come aree, lunghezze, tipi, ecc. Ho quindi deciso di creare un atlante di mappe sciistiche con i dettagli dei comprensori.
+## Ricerca
+All'inizio ho cercato di imparare il più possibile sulla tecnologia GIS. Imparare che cos'è il GIS, i formati di dati, le proiezioni, gli strumenti e i simboli è stato molto impegnativo, ma anche assolutamente affascinante. Ho poi cercato un software adatto. Scoprire QGIS è stato per me una pietra miliare e ho deciso subito di usarlo per il mio lavoro, perché riuniva tutto ciò di cui avevo bisogno. Anche imparare a usarlo è stato un grande passo: ho seguito i tutorial disponibili e ho chiesto consigli a professionisti. Il sito web di dati che ho usato è www.opensnowmap.org, un lavoro impressionante! Questo sito raccoglie e presenta i dati degli impianti sciistici e permette di scaricarli in formato geojson. A quel punto avevo sia gli strumenti sia i dati.
+## Lavoro al progetto
+Ho scaricato i dati e ho iniziato a esplorarne la natura. Ho concluso che potevo creare un atlante di mappe dei comprensori, in cui ogni mappa presenta un comprensorio diverso. Per completare le mappe, le avrei accompagnate con dati statistici sugli impianti dei comprensori. Questo avrebbe richiesto anche un po' di lavoro con il foglio di calcolo, per ricavare le statistiche dai dati. La pianificazione e le prove hanno occupato gran parte del lavoro al progetto e sono state molto impegnative, tuttavia QGIS ha reso tutto più facile, con la sua GUI intuitiva e l'abbondanza di strumenti. L'insieme dei dati mondiale completo è molto grande e ho capito presto che avrei dovuto ridurre l'estensione geografica del lavoro. Ho scelto l'area delle Alpi e ho deciso di selezionare i 100 comprensori più grandi, usando come criterio la lunghezza totale delle piste da sci.
 
-The major tasks in my work were:
-- Research for software, data, tools
-- Geographical data manipulation with QGIS
-- Managing descriptive data, in order to create statistics
-- Designing the presentation of the maps and data
-- Automated creation of multiple maps, including the statistical data
-- Creating a single map atlas file, including text and instructions
-- Combining everything into a publication file
+Le attività principali del mio lavoro sono state:
+- Ricerca di software, dati e strumenti
+- Elaborazione di dati geografici con QGIS
+- Gestione dei dati descrittivi, per creare statistiche
+- Progettazione della presentazione delle mappe e dei dati
+- Creazione automatica di più mappe, con i dati statistici
+- Creazione di un unico file atlante di mappe, con testo e istruzioni
+- Unione di tutto in un file per la pubblicazione
 
 ![alps_ski_atlas_1](../images/alps_ski_atlas_1.webp)
-### QGIS working setup
+### Ambiente di lavoro in QGIS
 ![alps_ski_atlas_2](../images/alps_ski_atlas_2.webp)
-### The Layout setup for the atlas
+### Impostazione del layout per l'atlante
 ![alps_ski_atlas_3](../images/alps_ski_atlas_3.webp)
-## My Inspiration
-My statement in the final outcome of my work sums up my inspiration and my work: "The Alps, renowned for their breathtaking scenery and extensive skiing opportunities, have long been a magnet for winter sports enthusiasts. Understanding the spatial distribution, characteristics, and accessibility of ski areas within this mountainous region requires a nuanced approach to data collection and mapping symbols, colors, and labels were employed to represent various attributes, such as difficulty levels of slopes, amenities, and the size of ski areas.
+## La mia ispirazione
+La dichiarazione nel risultato finale del mio lavoro riassume la mia ispirazione e il mio lavoro: "Le Alpi, famose per i paesaggi mozzafiato e le ampie possibilità di sciare, attirano da tempo gli appassionati di sport invernali. Per capire la distribuzione spaziale, le caratteristiche e l'accessibilità delle aree sciistiche in questa regione montuosa serve un approccio attento alla raccolta dei dati. Simboli cartografici, colori ed etichette sono stati usati per rappresentare vari attributi, come i livelli di difficoltà delle piste, i servizi e le dimensioni delle aree sciistiche.
 
-Being so amazed by the beauty and the unique shapes of the Mountains in the Alps, I created this book, which like the subtitle says, includes maps of the Top 100 biggest Ski Areas in the Alps. The book, not only contains the maps of these top 100 Ski areas, but it also contains some statistical data on each of the Ski Areas. Statistical data consist of the length, the maximum height, as well as the amount of runs and lifts that the Ski Area has. To create these maps, I researched and found information in different sources on the internet, and also learned how to use QGIS at a certain level. The biggest part of the book is created with QGIS, so learning how to use it is of utmost importance.
+La bellezza e le forme uniche delle montagne delle Alpi mi hanno colpito così tanto che ho creato questo libro che, come dice il sottotitolo, contiene le mappe delle 100 aree sciistiche più grandi delle Alpi. Oltre alle mappe, il libro contiene anche alcuni dati statistici su ciascuna area sciistica: la lunghezza, l'altezza massima e il numero di piste e di impianti di risalita. Per creare queste mappe ho cercato informazioni in varie fonti su internet e ho anche imparato a usare QGIS a un certo livello. La maggior parte del libro è stata creata con QGIS, quindi imparare a usarlo è della massima importanza.
 
-As a result, this book was created, to work as a guide for each and every individual that might sometime need it, and help with presenting some of the most interesting and wonderful information about the Largest Ski areas in Europe."
-## Download the Atlas
-The Atlas is available at the following link (72MB). Please, download and have a look! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
+Il risultato è questo libro, creato come guida per chiunque possa averne bisogno e per presentare alcune delle informazioni più interessanti e belle sulle aree sciistiche più grandi d'Europa."
+## Scarica l'atlante
+L'atlante è disponibile al seguente link (72MB). Scaricalo e dai un'occhiata! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
 ## Autori
-My name is Nikos Michas, I am a final year high school student (2025-26). I live in Athens, Greece. I love technology, machines, computers, games. I love nature, sports music, as much as maths and physics. I inspire to become an engineer.
+Mi chiamo Nikos Michas e frequento l'ultimo anno delle superiori (2025-26). Vivo ad Atene, in Grecia. Amo la tecnologia, le macchine, i computer e i giochi. Amo la natura, lo sport e la musica, tanto quanto la matematica e la fisica. Aspiro a diventare ingegnere.
 
 {{<content-end >}}

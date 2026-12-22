@@ -14,15 +14,15 @@ tags:
 - case-study
 - showcase
 thumbnail: afghanistan3.jpg
-title: Danish Demining Group using QGIS in Afghanistan
+title: Il Danish Demining Group usa QGIS in Afghanistan
 type: showcase/case-studies
 
 ---
 {{<content-start classes="notification is-light" >}}
 
-The Danish Demining Group (DDG), the specialised mine action unit of the Danish Refugee Council, has been working in Afghanistan since 1999, undertaking humanitarian mineclearance, unexploded ordnance (UXO) disposal and mine risk education. DDG Afghanistan delivers humanitarian mine action to save life, strengthen the sense of safety through risk education and help remove obstacles to the productive use of resources, helping to realise Afghanistan's development potential. Since the start of operations in Afghanistan, DDG has removed over 24,000 landmines and over 940,000 pieces of UXO. Currently, DDG is working in the northern provinces of Balkh and Samangan, and the central provinces of Kabul, Parwan and Panjshir.
+Il Danish Demining Group (DDG), l'unità specializzata in azioni contro le mine del Danish Refugee Council, lavora in Afghanistan dal 1999 e si occupa di sminamento umanitario, smaltimento di ordigni inesplosi (UXO) ed educazione al rischio delle mine. DDG Afghanistan svolge attività umanitarie contro le mine per salvare vite, rafforzare il senso di sicurezza attraverso l'educazione al rischio e contribuire a rimuovere gli ostacoli all'uso produttivo delle risorse, aiutando l'Afghanistan a realizzare il proprio potenziale di sviluppo. Dall'inizio delle operazioni in Afghanistan, il DDG ha rimosso oltre 24.000 mine e oltre 940.000 ordigni inesplosi. Attualmente il DDG lavora nelle province settentrionali di Balkh e Samangan e nelle province centrali di Kabul, Parwan e Panjshir.
 
-In Afghanistan, mineclearance activities are coordinated through the Mine Action Coordination Centre for Afghanistan (MACCA), who collect and disseminate geospatial information on known hazards (minefields, battlefields, 'spot' UXO tasks), and update this information as clearance progresses. New shapefiles of these 'hazard polygons' are issued by the MACCA on a regular basis, and mineclearance organisations can use these to assess the situation of mineclearance in their areas of operation. DDG is trialling the use of QGIS within the organization to replace the expensive commercial softwares it has used in the past.
+In Afghanistan le attività di sminamento sono coordinate dal Mine Action Coordination Centre for Afghanistan (MACCA), che raccoglie e diffonde informazioni geospaziali sui pericoli noti (campi minati, campi di battaglia, interventi 'puntuali' su UXO) e le aggiorna man mano che la bonifica procede. Il MACCA pubblica regolarmente nuovi shapefile di questi 'poligoni di pericolo', che le organizzazioni di sminamento possono usare per valutare la situazione dello sminamento nelle proprie aree operative. Il DDG sta sperimentando l'uso di QGIS all'interno dell'organizzazione per sostituire i costosi software commerciali usati in passato.
 
 ![Digital elevation models allow DDG to get an idea of the location of a minefield](afghanistan1.png)
 
@@ -34,13 +34,13 @@ Kabul University's campus is still contaminated with suspected hazardous areas t
 
 QGIS si sincronizza bene anche con i dati raccolti da operazioni sul campo utilizzando un palmare GPS Garmin, permettendo così la realizzazione di mappe di bonifica con la posizione delle mine trovate e distrutte.
 
-The use of QGIS, along with a renewed interest in data analysis, has spurred new ways of looking at the data available, and combining it with other data sources to better target mineclearance activities. It is also driving improved mapping capabilities within the organisation, and an ability to better communicate the impact of its work to international donors. In a part of the world where 'formal' GIS training is difficult to acquire, the collaborative nature of the QGIS user community is greatly appreciated, as technical problems can often be solved by consulting online forums. In short, QGIS is playing a role in working towards ridding Afghanistan of landmines and UXO.
+L'uso di QGIS, insieme a un rinnovato interesse per l'analisi dei dati, ha stimolato nuovi modi di esaminare i dati disponibili e di combinarli con altre sorgenti dati per indirizzare meglio le attività di sminamento. Sta anche migliorando le capacità cartografiche dell'organizzazione e la possibilità di comunicare ai donatori internazionali l'impatto del suo lavoro. In una parte del mondo in cui è difficile accedere a una formazione GIS 'formale', la natura collaborativa della comunità di utenti di QGIS è molto apprezzata, perché spesso i problemi tecnici si possono risolvere consultando i forum online. In breve, QGIS contribuisce all'impegno per liberare l'Afghanistan dalle mine e dagli ordigni inesplosi.
 ## Link
 - Danish Demining Group <http://www.danishdemininggroup.dk/>
 
 ## Autore
 ![Edward Crowther](afghanistan3.jpg)
 
-Edward Crowther is Deputy Country Director at Danish Demining Group Afghanistan. Prior to joining DDG in Afghanistan, Edward worked with the humanitarian mineclearance agency The HALO Trust in Angola and Sri Lanka. He holds an MSc in Development Studies from the University of London's School of Oriental and African Studies.
+Edward Crowther è Deputy Country Director del Danish Demining Group Afghanistan. Prima di entrare nel DDG in Afghanistan, Edward ha lavorato con l'agenzia umanitaria di sminamento The HALO Trust in Angola e Sri Lanka. Ha conseguito un MSc in Development Studies presso la School of Oriental and African Studies dell'Università di Londra.
 
 {{<content-end >}}

@@ -9,7 +9,7 @@ Laboratoriet för experimentell och tillämpad geografi (LEAG) ingår i College 
 ![QGIS vid modellering av 3D-objekt (interpolation), terränganalys](./images/czech_brno1.jpg){.align-right}
 
 LEAG spelar en viktig roll i forskningen vid College of Business and Hotel Management. Rumslig modellering kräver också utmärkt programvara. Målet att minimera kostnaderna och maximera effektiviteten ledde till lösningar med öppen källkod. Därför används grundläggande program med öppen källkod som LibreOffice, GIMP, Inkscape och QGIS. Vi använder även MapWindow, OpenJump, gvSIG, SAGA och andra program, men QGIS spelar den viktigaste rollen.
-## Användandet av QGIS
+## Användning av QGIS
 QGIS är det främsta programmet och vi använder aktuella versioner av flera skäl. Eftersom LEAG har en experimentell inriktning använder vi de senaste instabila utgåvorna i stället för LTS-versionerna:
 - Grafiskt användargränssnitt (liknar kommersiella produkter)
 - Snabb utveckling och införande av funktioner som användarna efterfrågar

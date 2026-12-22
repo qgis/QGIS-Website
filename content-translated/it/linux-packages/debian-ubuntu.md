@@ -5,12 +5,12 @@ aliases:
 draft: false
 sidebar: true
 subtitle: Pacchetti QGIS per Debian e Ubuntu
-title: Debian / Ubuntu Packages
+title: Pacchetti per Debian / Ubuntu
 type: page
 
 ---
 {{<content-start >}}
-# Debian / Ubuntu Packages
+# Pacchetti per Debian / Ubuntu
 Sfoglia e scarica i pacchetti QGIS per le distribuzioni Debian e Ubuntu.
 
 {{<linux-packages-explorer distribution="debian_ubuntu" >}}

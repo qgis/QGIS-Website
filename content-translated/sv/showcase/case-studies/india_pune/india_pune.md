@@ -6,7 +6,7 @@ draft: 'true'
 Denna studie förklarar hur man förbereder offline-kartor från WMS/WFS eller andra kartor laddade i QGIS kartvy genom att ladda hem delar med hjälp av ett script i Python console. Skriptet genererar även en mosaik av alla delar för framtida bruk.
 
 Det är vanligt och effektivt att komma åt raster- och vektorkartor via Web Map Service (WMS). Fördelarna omfattar säkerhet samt centraliserade och flexibla kartstilar. Exempel är Google Maps, Yahoo, Bing, MODIS och Landsat samt kartor som publiceras av NASA och NRSC i Indien. Nackdelen är att WMS kräver internet eller intranät. En internetanslutning finns inte alltid, särskilt vid fältarbete. WMS är också långsammare än lokala bildformat som GeoTIFF, JPG och IMG.
-## Användandet av QGIS
+## Användning av QGIS
 QGIS har verktyg för att ansluta till WMS-tjänster. Anslutningen bygger på en enkel webbadress och när den har upprättats visas kartan i QGIS kartvy. Om vi sparar den synliga kartutbredningen som JPG (Arkiv \> Spara som bild) skapas en världsfil med områdets geografiska koordinater. Exempelvis är sample.jpg kartan och sample.jpgw innehåller koordinaterna. Den hämtade bilden är alltså georefererad. Vi kan hämta rutorna manuellt och använda dem senare utan nätanslutning. Manuell hämtning fungerar om området är mycket litet eller om låg bildupplösning räcker.
 
 ![QGIS med WMS-kakel](./images/india_pune1.png){.align-left}

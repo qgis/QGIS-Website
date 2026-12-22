@@ -61,6 +61,6 @@ Projektet fick ett uppmuntringspris vid Queensland Planning Institute of Austral
 <figcaption>Nathan Woodrow</figcaption>
 </figure>
 
-Denna artikel skrevs i januari 2011 av Nathan Woodrow. Nathan är en GIS-tjänsteman vid regionfullmäktige i Södra Downs och studerar till docent i Rumslig Vetenskap vid University of Southern Queensland.
+Denna artikel skrevs i januari 2011 av Nathan Woodrow. Nathan är GIS-handläggare vid Southern Downs Regional Council och studerar för en associate degree i rumsvetenskap vid University of Southern Queensland.
 
 {{<content-end >}}

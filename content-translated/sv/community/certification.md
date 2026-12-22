@@ -5,12 +5,12 @@ Reviewer: Tim Sutton
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-title: Certification Programme
+title: Certifieringsprogram
 type: page
 
 ---
 {{<content-start >}}
-# Certification Programme
+# Certifieringsprogram
 ## QGIS-certifikat
 Letar du efter kurser som ger officiellt QGIS-certifikat? På [QGIS certifieringsprograms webbplats](https://certification.qgis.org/) kan du utforska en interaktiv karta för att hitta organisationer i ditt land som erbjuder certifierad QGIS-utbildning och hitta kommande kurser som ger ett officiellt QGIS-certifikat.
 
@@ -20,7 +20,7 @@ Deltar din organisation aktivt i QGIS-communityn och erbjuder högkvalitativa ut
 ### Certifieringsprocess
 #### Krav
 QGIS-certifieringsprogrammet är utformat för att främja både samhällsengagemang i QGIS-projektet och kvalitetsutbildning för QGIS-programvara. Ansökningsprocessen kräver att de sökande beskriver sina bidrag till QGIS-projektet och gör sitt utbildningsmaterial tillgängligt för granskning. Bidrag till QGIS-projektet inkluderar aktiviteter som t.ex:
-* Utveckling/engagemang för QGIS
+* Utveckling och kodbidrag till QGIS
 * Bidrag till QGIS-dokumentation och utbildningsmaterial
 * Översättning av QGIS-material
 * Skapa en insticksmodul
@@ -28,10 +28,10 @@ QGIS-certifieringsprogrammet är utformat för att främja både samhällsengage
 * Finansiellt stöd för utveckling av nya funktioner
 * Ekonomiska bidrag till och sponsring av QGIS
 * Engagemang i din lokala QGIS-användargrupp
-* Publicering av öppna QGIS-kursmaterial
+* Publicering av öppet kursmaterial för QGIS
 * Skriva QGIS-böcker
 
-#### Applikation
+#### Ansökan
 Du är skyldig att tillhandahålla utbildningsmaterialet för var och en av dina kurser. Detta inkluderar övningar, föreläsningar och data. Detta material kommer att granskas med avseende på aktualitet, korrekt representation av QGIS-projektet och övergripande kvalitet. Om materialet inte är av tillräcklig kvalitet kan detta vara skäl till avslag.
 
 Efter en första granskning kommer ansökan att skickas till lokala [QGIS User Groups] (https://qgis.org/community/groups/) för yttrande. Denna del av granskningen bör vara klar inom en månad. Om det inte finns någon lokal QGIS-användargrupp kommer QGIS Project Steering Committee (PSC) att fatta ett beslut baserat på det material som tillhandahålls och ditt rykte i samhället. I det senare fallet uppmuntras du att etablera en lokal QGIS-användargrupp. Om du inte anses vara en medlem med gott anseende i QGIS-gemenskapen kan detta vara ett skäl till avslag.

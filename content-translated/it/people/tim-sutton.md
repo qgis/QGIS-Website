@@ -1,7 +1,7 @@
 ---
 avatar: /images/people/tim-sutton.jpg
 avatar_small: /images/people/tim-sutton-small.jpg
-bio: Demo bio can be multiline.
+bio: La biografia dimostrativa può occupare più righe.
 draft: 'true'
 homepage: https://kartoza.com
 instagram: null

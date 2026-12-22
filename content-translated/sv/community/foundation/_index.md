@@ -2,7 +2,7 @@
 HasBanner: false
 draft: false
 sidebar: true
-subtitle: Att ge alla tillgång till verktyg för spatial visualisering och beslutsfattande
+subtitle: Ge alla tillgång till verktyg för rumslig visualisering och beslutsstöd
 title: QGIS Foundation
 type: page
 

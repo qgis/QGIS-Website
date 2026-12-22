@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# Analys av Lodjurshabitat i södra Karpaterna
+# Analys av lodjurens livsmiljö i södra Karpaterna
 En fallstudie som främjar studenters grundläggande förståelse av modellering av vilda djurs livsmiljöer med hjälp av öppna data.
 ## Introduktion
 En grupp skogsvetarstudenter vid University for Sustainable Development Eberswalde (HNEE) fick för första gången i uppgift att modellera med GIS och gick igenom litteratur om den europeiska lodjursartens (*Lynx lynx*) livsmiljöer och beteende. I kursmodulen ”Applied GIS in Natural Resource Management” upptäckte studenterna under ledning av professor Mund snabbt ämnets komplexitet, särskilt arternas förmåga att anpassa sig till förändringar i miljön. Eftersom få studier om lodjurets livsmiljö på den rumänska sidan fanns publicerade på engelska fortsatte vi projektet med enbart fritt tillgängliga dataset och program med öppen källkod. Målet var att bygga upp begreppsliga kunskaper om modellering av livsmiljöer, stärka färdigheterna i vanligt använda QGIS-verktyg och skapa en **grundläggande expertmodell**.

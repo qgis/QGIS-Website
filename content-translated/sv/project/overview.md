@@ -10,7 +10,7 @@ draft: false
 heroImage: img/project.jpg
 og_image: img/project.jpg
 sidebar: true
-subtitle: Att ge alla tillgång till verktyg för spatial visualisering och beslutsfattande
+subtitle: Ge alla tillgång till verktyg för rumslig visualisering och beslutsstöd
 title: Översikt över QGIS
 type: page
 
@@ -91,7 +91,7 @@ Utforska vårt breda utbud av insticksmoduler från tredje part för utökade an
 ###### Stöd för branschledande format
 Lös problem med dataintegrering med stöd för en mängd datakällor och format.
 ###### Standarder och interoperabilitet
-Förstärk din påverkan genom att utforska, använda och skapa webbtjänster baserade på branschstandarder.
+Utöka dina möjligheter genom att utforska, använda och skapa webbtjänster som bygger på branschstandarder.
 ###### Publicera ditt arbete
 Utöka QGIS till molnet och mobila enheter för ökad tillgänglighet.
 

@@ -4,6 +4,6 @@ aliases:
 author: Tim Sutton
 tags:
 - indice
-title: Posts
+title: Articoli
 
 ---

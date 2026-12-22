@@ -4,12 +4,12 @@ aliases:
 draft: false
 sidebar: true
 subtitle: Pacchetti della build notturna di QGIS per UbuntuGIS
-title: UbuntuGIS Nightly Packages
+title: Pacchetti notturni per UbuntuGIS
 type: page
 
 ---
 {{<content-start >}}
-# UbuntuGIS Nightly Packages
+# Pacchetti notturni per UbuntuGIS
 Sfoglia e scarica i pacchetti della build notturna di QGIS per le distribuzioni UbuntuGIS.
 
 {{<linux-packages-explorer distribution="ubuntugis_nightly" >}}

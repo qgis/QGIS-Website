@@ -4,12 +4,12 @@ aliases:
 draft: false
 sidebar: true
 subtitle: Pacchetti QGIS per UbuntuGIS
-title: UbuntuGIS Packages
+title: Pacchetti per UbuntuGIS
 type: page
 
 ---
 {{<content-start >}}
-# UbuntuGIS Packages
+# Pacchetti per UbuntuGIS
 Sfoglia e scarica i pacchetti QGIS per le distribuzioni UbuntuGIS.
 
 {{<linux-packages-explorer distribution="ubuntugis" >}}

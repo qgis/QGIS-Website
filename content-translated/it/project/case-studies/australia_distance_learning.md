@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2015</span>
+  <span>1 gennaio 2015</span>
 </p>
 
 ## Introduzione
@@ -27,19 +27,19 @@ Fornire un servizio di educazione in entrambe le modalità On-campus e Off-campu
 
 <figure>
 <img src="../images/australia_distance_learning1.png" class="align-center" alt="australia_distance_learning1.png" />
-<figcaption>USQ Main Campus Map created using QGIS</figcaption>
+<figcaption>Mappa del campus principale della USQ creata con QGIS</figcaption>
 </figure>
 
 ## QGIS presso la "University of Southern Queensland"
 Lo studio del GIS è incompleto senza capacità pratiche di processing. Tuttavia, fornire competenze GIS pratiche agli studenti fuori dal campus non è facile a causa di problemi di accesso a Internet, costo delle licenze software e compatibilità con i diversi sistemi operativi dei computers.
 
-The traditional GIS education program at USQ was originally designed to provide different levels of access to GIS learning resources. On-campus students received simultaneous hands-on GIS instruction while the Off-campus students attended a residential school at USQ's main campus later on to receive hands-on GIS instruction. Providing different levels of instruction to different groups of students enrolled in the same course at the same time wasn't considered fair to the students. Removing this inequity became a priority.
+Il programma tradizionale di formazione GIS della USQ era stato progettato per offrire diversi livelli di accesso alle risorse didattiche GIS. Gli studenti in sede ricevevano formazione pratica sul GIS durante il corso, mentre gli studenti a distanza la ricevevano in seguito, frequentando una scuola residenziale nel campus principale della USQ. Offrire livelli di formazione diversi a gruppi diversi di studenti iscritti allo stesso corso nello stesso periodo non era considerato equo per gli studenti. Eliminare questa disparità è diventata una priorità.
 
 Sono stati valutati diversi softwares geospaziali "open access" per le nostre esigenze. QGIS è risultato essere il più adatto a superare quasi tutte le sfide che abbiamo affrontato. I vantaggi particolari includevano la sua disponibilità gratuita, facilità d'uso, adattabilità e indipendenza dalla piattaforma. Lo abbiamo adottato e arricchito con risorse di apprendimento aggiuntive sviluppate presso USQ.
 
-The traditional 'cook-book' tutorial method of teaching was replaced with contemporary audio-visual demonstration presentations followed by problem-based hands-on learning exercises. The course assessments (assignments) were rewritten to require use of GIS software. Students completed more than 24 QGIS based hands-on exercises and an assignment during the semester.
+Il metodo didattico tradizionale dei tutorial 'a ricette' è stato sostituito da presentazioni dimostrative audiovisive moderne, seguite da esercizi pratici di apprendimento basati su problemi. Le valutazioni del corso (i compiti) sono state riscritte per richiedere l'uso di software GIS. Durante il semestre gli studenti hanno svolto più di 24 esercizi pratici con QGIS e un compito.
 
-On average, 93% of the students in the course used QGIS software and the instructional resources. Voluntary feedback was received from 51% of the QGIS users. The results (Figure 2) show the majority (82%) of the students rated QGIS software and the hands-on learning resources as, 'helpful' to 'very helpful' in learning GIS. Most others rated it as 'reasonable'.
+In media, il 93% degli studenti del corso ha usato il software QGIS e le risorse didattiche. Il 51% degli utenti di QGIS ha fornito un riscontro volontario. I risultati (Figura 2) mostrano che la maggior parte (82%) degli studenti ha valutato il software QGIS e le risorse pratiche di apprendimento da 'utili' a 'molto utili' per imparare il GIS. La maggior parte degli altri li ha valutati 'ragionevoli'.
 
 <figure>
 <img src="../images/australia_distance_learning2.png" class="align-center" alt="australia_distance_learning2.png" />

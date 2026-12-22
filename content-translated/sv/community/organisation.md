@@ -8,7 +8,7 @@ type: page
 ---
 {{<content-start >}}
 # Vem är vem
-QGIS as a Project är för närvarande organiserat som en förening som är juridiskt baserad i Schweiz med följande struktur:
+QGIS-projektet är för närvarande organiserat som en förening med juridiskt säte i Schweiz och följande struktur:
 
 ![QGIS organisationsstruktur](./QGIS-ORG_Organizational_structure.png)
 
@@ -29,14 +29,14 @@ Projektets styrkommitté
 * Marco Bernasocchi (ordförande) \[ordförande sedan 5.2020; vice ordförande 4.2018 - 4.2020\]
 * Anita Graser (vice ordförande) \[sedan 9.2013; vice ordförande sedan 9.2022\]
 * Andreas Neumann (kassör; kontaktperson för stödmedlemmar) \[sedan 11.2015\]
-* Jürgen Fischer (Release Manager) \[sedan 9.2013\]
+* Jürgen Fischer (utgåveansvarig) \[sedan 9.2013\]
 * Alessandro Pasotti (ledamot av PSC) \[Vice ordförande 5.2020 - 9.2022\]
 * Régis Haubourg (ledamot av PSC) \[sedan 10.2022\]
 
 För att kontakta PSC, vänligen skriv till [psc@qgis.org](mailto:psc@qgis.org).
 ### Hedersledamöter i PSC
 * Gary Sherman (grundare och livstids hedersmedlem i PSC)
-* Tim Sutton (utnämnd till hedersmedlem i PSC 9.2018 vid FOSS4G i Tanzania)
+* Tim Sutton (utnämnd till hedersledamot i PSC 9.2018 vid FOSS4G i Tanzania)
 
 ### Tidigare ledamöter av PSC
 * Tim Sutton (ordförande; test/QA-chef) (till 2018)
@@ -88,7 +88,7 @@ Tillkom 2018
 * Hugo Mercier, Frankrike
 
 Tillkom 2019
-* Ingen (inga nya användargrupper skapas)
+* Inga (inga nya användargrupper bildades)
 
 Tillagd 2020
 * David Signer, Schweiz

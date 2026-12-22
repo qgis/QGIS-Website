@@ -12,7 +12,7 @@ type: page
 ---
 {{<content-start >}}
 ## Sätt att bidra
-[Delta i supportkanaler](#participate-in-support-channels "scroll-on-page") [Rapportera fel](#report-bugs "scroll-on-page") [QGIS-dokumentation](#qgis-documentation "scroll-on-page") [Översätt QGIS](#translate-qgis "scroll-on-page") [Utveckla ett plugin](#develop-a-plugin "scroll-on-page") [Utveckla QGIS Core](#develop-qgis-core "scroll-on-page") [Stöd och donera](#sustain--donate "scroll-on-page")
+[Delta i supportkanaler](#participate-in-support-channels "scroll-on-page") [Rapportera fel](#report-bugs "scroll-on-page") [QGIS-dokumentation](#qgis-documentation "scroll-on-page") [Översätt QGIS](#translate-qgis "scroll-on-page") [Utveckla en insticksmodul](#develop-a-plugin "scroll-on-page") [Utveckla QGIS Core](#develop-qgis-core "scroll-on-page") [Stöd och donera](#sustain--donate "scroll-on-page")
 
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
@@ -61,7 +61,7 @@ Om du stöter på problem när du arbetar med QGIS, meddela QGIS-utvecklarna.
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-4" >}}
-### QGIS Dokumentation
+### QGIS-dokumentation
 Att skriva dokumentation är en bra början för ditt första bidrag till projektet. Om du vill bidra till dokumentationen hittar du en introduktion och riktlinjer här:
 
 [Så skriver du dokumentation](https://docs.qgis.org/latest/en/docs/documentation_guidelines/)
@@ -98,7 +98,7 @@ Om du vill bidra till dokumentationen genom att till exempel översätta den eng
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### Utveckla en insticksmodul
-Är du intresserad av att tillverka din egen? Lär dig hur du kommer igång!
+Vill du skapa en egen? Läs hur du kommer igång!
 
 [Utveckla Python-insticksmoduler](https://docs.qgis.org/latest/en/docs/pyqgis_developer_cookbook/index.html)
 

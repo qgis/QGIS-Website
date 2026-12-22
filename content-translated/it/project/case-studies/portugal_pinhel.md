@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2015</span>
+  <span>1 gennaio 2015</span>
 </p>
 
 Il Portogallo è stato colpito da grandi incendi che causano perdite enormi, non solo ambientali, ma anche economiche e sociali. Per far fronte a questo rischio, il governo portoghese, attraverso l'Autorità National Forest (AFN), ha deciso, qualche anno fa, per creare uffici tecnici assegnati ai governi locali che, tra le altre competenze, devono preparare piani comunali per la protezione dagli incendi boschivi e la risposta operativa .

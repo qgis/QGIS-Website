@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2015</span>
+  <span>1 gennaio 2015</span>
 </p>
 
 I work for a urban planning company in China. It is often difficult to design proper environmental protection because the common sources of data may be a state secret or may not even exist. Frequently, we are asked to do designs without proper survey data. In addition there is usually not enough time for a proper study. My background is in Urban Planning with a minor in Environmental Science.
