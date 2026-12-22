@@ -5,7 +5,7 @@
     "how_to_update": "Run 'python scripts/update_individual_contributors.py --geojson-only' or with --token to update both files",
     "documentation": "See CONTRIBUTING.md section: Automated Content and Manual Edit Guidelines"
   },
-  "generated_at": "2026-12-22T03:36:43.307880+00:00",
+  "generated_at": "2026-12-22T09:34:18.156013+00:00",
   "type": "FeatureCollection",
   "features": [
     {
@@ -121,9 +121,9 @@
       "properties": {
         "login": "timlinux",
         "avatar_url": "https://avatars.githubusercontent.com/u/178003?u=7de7d52900af83c43539409c46e147411d59042a&v=4",
-        "total_contributions": 3773,
+        "total_contributions": 3772,
         "has_github_account": true,
-        "qgis_core": 2494,
+        "qgis_core": 2493,
         "documentation": 79,
         "web_sites": 1200,
         "is_honorary": true,
@@ -291,9 +291,9 @@
       "properties": {
         "login": "troopa81",
         "avatar_url": "https://avatars.githubusercontent.com/u/14358135?u=ab3c9ba66ddabd5b79cd16b5294b50f0a056e9ef&v=4",
-        "total_contributions": 1340,
+        "total_contributions": 1341,
         "has_github_account": true,
-        "qgis_core": 1308,
+        "qgis_core": 1309,
         "documentation": 32,
         "web_sites": 0
       },
@@ -578,9 +578,9 @@
       "properties": {
         "login": "gacarrillor",
         "avatar_url": "https://avatars.githubusercontent.com/u/652785?u=048be2c6cf318a2138c67f6d861c793d99af2019&v=4",
-        "total_contributions": 559,
+        "total_contributions": 560,
         "has_github_account": true,
-        "qgis_core": 509,
+        "qgis_core": 510,
         "documentation": 40,
         "web_sites": 10
       },
@@ -597,9 +597,9 @@
       "properties": {
         "login": "g-sherman",
         "avatar_url": "https://avatars.githubusercontent.com/u/494282?u=83d8f2c771f9a41efcb50143b69993d38d7cc2f7&v=4",
-        "total_contributions": 558,
+        "total_contributions": 556,
         "has_github_account": true,
-        "qgis_core": 544,
+        "qgis_core": 542,
         "web_sites": 12,
         "documentation": 2,
         "is_honorary": true,
@@ -7786,7 +7786,7 @@
       "type": "Feature",
       "properties": {
         "login": "Geo-Jagaimo",
-        "avatar_url": "https://avatars.githubusercontent.com/u/136285108?u=b9e24eae08453a3140323ffebf0d70af0f0dbb5a&v=4",
+        "avatar_url": "https://avatars.githubusercontent.com/u/136285108?u=4c5d107b4f3cf96d3e8ba3171896c0da578b8c8b&v=4",
         "total_contributions": 1,
         "has_github_account": true,
         "qgis_core": 1,
@@ -11709,7 +11709,8 @@
         "total_contributions": 1,
         "has_github_account": true,
         "documentation": 1,
-        "web_sites": 0
+        "web_sites": 0,
+        "qgis_core": 0
       },
       "geometry": null
     },
