@@ -27,9 +27,9 @@ Questo algoritmo NDSI restituisce risultati compresi tra -1 e 1, con una soglia 
 
 ![Map 1.4 - Recoded \"Snow\" vs \"Non snow\"](./images/australia_snowyhydro4.jpg){.align-left width="300px"}
 
-The NDSI output is created with some very simple band map by using the GRASS module \"r.mapcalculator\". Once the NDSI grid was available the NDSI threshold of 0.4 needed to be applied and this would result in a boolean grid depicting \"Snow\" and \"Non snow\" areas. To get that classification another GRASS module \"r.recode\" was used and produced the result shown above in Map 1.4 Recoded 'Snow' vs 'Non Snow'.
+Il risultato NDSI si ottiene con un'algebra di bande molto semplice, usando il modulo GRASS \"r.mapcalculator\". Una volta disponibile la griglia NDSI, occorreva applicare la soglia NDSI di 0,4, che avrebbe prodotto una griglia booleana con le aree \"Neve\" e \"Non neve\". Per ottenere questa classificazione si è usato un altro modulo GRASS, \"r.recode\", che ha prodotto il risultato mostrato sopra nella Mappa 1.4 Ricodifica 'Neve' e 'Non neve'.
 
-The recoded grid was then converted to a vector polygon dataset and the snow covered areas were extracted (shown below, Map 1.5 - Extracted snow). The snow covered areas were then clipped to the Snowy Water Catchment (shown below, Map - 1.6 Snow inside the SWC), then the large water bodies are masked out (shown below, Map 1.7 - Final snow covered area), and finally the area statistics for the snow covered area is generated.
+La griglia ricodificata è stata poi convertita in un insieme di dati vettoriale di poligoni e sono state estratte le aree coperte da neve (sotto, Mappa 1.5 - Neve estratta). Le aree coperte da neve sono state poi ritagliate sul bacino idrografico Snowy Water (sotto, Mappa 1.6 - Neve all'interno dello SWC), poi sono stati mascherati i grandi corpi idrici (sotto, Mappa 1.7 - Area finale coperta da neve) e infine sono state calcolate le statistiche di superficie dell'area coperta da neve.
 
 ![Map 1.5 - Extracted Snow](./images/australia_snowyhydro5.jpg){.align-left width="300px"}
 
@@ -37,7 +37,7 @@ The recoded grid was then converted to a vector polygon dataset and the snow cov
 
 ![Map 1.7 - Final snow covered area](./images/australia_snowyhydro7.jpg){.align-left width="300px"}
 
-The output from the model is a vector polygon showing the snow covered area within the Snowy Water Catchment. The attributes of the polygon include the area covered by the snow and the percentage of the catchment that is covered. The model in its entirety can be seen below in \"Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model\".
+Il risultato del modello è un poligono vettoriale che mostra l'area coperta da neve all'interno del bacino idrografico Snowy Water. Gli attributi del poligono comprendono l'area coperta da neve e la percentuale del bacino coperta. Il modello completo è visibile sotto in \"Immagine 1.1 - Modello degli Strumenti di Processing di QGIS per l'indice di neve a differenza normalizzata (NDSI)\".
 
 ![Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model](./images/australia_snowyhydro.png){.align-center width="600px"}
 ## Risultati / Conclusione

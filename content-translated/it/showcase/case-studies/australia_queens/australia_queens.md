@@ -10,7 +10,7 @@ Questo progetto permetterà al Consiglio e alla popolazione della regione di ess
 
 ![](./images/australia_queens1.jpg){.align-right}
 ## Il Progetto
-As bushfire is not only a problem for SDRC but also for the whole of Queensland, the state government requires that each local government identifies the bushfire hazard in their area via the State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. This kind of job would normally be done using consultants but was instead done by the council itself using a combination of QGIS and GRASS.
+Poiché gli incendi boschivi non sono un problema solo per l'SDRC ma per tutto il Queensland, il governo statale richiede che ogni amministrazione locale individui il pericolo di incendi boschivi nel proprio territorio secondo la State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. Di solito questo lavoro si affida a consulenti, ma qui lo ha svolto direttamente il consiglio con una combinazione di QGIS e GRASS.
 
 La parte GIS del progetto è stato suddivisa in 6 fasi principali
 - Valutazione e mappatura della pendenza
@@ -23,7 +23,7 @@ La parte GIS del progetto è stato suddivisa in 6 fasi principali
 ## L'uso di QGIS e GRASS
 ![](./images/australia_queens2.jpg){.align-right}
 
-QGIS, using the GRASS plugin, was selected as it provided the tools needed to complete the job and the interaction between QGIS and GRASS made it easy to process the raster maps and present them in a meaningful way to users. SDRC uses MapInfo for its main GIS system, however MapInfo's addons were not as powerful as GRASS GIS for raster processing.
+QGIS, con il plugin GRASS, è stato scelto perché offriva gli strumenti necessari per completare il lavoro, e l'interazione tra QGIS e GRASS ha reso facile elaborare le mappe raster e presentarle agli utenti in modo significativo. L'SDRC usa MapInfo come sistema GIS principale, tuttavia i componenti aggiuntivi di MapInfo non erano potenti quanto GRASS GIS per l'elaborazione raster.
 
 Il plug-in QGIS GRASS è stato utilizzato per importare i contour a 5 metri dell'intera regione in GRASS, che sono stati poi convertiti in una mappa raster di countour utilizzando r.surf.contour. Una mappa di pendenza ed esposizione sono state quindi generate utilizzando r.slope.aspect partendo dalla mappa raster del contour. Le categorie sono state assegnate ai diversi intervalli di pendenza ed esposizione a cui è stata assegnata una classe di pericolosità. Anche alle aree di vegetazione sono stati assegnati punteggi di rischio diversi. Tutte le mappe raster risultanti sono state quindi combinate utilizzando mapcalc e hanno ottenuto un punteggio finale di rischio. I punteggi di rischio sono stati quindi divisi in tre categorie principali: alto; medio; e basso.
 
@@ -33,7 +33,7 @@ Poiché tutti i comandi di GRASS possono essere eseguiti dalla riga di comando, 
 ## Conclusione
 Nel complesso QGIS, insieme al plug-in GRASS, ha fornito un'ottima esperienza e un ottimo risultato finale per il Comune che ha eseguito la propria mappatura del rischio di incendi boschivi. Il plugin GRASS fornisce un'interfaccia molto facile da usare per GRASS tramite QGIS. Poiché QGIS è in grado di aprire il formato raster GRASS in modo nativo, l'integrazione è molto semplice e le mappe possono essere create con facilità.
 
-The project won an encouragement award at the Queensland Planning Institute of Australia state planning awards in 2010 \[2\]
+Nel 2010 il progetto ha ricevuto un premio di incoraggiamento ai Queensland state planning awards del Planning Institute of Australia \[2\]
 ## Riferimenti
 - \[1\] <http://www.emergency.qld.gov.au/publications/spp/>
 - \[2\] <http://digital.crowtherblayne.com.au/default.aspx?xml=crowther_pia.xml>

@@ -18,7 +18,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>August 01, 2014</span>
+  <span>1 agosto 2014</span>
 </p>
 
 Snowy Hydro Limited (SHL) è un generatore di energia elettrica di picco con sede nelle Snowy Mountains del New South Wales, Australia. Nonostante possieda una varietà di impianti di generazione in tutto il paese, Snowy Hydro Limited è conosciuta soprattutto per la custodia di un pezzo iconico dell'infrastruttura australiana, lo Snowy Mountains Hydro Electric Scheme.
@@ -29,7 +29,7 @@ La classificazione della copertura nevosa nei mesi invernali consente a SHL di m
 
 <figure>
 <img src="../images/australia_snowyhydro1.jpg" class="align-center" height="43400" alt="images/australia_snowyhydro1.jpg" />
-<figcaption>Map 1.1 Snowy Water Catchment Map</figcaption>
+<figcaption>Mappa 1.1 Mappa del bacino idrografico Snowy Water</figcaption>
 </figure>
 
 ## Sfondo
@@ -41,50 +41,50 @@ L'algoritmo NDSI è abbastanza semplice (vedi sotto in Formula 1.1 - Normalised 
 
 <figure>
 <img src="../images/australia_snowyhydro8.png" alt="australia_snowyhydro8.png" />
-<figcaption>Formula 1.1 - Normalised Difference Snow Index (NDSI)</figcaption>
+<figcaption>Formula 1.1 - Indice di neve a differenza normalizzata (NDSI)</figcaption>
 </figure>
 
 Questo algoritmo NDSI restituisce risultati compresi tra -1 e 1, con una soglia per la neve tipicamente superiore a 0,4. Un esempio dell'output NDSI è mostrato di seguito (Mappa 1.3 - output NDSI), accanto ad un'immagine a colori naturali (Mappa 1.2 - MODIS true color) per il 13 luglio 2014. Come si vede da queste immagini, l'output NDSI è molto buono nel discriminare le aree innevate da altri tipi di copertura del suolo e dalle nuvole. Può tuttavia classificare erroneamente come neve porzioni di grandi masse d'acqua, causate da acqua con caratteristiche di assorbimento nella parte dello spettro del vicino infrarosso. Questa caratteristica dell'NDSI indica la necessità di incorporare nel modello una maschera dell'acqua ad un certo punto.
 
 <figure>
 <img src="../images/australia_snowyhydro2.jpg" class="align-left" width="300" alt="australia_snowyhydro2.jpg" />
-<figcaption>Map 1.2 - MODIS true colour</figcaption>
+<figcaption>Mappa 1.2 - MODIS a colori reali</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro3.jpg" class="align-center" width="300" alt="australia_snowyhydro3.jpg" />
-<figcaption>Map 1.3 - NDSI output</figcaption>
+<figcaption>Mappa 1.3 - Risultato NDSI</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro4.jpg" class="align-left" width="300" alt="australia_snowyhydro4.jpg" />
-<figcaption>Map 1.4 - Recoded "Snow" vs "Non snow"</figcaption>
+<figcaption>Mappa 1.4 - Ricodifica "Neve" e "Non neve"</figcaption>
 </figure>
 
-The NDSI output is created with some very simple band map by using the GRASS module \"r.mapcalculator\". Once the NDSI grid was available the NDSI threshold of 0.4 needed to be applied and this would result in a boolean grid depicting \"Snow\" and \"Non snow\" areas. To get that classification another GRASS module \"r.recode\" was used and produced the result shown above in Map 1.4 Recoded 'Snow' vs 'Non Snow'.
+Il risultato NDSI si ottiene con un'algebra di bande molto semplice, usando il modulo GRASS \"r.mapcalculator\". Una volta disponibile la griglia NDSI, occorreva applicare la soglia NDSI di 0,4, che avrebbe prodotto una griglia booleana con le aree \"Neve\" e \"Non neve\". Per ottenere questa classificazione si è usato un altro modulo GRASS, \"r.recode\", che ha prodotto il risultato mostrato sopra nella Mappa 1.4 Ricodifica 'Neve' e 'Non neve'.
 
-The recoded grid was then converted to a vector polygon dataset and the snow covered areas were extracted (shown below, Map 1.5 - Extracted snow). The snow covered areas were then clipped to the Snowy Water Catchment (shown below, Map - 1.6 Snow inside the SWC), then the large water bodies are masked out (shown below, Map 1.7 - Final snow covered area), and finally the area statistics for the snow covered area is generated.
+La griglia ricodificata è stata poi convertita in un insieme di dati vettoriale di poligoni e sono state estratte le aree coperte da neve (sotto, Mappa 1.5 - Neve estratta). Le aree coperte da neve sono state poi ritagliate sul bacino idrografico Snowy Water (sotto, Mappa 1.6 - Neve all'interno dello SWC), poi sono stati mascherati i grandi corpi idrici (sotto, Mappa 1.7 - Area finale coperta da neve) e infine sono state calcolate le statistiche di superficie dell'area coperta da neve.
 
 <figure>
 <img src="../images/australia_snowyhydro5.jpg" class="align-left" width="300" alt="australia_snowyhydro5.jpg" />
-<figcaption>Map 1.5 - Extracted Snow</figcaption>
+<figcaption>Mappa 1.5 - Neve estratta</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro6.jpg" class="align-center" width="300" alt="australia_snowyhydro6.jpg" />
-<figcaption>Map 1.6 - Snow inside the SWC</figcaption>
+<figcaption>Mappa 1.6 - Neve all'interno dello SWC</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro7.jpg" class="align-left" width="300" alt="australia_snowyhydro7.jpg" />
-<figcaption>Map 1.7 - Final snow covered area</figcaption>
+<figcaption>Mappa 1.7 - Area finale coperta da neve</figcaption>
 </figure>
 
-The output from the model is a vector polygon showing the snow covered area within the Snowy Water Catchment. The attributes of the polygon include the area covered by the snow and the percentage of the catchment that is covered. The model in its entirety can be seen below in \"Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model\".
+Il risultato del modello è un poligono vettoriale che mostra l'area coperta da neve all'interno del bacino idrografico Snowy Water. Gli attributi del poligono comprendono l'area coperta da neve e la percentuale del bacino coperta. Il modello completo è visibile sotto in \"Immagine 1.1 - Modello degli Strumenti di Processing di QGIS per l'indice di neve a differenza normalizzata (NDSI)\".
 
 <figure>
 <img src="../images/australia_snowyhydro.png" class="align-center" width="600" alt="australia_snowyhydro.png" />
-<figcaption>Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model</figcaption>
+<figcaption>Immagine 1.1 - Modello degli Strumenti di Processing di QGIS per l'indice di neve a differenza normalizzata (NDSI)</figcaption>
 </figure>
 
 ## Risultati / Conclusione

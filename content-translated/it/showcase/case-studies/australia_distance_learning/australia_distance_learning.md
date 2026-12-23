@@ -22,7 +22,7 @@ In media, il 93% degli studenti del corso ha usato il software QGIS e le risorse
 
 ![Students response graph](./images/australia_distance_learning2.png){.align-center}
 
-Feedback comments to the question, *\"what were the best aspects of this course\"* included:
+Tra i commenti di riscontro alla domanda *\"quali sono stati gli aspetti migliori di questo corso\"* c'erano:
 - * I dettagli negli audiovisivi QGIS registrati. *
 - * Utilizzo e apprendimento del software QGIS *
 - * Il software QGIS era interessante *
@@ -37,10 +37,10 @@ Feedback comments to the question, *\"what were the best aspects of this course\
 - * L'uso di QGIS ha contribuito ad affrontare e a comprendere la teoria fornita in questo corso *
 - * Gli esercizi QGIS sono ben progettati e accompagnano gli studenti passo dopo passo attraverso il processo di utilizzo di un GIS *
 
-It is clear that student's benefited substantially from the use of QGIS. QGIS provided the same learning opportunity for each student enrolled in the course irrespective of where they were or how they accessed the material
+È evidente che gli studenti hanno tratto un beneficio notevole dall'uso di QGIS. QGIS ha offerto la stessa opportunità di apprendimento a ogni studente iscritto al corso, indipendentemente da dove si trovasse o da come accedesse al materiale
 ## Conclusione
 In conclusione, l'uso del software QGIS nell'insegnamento di corsi GIS presso istituti scolastici con un sistema di apprendimento online, offre grandi vantaggi sia agli studenti che all'università. Tuttavia, ci sono due aspetti importanti nell'utilizzo positivo di QGIS per l'apprendimento e l'insegnamento. In primo luogo, è necessario sviluppare risorse di apprendimento pratico personalizzate adatte all'ambiente locale e, in secondo luogo, la procedura di valutazione dovrebbe richiedere l'uso applicato del software.
 ## Autori
-Dr Badri Basnet (<basnetb@usq.edu.au>) is a Senior Lecturer at the University of Southern Queensland (USQ), where he teaches Geographic Information Systems (GIS) and other related courses. Badri has extensive teaching experiences in higher education institutions in and outside Australia. He is heavily involved in scholarship of learning and teaching of GIS courses in an online (or distance) education environment. His learning and teaching research focus is in the development and use of open educational resources in GIS education.
+Il dott. Badri Basnet (<basnetb@usq.edu.au>) è Senior Lecturer alla University of Southern Queensland (USQ), dove insegna Sistemi informativi geografici (GIS) e altri corsi correlati. Badri ha una vasta esperienza di insegnamento in istituti di istruzione superiore in Australia e all'estero. Si dedica molto allo studio dell'insegnamento e dell'apprendimento nei corsi GIS in ambienti di formazione online (o a distanza). La sua ricerca su insegnamento e apprendimento si concentra sullo sviluppo e sull'uso di risorse educative aperte nella formazione GIS.
 
-Dr Ernest Dunwoody (<edunwoody1@gmail.com>) specialises in GIS and remote sensing image analysis applications. This includes ecosystem analysis, sustainable development plans for natural areas, soils mapping, and precision agriculture applications. He has found the wide range of embedded functions, Plugins, and processing tools available through QGIS give it unparalleled flexibility in processing. This familiarity allows him to develop instructional QGIS videos based on Australian spatial data sets.
+Il dott. Ernest Dunwoody (<edunwoody1@gmail.com>) è specializzato in applicazioni GIS e di analisi di immagini di telerilevamento, tra cui l'analisi degli ecosistemi, i piani di sviluppo sostenibile per le aree naturali, la cartografia dei suoli e le applicazioni di agricoltura di precisione. Ha riscontrato che l'ampia gamma di funzioni incorporate, plugin e strumenti di processing disponibili in QGIS gli offre una flessibilità di elaborazione senza pari. Questa familiarità gli permette di sviluppare video didattici su QGIS basati su insiemi di dati spaziali australiani.
