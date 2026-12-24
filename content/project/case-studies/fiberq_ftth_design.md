@@ -38,7 +38,10 @@ Main features:
 - Optical schematics generated from the network model
 - Publishing to PostGIS and a preview map for sharing designs
 
-![FiberQ network design in QGIS](../images/fiberq_network_design.webp)
+![FiberQ network design in QGIS](../images/fiberq_network_design_1.webp)
+![FiberQ network design in QGIS](../images/fiberq_network_design_2.webp)
+![FiberQ network design in QGIS](../images/fiberq_network_design_3.webp)
+![FiberQ network design in QGIS](../images/fiberq_network_design_4.webp)
 
 The plugin is mostly used by small operators and rural access projects. For them, a free and open tool makes the difference between planning in GIS and planning on paper.
 
