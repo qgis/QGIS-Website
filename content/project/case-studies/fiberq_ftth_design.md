@@ -1,14 +1,4 @@
----
-title: "FiberQ: Open Source FTTH/GPON Network Design in QGIS"
-draft: false
-HasBanner: false
-sidebar: true
-thumbnail: "images/thumbnail_fiberq.webp"
-section: "project"
-type: "case-study"
-date: 2026-12-23
-featured: false
-archived: false
+
 ---
 
 {{< content-start >}}
