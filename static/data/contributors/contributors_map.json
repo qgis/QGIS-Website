@@ -5,7 +5,7 @@
     "how_to_update": "Run 'python scripts/update_individual_contributors.py --geojson-only' or with --token to update both files",
     "documentation": "See CONTRIBUTING.md section: Automated Content and Manual Edit Guidelines"
   },
-  "generated_at": "2026-12-24T03:29:50.621321+00:00",
+  "generated_at": "2026-12-24T09:33:16.284092+00:00",
   "type": "FeatureCollection",
   "features": [
     {
@@ -418,9 +418,9 @@
       "properties": {
         "login": "ptitjano",
         "avatar_url": "https://avatars.githubusercontent.com/u/497207?v=4",
-        "total_contributions": 829,
+        "total_contributions": 830,
         "has_github_account": true,
-        "qgis_core": 826,
+        "qgis_core": 827,
         "documentation": 3,
         "web_sites": 0
       },
@@ -1665,9 +1665,9 @@
       "properties": {
         "login": "larsl",
         "avatar_url": "https://avatars.githubusercontent.com/u/1218082?v=4",
-        "total_contributions": 74,
+        "total_contributions": 73,
         "has_github_account": true,
-        "qgis_core": 74,
+        "qgis_core": 73,
         "documentation": 0,
         "web_sites": 0
       },
@@ -11711,6 +11711,18 @@
         "documentation": 1,
         "web_sites": 0,
         "qgis_core": 0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "login": "Felipe-Flores-creator",
+        "avatar_url": "https://avatars.githubusercontent.com/u/208407267?u=8e54d70f6c667d6d3217e7296e86532474c20bd1&v=4",
+        "total_contributions": 1,
+        "has_github_account": true,
+        "documentation": 1,
+        "web_sites": 0
       },
       "geometry": null
     },
