@@ -48,7 +48,7 @@ QGIS was the natural platform. The plugin is written in Python with **PyQGIS** a
 
 Because everything lives in QGIS layers, users can combine FiberQ with any other data source: cadastral parcels, address points, OpenStreetMap, aerial imagery or their own operator data.
 
-![Validation report in FiberQ](../images/fiberq_validation_report.webp)
+![Validation report in FiberQ](/images/fiberq_validation_report.webp)
 
 FiberQ also generates an optical schematic from the same network model. Cables, ducts, closures, cabinets and outlets are laid out as a readable diagram with fiber counts and lengths.
 
