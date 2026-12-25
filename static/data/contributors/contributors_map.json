@@ -5,7 +5,7 @@
     "how_to_update": "Run 'python scripts/update_individual_contributors.py --geojson-only' or with --token to update both files",
     "documentation": "See CONTRIBUTING.md section: Automated Content and Manual Edit Guidelines"
   },
-  "generated_at": "2026-12-24T09:33:16.284092+00:00",
+  "generated_at": "2026-12-25T03:33:33.819600+00:00",
   "type": "FeatureCollection",
   "features": [
     {
@@ -51,10 +51,10 @@
       "properties": {
         "login": "DelazJ",
         "avatar_url": "https://avatars.githubusercontent.com/u/7983394?u=b2c76a3d83057b6f3b0ce59280ca38cfa69951cf&v=4",
-        "total_contributions": 6885,
+        "total_contributions": 6887,
         "has_github_account": true,
         "qgis_core": 1149,
-        "documentation": 5715,
+        "documentation": 5717,
         "web_sites": 21
       },
       "geometry": null
@@ -6362,6 +6362,19 @@
     {
       "type": "Feature",
       "properties": {
+        "login": "gerocarto",
+        "avatar_url": "https://avatars.githubusercontent.com/u/75847128?u=125a3caaf08f19d6b46faa9fc3fa0a15781ecb51&v=4",
+        "total_contributions": 3,
+        "has_github_account": true,
+        "documentation": 3,
+        "web_sites": 0,
+        "qgis_core": 0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
         "login": "sewe2000",
         "avatar_url": "https://avatars.githubusercontent.com/u/59435262?u=2e4fd2d33c267feaae9d063b92c4c866e0924c0a&v=4",
         "total_contributions": 2,
@@ -11653,7 +11666,7 @@
       "type": "Feature",
       "properties": {
         "login": "Abdelrahman737",
-        "avatar_url": "https://avatars.githubusercontent.com/u/153742888?u=7d7e8bd9be3da019942df6aac564cb06c982c232&v=4",
+        "avatar_url": "https://avatars.githubusercontent.com/u/153742888?u=fae6944f6d051d6c83e8c7dfe703a926f9ac7543&v=4",
         "total_contributions": 1,
         "has_github_account": true,
         "documentation": 1,
@@ -11704,25 +11717,13 @@
     {
       "type": "Feature",
       "properties": {
-        "login": "gerocarto",
-        "avatar_url": "https://avatars.githubusercontent.com/u/75847128?u=125a3caaf08f19d6b46faa9fc3fa0a15781ecb51&v=4",
-        "total_contributions": 1,
-        "has_github_account": true,
-        "documentation": 1,
-        "web_sites": 0,
-        "qgis_core": 0
-      },
-      "geometry": null
-    },
-    {
-      "type": "Feature",
-      "properties": {
         "login": "Felipe-Flores-creator",
         "avatar_url": "https://avatars.githubusercontent.com/u/208407267?u=8e54d70f6c667d6d3217e7296e86532474c20bd1&v=4",
         "total_contributions": 1,
         "has_github_account": true,
         "documentation": 1,
-        "web_sites": 0
+        "web_sites": 0,
+        "qgis_core": 0
       },
       "geometry": null
     },
