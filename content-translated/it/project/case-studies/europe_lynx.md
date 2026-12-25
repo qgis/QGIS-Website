@@ -17,39 +17,39 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>February 01, 2015</span>
+  <span>1 febbraio 2015</span>
 </p>
 
 Un caso di studio per promuovere la comprensione di base della modellazione dell'habitat della fauna selvatica per gli studenti sulla base di dati open source.
 ## Introduzione
-Challenged with the task of GIS based modeling for the first time, a working group of undergraduate forestry students of the University for Sustainable Development Eberswalde (HNEE) conducted literature research for habitat suitability and behavior of the Eurasian Lynx (*Lynx lynx*). In the module 'Applied GIS in Natural Resource Management', under the guidance of Prof. Mund, the students quickly discovered the subject's complexity, especially within regard to the adaptability of species to changing environments. With limited research published in English about lynx habitat on the Romanian side, we continued the project based on only freely available data sets and open-source software, aiming to establish conceptual knowledge of habitat modeling, strengthening skills on widely applied QGIS tools and to create a **basic expert model** in the process.
+Alle prese per la prima volta con la modellazione basata sul GIS, un gruppo di lavoro di studenti di scienze forestali della University for Sustainable Development Eberswalde (HNEE) ha svolto una ricerca bibliografica sull'idoneità dell'habitat e sul comportamento della lince eurasiatica (*Lynx lynx*). Nel modulo 'Applied GIS in Natural Resource Management', con la guida del Prof. Mund, gli studenti hanno scoperto presto la complessità dell'argomento, soprattutto per quanto riguarda l'adattabilità delle specie ad ambienti che cambiano. Poiché in inglese sono pubblicate poche ricerche sull'habitat della lince sul versante rumeno, abbiamo continuato il progetto basandoci solo su insiemi di dati liberamente disponibili e software open source, con l'obiettivo di acquisire conoscenze concettuali sulla modellazione dell'habitat, rafforzare le competenze sugli strumenti QGIS più usati e creare, nel processo, un **modello esperto di base**.
 ## Metodologia
 Tutti i dati raccolti sono stati elaborati con QGIS 2.6 e 2.8, proiettati in ETRS89 / ETRS-LAEA e memorizzati secondo la direttiva INSPIRE per soddisfare gli standard UE. È stato definito e applicato a tutti i dati di input un **indice discreto dei pesi** globale.
 
 <figure>
 <img src="../images/europe_lynx1.png" alt="europe_lynx1.png" />
-<figcaption>Figure 1: Workflow - Lynx habitat expert model</figcaption>
+<figcaption>Figura 1: flusso di lavoro - modello esperto dell'habitat della lince</figcaption>
 </figure>
 
 **Descrizione del flusso di lavoro**
-- Area of Interest \[Step I -- II\]: Based on selected national park areas and adding a 10 kilometer buffer, a minimum bounding box \[α\] was created and clipped with the outline of the river Danube (derived from Corine Land Cover 2006). Further clipping tools \[β\] were applied to all additional data as an initial preparation step (Figure 2)
-- Land Cover Suitability Model \[Step IX\]: \[γ\] Input III and IV were transformed into shape files using the inbuilt #Polygonize function. Corine Landcover (2006) data was reclassified using the field calculator to group land use classes and assign respective index values. Similar processing was applied to Hansen Forestcover data (2000), extracting only areas of cover equal or higher 75 %. Sub-model IX was produced by using the functions #Merge Shapes to combine III with IV and #Rasterize
+- Area di interesse \[Passo I -- II\]: in base alle aree dei parchi nazionali selezionate e aggiungendo un buffer di 10 chilometri, è stato creato un perimetro di delimitazione minimo \[α\], ritagliato con il contorno del fiume Danubio (derivato da Corine Land Cover 2006). Altri strumenti di ritaglio \[β\] sono stati applicati a tutti i dati aggiuntivi come passo iniziale di preparazione (Figura 2)
+- Modello di idoneità della copertura del suolo \[Passo IX\]: \[γ\] gli input III e IV sono stati trasformati in shapefile usando la funzione integrata #Polygonize. I dati Corine Landcover (2006) sono stati riclassificati con il Calcolatore Campi per raggruppare le classi di uso del suolo e assegnare i rispettivi valori dell'indice. Un'elaborazione simile è stata applicata ai dati Hansen Forestcover (2000), estraendo solo le aree con una copertura uguale o superiore al 75 %. Il sottomodello IX è stato prodotto usando le funzioni #Merge Shapes, per combinare III con IV, e #Rasterize
 
 *Nota: le classi di copertura del suolo sono state raggruppate per possibile presenza di lince e attività umana. Sebbene tecnicamente di origine più antica, le informazioni relative ai valori di copertura forestale sono state integrate per indicare il miglioramento degli habitat e come esempio generale di aggregazione di set di dati spaziali*.
-- Habitat Suitability Model \[Step X\]: \[δ\] An Elevation Suitability Index was derived from the AsterDEM 2.0 \[VI\] and together with a Population Density Index \[V\] was integrated into the final habitat suitability model (Figure 3) by using the #Raster calculator
+- Modello di idoneità dell'habitat \[Passo X\]: \[δ\] un indice di idoneità dell'elevazione è stato derivato da AsterDEM 2.0 \[VI\] e, insieme a un indice di densità di popolazione \[V\], è stato integrato nel modello finale di idoneità dell'habitat (Figura 3) usando #Raster calculator
 
 ```
     Cover Suitability Model * Population Density Index * Elevation Suitability Index
 ```
-*Note:Defining forest (\>= 75 % cover) as best suitable and using the elevation data to reduce index values above assumed tree line is conceptually related to habitat of deer as the main prey*
-- Potential Hunter Accessibility Model \[Step XI\]: Applying the #Terrain analysis tool \[ε\], a slope layer was extracted from the DEM data and combined \[η\] with a road distance layer, which was produced by processing rasterized OSM road data within the #Proximity function and index values assigned using #Reclassify grid values
+*Nota: definire la foresta (copertura \>= 75 %) come la più idonea e usare i dati di elevazione per ridurre i valori dell'indice al di sopra del limite presunto degli alberi è concettualmente legato all'habitat del cervo come preda principale*
+- Modello di accessibilità potenziale dei cacciatori \[Passo XI\]: applicando lo strumento #Terrain analysis \[ε\], un layer della pendenza è stato estratto dai dati del DEM e combinato \[η\] con un layer della distanza dalle strade, prodotto elaborando i dati stradali OSM rasterizzati con la funzione #Proximity e assegnando i valori dell'indice con #Reclassify grid values
 
 ```
                           Slopelayer
     Road distance * ( 1 + ----------- )
                              100
 ```
-- Conservation Value Model \[Step XII\]: Is the result of the #Raster calculator function: (Figure 4)
+- Modello del valore di conservazione \[Passo XII\]: è il risultato della funzione #Raster calculator: (Figura 4)
 
 ```
     (Habitat Suitability Model * Hunter Accessibility Model)

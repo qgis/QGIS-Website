@@ -18,7 +18,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>May 01, 2014</span>
+  <span>1 maggio 2014</span>
 </p>
 
 Questo studio spiega come preparare le mappe offline da sorgenti WMS/WFS o qualsiasi mappa caricata in QGIS, scaricando le tile con l'aiuto di uno script in python. Lo script genera anche un mosaico di tutte le piastrelle.
@@ -29,21 +29,21 @@ QGIS offre uno strumento per connettersi e accedere a qualsiasi servizio WMS. La
 
 <figure>
 <img src="../images/india_pune1.png" class="align-left" alt="india_pune1.png" />
-<figcaption>QGIS with WMS tiles</figcaption>
+<figcaption>QGIS con tasselli WMS</figcaption>
 </figure>
 
 ## Console python
-A short script was written in "Python Console" with help available on QGIS official website in PyQGIS Developer Cookbook. Script consists of basically 4 components as following,
+È stato scritto un breve script nella "Console Python", con l'aiuto del PyQGIS Developer Cookbook disponibile sul sito web ufficiale di QGIS. Lo script è composto essenzialmente da 4 componenti, come segue,
 1. X,Y coordinate (superiore sinistro inferiore e destro) della prima piastrella
 2. Dimensione della piastrella da scaircare (es 0.001 X 0.001 gradi)
 3. Numero di piastrelle da scaricare (calcolata in base all'estensione della mappa e alla dimensione della piastrella)
 4. Cartella di destinazione dove memorizzare le piastrelle
 
-The script works in two simple for loops first which defines the extent of map in QGIS map view and run row/columns. Once the map extent is set then map is loaded in QGIS. The delay of 3 seconds (depends on internet connection) was introduced before saving map as jpg in user defined directory. Once the script is executed all the tiles created in directory can be directly loaded in QGIS or single mosaic is prepared from Raster \> Miscellaneous \> Merge or Build Virtual Raster (Catalog). Both tools generates mosaic but basic difference in Merge creates an image independent of tiles whereas Virtual raster generates a link in all individual tiles (tiles are required).
+Lo script funziona con due semplici cicli for: il primo definisce l'estensione della mappa nella vista mappa di QGIS e scorre righe/colonne. Una volta impostata l'estensione, la mappa viene caricata in QGIS. Prima di salvare la mappa come jpg nella cartella definita dall'utente è stato introdotto un ritardo di 3 secondi (dipende dalla connessione internet). Una volta eseguito lo script, tutti i tasselli creati nella cartella possono essere caricati direttamente in QGIS, oppure si prepara un unico mosaico da Raster \> Miscellanea \> Fondi o Crea Raster Virtuale (Catalogo). Entrambi gli strumenti generano un mosaico, ma la differenza di base è che Fondi crea un'immagine indipendente dai tasselli, mentre il raster virtuale genera un collegamento a tutti i singoli tasselli (i tasselli sono richiesti).
 
 <figure>
 <img src="../images/india_pune2.png" class="align-left" alt="india_pune2.png" />
-<figcaption>Python script and directory where tiles are stored</figcaption>
+<figcaption>Script Python e cartella in cui sono memorizzati i tasselli</figcaption>
 </figure>
 
 Il metodo ha limitazioni: i cambiamenti nella mappa lato server non si rifletteranno nelle mappe offline.  In questo caso l'utente dovrà ripetere la procedura e generare nuovi offline mappa. La seconda limitazione è che la mappa offline creata sarà in formato immagine e non può essere utilizzata per la creazione di mappe tematiche o per la classificazione delle immagini. Con alcuni sforzi supplementari, alcune mappe possono essere convertiti in immagini vettoriali con qualche perdita di dati.
@@ -53,7 +53,7 @@ Il mosaico è una pura immagine anche se è scaricato dalla mappa tematica (7-8 
 Queste esperienze dimostrano che QGIS può essere utilizzata a qualsiasi livello avanzato. Con competenze di programmazione si può scrivere un piccolo script o un plug-in per migliorare la qualità del lavoro e risparmiare tempo. In QGIS, l'accesso a un repository di plug-in sviluppati a livello mondiale, è il lato migliore di QGIS. Il PyQGIS Developer Cookbook è una grande risorsa per scrivere uno script e elaborazione dati raster è molto più facile ora con l'aiuto di strumenti GDAL.
 ## Autori
 Questo articolo è stato scritto nel maggio 2014 da Prashant Kadgi, a Pune (India) e lavora attualmente come consulente in servizi di consulenza GIS. Dal 2009 lavora con GIS & RS in NRM, forestali, e-governance, progetti di sviluppo software, in diverse regioni dell'India e del mondo.
-- Contact: <kadgiprashant@gmail.com>
+- Contatto: <kadgiprashant@gmail.com>
 - Sito web www.gisappco.com (in costruzione)
 
 {{<content-end >}}

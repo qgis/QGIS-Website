@@ -7,12 +7,12 @@ featured: false
 section: progetto
 sidebar: true
 thumbnail: images/china_hydro1.jpg
-title: Producing an arcHYDRO like output with QGIS
+title: Produrre un risultato simile ad arcHYDRO con QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Producing an arcHYDRO like output with QGIS
+# Produrre un risultato simile ad arcHYDRO con QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -20,35 +20,35 @@ type: case-study
   <span>1 gennaio 2015</span>
 </p>
 
-I work for a urban planning company in China. It is often difficult to design proper environmental protection because the common sources of data may be a state secret or may not even exist. Frequently, we are asked to do designs without proper survey data. In addition there is usually not enough time for a proper study. My background is in Urban Planning with a minor in Environmental Science.
+Lavoro per una società di pianificazione urbana in Cina. Spesso è difficile progettare un'adeguata protezione ambientale, perché le fonti di dati più comuni possono essere un segreto di Stato o addirittura non esistere. Di frequente ci viene chiesto di realizzare progetti senza dati di rilievo adeguati. Inoltre, di solito non c'è abbastanza tempo per uno studio appropriato. La mia formazione è in pianificazione urbana, con una specializzazione secondaria in scienze ambientali.
 
 ![](../images/china_hydro1.jpg)
 
-The task was plan a conservation park on the Chinese side of the Ili River which supplies 80% of the water to Lake Balkhash. FOSS GIS application + FOSS GIS data stores + FOSS GIS education were all critical to reconstruct and model the Hydrological and Ecological processes necessary for authentic conservation planning. As a non-scientist with no prior training or experience I could not have done it without all three. My company did not and would not pay to purchase GIS software to run the industry standard arcHYDRO.
+Il compito era pianificare un parco naturale protetto sul lato cinese del fiume Ili, che fornisce l'80% dell'acqua al lago Balkhash. Applicazioni GIS FOSS + archivi di dati GIS FOSS + formazione GIS FOSS sono stati tutti fondamentali per ricostruire e modellare i processi idrologici ed ecologici necessari per un'autentica pianificazione della conservazione. Senza una formazione scientifica e senza alcuna preparazione o esperienza precedente, non avrei potuto farlo senza tutti e tre. La mia azienda non ha pagato, e non avrebbe pagato, l'acquisto di software GIS per eseguire arcHYDRO, lo standard del settore.
 
 ![](../images/china_hydro2.jpg)
 ## Storia
-With some trial and error I was able to produce an arcHYDRO like output from QGIS. Beginning with a USGS Hydrosheds DEM which was converted into a Regularized Spline with Tension using the GRASS functions inside QGIS and training by Helena Mitsova. The RST surface was analyzed this surface to find the catchments and flow paths, and resulting vector topologies were cleaned up in QGIS to generate the Hydrologic network and also to build up the attribute tables.
+Dopo vari tentativi sono riuscito a produrre con QGIS un risultato simile ad arcHYDRO. Sono partito da un DEM USGS Hydrosheds, convertito in una spline regolarizzata con tensione (RST) usando le funzioni di GRASS all'interno di QGIS e la formazione di Helena Mitsova. La superficie RST è stata analizzata per trovare i bacini idrografici e i percorsi di flusso, e le topologie vettoriali risultanti sono state ripulite in QGIS per generare la rete idrologica e anche per costruire le tabelle degli attributi.
 
 ![](../images/china_hydro3.jpg)
 
-This network was ranked by r.stream extension in GRASS to build Hortons and Hacks stream ordering. Then a distance to outlet surface grid was generated and analyzed by zonal statistics to find the farthest point. Next, r.drain in GRASS to trace a time of concentration line. Finally v.net in GRASS was used to build a network of pour points, flow paths, TOC paths, and HMDP for each watershed. In this workflow, the QGIS tool attribute by location was invaluable.
+Questa rete è stata classificata con l'estensione r.stream di GRASS per costruire l'ordinamento dei corsi d'acqua secondo Horton e Hack. Poi è stata generata una superficie grid della distanza dallo sbocco, analizzata con le statistiche zonali per trovare il punto più lontano. Successivamente è stato usato r.drain in GRASS per tracciare una linea del tempo di corrivazione. Infine, v.net in GRASS è stato usato per costruire una rete di punti di chiusura, percorsi di flusso, percorsi TOC e HMDP per ogni bacino idrografico. In questo flusso di lavoro, lo strumento di QGIS per gli attributi per posizione è stato prezioso.
 
 ![](../images/china_hydro4.jpg)
 
-After the basic hydrologic network was finished I used UN FAO soils database with table joins to classify soils. Then using query functions in QGIS the FAO soils were converted to USDA soils. A previously downloaded USGS ETM7+ grid was classified with the i.cluser and r.maxlik in GRASS into a NLCD grid. By using reclassification tables I converted the landcover to Manning\'s n-value grid for overland flow. Finally I wrote a lookup table in r.mapcalc and merged the soil and landcover grids into and NRCS TR-55 curve numbers following the arcHYDRO methodology.
+Una volta completata la rete idrologica di base, ho usato il database dei suoli UN FAO con unioni di tabelle per classificare i suoli. Poi, usando le funzioni di interrogazione di QGIS, i suoli FAO sono stati convertiti in suoli USDA. Un grid USGS ETM7+ scaricato in precedenza è stato classificato con i.cluser e r.maxlik in GRASS in un grid NLCD. Usando tabelle di riclassificazione ho convertito la copertura del suolo in un grid dei valori n di Manning per il deflusso superficiale. Infine ho scritto una tabella di ricerca in r.mapcalc e ho fuso i grid dei suoli e della copertura del suolo nei numeri di curva NRCS TR-55, seguendo la metodologia arcHYDRO.
 
 ![](../images/china_hydro5.jpg)
 
-To create the rainfall grids I performed statistical analysis on GHCN tables to find rainfall depths for design storms of 1,2,5,10,50,100 year returns. Then I downloaded a free sample grid of PRISM for China and assuming a linear relationship, converted average cell values to maximum cell values in order to build maximum rainfall intensity grids.
+Per creare i grid delle precipitazioni ho eseguito analisi statistiche sulle tabelle GHCN, per trovare le altezze di pioggia degli eventi di progetto con tempi di ritorno di 1, 2, 5, 10, 50 e 100 anni. Poi ho scaricato un grid campione gratuito di PRISM per la Cina e, ipotizzando una relazione lineare, ho convertito i valori medi delle celle in valori massimi, per costruire i grid dell'intensità massima delle precipitazioni.
 ## Conclusione
-I began using QGIS out of desperation for lack of arcMAP but now I never want to go back. The investment of time in FOSS is worthwhile because you can take it with you to any job. The combination of GRASS QGIS PostGIS gives you the full functionality of expensive GIS systems. The online learning resources provided were as valuable as the actual software. I was able to learn QGIS fast enough to produce a great project in a fast based real world industry environment.
+Ho iniziato a usare QGIS per disperazione, perché non avevo arcMAP, ma ora non voglio più tornare indietro. Investire tempo nel FOSS vale la pena, perché puoi portarlo con te in qualsiasi lavoro. La combinazione GRASS QGIS PostGIS ti offre tutte le funzionalità dei costosi sistemi GIS. Le risorse di apprendimento disponibili online sono state preziose quanto il software stesso. Sono riuscito a imparare QGIS abbastanza in fretta da realizzare un ottimo progetto in un contesto lavorativo reale dai ritmi serrati.
 ## Autore
 <figure>
 <img src="../images/china_hydro6.jpg" class="align-left" height="220" alt="china_hydro6.jpg" />
 <figcaption>Robert Ward</figcaption>
 </figure>
 
-Robert Ward is an Urban Designer and GIS Analyst at Parsons Brinkerhoff working at the intersection of high technology and high art. He has taught at Tongji University and Autodesk University. He is interested in GIS-based Hydrologic & Hydraulic modelling, Landscape Ecology modelling, Ecosystem Valuation, Transportation Modelling and GIS-Based Design Visualization.
+Robert Ward è un progettista urbano e analista GIS presso Parsons Brinkerhoff e lavora al punto d'incontro tra alta tecnologia e arte. Ha insegnato alla Tongji University e alla Autodesk University. Si interessa di modellazione idrologica e idraulica basata sul GIS, modellazione dell'ecologia del paesaggio, valutazione degli ecosistemi, modellazione dei trasporti e visualizzazione della progettazione basata sul GIS.
 
 {{<content-end >}}

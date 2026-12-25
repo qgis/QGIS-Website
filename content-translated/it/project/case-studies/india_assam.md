@@ -18,10 +18,10 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2013</span>
+  <span>1 marzo 2013</span>
 </p>
 
-Nameri Tiger Reserve (NTR) is one of the 3 tiger reserves of Assam and it is situated in the northern part of Sonitpur District of Assam along the foothills of Eastern Himalayas. Spread over an area of 344 sq km, NTR boasts rich diversity of flora and fauna. The core area of the reserve which constitutes the "Nameri National Park" is bound by River Jia-Bhoreli on the west and River Bor-Dikorai in the east. To the north of the Nameri lies the Pakke Tiger Reserve of Arunachal Pradesh.
+La Nameri Tiger Reserve (NTR) è una delle 3 riserve delle tigri dell'Assam e si trova nella parte settentrionale del distretto di Sonitpur, in Assam, ai piedi dell'Himalaya orientale. Estesa su un'area di 344 km quadrati, la NTR vanta una ricca diversità di flora e fauna. L'area centrale della riserva, che costituisce il "Nameri National Park", è delimitata dal fiume Jia-Bhoreli a ovest e dal fiume Bor-Dikorai a est. A nord di Nameri si trova la Pakke Tiger Reserve dell'Arunachal Pradesh.
 
 ![](../images/india_assam1.png)
 
@@ -31,25 +31,25 @@ Dall'anno 2011, la Tiger Conservation Authority nazionale (NTCA) dell'India ha r
 
 <figure>
 <img src="../images/india_assam2.png" class="align-right" alt="india_assam2.png" />
-<figcaption>Picture of a male tiger that was captured in one of the camera traps</figcaption>
+<figcaption>Foto di una tigre maschio ripresa da una delle fototrappole</figcaption>
 </figure>
 
 Durante il 2012-13, abbiamo implementato il nuovo protocollo di monitoraggio tigre in NTR utilizzando QGIS. Per iniziare, abbiamo digitalizzato il confine NTR in QGIS e salvato come poligono. Questo poligono di confine è stato esportato in GPS per scopi di navigazione durante le indagini sul campo. Abbiamo condotto una vasta indagine nel NTR per ottenere testimonianze di presenza delle tigri come impronte, graffi e escrementi. Sono state registrate le coordinate GPS dei segni delle tigri così come i luoghi adatti per mettere le trappole fotografiche. Al termine del sondaggio, i dati sono stati trasferiti su QGIS usando strumenti GPS per l'ulteriore elaborazione e l'allocazione della località per le trappole fotografiche. È stato preparato un shapefile che contiene i segni tigre e le probabili destinazioni per le trappole fotografiche.
 
 <figure>
 <img src="../images/india_assam3.png" alt="india_assam3.png" />
-<figcaption>Block wise distribution of camera trap locations and assigning camera traps to different forest camps by using voronoi polygons &amp; hub distance.</figcaption>
+<figcaption>Distribuzione per blocchi delle posizioni delle fototrappole e assegnazione delle fototrappole ai diversi campi forestali usando i poligoni di Voronoi &amp; distanza dall'hub.</figcaption>
 </figure>
 
-Next we prepared 4 sq km grid layer using mmqgis plugin. The shape file containing results of sign survey was overlaid on the 4 sq grid to visualise the distribution of camera traps in NTR. Distance matrix option under vector analysis tools was quite handy for determining the inter camera distance. Camera locations having less than 1.8 km inter distance were removed to comply with the monitoring protocol. Due to lack of sufficient cameras to monitor the entire reserve area in one go, we decided to divide the reserve area into 2 blocks of 100 sq km each. Boundaries of these blocks were digitised and saved as separate shape files for both the blocks. Using RGB composition plugin, a false color composite of the reserve was created and the sign survey shape file overlaid to assess the habitat types used by the tiger. During the study period, the camera traps have to be monitored intensively by the field staff. To ensure smooth functioning of monitoring process, we used Voronoi polygon feature of Geometry tools and hub distance of mmqgis plugin for planning logistic requirements. The geographic coordinates of camera traps are required for estimating the tiger density and occupancy modelling of other species. These coordinate details were easily generated from camera trap shape files by using the "Export/ add geometry columns" feature of vector Geometry tools.
+Successivamente abbiamo preparato un layer con un reticolo di 4 km quadrati usando il plugin mmqgis. Lo shapefile con i risultati del rilievo dei segni di presenza è stato sovrapposto al reticolo di 4 km quadrati per visualizzare la distribuzione delle fototrappole nella NTR. L'opzione Matrice di distanze, negli strumenti di analisi vettoriale, è stata molto utile per determinare la distanza tra le fototrappole. Le posizioni con una distanza reciproca inferiore a 1,8 km sono state rimosse per rispettare il protocollo di monitoraggio. Non avendo abbastanza fototrappole per monitorare l'intera area della riserva in una sola volta, abbiamo deciso di dividere l'area della riserva in 2 blocchi di 100 km quadrati ciascuno. I confini di questi blocchi sono stati digitalizzati e salvati come shapefile separati per entrambi i blocchi. Con il plugin RGB composition è stata creata una composizione in falsi colori della riserva, a cui è stato sovrapposto lo shapefile del rilievo dei segni di presenza, per valutare i tipi di habitat usati dalla tigre. Durante il periodo di studio, le fototrappole devono essere monitorate intensivamente dal personale sul campo. Per garantire il buon funzionamento del processo di monitoraggio, abbiamo usato la funzione poligoni di Voronoi degli strumenti di geometria e la distanza dall'hub del plugin mmqgis per pianificare le esigenze logistiche. Le coordinate geografiche delle fototrappole sono richieste per stimare la densità delle tigri e per modellare l'occupazione di altre specie. Queste coordinate sono state generate facilmente dagli shapefile delle fototrappole usando la funzione "Export/ add geometry columns" degli strumenti di geometria vettoriale.
 
 <figure>
 <img src="../images/india_assam4.png" class="align-right" alt="india_assam4.png" />
-<figcaption>Survey grids with tiger presence</figcaption>
+<figcaption>Reticoli di rilievo con presenza di tigri</figcaption>
 </figure>
 
 ## Conclusione
-For the first time in the history of this small tiger reserve of North East India, it was possible to monitor tigers by using camera traps mainly because of QGIS. Results of this monitoring exercise indicate the presence of 8-15 tigers in this landscape. In addition to the tigers, several elusive species have also been photographically documented. Apart from tiger monitoring, we are also using QGIS for activities such as planning habitat management works, revising patrolling schedules, and designing maps for visitors. The user-friendly interface, rich features, in-depth documentation, on-line support and the free/open source philosophy are the few qualities of QGIS that made us to select it over other proprietary software. We believe that QGIS has great potential for empowering individuals/institutions/ involved in conserving endangered wildlife in the developing world by offering GIS technology at little or no cost.
+Per la prima volta nella storia di questa piccola riserva delle tigri dell'India nordorientale è stato possibile monitorare le tigri con le fototrappole, soprattutto grazie a QGIS. I risultati di questo monitoraggio indicano la presenza di 8-15 tigri in questo paesaggio. Oltre alle tigri, sono state documentate fotograficamente anche diverse specie elusive. Oltre che per il monitoraggio delle tigri, usiamo QGIS anche per attività come pianificare i lavori di gestione dell'habitat, rivedere i programmi di pattugliamento e progettare mappe per i visitatori. L'interfaccia facile da usare, le ricche funzionalità, la documentazione approfondita, il supporto online e la filosofia libera/open source sono alcune delle qualità di QGIS che ce lo hanno fatto scegliere rispetto ad altri software proprietari. Crediamo che QGIS abbia un grande potenziale per dare più capacità alle persone e alle istituzioni impegnate nella conservazione della fauna selvatica a rischio nei paesi in via di sviluppo, offrendo la tecnologia GIS a costo minimo o nullo.
 ## Autore
 <figure>
 <img src="../images/india_assamaut.png" class="align-left" height="200" alt="india_assamaut.png" />

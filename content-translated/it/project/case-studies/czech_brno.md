@@ -18,7 +18,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>November 01, 2010</span>
+  <span>1 novembre 2010</span>
 </p>
 
 ## Introduzione
@@ -26,12 +26,12 @@ Il laboratorio di Geografia Sperimentale ed Applicata (LEAG) fa parte del "Colle
 
 <figure>
 <img src="../images/czech_brno1.jpg" class="align-right" alt="czech_brno1.jpg" />
-<figcaption>QGIS while modeling 3D objects (interpolation), terrain analysis</figcaption>
+<figcaption>QGIS durante la modellazione di oggetti 3D (interpolazione), analisi geomorfologica</figcaption>
 </figure>
 
-LEAG plays important role in academic research held in College of Business and Hotel Management. The need of spatial modeling requires also excellent software. The philosophy of minimum cost and maximum efficiency led to choice of open source solutions. This step resulted in using core open source SW such as LibreOffice, GIMP, Inkscape and QGIS. QGIS does not stand alone — we use MapWindow, OpenJump, gvSIG, SAGA and others. But QGIS plays the major role.
+Il LEAG svolge un ruolo importante nella ricerca accademica condotta presso il College of Business and Hotel Management. L'esigenza di modellazione spaziale richiede anche un software eccellente. La filosofia del costo minimo e della massima efficienza ha portato alla scelta di soluzioni open source. Questo passo ha portato a usare software open source di base come LibreOffice, GIMP, Inkscape e QGIS. QGIS non è da solo: usiamo MapWindow, OpenJump, gvSIG, SAGA e altri. Ma QGIS ha il ruolo principale.
 ## Uso di QGIS
-QGIS is the leading software and stands in current versions (because of the "experimental" character of LEAG we are using the latest unstable releases instead of LTS versions) for several reasons:
+QGIS è il software di riferimento e lo è nelle versioni correnti (per il carattere "sperimentale" del LEAG usiamo gli ultimi rilasci instabili invece delle versioni LTS) per diversi motivi:
 - Interfaccia utente grafica (simile ai prodotti commerciali)
 - Sviluppo veloce e integrazione di funzioni desiderate dagli utenti
 - Stabilità e interoperabilità (noi utilizziamo PC con Windows ed Ubuntu)
@@ -41,19 +41,19 @@ L'analisi spaziale è svolta principalmente utilizzando le funzioni di geoproces
 - Modelli di pattern tra posizione spaziale e abitanti
 - Creazione di modelli 3D per la visualizzazione del terreno (e ulteriore utilizzo come hill-shadowing)
 - Memorizzazione, creazione e modifica di database di piccole e medie imprese (+ ulteriore visualizzazione)
-- Homogenizing of free-to-use geodata and creation of "geo-data-bank" for students and researchers at College of Business and Hotel Management
+- Omogeneizzazione di geodati liberamente utilizzabili e creazione di una "banca di geodati" per studenti e ricercatori del College of Business and Hotel Management
 
 QGIS viene usato in sinergia con gli altri prodotti open source. Ad esempio, il layout finale viene elaborato principalmente con Inkscape o GIMP (meno con LibreOffice Draw). Le mappe per il web vengono modificate con Inkscape (dopo l'esportazione SVG) e le mappe raster sono elaborate utilizzando GIMP.
 
-QGIS is also great educational tool. College of Business and Hotel Management offers students subjects like "Geographical Information Systems I. and II." or "Selected chapters from geoinformatic literacy" where QGIS is used as main platform for teaching students how to use GIS and how to produce high-quality maps. Recently, the QGIS was used as main product during GIS Day held at our school on November 2010.
+QGIS è anche un ottimo strumento didattico. Il College of Business and Hotel Management offre agli studenti materie come "Sistemi Informativi Geografici I e II" o "Capitoli scelti di alfabetizzazione geoinformatica", in cui QGIS è usato come piattaforma principale per insegnare agli studenti come usare il GIS e come produrre mappe di alta qualità. Di recente, QGIS è stato usato come prodotto principale durante il GIS Day tenuto nella nostra scuola nel novembre 2010.
 
 <figure>
 <img src="../images/czech_brno2.jpg" class="align-right" alt="czech_brno2.jpg" />
-<figcaption>Using diagrams comparing population between two censuses</figcaption>
+<figcaption>Uso di diagrammi per confrontare la popolazione tra due censimenti</figcaption>
 </figure>
 
 ## Conclusione
-With no cost and high efficiency the Laboratory on Experimental and Applied Geography produces high-quality analysis, maps and visualizations. Using QGIS large databases are being created and further testing of new functions are being done. Finally, one of the highest impact of using QGIS could be seen in education —— QGIS is the first software, which is presented to students. During regular workshops students learn how to legally work with QGIS and how to create their own maps.
+Senza costi e con grande efficienza, il Laboratory on Experimental and Applied Geography produce analisi, mappe e visualizzazioni di alta qualità. Con QGIS vengono creati grandi database e si continua a testare nuove funzioni. Infine, uno degli effetti più importanti dell'uso di QGIS si vede nella didattica: QGIS è il primo software presentato agli studenti. Durante laboratori regolari gli studenti imparano a lavorare legalmente con QGIS e a creare le proprie mappe.
 ## Autore
 <figure>
 <img src="../images/czech_brnoaut.jpg" class="align-left" height="200" alt="czech_brnoaut.jpg" />

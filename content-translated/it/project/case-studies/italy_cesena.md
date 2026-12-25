@@ -12,12 +12,12 @@ type: case-study
 
 ---
 {{<content-start >}}
-# QGIS to describe the Cesena\'s Wall
+# QGIS per descrivere le mura di Cesena
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>October 30, 2015</span>
+  <span>30 ottobre 2015</span>
 </p>
 
 L'UNIVERSITÀ ECAMPUS venne creata come un'Università online e riconosciuta dal MIUR (Ministero Italiano per l'Istruzione, l'Università e la Ricerca) tramite il Decreto Ministeriale del 30 gennaio 2006. Venne fondata con lo scopo di fornire accesso all'università attraverso la sua piattaforma eLearning ai giovani, professionisti, imprenditori, dirigenti e agli attori imprenditoriali e culturali con lo scopo di contribuire al mercato del lavoro. La sede principale, nota anche come Campus Internazionale di Milano, o Campus di Novedrate, si trova nell'ex centro IBM di Novedrate (Como, Italia), in un campus nella ridente Brianza.
@@ -30,13 +30,13 @@ QGIS si è rivelato uno strumento fondamentale per elaborare, analizzare e confr
 
 <figure>
 <img src="../images/italy_cesena1.png" style="width:100.0%" alt="italy_cesena1.png" />
-<figcaption>Fig. 1 Concept Map of the QGIS project</figcaption>
+<figcaption>Fig. 1 Mappa concettuale del progetto QGIS</figcaption>
 </figure>
 
 Utilizzando questi strumenti, ho ottenuto informazioni su:
-- The precision of the Leonardo Da Vinci\'s topographic survey, realized in 1502, such as how many points of this survey are correct (Fig. 2);
-- The Cesena Wall\'s Development from the Roman Age to the 15th Century;
-- The Cesena Wall\'s Demolitions from the 19th Century to the Early 20th Century;
+- La precisione del rilievo topografico di Leonardo da Vinci, realizzato nel 1502, per esempio quanti punti di questo rilievo sono corretti (Fig. 2);
+- Lo sviluppo delle mura di Cesena dall'età romana al XV secolo;
+- Le demolizioni delle mura di Cesena dal XIX secolo all'inizio del XX secolo;
 - I cambiamenti morfologici delle Mura della Città, ad esempio le demolizioni delle sue antiche torri fortificati e delle antiche Porte della Città;
 - The Cesena\'s Urban Progress from the 16th Century to the Present;
 

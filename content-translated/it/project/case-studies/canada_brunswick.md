@@ -54,13 +54,13 @@ Per preparare i dati per l'utilizzo nella mappa finale, sono stati usati i segue
 <figcaption>Mappa del sentiero nel Compositore di stampe</figcaption>
 </figure>
 
-Once the data required to create the map was assembled and in a usable format the creation of the final map was started. To create the hiking map data was symbolized and labeled with the symbolization properties dialog and labeled with QGIS's very functional label engine. Once labels and symbolization were in place the map composer tool was run to create the layout. It was very easy to add useful map elements such as a custom north arrow and elevation profile in the print composer. Two layouts were created since it was to be a double-sided map. Once both layouts were created they were exported as PDF files and sent to the printers.
+Una volta raccolti i dati richiesti per creare la mappa, in un formato utilizzabile, è iniziata la creazione della mappa finale. Per creare la mappa escursionistica, i dati sono stati simbolizzati con la finestra di dialogo delle proprietà della simbologia ed etichettati con il motore di etichettatura di QGIS, molto funzionale. Una volta definite etichette e simbologia, è stato usato lo strumento compositore di stampe per creare il layout. È stato molto facile aggiungere elementi utili alla mappa, come una freccia del nord personalizzata e un profilo di elevazione, nel compositore di stampe. Sono stati creati due layout, perché la mappa doveva essere stampata su due lati. Una volta creati, entrambi i layout sono stati esportati come file PDF e inviati alla tipografia.
 ## Conclusione
-The hiking map was printed on heavy-duty waterproof paper, folded and inserted in the back of the new edition of the Fundy Footpath Hiker's Guide Book. QGIS was the best and most functional choice for the creation of this map. Being free software the price was right for a volunteer creating a map for a non-profit organization. But the real advantage of QGIS was that it had all of the functionality and tools required to create a highly useful and detailed hiking map from start to finish. I would highly recommend QGIS to both experienced and beginning GIS users alike.
+La mappa escursionistica è stata stampata su carta impermeabile resistente, piegata e inserita in fondo alla nuova edizione della Fundy Footpath Hiker's Guide Book. QGIS è stato la scelta migliore e più funzionale per la creazione di questa mappa. Essendo un software libero, il prezzo era quello giusto per chi crea una mappa come volontario per un'organizzazione senza scopo di lucro. Ma il vero vantaggio di QGIS è che aveva tutte le funzionalità e gli strumenti richiesti per creare, dall'inizio alla fine, una mappa escursionistica molto utile e dettagliata. Consiglio vivamente QGIS agli utenti GIS, sia esperti sia alle prime armi.
 
 <figure>
 <img src="../images/canada_brunswick5.jpg" class="align-right" alt="canada_brunswick5.jpg" />
-<figcaption>The final Fundy Footpath map with accompanying guidebook</figcaption>
+<figcaption>La mappa finale del Fundy Footpath con la guida che la accompagna</figcaption>
 </figure>
 
 ## Collegamenti

@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2012</span>
+  <span>1 luglio 2012</span>
 </p>
 
 ![](../images/india_hyderabad1.png)
@@ -37,12 +37,12 @@ Le applicazioni del software durante il corso sono generalmente concentrate su "
 
 <figure>
 <img src="../images/india_hyderabad3.png" class="align-right" alt="india_hyderabad3.png" />
-<figcaption>Conducted QGIS training courses and participants</figcaption>
+<figcaption>Corsi di formazione QGIS svolti e partecipanti</figcaption>
 </figure>
 
 I temi principali trattati sono l'introduzione di base al GIS e il software QGIS, le barre degli strumenti, la struttura plug-in, georeferenziazione, la creazione / modifica di dati vettoriali, clip (Raster / Vector), fusione, l'analisi del terreno, contorni,. da file csv a shp,. da shp a kml e viceversa, il trattamento dei dati GPS, interpolazione, modifica delle tabelle/query, campo calcolatrice, stampa ecc compositore e alcune analisi di base sui dati vettoriali. Oltre all'introduzione di vari link di aiuto disponibili, per i partecipanti è stato creato un gruppo LinkedIn per il supporto post-formazione.
 
-Number of QGIS-based trainings conducted by author with participants' details is shown in the table:
+Il numero di corsi di formazione basati su QGIS tenuti dall'autore, con i dettagli sui partecipanti, è mostrato nella tabella:
 ## Avvenuto
 Ogni mese, la formazione viene fatta con 20-30 partecipanti e tale numero è in aumento ogni mese. I giudizi di formazione sono molto positivi e incoraggianti. I certificati vengono forniti ai partecipanti dopo il completamento della formazione. Attualmente dispense vengono fornite ai partecipanti in formato cartaceo e guide, software e dati, ma il piano è creare DVD contenenti conferenze registrate su schermate/demo di vari argomenti in hindi e in inglese. Nel futuro, potrebbe essere avviato un programma di certificazione e un diploma
 ## Autore
@@ -51,6 +51,6 @@ Ogni mese, la formazione viene fatta con 20-30 partecipanti e tale numero è in 
 <figcaption>H K Solanki</figcaption>
 </figure>
 
-This article was contributed in July 2012 by H K Solanki, Assistant professor, NIRD Jaipur centre, Website: <http://www.nird.org.in>
+Questo articolo è stato fornito nel luglio 2012 da H K Solanki, docente assistente, centro NIRD di Jaipur. Sito web: <http://www.nird.org.in>
 
 {{<content-end >}}

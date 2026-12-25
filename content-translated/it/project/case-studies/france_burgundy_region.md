@@ -20,7 +20,7 @@ type: case-study
   <span>1 agosto 2013</span>
 </p>
 
-An interdisciplinary group of researchers based at the University of North Carolina have been working in the Burgundy region of France for over 30 years. We are trying to understand the changing patterns of human settlement and land use over a period of 2,000 years from the Iron Age, Gallo-Roman, Medieval periods into the present. Our project has included a wide variety of disciplinary researchers, and part of our project includes how to conduct such long-duration interdisciplinary research activities. GIS, GPS and remote sensing have been integral to our work, and our GIS database was first created in 1986, one of the first such archaeological applications. We have done archaeological, historical, geological, ecological, and ethnographic research in the area surrounding the commune of Uxeau, in Southern Burgundy, which is a rich and resilient landscape that has maintained productivity and stability for an extended period.
+Un gruppo interdisciplinare di ricercatori della University of North Carolina lavora nella regione francese della Borgogna da oltre 30 anni. Cerchiamo di capire come sono cambiati gli insediamenti umani e l'uso del suolo in un periodo di 2.000 anni, dall'età del ferro ai periodi gallo-romano e medievale, fino al presente. Il nostro progetto ha coinvolto ricercatori di discipline molto diverse, e una parte del progetto riguarda proprio come condurre attività di ricerca interdisciplinari di così lunga durata. GIS, GPS e telerilevamento sono stati parte integrante del nostro lavoro, e il nostro database GIS è stato creato per la prima volta nel 1986, una delle prime applicazioni archeologiche di questo tipo. Abbiamo svolto ricerche archeologiche, storiche, geologiche, ecologiche ed etnografiche nell'area intorno al comune di Uxeau, nella Borgogna meridionale, un paesaggio ricco e resiliente che ha mantenuto produttività e stabilità per un lungo periodo.
 
 ![](../images/france_burgundy.jpg)
 ## Il nostro progetto ed esempio di utilizzo di QGIS
@@ -34,29 +34,29 @@ I dati e le tipologie di analisi che abbiamo utilizzato per studiare questo comp
 
 <figure>
 <img src="../images/france_burgundy2.jpg" class="align-left" alt="france_burgundy2.jpg" />
-<figcaption>A view of our project QGIS database. At right is the eVis GPS ground photo and data of a recently drained pond dating back at least to 1834. In the GIS image at center top you can see the location of the pond as a yellow dot. Red dots show other eVis ground photos of mills and other historical or archaeological sites.</figcaption>
+<figcaption>Una vista del database QGIS del nostro progetto. A destra, la foto GPS a terra di eVis e i dati di uno stagno prosciugato di recente, che risale almeno al 1834. Nell'immagine GIS, in alto al centro, puoi vedere la posizione dello stagno come un punto giallo. I punti rossi mostrano altre foto a terra di eVis di mulini e altri siti storici o archeologici.</figcaption>
 </figure>
 
 ## Conclusione
-Our project started using GRASS in 1986, and has continued to use this, as well as commercial ArcGIS and a variety of other tools such as Photoshop, Garmin's BaseCamp, eVis and others. With many collaborators at various institutions in the US and Europe, and graduate students coming and going, using free and open source tools makes a lot of sense. We have found that the combination of QGIS and GRASS provides capable data analysis and visualization, ease of use, interoperability, and portability for our project. Archaeologists have had a strong presence in the GRASS and open source GIS communities for many years, and have contributed much to this important effort, developing and sharing many capabilities. I have taught several 4-day QGIS/GRASS/R short courses in France over the years, sharing these tools with many archaeologists from throughout France.
+Il nostro progetto ha iniziato a usare GRASS nel 1986 e continua a usarlo, insieme al software commerciale ArcGIS e a vari altri strumenti come Photoshop, BaseCamp di Garmin, eVis e altri. Con molti collaboratori in varie istituzioni degli Stati Uniti e dell'Europa, e con dottorandi che vanno e vengono, usare strumenti liberi e open source ha molto senso. Abbiamo constatato che la combinazione di QGIS e GRASS offre al nostro progetto valide capacità di analisi e visualizzazione dei dati, facilità d'uso, interoperabilità e portabilità. Gli archeologi hanno una forte presenza nelle comunità di GRASS e del GIS open source da molti anni e hanno contribuito molto a questo importante impegno, sviluppando e condividendo molte funzionalità. Negli anni ho tenuto in Francia diversi corsi brevi di 4 giorni su QGIS/GRASS/R, condividendo questi strumenti con molti archeologi di tutta la Francia.
 
-Our research will continue to explore the long-term history of the inhabitants' relationship with this landscape and we will expand our work beyond our current focus on mills and ponds to include changing patterns of forests, pastures and meadows, croplands and former vineyards in the area.
+La nostra ricerca continuerà a esplorare la storia a lungo termine del rapporto degli abitanti con questo paesaggio, e amplieremo il nostro lavoro oltre l'attuale interesse per mulini e stagni, per includere i cambiamenti di foreste, pascoli e prati, terreni coltivati ed ex vigneti della zona.
 
 <figure>
 <img src="../images/france_burgundy3.jpg" class="align-left" alt="france_burgundy3.jpg" />
-<figcaption>From top left going clockwise: Some of the local Charolais cattle, doing ethnographic interviews with local farmers, a GIS map showing forest change from 1759 to 1983, and a book of Uxeau 1791 cadastral tax records. In the center is a color 1759 Cassini map of the area.</figcaption>
+<figcaption>In senso orario, dall'alto a sinistra: alcuni bovini Charolais locali, interviste etnografiche con gli agricoltori del posto, una mappa GIS che mostra i cambiamenti della foresta dal 1759 al 1983 e un libro dei registri fiscali catastali di Uxeau del 1791. Al centro, una mappa Cassini a colori dell'area, del 1759.</figcaption>
 </figure>
 
 ## Contatti
-- Project website: <http://burgundylandscapes.com> with more information and online publications.
-- Dr. Scott Madry: <http://scottmadry.web.unc.edu> or email: madrys 'at' email.unc.edu
+- Sito web del progetto: <http://burgundylandscapes.com>, con ulteriori informazioni e pubblicazioni online.
+- Dr. Scott Madry: <http://scottmadry.web.unc.edu> o email: madrys 'at' email.unc.edu
 
 ## Autori
 <figure>
 <img src="../images/france_burgundy4.png" class="align-left" height="220" alt="france_burgundy4.png" />
-<figcaption>Jones, Tickner and Madry doing field work</figcaption>
+<figcaption>Jones, Tickner e Madry durante il lavoro sul campo</figcaption>
 </figure>
 
-This article was contributed in August 2013 by Dr. Scott Madry. He is a research associate professor in the Curriculum in Archaeology at the University of North Carolina at Chapel Hill's Research Laboratories of Archaeology. He is on the faculty of the International Space University in Strasbourg, France, and is a chercheur associé du Laboratoire Archéologie et Territoires de l\'UMR 7324 CITERES, Université François-Rabelais/CNRS. This research project is conducted collaboratively with Dr. Elizabeth A. Jones, historical anthropologist (UNC), Dr. Amanda B. Tickner, paleoethnobotanist (UNC) and Dr. D. Seth Murray, ethnographer and oral historian (NCSU).
+Questo articolo è stato fornito nell'agosto 2013 dal Dr. Scott Madry. È professore associato di ricerca del Curriculum in Archaeology presso i Research Laboratories of Archaeology della University of North Carolina at Chapel Hill. Fa parte del corpo docente della International Space University di Strasburgo, in Francia, ed è chercheur associé du Laboratoire Archéologie et Territoires de l\'UMR 7324 CITERES, Université François-Rabelais/CNRS. Questo progetto di ricerca è condotto in collaborazione con Dr. Elizabeth A. Jones, antropologia storica (UNC), Dr. Amanda B. Tickner, paleoetnobotanica (UNC), e Dr. D. Seth Murray, etnografia e storia orale (NCSU).
 
 {{<content-end >}}

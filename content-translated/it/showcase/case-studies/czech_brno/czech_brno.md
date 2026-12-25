@@ -10,7 +10,7 @@ Il laboratorio di Geografia Sperimentale ed Applicata (LEAG) fa parte del "Colle
 
 LEAG plays important role in academic research held in College of Business and Hotel Management. The need of spatial modeling requires also excellent software. The philosophy of minimum cost and maximum efficiency led to choice of open source solutions. This step resulted in using core open source SW such as LibreOffice, GIMP, Inkscape and QGIS. QGIS does not stand alone --\-- we use MapWindow, OpenJump, gvSIG, SAGA and others. But QGIS plays the major role.
 ## Uso di QGIS
-QGIS is the leading software and stands in current versions (because of the "experimental" character of LEAG we are using the latest unstable releases instead of LTS versions) for several reasons:
+QGIS è il software di riferimento e lo è nelle versioni correnti (per il carattere "sperimentale" del LEAG usiamo gli ultimi rilasci instabili invece delle versioni LTS) per diversi motivi:
 - Interfaccia utente grafica (simile ai prodotti commerciali)
 - Sviluppo veloce e integrazione di funzioni desiderate dagli utenti
 - Stabilità e interoperabilità (noi utilizziamo PC con Windows ed Ubuntu)
@@ -20,11 +20,11 @@ L'analisi spaziale è svolta principalmente utilizzando le funzioni di geoproces
 - Modelli di pattern tra posizione spaziale e abitanti
 - Creazione di modelli 3D per la visualizzazione del terreno (e ulteriore utilizzo come hill-shadowing)
 - Memorizzazione, creazione e modifica di database di piccole e medie imprese (+ ulteriore visualizzazione)
-- Homogenizing of free-to-use geodata and creation of "geo-data-bank" for students and researchers at College of Business and Hotel Management
+- Omogeneizzazione di geodati liberamente utilizzabili e creazione di una "banca di geodati" per studenti e ricercatori del College of Business and Hotel Management
 
 QGIS viene usato in sinergia con gli altri prodotti open source. Ad esempio, il layout finale viene elaborato principalmente con Inkscape o GIMP (meno con LibreOffice Draw). Le mappe per il web vengono modificate con Inkscape (dopo l'esportazione SVG) e le mappe raster sono elaborate utilizzando GIMP.
 
-QGIS is also great educational tool. College of Business and Hotel Management offers students subjects like "Geographical Information Systems I. and II." or "Selected chapters from geoinformatic literacy" where QGIS is used as main platform for teaching students how to use GIS and how to produce high-quality maps. Recently, the QGIS was used as main product during GIS Day held at our school on November 2010.
+QGIS è anche un ottimo strumento didattico. Il College of Business and Hotel Management offre agli studenti materie come "Sistemi Informativi Geografici I e II" o "Capitoli scelti di alfabetizzazione geoinformatica", in cui QGIS è usato come piattaforma principale per insegnare agli studenti come usare il GIS e come produrre mappe di alta qualità. Di recente, QGIS è stato usato come prodotto principale durante il GIS Day tenuto nella nostra scuola nel novembre 2010.
 
 ![Using diagrams comparing population between two censuses](./images/czech_brno2.jpg){.align-right}
 ## Conclusione

@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2014</span>
+  <span>1 luglio 2014</span>
 </p>
 
 L'Istituto Nazionale per lo Sviluppo Rurale & Panchayati Raj (NIRD&PR) è un istituto del Ministero dello Sviluppo Rurale, del governo dell'India. La sede centrale si trova a Hyderabad città dell'India ed ha tre centri sub a Guwahati, Jaipur e Patna city. Guwahati è la capitale dello Stato di Assam (lato nord-est del paese).  NIRD Guwahati Il Centro partecipa attivamente in breve (per la maggior parte in 5 giorni compreso un giorno palmare rilievo GPS) GIS corsi residenziali per Stato membro, del Quartiere e livello di blocchi i funzionari di governo degli otto Stati dell'India nordorientale. A parte i funzionari di governo, le facoltà universitarie, docenti universitari, studiosi e reputato ricerca ong sono anche addestrati. Corsi di formazione vengono completamente sponsorizzato da NIRD e i partecipanti sono a carico solo le spese di viaggio. L'autore lavora in NIRD Guwahati centro come Professori a Contratto (GIS) e di coordinamento GIS e Sviluppo Rurale corsi relativi al centro insieme a Dr. K. Haloi, formazione e coordinatore della ricerca, i/c, C-GARD, NIRD&PR-NERC.
@@ -47,6 +47,6 @@ Ogni mese, la formazione viene fatta con 20-30 partecipanti e tale numero è in 
 <figcaption>Alajangi Simhachalam</figcaption>
 </figure>
 
-This article was contributed in July 2014 by Alajangi Simhachalam, Adjunct Faculty, NIRD-NERC, Guwahati Website: <http://www.nirdnerc.nic.in>
+Questo articolo è stato fornito nel luglio 2014 da Alajangi Simhachalam, docente a contratto, NIRD-NERC, Guwahati. Sito web: <http://www.nirdnerc.nic.in>
 
 {{<content-end >}}

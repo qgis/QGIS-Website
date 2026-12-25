@@ -23,4 +23,4 @@ Ogni mese, la formazione viene fatta con 20-30 partecipanti e tale numero è in 
 ## Autori
 ![Alajangi Simhachalam](./images/india_guwahati2.png){.align-left}
 
-This article was contributed in July 2014 by Alajangi Simhachalam, Adjunct Faculty, NIRD-NERC, Guwahati Website: <http://www.nirdnerc.nic.in>
+Questo articolo è stato fornito nel luglio 2014 da Alajangi Simhachalam, docente a contratto, NIRD-NERC, Guwahati. Sito web: <http://www.nirdnerc.nic.in>
