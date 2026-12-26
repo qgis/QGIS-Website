@@ -5,7 +5,7 @@
     "how_to_update": "Run 'python scripts/update_individual_contributors.py --geojson-only' or with --token to update both files",
     "documentation": "See CONTRIBUTING.md section: Automated Content and Manual Edit Guidelines"
   },
-  "generated_at": "2026-12-25T09:29:25.388196+00:00",
+  "generated_at": "2026-12-26T03:35:40.310752+00:00",
   "type": "FeatureCollection",
   "features": [
     {
@@ -11724,6 +11724,18 @@
         "documentation": 1,
         "web_sites": 0,
         "qgis_core": 0
+      },
+      "geometry": null
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "login": "Ujjawal0711",
+        "avatar_url": "https://avatars.githubusercontent.com/u/193391883?u=1432c24d1b5cf35d13cf0776ec31eeac66f26b80&v=4",
+        "total_contributions": 1,
+        "has_github_account": true,
+        "documentation": 1,
+        "web_sites": 0
       },
       "geometry": null
     },
