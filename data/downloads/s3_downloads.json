@@ -1,26 +1,26 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-26T05:04:08.562121+00:00",
+  "generated_at": "2026-12-26T15:03:45.662394+00:00",
   "statistics": {
-    "total_files": 210185,
-    "total_size": 6940555752106,
+    "total_files": 210188,
+    "total_size": 6942116621551,
     "total_size_formatted": "6.31 TB",
     "by_category": {
       "installer": {
-        "count": 195322,
-        "size": 5833618966589,
+        "count": 195323,
+        "size": 5835177410000,
         "size_formatted": "5.31 TB"
       },
       "other": {
-        "count": 8990,
-        "size": 42741618381,
+        "count": 8991,
+        "size": 42741618456,
         "size_formatted": "39.81 GB"
       },
       "image": {
-        "count": 123,
-        "size": 35387599,
-        "size_formatted": "33.75 MB"
+        "count": 124,
+        "size": 37813558,
+        "size_formatted": "36.06 MB"
       },
       "data": {
         "count": 5,
@@ -40,12 +40,12 @@
       "no extension": 2299,
       ".bz2": 861,
       ".ddeb": 680,
-      ".sha256sum": 611,
+      ".sha256sum": 612,
       ".exe": 391,
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-26T05:04:08.506464+00:00"
+    "last_updated": "2026-12-26T15:03:45.571937+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -2854,6 +2854,39 @@
                 "size_formatted": "75.00 B",
                 "last_modified": "2026-11-28T18:55:58.613000+00:00",
                 "last_modified_timestamp": 1795892158,
+                "extension": ".sha256sum",
+                "category": "other"
+              },
+              {
+                "key": "macos/ltr/qgis_ltr_final-3_44_17.dmg",
+                "name": "qgis_ltr_final-3_44_17.dmg",
+                "path": "macos/ltr",
+                "size": 1557028051,
+                "size_formatted": "1.45 GB",
+                "last_modified": "2026-12-26T14:53:18.556000+00:00",
+                "last_modified_timestamp": 1798296798,
+                "extension": ".dmg",
+                "category": "installer"
+              },
+              {
+                "key": "macos/ltr/qgis_ltr_final-3_44_17.png",
+                "name": "qgis_ltr_final-3_44_17.png",
+                "path": "macos/ltr",
+                "size": 2425959,
+                "size_formatted": "2.31 MB",
+                "last_modified": "2026-12-26T14:54:58.437000+00:00",
+                "last_modified_timestamp": 1798296898,
+                "extension": ".png",
+                "category": "image"
+              },
+              {
+                "key": "macos/ltr/qgis_ltr_final-3_44_17.sha256sum",
+                "name": "qgis_ltr_final-3_44_17.sha256sum",
+                "path": "macos/ltr",
+                "size": 75,
+                "size_formatted": "75.00 B",
+                "last_modified": "2026-12-26T14:54:55.950000+00:00",
+                "last_modified_timestamp": 1798296895,
                 "extension": ".sha256sum",
                 "category": "other"
               },
@@ -9544,10 +9577,10 @@
             "key": "macos/qgis-macos-ltr.dmg",
             "name": "qgis-macos-ltr.dmg",
             "path": "macos",
-            "size": 1555612691,
+            "size": 1557028051,
             "size_formatted": "1.45 GB",
-            "last_modified": "2026-11-28T18:55:57.472000+00:00",
-            "last_modified_timestamp": 1795892157,
+            "last_modified": "2026-12-26T14:54:54.924000+00:00",
+            "last_modified_timestamp": 1798296894,
             "extension": ".dmg",
             "category": "installer"
           },
@@ -9557,8 +9590,8 @@
             "path": "macos",
             "size": 2425959,
             "size_formatted": "2.31 MB",
-            "last_modified": "2026-11-28T18:56:04.246000+00:00",
-            "last_modified_timestamp": 1795892164,
+            "last_modified": "2026-12-26T14:55:00.033000+00:00",
+            "last_modified_timestamp": 1798296900,
             "extension": ".png",
             "category": "image"
           },
@@ -9568,8 +9601,8 @@
             "path": "macos",
             "size": 75,
             "size_formatted": "75.00 B",
-            "last_modified": "2026-11-28T18:55:59.697000+00:00",
-            "last_modified_timestamp": 1795892159,
+            "last_modified": "2026-12-26T14:54:56.855000+00:00",
+            "last_modified_timestamp": 1798296896,
             "extension": ".sha256sum",
             "category": "other"
           },
