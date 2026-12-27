@@ -15,6 +15,6 @@ Embora grande parte do trabalho para o nosso projeto é de natureza técnica, n�
 
 Contactos úteis:
 
-QGIS PSC (Project Steering Commity: [psc@qgis.org](mailto:psc@qgis.org))
+PSC do QGIS (Comitê Diretor do Projeto: [psc@qgis.org](mailto:psc@qgis.org))
 
 {{<content-end >}}

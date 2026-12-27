@@ -3,9 +3,9 @@ build:
   list: local
   render: ligação
 date: '2026-03-15'
-description: With the QGIS Grant Programme 2025, we were able to support 6 enhancement
-  proposals that improve the QGIS project. The…
+description: Com o Programa de Subsídios do QGIS de 2025, conseguimos apoiar 6 propostas
+  de melhoria que aprimoram o projeto QGIS. O...
 externalLink: https://blog.qgis.org/2026/03/15/reports-from-the-winning-grant-proposals-2025/
-title: Reports from the winning grant proposals 2025
+title: Relatórios das propostas de subsídios vencedoras de 2025
 
 ---

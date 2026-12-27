@@ -3,9 +3,9 @@ build:
   list: local
   render: ligação
 date: '2019-05-06'
-description: Dear QGIS Community Our first three rounds of Grant Proposals were a
-  great success. We are very pleased to announce…
+description: Prezada comunidade do QGIS, nossas três primeiras rodadas de propostas
+  de subsídios foram um grande sucesso. Temos o enorme prazer de anunciar...
 externalLink: https://blog.qgis.org/2019/05/06/qgis-grants-%234-call-for-grant-proposals-2019/
-title: 'QGIS Grants #4: Call for Grant Proposals 2019'
+title: 'Subsídios do QGIS #4: Chamada de Propostas de Subsídios 2019'
 
 ---

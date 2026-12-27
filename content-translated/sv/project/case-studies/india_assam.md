@@ -38,7 +38,7 @@ Under 2012–2013 införde vi det nya övervakningsprotokollet i NTR med hjälp 
 
 <figure>
 <img src="../images/india_assam3.png" alt="india_assam3.png" />
-<figcaption>Block wise distribution of camera trap locations and assigning camera traps to different forest camps by using voronoi polygons &amp; hub distance.</figcaption>
+<figcaption>Fördelning av kamerafällornas lägen per block och tilldelning till olika skogsläger med hjälp av Voronoi-polygoner och avstånd till knutpunkter.</figcaption>
 </figure>
 
 Därefter skapade vi ett rutnätslager med rutor på 4 kvadratkilometer med mmqgis-insticksmodulen. Shape-filen med spårinventeringen lades ovanpå rutnätet för att visa kamerafällornas fördelning i NTR. Avståndsmatrisen bland vektoranalysverktygen var till stor hjälp för att bestämma avstånden mellan kamerorna. Platser med mindre än 1,8 kilometers avstånd till en annan kamera togs bort för att följa protokollet. Eftersom kamerorna inte räckte för hela reservatet samtidigt delade vi in det i två block på vardera 100 kvadratkilometer. Blockens gränser digitaliserades och sparades i separata shape-filer. Med RGB-kompositionsmodulen skapade vi en falskfärgsbild av reservatet och lade spårlagret ovanpå för att bedöma vilka livsmiljöer tigrarna använde. Fältpersonalen behöver kontrollera kamerafällorna ofta under studien. För att planera logistiken använde vi verktyget för Voronoipolygoner bland geometriverktygen och avstånd till nav i mmqgis. Kamerornas geografiska koordinater behövs för att uppskatta tigertätheten och modellera andra arters förekomst. Koordinaterna skapades enkelt från kamerornas shape-filer med vektorverktygets ”Exportera/lägg till geometrikolumner”.

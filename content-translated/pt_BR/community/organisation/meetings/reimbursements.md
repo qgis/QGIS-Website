@@ -8,16 +8,16 @@ type: page
 ---
 {{<content-start >}}
 # Reembolsos dos encontros de programadores
-The QGIS project holds twice-yearly developer meetings, typically somewhere in Europe. The purpose of the meetings is to provide face-to-face time for developers. It is a forum for presenting new ideas, planning, putting heads together to solve problems and so on.
+O projeto QGIS realiza reuniões de desenvolvedores duas vezes por ano, normalmente em algum lugar na Europa. O objetivo das reuniões é proporcionar tempo presencial para os desenvolvedores. É um fórum para apresentar novas ideias, planejar, juntar mentes para resolver problemas e assim por diante.
 
-We use funding from our [Sustaining Membership Program Overview]({{< ref "/funding/membership.md" >}}) to facilitate the event, with co-funding from the host who usually supplies the venue and the infrastructure for hosting the meeting. Individual developers also co-fund the event by donating their time and in many cases financially supporting their visit to the meeting directly.
+Utilizamos financiamento do nosso [Visão geral do Programa de Membros Apoiadores]({{< ref "/funding/membership.md" >}}) para viabilizar o evento, com cofinanciamento do anfitrião que geralmente fornece o local e a infraestrutura para sediar a reunião. Desenvolvedores individuais também cofinanciam o evento doando seu tempo e, em muitos casos, apoiando financeiramente sua visita à reunião diretamente.
 
 Precisa de um reembolso para despesas QGIS HF?
 -
-If you are a contributor to the project (to either code, documentation, translation, or infrastructure), you think your participation to the HF will be useful for the project, and you do not have funds to cover for travelling and lodging, you can [apply for refund](https://goo.gl/forms/YKm5fo7ll5GfQEJI3), at least 40 days in advance
+Se você é um colaborador do projeto (seja em código, documentação, tradução ou infraestrutura), acha que sua participação na HF será útil para o projeto e não possui fundos para cobrir viagens e hospedagem, você pode [solicitar reembolso](https://goo.gl/forms/YKm5fo7ll5GfQEJI3), com pelo menos 40 dias de antecedência
 1. Ao solicitar, por favor, deixe-nos saber (i) uma estimativa do montante total exigido, e (ii) como a sua participação contribuirá para QGIS
 2. Solicitações posteriores (<40 dias) serão tidas em conta, com base no orçamento disponível e as prioridades do PSC
-3. Please note that our funds are limited, so we’ll generally not be able to refund all participants
+3. Observe que nossos fundos são limitados, portanto, geralmente não poderemos reembolsar todos os participantes
 4. Core Devs (qualquer pessoa com diretos de atualizar diretamente o repositório) membros e PSC terão prioridade na atribuição de fundos
 5. Pelo menos 30 dias de antecedência, PSC irá comunicar a decisão a todos aqueles que solicitaram
 6. O reembolso será enviado para sua conta bancária depois da HF, com base nas contas efetivamente pagas e enviadas para o nosso Tesoureiro.

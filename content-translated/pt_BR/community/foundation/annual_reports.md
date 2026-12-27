@@ -1,7 +1,7 @@
 ---
 HasBanner: false
-description: We are publishing an annual report for the preceding year highlighting
-  key activities within the QGIS project.
+description: Estamos publicando um relatório anual para o ano anterior destacando
+  as principais atividades dentro do projeto QGIS.
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
@@ -11,28 +11,28 @@ type: page
 ---
 {{<content-start >}}
 # Relatórios anuais
-Starting in 2016, coincident with the establishment of a formal legal entity (Swiss “Verein”), we are publishing an annual report for the preceding year highlighting key activities within the QGIS project.
+A partir de 2016, coincidindo com o estabelecimento de uma entidade jurídica formal (“Verein” suíço), estamos publicando um relatório anual para o ano anterior destacando as principais atividades dentro do projeto QGIS.
 
 Observe que o relatório conterá algumas informações financeiras que também estão disponíveis como um relatório separado na seção de finanças deste site.
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2025.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2025" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2025.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2025" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2024.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2024" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2024.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2024" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2023.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2023" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2023.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2023" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2022.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2022" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2022.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2022" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2021.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2021" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2021.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2021" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2020.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2020" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2020.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2020" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2019.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2019" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2019.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2019" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2018.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2018" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2018.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2018" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2017.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2017" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2017.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2017" listSubtitle="Baixar PDF" >}}
 
-{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2016.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS Annual Report 2016" listSubtitle="Download PDF" >}}
+{{<rich-list listLink="../annual-project-reports/QGISAnnualReport2016.pdf" linkAttr="download" layoutClass="half" listTitle="Relatório Anual do QGIS 2016" listSubtitle="Baixar PDF" >}}
 
 {{<content-end >}}

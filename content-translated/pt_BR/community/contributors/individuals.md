@@ -15,9 +15,9 @@ type: page
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Colaboradores individuais
-This list features individuals who contribute to QGIS, based on their activity (commits) on GitHub.
+Esta lista apresenta indivíduos que contribuem para o QGIS, com base em sua atividade (envios) no GitHub.
 
-**Special Recognition:** Look for the 👑 and ⭐ icons highlighting our **QGIS Project Founder** and **Honorary PSC Members** who have made extraordinary contributions to the project beyond commit numbers.
+**Reconhecimento Especial:** Procure pelos ícones 👑 e ⭐ que destacam nosso **Fundador do Projeto QGIS** e os **Membros Honorários do PSC** que fizeram contribuições extraordinárias para o projeto além dos números de envios.
 
 {{<rich-content-end >}}
 

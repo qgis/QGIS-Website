@@ -386,7 +386,7 @@ This algorithm splits a line into multiple geodesic segments, whenever the line 
 
 Whenever line segments in the input geometry cross the antimeridian, they will be split into two segments, with the latitude of the breakpoint being determined using a geodesic line connecting the points either side of this segment. The current project ellipsoid setting will be used when calculating this breakpoint.
 
-If the input geometry contains M or Z values, these will be linearly interpolated for the new vertices created at the antimeridian.
+Se a geometria de entrada contiver valores M ou Z, estes serão interpolados linearmente para os novos vértices criados no antimeridiano.
 
 Supports in-place edit mode also.
 

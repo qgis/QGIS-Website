@@ -1127,6 +1127,12 @@ sectionPagesMenu = 'main'
     [languages.pt_br]
     locale = "pt_br"
     weight = 2
+
+  [languages.pt_BR]
+  locale = "pt_BR"
+  weight = 2
+  contentDir = "content-translated/pt_BR"
+
 [module]
   # English (base language) - only original content
   [[module.mounts]]

@@ -11,11 +11,11 @@ type: page
 {{<content-start >}}
 # Arquivo
 Versões anteriores do QGIS estão disponíveis nos seguintes locais:
-* [QGIS.org hosted downloads](/downloads)
-* [Older releases for macOS / OS X](/downloads/macOS/)
-* [OSGeo hosted downloads](https://download.osgeo.org/qgis/)
-* [Legacy 'Kyngchaos' macOS / OS X downloads](https://www.kyngchaos.com/software/archive/).
+* [Downloads hospedados no QGIS.org](/downloads)
+* [Versões anteriores para macOS / OS X](/downloads/macOS/)
+* [Downloads hospedados na OSGeo](https://download.osgeo.org/qgis/)
+* [Downloads legados 'Kyngchaos' para macOS / OS X](https://www.kyngchaos.com/software/archive/).
 
-Plugins for QGIS are also available [at plugins.qgis.org](https://plugins.qgis.org/plugins/).
+Os complementos para o QGIS também estão disponíveis [em plugins.qgis.org](https://plugins.qgis.org/plugins/).
 
 {{<content-end >}}

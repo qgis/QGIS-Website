@@ -22,7 +22,7 @@ I Piani di Recupero (PDR) dovevano seguire regole ben precise che richiedevano d
 
 Per ogni tematismo sono state prodotte mappe usandoi dati e attributi recuperati durante l'indagine (per lo stato attuale) e dati modificati durante la fase di studio e progettazione.
 
-Thus a photo was linked to every building facilitating the design and analisys in the gis project (using the "action" feature). The SQL tools (pgquery, postgis manager, dbmanager et al.) allowed to obtain very sophisticated query immediately viewable in the map canvas such as: volume calculation split by building intended use, standards area calculation in percentage of the total planning area and other minor queries. All useful items for the design and planning study otherwise not possible without a very strength tool like gis (and QGIS in particular).
+A ogni edificio è stata quindi collegata una foto, facilitando la progettazione e l'analisi nel progetto GIS (con la funzionalità "azione"). Gli strumenti SQL (pgquery, postgis manager, dbmanager e altri) hanno permesso di ottenere interrogazioni molto sofisticate, visualizzabili subito nella mappa, come: calcolo dei volumi suddivisi per destinazione d'uso degli edifici, calcolo delle aree a standard in percentuale sull'area totale del piano e altre interrogazioni minori. Tutti elementi utili per lo studio di progettazione e pianificazione, altrimenti non realizzabili senza uno strumento molto potente come il GIS (e QGIS in particolare).
 
 ![QGIS project with building data viewing](./images/italy_vicenza2.png){.align-right}
 
@@ -30,10 +30,10 @@ Infine, è stato prodotto un report di sintesi per ciascun edificio utilizzando 
 
 ![QGIS print composer for final graphic layout](./images/italy_vicenza3.png){.align-right}
 ## Conclusione
-The strength of QGIS is the very user friendly interface coupled with the several tools it offers. The connection with vary data formats (shape files, spatialite db, postgresql/postgis db,\...) facilitates and increases the interoperability between different worlds. And thus the freedom offered by the free software (QGIS, PHP, Libreoffice, QCAD) stimulates and open new horizons.
+Il punto di forza di QGIS è l'interfaccia molto facile da usare, unita ai diversi strumenti che offre. La connessione con vari formati di dati (shapefile, db spatialite, db postgresql/postgis,\...) facilita e aumenta l'interoperabilità tra mondi diversi. E così la libertà offerta dal software libero (QGIS, PHP, Libreoffice, QCAD) stimola e apre nuovi orizzonti.
 
 Ultimo, ma non per importanza: abbiamo lavorato su diverse piattaforme (Windows 7 64 bit, Windows xp 32 bit, Debian server e client) ma non abbiamo mai incontrato problemi insormontabili.
 ## Autore
 ![Flavio Rigolon](./images/italy_vicenzaaut.png){.align-left height="200px"}
 
-This article was contributed May 2012 by Flavio Rigolon. He lives in Vicenza (Italy) and works in Montecchio Maggiore municipality as SIT manager. He has migrated almost all the gis data from proprietary to free platform (QGIS, Postgresql/Postgis, Spatialite). He is a member of GFOSS.it (Associazione Italiana per l\'Informazione Geografica Libera) since 2007 and was a member of the GFOSS.it board from 2010 to 2012.
+Questo articolo è stato fornito nel maggio 2012 da Flavio Rigolon. Vive a Vicenza (Italia) e lavora nel comune di Montecchio Maggiore come responsabile del SIT. Ha migrato quasi tutti i dati GIS da piattaforme proprietarie a piattaforme libere (QGIS, Postgresql/Postgis, Spatialite). È socio di GFOSS.it (Associazione Italiana per l\'Informazione Geografica Libera) dal 2007 ed è stato membro del consiglio direttivo di GFOSS.it dal 2010 al 2012.

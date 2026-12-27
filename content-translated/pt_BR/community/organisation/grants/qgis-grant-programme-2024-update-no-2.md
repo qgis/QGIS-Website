@@ -3,9 +3,9 @@ build:
   list: local
   render: ligação
 date: '2024-06-14'
-description: Thanks to generous supporters, we are in the wonderful position to be
-  able to announce that another project is successfully…
+description: Graças a apoiadores generosos, estamos na maravilhosa posição de poder
+  anunciar que outro projeto foi bem-sucedido...
 externalLink: https://blog.qgis.org/2024/06/14/qgis-grant-programme-2024-update-no.-2/
-title: QGIS Grant Programme 2024 Update no. 2
+title: Atualização nº 2 do Programa de Subsídios do QGIS de 2024
 
 ---

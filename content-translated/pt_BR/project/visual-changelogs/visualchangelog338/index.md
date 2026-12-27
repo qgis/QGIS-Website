@@ -234,7 +234,7 @@ A new dynamic mode for configuration raster elevation is provided where the elev
 
 In this mode, the user can specify a QGIS expression for the lower and upper value corresponding to raster bands, using variables like @band, @band\_name, and @band\_description alongside standard QGIS Expression values, globals, and project variables.
 
-For example:
+Por exemplo:
 
     @band * 100
     

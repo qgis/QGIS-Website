@@ -58,8 +58,8 @@ The main sources of these documents are hosted and managed in GitHub repositorie
 To get started, first [Create a GitHub account](https://github.com/join).
 
 Então, escolha o repositório apropriado:
-- https://github.com/qgis/QGIS-Documentation/issues para documentação QGIS
-- https://github.com/qgis/QGIS-Website/issues para o website
+- https://github.com/qgis/QGIS-Documentation/issues for QGIS documentation
+- https://github.com/qgis/QGIS-Website/issues for the web site
 
 Check if the issue you’d like to report is not already entered.
 
@@ -67,7 +67,7 @@ Clique **Novo Erro**, digite um título e uma descrição clara para seu problem
 
 When you’re finished, click **Submit new issue**.
 
-Note
+Nota
 
 A `Fix me` link is provided at the bottom of any page of the web site to help you directly improve this page and submit pull request.
 
@@ -81,9 +81,9 @@ Most of the plugins in QGIS are published in the official [QGIS Plugins reposito
 
 ## Submitting a Patch to QGIS projects
 In addition to issue report, you can help to fix issues. Fixing issues is done in GitHub through pull requests. You need to [fork the repository](https://help.github.com/articles/working-with-forks/) you want to contribute to and submit pull requests at:
-- https://github.com/qgis/QGIS para os aplicativos QGIS Desktop ou Servidor QGIS 
-- https://github.com/qgis/QGIS-Website para o website em https://qgis.org
-- https://github.com/qgis/QGIS-Documentation para a documentação disponível em https://docs.qgis.org
+- https://github.com/qgis/QGIS for QGIS Desktop or QGIS Server applications
+- https://github.com/qgis/QGIS-Website for the web site at https://qgis.org
+- https://github.com/qgis/QGIS-Documentation for the documentation available at https://docs.qgis.org
 
 You can find a few guidelines that will help you to easily get your patches and pull requests into QGIS projects at [Submitting Pull Requests](https://docs.qgis.org/testing/en/docs/developers_guide/git.html#submitting-pull-requests). And more widely, you may need to read the [Development Process](https://docs.qgis.org/testing/en/docs/developers_guide/git.html) chapter.
 

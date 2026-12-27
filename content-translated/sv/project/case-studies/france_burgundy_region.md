@@ -54,7 +54,7 @@ Vår forskning kommer att fortsätta undersöka den långsiktiga historien om in
 ## Författare
 <figure>
 <img src="../images/france_burgundy4.png" class="align-left" height="220" alt="france_burgundy4.png" />
-<figcaption>Jones, Tickner and Madry doing field work</figcaption>
+<figcaption>Jones, Tickner och Madry utför fältarbete</figcaption>
 </figure>
 
 Artikeln skrevs i augusti 2013 av doktor Scott Madry. Han är biträdande forskningsprofessor vid arkeologiutbildningens forskningslaboratorier vid University of North Carolina i Chapel Hill. Han är också verksam vid International Space University i Strasbourg i Frankrike och associerad forskare vid Laboratoire Archéologie et Territoires, UMR 7324 CITERES, Université François-Rabelais/CNRS. Forskningsprojektet genomförs i samarbete med doktor Elizabeth A. Jones, historisk antropolog (UNC), doktor Amanda B. Tickner, paleobotaniker med inriktning på människans bruk av växter (UNC), och doktor D. Seth Murray, etnograf och muntlig historiker (NCSU).

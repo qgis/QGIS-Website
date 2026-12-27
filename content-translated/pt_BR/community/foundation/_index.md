@@ -2,7 +2,8 @@
 HasBanner: false
 draft: false
 sidebar: true
-subtitle: Giving the power of spatial visualization and decision making tools to everyone
+subtitle: Fornecendo o poder de visualização espacial e ferramentas de tomada de decisão
+  para todos
 title: QGIS Foundation
 type: page
 

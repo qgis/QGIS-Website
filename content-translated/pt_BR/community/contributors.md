@@ -13,10 +13,10 @@ type: page
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Sol Katz Award Recipients
-Celebrating QGIS contributors who received the prestigious Sol Katz Award for exceptional leadership and contributions to geospatial open source software.
+## Agraciados com o Prêmio Sol Katz
+Celebrando os contribuidores do QGIS que receberam o prestigioso Prêmio Sol Katz por liderança excepcional e contribuições para o software geoespacial de código aberto.
 
-{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="View recipients" >}}
+{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="Visualizar agraciados" >}}
 
 {{<rich-content-end >}}
 
@@ -34,7 +34,7 @@ Celebrating QGIS contributors who received the prestigious Sol Katz Award for ex
 ## Organizações contribuintes
 Organizações que contribuem significativamente para o projeto QGIS por meio de desenvolvimento e colaboração
 
-{{<button class="is-success" link="/community/contributors/organisations/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/organisations/" text="Visualizar lista" >}}
 
 {{<rich-content-end >}}
 
@@ -52,7 +52,7 @@ Organizações que contribuem significativamente para o projeto QGIS por meio de
 ## Colaboradores individuais
 Uma homenagem aos desenvolvedores e colaboradores que ajudam a construir o QGIS por meio de suas contribuições de código e esforços colaborativos.
 
-{{<button class="is-success" link="/community/contributors/individuals/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/individuals/" text="Visualizar lista" >}}
 
 {{<rich-content-end >}}
 
@@ -68,9 +68,9 @@ Uma homenagem aos desenvolvedores e colaboradores que ajudam a construir o QGIS 
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Colaboradores de apoio 
-Recognizing valuable contributions beyond code commits—community support, outreach, and behind-the-scenes efforts.
+Reconhecendo contribuições valiosas além de commits de código—suporte à comunidade, divulgação e esforços de bastidores.
 
-{{<button class="is-success" link="/community/contributors/supporting/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/supporting/" text="Visualizar lista" >}}
 
 {{<rich-content-end >}}
 

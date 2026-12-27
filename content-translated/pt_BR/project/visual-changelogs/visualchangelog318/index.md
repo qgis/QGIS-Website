@@ -298,7 +298,7 @@ This feature was developed by [Alex](https://api.github.com/users/roya0045)
 ### Feature: Add map_credits function
 A *map_credits* function was added that collates a list of all the layer metadata attribution strings for the layers shown inside a specified map item.
 
-For example:
+Por exemplo:
 
     array_to_string( map_credits( 'Main Map' ) )
     

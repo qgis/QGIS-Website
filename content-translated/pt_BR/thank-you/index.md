@@ -28,14 +28,14 @@ If your download didn't start, you can manually download QGIS from the [QGIS.org
 {{<rich-box-start mode="html" layoutClass="has-right" id="donate-prompt" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-## Your support is vital to keep QGIS improving
-Our software is, and always will be, available free of charge if downloaded from QGIS.org.
+## Seu apoio é vital para manter o QGIS em melhoria contínua
+Nosso software é, e sempre será, disponibilizado gratuitamente se baixado de QGIS.org.
 
-The project is a result of a huge effort and social contribution from many community members who volunteer their time and expertise. In addition, many businesses, government agencies and commercial entities have contributed to the development of QGIS. They do this either to ensure that QGIS meets their specific needs or to contribute to and accelerate the huge social impact that is realised by making a tool such as QGIS freely available. Our goal is the betterment of society through informed spatial decision making. If you are able, we gently request that you support our work.
+O projeto é resultado de um enorme esforço e contribuição social de muitos membros da comunidade que doam seu tempo e especialização. Além disso, muitas empresas, agências governamentais e entidades comerciais contribuíram para o desenvolvimento do QGIS. Eles fazem isso para garantir que o QGIS atenda às suas necessidades específicas ou para contribuir e acelerar o enorme impacto social realizado ao disponibilizar gratuitamente uma ferramenta como o QGIS. Nosso objetivo é a melhoria da sociedade por meio de tomadas de decisão espaciais informadas. Se puder, solicitamos gentilmente que apoie nosso trabalho.
 
-Whether you choose to donate or not, we hope that you enjoy using our labour of love and encourage you to share and spread your downloaded copy far and wide so that others may enjoy it too.
+Independentemente de você escolher doar ou não, esperamos que goste de usar o nosso trabalho feito com amor e o incentivamos a compartilhar e espalhar sua cópia baixada por toda parte para que outros também possam aproveitá-la.
 
-Our very best regards!
+Nossos melhores cumprimentos!
 
 {{<rich-content-end >}}
 
@@ -67,7 +67,7 @@ If you have any questions while starting QGIS, welcome to our complete guide to 
 
 {{<rich-box-end >}}
 ## Qual é o próximo passo?
-For testing and learning purposes, [a sample dataset is available](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), which contains collections of data from different sources and in different formats.
+Para fins de teste e aprendizado, [um conjunto de dados de exemplo está disponível](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), o qual contém coleções de dados de diferentes fontes e em diferentes formatos.
 
 You can also look at the cases - there are many inspiring stories there.
 
@@ -92,7 +92,7 @@ We gather inspiring stories from actual users that showcase the versatility and 
 {{<rich-box-start layoutClass="has-right rounded" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-### Local user groups
+### Grupos locais de usuários
 Join a community of like-minded individuals in your region.
 
 [Local groups list]({{< ref "community/groups.md" >}})

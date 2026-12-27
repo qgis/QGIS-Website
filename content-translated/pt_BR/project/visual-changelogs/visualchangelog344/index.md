@@ -109,7 +109,7 @@ Any map layer type can be used as a 2D texture for the globe, and 3D renderers o
 
 Globe view uses the ellipsoid of the project to generate globe mesh. It is even possible to use other celestial bodies, such as Mars or Moon, if the project's CRS is set up accordingly.
 
-More info:
+Mais informações:
 - [QEP \#301 - Large scenes and globe in QGIS 3D](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/301)
 - [Cesium blog post](https://cesium.com/blog/2025/06/20/3d-globe-view-now-available-in-qgis/)
 

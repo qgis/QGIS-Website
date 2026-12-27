@@ -15,24 +15,24 @@ Esta página deverá mostrar toda a infraestrutura e serviços que o QGIS usa, e
 
 {{< rich-content-start themeClass="coloring-1" >}}
 
-##### I think 
-It is not wise to put accountnames here, but let me know if that is better. We can also use nicks.
+##### Eu acho 
+Não é sensato colocar nomes de contas aqui, mas me avise se isso for melhor. Também podemos usar apelidos.
 
 {{< rich-content-end >}}
 
 {{< rich-box-end >}}
 
-Please add (yourself) and or change
+Por favor, adicione (você mesmo) e/ou altere
 
 -->
 
-Some sources: [http://app.wisemapping.com/c/maps/81444/edit](http://app.wisemapping.com/c/maps/81444/edit) and [http://docs.qgis.org/2.0/html/en/docs/qgis\_governance/](http://docs.qgis.org/2.0/html/en/docs/qgis_governance/)
+Algumas fontes: [http://app.wisemapping.com/c/maps/81444/edit](http://app.wisemapping.com/c/maps/81444/edit) e [http://docs.qgis.org/2.0/html/en/docs/qgis\_governance/](http://docs.qgis.org/2.0/html/en/docs/qgis_governance/)
 ## Domínios
-**Main contact:** Gary
+**Contato principal:** Gary
 ## Servidor principal
 {{<rich-list listLink="http://documentation.qgis.org" layoutClass="half" listTitle="Servidor principal" listSubtitle="http://documentation.qgis.org" >}}
 
-**Access:** Alessandro P, Werner M, Richard D, Frank W, Martin, Otto D, Gary S, Jurgen F, Tim S, Pirmin K
+**Acesso:** Alessandro P, Werner M, Richard D, Frank W, Martin, Otto D, Gary S, Jurgen F, Tim S, Pirmin K
 
 **Root:** Jurgen F
 
@@ -44,13 +44,13 @@ Documentação e website
 
 {{<rich-list listLink="http://new.qgis.org" layoutClass="half" listTitle="Website" listSubtitle="http://new.qgis.org" >}}
 
-**Responsible:** Harrissou S, Richard D, Matteo G …
+**Responsável:** Harrissou S, Richard D, Matteo G …
 
 Gestor Github
 -
-{{<rich-list listLink="https://github.com/qgis" layoutClass="half" listTitle="GitHub repository" listSubtitle="https://github.com/qgis" >}}
+{{<rich-list listLink="https://github.com/qgis" layoutClass="half" listTitle="Repositório do GitHub" listSubtitle="https://github.com/qgis" >}}
 
-**Rights depending on sub project plz contact** Marco B, Alessandro P, Tim S, Richard D
+**Direitos dependendo do subprojeto, por favor, contate** Marco B, Alessandro P, Tim S, Richard D
 
 Grupos Flickr
 -
@@ -58,36 +58,36 @@ Grupos Flickr
 
 {{<rich-list listLink="http://www.flickr.com/groups/qgis-screenshots/" layoutClass="half" listTitle="Mapas" listSubtitle="http://www.flickr.com/groups/qgis-screenshots/" >}}
 
-**Groupstarters:** Nathan W, Anita G, Matieu
+**Iniciadores de grupo:** Nathan W, Anita G, Matieu
 
 Mastodon
 -
 {{<rich-list listLink="https://fosstodon.org/@qgis" layoutClass="half" listTitle="Mastodon" listSubtitle="https://fosstodon.org/@qgis" >}}
 
-**Responsible:** Nathan W, Anita G
+**Responsável:** Nathan W, Anita G
 
 Facebook
 -
 {{<rich-list listLink="https://www.facebook.com/pages/QGIS-Quantum-GIS-/298112000235096" layoutClass="half" listTitle="Facebook" listSubtitle="https://www.facebook.com/pages/QGIS-Quantum-GIS-/298112000235096" >}}
 
-**Responsible:** Nathan W
+**Responsável:** Nathan W
 
 Finança
 -
-**Responsible:** Andreas N
+**Responsável:** Andreas N
 
 IRC
 -
-**Responsible:** Jurgen F
+**Responsável:** Jurgen F
 
 Planet feeds
 -
-**Responsible:** Tim S, Marco B
+**Responsável:** Tim S, Marco B
 
 OLD Wiki e Redmine
 -
 {{<rich-list listLink="https://issues.qgis.org/projects/qgis/issues" layoutClass="half" listTitle="Redmine" listSubtitle="https://issues.qgis.org/projects/qgis/issues" >}}
 
-**Responsible:** Pirmin K, Duivenvoorde R
+**Responsável:** Pirmin K, Duivenvoorde R
 
 {{<content-end >}}

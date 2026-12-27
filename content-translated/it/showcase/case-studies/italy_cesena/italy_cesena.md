@@ -18,7 +18,7 @@ Utilizzando questi strumenti, ho ottenuto informazioni su:
 - Lo sviluppo delle mura di Cesena dall'età romana al XV secolo;
 - Le demolizioni delle mura di Cesena dal XIX secolo all'inizio del XX secolo;
 - I cambiamenti morfologici delle Mura della Città, ad esempio le demolizioni delle sue antiche torri fortificati e delle antiche Porte della Città;
-- The Cesena\'s Urban Progress from the 16th Century to the Present;
+- Lo sviluppo urbano di Cesena dal XVI secolo a oggi;
 
 ![Fig. 2: Openlayer Google Satellite overlapped by the informations recorded in different layers: the present City Wall in black, the Leonardo Da Vinci\'s topographic survey of the City Wall in orange, the Leonardo Da Vinci\'s points of survey in yellow and the present ancient City Gates in red.](./images/italy_cesena2.png){width="100.0%"}
 
@@ -43,4 +43,4 @@ Le informazioni storiche sono state estratte da:
 - \"La cartografia dall\'antichità fino al XVIII secolo\", Carlo Monti, Maggioli Editore, 2011
 
 ## Autore
-Camilla Fabbri has a bachelor\'s degree in Civil and Environmental Engineering. She has developed her dissertation on historical cartography of the Cesena Wall using the QGIS program with the Supervisor Alessandra Borghi, who is the University Teacher of Topography and Theoretical Mechanics of the bachelor\'s degree in Civil and Environmental Engineering in the eCampus University.
+Camilla Fabbri ha una laurea triennale in Ingegneria civile e ambientale. Ha sviluppato la sua tesi sulla cartografia storica delle mura di Cesena usando il programma QGIS, con la supervisione di Alessandra Borghi, docente di Topografia e Meccanica razionale nel corso di laurea triennale in Ingegneria civile e ambientale della eCampus University.

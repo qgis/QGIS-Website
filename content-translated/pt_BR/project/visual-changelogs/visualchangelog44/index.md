@@ -261,7 +261,7 @@ This feature was developed by [Jean Felder](https://github.com/ptitjano)
 ### Add control over layout scale bar unit position
 Instead of forcing the units to always be placed after the last distance label, users now have a choice of exactly where they want them placed.
 
-Options are:
+As opções são:
 - Vertically centered on the bar, before the bar begins
 - Vertically centered on the bar, after the bar ends
 - Text centered over the left edge of the bar, above the bar

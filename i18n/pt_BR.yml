@@ -11,7 +11,7 @@
 - id: advancedCartography
   translation: Cartografia avançada
 - id: alreadyDonated
-  translation: Já fez uma doação? Ocultar esta linha de comandos.
+  translation: Já fez uma doação? Ocultar este aviso
 - id: alternativeDownloads
   translation: Downloads alternativos
 - id: anOsgeoProject
@@ -26,11 +26,11 @@
   translation: Devido à nossa licença, o QGIS é um software livre e de código aberto,
     para sempre.
 - id: changelogCount
-  translation: ''
+  translation: Exibindo {{ .Showing }} de {{ .Total }} recursos
 - id: changelogFilterByCategory
-  translation: ''
+  translation: Filtrar por categoria
 - id: changelogResetFilters
-  translation: Reestabelecer filtros
+  translation: Redefinir filtros
 - id: chooseYourLanguage
   translation: Escolha seu idioma
 - id: codeOfConduct
@@ -50,7 +50,7 @@
 - id: currentVersion
   translation: A versão atual é o QGIS %s '%s'  e foi lançada em %s.
 - id: cursorLocation
-  translation: Localização da seta
+  translation: Posição do cursor
 - id: days
   translation: Dias
 - id: developmentVersion
@@ -58,7 +58,7 @@
 - id: diversityStatement
   translation: Declaração de diversidade
 - id: donate
-  translation: Donate
+  translation: Doar
 - id: donateAndDownload
   translation: Doe e baixe
 - id: download
@@ -85,7 +85,7 @@
 - id: findLocalGroups
   translation: Encontre grupos de usuários locais e provedores de suporte.
 - id: flagshipMembersThanks
-  translation: ''
+  translation: Agradecimento especial aos nossos membros principais
 - id: flagshipMembership
   translation: Assinatura premium
 - id: forever
@@ -109,11 +109,11 @@
 - id: getItOnGooglePlay
   translation: Obtenha no Google Play
 - id: goToQgis
-  translation: ' Ir para QGIS'
+  translation: Ir para o QGIS
 - id: goodies
   translation: Items
 - id: gotIt
-  translation: 'Compreendi '
+  translation: Compreendi
 - id: governmentsAndEnterprises
   translation: Governos e Empresas
 - id: growingTeams
@@ -186,7 +186,7 @@
 - id: longTermVersionForWindowsQt6
   translation: Versão de Longa Duração para Windows (%s) com Qt6 (experimental)
 - id: ltrInstallerForWindows
-  translation: ' Instalador de Lançamento de Longa Duração (%s %s)'
+  translation: Instalador de Lançamento de Longa Duração (%s %s)
 - id: ltrInstallerWithGridsForWindows
   translation: Lançamento de Longa Duração com Instalador de grades (%s %s)
 - id: ltrReleaseMacOS
@@ -246,7 +246,7 @@
 - id: menuDocumentation
   translation: Documentação
 - id: menuDonate
-  translation: Donate
+  translation: Doar
 - id: menuDonors
   translation: Contribuidores
 - id: menuDownload
@@ -362,7 +362,7 @@
 - id: menuUserGroupMap
   translation: Mapa do grupo
 - id: menuVisualChangelogs
-  translation: ' Registro visual de alterações'
+  translation: Registro visual de alterações
 - id: menuWindows
   translation: Windows
 - id: merginMapsPlatforms
@@ -452,7 +452,7 @@
 - id: reportIssue
   translation: Está com problemas neste site? Reporte um problema aqui 🐙
 - id: richBoxGithubLink
-  translation: ''
+  translation: Ver no GitHub
 - id: searchAllTags
   translation: todas as tags
 - id: searchClose
@@ -474,7 +474,7 @@
 - id: seconds
   translation: Segundos
 - id: seeAllSustainingMembers
-  translation: ''
+  translation: Ver todos os nossos membros mantenedores
 - id: skipToDownload
   translation: Ignore isso e vá para o download
 - id: spatialAnalysis
@@ -510,7 +510,7 @@
 - id: userGroupsColumnSince
   translation: Desde
 - id: userGroupsContact
-  translation: 'Contato: {{ .Nomes }}'
+  translation: 'Contato: {{ .Names }}'
 - id: userGroupsContinentAfrica
   translation: África
 - id: userGroupsContinentAsia
@@ -524,9 +524,9 @@
 - id: userGroupsContinentOceania
   translation: Oceânia
 - id: userGroupsContinentSouthAmerica
-  translation: ' América do Sul'
+  translation: América do Sul
 - id: userGroupsCount
-  translation: Exibindo {{ .Exibindo }} de {{ .Total }} grupos de usuários
+  translation: Exibindo {{ .Showing }} de {{ .Total }} grupos de usuários
 - id: userGroupsDisplayMode
   translation: Modo de exibição
 - id: userGroupsFilterByContinent
@@ -552,15 +552,15 @@
 - id: userGroupsNoResultsTitle
   translation: Nenhum grupo de usuários corresponde à sua busca
 - id: userGroupsRemoved
-  translation: Inativo desde {{ .Ano }}
+  translation: Inativo desde {{ .Year }}
 - id: userGroupsResetFilters
-  translation: Reestabelecer filtros
+  translation: Redefinir filtros
 - id: userGroupsSearchLabel
   translation: Pesquisar grupos de usuários
 - id: userGroupsSearchPlaceholder
   translation: Brasil, QGIS Suécia ou um nome de contato
 - id: userGroupsSince
-  translation: Desde {{ .Ano }}
+  translation: Desde {{ .Year }}
 - id: userGroupsStatCountries
   translation: Países
 - id: userGroupsStatGroups

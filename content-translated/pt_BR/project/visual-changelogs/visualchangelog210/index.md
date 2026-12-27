@@ -212,7 +212,7 @@ The geometry rotation tool is an advanced digitising tool that allows you to arb
 ![image13](images/entries/7ff32dd8c7ead358f9ffab4576dff33503154eb2.webp)
 ## Rótulo
 ### Feature: \"Follow point\" alignment for multiline labels
-When set to this mode, text alignment for labels are dependent on the final placement of the label relative to the point. Eg, if the label is placed to the left of the point then the label will be right aligned, and if it is placed to the right of the point then the label will be left aligned. This greatly improves the appearance of multiline labels for point layers.
+Quando definido para este modo, o alinhamento de texto para rótulos depende do posicionamento final do rótulo em relação ao ponto. Por exemplo, se o rótulo for colocado à esquerda do ponto, o rótulo será alinhado à direita e, se for colocado à direita do ponto, o rótulo será alinhado à esquerda. Isso melhora muito a aparência de rótulos multilinhas para camadas pontuais.
 
 ![image19](images/entries/851e7234a9509e2452dee69939d9de933a8bb90a.webp)
 ## Compositor de mapas

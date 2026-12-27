@@ -3,32 +3,32 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: QGIS is developed by a team of dedicated volunteers and organizations. We
-  aim to foster a welcoming community for people of all races, creeds, genders, and
-  walks of life
+subtitle: O QGIS é desenvolvido por uma equipe de voluntários e organizações dedicados.
+  Nosso objetivo é promover uma comunidade acolhedora para pessoas de todas as raças,
+  credos, gêneros e origens
 title: Participe
 type: page
 
 ---
 {{<content-start >}}
-## Ways of Contributing
-[Participate in Support Channels](#participate-in-support-channels "scroll-on-page") [Report Bugs](#report-bugs "scroll-on-page") [QGIS Documentation](#qgis-documentation "scroll-on-page") [Translate QGIS](#translate-qgis "scroll-on-page") [Develop a Plugin](#develop-a-plugin "scroll-on-page") [Develop QGIS Core](#develop-qgis-core "scroll-on-page") [Sustain & Donate](#sustain--donate "scroll-on-page")
+## Formas de Contribuir
+[Participar nos Canais de Suporte](#participate-in-support-channels "scroll-on-page") [Reportar Erros](#report-bugs "scroll-on-page") [Documentação do QGIS](#qgis-documentation "scroll-on-page") [Traduzir o QGIS](#translate-qgis "scroll-on-page") [Desenvolver um Complemento](#develop-a-plugin "scroll-on-page") [Desenvolver o QGIS Core](#develop-qgis-core "scroll-on-page") [Manter & Doar](#sustain--donate "scroll-on-page")
 
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Participar nos Canais de Suporte
-{{<button class="is-primary1 is-small is-rounded" link="community/groups" text="User groups 🇩🇪 🇫🇷 🇪🇸" >}}
+{{<button class="is-primary1 is-small is-rounded" link="community/groups" text="Grupos de usuários 🇩🇪 🇫🇷 🇪🇸" >}}
 
 {{<button class="is-primary1 is-small is-rounded" link="community/organisation/mailinglists" text="listas de discussão QGIS" >}}
 
-{{<button class="is-primary1 is-small is-rounded" link="resources/support/#communication-channels" text="Chats rooms" >}}
+{{<button class="is-primary1 is-small is-rounded" link="resources/support/#communication-channels" text="Salas de bate-papo" >}}
 
-Utilize channels to seek assistance from fellow users and developers or stay updated on current project events.
+Utilize os canais para buscar assistência de outros usuários e desenvolvedores ou mantenha-se atualizado sobre os eventos atuais do projeto.
 
-Feel free to subscribe to any of the lists, and remember to contribute by answering questions and sharing your experiences.
+Sinta-se à vontade para se inscrever em qualquer uma das listas e lembre-se de contribuir respondendo a perguntas e compartilhando suas experiências.
 
-[Community support channels page]({{< ref "resources/support" >}})
+[Página de canais de suporte da comunidade]({{< ref "resources/support" >}})
 
 {{<rich-content-end >}}
 
@@ -44,9 +44,9 @@ Feel free to subscribe to any of the lists, and remember to contribute by answer
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Reportar Erros
-If you encounter any issues while working with QGIS, let the QGIS developers know about them.
+Se você encontrar algum problema ao trabalhar com o QGIS, informe os desenvolvedores do QGIS sobre ele.
 
-[Report an issue]({{< ref "resources/support/bug-reporting" >}})
+[Relatar um problema]({{< ref "resources/support/bug-reporting" >}})
 
 {{<rich-content-end >}}
 
@@ -62,9 +62,9 @@ If you encounter any issues while working with QGIS, let the QGIS developers kno
 
 {{<rich-content-start themeClass="coloring-4" >}}
 ### Documentação do QGIS
-Creating documentation offers an ideal starting point for your first contribution to the project. If you're interested in joining the documentation effort, you can find a gentle introduction and guidelines here:
+Criar documentação oferece um ponto de partida ideal para sua primeira contribuição ao projeto. Se você tiver interesse em participar do esforço de documentação, poderá encontrar uma introdução acessível e diretrizes aqui:
 
-[How to write documentation](https://docs.qgis.org/latest/en/docs/documentation_guidelines/)
+[Como escrever documentação](https://docs.qgis.org/latest/en/docs/documentation_guidelines/)
 
 {{<rich-content-end >}}
 
@@ -80,9 +80,9 @@ Creating documentation offers an ideal starting point for your first contributio
 
 {{<rich-content-start themeClass="coloring-4" >}}
 ### Traduzir o QGIS
-If you're interested in contributing to the documentation effort, such as translating the English manual into another language, find out how to get started here:
+Se você tiver interesse em contribuir para o esforço de documentação, como traduzir o manual em inglês para outro idioma, descubra como começar aqui:
 
-[How to translate QGIS](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html )
+[Como traduzir o QGIS](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html )
 
 {{<rich-content-end >}}
 
@@ -98,9 +98,9 @@ If you're interested in contributing to the documentation effort, such as transl
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### Desenvolver um Complemento
-Interested in crafting your own? Learn how to get started!
+Tem interesse em criar o seu próprio? Aprenda como começar!
 
-[Develop Python plugins](https://docs.qgis.org/latest/en/docs/pyqgis_developer_cookbook/index.html)
+[Desenvolver complementos em Python](https://docs.qgis.org/latest/en/docs/pyqgis_developer_cookbook/index.html)
 
 {{<rich-content-end >}}
 
@@ -116,13 +116,13 @@ Interested in crafting your own? Learn how to get started!
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### Desenvolva o QGIS Core
-QGIS Core comprises libraries for building custom applications through a robust API. It also includes desktop and server applications that showcase the library capabilities, providing a user-friendly interface
+O QGIS Core compreende bibliotecas para a construção de aplicativos personalizados por meio de uma API robusta. Ele também inclui aplicativos de desktop e de servidor que demonstram as capacidades da biblioteca, fornecendo uma interface amigável ao usuário
 
-[Contributor Requirements]({{< ref "resources/support/contributors-requirements" >}})
+[Requisitos do Contribuidor]({{< ref "resources/support/contributors-requirements" >}})
 
-[Get set up for QGIS Core development](https://docs.qgis.org/latest/en/docs/developers_guide/index.html )
+[Prepare-se para o desenvolvimento do QGIS Core](https://docs.qgis.org/latest/en/docs/developers_guide/index.html )
 
-[QGIS roadmap]({{< ref "resources/roadmap" >}})
+[Roteiro do QGIS]({{< ref "resources/roadmap" >}})
 
 {{<rich-content-end >}}
 
@@ -138,11 +138,11 @@ QGIS Core comprises libraries for building custom applications through a robust 
 
 {{<rich-content-start themeClass="coloring-2" >}}
 ### Manter & Doar
-We welcome two types of financial contributions:
+Aceitamos dois tipos de contribuições financeiras:
 
-{{<button class="is-primary1" link="funding/membership" text="Become a Sustaining Member" >}}
+{{<button class="is-primary1" link="funding/membership" text="Tornar-se um Membro Mantenedor" >}}
 
-{{<button class="is-primary6" link="funding/donate" text="One-Time Donation" >}}
+{{<button class="is-primary6" link="funding/donate" text="Doação Única" >}}
 
 {{<rich-content-end >}}
 
