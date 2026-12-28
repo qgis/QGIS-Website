@@ -18,7 +18,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2014</span>
+  <span>01 de julho de 2014</span>
 </p>
 
 O Instituto Nacional de Desenvolvimento Rural e Panchayati Raj (NIRD&PR) pertence ao Ministério do Desenvolvimento Rural do Governo do Índia. A sua sede está localizada na cidade indiana de Hyderabad e têm sub-centros nas cidades de Guwahati, Jaipur and Patna. Guwahati é a capital do Estado de Assam (Nordeste do país). O centro da NIRD Guwahati está activamente envolvido nestas formações curtas (geralmente 5 dias com um dia de levantamento com um dispositivo GPS) ao nível do Estado, Direcções e blocos de governos oficiais de oito Estados do Nordeste Indiano. Além das autoridades governamentais, as formações estenderam-se às Universidades, em palestras, a investigadores e a ONGs com reputação. A formação foi totalmente apoiada pelo NIRD e os participantes suportaram apenas os custos de transporte. O autor está a traalhar no centro de NIRD Guwahati como Professor Adjunto (GIS) e coordena o Desenvolvimento Rural e os SIG relacionados com as formações no centro juntamente com o coordenador de Formação e Investigação Dr. K. Haloi, i/c Chefe do, C-GARD, NIRD&PR-NERC.
@@ -35,7 +35,7 @@ As aplicações do software durante a formação de forma maioritariamente conce
 
 <figure>
 <img src="../images/india_guwahati1.png" class="align-left" alt="india_guwahati1.png" />
-<figcaption>Training course at NIRD&amp;PR-NERC, Guwahati</figcaption>
+<figcaption>Curso de treinamento no NIRD&amp;PR-NERC, Guwahati</figcaption>
 </figure>
 
 ## Cursos de Formação QGIS realizados e participantes
@@ -48,6 +48,6 @@ Cada mês de formação é orientado para 20-30 participantes portanto este núm
 <figcaption>Alajangi Simhachalam</figcaption>
 </figure>
 
-This article was contributed in July 2014 by Alajangi Simhachalam, Adjunct Faculty, NIRD-NERC, Guwahati Website: <http://www.nirdnerc.nic.in>
+Este artigo foi contribuído em julho de 2014 por Alajangi Simhachalam, Professor Adjunto, NIRD-NERC, Guwahati Site: <http://www.nirdnerc.nic.in>
 
 {{<content-end >}}

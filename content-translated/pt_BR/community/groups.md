@@ -61,7 +61,7 @@ Cada país destacado tem um grupo local. Selecione um logotipo para conhecer o g
 * os grupos locais de usuários devem permanecer neutros em relação a fornecedores/empresas
 * estabelecer estruturas democráticas para o comitê diretivo local, votação e tomada de decisões importantes
 * manter a transparência, especialmente ao lidar com taxas de associação e como você as gasta
-* Informe o Projeto Internacional constantemente sobre suas atividades locais
+* informe o Projeto Internacional constantemente sobre suas atividades locais
 
 ## Organização
 Dependendo do seu país, uma entidade jurídica menor, p.ex. uma associação ou organização sem fins lucrativos, pode ser estabelecida. Dependendo da legislação local, tal entidade implica que você se reúna pelo menos uma vez por ano (assembleia geral), publique um relatório anual e disponibilize o relatório financeiro para seus membros. Frequentemente, também implica a criação de estatutos.

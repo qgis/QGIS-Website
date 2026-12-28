@@ -13,7 +13,7 @@ O Postgis/PostgreSQL é usado como um armazém central de geoinformação. Outra
 
 A administração da cidade também usa um software SIG comercial: Autodesk Topobase, para recolher e editar informação cadastral e de infraestrutra de desperdício de água, e GE Smallworld para a gestão de redes do gás, água e  electricidade. Contudo, estes são sistemas especialistas usados por pessoal especialmente formado. Todos os outros projectos de SIG e visualização de todos os dados é tratado pelo QGIS.
 
-In the second half of 2010, first tests with QGIS server were carried out. In 2011 we introduced a new WebGIS system based on the QGIS WMS server and GeoExt/OpenLayers as the web client. The main reasons for the decision to use QGIS server were the considerable time savings made possible by re-using the existing QGIS desktop project configurations, rather than having to manage parallel Web project configurations. Additional advantages are the rich set of symbolization and labeling options and the consistent map rendering between the Desktop GIS application and the Web-GIS. The QGIS webclient can be tested and used at <http://gis.uster.ch/>
+Na segunda metade de 2010, foram realizados os primeiros testes com o QGIS Server. Em 2011, introduzimos um novo sistema WebGIS baseado no QGIS WMS server e GeoExt/OpenLayers como cliente web. Os principais motivos para a decisão de usar o QGIS Server foram a considerável economia de tempo possibilitada pela reutilização das configurações de projeto do QGIS Desktop existentes, em vez de ter que gerenciar configurações de projetos web paralelos. Vantagens adicionais são o rico conjunto de opções de simbolização e rotulagem e a renderização de mapas consistente entre o aplicativo SIG de Área de trabalho e o Web-GIS. O cliente web do QGIS pode ser testado e usado em <http://gis.uster.ch/>
 
 ![](./images/suisse_uster3.png){.align-right}
 
@@ -26,7 +26,7 @@ Actualmente, o QGIS é usado para os seguintes projectos SIG:
 - visualização e edição da informação do planeamento regional e urbano
 - visualização e edição da informação da infraestrutura de rede viária
 - visualização de estatísticas geradas directamente da base de dados dos residentes actuais e do passado
-- Planejamento e visualização do planejamento para a energia (regiões de fornecimento de gás, calor usado do desperdício de água, energia geotermal à superfície, estações de blocos de aquecimento, etc.)
+- planejamento e visualização do planejamento para a energia (regiões de fornecimento de gás, calor usado do desperdício de água, energia geotermal à superfície, estações de blocos de aquecimento, etc.)
 
 Projetos adicionais estão atualmente em desenvolvimento.
 

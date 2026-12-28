@@ -17,58 +17,58 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2017</span>
+  <span>31 de dezembro de 2017</span>
 </p>
 
-Every day, Ottomanists around the world generate valuable materials as components of their scholarly research, but these materials may not be readily available to scholars with similar interests. The purpose of the OpenOttoman (Amy Singer, OpenOttoman: A Collaborative Platform for Digital Scholarship, https://networks.hnet.org/node/11419/discussions/166360/openottoman-collaborative-platform-digital-scholarship, 2017) is to stimulate generation of such materials and provide open and convenient access to these materials. The OpenOttoman Portal (http://www.openottoman.org) (OOP) is one vehicle for accessing these materials. Materials made available through the OOP include databases, with a prime example being gazetteers of Ottoman world places. Here, we describe the Historical Gazetteer of the Crimea (HGC), a prototype OOP gazetteer that includes populated places, districts, and provinces of Crimea in existence at the end of the Crimean Khanate.
+Todos os dias, os ottomanistas ao redor do mundo geram materiais valiosos como componentes de sua pesquisa acadêmica, mas esses materiais podem não estar prontamente disponíveis para acadêmicos com interesses semelhantes. O objetivo do OpenOttoman (Amy Singer, OpenOttoman: A Collaborative Platform for Digital Scholarship, https://networks.hnet.org/node/11419/discussions/166360/openottoman-collaborative-platform-digital-scholarship, 2017) é estimular a geração de tais materiais e fornecer acesso aberto e conveniente a esses materiais. O Portal OpenOttoman (http://www.openottoman.org) (OOP) é um veículo para acessar esses materiais. Os materiais disponibilizados através do OOP incluem bancos de dados, com um excelente exemplo sendo gazetteers de lugares do mundo otomano. Aqui, descrevemos o Gazetteer Histórico da Crimeia (HGC), um gazetteer protótipo do OOP que inclui lugares habitados, distritos e províncias da Crimeia existentes no final do Canato da Crimeia.
 
-The primary source of data for the HGC databases is Jankowski's dictionary of pre-Russian places in Crimea (Henryk Jankowski, Historical-Etymological Dictionary of Pre-Russian Habitation Names of the Crimea, Brill, Leiden, 2006). This source contains a map showing the locations of 137 populated places, 99 of which have been associated with existing places contained in the GeoNames database. These are the populated place entries in the HGC, with latitude and longitude for these entries being taken from the GeoNames database.
+A fonte primária de dados para os bancos de dados do HGC é o dicionário de lugares pré-russos na Crimeia de Jankowski (Henryk Jankowski, Historical-Etymological Dictionary of Pre-Russian Habitation Names of the Crimea, Brill, Leiden, 2006). Esta fonte contém um mapa mostrando as localizações de 137 lugares habitados, dos quais 99 foram associados a lugares existentes contidos no banco de dados GeoNames. Estas são as entradas de lugares habitados no HGC, com latitude e longitude para essas entradas sendo tiradas do banco de dados GeoNames.
 
-Jankowski's map also shows boundaries for six provinces and 43 districts. HGC locations for these features are region centroids approximated using boundaries shown on Jankowski's map. The HGC contains entries for 14 of the 16 rivers shown on Jankowski's map plus 61 additional rivers included to aid in locating populated places and district and province boundaries.
+O mapa de Jankowski também mostra limites para seis províncias e 43 distritos. As localizações do HGC para esses recursos são centroides de região aproximados usando limites mostrados no mapa de Jankowski. O HGC contém entradas para 14 dos 16 rios mostrados no mapa de Jankowski mais 61 rios adicionais incluídos para ajudar na localização de lugares habitados e limites de distritos e províncias.
 
-Terrain elevation data (Shuttle Radar Topography Mission (SRTM) data, available at <https://lta.cr.usgs.gov/SRTM1Arc>) was incorporated into a base map of the region covered by Jankowski's map. District and province boundaries were approximated using Jankowski's map plus terrain features such as rivers, ridge lines, and valleys where boundaries on Jankowski' map were difficult to trace. Gazetteer locations for rivers are river mouth latitude and longitude taken from the GeoNames database. Per Table 1, the HGC includes three separate sets of databases which can be accessed at <http://epublications.marquette.edu/ottoman_crimea/>. This website also provides access to a project named HGC-QGIS-Project.qgs. Opening the project in QGIS yields the result shown in Figure 1. For the KML and shape file rivers databases, rivers were traced in QGIS using the Google Maps physical map.
+Dados de elevação do terreno (dados da Shuttle Radar Topography Mission (SRTM), disponíveis em <https://lta.cr.usgs.gov/SRTM1Arc>) foram incorporados a um mapa base da região coberta pelo mapa de Jankowski. Os limites de distritos e províncias foram aproximados usando o mapa de Jankowski mais feições de terreno, como rios, linhas de crista e vales onde os limites no mapa de Jankowski eram difíceis de rastrear. As localizações do gazetteer para rios são a latitude e a longitude da foz do rio extraídas do banco de dados GeoNames. Conforme a Tabela 1, o HGC inclui três conjuntos separados de bancos de dados que podem ser acessados em <http://epublications.marquette.edu/ottoman_crimea/>. Este website também fornece acesso a um projeto chamado HGC-QGIS-Project.qgs. Abrir o projeto no QGIS produz o resultado mostrado na Figura 1. Para os bancos de dados de rios em KML e arquivo shape, os rios foram rastreados no QGIS usando o mapa físico do Google Maps.
 
 <figure>
 <img src="../images/usa_polczynski_table1.png" class="align-right" alt="usa_polczynski_table1.png" />
-<figcaption>Table 1: Gazetteer databases</figcaption>
+<figcaption>Tabela 1: Bancos de dados de gazetteer</figcaption>
 </figure>
 
-Opening the project in QGIS yields the result shown in Figure 1. For the KML and shape file rivers databases, rivers were traced in QGIS using the Google Maps physical map.
+Abrir o projeto no QGIS produz o resultado mostrado na Figura 1. Para os bancos de dados de rios em KML e arquivo shape, os rios foram rastreados no QGIS usando o mapa físico do Google Maps.
 
 <figure>
 <img src="../images/usa_polczynski_figure1.png" class="align-right" alt="usa_polczynski_figure1.png" />
-<figcaption>Figure 1: HGC-QGIS-Project.qgs opened in QGIS.</figcaption>
+<figcaption>Figura 1: HGC-QGIS-Project.qgs aberto no QGIS.</figcaption>
 </figure>
 
-Table 2 shows the HGC database fields. Note the manner in which a unique ID is assigned to each place in the database. Since each Jankowski place is associated with a place in the GeoNames database, and since each place in the GeoNames database has a unique ID given as a URL, the GeoNames URL for the place serves as a unique identifier for the HGC place.
+A Tabela 2 mostra os campos do banco de dados HGC. Observe a maneira como um ID único é atribuído a cada lugar no banco de dados. Uma vez que cada lugar de Jankowski está associado a um lugar no banco de dados GeoNames, e uma vez que cada lugar no banco de dados GeoNames tem um ID único fornecido como uma URL, a URL do GeoNames para o lugar serve como um identificador único para o lugar do HGC.
 
 <figure>
 <img src="../images/usa_polczynski_table2.png" class="align-right" alt="usa_polczynski_table2.png" />
-<figcaption>Table 2: HGC database fields.</figcaption>
+<figcaption>Tabela 2: Campos do banco de dados HGC.</figcaption>
 </figure>
 
 Observe que o ID pode ser aberto em um navegador da web, exibindo automaticamente um mapa GeoNames com o local populado em seu centro, conforme mostrado na Figura 2.
 
 <figure>
 <img src="../images/usa_polczynski_figure2.png" class="align-right" alt="usa_polczynski_figure2.png" />
-<figcaption>Figure 2: Opening the URL ID for Qarağy in a web browser.</figcaption>
+<figcaption>Figura 2: Abrindo o ID da URL para Qarağy em um navegador da web.</figcaption>
 </figure>
 
-Per Table 2, the fields for the district, province, and river databases are the same as the fields for populated places except that the Page field is left blank, since districts, provinces, and rivers do not appear as entries in Jankowski's dictionary. Districts, provinces, and rivers are assigned URL IDs in the same way that they are assigned for populated places. Thus, in Table 2 the Part of field for the populated place Qarağy is the GeoNames URL for Tarɣan, the district in which this place is located. The Code and Class fields use the nomenclature employed in the GeoNames database. Per the example, the P code applies generally to populated places, and the PPLH class (sub-code) applies to historical populated places that no longer exists.
+Conforme a Tabela 2, os campos para os bancos de dados de distrito, província e rio são os mesmos que os campos para lugares habitados, exceto que o campo Página é deixado em branco, uma vez que distritos, províncias e rios não aparecem como entradas no dicionário de Jankowski. A distritos, províncias e rios são atribuídos IDs de URL da mesma forma que são atribuídos para lugares habitados. Assim, na Tabela 2, o campo Parte de para o lugar habitado Qarağy é a URL do GeoNames para Tarɣan, o distrito em que este lugar está localizado. Os campos Código e Classe usam a nomenclatura empregada no banco de dados GeoNames. Conforme o exemplo, o código P aplica-se geralmente a lugares habitados, e a classe PPLH (subcódigo) aplica-se a lugares habitados históricos que não existem mais.
 
-The Confidence field reflects the confidence level of the data captured in a particular database entry. Because all populated places in the HGC can be associated with existing places in the GeoNames database, they are assigned a confidence level of 1. Rivers are also assigned a confidence level of 1, since they have been traced directly from Google Maps.
+O campo Confiança reflete o nível de confiança dos dados capturados em uma entrada de banco de dados específica. Como todos os lugares habitados no HGC podem ser associados a lugares existentes no banco de dados GeoNames, é atribuído a eles um nível de confiança de 1. Aos rios também é atribuído um nível de confiança de 1, uma vez que foram rastreados diretamente do Google Maps.
 
-While providing a useful gazetteer, a primary purpose of the HGC was to serve as a test bed and use case for how other Ottoman world gazetteers could be incorporated into the OOP. Based on experience gained through this project, a new project has been initiated to geolocate approximately 3,000 populated places, rivers, river fords, rapids, islands, forests, mountains, and valleys found on a set of 17th century maps of Ukraine produced by Guillaume Le Vasseur, sieur de Beauplan. This project directly supports one of the principal investigator's research on the Polish-Lithuanian Commonwealth /Ottoman Empire frontier. More generally, this work responds to the need for gazetteers of the Ottoman world as expressed by the OpenOttoman initiative (<http://openottoman.org>).
+Embora fornecesse um gazetteer útil, o propósito principal do HGC era servir como um ambiente de teste e caso de uso para como outros gazetteers do mundo otomano poderiam ser incorporados ao OOP. Com base na experiência adquirida através deste projeto, um novo projeto foi iniciado para geolocalizar aproximadamente 3.000 lugares habitados, rios, vaus de rios, corredeiras, ilhas, florestas, montanhas e vales encontrados em um conjunto de mapas do século XVII da Ucrânia produzidos por Guillaume Le Vasseur, sieur de Beauplan. Este projeto apoia diretamente a pesquisa de um dos investigadores principais sobre a fronteira da Comunidade Polaco-Lituana / Império Otomano. Mais geralmente, este trabalho responde à necessidade de gazetteers do mundo otomano conforme expresso pela iniciativa OpenOttoman (<http://openottoman.org>).
 ## Autores
 Figura 3: Michael e Mark Polczynski
 
 <figure>
 <img src="../images/usa_polczynski_authors.jpg" class="align-left" alt="usa_polczynski_authors.jpg" />
-<figcaption>Michael and Mark Polczynski</figcaption>
+<figcaption>Michael e Mark Polczynski</figcaption>
 </figure>
 
-Michael Polczynski (<Michael.Polczynski@georgetown.edu>) lectures at Georgetown University, where his work focuses on early modern Ottoman and East/Central European history, frontier history, historical geography, diplomacy, and intellectual history. Michael also studies Late Medieval Eurasian history and 19th century European Emigres in the Ottoman Empire and works extensively with historical GIS and manage several on-line academic communities.
+Michael Polczynski (<Michael.Polczynski@georgetown.edu>) leciona na Universidade de Georgetown, onde seu trabalho se concentra na história otomana moderna inicial e da Europa Oriental/Central, história de fronteira, geografia histórica, diplomacia e história intelectual. Michael também estuda a história da Eurásia do final da Idade Média e os emigrados europeus do século XIX no Império Otomano, trabalhando extensivamente com SIG histórico e gerenciando várias comunidades acadêmicas online.
 
-Mark Polczynski (<mark.polczynski@marquette.edu>) is retired from Marquette University's College of Engineering, and currently provides technical assistance to the OpenOttoman (openottoman.org), a developing transnational digital collaborative for scholarship and public history focused on the Ottoman world.
+Mark Polczynski (<mark.polczynski@marquette.edu>) está aposentado da Faculdade de Engenharia da Universidade Marquette e atualmente fornece assistência técnica ao OpenOttoman (openottoman.org), uma colaboração digital transnacional em desenvolvimento para bolsas de estudo e história pública focada no mundo otomano.
 
 {{<content-end >}}

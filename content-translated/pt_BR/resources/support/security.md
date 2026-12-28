@@ -10,99 +10,99 @@ type: page
 ---
 {{<content-start >}}
 # Segurança
-## Security information
-The QGIS community takes security seriously. We are aware that QGIS is deployed in sensitive environments. This page outlines how the QGIS project responds to vulnerabilities and security matters.
-### What is a vulnerability in QGIS?
-QGIS is a project that can be used in many contexts and has a rich set of features. To provide this functionality, it relies on many components, relying on a large base of external dependencies (e.g. GDAL, PROJ, Python libraries, Qt, etc.). Security issues in QGIS can arise in various scenarios, including, but not limited to, vulnerabilities in its dependencies, issues within QGIS code itself, or through the misuse of its Python bindings. Here are the main categories:
-#### Vulnerabilies of underlying libraries
-If you run a code scanner, most of the vulnerabilities listed are not related to QGIS, but to its dependencies. The specific version of the dependencies shipped with QGIS depends on the OS and packaging system being used.
+## Informações de segurança
+A comunidade QGIS leva a segurança a sério. Estamos cientes de que o QGIS é implantado em ambientes sensíveis. Esta página descreve como o projeto QGIS responde a vulnerabilidades e questões de segurança.
+### O que é uma vulnerabilidade no QGIS?
+O QGIS é um projeto que pode ser usado em muitos contextos e possui um rico conjunto de recursos. Para fornecer essa funcionalidade, ele depende de muitos componentes, contando com uma ampla base de dependências externas (p.ex., GDAL, PROJ, bibliotecas Python, Qt, etc.). Problemas de segurança no QGIS podem surgir em vários cenários, incluindo, mas não se limitando a, vulnerabilidades em suas dependências, problemas no próprio código do QGIS ou através do uso incorreto de suas ligações Python. Aqui estão as principais categorias:
+#### Vulnerabilidades de bibliotecas subjacentes
+Se você executar um scanner de código, a maioria das vulnerabilidades listadas não está relacionada ao QGIS, mas às suas dependências. A versão específica das dependências fornecidas com o QGIS depende do sistema operacional e do sistema de empacotamento em uso.
 
-**On Windows**, QGIS.org uses the OSGeo4W project to distribute a complete environment. The OSGeo4W build is fully maintained by the QGIS project.
+**No Windows**, o QGIS.org usa o projeto OSGeo4W para distribuir um ambiente completo. A compilação do OSGeo4W é totalmente mantida pelo projeto QGIS.
 
-OSGeo4W provides update scripts, allowing you to upgrade only the necessary libraries without the need to redownload the entire package. For more information on setting up these scripts for your deployment, refer to the [OSGeo4W documentation](https://trac.osgeo.org/osgeo4w/).
+O OSGeo4W fornece scripts de atualização, permitindo que você atualize apenas as bibliotecas necessárias sem precisar baixar todo o pacote novamente. Para obter mais informações sobre como configurar esses scripts para sua implantação, consulte a [documentação do OSGeo4W](https://trac.osgeo.org/osgeo4w/).
 
-On **[Ubuntu / Debian](/resources/installation-guide/#debian--ubuntu)**, we provide QGIS binaries and work closely with packagers of OSGEO libraries (GDAL / PROJ / GRASS). For Python and Qt libraries, which rely on your operating system, please ensure they are updated regularly using your system's update manager. For Ubuntu/Debian, this typically involves using commands like `sudo apt update` and `sudo apt upgrade`.
+No **[Ubuntu / Debian](/resources/installation-guide/#debian--ubuntu)**, fornecemos binários do QGIS e trabalhamos em estreita colaboração com os empacotadores de bibliotecas da OSGEO (GDAL / PROJ / GRASS). Para as bibliotecas Python e Qt, que dependem do seu sistema operacional, certifique-se de que sejam atualizadas regularmente usando o gerenciador de atualizações do seu sistema. Para Ubuntu/Debian, isso normalmente envolve o uso de comandos como `sudo apt update` e `sudo apt upgrade`.
 
-Other Linux distribution packages are maintained by the community, such as Conda, FlatPak, etc. Any issue should be raised to the downstream maintainers.
-#### False positives
-Receiving red flags from code scanner alerts can be alarming, but many of the current alerts are false positives, so keep calm and don't panic.
+Outros pacotes de distribuição Linux são mantidos pela comunidade, como Conda, FlatPak, etc. Qualquer problema deve ser relatado aos mantenedores a jusante.
+#### Falsos positivos
+Por exemplo, um falso positivo comum pode envolver a biblioteca cliente do PostgreSQL (libpq) sendo sinalizada por vulnerabilidades do lado do servidor, que não se aplicam ao caso de uso do QGIS.
 
-For example, a common false positive might involve the PostgreSQL client library (libpq) being flagged for server-side vulnerabilities, which do not apply to QGIS's use case.
+Por exemplo, um falso positivo comum pode envolver a biblioteca cliente do PostgreSQL (libpq) sendo sinalizada por vulnerabilidades do lado do servidor, que não se aplicam ao caso de uso do QGIS.
 
-When discovering a potential vulnerability, read the CVE report, go to the upstream project CVE description and please verify this really concerns QGIS.
+Ao descobrir uma potencial vulnerabilidade, leia o relatório CVE, vá até a descrição de CVE do projeto upstream e verifique se isso realmente diz respeito ao QGIS.
 
-Please also communicate these findings to your code scanner vendor for catalog updates, to reduce the number of false positives being emitted in the future.
+Por favor, comunique também essas descobertas ao fornecedor do seu scanner de Código para atualizações de catálogo, a fim de reduzir o número de falsos positivos emitidos no futuro.
 
-There is not a lot QGIS contributors can do to resolve reports where the classification of dependencies is not accurate in the CVE database.
-### Vulnerabilities of QGIS itself
-Those are extremely rare but can occur (as they can in any software).
+Não há muito que os colaboradores do QGIS possam fazer para resolver relatórios onde a classificação de dependências não é precisa no banco de dados CVE.
+### Vulnerabilidades do próprio QGIS
+O QGIS Server e o QGIS Desktop foram escritos para limitar a possibilidade de injeções SQL e vários vetores de segurança conhecidos, e têm sido usados por grandes corporações e governos por muitos anos.
 
-QGIS server and QGIS Desktop have been written to limit the possibility of SQL injections and various known security vectors, and has been used by big corporations and governments for many years.
-## What to do if you think you have found a security issue
-If you believe you have found a security issue, such as vulnerabilities in QGIS or its dependencies, please do the following:
-- Check you are using the latest version of QGIS, and have a glance at the nightly version for potential ongoing changes (fixes or regressions).
-- Check if your issue concerns QGIS desktop or QGIS server.
-- Please check our [bug tracker](https://github.com/qgis/QGIS/issues) to see if we already have an existing and potential fix.
-- Assuming you still need to raise the issue, raise a private disclosure to the security teams via [our GitHub security page](https://github.com/qgis/QGIS/security). Please avoid publicly disclosing the vulnerability until it has been resolved to prevent potential exploitation.
+O QGIS Server e o QGIS Desktop foram escritos para limitar a possibilidade de injeções SQL e vários vetores de segurança conhecidos, e têm sido usados por grandes corporações e governos por muitos anos.
+## O que fazer se você achar que encontrou um problema de segurança
+Se você acredita ter encontrado um problema de segurança, como vulnerabilidades no QGIS ou em suas dependências, faça o seguinte:
+- Verifique se o seu problema diz respeito ao QGIS Desktop ou ao QGIS Server.
+- Verifique se o seu problema diz respeito ao QGIS Desktop ou ao QGIS Server.
+- Por favor, verifique nosso [rastreador de bugs](https://github.com/qgis/QGIS/issues) para ver se já temos uma correção existente e em potencial.
+- Supondo que você ainda precise relatar o problema, faça uma divulgação privada às equipes de segurança por meio de [nossa página de segurança do GitHub](https://github.com/qgis/QGIS/security). Por favor, evite divulgar publicamente a vulnerabilidade até que ela seja resolvida, para evitar uma possível exploração.
 
-#### Running python QGIS
-Python bindings allow you to extend QGIS by writing plugins, geoprocessing models, actions, project macros, or even rewrite a full application.
+#### Executando Python no QGIS
+Os vínculos Python permitem estender o QGIS escrevendo complementos, modelos de geoprocessamento, ações, macros de projeto ou até mesmo reescrever uma aplicação completa.
 
-In a desktop environment, any scripting language typically has full access to the user's resources and can execute arbitrary code with the permissions of the user. If you execute external code it can potentially do a lot of harm.
+Em um ambiente de área de trabalho, qualquer linguagem de script normalmente tem acesso total aos recursos do usuário e pode executar código arbitrário com as permissões do usuário. Se você executar código externo, ele pode potencialmente causar muitos danos.
 
-The [QGIS plugins repository](https://plugins.qgis.org) is open for anyone to use to publish their work. We review submissions manually. We do not undertake advanced QA assessments of plugin code. Plugins should not bundle compiled code, so you know what you get in each plugin and are free to audit the code.
+O [repositório de complementos do QGIS](https://plugins.qgis.org) está aberto para qualquer pessoa usar e publicar seu trabalho. Nós revisamos os envios manualmente. Nós não realizamos avaliações avançadas de QA do código do complemento. Os complementos não devem agrupar código compilado, para que você saiba o que recebe em cada complemento e fique livre para auditar o código.
 
-If your are working in a sensitive environment, we advise you to :
-- Carefully audit each plugin in a sandboxed environment before you allow your users to use it.
-- Deploy your own plugin repository so that you can control which plugins are available to your users.
-- Make use of the advanced customization capabilities of QGIS to constrain settings around connections, authentication etc.
-- Don't only focus on code breaches, but also on user behavior regarding credentials and the risk of leaks in project files if users insist on using basic authentication (which will result in credentials being stored in plain text in project files).
+Se você estiver trabalhando em um ambiente sensível, recomendamos que:
+- Implante seu próprio repositório de complementos para poder controlar quais complementos estão disponíveis para seus usuários.
+- Faça uso dos recursos avançados de personalização do QGIS para restringir configurações relacionadas a conexões, autenticação, etc.
+- Faça uso dos recursos avançados de personalização do QGIS para restringir configurações relacionadas a conexões, autenticação, etc.
+- Não foque apenas em violações de Código, mas também no comportamento do usuário em relação às credenciais e ao risco de vazamentos em arquivos de projeto se os usuários insistirem em usar autenticação básica (o que resultará no armazenamento de credenciais em texto simples nos arquivos de projeto).
 
-### Do we generate Common Vulnerabilities and Exposures (CVE)?
-We can provide CVE identifiers, if you disclose your vulnerability via [Github advisories](https://github.com/qgis/QGIS/security) We won't affect CVE if the vulnerability concerns an upstream dependency.
-### Security vulnerability management and vulnerability disclosure processes
-Disclosures are discussed in private [Github advisories](https://github.com/qgis/QGIS/security)
+### Nós geramos Common Vulnerabilities and Exposures (CVE)?
+Podemos fornecer identificadores CVE se você divulgar sua vulnerabilidade via [Github advisories](https://github.com/qgis/QGIS/security). Nós não emitiremos CVE se a vulnerabilidade disser respeito a uma dependência upstream.
+### Gerenciamento de vulnerabilidades de segurança e processos de divulgação de vulnerabilidades
+As divulgações são discutidas em [avisos do GitHub](https://github.com/qgis/QGIS/security) privados
 
-Fixes are shipped as soon as possible in point releases - depending on the criticality of the issue.
+As correções são distribuídas o mais rápido possível em lançamentos de atualizações — dependendo da criticidade do problema.
 
-If you want to secure your QGIS enterprise deployment, please ensure you are able to quickly deploy fixes to the machines you manage.
+Se você deseja proteger sua implantação corporativa do QGIS, certifique-se de ser capaz de implantar correções rapidamente nas máquinas que você gerencia.
 
-OSGeo4W provides update scripts that can run unattended. These scripts also allow you to upgrade only the necessary libraries without the need to re-download the entire package. For more information on setting up these scripts for your deployment, refer to the [OSGeo4W documentation](https://trac.osgeo.org/osgeo4w/).
-### Are there independent security audit available ?
-The latest public audit available has been conducted by the Swiss National Cyber Security Centre (NCSC) during a [pilot project for testing security vulnerabilities in open source software](https://www.bacs.admin.ch/en/25-ntc-oss-en).
+O OSGeo4W fornece scripts de atualização que podem ser executados de forma autônoma. Esses scripts também permitem atualizar apenas as bibliotecas necessárias sem a necessidade de baixar novamente todo o pacote. Para obter mais informações sobre como configurar esses scripts para sua implantação, consulte a [documentação do OSGeo4W](https://trac.osgeo.org/osgeo4w/).
+### Existem auditorias de segurança independentes disponíveis?
+A última auditoria pública disponível foi conduzida pelo Centro Nacional de Cibersegurança da Suíça (NCSC) durante um [projeto piloto para testar vulnerabilidades de segurança em software de código aberto](https://www.bacs.admin.ch/en/25-ntc-oss-en).
 
-{{<rich-list listLink="../media/ntc-test-report-qgis-v1-2025-10-13.pdf" linkAttr="download" layoutClass="third" listTitle="Security Audit QGIS Server and QWC2 - Test Report 2025.10.13 NCSC" listSubtitle="Baixar PDF" >}}
+{{<rich-list listLink="../media/ntc-test-report-qgis-v1-2025-10-13.pdf" linkAttr="download" layoutClass="third" listTitle="Auditoria de Segurança do QGIS Server e QWC2 - Relatório de Teste 2025.10.13 NCSC" listSubtitle="Baixar PDF" >}}
 
-QGIS has been assessed privately by many organisations, sometimes in very sensitive context from security management to network utilities.<br />QGIS server, as it is a web server interacting with databases, is the most critical part. It has been hardened against SQL injections.
-### Have penetration tests been conducted ?
-QGIS Desktop is a desktop tool, not a SaaS software. It does not need a remote infrastructure.
+O QGIS foi avaliado de forma privada por muitas organizações, às vezes em contextos muito sensíveis, desde gerenciamento de segurança até utilitários de rede.<br />O QGIS Server, por ser um servidor web que interage com bancos de dados, é a parte mais crítica. Ele foi endurecido contra injeções SQL.
+### Testes de penetração foram realizados?
+O QGIS Desktop é uma ferramenta de desktop, não um software SaaS. Ele não precisa de uma infraestrutura remota.
 
-QGIS server has been tested against vulnerabilities and follows a classical discoslure / fix procedure.
-### Secure software development and code-review practices
-A global overview of our security can be found using the [OpenSSF Scorecard report tool](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
+O QGIS Server foi testado contra vulnerabilidades e segue um procedimento clássico de divulgação/correção.
+### Desenvolvimento de software seguro e práticas de revisão de código
+Uma visão geral global da nossa segurança pode ser encontrada usando a [ferramenta de relatórios OpenSSF Scorecard](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
 
-Multi Factor authentication is mandatory on our Github repositories.
-### Software release integrity and verification mechanisms
-Every [available package](https://www.qgis.org/resources/installation-guide/) is available with a checksum. MacOS packages are notarized. We are aware of the risks of XZ style supply chain attack. The contributors can gain privileges only after a long and committed period, and after real world meeting during our contributor meetings.
-### What is the supported versions and security patch/EOL policy
-See <https://www.qgis.org/resources/roadmap/>.
-### How is done the security management of third-party dependencies ?
-QGIS.org endorses only Ubuntu/Debian and Windows packaging.
+A autenticação multifator é obrigatória em nossos repositórios do GitHub.
+### Integridade de lançamento de software e mecanismos de verificação
+Cada [pacote disponível](https://www.qgis.org/resources/installation-guide/) está disponível com uma soma de verificação. Os pacotes do macOS são notarizados. Estamos cientes dos riscos de ataque à cadeia de suprimentos estilo XZ. Os contribuidores podem obter privilégios apenas após um longo e comprometido período, e após encontros presenciais durante nossas reuniões de contribuidores.
+### Quais são as versões suportadas e a política de patch de segurança/fim de vida útil (EOL)
+Consulte <https://www.qgis.org/resources/roadmap/>.
+### Como é feito o gerenciamento de segurança de dependências de terceiros?
+O QGIS.org apoia apenas empacotamentos para Ubuntu/Debian e Windows.
 
-Dependency for Ubuntu/Debian relies on the user's distribution and is not of QGIS.org responsability.
+A dependência para Ubuntu/Debian depende da distribuição do usuário e não é responsabilidade do QGIS.org.
 
-Windows installer packages library, via the [OSGEO4W project](https://trac.osgeo.org/osgeo4w). Our maintainers are committed to react as fast as possible, depending on the vulnerability's criticity.
-### Security controls or review processes applicable to third-party QGIS plugins
-QGIS Desktop is packaged with a python plugin's installer, that allows users to install third party extensions, just like web browsers do.
+Biblioteca de pacotes do instalador do Windows, via [projeto OSGEO4W](https://trac.osgeo.org/osgeo4w). Nossos mantenedores estão comprometidos em reagir o mais rápido possível, dependendo da criticidade da vulnerabilidade.
+### Controles de segurança ou processos de revisão aplicáveis a complementos de terceiros do QGIS
+O QGIS Desktop é empacotado com um instalador de complementos em Python, que permite aos usuários instalar extensões de terceiros, assim como os navegadores web fazem.
 
-See <https://plugins.qgis.org/docs/security-scanning>
+Consulte <https://plugins.qgis.org/docs/security-scanning>
 
-As python execution in a desktop environment is inheriting all the privileges of a user, deployment in sensitive environments should deactivate direct access to this repository and replace it with an internal repository, allowing only audited plugins.
-### Do you provide ISO 27001 certification, SOC 2, CRA attestation ?
-No we don't. If you need them, please contact us and consider funding QGIS.org to absorb the work load those compliance requirements put on our shoulders. QGIS.org is not a service provider, and QGIS is available following the term of the GPL 2 licence.
-### Can QGIS.org fill my own compliance form ?
-QGIS.org is a foundation run by donations and membership fees. We have limited resources among our volunteer and paid staff. We are currently seeing a tendency for each organisation to create its own form. We can't fill them out for you, but we will put as much information as possible here on the website to help you fill in those forms. As soon as those forms follow a national or international standard, we would be more than happy to publish them online.
+Como a execução do Python em um ambiente de desktop herda todos os privilégios de um usuário, a implantação em ambientes sensíveis deve desativar o acesso direto a este repositório e substituí-lo por um repositório interno, permitindo apenas complementos auditados.
+### Vocês fornecem certificação ISO 27001, SOC 2, atestação CRA?
+Não, nós não fornecemos. Se você precisar deles, entre em contato conosco e considere financiar o QGIS.org para absorver a carga de trabalho que esses requisitos de conformidade colocam sobre nossos ombros. O QGIS.org não é um provedor de serviços, e o QGIS está disponível sob os termos da licença GPL 2.
+### O QGIS.org pode preencher meu próprio formulário de conformidade?
+O QGIS.org é uma fundação mantida por doações e taxas de associação. Temos recursos limitados entre nossa equipe de voluntários e funcionários remunerados. Atualmente, estamos observando uma tendência de cada organização criar seu próprio formulário. Não podemos preenchê-los para você, mas colocaremos o máximo de informação possível aqui no site para ajudar você a preencher esses formulários. Assim que esses formulários seguirem um padrão nacional ou internacional, teremos o maior prazer em publicá-los online.
 
-For instance, you can find the US HECVAT and VPAT forms managed by the US user group, published at <https://www.qgis-us.org/hecvat/> and <https://www.qgis-us.org/vpat/>.
+Por exemplo, você pode encontrar os formulários HECVAT e VPAT dos EUA gerenciados pelo grupo de usuários dos EUA, publicados em <https://www.qgis-us.org/hecvat/> e <https://www.qgis-us.org/vpat/>.
 
 {{<content-end >}}

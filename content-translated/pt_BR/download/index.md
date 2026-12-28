@@ -98,7 +98,7 @@ O GNU/Linux é um sistema operacional Livre construído sobre os mesmos princíp
 ## Código Fonte
 O QGIS é um software de código aberto disponível sob os termos da **GNU General Public License**, o que significa que seu código-fonte pode ser baixado por meio de 'tarballs' ou do repositório git.
 
-Consulte o guia de instalação sobre como compilar o QGIS a partir do código-fonte para as diferentes plataformas: [aqui](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
+O código-fonte do QGIS está disponível [aqui (versão mais recente)](/downloads/qgis-latest.tar.bz2) e [aqui (versão de longo prazo)](/downloads/qgis-latest-ltr.tar.bz2)
 
 Consulte o guia de instalação sobre como compilar o QGIS a partir do código-fonte para as diferentes plataformas: [aqui](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
 

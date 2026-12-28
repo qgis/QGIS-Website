@@ -11,10 +11,10 @@ type: page
 {{<rich-box-start id="binary-availability" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-#### About these dates and binary availability
-The dates below are **source code** release dates. Binary installers are built by the platform maintainers and normally follow soon after, usually within a few days.
+#### Sobre estas datas e disponibilidade de binários
+As datas abaixo são datas de lançamento do **código-fonte**. Os instaladores binários são criados pelos mantenedores da plataforma e normalmente são disponibilizados logo em seguida, geralmente em poucos dias.
 
-Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{< param "release" >}}**. Please see the [download page]({{< ref "download" >}}).
+Binários disponíveis atualmente: **LTR {{< param "ltrrelease" >}}** e **Mais recente {{< param "release" >}}**. Consulte a [página de download]({{< ref "download" >}}).
 
 {{<rich-content-end >}}
 
@@ -22,9 +22,9 @@ Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{
 
 {{<roadmap >}}
 
-{{<button class="is-primary1 is-rounded" link="https://qgis.org/schedule.ics" text="Subscribe to the roadmap iCalendar" >}}
+{{<button class="is-primary1 is-rounded" link="https://qgis.org/schedule.ics" text="Inscreva-se no iCalendar do roteiro" >}}
 
-Releases and development of QGIS follow a timebased schedule (roadmap).
+Os lançamentos e o desenvolvimento do QGIS seguem um cronograma baseado em tempo (roteiro).
 - Os números pares da versão (2.18, 3.2 etc) são versões de lançamento.
 - Os números ímpares da versão (2.99, 3.1 etc) são versões de desenvolvimento.
 
@@ -34,45 +34,45 @@ Sempre a cada terceiro lançamento (iniciando na versão 2.8), teremos uma vers�
 ## Fase de desenvolvimento
 Na fase de desenvolvimento, os desenvolvedores trabalham para adicionar novos recursos para o próximo lançamento. Os primeiros usuários podem usar as compilações noturnas que temos para todas as principais plataformas para ver o progresso do desenvolvimento, fazer testes preliminares e fornecer relatórios de bugs e suas opiniões para ajudar no desenvolvimento.
 ## Congelamento de atualizações
-In the feature freeze phase, new features are not allowed in anymore and the focus of everyone moves from enhancing QGIS to stabilizing it. This also turns the nightly builds effectively into [prereleases](#qgis-prereleases).
+Na fase de congelamento de recursos, novos recursos não são mais permitidos e o foco de todos muda de aprimorar o QGIS para estabilizá-lo. Isso também transforma efetivamente as compilações noturnas em [pré-lançamentos](#qgis-prereleases).
 
-**Users** should start extensive testing of these prereleases in their environment to verify that there are no issues, they wouldn’t want to see in the upcoming release. All such issues should be reported (see [Bugs, Features and Issues]({{< ref "resources/support/bug-reporting" >}})). Everything that goes unnoticed, will also end up in the next release. Only in case of serious problems backports to a latest release will occur. Therefore testing of the prereleases and reporting issues is very important.
+Os **usuários** devem iniciar testes extensivos desses pré-lançamentos em seu ambiente para verificar se não há problemas que eles não gostariam de ver no próximo lançamento. Todos esses problemas devem ser relatados (consulte [Bugs, Recursos e Problemas]({{< ref "resources/support/bug-reporting" >}})). Tudo o que passar despercebido também acabará no próximo lançamento. Apenas em caso de problemas graves, correções retroativas (backports) para um lançamento mais recente ocorrerão. Portanto, testar os pré-lançamentos e relatar problemas é muito importante.
 
-In the feature freeze, **developers** monitor the bugtracker and start working on fixing the reported issues and update the **visual changelog** with the features they added.
+No congelamento de recursos, os **desenvolvedores** monitoram o rastreador de bugs e começam a trabalhar na correção dos problemas relatados e atualizam o **registro de alterações visual** com os recursos que adicionaram.
 
-With the start of the feature freeze, the translation files will be updated so that **translators** can start their work. Note that this might be an incremental process as although the features are frozen, bug fixes might still introduce translation string changes.
+Com o início do congelamento de recursos, os arquivos de tradução serão atualizados para que os **tradutores** possam iniciar seu trabalho. Observe que este pode ser um processo incremental, pois, embora os recursos estejam congelados, correções de bugs ainda podem introduzir alterações nas strings de tradução.
 
-Two weeks before the release, a hard freeze is initiated after which only fixes to severe problems and regressions introduced after the feature freeze are allowed in.
+Duas semanas antes do lançamento, um congelamento rígido é iniciado, após o qual apenas correções para problemas graves e regressões introduzidas após o congelamento de recursos são permitidas.
 
 O gerente de lançamento anuncia isso em paralisar feição.
 ## Lançamento
-On major and minor release dates, the release branch is created and the release is tagged and tar balls are prepared. Point releases are just tagged and tar balls are created.
+Nas datas de lançamento principal e secundário, a ramificação de lançamento é criada, o lançamento é rotulado e os arquivos compactados são preparados. Lançamentos pontuais são apenas rotulados e arquivos compactados são criados.
 
 Os empacotadores são notificados de que a embalagem pode começar.
 
 Uma vez que alguns pacotes estejam disponíveis, o lançamento pode ser anunciado e o site é atualizado de acordo.
 ## Calendário de lançamento
-The schedule is aligned to produce roughly the same dates for each year given our four-monthly releases with LTRs entering the LTR repo in late february.
+O cronograma é alinhado para produzir aproximadamente as mesmas datas para cada ano, considerando nossos lançamentos quadrimestrais, com os LTRs entrando no repositório LTR no final de fevereiro.
 
-Beginning after 2.12 the development phase is always 12 weeks and the freeze phase is at least 5 weeks. Remainders are used to extend the freeze phase of LTR releases.
+A partir da versão 2.12, a fase de desenvolvimento é sempre de 12 semanas e a fase de congelamento é de pelo menos 5 semanas. As semanas restantes são usadas para estender a fase de congelamento dos lançamentos LTR.
 
-Point releases will happen every month on the latest release branch, if there are backports. Beginning with the 3.28 release, point releases are only done with new latest releases.
+Os lançamentos pontuais ocorrerão todos os meses na ramificação de lançamento mais recente, se houver correções retroativas (backports). A partir do lançamento 3.28, os lançamentos pontuais são feitos apenas com novos lançamentos mais recentes.
 
-In the first four months after its release, a new LTR is also the current LR. In this phase, the new LTR doesn’t replace the previous LTR in the LTR repositories. This happens as soon as a new LR is released.
+Nos primeiros quatro meses após o seu lançamento, um novo LTR também é o LR atual. Nesta fase, o novo LTR não substitui o LTR anterior nos repositórios LTR. Isso acontece assim que um novo LR é lançado.
 
-This schedule is also available as [“iCalendar”](https://qgis.org/schedule.ics).
+Este cronograma também está disponível como [“iCalendar”](https://qgis.org/schedule.ics).
 ### Agenda
 {{< csv-table file="csv/schedule.csv" />}}
-### Event legend
-| Abbreviation | Descrição |
+### Legenda do evento
+| Abreviação | Descrição |
 | --- | --- |
 | LTR | Lançamento a longo prazo, começo da nova fase de desenvolvimento |
 | LR | Lançamento regular, começar de novo fase de desenvolvimento |
 | FF | Congelamento de recursos, o fim da fase de desenvolvimento |
 | PR | Lançamento pontual da versão mais recente e ramo LTR |
 | EPR | Lançamento de ponto extra |
-| <span class="rm-current"> current </span> | <span class="rm-current"> currently supported releases: {{< param "ltrrelease" >}} and {{< param "release" >}} </span> |
-| <span class="rm-next"> next </span> | <span class="rm-next"> next releases </span> |
+| <span class="rm-current"> atual </span> | <span class="rm-current"> lançamentos atualmente suportados: {{< param "ltrrelease" >}} e {{< param "release" >}} </span> |
+| <span class="rm-next"> próximo </span> | <span class="rm-next"> próximos lançamentos </span> |
 
 ## Localização de pré-lançamentos /nightly builds{#qgis-prereleases }
 | Plataforma | Localização |

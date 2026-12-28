@@ -18,16 +18,16 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2012</span>
+  <span>01 de janeiro de 2012</span>
 </p>
 
-HABEaS —— Hotspot Areas for Biodiversity and Ecosystem Services is an online geographic information system (WebGIS) that was created by the [Centre for Applied Ecology](http://www.isa.utl.pt/ceabn/content/2/123/homepage) ([Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Technical University of Lisbon), Worldwide Fund for Nature (WWF) and Faunalia.
+HABEaS —— Hotspot Areas for Biodiversity and Ecosystem Services é um sistema de informação geográfica online (WebGIS) que foi criado pelo [Centro de Ecologia Aplicada](http://www.isa.utl.pt/ceabn/content/2/123/homepage) ([Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Universidade Técnica de Lisboa), Fundo Mundial para a Natureza (WWF) e Faunalia.
 
 O principal objectivo desta plataforma é proporcionar livre acesso a uma ampla variedade de dados sobre biodiversidade e serviços de ecossistemas para a Bacia do Mediterrâneo que foi espalhados por uma série de entidades públicas e privadas. Atualmente HABEaS WebGIS abrange o sul de Portugal, mas até o final de 2012 / início de 2013 ele será expandida para o norte de Portugal e também para a Tuzla Canton na Bósnia e Herzegovina. No longo prazo, nós queremos expandir essa ferramenta para toda a bacia do Mediterrâneo.
 
 ![](../images/portugal_lisbon1.jpg)
 
-Since the main goal of this tool is to promote free and easy access to information on biodiversity and ecosystem services we decided to use only free and open source software, that any person or entity can use regardless of their location or financial constraints. The website where HABEaS WebGIS is hosted on a server that runs Debian Linux and was developed with Drupal CMS. PostgreSQL/PostGIS was used to store the data and QGIS was used to process and analyze the GIS that we obtained from several entities. We used both QGIS\'s native tools but also GRASS GIS and SAGA GIS tools through the GRASS plugin and SEXTANTE Toolbox.
+Uma vez que o principal objetivo desta ferramenta é promover o acesso livre e fácil à informação sobre biodiversidade e serviços de ecossistemas, decidimos utilizar apenas software livre e de código aberto, que qualquer pessoa ou entidade possa utilizar independentemente da sua localização ou restrições financeiras. O site onde o HABEaS WebGIS está hospedado num servidor que executa Debian Linux e foi desenvolvido com o Drupal CMS. PostgreSQL/PostGIS foi utilizado para armazenar os dados e o QGIS foi utilizado para processar e analisar o SIG que obtivemos a partir de várias entidades. Utilizamos tanto as ferramentas nativas do QGIS quanto as ferramentas do GRASS GIS e SAGA GIS através do complemento GRASS e da caixa de ferramentas SEXTANTE.
 
 ![](../images/portugal_lisbon2.jpg)
 
@@ -41,7 +41,7 @@ Para determinar que valores de conservação ocorre em cada propriedade nós us�
 ## Conclusões
 QGIS é fácil de usar e tem recursos de geoprocessamento muito poderosos. A integração de GRASS SIG e ferramentas SAGA SIG através da ferramenta SEXTANTE nos permitiu realizar uma série de análises espaciais complexas e alinhá-los usando SEXTANTE Modeler. Foi também muito fácil produzir mapas de alta qualidade com o novo Printer Composer e exportá-los em formato SVG para posterior edição com o Inkscape, que é um poderoso editor de gráficos vetoriais em código aberto.
 
-In general, our experience with QGIS has been very positive, the software runs smoothly and the community is very active and supportive. Reported bugs are usually resolved shortly after being reported by users and QGIS developers are always willing to listen to "end user\'s" needs and suggestions.
+Em geral, a nossa experiência com o QGIS tem sido muito positiva, o software funciona sem problemas e a comunidade é muito ativa e solidária. Os bugs relatados são normalmente resolvidos pouco tempo depois de serem relatados pelos usuários e os desenvolvedores do QGIS estão sempre dispostos a ouvir as necessidades e sugestões do "usuário final".
 ## Autor
 <figure>
 <img src="../images/portugal_lisbonaut.jpg" class="align-left" height="200" alt="portugal_lisbonaut.jpg" />

@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2010</span>
+  <span>1 luglio 2010</span>
 </p>
 
 L'Instituto de Información territoriale del Estado de Jalisco è un'organizzazione governativa  fondata nel 1998 per condividere informazioni geografiche tra le agenzie governative di Jalisco in Messico.
@@ -31,29 +31,29 @@ Negli anni, l'istituto ha raccolto un sacco di informazioni in diversi formati c
 
 <figure>
 <img src="../images/mexico_jalisco2.jpg" class="align-right" alt="mexico_jalisco2.jpg" />
-<figcaption>Connecting to the Spatial Data Infrastructure with WMS</figcaption>
+<figcaption>Connessione all'infrastruttura di dati spaziali con WMS</figcaption>
 </figure>
 
-That\'s how it was developed the Sistema de Información Territorial Estatal en Línea, with the main target to build a spatial data infrastructure which allows our government agencies to share this kind of information to be included in their own projects as health, security or mobility.
+Così è stato sviluppato il Sistema de Información Territorial Estatal en Línea, con l'obiettivo principale di costruire un'infrastruttura di dati spaziali che permetta ai nostri enti governativi di condividere questo tipo di informazioni, da includere nei propri progetti su temi come salute, sicurezza o mobilità.
 ## La scelta di QGIS
-I decided to use Mapserver and PostgreSQL with PostGIS extension to be able to deliver our satellite imagery, orthopothos, digital elevation models and vector information with Web Map Services, thinking that any application will consume our services. But the problem was that many of the commercial and free applications don't work with OGC standards, specially with WFS. After exploring many geographic information systems, I realized that QGIS was the only one which can connect to WMS, WCS and WFS successfully.
+Ho deciso di usare Mapserver e PostgreSQL con l'estensione PostGIS per poter distribuire le nostre immagini satellitari, ortofoto, modelli digitali di elevazione e informazioni vettoriali con i Web Map Services, pensando che qualsiasi applicazione avrebbe usato i nostri servizi. Ma il problema era che molte delle applicazioni commerciali e gratuite non funzionano con gli standard OGC, soprattutto con WFS. Dopo aver esplorato molti sistemi informativi geografici, mi sono reso conto che QGIS era l'unico in grado di connettersi correttamente a WMS, WCS e WFS.
 ## Per cosa utilizziamo QGIS
-Internally, we use QGIS to check the raster and vector data of the agencies before publishing it, and after its integration, we used it again to test the Web services that we've created. Also, we have done many spatial analysis with QGIS pulling the data directly from our PostgreSQL spatial database, then, we export the results as shape files.
+Internamente usiamo QGIS per controllare i dati raster e vettoriali degli enti prima di pubblicarli e, dopo la loro integrazione, lo usiamo di nuovo per testare i servizi Web che abbiamo creato. Abbiamo anche svolto molte analisi spaziali con QGIS, prendendo i dati direttamente dal nostro database spaziale PostgreSQL ed esportando poi i risultati come shapefile.
 
 <figure>
 <img src="../images/mexico_jalisco3.jpg" class="align-right" alt="mexico_jalisco3.jpg" />
-<figcaption>Connecting to the Spatial Data Infrastructure with WFS</figcaption>
+<figcaption>Connessione all'infrastruttura di dati spaziali con WFS</figcaption>
 </figure>
 
-We're encouraging our users to download QGIS and link directly with our Sistema de Información Territorial Estatal en Línea, mainly because it fully supports OGC standards and has many interesting features like geoprocessing tools, which allow them to make analysis of their interest, and all this absolutely for free.
+Incoraggiamo i nostri utenti a scaricare QGIS e a collegarsi direttamente al nostro Sistema de Información Territorial Estatal en Línea, soprattutto perché supporta pienamente gli standard OGC e ha molte funzionalità interessanti, come gli strumenti di geoprocessing, che permettono loro di svolgere le analisi che li interessano, e tutto questo in modo completamente gratuito.
 ## Conclusione
-This project understood as the technological component of a Spatial Data Infrastructure, has been considered as a PostGIS case study, and I have to say that working with open source in all of our system's cycle, has been satisfactory and trustworthy, the best choice that we have found to share our geographic information.
+Questo progetto, inteso come la componente tecnologica di un'infrastruttura di dati spaziali, è stato considerato un caso di studio di PostGIS, e devo dire che lavorare con l'open source in tutto il ciclo del nostro sistema è stato soddisfacente e affidabile, la scelta migliore che abbiamo trovato per condividere le nostre informazioni geografiche.
 ## Autore
 <figure>
 <img src="../images/mexico_jaliscoaut.jpg" class="align-left" height="200" alt="mexico_jaliscoaut.jpg" />
 <figcaption>Carlos Ruiz</figcaption>
 </figure>
 
-This article was contributed in July 2010 by IC Carlos Ruiz. He works as project\'s coordinator at the Instituto de Información Territorial del Estado de Jalisco, Mexico.
+Questo articolo è stato fornito nel luglio 2010 da IC Carlos Ruiz. Lavora come coordinatore di progetto presso l'Instituto de Información Territorial del Estado de Jalisco, in Messico.
 
 {{<content-end >}}

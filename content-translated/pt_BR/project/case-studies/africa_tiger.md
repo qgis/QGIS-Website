@@ -18,27 +18,27 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>June 30, 2012</span>
+  <span>30 de junho de 2012</span>
 </p>
 
-The Water Observation and Information System (WOIS) is an open source software tool for monitoring, assessing and inventorying water resources in a cost-effective manner using Earth Observation (EO) data. The WOIS has been developed under the TIGER-NET project, which is a major component of the TIGER initiative of the European Space Agency (ESA) and whose main goal is to support the African Earth observation capacity for water resource monitoring. TIGER-NET aims to support the satellite-based assessment and monitoring of water resources from watershed to cross-border basin levels through the provision of a free and powerful software package, with associated capacity building, to African authorities.
+O Sistema de Observação e Informação da Água (WOIS) é uma ferramenta de software de código aberto para monitorar, avaliar e inventariar recursos hídricos de maneira econômica usando dados de Observação da Terra (EO). O WOIS foi desenvolvido no âmbito do projeto TIGER-NET, que é um componente principal da iniciativa TIGER da Agência Espacial Europeia (ESA) e cujo principal objetivo é apoiar a capacidade de observação da Terra africana para o monitoramento de recursos hídricos. O TIGER-NET visa apoiar a avaliação baseada em satélite e o monitoramento de recursos hídricos desde bacias hidrográficas até níveis de bacias transfronteiriças, através do fornecimento de um pacote de software gratuito e poderoso, com capacitação associada, às autoridades africanas.
 ## Descrição do Sistema
-The WOIS can be seen as a multipurpose system consisting of a spatial database, facilities for extracting and processing EO data, and integrative tools and models aimed at decision support e.g. hydrological modelling and GIS-embedded visualization and analysis tools. The WOIS is designed around QGIS, which acts as the front-end Graphical-User-Interface (GUI). QGIS was chosen as the central integrating platform, due to its clear and accessible GUI, strong development community, ease of implementing additional functionalities through Python plugins and its high level of interoperability with major GIS data formats through the use of the Geospatial Data Abstraction Library (GDAL/OGR) library.
+O WOIS pode ser visto como um sistema multipropósito que consiste em um banco de dados espacial, facilidades para extração e processamento de dados de EO, e ferramentas integrativas e modelos voltados para o suporte à decisão, p.ex., modelagem hidrológica e ferramentas de visualização e análise embutidas em GIS. O WOIS é projetado em torno do QGIS, que atua como a interface gráfica do usuário (GUI) de front-end. O QGIS foi escolhido como a plataforma integradora central devido à sua GUI clara e acessível, forte comunidade de desenvolvimento, facilidade de implementação de funcionalidades adicionais por meio de complementos em Python e seu alto nível de interoperabilidade com os principais formatos de dados GIS através do uso da biblioteca Geospatial Data Abstraction Library (GDAL/OGR).
 
-Moreover, the integrated Processing Toolbox, formerly known as SEXTANTE, brings the ability to easily incorporate geoprocessing algorithms from various applications into QGIS. It acts as a joint repository for a wide range of algorithms, some native to QGIS and others imported from external applications, such as GRASS GIS or the Orfeo Toolbox. Support for algorithms from ESA's BEAM, NEST and Sentinel-1 Toolbox software and for setting up and executing SWAT based hydrological models was added to the Processing Toolbox during the WOIS development. The toolbox also allows for easy incorporation of custom R and Python scripts. The inputs and outputs of the Processing Toolbox algorithms can be evaluated with the QGIS capabilities of data I/O, rendering or map creation.
+Além disso, a caixa de ferramentas de processamento integrada, anteriormente conhecida como SEXTANTE, traz a capacidade de incorporar facilmente algoritmos de geoprocessamento de vários aplicativos no QGIS. Ela atua como um repositório conjunto para uma ampla gama de algoritmos, alguns nativos do QGIS e outros importados de aplicativos externos, como o GRASS GIS ou a Orfeo Toolbox. O suporte para algoritmos do software BEAM, NEST e Sentinel-1 Toolbox da ESA e para a configuração e execução de modelos hidrológicos baseados em SWAT foi adicionado à caixa de ferramentas de processamento durante o desenvolvimento do WOIS. A caixa de ferramentas também permite a fácil incorporação de scripts personalizados em R e Python. As entradas e saídas dos algoritmos da caixa de ferramentas de processamento podem ser avaliadas com os recursos do QGIS de E/S de dados, renderização ou criação de mapas.
 
 Uma das principais vantagens da caixa de ferramentas de processamento é a habilidade de usar perfeitamente funcionalidades de diferentes provedores de algoritmos de processamento e análise de dados. Isso pode ser usado para criar modelos automáticos para processamento e, através de um plugin QGIS desenvolvido durante o projeto TIGER-NET, para combinar sequencialmente algoritmos de diferentes fornecedores em cadeias de processamento baseadas em assistentes. Esta funcionalidade foi usada para criar uma biblioteca de fluxos de trabalho padronizados (com instruções) para executar tarefas comuns, mas complexas, relacionados à análise de dados EO dentro do gerenciamento de recursos hídricos.
 
 <figure>
 <img src="../images/africa_tiger1.jpg" class="align-center" style="width:100.0%" alt="africa_tiger1.jpg" />
-<figcaption>The WOIS graphical user interface, including the embedded workflow library (center) and wizard-based processing workflow (right)</figcaption>
+<figcaption>A interface gráfica do usuário do WOIS, incluindo a biblioteca de fluxos de trabalho embutida (centro) e o fluxo de trabalho de processamento baseado em assistente (direita)</figcaption>
 </figure>
 
 O uso operacional e prático do WOIS para apoiar o gerenciamento integrado dos recursos hídricos na África tem sido demonstrada através de uma série de casos de demonstração específica de usuários, abrangendo uma vasta gama de temas e produtos de informação. Estes incluem: a qualidade da água do lago; monitoramento de inundações; degradação da terra e caracterização da cobertura da terra; mapeamento dos corpos de água e modelagem hidrológica. Os casos de demonstração tem várias etapas. Em primeiro lugar, fluxos de trabalho de processamento end-to-end personalizados são desenvolvidos para os produtos e aplicações solicitados. Esses fluxos de trabalho são posteriormente utilizados para a derivação de produtos em áreas significativas e períodos de tempo, tal como solicitado pelos usuários. Na etapa final, os fluxos de trabalho (ou seja, sua estabilidade / desempenho e facilidade de uso), bem como os resultados de produtos estão sendo avaliadas num diálogo estreito com os usuários.
 
 <figure>
 <img src="../images/africa_tiger2.jpg" class="align-center" style="width:100.0%" alt="africa_tiger2.jpg" />
-<figcaption>Sentinel-1 flood monitoring of Caprivi flood plain, Namibia.</figcaption>
+<figcaption>Monitoramento de inundações do Sentinel-1 na planície de inundação de Caprivi, Namíbia.</figcaption>
 </figure>
 
 ## Conclusão
@@ -51,11 +51,11 @@ Um foco particular será garantir o apoio e implementação da capacidade de pro
 - Walli, A., Tottrup, C., Naeimi, V., Bauer-Gottwein, P., Bila, M., Mufeti, P., Tumbulto, J.W., Rajah, C., Moloele, L.S. & Koetz, B. "TIGER-NET---Enabling an earth observation capacity for integrated water resource management in Africa," presented at the ESA Living Planet Symp., Edinburgh, U.K., Sep. 11--13, 2013.
 
 ## Links
-- More information about the WOIS software and the TIGER-NET project can be found on the project's website: www.tiger-net.org
-- More information about ESA's TIGER initiative can be found on the initiative's website: <http://www.tiger.esa.int/> WOIS is available for download (after registration) from the TIGER website (<http://www.tiger.esa.int/page_eoservices_wois.php>) with source code of the developed plugins, scripts, models and workflows available from the project's GitHub page (<https://github.com/TIGER-NET>)
-- More information about the new Sentinel satellites can be found on ESA's website: <http://www.esa.int/Our_Activities/Observing_the_Earth/Copernicus/Overview4>
+- Mais informações sobre o software WOIS e o projeto TIGER-NET podem ser encontradas no site do projeto: www.tiger-net.org
+- Mais informações sobre a iniciativa TIGER da ESA podem ser encontradas no site da iniciativa: <http://www.tiger.esa.int/> O WOIS está disponível para download (após o registro) no site da TIGER (<http://www.tiger.esa.int/page_eoservices_wois.php>) com o código-fonte dos complementos, scripts, modelos e fluxos de trabalho desenvolvidos disponíveis na página do GitHub do projeto (<https://github.com/TIGER-NET>)
+- Mais informações sobre os novos satélites Sentinel podem ser encontradas no site da ESA: <http://www.esa.int/Our_Activities/Observing_the_Earth/Copernicus/Overview4>
 
 ### Autor
-This article was contributed by Radoslaw Guzinski (WOIS software developer) with contributions from the TIGER-NET technical teams at DHI-GRAS (www.dhi-gras.com), GeoVille (www.geoville.com), the technical universities in Vienna (<http://rs.geo.tuwien.ac.at/>) and Copenhagen (<http://www.env.dtu.dk/>) as well as the European Space Agency ( www.esa.int).
+Este artigo foi contribuído por Radoslaw Guzinski (desenvolvedor de software WOIS) com contribuições das equipes técnicas do TIGER-NET na DHI-GRAS (www.dhi-gras.com), GeoVille (www.geoville.com), das universidades técnicas em Viena (<http://rs.geo.tuwien.ac.at/>) e Copenhague (<http://www.env.dtu.dk/>), bem como da Agência Espacial Europeia (www.esa.int).
 
 {{<content-end >}}

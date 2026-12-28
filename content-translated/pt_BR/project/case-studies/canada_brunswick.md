@@ -17,18 +17,18 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2013</span>
+  <span>01 de janeiro de 2013</span>
 </p>
 
 ![](../images/canada_brunswick1.jpg)
 
-The Fundy Footpath is a wilderness hiking trail located along the Fundy coast of New Brunswick, Canada. It is a charter member of the [UNESCO Fundy Biosphere Reserve](http://fundy-biosphere.ca/en/about-us/the-reserve) and affiliated with the [NB Trails Council Inc.](http://www.sentiernbtrail.com/) and the Trans Canada Trail. The Footpath takes hikers through the coastal Acadian Forest, home to the world's highest tides, old growth forests, and several rare and unique types of flora and fauna.
+A trilha Fundy Footpath é uma trilha de caminhada na natureza localizada ao longo da costa de Fundy, em New Brunswick, Canadá. É membro fundador da [Reserva da Biosfera UNESCO de Fundy](http://fundy-biosphere.ca/en/about-us/the-reserve) e afiliada ao [NB Trails Council Inc.](http://www.sentiernbtrail.com/) e à Trilha Trans Canadá. A trilha conduz os caminhantes pela Floresta Acadiana costeira, lar das marés mais altas do mundo, florestas primárias e vários tipos raros e únicos de flora e fauna.
 
 O trilho foi criado, e é mantido e promovido por um grupo de voluntários conhecido como a Associação Fundy de Trilhos e Caminhadas Inc. (AFTC) (1975). Como uma organização sem fins lucrativos AFTC recolhe os seus fundos para as actividades através da venda de guias que incluem um mapa do trilho. Em 2011, eu abordei a AFTC para me voluntariar na actualização do mapa oficial do trilho. Como voluntário criar um mapa para uma organização sem fins lucrativos com QGIS foi ideal tanto como uma ferramenta de edição de dados e como para a produção final do mapa. Através dos meus esforços e dos membros da AFTC o novo mapa oficial do Trilho de Fundy foi criado do início ao fim com QGIS e incluído com o guia.
 
 <figure>
 <img src="../images/canada_brunswick2.jpg" class="align-right" alt="canada_brunswick2.jpg" />
-<figcaption>QGIS GPS Tools Plugin for data collection</figcaption>
+<figcaption>Complemento Ferramentas GPS do QGIS para coleta de dados</figcaption>
 </figure>
 
 ## O Projeto
@@ -37,11 +37,11 @@ O processo de criação do novo mapa do Fundy Footpath com o QGIS pode ser divid
 - Preparação e edição de dados.
 - Produção do mapa.
 
-Data was collected both with handheld GPS units and from various free data sources. Trail data (e.g. trail centerline, campsite locations, and tidal crossings) was collected with a Garmin GPSMap 60CSX. This data was then transferred from the GPS and to shapefile format in QGIS using the GPS plugin. Free data in vector formats was then obtained from the [Natural Resources Canada (NRCan) CanVec](http://geogratis.cgdi.gc.ca/geogratis/en/product/search.do?id=5460AA9D-54CD-8349-C95E-1A4D03172FDF) website and from [Service New Brunswick (SNB) online](http://www.snb.ca/gdam-igec/e/2900e_1.asp).
+Os dados foram coletados tanto com unidades de GPS de mão quanto a partir de várias fontes de dados gratuitas. Os dados da trilha (p.ex., eixo da trilha, locais de acampamento e travessias de maré) foram coletados com um Garmin GPSMap 60CSX. Esses dados foram então transferidos do GPS para o formato shapefile no QGIS usando o complemento GPS. Dados gratuitos em formatos vetoriais foram obtidos no site do [Natural Resources Canada (NRCan) CanVec](http://geogratis.cgdi.gc.ca/geogratis/en/product/search.do?id=5460AA9D-54CD-8349-C95E-1A4D03172FDF) e no [Service New Brunswick (SNB) online](http://www.snb.ca/gdam-igec/e/2900e_1.asp).
 
 <figure>
 <img src="../images/canada_brunswick3.jpg" class="align-right" alt="canada_brunswick3.jpg" />
-<figcaption>Creation of the footpath map in QGIS</figcaption>
+<figcaption>Criação do mapa da trilha no QGIS</figcaption>
 </figure>
 
 Para preparar os dados na versão final do mapa as seguintes ferramentas do QGIS foram usadas para alcançar as tarefas específicas:
@@ -51,12 +51,12 @@ Para preparar os dados na versão final do mapa as seguintes ferramentas do QGIS
 
 <figure>
 <img src="../images/canada_brunswick4.jpg" class="align-right" alt="canada_brunswick4.jpg" />
-<figcaption>Footpath map in the Print Composer</figcaption>
+<figcaption>Mapa da trilha no Compositor de Impressão</figcaption>
 </figure>
 
-Once the data required to create the map was assembled and in a usable format the creation of the final map was started. To create the hiking map data was symbolized and labeled with the symbolization properties dialog and labeled with QGIS's very functional label engine. Once labels and symbolization were in place the map composer tool was run to create the layout. It was very easy to add useful map elements such as a custom north arrow and elevation profile in the print composer. Two layouts were created since it was to be a double-sided map. Once both layouts were created they were exported as PDF files and sent to the printers.
+Assim que os dados necessários para criar o mapa foram reunidos e estavam em um formato utilizável, iniciou-se a criação do mapa final. Para criar o mapa de caminhada, os dados foram simbolizados e rotulados usando o diálogo de propriedades de simbolização e rotulados com o mecanismo de rótulos altamente funcional do QGIS. Uma vez que os rótulos e a simbolização estavam definidos, a ferramenta compositor de mapas foi executada para criar o layout. Foi muito fácil adicionar elementos úteis ao mapa, como uma seta de norte personalizada e um perfil de elevação no compositor de impressão. Dois layouts foram criados, pois seria um mapa de dupla face. Uma vez que ambos os layouts foram criados, eles foram exportados como arquivos PDF e enviados para a gráfica.
 ## Conclusão
-The hiking map was printed on heavy-duty waterproof paper, folded and inserted in the back of the new edition of the Fundy Footpath Hiker's Guide Book. QGIS was the best and most functional choice for the creation of this map. Being free software the price was right for a volunteer creating a map for a non-profit organization. But the real advantage of QGIS was that it had all of the functionality and tools required to create a highly useful and detailed hiking map from start to finish. I would highly recommend QGIS to both experienced and beginning GIS users alike.
+O mapa de trilhas foi impresso em papel impermeável de alta resistência, dobrado e inserido no bolso traseiro da nova edição do Guia de Trilha Fundy Footpath. O QGIS foi a melhor e mais funcional escolha para a criação deste mapa. Sendo um software livre, o preço foi adequado para um voluntário que cria um mapa para uma organização sem fins lucrativos. Mas a verdadeira vantagem do QGIS foi possuir toda a funcionalidade e ferramentas necessárias para criar um mapa de trilha altamente útil e detalhado do início ao fim. Eu recomendaria fortemente o QGIS tanto para usuários experientes quanto iniciantes de SIG.
 
 <figure>
 <img src="../images/canada_brunswick5.jpg" class="align-right" alt="canada_brunswick5.jpg" />

@@ -3,16 +3,16 @@ author: Anders Skoglund e Kenichi Matsuoka
 categories:
 - Estudos de caso
 date: '2015-04-01'
-description: Quantarctica is a collection of Antarctic geographical datasets, such
-  as base maps, satellite imagery, glaciology and geophysics data from data centres
-  around the world, prepared for viewing in QGIS.
+description: O Quantarctica é uma coleção de conjuntos de dados geográficos da Antártica,
+  como mapas base, imagens de satélite, dados de glaciologia e geofísica de centros
+  de dados em todo o mundo, preparados para visualização no QGIS.
 draft: 'true'
 heroImage: ''
 tags:
 - dados
-- antarctic
-- case-study
-- showcase
+- antártica
+- estudo-de-caso
+- mostruário
 thumbnail: quantarctica3.jpg
 title: 'Quantarctica: Um pacote SIG da Antártida'
 type: showcase/case-studies
@@ -20,25 +20,25 @@ type: showcase/case-studies
 ---
 {{<content-start classes="notification is-light" >}}
 
-Quantarctica is a collection of Antarctic geographical datasets, such as base maps, satellite imagery, glaciology and geophysics data from data centres around the world, prepared for viewing in QGIS. The package is developed by the Norwegian Polar Institute, as a tool for the research community, for classrooms and for operational use in Antarctica --\-- freely available for non-commercial purposes.
+O Quantarctica é uma coleção de conjuntos de dados geográficos da Antártica, como mapas base, imagens de satélite, dados de glaciologia e geofísica de centros de dados em todo o mundo, preparados para visualização no QGIS. O pacote é desenvolvido pelo Instituto Polar Norueguês, como uma ferramenta para a comunidade de pesquisa, para salas de aula e para uso operacional na Antártica --\-- livremente disponível para fins não comerciais.
 ## Sobre o projeto
-![Screenshot from Quantarctica, showing one of the subglacial lakes datasets.](quantarctica.jpg)
+![Captura de tela do Quantarctica, mostrando um dos conjuntos de dados de lagos subglaciais.](quantarctica.jpg)
 
-Quantarctica (QGIS + Antarctica) was first developed for in-house use at the Norwegian Polar Institute, as a tool for our glaciologists. There was a need for a low or no cost complete GIS with essential datasets ready-to-use, easy-to-use, functionality rich and with offline capabilities. QGIS seemed to be a perfect choice of GIS for the collected datasets.
+O Quantarctica (QGIS + Antártica) foi desenvolvido inicialmente para uso interno no Instituto Polar Norueguês, como uma ferramenta para nossos glaciólogos. Havia a necessidade de um SIG completo de baixo custo ou sem custo, com conjuntos de dados essenciais prontos para uso, fáceis de usar, ricos em funcionalidades e com capacidades offline. O QGIS pareceu ser a escolha perfeita de SIG para os conjuntos de dados coletados.
 
 Quantarctica está a ser usado para examinar dados geográficos de escala continental a escala local, para ver informação científica projectada em cima de mapas de base ou com outros conjuntos de dados específicos, e preparar mapas para publicações e propostas. Quantarctica até agora tem provado ser uma óptima ferramenta, e uma boa alternativa e complemento para outros softwares utilizados pelos investigadores. Veio fornecer novas oportunidades para os nossos investigadores no seu trabalho diário.
 
-![Quantarctica is also useful when navigating on the Antarctic ice shelves thanks to the GPS tracking capabilities within QGIS.](quantarctica2.jpg)
+![O Quantarctica também é útil ao navegar nas plataformas de gelo da Antártica, graças aos recursos de rastreamento de GPS dentro do QGIS.](quantarctica2.jpg)
 
 Desde que o Quantarctica foi usado pelo os nossos glaciólogos à três anos, tem havido muitos pedidos por parte da comunidade de investigação fora do instituto para partilhar este produto, e começámos a desenvolver uma versão pública e melhorada para substituir a versão interna. Após testes de campo na Antártica, e de adicionar novos conjuntos de dados relevantes, o Quantarctica versão 1.0 foi finalmente concluído e disponibilizado para transferência em julho de 2013.
 
-Quantarctica is to be all about community effort. With contributions we aim to expand with data from other disciplines, such as oceanography, atmospheric sciences, geology and biology, and hope and believe that this tool can be useful for the Antarctic community as a complete Antarctic GIS package.
+O Quantarctica tem tudo a ver com o esforço da comunidade. Com contribuições, pretendemos expandir com dados de outras disciplinas, como oceanografia, ciências atmosféricas, geologia e biologia, e esperamos e acreditamos que esta ferramenta possa ser útil para a comunidade antártica como um pacote SIG antártico completo.
 ## Links
-- Quantarctica website: <http://quantarctica.org/>
-- Norwegian Polar Institute: <http://www.npolar.no/en/>
+- Site do Quantarctica: <http://quantarctica.org/>
+- Instituto Polar Norueguês: <http://www.npolar.no/en/>
 
 ## Autores
-![Anders Skoglund and Kenichi Matsuoka](./images/quantarctica3.jpg){.align-left height="220px"}
+![Anders Skoglund e Kenichi Matsuoka](./images/quantarctica3.jpg){.align-left height="220px"}
 
 Este artigo foi contribuído em Agosto de 2013 por Anders Skoglund (esquerda), Especialista SIG, e Kenichi Matsuoka (direita), galciólogo, ambos do Instituto Polar Norueguês.
 

@@ -10,29 +10,29 @@ type: page
 ---
 {{<content-start >}}
 # Reportagens diárias
-We generate reports on a daily basis to monitor the status of QGIS Server.
+Geramos relatórios diariamente para monitorar o status do QGIS Server.
 ## Certificado OGC
-QGIS Server 3.28 is currently certified for WMS 1.3.0 (see [OGC Reference Implementation](http://www.opengeospatial.org/resource/products)).
+O QGIS Server 3.28 está atualmente certificado para WMS 1.3.0 (consulte a [Implementação de Referência OGC](http://www.opengeospatial.org/resource/products)).
 
 ![](qgis_server_wms_ogc_badge.png)
 
-In order to detect regressions, OGC tests are run daily basis **master** branch. Reports are generated for several OGC testsuites:
+Para detectar regressões, os testes OGC são executados diariamente na ramificação **master**. Os relatórios são gerados para vários conjuntos de testes OGC:
 - WMS 1.3.0 : http://test.qgis.org/ogc_cite/wms_130/
-- OGC API Features (aka WFS 3) : http://test.qgis.org/ogc_cite/ogcapif/
+- OGC API Features (também conhecido como WFS 3) : http://test.qgis.org/ogc_cite/ogcapif/
 - WFS 1.1.0 : http://test.qgis.org/ogc_cite/wfs_110/
 
-Latest reports are [WMS 1.3.0](http://test.qgis.org/ogc_cite/wms_130/latest/report.html) and [WFS 1.1.0](http://test.qgis.org/ogc_cite/wfs_110/latest/report.html).
+Os relatórios mais recentes são [WMS 1.3.0](http://test.qgis.org/ogc_cite/wms_130/latest/report.html) e [WFS 1.1.0](http://test.qgis.org/ogc_cite/wfs_110/latest/report.html).
 ## Atuação
-At the moment, two tools are available to test and generate performance reports.
+No momento, duas ferramentas estão disponíveis para testar e gerar relatórios de desempenho.
 
-The first one is [MS-Perfs](https://github.com/camptocamp/ms_perfs) which supports comparison of QGIS Server with other map servers (like GeoServer or MapServer). Reports are generated weekly and available [here](http://test.qgis.org/perf_test/ms_perf/).
+A primeira é o [MS-Perfs](https://github.com/camptocamp/ms_perfs), que suporta a comparação do QGIS Server com outros servidores de mapas (como GeoServer ou MapServer). Os relatórios são gerados semanalmente e estão disponíveis [aqui](http://test.qgis.org/perf_test/ms_perf/).
 
-The second one is [Graffiti](https://github.com/pblottiere/graffiti), which supports comparing versions of QGIS Server and/or specific project options (parallel rendering, trust option, and so on). Reports are also generated daily, and are available [at](http://test.qgis.org/perf_test/graffiti/). Note that [QGIS-Server-PerfSuite](https://github.com/Oslandia/QGIS-Server-PerfSuite) provides the deployment infrastructure to run Graffiti in continuous integration.
+A segunda é o [Graffiti](https://github.com/pblottiere/graffiti), que suporta a comparação de versões do QGIS Server e/ou opções específicas de projeto (renderização paralela, opção de confiança e assim por diante). Os relatórios também são gerados diariamente e estão disponíveis [em](http://test.qgis.org/perf_test/graffiti/). Observe que o [QGIS-Server-PerfSuite](https://github.com/Oslandia/QGIS-Server-PerfSuite) fornece a infraestrutura de implantação para executar o Graffiti em integração contínua.
 ## Segurança
-A global overview of our security can be found using the [OpenSSF Scorecard report tool](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
+Uma visão geral global da nossa segurança pode ser encontrada usando a [ferramenta de relatórios OpenSSF Scorecard](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
 
-This gives a quick overview of the best practices used in QGIS project. Some practices are however not applicable to a desktop GUI, like Fuzz testing, or Pinned Dependencies.
+Isso fornece uma visão geral rápida das práticas recomendadas usadas no projeto QGIS. No entanto, algumas práticas não são aplicáveis a uma GUI de desktop, como testes Fuzz ou Dependências Fixadas.
 
-Security is a permanent process, more details about our security approach are available on [our dedicated page](/resources/support/security/).
+A segurança é um processo permanente, mais detalhes sobre nossa abordagem de segurança estão disponíveis em [nossa página dedicada](/resources/support/security/).
 
 {{<content-end >}}

@@ -12,15 +12,15 @@ type: visual-changelog
 # Histórico de alterações do QGIS 2.18{#changelog218 }
 ![image1](images/projects/ac3b0a08203e87505a823b0d8a0895d44489f916.png)
 
-Release date: 2016-10-21
+Data de lançamento: 2016-10-21
 
 Esse é o último lançamento da série 2.x. A versão de longa duração  (LTR) atual permanece sendo a versão 2.14.x. Esta versão fornece melhorias incrementais em relação à nossa versão anterior. A maior parte das atividades estão atualmente focadas no desenvolvimento do QGIS 3.0, que é a nova geração do QGIS com lançamento planejado para o final do primeiro trimestre de 2017.
 
 **Agradecimentos**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Gostaríamos de agradecer aos desenvolvedores, documentadores, testadores e a todas as muitas pessoas que doam seu tempo e esforço (ou financiam pessoas para fazê-lo). Da comunidade QGIS, esperamos que você aproveite este lançamento! Se você deseja doar tempo, dinheiro ou se envolver de outra forma para tornar o QGIS ainda mais incrível, visite [qgis.org](https://qgis.org) e dê uma mãozinha!
 
-QGIS is supported by donors and sponsors. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+O QGIS é apoiado por doadores e patrocinadores. Uma lista atual de doadores que fizeram contribuições financeiras, grandes e pequenas, para o projeto pode ser vista em nossa [lista de doadores](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Se você gostaria de se tornar um patrocinador oficial do projeto, visite [nossa página de patrocínio](https://qgis.org/en/site/about/sponsorship.html#sponsorship) para obter detalhes. Patrocinar o QGIS nos ajuda a financiar nossas reuniões semestrais de desenvolvedores, manter a infraestrutura do projeto e financiar os esforços de correção de bugs. Uma lista completa dos patrocinadores atuais é fornecida abaixo - muito obrigado a todos os nossos patrocinadores!
 
 QGIS é um software livre e você não tem obrigação de pagar nada para usa-ló - de fato queremos encorajar pessoas de todo o lado para usá-lo independentemente do seu status financeiro ou social - acreditamos que capacitar as pessoas com ferramentas de tomada de decisão espacial resultará em uma sociedade melhor para toda a humanidade.
 
@@ -31,242 +31,242 @@ Anualmentre também recebemos apoio de várias organizações que valorizam o tr
 {{<fund type="changelog" relativeImgPath=true >}}
 ## Geral
 ### Recurso: Links automáticos em identificar resultados
-Any `http` or `mailto` links within attribute values will now automatically be converted to clickable links within the identify results panel.
+Quaisquer links `http` ou `mailto` dentro de valores de atributos agora serão convertidos automaticamente em links clicáveis dentro do painel de resultados de identificação.
 
 ![image58](images/entries/eab95eb0acb92a68edeee71a13ea23d77b88d307.png.400x300_q85_crop.webp)
 
-This feature was developed by [Sandro Mani (Sourcepole)](https://sourcepole.ch/)
+Este recurso foi desenvolvido por [Sandro Mani (Sourcepole)](https://sourcepole.ch/)
 ### Recurso: Roda do mouse sobre controles deslizantes de cor
 No QGIS 2.18, agora você pode rolar a roda do mouse sobre qualquer um dos controles deslizantes dentro da caixa de diálogo do selecionador de cores para incrementar o valor em pequenas quantidades. Este é um atalho acessível para ajustes pequenos aos componentes da cor.
 
 ![image59](images/entries/ab472e2c8270ba64bee64bbbf8c9f5104edc79de.gif)
 
-This feature was funded by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi financiado por [Nyall Dawson (North Road)](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Recurso: Adicionar esquemas de cores personalizados ao botão de cores no menu suspenso.
-QGIS 2.18 adds the ability for users to set whether a user created color scheme should show up in the color button drop-down menus. This setting is controlled through the color picker dialog, on the lists tab. Just add a new color scheme, then from the scheme menu tick the new \"show in buttons\" option. It\'s a handy shortcut if you have sets of common palettes and want them to be instantly available through the color menu.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
+### Recurso: Adicionar esquemas de cores personalizados ao botão de cores no menu suspenso
+O QGIS 2.18 adiciona a capacidade para os usuários definirem se um esquema de cores criado pelo usuário deve aparecer nos menus suspensos do botão de cor. Essa configuração é controlada através do diálogo do selecionador de cores, na aba de listas. Basta adicionar um novo esquema de cores e, em seguida, no menu de esquemas, marcar a nova opção \"mostrar nos botões\". É um atalho prático se você tiver conjuntos de paletas comuns e quiser que elas fiquem disponíveis instantaneamente através do menu de cores.
 
 ![image60](images/entries/9453954d199c4950d7aecf153b6d5e53f820ff19.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ## Simbologia
 ### Recurso: selecionador de cores agora é incorporado no painel de estilo de camada
-In QGIS 2.18 clicking a color button inside the layer style panel causes the color picker dialog to be opened inside the style panel itself rather than as a separate dialog. This allows for interactive modification of colors with immediate preview of the result.
+No QGIS 2.18, clicar em um botão de cor dentro do painel de estilo da camada faz com que o diálogo do selecionador de cores seja aberto dentro do próprio painel de estilo, em vez de como um diálogo separado. Isso permite a modificação interativa de cores com pré-visualização imediata do resultado.
 
 ![image42](images/entries/3af7533f5148810d0c26a221d7acdccaf1d7a835.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ## Rótulo
 ### Recurso: Suporte de lista de substituição para rotulagem
-Adds the ability to specify a list of text substitutes to make which apply to label text. Eg abbrevating street types.
+Adiciona a capacidade de especificar uma lista de substituições de texto para aplicar ao texto do rótulo. P.ex., abreviar tipos de ruas.
 
 Os usuários podem exportar e importar listas de substitutos para facilitar a reutilização e o compartilhamento.
 
 ![image43](images/entries/a73aec5fad4c5e39800e462bbac6dd2597f98cba.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ### Recurso: Algoritmo melhorado de posicionamento de rótulo de linha
-The parallel labeling mode for line layers has been greatly improved, with a new algorithm which avoids placing labels over jagged parts of the feature geometries.
+O modo de rotulagem paralela para camadas de linha foi bastante melhorado, com um novo algoritmo que evita posicionar rótulos sobre partes irregulares das geometrias das feições.
 
 ![image44](images/entries/5b77d12263e0dabfb0649f27d92188613796f409.png.400x300_q85_crop.webp)
 
 Este recurso foi financiado por  Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ### Recurso: Rotular polígonos usando etiquetas curvas ao longo do perímetro
 Isso adiciona um novo modo para rotular polígonos onde o perímetro do polígono é rotulado usando rótulos curvados.
 
 ![image45](images/entries/c7a28cf09a0f1646210faaae85a56c2209ee15e9.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ## Renderização
 ### Recurso: visualização de raster tiles (WMTS e camadas XYZ)
-In previous versions of QGIS, users had to wait until download of all tiles of a layer has finished in order to view the resulting map. This has now been fixed and the tiles show up in map canvas immediately as they get downloaded, improving the user experience by greatly lowering the time until something is shown. Moreover, previously downloaded tiles from lower or higher resolutions may be used for the preview functionality in the areas where the tiles with correct resolution have not been downloaded yet.
+Nas versões anteriores do QGIS, os usuários tinham que esperar até que o download de todos os mosaicos de uma camada terminasse para visualizar o mapa resultante. Isso agora foi corrigido e os mosaicos aparecem na tela do mapa imediatamente conforme são baixados, melhorando a experiência do usuário ao reduzir drasticamente o tempo até que algo seja exibido. Além disso, mosaicos baixados anteriormente de resoluções inferiores ou superiores podem ser usados para a funcionalidade de pré-visualização nas áreas onde os mosaicos com a resolução correta ainda não foram baixados.
 
 ![image46](images/entries/007bf6d09a1f67e0c0c4ee71d48081185c0c5c84.gif)
 
-This feature was funded by [Land Information New Zealand](http://www.linz.govt.nz/)
+Este recurso foi financiado por [Land Information New Zealand](http://www.linz.govt.nz/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+Este recurso foi desenvolvido por [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ### Recurso: Cancelar a renderização de rasters (WMS, WMTS, WCS e camadas XYZ)
-This enhancement improves user experience when working with raster layers coming from remote servers. Previously one would need to wait until downloads are fully complete in order to be able to zoom or pan the map again, because the user interface would stay frozen in the meanwhile. This is now fixed by the fact that the rendering of raster layers can be cancelled any time.
+Esta melhoria aprimora a experiência do usuário ao trabalhar com camadas raster vindas de servidores remotos. Anteriormente, era necessário esperar até que os downloads estivessem totalmente concluídos para poder aplicar zoom ou deslocar o mapa novamente, pois a interface de usuário permanecia congelada nesse meio tempo. Isso agora foi corrigido pelo fato de que a renderização de camadas raster pode ser cancelada a qualquer momento.
 
-This feature was funded by [Land Information New Zealand](http://www.linz.govt.nz/)
+Este recurso foi financiado por [Land Information New Zealand](http://www.linz.govt.nz/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+Este recurso foi desenvolvido por [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ## Gestão de dados
-### Feature: Add flag to only copy selected features
-The offline editing plugins is a default plugin that ships with QGIS and allows you to offline a remote dataset (e.g. from a database), edit it in the field, and then resynchonise it when you get back to your office. This extends the offline editing possibilities to only work on subset of large layers.
+### Recurso: Adicionar sinalizador para copiar apenas as feições selecionadas
+Os complementos de edição offline são um complemento padrão fornecido com o QGIS e permitem que você leve um conjunto de dados remoto offline (p.ex., de um banco de dados), edite-o em campo e, em seguida, ressincronize-o quando retornar ao escritório. Isso estende as possibilidades de edição offline para funcionar apenas em um subconjunto de camadas grandes.
 
 ![image47](images/entries/ec977674f356d5376d19be49534818a4cc830c64.png.400x300_q85_crop.webp)
 
 Esta funcionalidade foi financiada por DB Fahrwegdienste GmbH
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
 ## Formulários e Widgets
 ### Recurso: Permitir rótulos de controle para ferramentas de edições individuais
-Allow controlling labels for individual edit widgets in a form. In the drag and drop designer, a double click on an item will allow controlling if the label should be shown for each item individually.
+Permite controlar rótulos para elementos de edição individuais em um formulário. No designer de arrastar e soltar, um clique duplo em um item permitirá controlar se o rótulo deve ser exibido para cada item individualmente.
 
-In addition it is possible to configure if the link/unlink buttons are shown in relation reference widget, which is useful to hide in 1:n relations where a child can\'t exist without its parents.
+Além disso, é possível configurar se os botões vincular/desvincular são exibidos no elemento de referência de relação, o que é útil para ocultar em relações 1:n onde um filho não pode existir sem seus pais.
 
 ![image48](images/entries/6d827c6b286f137ec9de1d97a15c745764494d0a.png.400x300_q85_crop.webp)
 
-This feature was funded by [Kanton Zug, GIS-Fachstelle](http://geo.zg.ch/)
+Este recurso foi financiado por [Kanton Zug, GIS-Fachstelle](http://geo.zg.ch/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Feature: Conditional visibility for tabs and group boxes
-This adds a new configuration option to conditionally show or hide tabs and groupboxes in drag and drop designer forms.
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+### Recurso: Visibilidade condicional para abas e caixas de grupo
+Isso adiciona uma nova opção de configuração para mostrar ou ocultar condicionalmente abas e caixas de grupo em formulários do designer de arrastar e soltar.
 
-Configuration is done via a double click in the designer tree in the fields configuration interface.
+A configuração é feita através de um clique duplo na árvore do designer na interface de configuração de campos.
 
-An expression can be entered to control the visibility. The expression will be re-evaluated everytime values in the form change and the tab or groupbox shown/hidden accordingly.
+Uma expressão pode ser inserida para controlar a visibilidade. A expressão será reavaliada sempre que os valores no formulário mudarem e a aba ou caixa de grupo será mostrada/ocultada de acordo.
 
 ![image49](images/entries/8adda1d639ba9b46b15f8a70b38c6cfd407d2515.png.400x300_q85_crop.webp)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Feature: Client side default field values
-Allows an expression to be set for a vector layer field which is used to evaluate a default value for this field. Default value expressions can utilise properties of the feature which exist at the time of calling, such as digitized geometries. Expression variables can also be used in default value expressions, making it easy to eg insert a user\'s name, the current datetime, project path, etc.
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+### Recurso: Valores de campo padrão no lado do cliente
+Permite que uma expressão seja definida para um campo de camada vetorial que é usada para avaliar um valor padrão para este campo. Expressões de valor padrão podem utilizar propriedades da feição que existem no momento da chamada, como geometrias digitalizadas. Variáveis de expressão também podem ser usadas em expressões de valor padrão, facilitando, p.ex., inserir o nome de um usuário, a data e hora atuais, o caminho do projeto, etc.
 
 ![image50](images/entries/49a9d8a5c38f04d96cf37ad190a97dd4dc4b5025.png.400x300_q85_crop.webp)
 
 Esta funcionalidade foi financiada por DB Fahrwegdienste GmbH
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ## Compositor de mapas
 ### Recurso: Setas orientadas ao Norte Verdadeiro
-QGIS 2.18 adds support for orienting north arrows in the composer to True North. Previously all arrows were aligned to grid north, which is unsuitable for polar regions or non-north up projections (such as some South African projection systems). Now, you can choose to orient arrows to either grid north or true north. There\'s also an optional offset angle, which can be used to specify a grid convergence to make your arrows orient to magnetic north!
+O QGIS 2.18 adiciona suporte para orientar setas norte no compositor para o Norte Verdadeiro. Anteriormente, todas as setas eram alinhadas ao norte da grade, o que é inadequado para regiões polares ou projeções que não apontam para o norte (como alguns sistemas de projeção sul-africanos). Agora, você pode escolher orientar as setas para o norte da grade ou para o norte verdadeiro. Há também um ângulo de deslocamento opcional, que pode ser usado para especificar uma convergência de grade para fazer suas setas se orientarem para o norte magnético!
 
 ![image51](images/entries/b36b83066c2361e4a9647ee830b55b01a04ce4c5.png.400x300_q85_crop.webp)
 
-This feature was funded by [Norwegian Polar Institute\'s Quantarctica project](http://quantarctica.npolar.no)
+Este recurso foi financiado pelo [projeto Quantarctica do Instituto Polar Norueguês](http://quantarctica.npolar.no)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ## Processamento
 ### Recurso: Algoritimo Ponto dentro da superfície
-This new algorithm is similar to the centroids algorithm, but where a centroid may fall outside its corresponding feature the \'Point on surface\' algorithm is guaranteed to create a point which is inside the corresponding polygon feature (or touching the corresponding line feature for line layers).
+Este novo algoritmo é semelhante ao algoritmo de centroides, mas onde um centroide pode cair fora de sua feição correspondente, o algoritmo 'Ponto na superfície' garante a criação de um ponto que está dentro da feição de polígono correspondente (ou tocando a feição de linha correspondente para camadas de linha).
 
 ![image52](images/entries/133a854441e2ade7bec91a48e9a1f1d4b1d012ac.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ### Recurso: Processamento do algoritmo dissolver agora aceita vários campos
-The dissolve algorithm now allows you to dissolve based on more than one field value. In previous QGIS versions a dissolve could only group features by a single field value.
+O algoritmo de dissolução agora permite dissolver com base em mais de um valor de campo. Nas versões anteriores do QGIS, uma dissolução só podia agrupar feições por um único valor de campo.
 
 ![image53](images/entries/a75b372f431c98592bdaccbc0bf4e90654969fa2.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ### Recurso: Processamento otimizado do algoritimo Cortar
 O algoritmo  de processamento  de corte foi otimizado para cenários de uso comum, resultando em acelerações dramáticas para operações de recorte. Por exemplo:
 
 ** Cortando uma camada de estradas com 1 milhão de linhas contra 2 polígonos **
 
-| **Earlier versions:** 5 mins 30 seconds | **QGIS 2.18:** 10 seconds
+| **Versões anteriores:** 5 min e 30 seg | **QGIS 2.18:** 10 seg
 
 ** Cortar uma camada de endereço de 5 milhões de pontos contra 2 polígonos **
 
-| **Earlier versions:** 50 minutes | **QGIS 2.18:** 30 seconds
+| **Versões anteriores:** 50 minutos | **QGIS 2.18:** 30 segundos
 
 ![image54](images/entries/f975cb641b319e952264dc1e706deafdfd2b7496.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ### Recurso: Algoritmo de caixas de limite
 Este novo algoritmo calcula a caixa delimitadora (envelope) de cada feição na camada de entrada.
 
 ![image55](images/entries/398557f0cfe897a227fea70ceef700f9ab048e2d.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ### Recurso: Algoritmo para combinar linhas conectadas
-This algorithm joins all the connected parts of MultiLineString geometries into single LineString geometries. If any parts of the input MultiLineString geometries are not connected, the resultant geometry will be a MultiLineString containing any lines which could be merged and any non-connected line parts.
+Este algoritmo une todas as partes conectadas de geometrias MultiLineString em geometrias LineString únicas. Se alguma parte das geometrias MultiLineString de entrada não estiver conectada, a geometria resultante será uma MultiLineString contendo quaisquer linhas que puderam ser mescladas e quaisquer partes de linha não conectadas.
 
 ![image56](images/entries/7ebf10a71a1c3f28d48a2c19f7ad1f08ca75bf80.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ### Recurso: Algoritmo de limite de geometria
-This new algorithm returns the closure of the combinatorial boundary of the input geometries (ie the topological boundary of the geometry). For instance, a polygon geometry will have a boundary consisting of the linestrings for each ring in the polygon, and a line geometry will have a boundary consisting of the start and end points of the line. This algorithm is only valid for polygon or line layers.
+Este novo algoritmo retorna o fecho da fronteira combinatória das geometrias de entrada (ou seja, a fronteira topológica da geometria). Por exemplo, uma geometria de polígono terá uma fronteira consistindo nas polilinhas de cada anel no polígono, e uma geometria de linha terá uma fronteira consistindo nos pontos inicial e final da linha. Este algoritmo é válido apenas para camadas de polígono ou linha.
 
 ![image57](images/entries/907b7b5c36af36547f10f33f65e9655a5cbe5a67.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 ## Provedores de dados
-### Feature: Native support of XYZ tile layers
-Raster tiles in XYZ format are now natively supported within WMS data providers, allowing users to display basemaps from other sources without requiring third-party plugins like QuickMapServices or OpenLayers anymore.
+### Recurso: Suporte nativo a camadas de mosaico XYZ
+Mosaicos raster no formato XYZ agora são suportados nativamente dentro dos provedores de dados WMS, permitindo que os usuários exibam mapas base de outras fontes sem exigir mais complementos de terceiros como QuickMapServices ou OpenLayers.
 
-To add connections to XYZ layers, just open browser dock widget, look for item called \"Tile Server (XYZ)\" and right click it to get a popup menu with \"New connection\" action. You will be asked for URL, in which `{x}`, `{y}`, `{z}` will be replaced by the actual tile numbers according to the current map view. For example, to add OpenStreetMap base map, one may use this URL: `http://c.tile.openstreetmap.org/{z}/{x}/{y}.png`
+Para adicionar conexões a camadas XYZ, basta abrir a doca do navegador, procurar pelo item chamado "Tile Server (XYZ)" e clicar com o botão direito nele para obter um menu de contexto com a ação "Nova conexão". Será solicitada uma URL, na qual `{x}`, `{y}`, `{z}` serão substituídos pelos números reais dos mosaicos de acordo com a vista do mapa atual. Por exemplo, para adicionar o mapa base do OpenStreetMap, pode-se usar esta URL: `http://c.tile.openstreetmap.org/{z}/{x}/{y}.png`
 
-The data provider also supports encoding of XYZ tile numbers into \"quadkeys\" used by Bing. Simply use `{q}` instead of `{x}`, `{y}` and `{z}` in the URL.
+O provedor de dados também suporta a codificação de números de mosaico XYZ em "quadkeys" usados pelo Bing. Simplesmente use `{q}` em vez de `{x}`, `{y}` e `{z}` na URL.
 
 ![image61](images/entries/f69a3601e9201e38f9a561d40807512035da2298.gif)
 
-This feature was funded by [Lutra Consulting](http://www.lutraconsulting.co.uk/)
+Este recurso foi financiado pela [Lutra Consulting](http://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+Este recurso foi desenvolvido por [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ## QGIS Server
 ### Feição: Possibilidade de segmentar informações de geometria da feição em servidor
-Necessary for geometries that contain curves (CircularArc, CompoundCurve, CurvePolygon), but the web client (e.g. QGIS Web Client) can\'t handle the display of these geometry types.
+Necessário para geometrias que contêm curvas (CircularArc, CompoundCurve, CurvePolygon), mas o cliente web (p.ex., QGIS Web Client) não consegue lidar com a exibição desses tipos de geometria.
 
-This feature can be enabled in the \"OWS server\" tab in the \"Project Properties\" dialogue.
+Este recurso pode ser habilitado na aba "Servidor OWS" no diálogo de "Propriedades do Projeto".
 
 ![image62](images/entries/f4b9cf3ba10669b933eb3f3a5c401f675ad76533.png.400x300_q85_crop.webp)
 
 Este recurso foi financiado por  Andreas Neumann
 
-This feature was developed by [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
+Este recurso foi desenvolvido por [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
 ## Complementos
-### Feature: DB Manager: Add the ability to update SQL Layer
-With this feature the user can update the layer datasource if it\'s based on an SQL request.
+### Recurso: DB Manager: Adicionar a capacidade de atualização de camada SQL
+Com esse recurso o usuário pode atualizar a fonte de dados da camada se ela for baseada em uma consulta SQL.
 
-This feature was funded by [Ifremer](http://wwz.ifremer.fr)
+Este recurso foi financiado pelo [Ifremer](http://wwz.ifremer.fr)
 
-This feature was developed by [3Liz](http://3liz.com)
+Este recurso foi desenvolvido por [3Liz](http://3liz.com)
 ## Programabilidade
-### Feature: Expose GEOS linear referencing function to QgsGeometry
-A new function `QgsGeometry::lineLocatePoint()` has been added for retrieving the distance along a linestring to the nearest position on the linestring to a given point.
+### Recurso: Expor a feição de referenciação linear do GEOS para QgsGeometry
+Uma nova função `QgsGeometry::lineLocatePoint()` foi adicionada para recuperar a distância ao longo de uma polilinha até a posição mais próxima na polilinha em relação a um ponto fornecido.
 
-This feature was funded by [North Road](http://north-road.com)
+Este recurso foi financiado por [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Funcionalidade: Novas classes PyGIS no 2.18
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
+## Funcionalidade: Novas classes PyQGIS na versão 2.18
 ### Novas classes do núcleo
-- [QgsAnnotation](https://qgis.org/api/classQgsAnnotation.html) - an interface for annotation items which are drawn over a map
-- [QgsFeedback](https://qgis.org/api/classQgsFeedback.html) - a base class for feedback objects to be used for cancellation of something running in a worker thread
-- [QgsOptionalExpression](https://qgis.org/api/classQgsOptionalExpression.html) - an expression with an additional enabled flag
+- [QgsAnnotation](https://qgis.org/api/classQgsAnnotation.html) - uma interface para itens de anotação que são desenhados sobre um mapa
+- [QgsFeedback](https://qgis.org/api/classQgsFeedback.html) - uma classe base para objetos de feedback a serem usados para o cancelamento de algo em execução em uma thread secundária
+- [QgsOptionalExpression](https://qgis.org/api/classQgsOptionalExpression.html) - uma expressão com um sinalizador de habilitação adicional
 
-### New GUI classes, Reusable widgets
-- [QgsExpressionLineEdit](https://qgis.org/api/classQgsExpressionLineEdit.html) - includes a line edit for entering expressions together with a button to open the expression creation dialog. This widget is designed for use in contexts where no layer fields are available for use in an expression and space is constrained.
-- [QgsTabWidget](https://qgis.org/api/classQgsTabWidget.html) - similar to QTabWidget but with additional methods to temporarily hide/show tabs
+### Novas classes de GUI, elementos reutilizáveis
+- [QgsExpressionLineEdit](https://qgis.org/api/classQgsExpressionLineEdit.html) - inclui uma caixa de texto para inserção de expressões junto com um botão para abrir o diálogo de criação de expressão. Este elemento é projetado para uso em contextos onde nenhum campo de camada está disponível para uso em uma expressão e o espaço é restrito.
+- [QgsTabWidget](https://qgis.org/api/classQgsTabWidget.html) - semelhante a QTabWidget, mas com métodos adicionais para ocultar/mostrar abas temporariamente
 
 ## Expressões
-QGIS 2.18 adds several new expression functions, including functions for angle/distance interpolation.
-- `line_merge`: merges a MultiLineString geometry into connected LineStrings
-- `boundary`: returns a geometry\'s topological boundary, ie for polygons this is a MultiLineString representing the polygon\'s rings
-- `angle_at_vertex`: returns the average (bisector) angle to a geometry at a specified vertex index
-- `distance_to_vertex`: returns distance along geometry to a specified vertex index
-- `line_interpolate_angle`: calculates the angle parallel to a geometry at the specified distance along the geometry
-- `line_interpolate_point`: returns a point on line at distance
-- `line_locate_point`: returns distance along line to nearest line location closest to specified point
+O QGIS 2.18 adiciona várias novas funções de expressão, incluindo funções para interpolação de ângulo/distância.
+- `line_merge`: mescla uma geometria MultiLineString em LineStrings conectadas
+- `boundary`: retorna a fronteira topológica de uma geometria, ou seja, para polígonos, esta é uma MultiLineString representando os anéis do polígono
+- `angle_at_vertex`: retorna o ângulo médio (da bissetriz) para uma geometria em um índice de vértice especificado
+- `distance_to_vertex`: retorna a distância ao longo da geometria até um índice de vértice especificado
+- `line_interpolate_angle`: calcula o ângulo paralelo a uma geometria na distância especificada ao longo da geometria
+- `line_interpolate_point`: retorna um ponto na linha a uma distância
+- `line_locate_point`: retorna a distância ao longo da linha até a localização da linha mais próxima do ponto especificado
 
 Este recurso foi financiado por  Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](http://north-road.com)
 
 {{<content-end >}}

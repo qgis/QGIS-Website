@@ -32,7 +32,7 @@ Para obter um resumo do evento, consulte [http://blog.qgis.org/2016/06/30/report
 -
 A 14ª reunião de desenvolvedores do QGIS de 5 a 8 de novembro de 2015 foi organizada por:
 * Universidade de Las Palmas de Gran Canaria.
-* Oficina de Software livre da Universidade de Las Palmas de Gran Canaria
+* Oficina de Software livre da Universidade de Las Palmas de Gran Canaria.
 * Câmara Municipal de Las Palmas de Gran Canaria.
 
 Obrigado por isso! E elogios para Pablo Fernández Moniz e sua equipe por seus esforços para fazer deste um grande hackfest.

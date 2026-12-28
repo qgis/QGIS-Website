@@ -7,41 +7,41 @@ featured: true
 section: projeto
 sidebar: true
 thumbnail: images/alps_ski_atlas_1.webp
-title: Ski Atlas of the Alps
+title: Atlas de Esqui dos Alpes
 type: case-study
 
 ---
 {{<content-start >}}
-# Ski Atlas of the Alps
-As a ski enthusiast, I have repeatedly accessed and studied ski area maps, as provided by various resorts, in order to plan my downhills or to understand the features of the various resorts. Maps have always fascinated me, in the rich, clear and immersive manner in which they provide various levels of information. So, when the time came to decide on an MYP (Middle Year Project) topic in high school, I looked for a project on mapping. I resorted to researching online and asking experienced professionals in the field. I learned that GIS is the technology used to create maps and I quickly combined this with my love for skiing. At this point, I had only a general idea of the content I wanted to create. However, a GIS professional told me about a website that collects geographical data about ski resorts, including pistes and lift facilities, rich with data like areas, lengths, types, etc. So, I decided to create a ski map atlas, showing resort details.
-## Research
-Initially, I tried to learn as much as I can about GIS technology. Learning what GIS is, data formats, projections, tools, symbols was very demanding, but also absolutely fascinating. I then looked for suitable software options. Discovering QGIS was a milestone for me and I quickly decided to use it for my work, since it combined everything I needed. Learning how to use it was also a huge step, I used available tutorials and asked for guidance from professionals. The data website that I used is www.opensnowmap.org, an impressive work! This site holds and presents ski facilities' data and offers them for download in geojson format. So, now I had both the tools and the data.
-## Project work
-I downloaded the data and started exploring their nature. I concluded that I could create a map atlas of resorts, every map presenting a separate resort. To complete the map, I would present them with statistical data about the resort facilities. This would also require some spreadsheet work, to create statistics from the data. This planning and testing consumed a great deal of my project work and was very demanding, however things were made easier by using QGIS, with its friendly GUI and its abundance of tools. The full world dataset is very large, and I quickly realized that I would have to reduce my geographical extent of work. I chose the Alps area and decided to pick the largest 100 resorts, using the total ski pistes' length as my criterion.
+# Atlas de Esqui dos Alpes
+Como um entusiasta do esqui, acessei e estudei repetidamente mapas de áreas de esqui, conforme fornecidos por vários resorts, a fim de planejar minhas descidas ou entender as características dos vários resorts. Os mapas sempre me fascinaram pela maneira rica, clara e imersiva com que fornecem vários níveis de informação. Então, quando chegou a hora de decidir sobre um tópico do PIM (Projeto de Conclusão de Ciclo) no ensino médio, procurei um projeto sobre mapeamento. Recorri a pesquisas online e perguntei a profissionais experientes na área. Aprendi que o GIS é a tecnologia usada para criar mapas e rapidamente combinei isso com meu amor pelo esqui. Nesse ponto, eu tinha apenas uma ideia geral do conteúdo que queria criar. No entanto, um profissional de GIS me falou sobre um site que coleta dados geográficos sobre resorts de esqui, incluindo pistas e instalações de teleférico, ricos em dados como áreas, comprimentos, tipos, etc. Então, decidi criar um atlas de mapas de esqui, mostrando os detalhes do resort.
+## Pesquisa
+Inicialmente, tentei aprender o máximo que pude sobre a tecnologia GIS. Aprender o que é GIS, formatos de dados, projeções, ferramentas e símbolos foi muito exigente, mas também absolutamente fascinante. Procurei então por opções de software adequadas. Descobrir o QGIS foi um marco para mim e rapidamente decidi usá-lo para o meu trabalho, já que ele combinava tudo o que eu precisava. Aprender a usá-lo também foi um passo enorme; usei tutoriais disponíveis e pedi orientação a profissionais. O site de dados que usei foi www.opensnowmap.org, um trabalho impressionante! Este site armazena e apresenta dados de instalações de esqui e os oferece para download no formato geojson. Então, agora eu tinha tanto as ferramentas quanto os dados.
+## Trabalho de projeto
+Baixei os dados e comecei a explorar sua natureza. Concluí que eu poderia criar um atlas de mapas de resorts, com cada mapa apresentando um resort separado. Para completar o mapa, eu os apresentaria com dados estatísticos sobre as instalações do resort. Isso também exigiria algum trabalho de planilha para criar estatísticas a partir dos dados. Esse planejamento e teste consumiram uma grande parte do meu trabalho de projeto e foram muito exigentes, no entanto, as coisas foram facilitadas pelo uso do QGIS, com sua GUI amigável e sua abundância de ferramentas. O conjunto de dados de todo o mundo é muito grande, e logo percebi que teria que reduzir minha extensão geográfica de trabalho. Escolhi a área dos Alpes e decidi selecionar os 100 maiores resorts, usando o comprimento total das pistas de esqui como meu critério.
 
-The major tasks in my work were:
-- Research for software, data, tools
-- Geographical data manipulation with QGIS
-- Managing descriptive data, in order to create statistics
-- Designing the presentation of the maps and data
-- Automated creation of multiple maps, including the statistical data
-- Creating a single map atlas file, including text and instructions
-- Combining everything into a publication file
+As principais tarefas no meu trabalho foram:
+- Pesquisa por software, dados, ferramentas
+- Manipulação de dados geográficos com o QGIS
+- Gerenciamento de dados descritivos para criar estatísticas
+- Projeto da apresentação de mapas e dados
+- Criação automatizada de múltiplos mapas, incluindo os dados estatísticos
+- Criação de um arquivo único de atlas de mapas, incluindo texto e instruções
+- Combinação de tudo em um arquivo de publicação
 
 ![alps_ski_atlas_1](../images/alps_ski_atlas_1.webp)
-### QGIS working setup
+### Configuração de trabalho do QGIS
 ![alps_ski_atlas_2](../images/alps_ski_atlas_2.webp)
-### The Layout setup for the atlas
+### A configuração do layout para o atlas
 ![alps_ski_atlas_3](../images/alps_ski_atlas_3.webp)
-## My Inspiration
-My statement in the final outcome of my work sums up my inspiration and my work: "The Alps, renowned for their breathtaking scenery and extensive skiing opportunities, have long been a magnet for winter sports enthusiasts. Understanding the spatial distribution, characteristics, and accessibility of ski areas within this mountainous region requires a nuanced approach to data collection and mapping symbols, colors, and labels were employed to represent various attributes, such as difficulty levels of slopes, amenities, and the size of ski areas.
+## Minha inspiração
+Minha declaração sobre o resultado final do meu trabalho resume minha inspiração e meu trabalho: "Os Alpes, conhecidos por sua paisagem deslumbrante e amplas oportunidades de esqui, há muito são um ímã para entusiastas de esportes de inverno. Compreender a distribuição espacial, as características e a acessibilidade das áreas de esqui dentro desta região montanhosa requer uma abordagem refinada para a coleta de dados e mapeamento; símbolos, cores e rótulos foram empregados para representar vários atributos, como níveis de dificuldade de declives, comodidades e o tamanho das áreas de esqui.
 
-Being so amazed by the beauty and the unique shapes of the Mountains in the Alps, I created this book, which like the subtitle says, includes maps of the Top 100 biggest Ski Areas in the Alps. The book, not only contains the maps of these top 100 Ski areas, but it also contains some statistical data on each of the Ski Areas. Statistical data consist of the length, the maximum height, as well as the amount of runs and lifts that the Ski Area has. To create these maps, I researched and found information in different sources on the internet, and also learned how to use QGIS at a certain level. The biggest part of the book is created with QGIS, so learning how to use it is of utmost importance.
+Estando tão maravilhado com a beleza e as formas únicas das montanhas nos Alpes, criei este livro que, como diz o subtítulo, inclui mapas das 100 maiores áreas de esqui dos Alpes. O livro não contém apenas os mapas dessas 100 principais áreas de esqui, mas também alguns dados estatísticos sobre cada uma delas. Os dados estatísticos consistem no comprimento, na altura máxima, bem como na quantidade de pistas e teleféricos que a área de esqui possui. Para criar esses mapas, pesquisei e encontrei informações em diferentes fontes na internet, além de ter aprendido a usar o QGIS em um determinado nível. A maior parte do livro é criada com o QGIS, portanto, aprender a usá-lo é de extrema importância.
 
-As a result, this book was created, to work as a guide for each and every individual that might sometime need it, and help with presenting some of the most interesting and wonderful information about the Largest Ski areas in Europe."
-## Download the Atlas
-The Atlas is available at the following link (72MB). Please, download and have a look! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
+Como resultado, este livro foi criado para funcionar como um guia para todos e cada indivíduo que possa precisar dele em algum momento, e ajudar a apresentar algumas das informações mais interessantes e maravilhosas sobre as maiores áreas de esqui da Europa."
+## Baixe o Atlas
+O Atlas está disponível no seguinte link (72MB). Por favor, baixe e dê uma olhada! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
 ## Autores
-My name is Nikos Michas, I am a final year high school student (2025-26). I live in Athens, Greece. I love technology, machines, computers, games. I love nature, sports music, as much as maths and physics. I inspire to become an engineer.
+Meu nome é Nikos Michas, sou estudante do último ano do ensino médio (2025-26). Moro em Atenas, Grécia. Amo tecnologia, máquinas, computadores, jogos. Amo natureza, esportes, música, assim como matemática e física. Inspiro-me para me tornar engenheiro.
 
 {{<content-end >}}

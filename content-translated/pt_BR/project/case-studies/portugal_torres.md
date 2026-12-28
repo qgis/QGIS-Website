@@ -17,14 +17,14 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>November 01, 2010</span>
+  <span>01 de novembro de 2010</span>
 </p>
 
-The Associação Leonel Trindade -- Sociedade de História Natural (ALT-SHN) is a non profit institution headquarted in Torres Vedras, Portugal, specialized in paleontology. The institution manages a large fossil collection, mainly from Upper Jurassic. One of the key issues in paleontological management is to assess spatial context of the sites from where the fossils are retrieved -- hundreds of sites representing thousands of different specimens.
+A Associação Leonel Trindade -- Sociedade de História Natural (ALT-SHN) é uma instituição sem fins lucrativos sediada em Torres Vedras, Portugal, especializada em paleontologia. A instituição gere uma vasta coleção de fósseis, principalmente do Jurássico Superior. Uma das questões fundamentais na gestão paleontológica é avaliar o contexto espacial dos locais de onde os fósseis são extraídos -- centenas de sítios que representam milhares de espécimes diferentes.
 ## O Projeto
 ![](../images/portugal_torres1.jpg)
 
-Back in 2008, we came up with the idea of exploring GIS technologies to support the investigation and get a more holistic perspective on the heritage we were dealing. This idea boosted SIGAP Project (GIS applied to paleontology) \[2\]. The project, supported by public and private entities -- mainly the Municipalty, Digiterra.hu and the Army\'s Geographic Institute (IGeoE), aimed three goals:
+Em 2008, surgiu a ideia de explorar as tecnologias SIG para apoiar a investigação e obter uma perspetiva mais holística sobre o património com que lidávamos. Esta ideia impulsionou o Projeto SIGAP (SIG aplicado à paleontologia) \[2\]. O projeto, apoiado por entidades públicas e privadas -- principalmente o Município, a Digiterra.hu e o Instituto Geográfico do Exército (IGeoE), teve três objetivos:
 - Levantamentos de campo com recurso a GPS diferencial de modo a recolher as coordenadas dos sítios;
 - Construir um modelo de risco para identificar ameaças ao património paleontológico;
 - Montar uma base de dados para gerir toda esta informação e posteriormente iniciar a inventariação da colecção.
@@ -34,22 +34,22 @@ O QGIS foi a plataforma central de todo projecto. Os dados de campo eram descarr
 
 <figure>
 <img src="../images/portugal_torres2.jpg" class="align-right" alt="portugal_torres2.jpg" />
-<figcaption>Vector point data editing and visualization</figcaption>
+<figcaption>Edição e visualização de dados de pontos vetoriais</figcaption>
 </figure>
 
-The choice for QGIS was also encouraged by the multi platform support. The institution has three distinct facilities, and each of those facilities has different systems — we have Mac, Windows PC and Linux PC, therefore it\'s of extreme importance that we have the freedom to install the software on any machine we want so we don\'t get stuck to a particular computer.
+A escolha pelo QGIS também foi incentivada pelo suporte multiplataforma. A instituição possui três instalações distintas, e cada uma dessas instalações possui sistemas diferentes — temos Mac, Windows PC e Linux PC, portanto é de extrema importância que tenhamos a liberdade de instalar o software em qualquer máquina que quisermos para não ficarmos presos a um computador específico.
 
 <figure>
 <img src="../images/portugal_torres3.jpg" class="align-right" alt="portugal_torres3.jpg" />
-<figcaption>Paleontological Risk Map</figcaption>
+<figcaption>Mapa de Risco Paleontológico</figcaption>
 </figure>
 
 ## Conclusão
-The overall experience with QGIS can only be rated has being very good and recommendable. From our point of view, the main advantage of QGIS is that it\'s not just a GIS software — it\'s a productivity suite for spatial data. It allowed us to take advantage of other powerful tools within a single work environment. From QGIS you can work with GRASS, with PostGIS, with GPS data, with webservices and with tens of useful plug-ins developed by users worldwide. The user friendly interface is also a big advantage, especially if you have to train first time users has we\'ve done. The easyness of the interface makes production of maps an everyday task and brought people closer to spatial approaches \[3\].
+A experiência geral com o QGIS só pode ser classificada como muito boa e recomendável. Do nosso ponto de vista, a principal vantagem do QGIS é que ele não é apenas um software SIG — é um pacote de produtividade para dados espaciais. Ele nos permitiu aproveitar outras ferramentas poderosas dentro de um único ambiente de trabalho. A partir do QGIS, você pode trabalhar com GRASS, com PostGIS, com dados de GPS, com serviços web e com dezenas de complementos úteis desenvolvidos por usuários em todo o mundo. A interface amigável também é uma grande vantagem, especialmente se você tiver que treinar usuários iniciantes, como fizemos. A facilidade da interface torna a produção de mapas uma tarefa cotidiana e aproximou as pessoas de abordagens espaciais \[3\].
 ## Referências
-- \[1\] www.alt-shn.org (portuguese only)
-- \[2\] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.
-- \[3\] Mano, André. (2010) -- Projecto SIGAP, Trabalho de Projecto apresentado como requisito parcial para a obtenção do grau de Mestre em Ciência e Sistemas de Informação Geográfica. ISEGI -- UNL, Lisboa, 2010
+- [1] www.alt-shn.org (somente em português)
+- [2] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.
+- [3] Mano, André. (2010) -- Projecto SIGAP, Trabalho de Projecto apresentado como requisito parcial para a obtenção do grau de Mestre em Ciência e Sistemas de Informação Geográfica. ISEGI -- UNL, Lisboa, 2010
 
 ## Autor
 <figure>
@@ -57,6 +57,6 @@ The overall experience with QGIS can only be rated has being very good and recom
 <figcaption>André Mano</figcaption>
 </figure>
 
-This article was contributed in November 2010 by André Mano. He is responsible for the Geopraphic Department of Associação Leonel Trindade -- Sociedade de História Natural. His area of interest is focused on geotechnology applications to the fields of paleontology, archeology and cultural heritage.
+Este artigo foi contribuído em novembro de 2010 por André Mano. Ele é responsável pelo Departamento Geográfico da Associação Leonel Trindade -- Sociedade de História Natural. Sua área de interesse concentra-se em aplicações de geotecnologia nos campos da paleontologia, arqueologia e patrimônio cultural.
 
 {{<content-end >}}

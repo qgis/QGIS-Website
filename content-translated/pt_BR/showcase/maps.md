@@ -2,8 +2,8 @@
 draft: 'true'
 heroImage: img/banners/banner3.png
 submenus: showcase
-subtitle: Amazing work from our community
-title: Gallery - Maps
+subtitle: Trabalho incrível da nossa comunidade
+title: Galeria - Mapas
 type: page
 
 ---

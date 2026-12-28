@@ -112,7 +112,7 @@ Os membros do conselho servirão por um mandato de dois anos.
 O conselho deve incluir no mínimo estas funções:
 1. Cadeira
 2. Vice-presidente
-3. tesoureiro
+3. Tesoureiro
 
 ### 7.4 Remuneração do conselho e Membro do CDP
 Os membros do conselho e do PSC não receberão remuneração por seus serviços, a não ser o reembolso de despesas extras incorridas ao realizar atividades em nome do conselho.

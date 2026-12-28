@@ -2,9 +2,9 @@
 draft: 'true'
 
 ---
-# Uso de GIS na equipe gráfica do Financial Times
+# Uso do QGIS na equipe gráfica do Financial Times
 ## Entrevista com Steven Bernard (Editor de Design Interativo)
-Steven is an Interactive Design Editor at Financial Times. You can find him on [Twitter](https://twitter.com/sdbernard). He also publishes useful [HOWTO Videos on Youtube](https://t.co/6aTE6G8h0T) for certain cartographic tasks in QGIS.
+Steven é um Editor de Design Interativo no Financial Times. Você pode encontrá-lo no [Twitter](https://twitter.com/sdbernard). Ele também publica úteis [vídeos tutoriais de COMO FAZER no Youtube](https://t.co/6aTE6G8h0T) para certas tarefas cartográficas no QGIS.
 
 **QGIS**: Steven, qual o nome da equipe na qual você trabalha no FT? Você poderia nos dar um panorama sobre o que a sua equipe no FT está fazendo?
 
@@ -22,31 +22,31 @@ Alan introduziu um fluxo de trabalho digital único para nossa equipe, incluindo
 
 **Steven**: Incluindo todos os designers, desenvolvedores, produtores e estatísticos nós temos uma equipe de 24
 
-**QGIS**: What\'s your specific role within the team?
+**QGIS**: Qual é o seu papel específico dentro da equipe?
 
-**Steven**: We are a multi-disciplinary department so I don't have a specific role as such. My role includes producing responsive designs for interactive graphics as well as doing the front-end development on the less complicated interactives (e.g. [Inside Isis Inc: The journey of a barrel of oil](http://ig.ft.com/sites/2015/isis-oil/)). I also produce the standard news related charts and maps on a daily basis. Over the past two years I have been concentrating on developing our cartographic offerings at the FT. QGIS has been instrumental in changing how we produce maps, and in conjunction with other tools such Blender have helped me to be more creative with how we approach maps.
+**Steven**: Somos um departamento multidisciplinar, portanto não tenho um papel específico como tal. Meu papel inclui a produção de designs responsivos para gráficos interativos, bem como o desenvolvimento de front-end em interativos menos complexos (p.ex., [Inside Isis Inc: The journey of a barrel of oil](http://ig.ft.com/sites/2015/isis-oil/)). Também produzo os gráficos e mapas padrão relacionados a notícias diariamente. Nos últimos dois anos, tenho me concentrado em desenvolver nossas ofertas cartográficas no FT. O QGIS tem sido fundamental para mudar a forma como produzimos mapas e, em conjunto com outras ferramentas como o Blender, tem me ajudado a ser mais criativo na nossa abordagem aos mapas.
 
 ![](./images/ft_nigeria-migration_animation.gif){.align-left width="100.0%"}
 
-*Example: Animation of Dora\'s journey from Nigeria to Sicily - one of thousands by trafficked women each year.*
+*Exemplo: Animação da jornada de Dora da Nigéria para a Sicília — uma entre milhares de mulheres traficadas a cada ano.*
 
-**QGIS**: Can you tell us a bit about yourself? What\'s your educational background? What did you do before joining the data visualization team at FT?
+**QGIS**: Você pode nos contar um pouco sobre você? Qual é a sua formação educacional? O que você fazia antes de entrar para a equipe de visualização de dados do FT?
 
 ![](./images/ft_gotthard-tunnel.png){.align-left width="60.0%"}
 
 *Exemplo: túnel ferroviário e rodoviário de Gotthard nos Alpes suíços.*
 
-**Steven**: I am traditionally trained as scientific illustrator. What's that I hear you ask? It involves producing illustrations for medical journals, natural history publications anything where you are trying to convey information visually where a photograph can't. Think of diagrams showing the human circulatory system, or showing a procedure to fix a broken bone. Sadly there wasn't much call for that kind of work when I left university and I basically fell into the job at the FT. I have always been good at maths, which I think is important when working with data visualisations, it has certainly helped me with my coding as well.
+**Steven**: Minha formação tradicional é como ilustrador científico. O que é isso, você deve estar se perguntando? Envolve a produção de ilustrações para revistas médicas, publicações de história natural, qualquer coisa em que você esteja tentando transmitir informações visualmente onde uma fotografia não consegue. Pense em diagramas mostrando o sistema circulatório humano ou mostrando um procedimento para consertar um osso quebrado. Infelizmente, não havia muita demanda por esse tipo de trabalho quando saí da universidade e acabei caindo no emprego no FT. Sempre fui bom em matemática, o que acho importante ao trabalhar com visualizações de dados, e isso certamente me ajudou com a minha programação também.
 
 **QGIS**: Como você descobriu o QGIS?
 
-**Steven**: I came across QGIS in 2013 when we were working on a [project mapping the ethnicity of the Middle East](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html)
+**Steven**: Eu conheci o QGIS em 2013 quando estávamos trabalhando em um [projeto mapeando a etnia do Oriente Médio](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html)
 
-We used it to georeference maps that were created by a professor at Columbia University. At first I found it really tricky using the add feature drawing tool, probably because it was unlike anything I'd used in Adobe Illustrator for 17 years prior! I also found it frustrating that you had to save things twice, once when done editing the shapefile, then again to save the project. However, this was just down to inexperience with the program and in the end it did exactly what we needed, which was to produce shapefiles that we could add to a Mapbox base map.
+Nós o utilizamos para georreferenciar mapas que foram criados por um professor da Universidade Columbia. No início, achei muito difícil usar a ferramenta de desenho de adicionar feição, provavelmente porque era diferente de tudo o que eu havia usado no Adobe Illustrator por 17 anos antes! Também achei frustrante ter que salvar as coisas duas vezes, uma vez quando terminada a edição do shapefile, e novamente para salvar o projeto. No entanto, isso se deveu apenas à inexperiência com o programa e, no final, ele fez exatamente o que precisávamos, que era produzir shapefiles que pudéssemos adicionar a um mapa base do Mapbox.
 
-**QGIS**: What\'s the role of QGIS within your usual workflows?
+**QGIS**: Qual é o papel do QGIS nos seus fluxos de trabalho normais?
 
-**Steven**: QGIS is now an integral part of our mapping workflow. I don't use any other GIS tool to create our maps. Although a few members of our team also use Map Publisher as they feel more comfortable staying within Adobe Illustrator. I would say 80% of our maps are now produced in QGIS.
+**Steven**: O QGIS agora é parte integrante do nosso fluxo de trabalho de mapeamento. Eu não uso nenhuma outra ferramenta SIG para criar nossos mapas. Embora alguns membros da nossa equipe também usem o Map Publisher, pois se sentem mais confortáveis permanecendo no Adobe Illustrator. Eu diria que 80% dos nossos mapas agora são produzidos no QGIS.
 
 ![](./images/ft_blm-federal-land-map.png){.align-left width="100.0%"}
 
@@ -58,14 +58,14 @@ We used it to georeference maps that were created by a professor at Columbia Uni
 
 Se estou fazendo um mapa de relevo, o processo é muito mais complexo. Recuperarei arquivos DEM do Nasa Earth Explorer e os trarei para o QGIS para cortar o tamanho. Então, levarei o DEM recortado para o Blender para criar uma renderização 3D. Se eu estiver usando uma sobreposição de satélite no hillshading, baixarei uma imagem BlueMarble da Nasa e levarei isso para o Blender também. A renderização exportada do Blender é então trazida de volta para o QGIS para ser usada como uma camada de background. Eu posso ajustá-lo no Photoshop antes, se necessário.
 
-For responsive maps like those in the [Isis oil story](http://ig.ft.com/sites/2015/isis-oil/), I used all of the above tools but the final step is to use an open source Adobe Illustrator script developed by the New York Times' Archie Tse. This allows me to create responsive versions of my maps that work on all devices.
+Para mapas responsivos como aqueles na [história do petróleo do Isis](http://ig.ft.com/sites/2015/isis-oil/), usei todas as ferramentas acima, mas a etapa final é usar um script do Adobe Illustrator de código aberto desenvolvido por Archie Tse, do New York Times. Isso me permite criar versões responsivas dos meus mapas que funcionam em todos os dispositivos.
 
 Outra ferramenta útil é o Meus Mapas Google, que permite que repórteres ao redor do mundo marquem locais no mapa e então podemos baixar como um arquivo kmz e importar diretamente para o QGIS.
 
 A ferramenta final que uso é o Adobe After Effects, pois recentemente comecei a animar meus mapas para levar o usuário em uma jornada. Como usado na série Land Rush recentemente:
-- [Land Rush Ethiopia](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
-- [Land Rush Myanmar](https://ig.ft.com/sites/land-rush-investment/myanmar/)
-- [Land Rush Indonesia](https://ig.ft.com/sites/land-rush-investment/indonesia/)
+- [Land Rush Etiópia](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
+- [Land Rush Mianmar](https://ig.ft.com/sites/land-rush-investment/myanmar/)
+- [Land Rush Indonésia](https://ig.ft.com/sites/land-rush-investment/indonesia/)
 
 **QGIS**: Você utiliza outras ferramentas espaciais ou SIG além do QGIS, e se sim, quais?
 
@@ -75,9 +75,9 @@ A ferramenta final que uso é o Adobe After Effects, pois recentemente comecei a
 
 *Exemplo: Greves na Síria em Fevereiro de 2016.*
 
-**QGIS**: Você pode descrever os prós e os contras do QGIS baseado nas tarefas que você tem que realizar? 
+**QGIS**: Você pode descrever os prós e os contras do QGIS baseado nas tarefas que você tem que realizar?
 
-**Steven**: When I first used QGIS I saw it as a specialist tool, fit for only dealing with specific tasks. I really didn't see it a production tool. In late 2014 two of my colleagues went on a QGIS course held by Alasdair Rae at Sheffield University. They both enthused about how good QGIS was, so I took it upon myself to evaluate it as a tool that could be used to produce all our maps.
+**Steven**: Quando usei o QGIS pela primeira vez, vi-o como uma ferramenta especializada, adequada apenas para lidar com tarefas específicas. Eu realmente não o via como uma ferramenta de produção. No final de 2014, dois dos meus colegas participaram de um curso de QGIS ministrado por Alasdair Rae na Universidade de Sheffield. Ambos falaram com entusiasmo sobre quão bom era o QGIS, então decidi avaliá-lo como uma ferramenta que poderia ser usada para produzir todos os nossos mapas.
 
 Dentro de duas semanas, estava convencido de que seria viável. O principal ponto de venda foi a capacidade de configurar guias de estilo para tudo, incluindo estilo de nível de zoom para mapas de ruas.
 
@@ -87,7 +87,7 @@ O ícone do marcador é um menu suspenso conectado a uma tabela vLookUp que pree
 
 Então tudo o que tenho a fazer é baixar o csv, importá-lo para o QGIS, aplicar um estilo e tenho um mapa que está 95% pronto para ser usado.
 
-To be perfectly honest I can't think of any weaknesses, there are a couple of things that I would like to see or be able to do but, I don't see that as a weakness, just a missing feature.
+Para ser perfeitamente honesto, não consigo pensar em nenhuma fraqueza; há algumas coisas que eu gostaria de ver ou ser capaz de fazer, mas não vejo isso como uma fraqueza, apenas como um recurso ausente.
 
 ![](./images/ft_chinaMigration.png){.align-left width="100.0%"}
 
@@ -103,30 +103,30 @@ To be perfectly honest I can't think of any weaknesses, there are a couple of th
 
 **QGIS**: Quais funcionalidades do QGIS que você sente falta? Você tem uma lista de funcionalidades ausentes que ajudariam muito se fossem implementadas?
 
-**Steven**: A couple of things I would like to see in future versions are\...
+**Steven**: Algumas coisas que eu gostaria de ver nas versões futuras são\...
 
-Bezier curve support, this would be particularly useful in conjunction with Georeferencer. I know there is a spline plugin but it doesn't give you the full control a bezier curve would.
+Suporte a curvas de Bézier, o que seria particularmente útil em conjunto com o Georreferenciador. Eu sei que existe um complemento de spline, mas ele não oferece o controle total que uma curva de Bézier proporcionaria.
 
 Ser capaz de salvar como imagem em tamanhos de arquivo maiores. Atualmente esta é a única maneira que eu posso criar uma cultura georreferenciada de um arquivo DEM para levar para o Blender. Mas é limitado ao tamanho da sua tela. Se eu tivesse um arquivo DEM de 8.000 pixels carregado no QGIS, gostaria de poder exportar a cultura em tamanho maior do que a minha tela para uso em vídeo HD, por exemplo.
 
 **QGIS**: Se você perder alguns recursos do QGIS que o ajudariam - você consideraria melhorar o QGIS sozinho (com codificação no núcleo QGIS ou plug-ins do Python) ou consideraria contratar um desenvolvedor QGIS para implementar o recurso ausente? você? Ou você procuraria outras ferramentas para preencher essa lacuna?
 
-**Steven**: I certainly don't have the necessary skills to do the coding myself, I'm fairly proficient in Javascript but would struggle with Python. I would love to hire a developer to get features implemented but unfortunately I'm not in control of any budgets, so I use other tools to get around this.
+**Steven**: Certamente não tenho as habilidades necessárias para fazer a programação sozinho; sou bastante proficiente em JavaScript, mas teria dificuldades com o Python. Eu adoraria contratar um desenvolvedor para implementar recursos, mas, infelizmente, não controlo nenhum orçamento, então uso outras ferramentas para contornar isso.
 
 ![](./images/ft_us_broadband_internet_subscription.png){.align-left width="100.0%"}
 
 *Exemplo: Porcentagem de domicílios com assinatura de internet banda larga nos EUA.*
 
-**QGIS**: Let\'s talk about user experience - the QGIS team is aware that there are various places in the UI (dialogs, panels, etc) that could be improved a lot. Can you tell us a little bit where in the UI you see the biggest potential for a UI overhaul?
+**QGIS**: Vamos falar sobre a experiência do usuário - a equipe do QGIS está ciente de que existem vários lugares na interface (diálogos, painéis, etc.) que poderiam ser muito melhorados. Você pode nos contar um pouco sobre onde na interface você vê o maior potencial para uma reformulação?
 
-**Steven**: I think the main tools are fine as they are, once you are familiar with them they're pretty obvious. However, one thing I do find a little frustrating is trying to hunt down a plugin once it's been installed. They either create their own menu (MMQGIS), live under one of the menus (Georeferencer) or create their own icon (threejs). It would be handy to have a plugin window that has all installed plugins in it. Again this isn't a deal breaker but would make it easier than hunting in several different locations.
+**Steven**: Acho que as ferramentas principais estão boas como estão; assim que você se familiariza com elas, são bastante óbvias. No entanto, uma coisa que acho um pouco frustrante é tentar rastrear um complemento após ele ter sido instalado. Eles criam seu próprio menu (MMQGIS), ficam sob um dos menus (Georreferenciador) ou criam seu próprio ícone (threejs). Seria útil ter uma janela de complementos que contivesse todos os complementos instalados. Novamente, isso não é impeditivo, mas tornaria mais fácil do que caçar em vários locais diferentes.
 
-**QGIS**: Obrigada por seu tempo e pelo trabalho que você realiza promovendo e documentando fluxos de trabalho no QGIS! 
+**QGIS**: Obrigada por seu tempo e pelo trabalho que você realiza promovendo e documentando fluxos de trabalho no QGIS!
 
 ![](./images/ft_potrait_steve_bernard.jpg){.align-left width="50.0%"}
 
 *Retrato de Steve Bernard. Editor de Design Interativo no Financial Times.*
 
-**Steven**: A pleasure, I'm almost evangelical about QGIS! Hence the [31 video tutorials](https://t.co/6aTE6G8h0T) and always happy to spread the word.
+**Steven**: É um prazer, sou quase evangelista do QGIS! Daí os [31 tutoriais em vídeo](https://t.co/6aTE6G8h0T) e estou sempre feliz em espalhar a palavra.
 
 Entrevista por A. Neumann e T. Sutton. Abril, 2016.

@@ -10,9 +10,9 @@ type: page
 ## Versão 1.0
 Este é o nosso Guia de Estilo Visual QGIS. Este documento define padrões para o uso da nossa identidade visual. Propõe uma modernização da marca QGIS para torná-la mais forte, mais visível e mais adaptável a uma ampla gama de casos de uso.
 
-The Visual Style Guide is a living document, initiated with the goal of developing a consistent message and image for QGIS. It is a "living" document because we expect it to expand as we cover more use cases where visual consistency is important and can be described using simpler rules. The standards and simple policies described here are designed to maintain the uniformity of presentation necessary for successful promotion and marketing efforts for the QGIS project.
+O Guia de Estilo Visual é um documento vivo, iniciado com o objetivo de desenvolver uma mensagem e uma imagem consistentes para o QGIS. Ele é um documento "vivo" porque esperamos que ele expanda à medida que cobrimos mais casos de uso onde a consistência visual é importante e pode ser descrita usando regras mais simples. Os padrões e políticas simples descritos aqui são projetados para manter a uniformidade de apresentação necessária para esforços bem-sucedidos de promoção e marketing para o projeto QGIS.
 
-Our visual identity symbolizes QGIS's strength, promise of quality and competence. Proper treatment of logo, fonts and color ensures that QGIS will be recognized and stand out amid communications clutter. Graphic standards are a visual expression of QGIS and should serve as the base for our overall communications strategy.
+Nossa identidade visual simboliza a força, a promessa de qualidade e a competência do QGIS. O tratamento adequado do logotipo, das fontes e da cor garante que o QGIS seja reconhecido e se destaque em meio à poluição visual de comunicações. Os padrões gráficos são uma expressão visual do QGIS e devem servir como base para nossa estratégia geral de comunicação.
 
 Esta primeira versão do Guia de Estilo Visual descreve os principais elementos do novo logotipo QGIS. Versões futuras se concentrarão em ativos de marca e como divulgar a marca QGIS pela web, dispositivos móveis e materiais impressos.
 ## Logotipo
@@ -72,11 +72,11 @@ As alterações propostas estão listadas abaixo.
 [`PNG white 128px`](visual/qgis-icon-white128.png) [`PNG white 64px`](visual/qgis-icon-white64.png) [`PNG white 32px`](visual/qgis-icon-white32.png)
 ## Tipografia
 ### Fontes Trueno
-Trueno is a free Font Library serif font. In order to embed it, please use
+Trueno é uma fonte com serifa da biblioteca de fontes livre. Para incorporá-la, por favor use
 ```
 <link rel="stylesheet" media="screen" href="https://fontlibrary.org/face/trueno" type="text/css"/>
 ```
-in the site header
+no cabeçalho do site
 
 {{<table >}}
 
@@ -171,10 +171,10 @@ HEX: #ee7913<br />RGB: 238, 121, 19<br />CMYK: 0, 62, 96, 0
 
 {{<columns-end >}}
 
-As cores Limão e Laranja do QGIS devem ser usadas para os acentos e frases de ação.
+As cores Limão e Laranja do QGIS devem ser usadas para os acentos e frases de ação
 
 **Paleta de cores**
 
-![Lemon palette](visual/lemon_palette.png) ![Orange palette](visual/orange_palette.png)
+![Paleta Limão](visual/lemon_palette.png) ![Paleta Laranja](visual/orange_palette.png)
 
 {{<content-end >}}

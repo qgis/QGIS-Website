@@ -17,12 +17,12 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>February 01, 2015</span>
+  <span>01 de fevereiro de 2015</span>
 </p>
 
 Um estudo de caso para promover a compreensão básica da modelagem de habitat de animais selvagens para estudantes com base em dados abertos.
 ## Introdução
-Challenged with the task of GIS based modeling for the first time, a working group of undergraduate forestry students of the University for Sustainable Development Eberswalde (HNEE) conducted literature research for habitat suitability and behavior of the Eurasian Lynx (*Lynx lynx*). In the module 'Applied GIS in Natural Resource Management', under the guidance of Prof. Mund, the students quickly discovered the subject's complexity, especially within regard to the adaptability of species to changing environments. With limited research published in English about lynx habitat on the Romanian side, we continued the project based on only freely available data sets and open-source software, aiming to establish conceptual knowledge of habitat modeling, strengthening skills on widely applied QGIS tools and to create a **basic expert model** in the process.
+Desafiados com a tarefa de modelagem baseada em SIG pela primeira vez, um grupo de trabalho de estudantes universitários de silvicultura da Universidade de Desenvolvimento Sustentável de Eberswalde (HNEE) conduziu pesquisas bibliográficas sobre a adequação do habitat e o comportamento do lince-euroasiático (*Lynx lynx*). No módulo 'SIG Aplicado no Gerenciamento de Recursos Naturais', sob a orientação do Prof. Mund, os alunos descobriram rapidamente a complexidade do assunto, especialmente no que diz respeito à adaptabilidade das espécies a ambientes em mudança. Com pouca pesquisa publicada em inglês sobre o habitat do lince no lado romeno, continuamos o projeto com base apenas em conjuntos de dados disponíveis gratuitamente e software de código aberto, com o objetivo de estabelecer conhecimento conceitual de modelagem de habitat, fortalecer habilidades em ferramentas do QGIS amplamente aplicadas e criar um **modelo especialista básico** no processo.
 ## Metodologia
 Todos os dados coletados foram processados no QGIS 2.6 e 2.8, projetados em ETRS89 / ETRS-LAEA e armazenados de acordo com as diretivas do INSPIRE para atender aos padrões da UE. E no geral foi definido um **índice discreto de pesos** que foi aplicado a todos os dados de entrada.
 
@@ -32,35 +32,35 @@ Todos os dados coletados foram processados no QGIS 2.6 e 2.8, projetados em ETRS
 </figure>
 
 **Descrição do fluxo de trabalho**
-- Area of Interest \[Step I -- II\]: Based on selected national park areas and adding a 10 kilometer buffer, a minimum bounding box \[α\] was created and clipped with the outline of the river Danube (derived from Corine Land Cover 2006). Further clipping tools \[β\] were applied to all additional data as an initial preparation step (Figure 2)
-- Land Cover Suitability Model \[Step IX\]: \[γ\] Input III and IV were transformed into shape files using the inbuilt #Polygonize function. Corine Landcover (2006) data was reclassified using the field calculator to group land use classes and assign respective index values. Similar processing was applied to Hansen Forestcover data (2000), extracting only areas of cover equal or higher 75 %. Sub-model IX was produced by using the functions #Merge Shapes to combine III with IV and #Rasterize
+- *Nota: as classes de cobertura do solo foram agrupadas pela possível ocorrência de lince e atividade humana. Embora tecnicamente de origem mais antiga, informações relacionadas aos valores de cobertura florestal foram integradas para indicar a melhoria do habitat e como um exemplo geral para a junção de conjuntos de dados espaciais*
+- Modelo de Adequação de Habitat \[Passo X\]: \[δ\] Um Índice de Adequação de Elevação foi derivado do AsterDEM 2.0 \[VI\] e, junto com um Índice de Densidade Populacional \[V\] foi integrado ao modelo final de adequação de habitat (Figura 3) usando a calculadora de #Raster
 
 *Nota: as classes de cobertura do solo foram agrupadas pela possível ocorrência de lince e atividades humanas. Embora tecnicamente de origem antiga, a informação relacionada aos valores de cobertura florestal foram integradas na ordem de indicar a melhoria do habitat e formar um exemplo de junção de um conjunto de dados espaciais*
-- Habitat Suitability Model \[Step X\]: \[δ\] An Elevation Suitability Index was derived from the AsterDEM 2.0 \[VI\] and together with a Population Density Index \[V\] was integrated into the final habitat suitability model (Figure 3) by using the #Raster calculator
+- *Nota: Definir a floresta (\>= 75% de cobertura) como a mais adequada e usar os dados de elevação para reduzir os valores do índice acima da linha de árvores assumida está conceitualmente relacionado ao habitat do veado como a principal presa*
 
 ```
     Cover Suitability Model * Population Density Index * Elevation Suitability Index
 ```
-*Note:Defining forest (\>= 75 % cover) as best suitable and using the elevation data to reduce index values above assumed tree line is conceptually related to habitat of deer as the main prey*
-- Potential Hunter Accessibility Model \[Step XI\]: Applying the #Terrain analysis tool \[ε\], a slope layer was extracted from the DEM data and combined \[η\] with a road distance layer, which was produced by processing rasterized OSM road data within the #Proximity function and index values assigned using #Reclassify grid values
+*Nota: Definir a floresta (\>= 75% de cobertura) como a mais adequada e usar os dados de elevação para reduzir os valores de índice acima da linha de árvores presumida está conceitualmente relacionado ao habitat do veado como a principal presa*
+- Modelo de Acessibilidade Potencial de Caçadores \[Passo XI\]: Aplicando a ferramenta de #Análise de terreno \[ε\], uma camada de declividade foi extraída dos dados do MDE e combinada \[η\] com uma camada de distância de estradas, que foi produzida processando dados de estradas do OSM rasterizados na função de #Proximidade e com valores de índice atribuídos usando #Reclassificar valores de grade
 
 ```
                           Slopelayer
     Road distance * ( 1 + ----------- )
                              100
 ```
-- Conservation Value Model \[Step XII\]: Is the result of the #Raster calculator function: (Figure 4)
+- Modelo de Valor de Conservação \[Passo XII\]: É o resultado da função da #Calculadora raster: (Figura 4)
 
 ```
     (Habitat Suitability Model * Hunter Accessibility Model)
     --------------------------------------------------------
                            2
 ```
-*Nota: O Modelo de Acessibilidade Hunter deve indicar a diminuição da probabilidade dos hunters acessarem a área pela maior distância das estradas e aumento da declividade.
+*Nota: O Modelo de Acessibilidade Hunter deve indicar a diminuição da probabilidade dos hunters acessarem a área pela maior distância das estradas e aumento da declividade*
 
 <figure>
 <img src="../images/europe_lynx2.png" alt="europe_lynx2.png" />
-<figcaption>Figure 2, 3 and 4</figcaption>
+<figcaption>Figuras 2, 3 e 4</figcaption>
 </figure>
 
 ## Conclusão
@@ -71,11 +71,11 @@ Além de ser código aberto, livre de caracteres disponíveis, o QGIS têm sido 
 - Kaczensky, P., Chapron, G.,von Avrx, M., Huber, D., Andrén, H. & Linnell, J. (December 2012): Status, management and distribution of large carnivores in Europe. Document European Commission.
 - Schadt, S., Revilla, E., Wiegand, T., Knauer, F., Kaczensky, P., Breitenmoser, U., Bufka, L., Cerveny, J., Koubek, P., Huber, T., Stanisa, C. & Trepl, L. (2002): Assessing the suitability of central European landscapes for the reintroduction of Eurasian lynx. Article Journal of Applied Ecology.
 - Salvatori, V. (2004): Conservation areas for large carnivores in the Carpathian Mountains. PhD Thesis.
-- Podgórski, T., Schmidt, K., Kowalczyk, R. & Gulczyñska, A. (2008): Microhabitat selection by Eurasian lynx and its implications for species conservation. Acta Theriologica 53: 97--110.
+- Podgórski, T., Schmidt, K., Kowalczyk, R. & Gulczyñska, A. (2008): Seleção de micro-habitat pelo lince eurasiático e suas implicações para a conservação de espécies. Acta Theriologica 53: 97--110.
 - Boutros, D. (March 2002): Characterization and assessment of suitability of Eurasian lynx (Lynx lynx) den sites. KORA Report No. 12e, Diploma thesis.
 
 ### Autores
-Angela Dichte, Luca Ehrminger, Silvana Garcia Travesi Reyes, Tobias Hoppe e David Winger são estudantes do 4º semestre do Programa de Estudos de Gestão de Florestas e Ecosistemas Internacionais; respectivamente, Anne Gnilke é silvicultor alemão e Henri Hiltunen é estudante de intercâmbio da Universidade de Mikkeli de Ciências Aplicadas, Finlândia. O prof. Mund está dando palestras de SIG e Sensoriamento Remoto na HNE Eberswalde desde 2010 e fornece guias e suporte técnico ao projeto. 
+Angela Dichte, Luca Ehrminger, Silvana Garcia Travesi Reyes, Tobias Hoppe e David Winger são estudantes do 4º semestre do Programa de Estudos de Gestão de Florestas e Ecosistemas Internacionais; respectivamente, Anne Gnilke é silvicultor alemão e Henri Hiltunen é estudante de intercâmbio da Universidade de Mikkeli de Ciências Aplicadas, Finlândia. O prof. Mund está dando palestras de SIG e Sensoriamento Remoto na HNE Eberswalde desde 2010 e fornece guias e suporte técnico ao projeto.
 
 Por favor, entre em contato com Luca.Ehrminger(at)hnee.de, David.Winger(at)hnee.de, ou Prof.Dr.Jan-Peter Mund: Jan-Peter.Mund(at)hnee.de para mais informações.
 

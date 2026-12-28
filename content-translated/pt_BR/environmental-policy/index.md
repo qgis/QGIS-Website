@@ -9,7 +9,7 @@ type: page
 # Política ambiental
 Fundamentação[](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/environmentalpolicy.html#rationale "Link to this heading")
 -
-Problemas ambientais, como a crise do clima, o rápida redução na biodiversidade e a poluição são problemas urgentes para toda a comunidade de Geociência e e outros. Muitos usuários QGIS e colaboradores são geocientistas ou especialistas em geoinformática. Assim, precisamos agir de modo responsável e servir como exemplo. Se agirmos, existe uma chance de que membros da população que são menos informados a respeito destes problemas possam também perceber a urgência destes problemas e também agir, de modo a reduzir o impacto da atividade humana em nosso planeta. 
+Problemas ambientais, como a crise do clima, o rápida redução na biodiversidade e a poluição são problemas urgentes para toda a comunidade de Geociência e e outros. Muitos usuários QGIS e colaboradores são geocientistas ou especialistas em geoinformática. Assim, precisamos agir de modo responsável e servir como exemplo. Se agirmos, existe uma chance de que membros da população que são menos informados a respeito destes problemas possam também perceber a urgência destes problemas e também agir, de modo a reduzir o impacto da atividade humana em nosso planeta.
 
 Política[](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/environmentalpolicy.html#policy "Link to this heading")
 -

@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2012</span>
+  <span>01 de julho de 2012</span>
 </p>
 
 ![](../images/india_hyderabad1.png)
@@ -26,7 +26,7 @@ O Instituto Nacional de Desenvolvimento Rural (NIRD) é um Instituto Apex do Min
 ## QGIS é utilizado para todos os cursos de formação SIG
 <figure>
 <img src="../images/india_hyderabad2.jpg" class="align-right" alt="india_hyderabad2.jpg" />
-<figcaption>QGIS training course at NIRD Jaipur Centre</figcaption>
+<figcaption>Curso de treinamento em QGIS no NIRD Jaipur Centre</figcaption>
 </figure>
 
 Desde a criação do NIRD Jaipur Centre, só o Quantum GIS está a ser utilizado para todas as formações em SIG no centro. Para além disso está aser aconselhado em todas as formações que nenhum software comercial SIG deverá ser adquirido no Distrito (unidade administrativa na Índia depois da Nação e Estado) e mais abaixo, se não for sentida nenhuma necessidade real disso e a poupança investida em compra de equipamento como GPS, computadores, etc.
@@ -37,12 +37,12 @@ As aplicações do software durante a formação forma maioritariamente concentr
 
 <figure>
 <img src="../images/india_hyderabad3.png" class="align-right" alt="india_hyderabad3.png" />
-<figcaption>Conducted QGIS training courses and participants</figcaption>
+<figcaption>Cursos de treinamento em QGIS realizados e participantes</figcaption>
 </figure>
 
 Foram abordados tópicos gerais de introdução aos SIS, e o software QGIS, a maioria das barras de ferramentas, estrutura de módulos, georeferenciação, criação/edição de dados vectoriais, recortar (Raster/Vector) , juntar, análise do terreno, contornos, .csv para camada .shp, .shp para .kml e vice versa, lidar com dados GPS, Interpolação, edição/interrogações na tabela, calculadora de campo, compositor de mapas etc. e algumas análises básicas de vectores. Aparte desta introdução, foi criado um grupo LinkedIn para os participantes terem várias ajudas através de ligações disponíveis e para apoio à formação.
 
-Number of QGIS-based trainings conducted by author with participants' details is shown in the table:
+O número de treinamentos baseados em QGIS realizados pelo autor com os detalhes dos participantes é mostrado na tabela:
 ## Sucesso
 Cada treinamento mensal é realizado com 20-30 participantes e este número está aumentando a cada mês. Feedbacks do treinamento estão sendo muito positivos e encorajadores. Certificados são fornecidos aos participantes após a conclusão do treinamento. Apostilas estão sendo fornecidas aos participantes em cópia impressa e tutorial, software e dados de prática em cópias digitais, mas o plano está para criar DVDs contendo palestras / demonstração de vários tópicos em linguagem Hindi e Inglês, Nos futuro programas de certificados e diplomas também podem ser iniciados.
 ## Autor
@@ -51,6 +51,6 @@ Cada treinamento mensal é realizado com 20-30 participantes e este número est�
 <figcaption>H K Solanki</figcaption>
 </figure>
 
-This article was contributed in July 2012 by H K Solanki, Assistant professor, NIRD Jaipur centre, Website: <http://www.nird.org.in>
+Este artigo foi contribuído em julho de 2012 por H K Solanki, Professor Assistente, NIRD Jaipur centre, Site: <http://www.nird.org.in>
 
 {{<content-end >}}

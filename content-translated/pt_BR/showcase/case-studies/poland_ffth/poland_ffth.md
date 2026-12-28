@@ -25,10 +25,10 @@ Todos esses itens foram conectados na plataforma QGIS. Abaixo, há uma breve des
 Para atingir nosso objetivo, precisávamos de poucos componentes funcionais além da plataforma SIG padrão:
 - GRASS - uma coleção de algoritmos vetoriais e de rede,
 - Complementos QGIS - OpenLayer, QuickOSM, Clustering Scipy Point, WorkContextTracer (nosso complemento),
-- QGIS modeler -- tool for graphical flow modelling,
+- Modelador do QGIS — ferramenta para modelagem gráfica de fluxo,
 - SpatiaLite - um banco de dados local para armazenar dados de entrada e saída.
 
-The entire solution was based on the concept of so called wizards which realize the process of preparing the FTTx network technical concept step by step. Using \'geoprocessing\' modeller, we created models requiring only the necessary input data from operator. Algorithmic complexity was encapsulated within models in the form of designed flow, which use existing QGIS algorithms and calls dedicated scripts.
+A solução inteira baseou-se no conceito de chamados assistentes que realizam passo a passo o processo de preparação do conceito técnico da rede FTTx. Utilizando o modelador de "geoprocessamento", criamos modelos exigindo apenas os dados de entrada necessários do operador. A complexidade algorítmica foi encapsulada nos modelos na forma de fluxo projetado, que usa algoritmos existentes do QGIS e chama scripts dedicados.
 
 ![](./images/poland_ffth/toolbox.png){.align-left}
 
@@ -38,7 +38,7 @@ Para evitar que os resultados das análises subsequentes se misturassem, fornece
 
 Algoritmos de rede baseados nas funções gráficas disponíveis no GRASS foram enriquecidos pela adição de scripts de telecomunicação. Introduzimos um conceito de agrupamento de demanda que permite usar métodos K-means e hierárquicos para agregar pontos de demanda.
 
-Geoprocessing scripts with usage of cable routing layer and Djikstra algorithm develops a cable route proposal with optical fiber nodes\' locations.
+Scripts de geoprocessamento com o uso de camada de roteamento de cabos e algoritmo de Dijkstra desenvolvem uma proposta de rota de cabo com as localizações dos nós de fibra óptica.
 
 Os operadores também precisavam de uma associação entre nós da rede criados e pontos de endereço para estimar o custo individual de cada ramificação da rede. Para completar esta tarefa, criamos scripts que realizam esta operação armazenando os resultados no banco de dados SpatiaLite local. Os dados precisavam ser exportados para a planilha, então usamos a biblioteca de software livre para atender a esse requisito.
 ## Como os usuários usaram ferramentas para criar o plano de rede FTTH / GPON
@@ -54,7 +54,7 @@ Tendo todos os pontos de endereço agrupados, o usuário iniciou as etapas do pl
 
 ![](./images/poland_ffth/step1-2_result.png){.align-left}
 
-Upon the completion of the algorithm, in QGIS there are geometry objects representing planned cables and splice closure locations. Basing on demand data and network topology, an additional information is stored in database such as the length of the cable, its profile, node's serving areas.
+Após a conclusão do algoritmo, no QGIS existem objetos geométricos que representam os cabos planejados e os locais das caixas de emenda. Com base nos dados de demanda e na topologia da rede, informações adicionais são armazenadas no banco de dados, como o comprimento do cabo, seu perfil e as áreas de atendimento do nó.
 
 ![](./images/poland_ffth/step4_results.png){.align-left}
 
@@ -73,18 +73,18 @@ O usuário tem muitos benefícios úteis:
 - Capacidade de personalizar ferramentas com diretrizes específicas do programa da UE em um determinado país.
 - A grande precisão dos resultados correspondentes às dimensões reais.
 - Geração de dados necessários para solicitar fundos da UE: mapa conceitual da rede, relatório de fechamento de cabo e emenda com atribuição de áreas de serviço.
-- Possibilidade de determinar com precisão os custos de construção e depreciação de cada parte da rede com o cálculo do custo de conexão de cada ponto de endereço
+- Possibilidade de determinar com precisão os custos de construção e depreciação de cada parte da rede com o cálculo do custo de conexão de cada ponto de endereço.
 - Possibilidade de priorizar pontos de endereço dos mais lucrativos para os não lucrativos.
 - Possibilidade de avaliar indicadores econômicos básicos como ROI, NPV.
 
 ## Links úteis e bibliografia
-- <http://europa.eu/rapid/press-release_MEMO-10-200_en.htm> - information on European Digital Agenda
-- <http://www.ftthcouncil.eu/> - FTTH Council Europe website
-- <https://www.scipy.org/> - SciPy project website
+- <http://europa.eu/rapid/press-release_MEMO-10-200_en.htm> - informações sobre a Agenda Digital Europeia
+- <http://www.ftthcouncil.eu/> - Site do FTTH Council Europe
+- <https://www.scipy.org/> - Site do projeto SciPy
 - <https://ksavinetworkinventory.com/en/download-geospatial-network-inventory-free/>
-  - tool download webpage.
+  - página web de download da ferramenta.
 
 ## Autores
 A solução é uma ferramenta de código aberto totalmente gratuita. Faz parte de um projeto maior baseado em plataformas QGIS e FreeCAD que tem a intenção de ser usado no setor de telecomunicações.
 
-The author of this QGIS based solution is Softelnet (<https://www.softelnet.com>), a company manufacturing and integrating software for the telecommunications industry for over 15 years.
+O autor desta solução baseada no QGIS é a Softelnet (<https://www.softelnet.com>), uma empresa que fabrica e integra software para a indústria de telecomunicações há mais de 15 anos.

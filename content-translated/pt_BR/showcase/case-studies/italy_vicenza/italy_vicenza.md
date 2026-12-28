@@ -3,37 +3,37 @@ draft: 'true'
 
 ---
 # Usando QGIS para o planejamento urbano no município de Montecchio Maggiore, Vicenza, Itália
-Montecchio Maggiore is a small town in the middle west of Vicenza (about 24.000 population). And as many other italian municipality it manages the town planning; in particular the urban planning and what we call "recovery plan" aka PDR \-\-- Piani Di Recupero. This urbanistic tool is dedicated to the historical area in the center of the town and it requires a specific study: building state of conservation, intended use, particular historical notice via survey and restitution to produce planimetric and prospectus graphics. For this purpose it has used QGIS in addition to Postgresql/Postgis database, PHP code and Libreoffice suite, QCAD (LibreCAD).
+Montecchio Maggiore é uma pequena cidade no centro-oeste de Vicenza (cerca de 24.000 habitantes). E, como muitos outros municípios italianos, gerencia o planejamento urbano; em particular o planejamento urbano e o que chamamos de "plano de recuperação", também conhecido como PDR \-\-- Piani Di Recupero. Esta ferramenta urbanística é dedicada à área histórica no centro da cidade e requer um estudo específico: estado de conservação do edifício, uso pretendido, nota histórica particular por meio de levantamento e restituição para produzir gráficos planimétricos e de prospecção. Para este propósito, foi utilizado o QGIS além do banco de dados Postgresql/Postgis, código PHP e suíte Libreoffice, QCAD (LibreCAD).
 ## A tarefa
-![Workflow Schema](./images/italy_vicenza1.png){.align-right}
+![Esquema de fluxo de trabalho](./images/italy_vicenza1.png){.align-right}
 
 O esquema irá clarificar o fluxo de trabalho:
 
-Toda a informação dos edifícios foi recuperado através de levantamento e escrita numa agenda. Uma vez no escritório, os dados foram intriduzidos para a base de dados Postgresql/Postgis através uma um formulário PHP usando um navegador de internet (Firefox e também o Iceweasel). NUm segundo momento a shapefile de cada efifício foi desenhada com o QGIS e ligada à tabela de levantamento através da chave de campo id (vista PostgreSQL/Postgis) 
+Toda a informação dos edifícios foi recuperado através de levantamento e escrita numa agenda. Uma vez no escritório, os dados foram intriduzidos para a base de dados Postgresql/Postgis através uma um formulário PHP usando um navegador de internet (Firefox e também o Iceweasel). NUm segundo momento a shapefile de cada efifício foi desenhada com o QGIS e ligada à tabela de levantamento através da chave de campo id (vista PostgreSQL/Postgis)
 
 Ao mesmo tempo as fachadas dos edifícios foram projectadas usando o QCAD (LibreCAD).
 
 O PDR (plano de recuperação) deve seguir regras restritas para adquirir gráficos específicos:
 - Estado Actual
 - Estado do Projecto
-- utilização pretendida (presente)
-- utilização pretendida (projecto)
+- Utilização pretendida (presente)
+- Utilização pretendida (projecto)
 - Tipo de intervenção admitida
 
 Para cada gráfico mapas temáticos foram produzidas usando o atributo e dados recuperados durante a pesquisa (para o estado atual) e os dados modificados durante a fase de estudo e concepção.
 
-Thus a photo was linked to every building facilitating the design and analisys in the gis project (using the "action" feature). The SQL tools (pgquery, postgis manager, dbmanager et al.) allowed to obtain very sophisticated query immediately viewable in the map canvas such as: volume calculation split by building intended use, standards area calculation in percentage of the total planning area and other minor queries. All useful items for the design and planning study otherwise not possible without a very strength tool like gis (and QGIS in particular).
+Assim, uma foto foi vinculada a cada edifício, facilitando o projeto e a análise no projeto SIG (usando o recurso de "ação"). As ferramentas SQL (pgquery, postgis manager, dbmanager e outros) permitiram obter consultas muito sofisticadas imediatamente visualizáveis na tela do mapa, tais como: cálculo de volume dividido pelo uso pretendido do edifício, cálculo da área de padrões em porcentagem da área total de planejamento e outras consultas menores. Todos os itens úteis para o estudo de projeto e planejamento que não seriam possíveis de outra forma sem uma ferramenta muito robusta como o SIG (e o QGIS em particular).
 
-![QGIS project with building data viewing](./images/italy_vicenza2.png){.align-right}
+![Projeto QGIS com visualização de dados de edifícios](./images/italy_vicenza2.png){.align-right}
 
 Finalmente um relatório sintetizado para cada edifício foi produzido usando a ferramenta de produtividade libreoffice. O relatório consiste no sumário da tarefa com fotografia, extracto da cartografia que está localizada no edifício em concurso e a data do seu actual estado.
 
-![QGIS print composer for final graphic layout](./images/italy_vicenza3.png){.align-right}
+![Compositor de impressão do QGIS para o layout gráfico final](./images/italy_vicenza3.png){.align-right}
 ## Conclusão
-The strength of QGIS is the very user friendly interface coupled with the several tools it offers. The connection with vary data formats (shape files, spatialite db, postgresql/postgis db,\...) facilitates and increases the interoperability between different worlds. And thus the freedom offered by the free software (QGIS, PHP, Libreoffice, QCAD) stimulates and open new horizons.
+A força do QGIS é a interface muito amigável combinada com as várias ferramentas que ele oferece. A conexão com vários formatos de dados (arquivos shape, banco de dados SpatiaLite, banco de dados PostgreSQL/PostGIS, \...) facilita e aumenta a interoperabilidade entre diferentes mundos. E, portanto, a liberdade oferecida pelo software livre (QGIS, PHP, LibreOffice, QCAD) estimula e abre novos horizontes.
 
 E por último mas não menos importante: nós trabalhamos em diferentes plataformas (Windows 7 de 64 bits, o Windows XP de 32 bits, servidor e cliente  Debian), mas nós nunca encontramos problemas insuperáveis.
 ## Autor
 ![Flavio Rigolon](./images/italy_vicenzaaut.png){.align-left height="200px"}
 
-This article was contributed May 2012 by Flavio Rigolon. He lives in Vicenza (Italy) and works in Montecchio Maggiore municipality as SIT manager. He has migrated almost all the gis data from proprietary to free platform (QGIS, Postgresql/Postgis, Spatialite). He is a member of GFOSS.it (Associazione Italiana per l\'Informazione Geografica Libera) since 2007 and was a member of the GFOSS.it board from 2010 to 2012.
+Este artigo foi contribuído em maio de 2012 por Flavio Rigolon. Ele vive em Vicenza (Itália) e trabalha no município de Montecchio Maggiore como gerente de SIT. Ele migrou quase todos os dados de SIG de plataformas proprietárias para livres (QGIS, PostgreSQL/PostGIS, SpatiaLite). É membro da GFOSS.it (Associazione Italiana per l\'Informazione Geografica Libera) desde 2007 e foi membro da diretoria da GFOSS.it de 2010 a 2012.

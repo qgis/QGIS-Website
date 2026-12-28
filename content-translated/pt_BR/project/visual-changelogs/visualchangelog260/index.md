@@ -10,29 +10,29 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Alterações no QGIS 2.6{#changelog26 }
-Release date: 2014-10-31
+Data de lançamento: 2014-10-31
 
 O registro de alterações para o próximo lançamento do QGIS 2.6.0. Nós adicionamos novas funcionalidades e melhorias para tornar este SIG Desktop Gratuito mais cheio de funcionalidades e mais útil.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+Sempre que novos recursos são adicionados ao software, eles introduzem a possibilidade de novos bugs - se você encontrar algum problema com este lançamento, registre um chamado [no Rastreador de Bugs do QGIS](http://hub.qgis.org).
 
 Gostaríamos de agradecer aos desenvolvedores, testadores e documentadores, todas as pessoas lá fora que oferecem seu tempo e esforço.
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Da comunidade do QGIS, esperamos que você aproveite este lançamento! Se você deseja doar tempo, dinheiro ou se envolver de outra forma para tornar o QGIS ainda mais incrível, por favor, visite [qgis.org](https://qgis.org) e dê uma ajuda!
 
 Finalmente, gostaríamos de agradecer aos nossos patrocinadores oficiais pelo apoio financeiro de valor inestimável que prestam a este projeto:
-- **GOLD Sponsor: Asia Air Survey, Japan** <http://www.asiaairsurvey.com/>
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.eschenlaub.de/)
+- **Patrocinador OURO: Asia Air Survey, Japão** <http://www.asiaairsurvey.com/>
+- Patrocinador PRATA: [Sourcepole AG, Suíça](http://www.sourcepole.com/)
+- Patrocinador PRATA: [Estado de Vorarlberg, Áustria](http://www.vorarlberg.at/)
+- Patrocinador BRONZE: [Lutra Consulting, Reino Unido](http://www.lutraconsulting.co.uk/)
+- Patrocinador BRONZE: [www.molitec.it, Itália](http://www.molitec.it/)
+- Patrocinador BRONZE: [www.argusoft.de, Alemanha](http://www.argusoft.de)
+- Patrocinador BRONZE: [www.openrunner.com, França](http://www.openrunner.com)
+- Patrocinador BRONZE: [GKG Kassel, (Dr.-Ing. Claas Leiner), Alemanha](http://www.eschenlaub.de/)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become an official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Uma lista atual de doadores que fizeram contribuições financeiras, grandes e pequenas, para o projeto pode ser vista em nossa [lista de doadores](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Se você gostaria de se tornar um patrocinador oficial do projeto, visite [nossa página de patrocínio](https://qgis.org/en/site/about/sponsorship.html#sponsorship) para obter detalhes. Patrocinar o QGIS nos ajuda a financiar nossos encontros de desenvolvedores semestrais, manter a infraestrutura do projeto e financiar esforços de correção de bugs.
 
-If you enjoy using QGIS, please consider making a donation to support the project - either [financial](https://qgis.org/en/site/getinvolved/donations.html) or of [your time and skills](https://qgis.org/en/site/getinvolved/index.html)! Lastly we would like to also take a moment to encourage you to fund a [special campaign](http://blog.vitu.ch/10102014-1046/crowdfunding-initiative-automated-testing) by one of our QGIS developers to get a working test suite for QGIS so that we can improve out quality assurance process and deliver you the best possible releases.
+Se você gosta de usar o QGIS, considere fazer uma doação para apoiar o projeto - seja [financeiramente](https://qgis.org/en/site/getinvolved/donations.html) ou com [seu tempo e suas habilidades](https://qgis.org/en/site/getinvolved/index.html)! Por fim, também gostaríamos de aproveitar um momento para incentivá-lo a financiar uma [campanha especial](http://blog.vitu.ch/10102014-1046/crowdfunding-initiative-automated-testing) por um de nossos desenvolvedores do QGIS para obter um conjunto de testes funcional para o QGIS, para que possamos melhorar nosso processo de garantia de qualidade e entregar a você os melhores lançamentos possíveis.
 
 QGIS é um software livre e você não tem obrigação de pagar nada para usa-ló - de fato queremos encorajar pessoas de todo o lado para usá-lo independentemente do seu status financeiro ou social - acreditamos que capacitar as pessoas com ferramentas de tomada de decisão espacial resultará em uma sociedade melhor para toda a humanidade.
 
@@ -63,7 +63,7 @@ Agora você pode usar apenas um subconjunto de campos relacionados ao criar uma 
 
 ![](images/entries/14023cf2ee768960d9c4a43da6e2a1624d10b3c3.webp)
 ### Funcionalidade: Campo expressão (campos virtuais)
-Sometimes you want to have an attribute that is calculated and that is always \'fresh\' - reflecting the current state of the feature properties. Now you can add virtual fields to your table which are based on an expression.
+Às vezes, você quer ter um atributo que seja calculado e que esteja sempre \'atualizado\' - refletindo o estado atual das propriedades da feição. Agora você pode adicionar campos virtuais à sua tabela que são baseados em uma expressão.
 
 ![](images/entries/5fe53ad54b8d0cf8b7a22b90e733a421bb929506.webp)
 ### Funcionalidade: As acções podem agora ter um ícone associado
@@ -71,11 +71,11 @@ Quando cria uma acção personalizado para uma camada vectorial, pode agora defi
 
 ![](images/entries/e7bd5b306e3a72cc111a81f86a053b42679aa2f8.webp)
 ### Funcionalidade: tipos de expressões e opções adicionais
-- Allow using `+` for string concatenation.
-- New keyword: `attribute( feature, attribute_name )` - gets the specified attribute from a feature.
-- New keyword: `$currentfeature` - returns the current feature.
-- New keyword: `$atlasfeature` - returns the atlas feature.
-- New keyword: `getFeature` - gets a matching feature from a layer.
+- Permitir o uso de `+` para concatenação de strings.
+- Nova palavra-chave: `attribute( feature, attribute_name )` - obtém o atributo especificado de uma feição.
+- Nova palavra-chave: `$currentfeature` - retorna a feição atual.
+- Nova palavra-chave: `$atlasfeature` - retorna a feição do atlas.
+- Nova palavra-chave: `getFeature` - obtém uma feição correspondente de uma camada.
 
 ![](images/entries/e2e079bec87be65ccc97055251fc2544be91aaab.webp)
 ### Funcionalidade: Classes dentro dos renderizadores graduados e categorizados podem ser activados
@@ -96,7 +96,7 @@ A revisão da segunda fase da legenda / tabela de conteúdo  foi concluída. Iss
 - vista da árvore e selecção do atributo para atribuição da camada no diálogo
 - suportar o preenchimento de polígonos/HATCH
 - representa textos como MTEXT em vez de TEXT (incluindo fonte, inclinação e peso)
-- support for RGB colors when there\'s no exact color match
+- suporte para cores RGB quando não houver correspondência exata de cores
 - use o AutoCAD 2000 DXF (R15) em vez do R12
 - remove os métodos testes R18
 
@@ -121,7 +121,7 @@ A aba item, localizada no painel do compositor de mapas permite selecionar itens
 
 ![](images/entries/49757b3cc09839edb8af38f1cb1317458f279110.webp)
 ### Funcionalidade: Controle de Dados definidos de composição de itens
-Muitas propriedades dos itens do compositor podem agora ser controladas com a sincronização de dados. O que incluem: 
+Muitas propriedades dos itens do compositor podem agora ser controladas com a sincronização de dados. O que incluem:
 - Transparência e modo de mesclagem.
 - Rotação de item.
 - Escala do mapa, extensões e rotação.
@@ -135,7 +135,7 @@ Itens de imagens a serem adicionados no compositor de impressão agora possuem t
 
 ![](images/entries/05cd7008c231df3b3af874753b840669a605cb0f.webp)
 ### Funcionalidade: Melhorias na Tabela do Compositor
-- Agora pode definir o cabeçalho da tabela e as cores do conteúdo,
+- Agora você pode definir as cores da fonte do cabeçalho e do conteúdo da tabela.
 - Tabelas agora podem ser divididas através de múltiplas janelas, permitindo que seu conteúdo seja distribuído entre colunas ou entre diferentes páginas.
 - Adicionado opção mostrar cabeçalhos no primeiro quadro, todos os quadros, ou sem quadros.
 - Permite o controlo manual da largura da coluna.
@@ -154,7 +154,7 @@ O compositor de mapas (usado para a preparação de mapas para impressão) receb
 - Manter SHIFT enquanto desenha outros novos itens os restringe a quadrados, segurar ALT faz com que o item seja desenhado a partir do centro
 - Clicar com o botão direito não bloqueia/desbloqueia mais os itens, isso agora é tratado pelo novo painel de itens. Os itens bloqueados não podem mais ser selecionados na tela do compositor, permitindo interação com itens abaixo deles.
 - Segurar ALT enquanto pressiona as teclas do cursor resulta em um movimento de 1px para itens
-- Removed the destructive \'Load from template\' menu item, replace with a new non-destructive \'Add items from template\' action
+- Removido o item de menu destrutivo \'Carregar do modelo\', substituído por uma nova ação não destrutiva \'Adicionar itens do modelo\'
 
 ![](images/entries/a7267ed637121bc9be70c5fa0afd2a63f9790bc7.webp)
 ### Recurso: aprimoramento de encaixe de item
@@ -162,7 +162,7 @@ Os limites de captura agora são definidos em pixels, permitindo movimentos e re
 
 ![](images/entries/8e43479380c28942345f3d9500dd956bd13f43e8.webp)
 ### Recurso: várias visões gerais de um item do mapa
-Sometimes it is useful to be able to show more than one overview frame for a map frame. For example if you want to show where your map is in local, regional and global context, using multiple overview maps can help you to achieve this. As of QGIS 2.6 you can now achieve this by assigning as many maps as you like to the \'overview\' role in your composition.
+Às vezes, é útil poder mostrar mais de uma moldura de visão geral para uma moldura de mapa. Por exemplo, se você deseja mostrar onde seu mapa está em um contexto local, regional e global, o uso de vários mapas de visão geral pode ajudar a alcançar isso. A partir do QGIS 2.6, agora você pode conseguir isso atribuindo quantos mapas quiser à função \'visão geral\' em sua composição.
 
 ![](images/entries/88b55cc5f5e7cfb62486fe3b4867b7133ae66953.webp)
 ### Funcionalidade: melhorias do item HTML
@@ -178,7 +178,7 @@ Existe um conjunto de novas opções para o item HTML do compositor:
 - Pode misturar grelhas reprojectadas e grelhas Lat/Long.
 - Pode usar simbologias QGIS padrão para linhas, etc.
 - Há um novo estilo de grade somente de quadros/anotações. Selecionar este estilo faz com que apenas o quadro e as anotações sejam desenhados, sem linhas de grade ou outras marcações sobre o mapa.
-- Agora há opções para controlar em qual lado de um item do mapa a moldura é desenhada. 
+- Agora há opções para controlar em qual lado de um item do mapa a moldura é desenhada.
 - Existem novos estilos de vistos para quadros, com vistos internos, vistos externos e opções de visto interno e externo.
 - Fizemos melhorias nas anotações de grade, incluindo muitos novos formatos de anotações.
 - As anotações de grade agora usam os símbolos principal e duplo primos tipograficamente corretos para as anotações de grade.
@@ -195,7 +195,7 @@ O modelador foi reescrito e agora fornece funcionalidade extra, como permitir mo
 ![](images/entries/72bb8beaf97133424d1e68da67ae6fe79ea6faf6.webp)
 ## Programabilidade
 ### Funcionalidade: Alterações da API para os widgets QGIS
-In order to normalise the naming of QGIS widgets, some minor API changes have been made. Almost all edit widgets were renamed by adding \"Wrapper\" at the end of their names. In particular this concerns:
+Para normalizar a nomenclatura dos elementos do QGIS, algumas pequenas alterações na API foram feitas. Quase todos os elementos de edição foram renomeados adicionando \"Wrapper\" no final de seus nomes. Em particular, isso diz respeito a:
 - QgsCheckboxWidget -\> QgsCheckboxWidgetWrapper
 - QgsClassificationWidget -\> QgsClassificationWidgetWrapper
 - QgsColorWidget -\> QgsColorWidgetWrapper
@@ -251,7 +251,7 @@ Existe uma nova caixa de diálogo de seleção de cores QGIS personalizada. As c
   - Opção de copiar/colar códigos de cores html (numa variedade de formatos).
   - Antes/depois da pré-visualização de cores, com pré-visualização alfa.
   - Widget de rampa de cor 2D interativo.
-  - Hue wheel/triangle widget.
+  - Elemento de roda/triângulo de matiz.
   - Paletas de cores editáveis, incluindo a capacidade de criar novas paletas e importar/exportar cores para um arquivo de paleta GPL.
   - Amostrador de cores ao vivo com a opção de amostragem sobre um raio definido (dependente do suporte ao sistema operacional).
   - Suporta interação com outros aplicativos através de arrastar e soltar cores (dependente do suporte ao SO).
@@ -263,7 +263,7 @@ Nós mesclamos a ferramenta de seleção única na ferramenta de retângulo. Se 
 
 ![](images/entries/f8a68fcdfcaa59e6162185acb5c92edb9145c881.webp)
 ### Funcionalidade: Adicionar camada para mapear o comportamento da tela
-In many of QGIS\' dialogs that generate a new layer, the \'Add layer to map canvas\' checkbox is now checked by default so that the new layer automatically gets added to the map.
+Em muitos dos diálogos do QGIS que geram uma nova camada, a caixa de seleção \'Adicionar camada à tela do mapa\' agora está marcada por padrão, para que a nova camada seja adicionada automaticamente ao mapa.
 
 ![](images/entries/f36f5912d2422a439d67b1a743fe81588e709dfb.webp)
 ### Funcionalidade: Adição do ícone de tamanho 48 e 64
@@ -271,7 +271,7 @@ Para aqueles que usam o QGIS em dispositivos tácteis (ou se deseja icones grand
 
 ![](images/entries/3be3f51da2f54a8395f054f757f9fae1948a6103.webp)
 ### Funcionalidade: Novos botões de cores
-This is probably one of the most useful new features in QGIS 2.6 -especially if you are involved a lot in cartography work. The colour button used everywhere in QGIS has been enhanced, with drop down menus, colour swatches, default colours, etc. Click on the drop down item to the right of the colour button to see the quick options. Click on the button to the left of the colour widget to see a standard colour chooser dialog.
+Este é provavelmente um dos novos recursos mais úteis no QGIS 2.6 - especialmente se você trabalha muito com cartografia. O botão de cor usado em todo o QGIS foi aprimorado, com menus suspensos, amostras de cores, cores padrão, etc. Clique no item suspenso à direita do botão de cor para ver as opções rápidas. Clique no botão à esquerda do elemento de cor para ver um diálogo padrão de seleção de cores.
 
 ![](images/entries/54c211513bc86d00a5bce01a17476481937e0fbe.webp)
 ### Funcionalidade: Menu de contexto para a ferramenta de identificação

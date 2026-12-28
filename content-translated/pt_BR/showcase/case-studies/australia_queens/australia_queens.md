@@ -10,7 +10,7 @@ Este projeto irá permitir que o Conselho e as pessoas da região a serem mais c
 
 ![](./images/australia_queens1.jpg){.align-right}
 ## O Projeto
-As bushfire is not only a problem for SDRC but also for the whole of Queensland, the state government requires that each local government identifies the bushfire hazard in their area via the State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. This kind of job would normally be done using consultants but was instead done by the council itself using a combination of QGIS and GRASS.
+Como o incêndio florestal não é um problema apenas para o SDRC, mas também para todo o estado, o governo estadual exige que cada governo local identifique o perigo de incêndio florestal em sua área através da Política de Planejamento Estadual 1/03 Mitigando os Impactos Adversos de Inundações, Incêndios Florestais e Deslizamentos de Terra \[1\]. Esse tipo de trabalho normalmente seria feito por consultores, mas foi feito pelo próprio conselho usando uma combinação de QGIS e GRASS.
 
 A componente SIG do projeto está dividida em 6 etapas principais
 - Avaliação da declividade e o seu mapeamento
@@ -23,7 +23,7 @@ A componente SIG do projeto está dividida em 6 etapas principais
 ## O uso do QGIS e GRASS
 ![](./images/australia_queens2.jpg){.align-right}
 
-QGIS, using the GRASS plugin, was selected as it provided the tools needed to complete the job and the interaction between QGIS and GRASS made it easy to process the raster maps and present them in a meaningful way to users. SDRC uses MapInfo for its main GIS system, however MapInfo's addons were not as powerful as GRASS GIS for raster processing.
+O QGIS, usando o complemento GRASS, foi selecionado por fornecer as ferramentas necessárias para concluir o trabalho e porque a interação entre o QGIS e o GRASS facilitou o processamento dos mapas raster e a sua apresentação de forma significativa aos usuários. O SDRC usa o MapInfo para seu principal sistema de SIG; no entanto, os complementos do MapInfo não eram tão poderosos quanto o GRASS GIS para o processamento raster.
 
 O plugin QGIS GRASS foi usado para importar 5 metros de contornos de toda a região para o GRASS, que foram então convertidos em um mapa de contorno raster usando r.surf.contour. Uma inclinação e o aspecto do mapa foram então gerados utilizando r.slope.aspect do mapa de contorno raster. Categorias foram atribuídas a diferentes faixas de declividade e aspecto e tendo em conta um risco de perigo. Áreas de vegetação foram também dadas diferentes pontuações de risco. Todos os mapas raster resultantes foram então combinados utilizando mapcalc e dado uma pontuação final de risco. As pontuações de risco são divididas em três categorias principais: alta; média; e baixa.
 
@@ -33,7 +33,7 @@ Como todos os comandos GRASS podem ser executados a partir da linha de comando, 
 ## Conclusão
 Em geral QGIS, juntamente com o plugin GRASS, cria uma grande experiência e um grande resultado final para o Conselho a fazer o seu próprio mapeamento de risco de incêndios florestais. O plugin GRASS fornece uma interface muito fácil de usar para GRASS através QGIS. Como QGIS é capaz de abrir o formato GRASS raster nativamente, a integração é muito transparente e mapas podem ser feitos com facilidade.
 
-The project won an encouragement award at the Queensland Planning Institute of Australia state planning awards in 2010 \[2\]
+O projeto ganhou um prêmio de incentivo nos prêmios estaduais de planejamento do Queensland Planning Institute of Australia em 2010 \[2\]
 ## Referências
 - \[1\] <http://www.emergency.qld.gov.au/publications/spp/>
 - \[2\] <http://digital.crowtherblayne.com.au/default.aspx?xml=crowther_pia.xml>

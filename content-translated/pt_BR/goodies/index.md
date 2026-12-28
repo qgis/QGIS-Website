@@ -10,9 +10,9 @@ type: page
 
 Items
 =
-If you are a fan of QGIS, you might want to visit our store so you can buy some mementos to show off your favourite desktop GIS. We have a number of great t-shirts, mugs, hoodies, caps and more, so do pay a visit to one of our stores below!
+Se você é fã do QGIS, talvez queira visitar nossa loja para comprar algumas lembranças para exibir seu SIG de área de trabalho favorito. Temos várias camisetas, canecas, moletons, bonés ótimos e muito mais, então não deixe de visitar uma de nossas lojas abaixo!
 
-Buying QGIS apparel not only lets you show off the fact that you use QGIS, for every t-shirt sold a commission is given to the QGIS project.
+Comprar roupas do QGIS não apenas permite que você exiba o fato de que usa o QGIS, mas para cada camiseta vendida, uma comissão é repassada ao projeto QGIS.
 
 {{<columns-start >}}
 
@@ -30,13 +30,13 @@ Nós cooperamos com Spreadshirt. Eles produzem localmente e enviam os produtos p
 
 {{<column-start >}}
 
-![QGIS hoodie](img/hoodie.jpg)
+![Moletom do QGIS](img/hoodie.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS tshirt](img/qgis-heart-logo.jpg)
+![Camiseta do QGIS](img/qgis-heart-logo.jpg)
 
 {{<column-end >}}
 
@@ -46,19 +46,19 @@ Nós cooperamos com Spreadshirt. Eles produzem localmente e enviam os produtos p
 
 {{<column-start >}}
 
-![QGIS mugs](img/qgis-q-logo.jpg)
+![Canecas do QGIS](img/qgis-q-logo.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS thermos](img/thermos.jpg)
+![Garrafa térmica do QGIS](img/thermos.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS sign](img/qgis-q.jpg)
+![Placa do QGIS](img/qgis-q.jpg)
 
 {{<column-end >}}
 
@@ -84,13 +84,13 @@ Alguns designs mais engraçados e criativos (mas não oficiais) podem ser encont
 
 {{<column-start >}}
 
-![QGIS hoodie](img/redbubble1.jpg)
+![Moletom do QGIS](img/redbubble1.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS tshirt](img/redbubble2.jpg)
+![Camiseta do QGIS](img/redbubble2.jpg)
 
 {{<column-end >}}
 
@@ -100,19 +100,19 @@ Alguns designs mais engraçados e criativos (mas não oficiais) podem ser encont
 
 {{<column-start >}}
 
-![QGIS mugs](img/redbubble3.jpg)
+![Canecas do QGIS](img/redbubble3.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS thermos](img/redbubble4.jpg)
+![Garrafa térmica do QGIS](img/redbubble4.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS sign](img/redbubble5.jpg)
+![Placa do QGIS](img/redbubble5.jpg)
 
 {{<column-end >}}
 

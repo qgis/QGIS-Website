@@ -1,9 +1,9 @@
 ---
 HasBanner: false
-description: Amazing maps created using QGIS
+description: Mapas incríveis criados usando o QGIS
 draft: false
 sidebar: true
-title: QGIS Maps
+title: Mapas do QGIS
 type: page
 
 ---

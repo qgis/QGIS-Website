@@ -8,10 +8,10 @@ type: page
 ---
 {{<content-start >}}
 # Patrocinadores do GitHub
-Donations can be of any amount through [GitHub Sponsors](https://github.com/sponsors/qgis). Even a small contribution can make a difference and help us reach important project goals!
+As doações para o QGIS podem ser de qualquer valor através dos [Patrocinadores do GitHub](https://github.com/sponsors/qgis). Mesmo uma pequena contribuição pode fazer a diferença e nos ajudar a alcançar objetivos importantes do projeto!
 
 <a class="rich-list third mr-2 mb-2" href="https://github.com/sponsors/qgis" target="_blank">
-    <div class="listcont external-link has-text-weight-medium">Want to see your name here?</div>
+    <div class="listcont external-link has-text-weight-medium">Quer ver seu nome aqui?</div>
 </a>
 <!-- sponsors --><!-- sponsors -->
 

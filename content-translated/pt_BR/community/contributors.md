@@ -67,7 +67,7 @@ Uma homenagem aos desenvolvedores e colaboradores que ajudam a construir o QGIS 
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Colaboradores de apoio 
+## Colaboradores de apoio
 Reconhecendo contribuições valiosas além de commits de código—suporte à comunidade, divulgação e esforços de bastidores.
 
 {{<button class="is-success" link="/community/contributors/supporting/" text="Visualizar lista" >}}

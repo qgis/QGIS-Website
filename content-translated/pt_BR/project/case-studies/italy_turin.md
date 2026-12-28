@@ -7,61 +7,61 @@ featured: false
 section: projeto
 sidebar: true
 thumbnail: images/italy_turin1.jpg
-title: The Research Institute for Geo-hydrological Protection of Turin —— Aerial photo
-  archive management
+title: O Instituto de Pesquisa para Proteção Geo-hidrológica de Turim —— Gerenciamento
+  de arquivo de fotos aéreas
 type: case-study
 
 ---
 {{<content-start >}}
-# The Research Institute for Geo-hydrological Protection of Turin —— Aerial photo archive management
+# O Instituto de Pesquisa para Proteção Geo-hidrológica de Turim —— Gerenciamento de arquivo de fotos aéreas
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2013</span>
+  <span>01 de janeiro de 2013</span>
 </p>
 
 O Instituto de Investigação para a Protecção Geo-hidrológica de Turin (IRPI), membro do Conselho Nacional de Investigação Italiano (CNR), começou a sua actividade em 1970. As suas habilidades estão juntas deste a sua fundação com interesse em vários sectores de investigação, ex.: o estudo de características geológicas e hidro-geológicas do sistema de rio Alpine-Po (Norte de Itália) ou a monitorização, previsão e prevenção de catástrofes naturais. Estas tarefas são tomadas pela aplicação de uma abordagem multidisciplinar que inclui ciências da terra, engenharia e geomática.
 
-In order to carry out exhaustive researches and studies, in addition to field survey, modelling and historical records analysis, aerial photograms are employed. Their use varies, from "simple" visual analyses to complex processing as stereoplotting or image segmentation.
+Para realizar pesquisas e estudos exaustivos, além de levantamentos de campo, modelagem e análise de registros históricos, são empregados fotogramas aéreos. Seu uso varia, desde análises visuais "simples" até processamentos complexos, como restituição estereoscópica ou segmentação de imagens.
 
-The institute, for the explained purposes, keeps in its archive about 170000, recent and historical, photograms —— the oldest one dating back to 1920s (Figure 1) —— covering, in different years, the Po basin or part of it. Some photograms cover other basins in northern Italy. In addition the archives keeps flight plans of the described photograms (Figure 1).
+O instituto, para os fins explicados, mantém em seu arquivo cerca de 170.000 fotogramas recentes e históricos —— o mais antigo datando da década de 1920 (Figura 1) —— cobrindo, em diferentes anos, a bacia do Pó ou parte dela. Alguns fotogramas cobrem outras bacias no norte da Itália. Além disso, os arquivos mantêm planos de voo dos fotogramas descritos (Figura 1).
 
 <figure>
 <img src="../images/italy_turin1.jpg" class="align-left" alt="italy_turin1.jpg" />
-<figcaption>1929 photogram (left) and 1954 flight plan (right).</figcaption>
+<figcaption>Fotograma de 1929 (esquerda) e plano de voo de 1954 (direita).</figcaption>
 </figure>
 
 ## Gestão do arquivo
-In order to cope with such amount of data a GIS approach was adopted. First each flight plan, showing photograms' footprints, was scanned, georeferenced and digitized in shapefile format. Then photograms were scanned, at 600 DpI, and files were named according to a code including map sheet, year of acquisition, strip number, photogram's serial number and code of property (IRPI's or external).
+Para lidar com tal quantidade de dados, foi adotada uma abordagem SIG. Primeiro, cada plano de voo, mostrando as pegadas dos fotogramas, foi digitalizado, georreferenciado e vetorizado no formato shapefile. Em seguida, os fotogramas foram digitalizados a 600 DpI e os arquivos foram nomeados de acordo com um código incluindo folha de mapa, ano de aquisição, número da faixa, número de série do fotograma e código de propriedade (do IRPI ou externo).
 
-Each footprint in digitized flight plan was provided, in its attributes, with the previous codes in order to link shapefile to scanned photograms, by the use of eVis plugin (Horning et al, 2009), and to allow a user friendly interface to search and refer to (Figure 2). Data concerning photogram code were stored in attribute table fields than, by field calculator, a "Link" field was created storing photograms' file paths.
+Cada pegada no plano de voo digitalizado recebeu, em seus atributos, os códigos anteriores para vincular o shapefile aos fotogramas digitalizados, por meio do uso do complemento eVis (Horning et al, 2009), e para permitir uma interface amigável para pesquisa e referência (Figura 2). Os dados referentes ao código do fotograma foram armazenados em campos da tabela de atributos e, em seguida, por meio da Calculadora de campos, um campo "Link" foi criado armazenando os caminhos dos arquivos dos fotogramas.
 
 <figure>
 <img src="../images/italy_turin2.jpg" class="align-left" alt="italy_turin2.jpg" />
-<figcaption>Photogram display (eVis Plugin)</figcaption>
+<figcaption>Exibição de fotograma (complemento eVis)</figcaption>
 </figure>
 
-Moreover, due to the amount of searchable data a geographical search interface was developed. Thanks to the graphical modeler (in Processing, formerly SEXTANTE, plugin) capabilities, the developed tool, by different selection masks and input boxes, allows the user to select among three layers (administrative boundaries, map sheets and rivers), find a feature by querying its table and employ it to spatially query a digitized flight plan with the purpose of selecting photograms' footprints intersecting the selected feature (Figure 3). With this procedure, is then possible to point out selected photogram and simply display them with the previously described tool or extract, by their filenames and path, photograms' files for further processing.
+Além disso, devido à quantidade de dados pesquisáveis, foi desenvolvida uma interface de pesquisa geográfica. Graças aos recursos do construtor de modelos gráfico (no complemento Processing, anteriormente SEXTANTE), a ferramenta desenvolvida, por meio de diferentes máscaras de seleção e caixas de entrada, permite ao usuário selecionar entre três camadas (limites administrativos, folhas de mapa e rios), encontrar uma feição consultando sua tabela e usá-la para consultar espacialmente um plano de voo digitalizado com o objetivo de selecionar pegadas de fotogramas que interceptam a feição selecionada (Figura 3). Com este procedimento, é possível apontar o fotograma selecionado e simplesmente exibi-lo com a ferramenta descrita anteriormente ou extrair, por seus nomes de arquivo e caminho, os arquivos dos fotogramas para processamento posterior.
 
 <figure>
 <img src="../images/italy_turin3.jpg" class="align-left" alt="italy_turin3.jpg" />
-<figcaption>Graphic modeler scheme used in the selection tool (in background: purple polygons-map sheets; labeled orange polygons-photogram footprints; brown polygons-municipalities administrative borders)</figcaption>
+<figcaption>Esquema do construtor de modelos gráfico usado na ferramenta de seleção (ao fundo: polígonos roxos - folhas de mapa; polígonos laranjas rotulados - pegadas de fotogramas; polígonos marrons - limites administrativos dos municípios)</figcaption>
 </figure>
 
 A colecção de fotogramas é de grande interesse para a investigação (ex.: Godone et al, 2014) e em ambientes profissionais (Figura 4). Agora devido aos procedimentos descritos e as ferramentas, a colecção está completamente acessível desde 2009, e os fotogramas são usados em vários projectos, seja internamente e externamente ao Instituto. as características do QGIS e os seus módulos permitiram desenvolver ferramentas e procedimentos que optimizaram o arquivo de fotogramas quer na implementação quer na sua gestão e a sua exploração.
 
 <figure>
 <img src="../images/italy_turin4.jpg" class="align-left" alt="italy_turin4.jpg" />
-<figcaption>Pie chart showing different area of interest employing photograms in year 2013</figcaption>
+<figcaption>Gráfico de pizza mostrando diferentes áreas de interesse empregando fotogramas no ano de 2013</figcaption>
 </figure>
 
 ## Referências
 - Godone D., Garbarino M., Sibona E., Garnero G., Godone F. (2014) "Progressive fragmentation of a traditional Mediterranean landscape by hazelnut plantations: The impact of CAP over time in the Langhe region (NW Italy)", Land use policy, ISSN: 0264-8377
-- Horning N., Koy K., Ersts P. (2009) "eVis (v1.1.0) User\'s Guide. American Museum of Natural History, Center for Biodiversity and Conservation" Available from <http://biodiversityinformatics.amnh.org/>
+- Horning N., Koy K., Ersts P. (2009) "eVis (v1.1.0) User\'s Guide. American Museum of Natural History, Center for Biodiversity and Conservation" Disponível em <http://biodiversityinformatics.amnh.org/>
 
 ## Links
-- Aerial photo archive website: <http://www.irpi.to.cnr.it/index_en.php?page=aerofototeca_en>
+- Website do arquivo de fotos aéreas: <http://www.irpi.to.cnr.it/index_en.php?page=aerofototeca_en>
 
 ## Autores
 <figure>
@@ -69,7 +69,7 @@ A colecção de fotogramas é de grande interesse para a investigação (ex.: Go
 <figcaption>Danilo Godone</figcaption>
 </figure>
 
-Danilo Godone is a Postdoc grant holder, at Turin University, studying geomatic contribution in landslide, glacier and, more generally, natural disasters monitoring. He is a member of NATRISK —— Research Centre on Natural Risks in Mountain and Hilly Environments, in the same University. He acts as a freelance consultant in the same topics, too.
+Danilo Godone é bolsista de pós-doutorado na Universidade de Turim, estudando a contribuição geomática no monitoramento de deslizamentos de terra, geleiras e, mais genericamente, de desastres naturais. É membro do NATRISK —— Centro de Pesquisa sobre Riscos Naturais em Ambientes Montanhosos e de Colinas, na mesma universidade. Ele também atua como consultor freelancer nos mesmos tópicos.
 
 <figure>
 <img src="../images/italy_turinaut2.jpg" class="align-left" width="120" alt="italy_turinaut2.jpg" />

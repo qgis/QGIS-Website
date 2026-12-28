@@ -17,24 +17,24 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2011</span>
+  <span>31 dicembre 2011</span>
 </p>
 
 La riserva forestale Amurum si trova vicino alla città di Jos, Stato di Plateau, in Nigeria.  È stata istituita in concomitanza con l'avvio della AP Leventis Ornitologico Research Institute (APLORI) ai fini della conservazione, l'istruzione e la ricerca della natura. APLORI è ospitato dal Dipartimento di Zoologia presso l'Università di Jos. Ogni anno un gruppo di circa otto studenti altamente motivati, ​provenienti da tutta la Nigeria, fanno una formazione sulla biologia della conservazione, sulla statistica (con R), e dal 2011 anche su GIS. Nel corso di due settimane in dicembre 2011 abbiamo studiato i concetti GIS di base e applicata con QGIS per gli studi sulla conservazione. In questo articolo descriviamo il modo in cui abbiamo usato QGIS per mappare gli habitat e i suoi determinanti della riserva Amurum e come le mappe di base dell'habitat sono state utilizzate per ottenere strati al fine di determinare in modo efficiente la distribuzione spaziale della avifauna tra cui la biodiversità.
 
 <figure>
 <img src="../images/nigeria_jos1.jpg" class="align-right" alt="nigeria_jos1.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Gruppo di formazione</figcaption>
 </figure>
 
 ## Mappatura dell'elevazione, sfumatura del terreno, pendenza e habitat
-1) Mapping elevation and groundtruthing: We downloaded (free) elevation data originating from the NASA Shuttle Radar Topographic Mission (SRTM) for the area in which Amurum is located. (Information about the global elevation data set can be found here: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>).
+1) Mappatura dell'elevazione e verifica a terra: abbiamo scaricato i dati di elevazione (gratuiti) della Shuttle Radar Topographic Mission (SRTM) della NASA per l'area in cui si trova Amurum. (Le informazioni sull'insieme globale dei dati di elevazione si trovano qui: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>).
 2) I GdalTools sono stati usati per fondere set di dati originali e per ritagliare una piccola area che contiene la riserva in modo che i dati raster siano ritagliati in quella zona. Per mezzo di GPS abbiamo raccolto elevazioni, in varie zone della riserva.
 3) Nel complesso, le elevazioni del set di dati SRTM corrispondevano bene alle elevazioni raccolte con gps. I Modelli di terreno in GdalTools sono stati usati per calcolare le colline e piste per la zona. Queste variabili sono importanti da un punto di vista ecologico, perché sono fortemente associati con il tipo di habitat.
 
 <figure>
 <img src="../images/nigeria_jos2.jpg" class="align-right" alt="nigeria_jos2.jpg" />
-<figcaption>QGIS screenshot</figcaption>
+<figcaption>Schermata di QGIS</figcaption>
 </figure>
 
 4) Dal momento che abbiamo intenzione di sviluppare una bella mappa, abbiamo interpolato l'originale (ritagliato) elevazione della mappa per ottenere una risoluzione più elevata mappa. Abbiamo usato lo strumento altera in GdalTools. Mediante lo strumento di contorno abbiamo ottenuto linee di contorno lisce.
@@ -46,16 +46,16 @@ Le mappe degli habitat sono state usate per generare posizioni casuali. L'area d
 
 <figure>
 <img src="../images/nigeria_jos3.jpg" class="align-right" alt="nigeria_jos3.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Gruppo di formazione</figcaption>
 </figure>
 
-The random points in fTools were used for this purpose. All the locations were visited during two mornings by four groups of students (2 per group) giving a total of 38 random locations dispersed throughout the reserve. The observation data were entered in a spreadsheet and analyzed using R. In addition, the Shannon-Wiener diversity index was calculated using R. After merging the location file with the resulting observation data it was exported as a csv file which was loaded into QGIS using the "Add delimited text layer" tool. On the basis of the above mentioned layers a map was constructed presenting some of the most important landscape features and avian diversity of the Amurum reserve.
+A questo scopo sono stati usati i punti casuali di fTools. Tutte le posizioni sono state visitate in due mattine da quattro gruppi di studenti (2 per gruppo), per un totale di 38 posizioni casuali distribuite in tutta la riserva. I dati delle osservazioni sono stati inseriti in un foglio di calcolo e analizzati con R. Inoltre, con R è stato calcolato l'indice di diversità di Shannon-Wiener. Dopo aver fuso il file delle posizioni con i dati delle osservazioni risultanti, il tutto è stato esportato come file csv e caricato in QGIS con lo strumento "Aggiungi layer testo delimitato". Sulla base dei layer citati sopra è stata costruita una mappa che presenta alcuni dei principali elementi del paesaggio e la diversità degli uccelli della riserva di Amurum.
 ## Conclusione
-Overall, the course was a great success. We - a group of students with no previous GIS experience —— enjoyed working with QGIS a lot. Within just two weeks time we were able to develop an extremely useful map of the reserve. Amongst others, the extents of the various habitats were determined which allows for stratification and thus for better estimates of abundances of various kinds of organisms. Basically we are now able to do better ecological research using QGIS as an open source platform.
+Nel complesso, il corso è stato un grande successo. A noi, un gruppo di studenti senza esperienza precedente con il GIS, è piaciuto molto lavorare con QGIS. In sole due settimane siamo riusciti a sviluppare una mappa estremamente utile della riserva. Tra l'altro, sono state determinate le estensioni dei vari habitat, il che permette la stratificazione e quindi stime migliori dell'abbondanza di vari tipi di organismi. In sostanza, ora siamo in grado di fare una ricerca ecologica migliore usando QGIS come piattaforma open source.
 
 <figure>
 <img src="../images/nigeria_jos4.png" class="align-right" alt="nigeria_jos4.png" />
-<figcaption>QGIS map: Diversity of Amurum Forest Reserve</figcaption>
+<figcaption>Mappa QGIS: diversità della riserva forestale di Amurum</figcaption>
 </figure>
 
 ## Autori

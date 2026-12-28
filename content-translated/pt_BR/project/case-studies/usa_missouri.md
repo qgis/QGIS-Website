@@ -17,32 +17,32 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>February 01, 2013</span>
+  <span>01 de fevereiro de 2013</span>
 </p>
 
-The Missouri Herpetological Atlas Project (MOHAP) was initiated in 1997 as a result of the desire to obtain and easily update detailed distribution maps for Missouri (United States of America) amphibians and reptiles. A database was established to store all valid localities, including records published in historical literature sources and specimens vouchered from museums. From the database, a series of maps can be produced representing both locality records and \"county records\" for each species.
+O Projeto do Atlas Herpetológico do Missouri (MOHAP) foi iniciado em 1997 como resultado do desejo de obter e atualizar facilmente mapas detalhados de distribuição de anfíbios e répteis do Missouri (Estados Unidos da América). Um banco de dados foi estabelecido para armazenar todas as localidades válidas, incluindo registros publicados em fontes de literatura histórica e espécimes comprovados de museus. A partir do banco de dados, uma série de mapas pode ser produzida representando tanto registros de localidades quanto \"registros de condados\" para cada espécie.
 
-MOHAP hosts a web site at <http://atlas.moherp.org/> that describes the project in detail and displays a variety of static maps, all produced by QGIS. An atlas, published as a downloadable PDF, is released periodically as a gratis publication in the spirit of open access to scientific research (Daniel, R.E. and B.S. Edmond. 2012. Atlas of Missouri Amphibians and Reptiles for 2011. \<<http://atlas.moherp.org/pubs/atlas11.pdf>\>). Published maps are used by field biologists, land managers, and others to better understand species\' distributions in Missouri.
+O MOHAP hospeda um website em <http://atlas.moherp.org/> que descreve o projeto em detalhes e exibe uma variedade de mapas estáticos, todos produzidos pelo QGIS. Um atlas, publicado como um PDF para download, é lançado periodicamente como uma publicação gratuita no espírito de acesso aberto à pesquisa científica (Daniel, R.E. and B.S. Edmond. 2012. Atlas of Missouri Amphibians and Reptiles for 2011. \<<http://atlas.moherp.org/pubs/atlas11.pdf>\>). Os mapas publicados são usados por biólogos de campo, gestores de terras e outros para entender melhor a distribuição das espécies no Missouri.
 
-As of February 2013, the MOHAP database contained 31,495 entries representing the specimens housed in 34 museum collections and cited in 32 historical literature sources; 5,118 documented county records; 6,884 unique localities; and 12,866 unique species / locality combinations. The state\'s herpetofauna consists of 113 species.
+Em fevereiro de 2013, o banco de dados do MOHAP continha 31.495 entradas representando os espécimes abrigados em 34 coleções de museus e citados em 32 fontes de literatura histórica; 5.118 registros de condados documentados; 6.884 localidades únicas; e 12.866 combinações únicas de espécies / localidade. A herpetofauna do estado consiste em 113 espécies.
 ## Gerar e Exportar Mapas Estáticos
 O processo de criação de mapas com QGIS começa com dados armazenados em várias tabelas do PostgreSQL, habilitadas espacialmente com PostGIS. Porque os mapas são estáticos e finalmente destinados tanto para a web ou um atlas impresso, estes são gerados automaticamente para cada espécie, utilizando um módulo QGIS Python personalizado (Figuras 1,2).
 
 <figure>
 <img src="../images/usa_missouri1.png" class="align-right" alt="usa_missouri1.png" />
-<figcaption>Custom map generation and export user interface, maps are generated and exported in a batch process.</figcaption>
+<figcaption>Interface de usuário de geração e exportação de mapas personalizados, os mapas são gerados e exportados em um processo em lote.</figcaption>
 </figure>
 
-The final species maps have a clean and professional appearance (Figure 3). To better understand species\' distributions, a series of base maps are also created and labelled (Figure 4). Because of the way styles are managed within each data layer, the base map layers can also be incorporated into a set of species maps with little extra effort.
+Os mapas finais de espécies têm uma aparência limpa e profissional (Figura 3). Para entender melhor a distribuição das espécies, uma série de mapas base também é criada e rotulada (Figura 4). Devido à maneira como os estilos são gerenciados dentro de cada camada de dados, as camadas do mapa base também podem ser incorporadas em um conjunto de mapas de espécies com pouco esforço extra.
 
 <figure>
 <img src="../images/usa_missouri2.png" class="align-right" alt="usa_missouri2.png" />
-<figcaption>Maps are displayed as static images.</figcaption>
+<figcaption>Os mapas são exibidos como imagens estáticas.</figcaption>
 </figure>
 
 <figure>
 <img src="../images/usa_missouri3.png" class="align-right" alt="usa_missouri3.png" />
-<figcaption>Labelled Level III Ecoregion map for Missouri and surrounding states.</figcaption>
+<figcaption>Mapa de Ecorregião de Nível III rotulado para o Missouri e estados vizinhos.</figcaption>
 </figure>
 
 ## Conclusões
@@ -57,6 +57,6 @@ Apesar de usarmos QGIS em uma maneira pequena e específica, as suas capacidades
 <figcaption>Brian Edmond</figcaption>
 </figure>
 
-This article was contributed by Brian Edmond in February 2013. He is a Senior Systems Analyst in Computer Services at Missouri State University. He holds a BS in Wildlife Biology from the University of Missouri and has spent his career in the intergrade zone between biology and technology.
+Este artigo foi escrito por Brian Edmond em fevereiro de 2013. Ele é analista sênior de sistemas em serviços de informática na Universidade Estadual do Missouri. É bacharel em Biologia da Vida Silvestre pela Universidade do Missouri e passou sua carreira na zona de integração entre biologia e tecnologia.
 
 {{<content-end >}}

@@ -127,9 +127,9 @@ Gostaríamos de expandir nossas atividades e melhorar a qualidade do QGIS. Sua c
 
 {{<rich-content-start themeClass="coloring-1" >}}
 #### Desenvolvimento de software & QA
-* Continually improve and package QGIS for various operating systems, making it accessible to more users worldwide.
-* Address bugs and other issues promptly, enhancing the user experience.
-* Manage pull requests and conduct thorough code reviews, ensuring the highest standards of software development.
+* Melhorar e empacotar continuamente o QGIS para vários sistemas operacionais, tornando-o acessível a mais usuários em todo o mundo.
+* Resolver bugs e outros problemas prontamente, aprimorando a experiência do usuário.
+* Gerenciar pull requests e conduzir revisões completas de código, garantindo os mais altos padrões de desenvolvimento de software.
 
 {{<rich-content-end >}}
 
@@ -142,7 +142,7 @@ Gostaríamos de expandir nossas atividades e melhorar a qualidade do QGIS. Sua c
 {{<columns-start class="mb-6" >}}
 
 {{<column-start class="is-flex-direction-column is-one-third left-title" >}}
-## Community Growth & Engagement
+## Crescimento e Engajamento da Comunidade
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-two-thirds " >}}
@@ -150,10 +150,10 @@ Gostaríamos de expandir nossas atividades e melhorar a qualidade do QGIS. Sua c
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-#### Empowering Our Volunteers
-* Mentoring new contributors, fostering a welcoming and productive community.
-* Translating QGIS into multiple languages, making the software truly global.
-* Running the QGIS grant system, enabling focused work on significant improvements and innovations that are often challenging for volunteers to undertake on their own.
+#### Capacitando Nossos Voluntários
+* Mentorear novos contribuidores, promovendo uma comunidade acolhedora e produtiva.
+* Traduzir o QGIS para vários idiomas, tornando o software verdadeiramente global.
+* Executar o sistema de subsídios do QGIS, permitindo trabalho focado em melhorias significativas e inovações que muitas vezes são desafiadoras para os voluntários realizarem sozinhos.
 
 {{<rich-content-end >}}
 
@@ -162,8 +162,8 @@ Gostaríamos de expandir nossas atividades e melhorar a qualidade do QGIS. Sua c
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-#### Fostering Collaboration & Knowledge Sharing
-* Organizing and supporting contributor meetings and QGIS conferences, essential for knowledge exchange, collaboration, and the collective advancement of the QGIS project.
+#### Promovendo a Colaboração e o Compartilhamento de Conhecimento
+* Organizar e apoiar reuniões de contribuidores e conferências do QGIS, essenciais para a troca de conhecimento, colaboração e o avanço coletivo do projeto QGIS.
 
 {{<rich-content-end >}}
 
@@ -173,6 +173,6 @@ Gostaríamos de expandir nossas atividades e melhorar a qualidade do QGIS. Sua c
 
 {{<columns-end >}}
 
-QGIS.ORG wants to be transparent with the funds we receive and how we spend them. Please have a look at the financial reports and budgets in our [Finance]({{< ref "/community/foundation/finance" >}}) section.
+O QGIS.ORG quer ser transparente com os fundos que recebemos e como os gastamos. Dê uma olhada nos relatórios financeiros e orçamentos em nossa seção [Finanças]({{< ref "/community/foundation/finance" >}}).
 
 {{<content-end >}}

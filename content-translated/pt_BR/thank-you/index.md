@@ -10,16 +10,16 @@ type: page
 ---
 {{<content-start >}}
 # Obrigado por escolher o QGIS!
-## Your freshly baked copy of QGIS is downloading.
+## Sua cópia recém-preparada do QGIS está sendo baixada.
 {{<progress-bar autoHideAfter="60000" >}}
 
 {{<rich-box-start icon="⬇️" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Monitor Your Download
-Downloads may take a while. Please **monitor the progress** using your **download manager**.
+##### Monitore seu download
+Os downloads podem demorar um pouco. Por favor, **monitore o progresso** usando seu **gerenciador de downloads**.
 
-If your download didn't start, you can manually download QGIS from the [QGIS.org hosted downloads](https://download.qgis.org/downloads/).
+Se o seu download não começou, você pode baixar o QGIS manualmente a partir de [Downloads hospedados pelo QGIS.org](https://download.qgis.org/downloads/).
 
 {{<rich-content-end >}}
 
@@ -51,7 +51,7 @@ Nossos melhores cumprimentos!
 
 {{<rich-content-start >}}
 
-![QGIS Developers 1st meeting](qgis_1st_conference.png "QGIS Developers 1st meeting")
+![1º Encontro de Desenvolvedores do QGIS](qgis_1st_conference.png "1º Encontro de Desenvolvedores do QGIS")
 
 {{<rich-content-end >}}
 
@@ -60,8 +60,8 @@ Nossos melhores cumprimentos!
 {{<rich-box-start icon="🛟" layoutClass="tips mt-6 mb-6" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-##### Tips for first launch
-If you have any questions while starting QGIS, welcome to our complete guide to installing for the first time. [Installation guide]({{< ref "resources/installation-guide" >}})
+##### Dicas para o primeiro lançamento
+Se você tiver alguma dúvida ao iniciar o QGIS, seja bem-vindo ao nosso guia completo para a primeira instalação. [Guia de instalação]({{< ref "resources/installation-guide" >}})
 
 {{<rich-content-end >}}
 
@@ -69,15 +69,15 @@ If you have any questions while starting QGIS, welcome to our complete guide to 
 ## Qual é o próximo passo?
 Para fins de teste e aprendizado, [um conjunto de dados de exemplo está disponível](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), o qual contém coleções de dados de diferentes fontes e em diferentes formatos.
 
-You can also look at the cases - there are many inspiring stories there.
+Você também pode olhar os casos de uso — há muitas histórias inspiradoras lá.
 
 {{<rich-box-start layoutClass="has-right" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Case Studies
-We gather inspiring stories from actual users that showcase the versatility and power of the QGIS solution
+Reunimos histórias inspiradoras de usuários reais que demonstram a versatilidade e o poder da solução QGIS
 
-[Find out more]({{< ref "project/case-studies.md" >}})
+[Saiba mais]({{< ref "project/case-studies.md" >}})
 
 {{<rich-content-end >}}
 
@@ -93,15 +93,15 @@ We gather inspiring stories from actual users that showcase the versatility and 
 
 {{<rich-content-start themeClass="coloring-2" >}}
 ### Grupos locais de usuários
-Join a community of like-minded individuals in your region.
+Junte-se a uma comunidade de pessoas com ideias semelhantes em sua região.
 
-[Local groups list]({{< ref "community/groups.md" >}})
+[Lista de grupos locais]({{< ref "community/groups.md" >}})
 
 {{<rich-content-end >}}
 
 {{<rich-right-start >}}
 
-![Local user groups](../project/img/groups.jpg "Local user groups")
+![Grupos de usuários locais](../project/img/groups.jpg "Grupos de usuários locais")
 
 {{<rich-right-end >}}
 

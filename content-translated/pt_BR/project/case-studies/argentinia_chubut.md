@@ -7,29 +7,29 @@ featured: false
 section: projeto
 sidebar: true
 thumbnail: images/argentinia_chubut1.png
-title: QGIS at high school —— the urban green spaces in Rada Tilly coastal town, Chubut
-  province, Argentina
+title: O QGIS no ensino médio —— os espaços verdes urbanos na cidade costeira de Rada
+  Tilly, província de Chubut, Argentina
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS at high school —— the urban green spaces in Rada Tilly coastal town, Chubut province, Argentina
+# O QGIS no ensino médio —— os espaços verdes urbanos na cidade costeira de Rada Tilly, província de Chubut, Argentina
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>September 01, 2011</span>
+  <span>01 de setembro de 2011</span>
 </p>
 
 ## Introdução
-Na Patagônia Argentina temos poucas referências sobre a aplicação SIG na universidade para construção do conhecimento geográfico para auxiliar no planejamento territorial e ambiental.
+Na nossa região, a Patagônia Argentina, temos poucas referências sobre a aplicação de SIG no ensino médio para a construção do conhecimento geográfico como meio de enfrentar questões territoriais e ambientais. O caso dos espaços verdes urbanos na cidade costeira de Rada Tilly analisados pelo QGIS busca demonstrar uma metodologia de exercício acadêmico com amplo alcance como instância formativa para o raciocínio geográfico de estudantes do 12º ano da Escola Abraham Lincoln.
 
-We started by the observation (inventory), digitizing the cadastral blocks and the green areas (tree´s canopy) using Google Earth satellite images. As a conceptual framework, we lectured about cartographic design, satellite images reading and interpretation, and specially, location analysis to contrast the situation (in m^2^) of the urban green spaces by inhabitant in Rada Villa coastal town, with values suggested by the World Health Organization, WHO (a minimum of 9 m^2^ of green areas, by person, in urban areas).
+Começamos pela observação (inventário), digitalizando os blocos cadastrais e as áreas verdes (dossel das árvores) usando imagens de satélite do Google Earth. Como arcabouço conceitual, palestramos sobre design cartográfico, leitura e interpretação de imagens de satélite e, especialmente, análise de localização para contrastar a situação (em m^2^) dos espaços verdes urbanos por habitante na cidade costeira de Rada Tilly, com valores sugeridos pela Organização Mundial da Saúde, OMS (um mínimo de 9 m^2^ de áreas verdes por pessoa em áreas urbanas).
 ## Sobre o projeto
 O principal objetivo da experiência foi ensinar os alunos do 12º ano, na implementação de um SIG como ferramenta para otimizar e melhorar a gestão da informação espacial, e para fornecer um apoio ao processo de tomada de decisão.
 
 **Objetivos específicos:**
-- Student´s appropriation of a local issue (the Rada Tilly´s green areas related the 9 m^2^ by inhabitant proposed by WHO) from a geographical perspective through GIS tools.
+- Apropriação por parte dos alunos de uma questão local (as áreas verdes de Rada Tilly relacionadas aos 9 m^2^ por habitante propostos pela OMS) a partir de uma perspectiva geográfica através de ferramentas de SIG.
 - Uso do SIG como uma ferramenta técnica para validar a hipótese sócio-espacial.
 - Verificação da viabilidade de captura, processamento, armazenamento, análise, recuperação e atualização de dados espaciais utilizando um FOSS QGIS.
 
@@ -44,17 +44,17 @@ Para gerar o projeto nós continuamos a seguinte metodologia:
 
 <figure>
 <img src="../images/argentinia_chubut1.png" class="align-right" alt="argentinia_chubut1.png" />
-<figcaption>Attribute table of “blocks” vector layer</figcaption>
+<figcaption>Tabela de atributos da camada vetorial “blocos”</figcaption>
 </figure>
 
 ## Conclusão
 Baseada na projeção de um valor médio de 4 habitantes por parcela cadastral, estimamos que a atual (2010) população urbana Rada Tilly subiria para cerca de 9.600 habitantes. Essas pessoas residem em 209 blocos e representam 157,6 hectares. A densidade média da população seria de 61 habitantes por hectare.
 
-The total inventoried green areas grow up to 150.736 m^2^ (15 hectares). Reason why we can consider that the green area by inhabitant in the study area is 15.7 m^2^ (the WHO suggested value is 9 m^2^ of green area by inhabitant). This value proves a very favorable situation, as far as the environmental benefits, that trees offer to the inhabitants in this marine coastal town.
+As áreas verdes totais inventariadas chegam a 150.736 m^2^ (15 hectares). Razão pela qual podemos considerar que a área verde por habitante na área de estudo é de 15,7 m^2^ (o valor sugerido pela OMS é de 9 m^2^ de área verde por habitante). Esse valor comprova uma situação muito favorável no que tange aos benefícios ambientais que as árvores oferecem aos habitantes desta cidade costeira marinha.
 
 <figure>
 <img src="../images/argentinia_chubut2.png" class="align-right" alt="argentinia_chubut2.png" />
-<figcaption>Distribution of urban green spaces (green) and population density by blocks (white to brown) at Rada Tilly coastal town, Chubut Provinc, Argentina.</figcaption>
+<figcaption>Distribuição dos espaços verdes urbanos (verde) e densidade populacional por blocos (branco ao marrom) na cidade costeira de Rada Tilly, província de Chubut, Argentina.</figcaption>
 </figure>
 
 Apesar do projeto ter sido um exercício acadêmico da Escola Secundária, nós valorizamos profundamente os resultados obtidos pelo QGIS. Os estudantes trabalharam seriamente com todo o rigor acadêmico, mostrando uma temática apropriada (espaços verdes urbanos) e também o uso da ferramenta (QGIS). Foi uma experiência enriquecedora para eles e também para os professores envolvidos.

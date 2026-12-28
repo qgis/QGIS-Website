@@ -17,23 +17,23 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2010</span>
+  <span>01 de julho de 2010</span>
 </p>
 
-I started applying GIS to my work in biogeography about 10 years ago. Through my graduate internship, PhD work and two other research jobs, I used the proprietary software packages that were available and used at my workplaces — mainly CartaLinx, Idrisi, ArcView and ArcGIS. But I found it rather annoying that we were constantly dealing with license renewal issues, and that I could not use the software away from the workplace unless I acquired my own license.
+Este artigo foi contribuído em julho de 2014 por André Duarte. Ele possui Licenciatura em Engenharia de Recursos Florestais e Mestrado em Recursos Florestais pela Escola Superior Agrária de Coimbra. Pós-graduado em Sistemas de Informação Geográfica pela Geopoint. Atualmente colabora com o Grupo Portucel Soporcel.
 
 <figure>
 <img src="../images/portugal_evora1.png" alt="portugal_evora1.png" />
-<figcaption>Distribution of Spanish algyroides (Algyroides marchi) at three spatial scales and from two different data sources.</figcaption>
+<figcaption>Distribuição de algyroides espanhóis (Algyroides marchi) em três escalas espaciais e a partir de duas fontes de dados diferentes.</figcaption>
 </figure>
 
 Passou pela minha cabeça em diversas ocasiões que a mudança para o software livre iria me poupar desses problemas. No entanto, havia preconceito contra as capacidades analíticas do software livre, e mesmo depois que eu ouvi sobre o potencial de GRASS, eu ainda estava relutante porque pensei que seria muito difícil de aprender. Também tinha medo que seria complicado migrar todos os mapas e análises que eu tinha feito até agora. No início do meu pós-doc em 2008, eu finalmente dei uma oportunidade e fiz um curso de formação sobre QGIS e GRASS. Foi provavelmente a melhor decisão da minha vida profissional! Descobri que QGIS fornecia uma interface muito intuitiva para o GRASS, eles se complementavam perfeitamente, e forneceram todas as capacidades analíticas que precisava.
 
-I started using both programs immediately after the course. Not only did I begin all my new GIS work with QGIS/GRASS \[e.g. 1, 2\], but I also did follow-up analyses on previous works that I had done with commercial software. For example, I had built models of otter \[3\] and desman \[4\] distribution in the Iberian Peninsula. After switching to QGIS-GRASS, I analysed how those models behaved when downscaled to a finer resolution \[5\]. Another previous work on biogeographic relationships between Iberian lynx and rabbit \[6\] had a follow-up after I switched to QGIS-GRASS \[7\]. Not only did I not have any problems with the migration of the data and previous results: I also found it much easier to do the things I wanted to do with the new software, and was able to do extra analyses which I could not have done with the programs I used before.
+Comecei a usar ambos os programas imediatamente após o curso. Não só iniciei todo o meu novo trabalho de SIG com QGIS/GRASS \[p.ex. 1, 2\], como também realizei análises de acompanhamento de trabalhos anteriores que tinha feito com software comercial. Por exemplo, construí modelos de distribuição de lontras \[3\] e desmãs \[4\] na Península Ibérica. Após mudar para o QGIS-GRASS, analisei o comportamento desses modelos quando redimensionados para uma resolução mais fina \[5\]. Outro trabalho anterior sobre as relações biogeográficas entre o lince-ibérico e o coelho \[6\] teve um acompanhamento depois que mudei para o QGIS-GRASS \[7\]. Não só não tive quaisquer problemas com a migração dos dados e resultados anteriores, como também achei muito mais fácil fazer o que pretendia com o novo software, podendo realizar análises adicionais que não conseguiria fazer com os programas que utilizava anteriormente.
 
 <figure>
 <img src="../images/portugal_evora2.png" alt="portugal_evora2.png" />
-<figcaption>Environmental suitability for the Pyrenean desman (Galemys pyrenaicus) together with presence, absence, and random points in north Catalonia (Spain).</figcaption>
+<figcaption>Adequabilidade ambiental para o desmã-dos-pireneus (Galemys pyrenaicus) juntamente com pontos de presença, ausência e aleatórios no norte da Catalunha (Espanha).</figcaption>
 </figure>
 
 ## Conclusão
@@ -50,7 +50,7 @@ No geral, a mudança para o QGIS / GRASS trouxe-me vantagens. Agora posso trabal
 ## Autor
 <figure>
 <img src="../images/portugal_evoraaut.png" class="align-left" height="200" alt="portugal_evoraaut.png" />
-<figcaption>A Márcia Barbosa</figcaption>
+<figcaption>A. Márcia Barbosa</figcaption>
 </figure>
 
 Este artigo foi contribuído em Julho de 2010 pela A. Márcia Barbosa. Ela é uma investigadora de pós-doutorado no Colégio Imperial de Londres (Reino Unido) e Universidade de Évora (Portugal).

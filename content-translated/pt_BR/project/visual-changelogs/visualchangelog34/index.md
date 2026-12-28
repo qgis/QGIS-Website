@@ -4,23 +4,23 @@ draft: false
 releaseDate: '2018-10-26'
 section: projeto
 sidebar: true
-title: Changelog for QGIS 3.4
+title: Registro de alterações para o QGIS 3.4
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.4{#changelog34 }
+# Registro de alterações para o QGIS 3.4{#changelog34 }
 ![image0](images/entries/splash34vs.webp)
 
-Release date: 2018-10-26
+Data de lançamento: 26-10-2018
 
-The first long-term release (LTR) of QGIS 3. QGIS 3.4 just released. After five consolidation point releases (3.4.5) it will replace the previous LTR in the package repositories in February 2019 (see [release schedule]({{< ref "resources/roadmap#release-schedule" >}})). This is a giant leap forward for the project - our first Long Term Release based on the 3.x platform. For users moving over from the 2.18 LTR there is a huge list of new features and impactful changes in this new LTR version. Please bear in mind that 3.x plugins are incompatible with 2.x plugins so review your plugin usage carefully - and if possible help to migrate old plugins to the new platform. If you have not already done so, take a look at the changelogs from [Version 3.0](../visualchangelog30) and [Version 3.2](../visualchangelog32) to understand the full scope of changes in the 3.4 release.
+O primeiro lançamento de longa duração (LTR) do QGIS 3. O QGIS 3.4 acaba de ser lançado. Após cinco lançamentos de pontos de consolidação (3.4.5), ele substituirá o LTR anterior nos repositórios de pacotes em fevereiro de 2019 (consulte o [cronograma de lançamento]({{< ref "resources/roadmap#release-schedule" >}})). Este é um salto gigante para o projeto - nosso primeiro lançamento de longa duração baseado na plataforma 3.x. Para os usuários que estão migrando do LTR 2.18, há uma enorme lista de novos recursos e alterações impactantes nesta nova versão LTR. Tenha em mente que os complementos 3.x são incompatíveis com os complementos 2.x, portanto, analise o uso dos seus complementos com cuidado e, se possível, ajude a migrar complementos antigos para a nova plataforma. Se ainda não o fez, dê uma olhada nos registros de alterações da [Versão 3.0](../visualchangelog30) e da [Versão 3.2](../visualchangelog32) para entender todo o escopo das alterações no lançamento 3.4.
 
 **Agradecimentos**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Gostaríamos de agradecer aos desenvolvedores, documentadores, testadores e a todas as muitas pessoas que doam seu tempo e esforço (ou financiam pessoas para fazê-lo). Da comunidade QGIS, esperamos que você aproveite este lançamento! Se você deseja doar tempo, dinheiro ou se envolver de outra forma para tornar o QGIS ainda mais incrível, visite [qgis.org](https://qgis.org) e dê uma mãozinha!
 
-QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list]({{< ref "/funding/donate/donors.md" >}}). If you would like to become an official sustaining member, please visit [our sustaining members page]({{< ref "/funding/membership.md" >}}) for details. Supporting QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current supporters is provided below - our very great thank you to all of our supporters!
+O QGIS é apoiado por doadores e membros mantenedores. Uma lista atual de doadores que fizeram contribuições financeiras grandes e pequenas para o projeto pode ser vista em nossa [lista de doadores]({{< ref "/funding/donate/donors.md" >}}). Se você gostaria de se tornar um membro mantenedor oficial, visite [nossa página de membros mantenedores]({{< ref "/funding/membership.md" >}}) para obter detalhes. O apoio ao QGIS nos ajuda a financiar nossas reuniões semestrais de desenvolvedores, manter a infraestrutura do projeto e financiar os esforços de correção de bugs. Uma lista completa de apoiadores atuais é fornecida abaixo - nosso muito obrigado a todos os nossos apoiadores!
 
 {{<fund type="active" >}}
 
@@ -30,523 +30,523 @@ QGIS é um software livre e você não tem obrigação de pagar nada para usa-l�
 
 {{<table-of-contents >}}
 ## Geral
-### Feature: Flatpak
-QGIS is now available as a flatpak application on [flathub](https://flathub.org/apps/search/qgis) Flatpak (formerly xdg-app) is a software utility for software deployment, package management, and application virtualization for Linux desktop computers. It allows users to install different QGIS versions on linux without having to recompile or use Docker. It is a full package with all libraries included, and it uses its own user profile locations. So you\'ll need some disk space and new habits working with flatpak, but it rocks!
+### Recurso: Flatpak
+O QGIS agora está disponível como um aplicativo Flatpak no [flathub](https://flathub.org/apps/search/qgis). O Flatpak (antigo xdg-app) é um utilitário de software para implantação de software, gerenciamento de pacotes e virtualização de aplicações para computadores de desktop Linux. Ele permite que os usuários instalem diferentes versões do QGIS no Linux sem precisar recompilar ou usar o Docker. É um pacote completo com todas as bibliotecas incluídas e usa seus próprios locais de perfil de usuário. Portanto, você precisará de algum espaço em disco e novos hábitos ao trabalhar com o Flatpak, mas é excelente!
 
 [![image28](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)](images/entries/48295bdab734a17ef03ea6bacf182708618e0980.webp)
 
-This feature was funded by [Aleix Pol](https://github.com/aleixpol)
+Este recurso foi financiado por [Aleix Pol](https://github.com/aleixpol)
 
-This feature was developed by [Aleix Pol](https://github.com/aleixpol)
-### Feature: SVG files can be embedded in projects and symbols
-Allows SVG images for symbology, labels, etc to be directly embedded inside a project file (or QML style, or QPT print template!) by encoding the svg as a standard base64 string.
+Este recurso foi desenvolvido por [Aleix Pol](https://github.com/aleixpol)
+### Recurso: Arquivos SVG podem ser embutidos em projetos e símbolos
+Permite que imagens SVG para simbologia, etiquetas, etc., sejam embutidas diretamente dentro de um arquivo de projeto (ou estilo QML, ou modelo de impressão QPT!) codificando o SVG como uma string base64 padrão.
 
-Additionally, embeded files can be extracted from projects and symbols and saved back to disk based SVG files.
+Além disso, arquivos embutidos podem ser extraídos de projetos e símbolos e salvos de volta em arquivos SVG baseados em disco.
 
-This feature was funded by [SMEC/SJ](http://smec.com)
+Este recurso foi financiado por [SMEC/SJ](http://smec.com)
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: OpenCL based acceleration
-This feature was funded by [QGIS.org](https://qgis.org)
+Esta funcionalidade foi desenvolvida por [Nyall Dawson](https://north-road.com)
+### Recurso: Aceleração baseada em OpenCL
+Este recurso foi financiado por [QGIS.org](https://qgis.org)
 
-This feature was developed by [Alessandro Pasotti](https://qgis.org)
+Este recurso foi desenvolvido por [Alessandro Pasotti](https://qgis.org)
 ## Expressões
 ### Recurso: novas variáveis e funções para expressões
-Many new expression functions have been added in QGIS 3.4. These include many handy functions for working with and manipulating arrays and maps (dictionary) objects.
-- **json_to_map**: Converts a JSON encoded string value to a map (dictionary) type object
-- **map_to_json**: Converts a map (dictionary) type object to a JSON encoded string value
-- **hstore_to_map**: Converts a hstore value to a map (dictionary) type object
-- **map_to_hstore**: Converts a map (dictionary) type object to a hstore value
-- **array_foreach** : Loops over an array and executes an expression on each item in the array, returning a new array containing each calculated value
-- **array_filter** : Filters an array according to an expression
-- **raster_value**: Returns a value sampled from a raster layer at a specified point
-- **to_dms**: Converts a numeric value to a Degrees, Minutes, Seconds formatted string
-- **to_dm**: Converts a numeric value to a Degrees, Minutes formatted string
-- **line_substring**: Returns the portion of a line (or curve) geometry which falls between the specified start and end distances (measured from the beginning of the line). Z and M values are linearly interpolated from existing values.
-- **generate_series(start,stop,step)**: Creates an array containing a sequence of numbers.
+Muitas novas funções de expressão foram adicionadas no QGIS 3.4. Elas incluem várias funções úteis para trabalhar e manipular matrizes e objetos de mapas (dicionários).
+- **json_to_map**: Converte um valor de string codificado em JSON em um objeto do tipo mapa (dicionário)
+- **map_to_json**: Converte um objeto do tipo mapa (dicionário) em um valor de string codificado em JSON
+- **hstore_to_map**: Converte um valor hstore em um objeto do tipo mapa (dicionário)
+- **map_to_hstore**: Converte um objeto do tipo mapa (dicionário) em um valor hstore
+- **array_foreach**: Percorre uma matriz e executa uma expressão em cada item da matriz, retornando uma nova matriz contendo cada valor calculado
+- **array_filter**: Filtra uma matriz de acordo com uma expressão
+- **raster_value**: Retorna um valor amostrado de uma camada raster em um ponto especificado
+- **to_dms**: Converte um valor numérico em uma string formatada em Graus, Minutos, Segundos
+- **to_dm**: Converte um valor numérico em uma string formatada em Graus, Minutos
+- **line_substring**: Retorna a porção de uma geometria de linha (ou curva) que cai entre as distâncias inicial e final especificadas (medidas a partir do início da linha). Os valores Z e M são interpolados linearmente a partir dos valores existentes.
+- **generate_series(start,stop,step)**: Cria um array contendo uma sequência de números.
 
-Additionally, some new variables have also been made available for use within QGIS expressions:
-- **\@canvas_cursor_point**: Contains a point value representing the current position of the mouse cursor within the main map canvas
-- **\@map_layers**: Contains an array of all layers which are visible within the map
-- **\@map_layer_ids**: Contains an array of all layer IDs for layers visible within the map
+Adicionalmente, algumas novas variáveis também foram disponibilizadas para uso em expressões do QGIS:
+- **\@canvas_cursor_point**: Contém um valor de ponto representando a posição atual do cursor do mouse dentro da tela principal do mapa
+- **\@map_layers**: Contém um array de todas as camadas que estão visíveis no mapa
+- **\@map_layer_ids**: Contém um array de todos os IDs de camadas para as camadas visíveis no mapa
 
 [![image2](images/entries/ced45b9dd1f58c80aef504344f515a28e33e9e4a.webp)](images/entries/ced45b9dd1f58c80aef504344f515a28e33e9e4a.webp)
 
-This feature was developed by [Etienne Trimaille, Matteo Ghetta, Matthias Kuhn, Mathieu Pellerin, Nyall Dawson](https://qgis.org)
-### Feature: Code completion for expression builder
-Autocompletion for code in the expression editor.
-- Variables, function names and field names are proposed and inserted automatically when writing expressions
-- Function parameters are shown while filling them
+Este recurso foi desenvolvido por [Etienne Trimaille, Matteo Ghetta, Matthias Kuhn, Mathieu Pellerin, Nyall Dawson](https://qgis.org)
+### Recurso: Conclusão de código para o construtor de expressões
+Autocompletação de código no editor de expressões.
+- Variáveis, nomes de funções e nomes de campos são propostos e inseridos automaticamente ao escrever expressões
+- Os parâmetros da função são mostrados enquanto são preenchidos
 
 [![image3](images/entries/df385d837684dcb42633c66b5c566925803f3406.gif)](images/entries/df385d837684dcb42633c66b5c566925803f3406.gif)
 
-This feature was funded by [OPENGIS.ch](https://www.opengis.ch/)
+Este recurso foi financiado por [OPENGIS.ch](https://www.opengis.ch/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch/)
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch/)
 ## Ferramentas de mapa
-### Feature: Identify or select features based on existing polygon
-Often it is useful to select/identify features that are covered by an existing polygon. For this, users can use \"Select Features by Polygon\" and \"Identify Features by Polygon\" tools, but it was necessary to manually trace the polygon of interest. This new feature allows user to right click on the map and pick an existing polygon feature at that location from popup menu - that polygon will be used as input for selection or identification.
+### Recurso: Identificar ou selecionar feições com base em um polígono existente
+Muitas vezes é útil selecionar/identificar feições que estão cobertas por um polígono existente. Para isso, os usuários podem usar as ferramentas \"Selecionar Feições por Polígono\" e \"Identificar Feições por Polígono\", mas era necessário traçar manualmente o polígono de interesse. Este novo recurso permite ao usuário clicar com o botão direito no mapa e escolher uma feição de polígono existente nessa localização no menu pop-up - esse polígono será usado como entrada para seleção ou identificação.
 
 [![image4](images/entries/ee07ddaa42114f923a4fae5429bd8d2f93e66ce5.webp)](images/entries/ee07ddaa42114f923a4fae5429bd8d2f93e66ce5.webp)
 
 Este recurso foi financiado por Leicestershire County Council
 
-This feature was developed by [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+Este recurso foi desenvolvido por [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ## Interfaçe de usuário
-### Feature: Auto selection of exported files in file manager
-Whenever a message bar item links to a created file (e.g. after exporting a layout or map layer), the link will now directly open the folder containing this file within the operating system file browser AND pre-select the created file. It\'s a super-handy shortcut speeding up file operations after an export from QGIS!
+### Recurso: Seleção automática de arquivos exportados no gerenciador de arquivos
+Sempre que um item da barra de mensagens estiver vinculado a um arquivo criado (p.ex. após exportar um layout ou camada de mapa), o link agora abrirá diretamente a pasta contendo este arquivo no navegador de arquivos do sistema operacional E pré-selecionará o arquivo criado. É um atalho super útil que acelera as operações de arquivo após uma exportação do QGIS!
 
 [![image5](images/entries/0ccd6bdae5b0df6d65c259ef08f38032fe4ee34f.gif)](images/entries/0ccd6bdae5b0df6d65c259ef08f38032fe4ee34f.gif)
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New \"Open Directory\" option for disabled welcome page projects
-This new option in the right-click context menu for disabled entries on the welcome page allows users to open the closest existing path to the original project location in their file manager, to hopefully help them re-locate missing/moved/renamed projects.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Nova opção \"Abrir Diretório\" para projetos desativados na página de boas-vindas
+Esta nova opção no menu de contexto do botão direito para entradas desativadas na página de boas-vindas permite que os usuários abram o caminho existente mais próximo da localização original do projeto em seu gerenciador de arquivos, para com sorte ajudá-los a localizar novamente projetos ausentes/movidos/renomeados.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: UX Improvements for Temporary Scratch Layers
-Temporary Scratch Layers in QGIS can be very handy when a \"throw-away\" layer is needed, such as when pre-processing data in multiple steps. However, they can be a trap for uniformed users who may not realise that the contents of the layer will be permanently lost when the current QGIS project is closed. Accordingly, a new indicator icon has been added which shows up next to any temporary scratch layers in the layer tree, making it immediately clear which layers are temporary only.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Melhorias de UX para Camadas Temporárias de Rascunho
+As Camadas Temporárias de Rascunho no QGIS podem ser muito úteis quando uma camada \"descartável\" é necessária, como ao pré-processar dados em várias etapas. No entanto, elas podem ser uma armadilha para usuários desinformados que podem não perceber que o conteúdo da camada será perdido permanentemente quando o projeto atual do QGIS for fechado. Consequentemente, um novo ícone indicador foi adicionado, o qual aparece ao lado de quaisquer camadas temporárias de rascunho na árvore de camadas, tornando imediatamente claro quais camadas são apenas temporárias.
 
-It\'s also much easier to transition these temporary layers to permanent disk-based formats. You can either click the new indicator icon or select \"Make Permanent\" from the layer context menu. QGIS will then prompt for a location to save the temporary layer to, then replaces it in place (keeping the same layer ID, style, form settings, etc).
+Também é muito mais fácil fazer a transição dessas camadas temporárias para formatos permanentes baseados em disco. Você pode clicar no novo ícone indicador ou selecionar \"Tornar Permanente\" no menu de contexto da camada. O QGIS então solicitará um local para salvar a camada temporária e, em seguida, a substituirá no mesmo lugar (mantendo o mesmo ID de camada, estilo, configurações de formulário, etc.).
 
 [![image6](images/entries/135600d5ba3c15dd0b4b6386cdd5cbf5a59ce3c2.webp)](images/entries/135600d5ba3c15dd0b4b6386cdd5cbf5a59ce3c2.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Task manager improvements
-The QGIS task manager widget (shown in the status bar whenever a background task is running) now shows an estimated time remaining and completion time for long-running background tasks. This Estimated Time of Arrival is calculated using a simple linear interpolation based on the task\'s elapsed time and current progress, and allows users to know whether they\'ve only got time to make an instance coffee in the office kitchen or walk round the block for a proper barista made coffee before that long processing task completes\...
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Melhorias no gerenciador de tarefas
+O elemento do gerenciador de tarefas do QGIS (mostrado na barra de status sempre que uma tarefa em segundo plano está sendo executada) agora mostra um tempo restante estimado e o tempo de conclusão para tarefas demoradas em segundo plano. Este Tempo Estimado de Chegada é calculado usando uma interpolação linear simples com base no tempo decorrido e no progresso atual da tarefa, permitindo que os usuários saibam se têm tempo apenas para tomar um café instantâneo na cozinha do escritório ou dar uma volta no quarteirão para tomar um café adequado feito por um barista antes que essa longa tarefa de processamento seja concluída...
 
-Additionally, QGIS uses the standard operating system progress reporting mechanisms on more platforms and occasions in QGIS 3.4. Some long running tasks (which don\'t run in the background) such as atlas exports now show their progress via the operating system mechanism, and throw up handy completion notifications.
+Adicionalmente, o QGIS usa os mecanismos padrão de relatório de progresso do sistema operacional em mais plataformas e ocasiões no QGIS 3.4. Algumas tarefas de longa duração (que não são executadas em segundo plano), como exportações de atlas, agora mostram seu progresso por meio do mecanismo do sistema operacional e exibem notificações de conclusão úteis.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Hyperlinks to local vector & raster datasets in the information panel
-For local vector and raster datasets, the Information tab within the layer properties dialog now features source file path hyperlinks. Upon clicking on the hyperlink, the system\'s file navigator will open and automatically highlight the dataset.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Hiperlinks para conjuntos de dados vetoriais e rasters locais no painel de informações
+Para conjuntos de dados vetoriais e rasters locais, a aba Informações dentro do Diálogo de propriedades da camada agora apresenta hiperlinks de caminho de arquivo de origem. Ao clicar no hiperlink, o navegador de arquivos do sistema será aberto e destacará automaticamente o conjunto de dados.
 
 [![image7](images/entries/6891c502c6506b88398e9bfb3e266598823c5765.webp)](images/entries/6891c502c6506b88398e9bfb3e266598823c5765.webp)
 
-This feature was funded by [iMhere Asia](https://www.imhere-asia.com/)
+Este recurso foi financiado por [iMhere Asia](https://www.imhere-asia.com/)
 
-This feature was developed by [Mathieu Pellerin](https://www.imhere-asia.com/)
-### Feature: Style manager improvements
-The QGIS Style Manager dialog (which allows users to setup and manage their own libraries of symbols and color ramps) now opens non-modally, so it can now be used alongside the main QGIS window (just like the Layout Manager dialog and Print Layout Designer windows).
+Este recurso foi desenvolvido por [Mathieu Pellerin](https://www.imhere-asia.com/)
+### Recurso: Melhorias no gerenciador de estilos
+O Diálogo do Gerenciador de Estilos do QGIS (que permite aos usuários configurar e gerenciar suas próprias bibliotecas de símbolos e gradientes de cores) agora abre de forma não modal, para que possa ser usado junto com a janela principal do QGIS (assim como o diálogo do Gerenciador de Layouts e as janelas do Designer de Layout de Impressão).
 
-We\'ve also improved the preview of symbols within the Layer Styling dock, adding a toggle to switch between a large icon view and a detailed list view of symbols. Hovering over symbols (and colors!) now shows a large preview of the symbol. Finally, we\'ve made symbol lists more hi-dpi friendly.
+Também melhoramos a pré-visualização de símbolos dentro do painel Estilização de Camadas, adicionando um botão de alternância para alternar entre uma visualização de ícone grande e uma visualização de lista detalhada de símbolos. Passar o cursor sobre símbolos (e cores!) agora mostra uma pré-visualização grande do símbolo. Por fim, tornamos as listas de símbolos mais amigáveis a telas de alta DPI.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Polished browser panel interface and experience
-Tons of work was done for this release to improve the user interface and experience of the browser panel including HiDPI fixes, compressed vector/raster dataset improvements, and a refreshed icon set.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Interface e experiência polidas para o painel de navegação
+Muito trabalho foi feito para este lançamento para melhorar a interface de usuário e a experiência do painel de navegação, incluindo correções de HiDPI, melhorias em conjuntos de dados vetoriais/rasters compactados e um conjunto de ícones atualizado.
 
-Functionality has also been added, including the ability to create a new directory directly from the browser context menu. The browser also now shows a more complete range of options for SQL Server connections, matching those options which were already available for other database connections.
+A funcionalidade também foi adicionada, incluindo a capacidade de criar um novo diretório diretamente a partir do menu de contexto do navegador. O navegador agora também mostra uma gama mais completa de opções para conexões do SQL Server, correspondendo àquelas opções que já estavam disponíveis para outras conexões de banco de dados.
 
 [![image8](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)
 
 Este recurso foi desenvolvido por Mathieu Pellerin (iMHere Asia), Nyall Dawson (North Road)
-### Feature: QML chart and drawings widget
-A new type of vector layer form widget for showing graphically appealing and interactive items like charts or technical drawings on the attribute form has been added in QGIS 3.4. The widget sports a flexible configuration, including example templates and expression support.
+### Recurso: Elemento de gráfico e desenhos QML
+Um novo tipo de elemento de formulário de camada vetorial para exibir itens graficamente atraentes e interativos, como gráficos ou desenhos técnicos no formulário de atributos, foi adicionado no QGIS 3.4. O elemento possui uma configuração flexível, incluindo modelos de exemplo e suporte a expressões.
 
 [![image9](images/entries/1bc81f284db61667934e9a7e0969303f59fe06d2.gif)](images/entries/1bc81f284db61667934e9a7e0969303f59fe06d2.gif)
 
-This feature was funded by [QGIS Project](https://qgis.org/)
+Este recurso foi financiado por [Projeto QGIS](https://qgis.org/)
 
-This feature was developed by [David Signer and Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+Este recurso foi desenvolvido por [David Signer e Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
 ## Simbologia
-### Feature: Mesh layer styling
-- Adding datasets to mesh layer from properties panel
-- Information and source panel in properties panel
-- Selection of active dataset (properties or styling panel)
-- Styling of contours/scalars (properties or styling panel)
-- Styling of mesh frame (properties or styling panel)
-- Styling of vector arrows (properties or styling panel)
+### Recurso: Estilização de camada de malha
+- Adicionando conjuntos de dados à camada de malha a partir do painel de propriedades
+- Painel de informações e fonte no painel de propriedades
+- Seleção do conjunto de dados ativo (painel de propriedades ou de estilização)
+- Estilização de contornos/escalares (painel de propriedades ou de estilização)
+- Estilização da moldura de malha (painel de propriedades ou de estilização)
+- Estilização de setas vetoriais (painel de propriedades ou de estilização)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Este recurso foi financiado por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
-### Feature: Classify symmetric in graduated renderer
-This feature was funded by <https://github.com/pierreloicq>
+Este recurso foi desenvolvido por [Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
+### Recurso: Classificar simetricamente no renderizador graduado
+Este recurso foi financiado por <https://github.com/pierreloicq>
 
-This feature was developed by <https://github.com/pierreloicq>
-### Feature: Partial QML export and import
-When exporting and importing styles to and from `.qml` files it is now possible to select a subset of sections. This allows to save and restore parts of a layer configuration while omitting others. For example, it\'s possible to export only the symbology of a layer and when importing this QML style file into a layer, any configuration on the forms and widgets or other properties are unaffected. It is also possible to only handle single sections of a style when using copy/paste.
+Este recurso foi desenvolvido por <https://github.com/pierreloicq>
+### Recurso: Exportação e importação parcial de QML
+Ao exportar e importar estilos para e de arquivos `.qml`, agora é possível selecionar um subconjunto de seções. Isso permite salvar e restaurar partes de uma configuração de camada enquanto omite outras. Por exemplo, é possível exportar apenas a simbologia de uma camada e, ao importar esse arquivo de estilo QML para uma camada, qualquer configuração nos formulários e widgets ou outras propriedades não será afetada. Também é possível manipular apenas seções individuais de um estilo ao usar copiar/colar.
 
 [![image10](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)
 
-This feature was funded by [qwat group](http://qwat.org/)
+Este recurso foi financiado pelo [grupo qwat](http://qwat.org/)
 
-This feature was developed by [Denis Rouzaud (OPENGIS.ch GmbH)](https://www.opengis.ch)
+Este recurso foi desenvolvido por [Denis Rouzaud (OPENGIS.ch GmbH)](https://www.opengis.ch)
 ## Digitalização
-### Feature: GPS tracking improvements
-QGIS 3.4 extends the inbuilt GPS tracking support, adding \"acquisition interval\" and \"distance threshold\" parameters. These options can be used to keep the cursor stationary when the receiver is in static conditions.
+### Recurso: Melhorias no rastreamento de GPS
+O QGIS 3.4 estende o suporte integrado de rastreamento GPS, adicionando os parâmetros "intervalo de aquisição" e "limite de distância". Essas opções podem ser usadas para manter o cursor estacionário quando o receptor estiver em condições estáticas.
 
-This feature was funded by [Andrea Rossi](https://github.com/rossia)
+Este recurso foi financiado por [Andrea Rossi](https://github.com/rossia)
 
-This feature was developed by [Andrea Rossi](https://github.com/rossia)
-### Feature: More angle choices in advanced digitizing dock
-Options were added to allowing snapping to 5/10/15/18/22.5 degrees while in construction mode.
+Este recurso foi desenvolvido por [Andrea Rossi](https://github.com/rossia)
+### Recurso: Mais opções de ângulo no painel de vetorização avançada
+Foram adicionadas opções para permitir o encaixe a 5/10/15/18/22,5 graus durante o modo de construção.
 
 [![image11](images/entries/7c32c14544fb2f45646ea03f794e5124b4d4f9be.webp)](images/entries/7c32c14544fb2f45646ea03f794e5124b4d4f9be.webp)
 
-This feature was funded by [lbartoletti](https://github.com/lbartoletti)
+Este recurso foi financiado por [lbartoletti](https://github.com/lbartoletti)
 
-This feature was developed by [lbartoletti](https://github.com/lbartoletti)
-### Feature: Vertex tool can work on the current layer only
-The new vertex is a lot more productive now. It can move vertices of all editable layers at once, which is great to preserve cross layers topology. However in many cases, many of us don\'t want to modify all layers at once. We added a variation of the vertex map tool just for that.
+Este recurso foi desenvolvido por [lbartoletti](https://github.com/lbartoletti)
+### Recurso: A ferramenta de vértice pode funcionar apenas na camada atual
+A nova ferramenta de vértice está muito mais produtiva agora. Ela pode mover vértices de todas as camadas editáveis de uma vez, o que é ótimo para preservar a topologia entre camadas. No entanto, em muitos casos, muitos de nós não queremos modificar todas as camadas de uma vez. Adicionamos uma variação da ferramenta de mapa de vértice justamente para isso.
 
 [![image12](images/entries/7c03fe883ce1558385fdc922797ab3a7342136d0.webp)](images/entries/7c03fe883ce1558385fdc922797ab3a7342136d0.webp)
 
-This feature was funded by [Oslandia](https://oslandia.com)
+Este recurso foi financiado por [Oslandia](https://oslandia.com)
 
-This feature was developed by [Paul Blottiere (Oslandia)](https://oslandia.com/en/home-en/)
-### Feature: Add reverse line maptools
-A long awaited feature ! No more external plugin or algorithm to reverse a line\'s direction!
+Este recurso foi desenvolvido por [Paul Blottière (Oslandia)](https://oslandia.com/en/home-en/)
+### Recurso: Adicionar ferramentas de mapa para inverter linhas
+Um recurso há muito esperado! Chega de complementos ou algoritmos externos para inverter a direção de uma linha!
 
 [![image13](images/entries/988902221b0384cd96f880633f9d822faaad6903.webp)](images/entries/988902221b0384cd96f880633f9d822faaad6903.webp)
 
-This feature was funded by [OSLANDIA](https://oslandia.com)
+Este recurso foi financiado pela [OSLANDIA](https://oslandia.com)
 
-This feature was developed by [Loïc Bartoletti](https://github.com/lbartoletti)
-### Feature: Geometry Precision
-Vector layers have a precision configuration option. The precision defines how accurate the location of nodes should be saved. Each node of new or edited geometries is snapped to a grid of this resolution. While digitizing, the grid is shown to guide the user.
+Este recurso foi desenvolvido por [Loïc Bartoletti](https://github.com/lbartoletti)
+### Recurso: Precisão de geometria
+As camadas vetoriais possuem uma opção de configuração de precisão. A precisão define quão precisa a localização dos nós deve ser salva. Cada nó de geometrias novas ou editadas é encaixado em uma grade dessa resolução. Durante a vetorização, a grade é exibida para orientar o usuário.
 
 [![image14](images/entries/4dc31694598d9c507be8ed1110c0c4a494b997ec.gif)](images/entries/4dc31694598d9c507be8ed1110c0c4a494b997ec.gif)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Este recurso foi financiado pelo [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: Automatically remove duplicate nodes
-When adding or editing geometries on a vector layer, QGIS can automatically remove duplicate nodes from geometries. This option is configurable in the digitizing tab of vector layers.
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+### Recurso: Remover nós duplicados automaticamente
+Ao adicionar ou editar geometrias em uma camada vetorial, o QGIS pode remover automaticamente nós duplicados das geometrias. Esta opção é configurável na aba de vetorização das camadas vetoriais.
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Este recurso foi financiado pelo [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: Check for geometry validity
-Each new or edited geometry can be checked for validity if this option is activated. This allows to communicate transparently to a user when there are erroneous geometries produced by the current edit session.
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+### Recurso: Verificar a validade da geometria
+Cada geometria nova ou editada pode ser verificada quanto à validade se esta opção estiver ativada. Isso permite comunicar de forma transparente ao usuário quando houver geometrias com erros produzidas pela sessão de edição atual.
 
 [![image15](images/entries/f5eee0b5a59923d41b427c9acc432b4c4f86da01.webp)](images/entries/f5eee0b5a59923d41b427c9acc432b4c4f86da01.webp)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Este recurso foi financiado pelo [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: Topology checks while editing
-Topology checks can be activated on a layer. On newly added and edited geometries, topology checks can be executed. The checks will be executed, when the layer is saved or upon a click on the topology check button on the geometry validation panel.
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+### Recurso: Verificações topológicas durante a edição
+Verificações topológicas podem ser ativadas em uma camada. Em geometrias recém-adicionadas e editadas, verificações topológicas podem ser executadas. As verificações serão executadas quando a camada for salva ou após um clique no botão de verificação topológica no painel de validação de geometria.
 
-The following checks are available:
-- Gaps
+As seguintes verificações estão disponíveis:
+- Lacunas
 - Sobrepor
-- Missing vertices on neighbouring polygons
+- Vértices ausentes em polígonos vizinhos
 
-This builds on top of the functionality of the geometry checker plugin which was implemented by [Sourcepole](https://sourcepole.ch).
+Isso se baseia na funcionalidade do complemento verificador de geometria que foi implementado pela [Sourcepole](https://sourcepole.ch).
 
 [![image16](images/entries/a706012a7afb489573f08133f5885fe5bc1a3660.gif)](images/entries/a706012a7afb489573f08133f5885fe5bc1a3660.gif)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Este recurso foi financiado pelo [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
+Este recurso foi desenvolvido por [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
 ## Gestão de dados
-### Feature: Translation of QGIS projects
-Like QGIS and the plugins, the projects are translated with the Qt translation process. Means, it makes the translation according to a Qt Compiled Translation Source File (`.qm` file). When the user opens a project, QGIS checks for a `.qm` file laying in the same folder like the `.qgs` file, having the same name like the `.qgs` file and having the language-code as postfix of the users language (the language configured in the QGIS settings). To create the translation, in the project settings, there is an option to generate the `.ts` file, that can edited by programs like Qt Linguist or Transifex.
+### Recurso: Tradução de projetos do QGIS
+Assim como o QGIS e os complementos, os projetos são traduzidos com o processo de tradução do Qt. Isso significa que ele realiza a tradução de acordo com um arquivo de origem de tradução compilado do Qt (arquivo `.qm`). Quando o usuário abre um projeto, o QGIS verifica se há um arquivo `.qm` localizado na mesma pasta do arquivo `.qgs`, com o mesmo nome do arquivo `.qgs` e com o código do idioma como sufixo do idioma do usuário (o idioma configurado nas configurações do QGIS). Para criar a tradução, nas configurações do projeto, há uma opção para gerar o arquivo `.ts`, que pode ser editado por programas como Qt Linguist ou Transifex.
 
-More information in [this blog post](https://new.opengis.ch/2018/09/11/qgis-speaks-a-lot-of-languages/)
+Mais informações nesta [postagem do blog](https://new.opengis.ch/2018/09/11/qgis-speaks-a-lot-of-languages/)
 
-This feature was funded by [QGIS Usergroup Switzerland and QGEP Project](https://www.qgis.ch/en)
+Este recurso foi financiado por [QGIS Usergroup Switzerland e QGEP Project](https://www.qgis.ch/en)
 
-This feature was developed by [David Signer (OPENGIS.ch)](https://www.opengis.ch/)
-### Feature: Switch Attribute Table dock mode on demand
-A button has been added to the Attribute Table toolbar for switching between docked and window mode on demand. Previously users had to change an option in the settings dialog and open a new table in order to switch between docked/undocked mode, but that\'s painful if you decide *after* a table is already open that you\'d like to dock/undock it\...!
+Este recurso foi desenvolvido por [David Signer (OPENGIS.ch)](https://www.opengis.ch/)
+### Recurso: Alternar o modo de encaixe da tabela de atributos sob demanda
+Um botão foi adicionado à barra de ferramentas da tabela de atributos para alternar entre o modo encaixado e o modo de janela sob demanda. Anteriormente, os usuários precisavam alterar uma opção no diálogo de configurações e abrir uma nova tabela para alternar entre o modo encaixado/não encaixado, mas isso é trabalhoso se você decidir *após* que a tabela já estiver aberta que gostaria de encaixá-la/desencaixá-la...!
 
 [![image17](images/entries/2ed512377b90aed08dc73bb7b3ea17ae5c9f4708.gif)](images/entries/2ed512377b90aed08dc73bb7b3ea17ae5c9f4708.gif)
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New locator filter to search across all layers
-A new locator filter has been added which allows users to search across *all* layers in their project, by the layer\'s display expression.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Novo filtro do localizador para pesquisar em todas as camadas
+Um novo filtro do localizador foi adicionado, o qual permite aos usuários pesquisar em *todas* as camadas do projeto pela expressão de exibição da camada.
 
-The filter can be activated by using the prefix \'af\', or by making it a default search via QGIS options -\> Locator -\> Features In All Layer. Display expressions are defined in the vector layer properties under the display tab. Individual layers can be marked as not searchable in the Project Properties dialog, under the Data Sources tab.
+O filtro pode ser ativado usando o prefixo \'af\', ou tornando-o uma pesquisa padrão através de Opções do QGIS -\> Localizador -\> Feições Em Todas As Camadas. As expressões de exibição são definidas nas propriedades da camada vetorial sob a aba de exibição. Camadas individuais podem ser marcadas como não pesquisáveis no diálogo Propriedades do Projeto, sob a aba Fontes de dados.
 
 [![image18](images/entries/0e99950042f20317f1974b5f2f999cbd9233b47c.webp)](images/entries/0e99950042f20317f1974b5f2f999cbd9233b47c.webp)
 
-This feature was funded by [Opengis.ch](https://www.opengis.ch/)
+Este recurso foi financiado por [Opengis.ch](https://www.opengis.ch/)
 
-This feature was developed by [Denis Rouzaud](https://www.opengis.ch/)
-### Feature: Non-removable (required) layers highlighted in layer tree
-A new indicator \"locked\" icon is shown for any layers marked as \"required\" within the current project. This icon gives users instant feedback that a particular layer cannot be removed from the project.
+Este recurso foi desenvolvido por [Denis Rouzaud](https://www.opengis.ch/)
+### Recurso: Camadas não removíveis (obrigatórias) destacadas na árvore de camadas
+Um novo ícone indicador de \"bloqueado\" é exibido para quaisquer camadas marcadas como \"obrigatórias\" no projeto atual. Este ícone fornece aos usuários um feedback instantâneo de que uma camada específica não pode ser removida do projeto.
 
-Required layers are configured via the Project Properties dialog, Data Sources tab.
+As camadas obrigatórias são configuradas através do diálogo Propriedades do Projeto, aba Fontes de dados.
 
 [![image19](images/entries/43cff3e927cdbacf08d61f979891030e48f9a451.webp)](images/entries/43cff3e927cdbacf08d61f979891030e48f9a451.webp)
 
-This feature was funded by [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) within ERIKUS project](https://www.arpa.piemonte.it/)
+Este recurso foi financiado por [Arpa Piemonte (Dipartimento Tematico Geologia e Dissesto) dentro do projeto ERIKUS](https://www.arpa.piemonte.it/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Append raster layer to an existing Geopackage
-When saving a raster layer to GeoPackage database, it\'s now possible to append the layer to an existing file.
+Este recurso foi desenvolvido por [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) e [Faunalia](https://www.faunalia.eu)
+### Recurso: Anexar camada raster a um GeoPackage existente
+Ao salvar uma camada raster em um banco de dados GeoPackage, agora é possível anexar a camada a um arquivo existente.
 
 [![image20](images/entries/7417555bb52774a5b522ec6d3034d6fd22077732.webp)](images/entries/7417555bb52774a5b522ec6d3034d6fd22077732.webp)
 
-This feature was funded by [Borys Jurgiel](https://github.com/borysiasty)
+Este recurso foi financiado por [Borys Jurgiel](https://github.com/borysiasty)
 
-This feature was developed by [Borys Jurgiel](https://github.com/borysiasty)
+Este recurso foi desenvolvido por [Borys Jurgiel](https://github.com/borysiasty)
 ## Formulários e Widgets
-### Feature: Drill-down (cascading) forms in QGIS Value Relation Widgets
-New functions and logic in QGIS "Value Relation Widgets", allowing the implementation of complex, dynamic filters within QGIS attribute forms. The functionality can be used to implement "drill-down" forms within QGIS, where the values available in one field depend on the values of other fields:
+### Recurso: Formulários detalhados (em cascata) em Widgets de Relação de Valores do QGIS
+Novas funções e lógica nos "Widgets de Relação de Valores" do QGIS, permitindo a implementação de filtros dinâmicos e complexos dentro de formulários de atributos do QGIS. A funcionalidade pode ser usada para implementar formulários "detalhados" no QGIS, onde os valores disponíveis em um campo dependem dos valores de outros campos:
 
 [![image21](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)
 
-This feature was funded by [QGIS community through crowd-funding](https://north-road.com/drill-down-cascading-forms/)
+Este recurso foi financiado por [Comunidade do QGIS através de financiamento coletivo](https://north-road.com/drill-down-cascading-forms/)
 
 Este recurso foi desenvolvido por Alessandro Pasotti (with North Road)
 ## Compositor de mapas
-### Feature: 3D map items
-This feature allows users to add their 3D map view to the print layout.
+### Recurso: Itens de mapa 3D
+Este recurso permite aos usuários adicionar sua vista do mapa 3D ao layout de impressão.
 
 [![image22](images/entries/413f4a9377731af02f3fe815bf3b7e70ac508d1c.webp)](images/entries/413f4a9377731af02f3fe815bf3b7e70ac508d1c.webp)
 
-This feature was funded by [QGIS community through crowd-funding](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
+Este recurso foi financiado por [Comunidade do QGIS através de financiamento coletivo](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Este recurso foi desenvolvido por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 ## Processamento
-### Feature: New \"Edit in place\" mode
-Thanks to a large number of [generous backers](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/), a crowdfunded \"edit in place\" mode was added to Processing for 3.4. When a vector layer is active and editable, this mode allows users to execute suitable algorithms directly on the features from the layer, modifying their attributes and geometries in-place. All edits are added to the layer's "edit buffer", so you can easily undo and redo the changes before saving them back to the data source.
+### Recurso: Novo modo \"Editar in-loco\"
+Graças a um grande número de [apoiadores generosos](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/), um modo \"editar in-loco\" financiado por crowdfunding foi adicionado ao Processamento no 3.4. Quando uma camada vetorial está ativa e editável, este modo permite que os usuários executem algoritmos adequados diretamente nas feições da camada, modificando seus atributos e geometrias in-loco. Todas as edições são adicionadas ao "buffer de edição" da camada, para que você possa facilmente desfazer e refazer as alterações antes de salvá-las de volta na fonte de dados.
 
-For those power users who perform frequent data edits, this functionality is also exposed via QGIS 3.0's "Locator bar" (that "type to locate" bar which sits in the bottom-left corner). Typing 'ef' ("edit features") followed by the name of the corresponding operation allows you to perform the edits directly via the keyboard. E.g.
-- Select a bunch of line features
-- Press Ctrl + K (activates the locator bar)
-- Type "ef reverse"
-- Press enter -- the selected line features will be reversed immediately!
+Para aqueles usuários avançados que realizam edições frequentes de dados, esta funcionalidade também é exposta através da "Barra de localizador" do QGIS 3.0 (aquela barra "digite para localizar" que fica no canto inferior esquerdo). Digitar 'ef' ("editar feições") seguido pelo nome da operação correspondente permite realizar as edições diretamente pelo teclado. P.ex.
+- Selecionar um conjunto de feições de linha
+- Pressione Ctrl + K (ativa a barra de localizador)
+- Digite "ef reverse"
+- Pressione Enter -- as feições de linha selecionadas serão invertidas imediatamente!
 
 [![image23](images/entries/bdfd9b4a3d367378786fd358e13c475e7fb05816.gif)](images/entries/bdfd9b4a3d367378786fd358e13c475e7fb05816.gif)
 
-This feature was funded by [Crowdfunding campaign](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/)
+Este recurso foi financiado por [Campanha de financiamento coletivo](https://north-road.com/edit-features-in-place-using-qgis-spatial-operations-campaign/)
 
-This feature was developed by [North Road](https://north-road.com)
-### Feature: Store models inside project
-Some Processing models are so intrinsically linked to the logic inside a particular project that they have no meaning (or are totally broken) outside of that project (e.g. models which rely on the presence of particular map layers, relations, etc). Accordingly, from QGIS 3.4, Processing models can be stored inside QGIS project files. Any models stored within a project are made available as soon as that project is opened. This also avoids cluttering up the \"global\" model provider with models which make no sense, and makes it easier to distribute a single project all relevant models included.
+Este recurso foi desenvolvido por [North Road](https://north-road.com)
+### Recurso: Armazenar modelos dentro do projeto
+Alguns modelos do Processamento estão tão intrinsecamente vinculados à lógica dentro de um projeto específico que não têm sentido (ou estão totalmente quebrados) fora daquele projeto (p.ex., modelos que dependem da presença de camadas de mapa específicas, relações, etc.). Consequentemente, a partir do QGIS 3.4, os modelos do Processamento podem ser armazenados dentro de arquivos de projeto do QGIS. Quaisquer modelos armazenados em um projeto são disponibilizados assim que o projeto é aberto. Isso também evita poluir o provedor de modelos \"global\" com modelos que não fazem sentido, e facilita a distribuição de um único projeto com todos os modelos relevantes incluídos.
 
-Models are stored inside projects by clicking the new \"Embed in Project\" button in the Modeler dialog toolbar. Models can be removed from a project from the model\'s right click menu in the toolbox.
+Os modelos são armazenados dentro de projetos clicando no novo botão \"Incorporar no projeto\" na barra de ferramentas do diálogo do Modelador. Os modelos podem ser removidos de um projeto a partir do menu de contexto do botão direito do mouse sobre o modelo na caixa de ferramentas.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Sample Raster Values
-A new algorithm was added for sampling raster layer values at point locations.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Amostrar valores raster
+Um novo algoritmo foi adicionado para amostrar valores de camadas raster em localizações de pontos.
 
 [![image24](images/entries/835925fb7c793d7e56a8c21a49408cd2542c973c.webp)](images/entries/835925fb7c793d7e56a8c21a49408cd2542c973c.webp)
 
-This feature was funded by [Faunalia](https://www.faunalia.eu)
+Este recurso foi financiado por [Faunalia](https://www.faunalia.eu)
 
-This feature was developed by [Matteo Ghetta (Faunalia)](https://www.faunalia.eu)
-### Feature: New \'Raster pixels to polygons\' algorithm
-This algorithm converts a raster layer into a vector layer, with a polygon feature corresponding to each pixel from the raster and a single field containing the band value from the raster.
+Este recurso foi desenvolvido por [Matteo Ghetta (Faunalia)](https://www.faunalia.eu)
+### Recurso: Novo algoritmo \'Pixels raster para polígonos\'
+Este algoritmo converte uma camada raster em uma camada vetorial, com uma feição de polígono correspondente a cada pixel do raster e um único campo contendo o valor da banda do raster.
 
-This feature was funded by [SMEC/SJ](http://smec.com)
+Este recurso foi financiado por [SMEC/SJ](http://smec.com)
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: K Means clustering algorithm
-QGIS 3.4 adds a native \"k-means clustering\" algorithm. Based on a port of PostGIS\' ST_ClusterKMeans function, this algorithm adds a new cluster ID field to a set of input features which identifies the feature\'s cluster based on a k-means clustering approach. If non-point geometries are used as input, the clustering is based off the centroid of the input geometries.
+Esta funcionalidade foi desenvolvida por [Nyall Dawson](https://north-road.com)
+### Recurso: Algoritmo de agrupamento K-Means
+O QGIS 3.4 adiciona um algoritmo nativo de \"agrupamento k-means\". Baseado em uma portabilidade da função ST_ClusterKMeans do PostGIS, este algoritmo adiciona um novo campo de ID de grupo a um conjunto de feições de entrada que identifica o grupo da feição com base em uma abordagem de agrupamento k-means. Se geometrias que não sejam de pontos forem usadas como entrada, o agrupamento será baseado no centróide das geometrias de entrada.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: dbscan spatial clustering algorithm
-This new native algorithm implements an optimised DBSCAN density based scanning cluster approach for clustering 2d point features.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: algoritmo de agrupamento espacial dbscan
+Este novo algoritmo nativo implementa uma abordagem de agrupamento de varredura baseada em densidade DBSCAN otimizada para agrupar feições de pontos 2D.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Improved algorithms
-Some miscellaneous improvements to existing Processing algorithms include:
-- The *Reverse line direction* algorithm now works with MultiLineString geometry inputs
-- *Extend lines*: support for dynamic (data defined) start and end distances was added
-- *Offset lines*: support for dynamic offset distance was added
-- The *Join by Field Value* and *Join by Location* algorithms can now optionally export unmatched records
-- *Join by Field Value* also reports counts of matched/unmatched features
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmos melhorados
+Algumas melhorias diversas para os Algoritmos de Processamento existentes incluem:
+- O algoritmo *Inverter direção da linha* agora funciona com entradas de geometria MultiLineString
+- *Estender linhas*: foi adicionado suporte para distâncias de início e fim dinâmicas (definidas por dados)
+- *Linhas de deslocamento*: foi adicionado suporte para distância de deslocamento dinâmica
+- Os algoritmos *Unir por valor de campo* e *Unir por localização* agora podem opcionalmente exportar registros não correspondidos
+- *Unir por valor de campo* também relata contagens de feições correspondidas/não correspondidas
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Filter Vertices by M and Filter Vertices by Z algorithms
-Two new algorithms were added for filtering line/polygon vertices by their M or Z values. A minimum and maximum M/Z value can be entered, and if the vertices fall outside these ranges they will be discarded from the output geometry. Both the minimum and maximum filter values can also be data defined, so can vary per feature.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmos Filtrar vértices por M e Filtrar vértices por Z
+Dois novos algoritmos foram adicionados para filtrar vértices de linha/polígono por seus valores M ou Z. Um valor M/Z mínimo e máximo pode ser inserido e, se os vértices caírem fora desses intervalos, eles serão descartados da geometria de saída. Os valores de filtro mínimo e máximo também podem ser definidos por dados, podendo variar por feição.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Array of Translated Features\" algorithm
-This new algorithm creates copies of features in a layer, by creating multiple translated (offset) versions of the feature. Each copy is displaced by a preset amount in the x/y/z/m axis.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmo \"Matriz de feições transladadas\"
+Este novo algoritmo cria cópias de feições em uma camada, criando múltiplas versões transladadas (deslocadas) da feição. Cada cópia é deslocada por uma quantidade predefinida no eixo x/y/z/m.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Array of offset (parallel) lines\" algorithm
-This new algorithm creates copies of line features in a layer, by creating multiple parallel versions of each feature. Each copy is offset by a preset distance.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmo \"Matriz de linhas de deslocamento (paralelas)\"
+Este novo algoritmo cria cópias de feições de linha em uma camada, criando múltiplas versões paralelas de cada feição. Cada cópia é deslocada por uma distância predefinida.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Choice of units for non degree/unknown distances
-When an algorithm has a distance parameter in meters/feet/etc (i.e. non-geographic distances), a combo box has been added allowing choice of the unit type.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Escolha de unidades para distâncias não em graus/desconhecidas
+Quando um algoritmo possui um parâmetro de distância em metros/pés/etc. (ou seja, distâncias não geográficas), uma caixa de combinação foi adicionada permitindo a escolha do tipo de unidade.
 
-(QGIS doesn\'t (and should **never**) expose this for distances in degrees \-- it\'s up to users in this situation to choose a suitable local projection and reproject their data to match.)
+(O QGIS não expõe (e **nunca** deve expor) isso para distâncias em graus -- cabe aos usuários nesta situação escolher uma projeção local adequada e reprojetar seus dados para corresponder.)
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: \"Drape features to z/m\" algorithms
-These two new algorithms can set geometry vertex z or m values to values sampled from a raster band. Values can optionally be scaled using a (data definable) scale value.
+Esta funcionalidade foi desenvolvida por [Nyall Dawson](https://north-road.com)
+### Recurso: Algoritmos \"Projetar feições para z/m\"
+Estes dois novos algoritmos podem definir valores z ou m de vértices de geometria para valores amostrados de uma banda raster. Os valores podem opcionalmente ser dimensionados usando um valor de escala (definível por dados).
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Raster pixels to points\" algorithm
-A new \"pixels to points\" algorithm was added in QGIS 3.4, which creates a point feature at the center of every pixel. nodata pixels are skipped.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmo \"Pixels raster para pontos\"
+Um novo algoritmo \"pixels para pontos\" foi adicionado no QGIS 3.4, que cria uma feição de ponto no centro de cada pixel. Pixels sem dados (nodata) são ignorados.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: Line substring algorithm
-This new, much-requested, algorithm returns the portion of a line (or curve) which falls between the specified start and end distances (measured from the beginning of the line). Z and M values are linearly interpolated from existing values.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmo de subcadeia de linha
+Este novo algoritmo, muito solicitado, retorna a porção de uma linha (ou curva) que fica entre as distâncias inicial e final especificadas (medidas a partir do início da linha). Os valores Z e M são interpolados linearmente a partir dos valores existentes.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Interpolate point on line\" algorithm
-This new algorithm creates a point geometry interpolated at a set distance along line (or polygon boundary) geometries. Curved input geometries are fully supported. Z or M values are linearly interpolated based on existing values.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmo \"Interpolar ponto na linha\"
+Este novo algoritmo cria uma geometria de ponto interpolada a uma distância definida ao longo de geometrias de linha (ou fronteira de polígono). Geometrias de entrada curvas são totalmente suportadas. Os valores Z ou M são interpolados linearmente com base nos valores existentes.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: k-neighbour concave hull
-This feature was funded by <https://qgis.org>
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Fronteira côncava de k-vizinhança
+Este recurso foi financiado por <https://qgis.org>
 
-This feature was developed by [Detlev Neumann, Rudi von Staden](https://qgis.org)
-### Feature: Python scripts which implement algorithms now execute the algorithm on drag and drop and browser double click
-When appropriate, scripts will now launch a processing algorithm dialog upon:
-- Dragging and dropping a Python script onto the main window
-- Using the browser panel\'s right-click run script action
+Este recurso foi desenvolvido por [Detlev Neumann, Rudi von Staden](https://qgis.org)
+### Recurso: scripts Python que implementam algoritmos agora executam o algoritmo ao arrastar e soltar e no clique duplo do navegador
+Quando apropriado, os scripts agora iniciarão um diálogo de algoritmo de processamento ao:
+- Arrastar e soltar um script Python na janela principal
+- Usar a ação de executar script com o botão direito do painel de navegação
 
 [![image25](images/entries/06f359ac4e92e415c502bc5def413563b755d8e8.webp)](images/entries/06f359ac4e92e415c502bc5def413563b755d8e8.webp)
 
-This feature was funded by [iMhere Asia](https://www.imhere-asia.com/)
+Este recurso foi financiado por [iMhere Asia](https://www.imhere-asia.com/)
 
-This feature was developed by [Mathieu Pellerin](https://www.imhere-asia.com/)
-### Feature: New GDAL\'s rearrange band algorithm
-A new GDAL provider \'Rearrange band\' algorithm was added to the processing toolbox. The algorithm allows to output rasters continuing a subset of a given input raster\'s bands, and offers the possibility to re-order the bands.
+Este recurso foi desenvolvido por [Mathieu Pellerin](https://www.imhere-asia.com/)
+### Recurso: Novo algoritmo de reorganização de bandas do GDAL
+Um novo algoritmo do provedor GDAL 'Rearranjar banda' foi adicionado à caixa de ferramentas de processamento. O algoritmo permite gerar rasters contendo um subconjunto de bandas de um raster de entrada fornecido, e oferece a possibilidade de reordenar as bandas.
 
 [![image26](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)
 
-This feature was funded by [iMHere Asia](https://www.imhere-asia.com/)
+Este recurso foi financiado por [iMHere Asia](https://www.imhere-asia.com/)
 
-This feature was developed by [Mathieu Pellerin](https://www.imhere-asia.com/)
-### Feature: \"Precalculated\" values for model algorithm parameters
-A new option is present for all parameters of using a \"precalculated expression\". This expression is evaluated once before the child algorithm is executed and used during the execution of that algorithm.
+Este recurso foi desenvolvido por [Mathieu Pellerin](https://www.imhere-asia.com/)
+### Recurso: Valores \"pré-calculados\" para parâmetros de algoritmo de modelo
+Uma nova opção está presente para todos os parâmetros de uso de uma \"expressão pré-calculada\". Esta expressão é avaliada uma vez antes que o algoritmo filho seja executado e usada durante a execução desse algoritmo.
 
-This feature was funded by [QGIS](https://qgis.org)
+Este recurso foi financiado por [QGIS](https://qgis.org)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: \"Categorize a layer using a style XML file\" algorithm
-This new algorithm sets a vector layer\'s renderer to a categorized renderer using matching symbols from a style database.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Algoritmo \"Categorizar uma camada usando um arquivo XML de estilo\"
+Este novo algoritmo define o renderizador de uma camada vetorial para um renderizador categorizado usando símbolos correspondentes de um banco de dados de estilo.
 
-A specified expression (or field name) is used to create categories for the renderer, with QGIS creating a category for each unique value within the layer. Each category is individually matched to the symbols which exist within the specified QGIS XML style database. Whenever a matching symbol name is found, the category\'s symbol will be set to this matched symbol.
+Uma expressão especificada (ou nome de campo) é usada para criar categorias para o renderizador, com o QGIS criando uma categoria para cada valor único dentro da camada. Cada categoria é combinada individualmente com os símbolos que existem dentro do banco de dados de estilo XML do QGIS especificado. Sempre que um nome de símbolo correspondente for encontrado, o símbolo da categoria será definido para este símbolo correspondido.
 
-The matching is case-insensitive by default, but can be made case-sensitive if required. Optionally, non-alphanumeric characters in both the category value and symbol name can be ignored while performing the match. This allows for greater tolerance when matching categories to symbols.
+A correspondência diferencia maiúsculas de minúsculas por padrão, mas pode ser configurada para diferenciar se necessário. Opcionalmente, caracteres não alfanuméricos tanto no valor da categoria quanto no nome do símbolo podem ser ignorados durante a realização da correspondência. Isso permite maior tolerância ao corresponder categorias a símbolos.
 
-If desired, tables can also be output containing lists of the categories which could not be matched to symbols, and symbols which were not matched to categories.
+Se desejado, tabelas também podem ser geradas contendo listas das categorias que não puderam ser correspondidas a símbolos, e símbolos que não foram correspondidos a categorias.
 
 [![image27](images/entries/dbf5d7f496eadfefae1bc300f763e991206fb694.webp)](images/entries/dbf5d7f496eadfefae1bc300f763e991206fb694.webp)
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New mode for Snap geometries algorithm
-The new mode \"Snap to anchor nodes (single layer only)\" makes sure that any two vertices of the vector layer are at least at distance given by the threshold value.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Novo modo para o algoritmo Aderir geometrias
+O novo modo \"Aderir aos nós de ancoragem (somente camada única)\" garante que quaisquer dois vértices da camada vetorial estejam pelo menos na distância fornecida pelo valor limite.
 
-This algorithm comes handy when doing vector overlay operations such as intersection, union or difference to prevent possible topological errors caused by numerical errors if coordinates are very close to each other. After running the algorithm some previously valid geometries may become invalid and therefore it may be useful to run Fix geometries algorithm afterwards.
+Este algoritmo é útil ao realizar operações de sobreposição vetorial, como interseção, união ou diferença, para evitar possíveis erros topológicos causados por erros numéricos se as coordenadas estiverem muito próximas umas das outras. Após executar o algoritmo, algumas geometrias anteriormente válidas podem se tornar inválidas e, portanto, pode ser útil executar o algoritmo Corrigir geometrias posteriormente.
 
-This feature was funded by [InaSAFE DFAT](https://www.dfat.gov.au/)
+Este recurso foi financiado por [InaSAFE DFAT](https://www.dfat.gov.au/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+Esta funcionalidade foi desenvolvida por [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ## Provedores de dados
-### Feature: OAuth2 authentication method plugin
-- Supports authentication code, implicit and resource owner grant flows
-- Allows for preconfigured connections, read from default locations
-- Offers caching of access token beyond QGIS restarts
-- Save/load configurations
+### Recurso: Complemento de método de autenticação OAuth2
+- Suporta fluxos de código de autenticação, concessão implícita e de proprietário de recurso
+- Permite conexões pré-configuradas, lidas a partir de locais padrão
+- Oferece cache de token de acesso além das reinicializações do QGIS
+- Salvar/carregar configurações
 
-This feature was funded by [Monsanto Company](https://monsanto.com/)
+Este recurso foi financiado por [Monsanto Company](https://monsanto.com/)
 
-This feature was developed by [Larry Shaffer, Alessandro Pasotti](https://qgis.org)
-### Feature: Mesh layer: New mesh layer format support
-Mesh layers represent data on variable size grid with extra components (e.g. time and vector). With introduction of MDAL, users can load the following formats directly in QGIS and explore all other components:
+Este recurso foi desenvolvido por [Larry Shaffer, Alessandro Pasotti](https://qgis.org)
+### Recurso: Camada de malha: Suporte a novo formato de camada de malha
+As camadas de malha representam dados em uma grade de tamanho variável com componentes extras (p.ex., tempo e vetor). Com a introdução do MDAL, os usuários podem carregar os seguintes formatos diretamente no QGIS e explorar todos os outros componentes:
 - GRIB
 - XMDF
 - Netcdf
 
 [![image29](images/entries/767a26455fb1a8ad8cab663a52832ef575954483.gif)](images/entries/767a26455fb1a8ad8cab663a52832ef575954483.gif)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
+Este recurso foi financiado por [Lutra Consulting](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: Mesh layer: add function to identify value on mesh layers
-With this API, developers can inspect mesh elements and fetch values spatially and temporally. As an example, you can create time series plot from your mesh layer.
+Este recurso foi desenvolvido por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Novo recurso: Camada de malha: adicionar função para identificar valor em camadas de malha
+Com esta API, os desenvolvedores podem inspecionar elementos da malha e buscar valores espacial e temporalmente. Como exemplo, você pode criar um gráfico de série temporal a partir da sua camada de malha.
 
 [![image30](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Este recurso foi financiado por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: Mesh layer: allow to choose different vector and scalar dataset
-A mesh layer often contains several quantities. For example a netcdf/grib can contain several meteorological quantities. Each quantity can also have multiple components. For example, wind data can contain speed (scalar) and values (grid). With this option, you can overlay scalar and grids from different quantities. In the image below, you can see temperature (grid) and wind (scalar).
+Este recurso foi desenvolvido por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Recurso: Camada de malha: permitir escolher diferentes conjuntos de dados vetoriais e escalares
+Uma camada de malha frequentemente contém várias grandezas. Por exemplo, um netcdf/grib pode conter várias grandezas meteorológicas. Cada grandeza também pode ter múltiplos componentes. Por exemplo, os dados de vento podem conter velocidade (escalar) e valores (grade). Com esta opção, você pode sobrepor escalares e grades de diferentes grandezas. Na imagem abaixo, você pode ver temperatura (grade) e vento (escalar).
 
 [![image31](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Este recurso foi financiado por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: Mesh layer: allow render vectors/arrows on the user-defined grid
-Scalar data are generated usually at the centre/corner of each mesh element. When displaying the scalar data, the arrows might look sparse and often not possible to see the general trend. With this option, arrows can be displayed on a user-defined grid. Extra scalar values will be interpolated on-the-fly and placed on the user-defined grid.
+Este recurso foi desenvolvido por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Recurso: Camada de malha: permitir renderizar vetores/setas na grade definida pelo usuário
+Os dados escalares são gerados geralmente no centro/canto de cada elemento da malha. Ao exibir os dados escalares, as setas podem parecer esparsas e frequentemente não é possível ver a tendência geral. Com esta opção, as setas podem ser exibidas em uma grade definida pelo usuário. Valores escalares extras serão interpolados em tempo real e colocados na grade definida pelo usuário.
 
 [![image32](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Este recurso foi financiado por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Feature: JSON/JSONB Type support
-The reading of PostgreSQL JSON types is supported. JSON Data can be displayed in the widgets as \"Key/Value\" (maps), as \"List\" (arrays) or as text.
+Este recurso foi desenvolvido por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+### Recurso: Suporte aos tipos JSON/JSONB
+A leitura de tipos JSON do PostgreSQL é suportada. Os dados JSON podem ser exibidos nos widgets como \"Chave/Valor\" (mapas), como \"Lista\" (matrizes) ou como texto.
 
 [![image33](images/entries/94f82c582268d7966bb1fa140893b63af207dca3.webp)](images/entries/94f82c582268d7966bb1fa140893b63af207dca3.webp)
 
-This feature was funded by [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
+Este recurso foi financiado pelo [Kanton Solothurn](https://www.so.ch/verwaltung/bau-und-justizdepartement/amt-fuer-geoinformation/)
 
-This feature was developed by [David Signer (OPENGIS.ch)](https://www.opengis.ch)
-### Feature: ESRI Token Authentication support
-Support has been added to QGIS\' Authentication system for ESRI\'s temporary token based authentication. This allows for connection to ArcGIS Feature and Map Servers via an allocated temporary token.
+Este recurso foi desenvolvido por [David Signer (OPENGIS.ch)](https://www.opengis.ch)
+### Recurso: Suporte à autenticação por token ESRI
+O suporte para autenticação baseada em token temporário da ESRI foi adicionado ao sistema de autenticação do QGIS. Isso permite a conexão com servidores de feições e mapas do ArcGIS por meio de um token temporário alocado.
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: SQL Server - Invalid geometry handling
-Recent versions of QGIS have switched to a safer approach to reading SQL Server layers, which automatically checks for geometry validity and repairs geometries when needed. This workaround is required to avoid issues with the design of SQL Server\'s geometry handling, where encountering any rows with invalid geometries can silently abort a request without returning all the features from a layer. Unfortunately, the workaround comes at a significant performance cost.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: SQL Server - Tratamento de geometria inválida
+Versões recentes do QGIS mudaram para uma abordagem mais segura para leitura de camadas do SQL Server, que verifica automaticamente a validade da geometria e repara geometrias quando necessário. Essa solução temporária é necessária para evitar problemas com o design do tratamento de geometria do SQL Server, onde encontrar quaisquer linhas com geometrias inválidas pode abortar silenciosamente uma solicitação sem retornar todas as feições de uma camada. Infelizmente, a solução temporária tem um custo de desempenho significativo.
 
-In QGIS 3.4 a new setting was added to allow users to manually turn off QGIS\' SQL Server invalid geometry handling. Turning on the \"Skip invalid geometry handling\" setting under a SQL Server connection\'s properties causes QGIS to skip all the expensive geometry validation processing, but firmly places the responsibility for ensuring that all features on the database have valid geometries back upon the user/database administrator. **This is a \"use at your own risk\" setting. Improperly enabling this option can lead to missing features and data loss.**
+No QGIS 3.4, uma nova configuração foi adicionada para permitir que os usuários desativem manualmente o tratamento de geometria inválida do SQL Server do QGIS. Ativar a configuração \"Ignorar tratamento de geometria inválida\" nas propriedades de uma conexão do SQL Server faz com que o QGIS ignore todo o processamento custoso de validação de geometria, mas coloca firmemente a responsabilidade de garantir que todas as feições no banco de dados tenham geometrias válidas de volta no usuário/administrador do banco de dados. **Esta é uma configuração de \"use por sua conta e risco\". Habilitar incorretamente esta opção pode levar a feições ausentes e perda de dados.**
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
 ## QGIS Server
-### Feature: Server Cache can be manage by plugins
-By default, QGIS Server only caches WMS GetCapabilities document in memory. With WMTS implementation, it is necessary to have a way to cache tiles. But the cache manager has not been developed to only cache tiles.
+### Recurso: O cache do Servidor pode ser gerenciado por complementos
+Por padrão, o QGIS Server armazena em cache apenas o documento WMS GetCapabilities na memória. Com a implementação do WMTS, é necessário ter uma maneira de armazenar mosaicos em cache. Mas o gerenciador de cache não foi desenvolvido apenas para armazenar mosaicos em cache.
 
-The cache manager plugin can be used to cache:
-- WMS, WFS, WCS, WMTS GetCapabilities documents
-- WFS DescribeFeatureType documents
-- WCS DescribeCoverage documents
-- WMTS GetTile images
-- WMS GetLegendGraphic images
+O complemento gerenciador de cache pode ser usado para armazenar em cache:
+- Documentos WMS, WFS, WCS, WMTS GetCapabilities
+- Documentos WFS DescribeFeatureType
+- Documentos WCS DescribeCoverage
+- Imagens WMTS GetTile
+- Imagens WMS GetLegendGraphic
 
-Here is a python cache manager class, which do not verify if the QGIS project has changed:
+Aqui está uma classe Python de gerenciador de cache, que não verifica se o projeto QGIS foi alterado:
 
     class PyServerCache(QgsServerCacheFilter):
     
@@ -656,83 +656,83 @@ Here is a python cache manager class, which do not verify if the QGIS project ha
             filelist = [f for f in os.listdir(self._tile_cache_dir) if f.endswith(".png")]
             return len(filelist) == 0
     
-And the way to add it to the QGIS Server cache manager.
+E a maneira de adicioná-lo ao gerenciador de cache do QGIS Server.
 
 `servercache = PyServerCache(server_iface) server_iface.registerServerCache(servercache, 100)`
 
-This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
+Este recurso foi financiado por [Ifremer](https://wwz.ifremer.fr/)
 
-This feature was developed by [3Liz](https://3liz.com)
-### Feature: WMTS 1.0.0 support
-QGIS Server 3.4 supports WMTS 1.0.0 OGC standard.
+Este recurso foi desenvolvido por [3Liz](https://3liz.com)
+### Recurso: Suporte ao WMTS 1.0.0
+O QGIS Server 3.4 suporta o padrão OGC WMTS 1.0.0.
 
-In QGIS project properties, the user can define:
-- which part of the project (all the project, layer groups or layers) has to be published through WMTS standard
-- the min scale of the tiles
+Nas propriedades do projeto QGIS, o usuário pode definir:
+- qual parte do projeto (todo o projeto, grupos de camadas ou camadas) deve ser publicada através do padrão WMTS
+- a escala mínima dos mosaicos
 
-QGIS Server reuse the CRS defined in the WMS for WMTS.
+O QGIS Server reutiliza o SRC definido no WMS para WMTS.
 
-To manage the tile cache, a QGIS Server plugin with a QgsServerCacheFilter class has to be installed and loaded by QGIS Server.
+Para gerenciar o cache de mosaicos, um complemento do QGIS Server com uma classe QgsServerCacheFilter deve ser instalado e carregado pelo QGIS Server.
 
 [![image34](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)](images/entries/d0d72b47494e231b98bf3169fcbe34ca22d0624d.webp)
 
-This feature was funded by [Ifremer](https://wwz.ifremer.fr/)
+Este recurso foi financiado por [Ifremer](https://wwz.ifremer.fr/)
 
-This feature was developed by [3Liz](https://3liz.com)
-### Feature: Add ability to define min. scale for WMTS
-This feature was funded by <https://github.com/rldhont>
+Este recurso foi desenvolvido por [3Liz](https://3liz.com)
+### Recurso: Adicionar a capacidade de definir a escala mínima para WMTS
+Este recurso foi financiado por <https://github.com/rldhont>
 
-This feature was developed by <https://github.com/rldhont>
-### Feature: Support QGIS Server logs to stderr
-It\'s now possible to configure QGIS Server to make it write its logs to stderr. This is done by setting the QGIS_SERVER_LOG_FILE env var to the special value \"stderr\".
+Este recurso foi desenvolvido por <https://github.com/rldhont>
+### Recurso: Suporte a logs do QGIS Server para stderr
+Agora é possível configurar o QGIS Server para gravar seus logs em stderr. Isso é feito definindo a variável de ambiente QGIS_SERVER_LOG_FILE para o valor especial \"stderr\".
 
-This feature was funded by [OSLANDIA](https://oslandia.com)
+Este recurso foi financiado pela [OSLANDIA](https://oslandia.com)
 
-This feature was developed by [Eric Lemoine](https://github.com/elemoine)
+Este recurso foi desenvolvido por [Eric Lemoine](https://github.com/elemoine)
 ## Complementos
-### Feature: Support for encrypted zips in the Plugin Manager
-Plugin Manager is now able to install plugins from local zip files even if encrypted.
+### Recurso: Suporte a arquivos zip criptografados no Gerenciador de Complementos
+O Gerenciador de Complementos agora é capaz de instalar complementos de arquivos zip locais, mesmo se criptografados.
 
 [![image35](images/entries/1bfc11325b9afa06d3196603749e1786f7922ffd.webp)](images/entries/1bfc11325b9afa06d3196603749e1786f7922ffd.webp)
 
-This feature was funded by [Borys Jurgiel](https://github.com/borysiasty)
+Este recurso foi financiado por [Borys Jurgiel](https://github.com/borysiasty)
 
-This feature was developed by [Borys Jurgiel](https://github.com/borysiasty)
-### Feature: Offline Editing GeoPackage
-With the offline editing functionality it is possible to select whether the export should create a SpatiaLite or a GeoPackage file for offline usage.
+Este recurso foi desenvolvido por [Borys Jurgiel](https://github.com/borysiasty)
+### Recurso: Edição offline em GeoPackage
+Com a funcionalidade de edição offline, é possível selecionar se a exportação deve criar um arquivo SpatiaLite ou GeoPackage para uso offline.
 
-This feature was funded by [Oester Messtechnik](https://messtechnik.ch/)
+Este recurso foi financiado por [Oester Messtechnik](https://messtechnik.ch/)
 
-This feature was developed by [David Signer (OPENGIS.ch)](https://www.opengis.ch)
+Este recurso foi desenvolvido por [David Signer (OPENGIS.ch)](https://www.opengis.ch)
 ## Programabilidade
-### Feature: QgsSpatialIndexKDBush
-A very fast static spatial index for 2D points based on a flat KD-tree, using <https://github.com/mourner/kdbush.hpp>
+### Recurso: QgsSpatialIndexKDBush
+Um índice espacial estático muito rápido para pontos 2D baseado em uma árvore KD plana, usando <https://github.com/mourner/kdbush.hpp>
 
-Compared to QgsSpatialIndex, this index: - supports single point features only (no multipoints) - is static (features cannot be added or removed from the index after construction) - is much faster! - supports true \"distance based\" searches, i.e. return all points within a radius from a search point
+Comparado ao QgsSpatialIndex, este índice: - suporta apenas feições de ponto único (sem multipontos) - é estático (feições não podem ser adicionadas ou removidas do índice após a construção) - é muito mais rápido! - suporta verdadeiras buscas \"baseadas em distância\", ou seja, retorna todos os pontos dentro de um raio a partir de um ponto de busca
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: QgsRasterDataProvider::sample method for efficient sampling of rasters at a given point
-This is an alternative to the `QgsRasterDataProvider::identify` method, which is less efficient but more powerful
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Método QgsRasterDataProvider::sample para amostragem eficiente de rasters em um dado ponto
+Esta é uma alternativa ao método `QgsRasterDataProvider::identify`, que é menos eficiente, porém mais poderoso
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: New geometry API call to return a curve substring
-New PyQGIS API has been added to make it easy to retrieve a substring from a LineString/Curve geometry:
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Nova chamada de API de geometria para retornar uma sub-curva
+Uma nova API do PyQGIS foi adicionada para facilitar a recuperação de uma sub-curva a partir de uma geometria de Polilinha/Curva:
 
 `QgsCurve::curveSubstring - Returns a new curve representing a substring of a curve, from a start distance and end distance.`
 
-If z or m values are present, the output z and m will be interpolated using the existing vertices\' z or m values. The method also handles curved geometries without loss or segmentation.
+Se valores z ou m estiverem presentes, o z e o m de saída serão interpolados usando os valores z ou m dos vértices existentes. O método também lida com geometrias curvas sem perda ou segmentação.
 
-This feature was funded by [North Road](https://north-road.com)
+Este recurso foi financiado por [North Road](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
-### Feature: sip Module API Changes
-Due to upstream changes within the PyQt/sip library, the recommended way to import this module has changed in QGIS 3.4. For maximum portability, instead of directly calling: `import sip` plugins should instead use: `from qgis.PyQt import sip` Using this newer style import will ensure that the code works correct across all platforms and remains functional in future QGIS versions.
-### Feature: Python vector data providers
-Development of the API, a sample provider and tests allowing the creation of vector data provider in pure python.
+Este recurso foi desenvolvido por [Nyall Dawson (North Road)](https://north-road.com)
+### Recurso: Alterações na API do Módulo sip
+Devido a alterações upstream na biblioteca PyQt/sip, a maneira recomendada de importar este módulo mudou no QGIS 3.4. Para portabilidade máxima, em vez de chamar diretamente: `import sip`, os complementos devem usar: `from qgis.PyQt import sip`. Usar esse estilo mais novo de importação garantirá que o código funcione corretamente em todas as plataformas e permaneça funcional em versões futuras do QGIS.
+### Recurso: Provedores de dados vetoriais em Python
+Desenvolvimento da API, um provedor de exemplo e testes permitindo a criação de provedores de dados vetoriais em Python puro.
 
 [![image36](images/entries/dbae71a0ccad069280a263fabddf3452b8165ca3.webp)](images/entries/dbae71a0ccad069280a263fabddf3452b8165ca3.webp)
 
@@ -740,53 +740,53 @@ Este recurso foi financiado por Good will
 
 Este recurso foi desenvolvido por Alessandro Pasotti
 ## Feições 3D
-### Feature: Improved navigation
-This will update camera\'s view center as the camera moves around. Before the view center would be always at the zero elevation, which means that with terrain further away from zero elevation tilting and rotation of camera would feel weird due to the center point being far away.
+### Recurso: Navegação aprimorada
+Isso atualizará o centro de visão da câmera à medida que a câmera se move. Antes, o centro de visão ficava sempre na elevação zero, o que significa que com o terreno mais distante da elevação zero, a inclinação e a rotação da câmera pareceriam estranhas devido ao ponto central estar muito distante.
 
-Allow moving camera up/down using page up/down keys
+Permitir mover a câmera para cima/para baixo usando as teclas Page Up/Page Down
 
-Move camera keeping the position with Ctrl + arrow keys / mouse
+Mover a câmera mantendo a posição com as teclas Ctrl + setas / mouse
 
 [![image37](images/entries/a1b22a29fc363ffc90be8f98a991913148164ef2.gif)](images/entries/a1b22a29fc363ffc90be8f98a991913148164ef2.gif)
 
-This feature was funded by [QGIS community through crowd-funding](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
+Este recurso foi financiado por [Comunidade do QGIS através de financiamento coletivo](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Animation
-You can create an animation based on a set of keyframes - camera positions at particular times. QGIS 3D then interpolates the camera positions/rotations in between the keyframes.
+Esta funcionalidade foi desenvolvida por [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Recurso: Animação
+Você pode criar uma animação baseada em um conjunto de quadros-chave (keyframes), que são posições da câmera em momentos específicos. O QGIS 3D então interpola as posições/rotações da câmera entre os quadros-chave.
 
-To create the keyframes, first set the scene for your map, by rotating, zooming or moving the camera. Then assign a time to the frame. There are several methods for interpolations between keyframes.
+Para criar os quadros-chave, primeiro defina a cena para o seu mapa girando, aplicando zoom ou movendo a câmera. Em seguida, atribua um tempo ao quadro. Existem vários métodos para interpolações entre quadros-chave.
 
 [![image38](images/entries/006592e0cf0245a829d451988d178c5f07ce5560.gif)](images/entries/006592e0cf0245a829d451988d178c5f07ce5560.gif)
 
-This feature was funded by [QGIS community through crowd-funding](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
+Este recurso foi financiado por [Comunidade do QGIS através de financiamento coletivo](https://www.lutraconsulting.co.uk/crowdfunding/more-qgis-3d/)
 
-This feature was developed by [Martian Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Simple rendering of 3D linestrings
-This mode of 3D line rendering will use OpenGL line rendering instead of buffering lines into polygons and rendering them as meshes.
+Este recurso foi desenvolvido por [Martian Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Recurso: Renderização simples de polilinhas 3D
+Este modo de renderização de linhas 3D usará a renderização de linhas do OpenGL em vez de tamponar linhas em polígonos e renderizá-las como malhas.
 
-The advantage is that the 3D lines do not loose their Z coordinate which is the case currently with \"ordinary\" 3D rendering after buffering.
+A vantagem é que as linhas 3D não perdem sua coordenada Z, o que atualmente acontece com a renderização 3D \"ordinária\" após o tamponamento.
 
-The disadvantage is that the lines cannot be wide (supported in Qt3D only since 5.10, but even then their rendering won\'t have nice joins/caps) and only ambient color is used from the material.
+A desvantagem é que as linhas não podem ser largas (suportado no Qt3D apenas a partir da versão 5.10, mas mesmo assim sua renderização não terá junções/extremidades bonitas) e apenas a cor ambiente é usada do material.
 
 [![image39](images/entries/d28d6a8023fa5fbd306f6b31f0545ff71112009f.webp)](images/entries/d28d6a8023fa5fbd306f6b31f0545ff71112009f.webp)
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Este recurso foi financiado por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Identification map tool for 3D views
-A new Identify Tool was introduced to 3D map. Using this tool, you can inspect features from the 3D scene.
+Esta funcionalidade foi desenvolvida por [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Recurso: Ferramenta de mapa de identificação para visões 3D
+Uma nova Ferramenta de Identificação foi introduzida no mapa 3D. Usando esta ferramenta, você pode inspecionar feições da cena 3D.
 
 [![image40](images/entries/88fc4584f5ec10e1112813c133bf40f481af9e88.gif)](images/entries/88fc4584f5ec10e1112813c133bf40f481af9e88.gif)
 
-This feature was funded by [Department of Environment, Land and Infrastructure Engineering (DIATI)](https://www.faunalia.eu/en/)
+Este recurso foi financiado pelo [Department of Environment, Land and Infrastructure Engineering (DIATI)](https://www.faunalia.eu/en/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) and [Faunalia](https://www.faunalia.eu)
-### Feature: Experimental Python API
-Some classes from QGIS 3D have been made available for Python developers. It is now possible to query or change 3D renderers of map layers and read/write properties of contained 3D symbols such as material colors. Please note that for now the API is considered as experimental, so it may change in future 3.x releases.
+Este recurso foi desenvolvido por [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk) e [Faunalia](https://www.faunalia.eu)
+### Recurso: API Python experimental
+Algumas classes do QGIS 3D foram disponibilizadas para desenvolvedores Python. Agora é possível consultar ou alterar renderizadores 3D de camadas de mapas e ler/escrever propriedades de símbolos 3D contidos, tais como cores de materiais. Observe que, por enquanto, a API é considerada experimental, portanto, pode mudar em futuras versões 3.x.
 
-This feature was funded by [Lutra Consulting](https://www.lutraconsulting.co.uk/)
+Este recurso foi financiado por [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+Esta funcionalidade foi desenvolvida por [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 
 {{<content-end >}}

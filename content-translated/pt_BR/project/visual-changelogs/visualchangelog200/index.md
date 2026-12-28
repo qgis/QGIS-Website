@@ -10,7 +10,7 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Alterações no QGIS 2.0{#changelog20 }
-Release date: 2013-09-09
+Data de lançamento: 09-09-2013
 
 {{<table-of-contents >}}
 ## Ferramentas de análise
@@ -23,7 +23,7 @@ O complemento de Mapa de calor teve inúmeros aprimoramentos e optimizações, r
 
 ![image2](images/Selection_027.png)
 ### Novidade: Suporte de processamento
-The SEXTANTE project has been ported to and incorporated into QGIS as core functionality. SEXTANTE has been renamed to \'Processing\' and introduces a new menu in QGIS from where you can access a rich toolbox of spatial analysis tools. The processing toolbox has incredibly rich functionality - with a python programming API allowing you to easily add new tools, and hooks to provide access to analysis capabilities of many popular open source tools such as GRASS, OTB, SAGA etc.
+O projeto SEXTANTE foi portado e incorporado ao QGIS como funcionalidade principal. O SEXTANTE foi renomeado para \'Processamento\' e introduz um novo menu no QGIS a partir do qual você pode acessar uma rica caixa de ferramentas de análise espacial. A caixa de ferramentas de processamento possui uma funcionalidade incrivelmente rica - com uma API de programação Python permitindo que você adicione facilmente novas ferramentas, e ganchos para fornecer acesso aos recursos de análise de muitas ferramentas populares de código aberto, como GRASS, OTB, SAGA etc.
 
 ![image3](images/Selection_028.png)
 ### Novidade: Modelador do Processamento
@@ -32,37 +32,37 @@ Uma das grandes novidades do novo Processing é a capacidade de combinar as ferr
 ![image4](images/Processing_modeler_029.png)
 ## Opções de aplicativo e projeto
 ### Novidade: Definir projeto de inicialização padrão e modelos de projeto
-With QGIS 2.0 you can specify what QGIS should do when it starts: `New Project` (legacy behaviour, starts with a blank project), `Most recent` (when you start QGIS it will load the last project you worked on), `Specific` (always load a specific project when QGIS starts). You can use the project template directory to specify where your template projects should be stored. Any project that you store in that directory will be available for use as a template when invoking the `Project --> New from template` menu.
+Com o QGIS 2.0, você pode especificar o que o QGIS deve fazer quando iniciar: `Novo projeto` (comportamento legado, inicia com um projeto em branco), `Mais recente` (quando você iniciar o QGIS, ele carregará o último projeto em que trabalhou), `Específico` (sempre carregar um projeto específico quando o QGIS iniciar). Você pode usar o diretório de modelos de projeto para especificar onde seus projetos de modelo devem ser armazenados. Qualquer projeto que você armazenar nesse diretório estará disponível para uso como modelo ao acionar o menu `Projeto --> Novo a partir do modelo`.
 
 ![image5](images/Screen_Shot_2013-09-12_at_11.23.02_PM.png)
 ### Novidade: Variáveis ​​de ambiente do sistema
-Current system environment variables can now be viewed and many configured within the application Options dialog. Useful for platforms, such as Mac, where a GUI application does not necessarily inherit the user\'s shell environment. Also useful for setting/viewing environment variables for the external tool sets controlled by the processing toolbox, e.g. SAGA, GRASS; and, for turning on debugging output for specific sections of the source code.
+As variáveis de ambiente do sistema atual agora podem ser visualizadas e muitas configuradas no diálogo Opções da aplicação. Útil para plataformas, como Mac, onde uma aplicação GUI não herda necessariamente o ambiente de shell do usuário. Também é útil para definir/visualizar variáveis de ambiente para os conjuntos de ferramentas externas controladas pela caixa de ferramentas de processamento, p.ex. SAGA, GRASS; e para ativar a saída de depuração para seções específicas do código-fonte.
 
 ![image6](images/changelog-2.0_sys-env-options.png)
 ### Novo: escalas de zoom definido
-A listing of zoom scales can now be configured for the application and optionally overridden per project. The list will show up in the `Scale` popup combo box in the main window status bar, allowing for quick access to known scales for efficiently viewing and working with the current data sources. Defined scales can be exported to an XML file that can be imported into other projects or another QGIS application.
+Uma lista de escalas de zoom agora pode ser configurada para a aplicação e, opcionalmente, substituída por projeto. A lista aparecerá na caixa de combinação suspensa `Escala` na barra de status da janela principal, permitindo acesso rápido a escalas conhecidas para visualizar e trabalhar de forma eficiente com as fontes de dados atuais. As escalas definidas podem ser exportadas para um arquivo XML que pode ser importado para outros projetos ou outra aplicação QGIS.
 
 ![image7](images/changelog-2.0_predefined-scales.png)
 ## Navegador
 ### Característica: Melhorias no painel do browser in-app
 - Os diretórios podem ser filtrados por expressões curinga ou regex
-- New `Project home` (parent directory of current project)
-- View `Properties` of the selected directory in a dialog
-- Choose which directories to `Fast scan`
-- Choose to `Add a directory` directly to `Favourites` via filesystem browse dialog
-- New `/Volumes` on Mac (hidden directory for access to external drives)
-- New `OWS` group (collation of available map server connections)
-- Open a second browser (`View -> Panels -> Browser (2)`) for drag-n-drop interactions between browser panels
+- Nova `Pasta raiz do projeto` (diretório pai do projeto atual)
+- Ver as `Propriedades` do diretório selecionado em um diálogo
+- Escolher quais diretórios devem sofrer `Varredura rápida`
+- Escolher `Adicionar um diretório` diretamente aos `Favoritos` por meio do diálogo de navegação do sistema de arquivos
+- Novos `/Volumes` no Mac (diretório oculto para acesso a unidades externas)
+- Novo grupo `OWS` (agrupamento de conexões de servidores de mapas disponíveis)
+- Abra um segundo navegador (`View -> Panels -> Browser (2)`) para interações de arrastar e soltar entre painéis do navegador
 - Agora os ícones estão classificados por tipo de grupos de cada item (sistema de arquivos, banco de dados, serviços de mapas)
-- Layer `Properties` now have better visual layout
+- As `Propriedades` da camada agora possuem melhor layout visual
 
 ![image8](images/changelog-2.0_browser.png)
 ## Provedores de dados
 ### Novidade: Fornecedor de dados  raster revisado
-The raster data provider system has been completely overhauled. One of the best new features stemming from this work is the ability to \'Layer -\> Save As\...\' to save any raster layer as a new layer. In the process you can clip, resample, and reproject the layer to a new Coordinate Reference System. You can also save a raster layer as a rendered image so if you for example have single band raster that you have applied a colour palette to, you can save the rendered layer out to a georeferenced RGB layer.
+O sistema de provedor de dados raster foi completamente reformulado. Uma das melhores novas vantagens originadas deste trabalho é a capacidade de ir em \'Camada -\> Salvar Como\...\' para salvar qualquer camada raster como uma nova camada. No processo, você pode recortar, reamostrar e reprojetar a camada para um novo Sistema de Referência de Coordenadas. Você também pode salvar uma camada raster como uma imagem renderizada; portanto, se você tiver, por exemplo, um raster de banda única ao qual aplicou uma paleta de cores, você poderá salvar a camada renderizada em uma camada RGB georreferenciada.
 
 ![image9](images/Selection_017.png)
-### Uma das grandes novidades do novo Processing é a capacidade de combinar as ferramentas graficamente. Usando o gráfico ** ** modelador, é possível construir uma análise complexa de uma série de pequenos módulos. Você pode salvar esses modelos e, em seguida, usá-los como tijolos para construir modelos mais complexos. Tudo isso é integrado diretamente no QGIS e muito fácil de usar!
+### Funcionalidade: Suporte ao Oracle Spatial
 QGIS 2.0 agora inclui suporte Oracle Spatial.
 
 ![image10](images/oracle.png)
@@ -81,17 +81,17 @@ O cliente WMS no QGIS suporta agora WMTS (Web Mapping Serviço Tile), incluindo 
 
 ![image13](images/Selection_035.png)
 ## Geral
-### Feature: Quantum GIS is now known only as \'QGIS\'
-The \'Quantum\' in \'Quantum GIS\' never had any particular significance and the duality of referring to our project as both `Quantum GIS` and `QGIS` caused some confusion. We are streamlining our project and as part of that process we are officially dropping the use of the word `Quantum` - henceforth we will be known only as `QGIS` (spelled with all letters in upper case). We will be updating all our code and publicity material to reflect this.
+### Recurso: Quantum GIS agora é conhecido apenas como \'QGIS\'
+O termo \'Quantum\' em \'Quantum GIS\' nunca teve nenhum significado particular e a dualidade de referir-se ao nosso projeto como ambos `Quantum GIS` e `QGIS` causava alguma confusão. Estamos otimizando o nosso projeto e, como parte desse processo, estamos abandonando oficialmente o uso da palavra `Quantum` — a partir de agora seremos conhecidos apenas como `QGIS` (escrito com todas as letras em maiúsculo). Atualizaremos todo o nosso código e material publicitário para refletir isso.
 
 ![image14](images/qgis.png)
 ## Rótulo
 ### Novidade: Novo sistema de rotulagem
-The labelling system has been totally overhauled - it now includes many new features such as drop shadows, \'highway shields\', many more data bound options, and various performance enhancements. We are slowly doing away with the \'old labels\' system, although you will still find that functionality available for this release, you should expect that it will disappear in a follow up release.
+O sistema de rotulagem foi totalmente reformulado - agora inclui muitas novas funcionalidades, tais como sombras projetadas, \'escudos de rodovias\', muitas mais opções vinculadas a dados e várias melhorias de desempenho. Estamos eliminando gradualmente o sistema de \'rótulos antigos\', embora você ainda encontre essa funcionalidade disponível nesta versão, deve esperar que ela desapareça em uma versão futura.
 
 ![image15](images/Layer_labeling_settings_003_1.png)
 ### Novidade: Expressão baseada propriedades de rótulo
-The full power of normal label and rule expressions can now be used for label properties. Nearly every property can be defined with an expression or field value giving you more control over the label result. Expressions can refer to a field (e.g. set the font size to the value of the field \'font\') or can include more complex logic.
+Toda a potência de expressões normais de rótulos e regras agora pode ser usada para propriedades de rótulos. Quase todas as propriedades podem ser definidas com uma expressão ou valor de campo, dando a você mais controle sobre o resultado do rótulo. As expressões podem fazer referência a um campo (p.ex., definir o tamanho da fonte para o valor do campo \'fonte\') ou podem incluir lógica mais complexa.
 
 Exemplo:
 - Fonte
@@ -100,11 +100,11 @@ Exemplo:
 - Tamanho do buffer
 
 ![image16](images/2013-09-05_09_44_59-qgis-dev-bin.png)
-### Novidade: Antigo motor de rotulagem obseleto.
-Use of the older labelling engine available in QGIS \<= 1.8 is now discouraged (i.e. deprecated), but has not been removed. This is to allow users to migrate existing projects from the old to new labelling engine.
+### Novidade: Antigo motor de rotulagem obseleto
+O uso do motor de rotulagem mais antigo disponível no QGIS \<= 1.8 agora é desencorajado (ou seja, obsoleto), mas não foi removido. Isso serve para permitir que os usuários migrem projetos existentes do motor antigo para o novo.
 
 As diretrizes a seguir para trabalhar com o motor mais velho em QGIS 2.0 se por:
-- Deprecated labelling tab is removed from vector layer properties dialog for new projects or older opened projects that don\'t use that labelling engine.
+- A aba de rotulagem obsoleta foi removida do diálogo de propriedades da camada vetorial para novos projetos ou projetos antigos abertos que não usam esse motor de rotulagem.
 - As guias depreciadas permanecem ativas para projetos antigos abertos, se houver camada usa-los, e não vai embora, mesmo que salvar o projeto sem camadas com o motor de rotulagem mais velhos habilitado.
 
 Guia de rotulagem depreciadas pode ser ativado / desativado para o projeto atual, através de comandos de console Python, por exemplo:
@@ -122,7 +122,7 @@ Guia de rotulagem depreciadas pode ser ativado / desativado para o projeto atual
 - Camadas vetoriais em modo de edição agora têm um lápis vermelho para indicar edições inconclusas (não salvas)
 - Camadas ativas são agora sublinhadas para indicar se estão em uma seleção multi-camadas ou quando não há seleção
 - Clicando em um espaço vazio limpa a seleção
-- `Right-clicks` are now treated as `left-clicks` prior to showing the contextual menu, allowing for one click instead of two
+- Os `cliques com o botão direito` agora são tratados como `cliques com o botão esquerdo` antes de exibir o menu de contexto, permitindo um clique em vez de dois
 - Grupos e camadas podem, opcionalmente, estar com estilo de fonte em negrito
 - Ícones de visualização para camadas matriciais agora podem ser desabilitados para projetos nos quais a renderização pode ser lenta
 
@@ -145,7 +145,7 @@ A janela de composição única agora pode conter mais de uma página.
 
 ![image22](images/2013-09-08_22_31_33-Composer_1.png)
 ### Novidade: Expressões no compositor de rótulos
-The composer label item in 1.8 was quite limited and only allowed a single token \$CURRENT_DATE to be used. In 2.0 full expression support has been added too greater power and control of the final labels.
+O item de rótulo do compositor no 1.8 era bastante limitado e permitia apenas que um único token \$CURRENT_DATE fosse usado. No 2.0, suporte completo a expressões foi adicionado para maior poder e controle dos rótulos finais.
 
 Uma etiqueta com uma expressão como:
 
@@ -155,7 +155,7 @@ será avaliada no momento da impressão (e tempo de exibição) para gerar:
 
     This was printed on: 06.09.2013
     
-When atlas generation is enabled the currently active features\' attribute values will also be accessible in the expressions allowing such things as:
+Quando a geração de atlas está ativada, os valores de atributo das feições atualmente ativas também estarão acessíveis nas expressões, permitindo coisas como:
 
     Asset ID [% "ID" %] and the Tree Type is [% "TreeType" %]
     
@@ -177,9 +177,9 @@ Agora você pode mostrar a área atual do mapa principal numa pequena janela de 
 
 ![image27](images/Picture1_1.png)
 ### Novidade: camada de mistura
-Layer blending makes it possible to combine layers in new and exciting ways. While in older versions, all you could do was to make the layer transparent, you can now choose between much more advanced options such as \"multiply\", \"darken only\", and many more.
+A mistura de camadas torna possível combinar camadas de maneiras novas e empolgantes. Enquanto nas versões antigas tudo o que você podia fazer era tornar a camada transparente, agora você pode escolher entre opções muito mais avançadas como \"multiplicar\", \"apenas escurecer\" e muitas outras.
 
-Blending can be used in the normal map view as well as in print composer. For a short tutorial on how to use blending in print composer to make the most out of background images, see [\"Vintage map design using QGIS\"](http://anitagraser.com/2013/07/29/vintage-map-design-using-qgis/).
+A mistura pode ser usada na vista do mapa normal, bem como no compositor de impressão. Para um breve tutorial sobre como usar a mistura no compositor de impressão para aproveitar ao máximo as imagens de fundo, consulte [\"Design de mapa vintage usando QGIS\"](http://anitagraser.com/2013/07/29/vintage-map-design-using-qgis/).
 
 ![image28](images/printcomposer_blending_1.png)
 ### Novidade: Suporte para rótulo HTML
@@ -194,7 +194,7 @@ A criação de legendas agora suportam colunas múltiplas. Dividindo um única c
 Os seguintes aperfeiçoamentos foram introduzidos para o gerenciamento do compositor:
 - O nome do compositor pode agora ser definido após a criação, opcionalmente escolhendo iniciar um a partir de outros já criados
 - Compositores podem agora ser duplicados
-- `New from Template` and from `Specific` (in Composer Manager) creates a composer from a template located anywhere on the filesystem
+- `Novo a partir do modelo` e a partir de `Específico` (no Gerenciador do Compositor) cria um compositor a partir de um modelo localizado em qualquer lugar no sistema de arquivos
 - Projetos podem agora ser salvos diretamente do espaço de trabalho do compositor
 - Todas as ações do Gerenciador do compositor agora estão acessíveis diretamente do espaço de trabalho do compositor
 
@@ -210,14 +210,14 @@ O novo console da Python lhe dá ainda mais poder. Agora apoiar autocompletar, d
 
 ![image33](images/pyconsole.png)
 ### Novidade: novas funções para expressões
-Com o motor de expressão cada vez mais utilizado, para permitir operações como etiquetas com base na expressão e símbolo, muitas outras funcionalidades foram adicionadas à expressão construtor e são acessíveis com o Expression Builder. Todas as funções são acompanhadas de suporte e manuais de usuário.
+Com o mecanismo de expressões sendo cada vez mais utilizado em todo o QGIS para recursos como rótulos e símbolos baseados em expressões, muitas novas funções foram adicionadas ao Construtor de Expressões e estão acessíveis por meio dele. Todas as funções incluem ajuda completa e guias de uso para facilitar a utilização.
 
 ![image34](images/2013-09-06_09_10_49-Expression_based_label.png)
 ### Novidade: Funções de expressão personalizada
-If the expression engine doesn\'t have the function that you need. Not to worry. New functions can be added via a plugin using a simple Python API.
+Se o motor de expressão não tiver a função que você precisa, não se preocupe. Novas funções podem ser adicionadas através de um complemento usando uma API Python simples.
 
 ![image35](images/2013-09-06_09_14_58-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
-### Novidade: Nova API Pyton
+### Funcionalidade: Nova API Python mais limpa
 A API do Python foi renovado para permitir uma programação mais organizada e limpa. A API QGIS 2.0 utiliza SIP V2 que elimina a toString confuso (), Toint () que eram necessários quando se trabalha com valores. Os tipos agora são convertidos para tipos Python nativas. Os atributos podem agora ser acessados ​​usando uma chave de busca simples, não mais do que o índice de pesquisa e mapas de atributos.
 
     >>> feature['mycolumn'] = 10
@@ -231,7 +231,7 @@ Melhoria da leitura da geometria de uma camada, a fim de permitir multithreading
     
 ![image36](images/2013-09-06_09_28_08-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
 ### Novidade: Código de compatibilidade com os lançamentos de versões 1.x
-As this is a major release, it is not completely API compatible with previous 1.x releases. In most cases porting your code should be fairly straightforward - you can use [this guide](https://github.com/qgis/QGIS/wiki/Python_plugin_API_changes_from_18_to_20) to get started. Please use the developer mailing list if you need further help.
+Como este é um lançamento principal, ele não é totalmente compatível com a API de versões 1.x anteriores. Na maioria dos casos, a adaptação do seu código deve ser bastante direta - você pode usar [este guia](https://github.com/qgis/QGIS/wiki/Python_plugin_API_changes_from_18_to_20) para começar. Utilize a lista de discussão de desenvolvedores se precisar de mais ajuda.
 
 ![image37](images/Selection_021.png)
 ### Novidade: macros Python neste projeto
@@ -244,7 +244,7 @@ Se as macros são executadas pode ser configurado nas opções de aplicação.
 
 ![image38](images/changelog-2.0_project-macros_w-setttings.png)
 ## Simbologia
-### Novidade: Propriedades definidas para dados 
+### Novidade: Propriedades definidas para dados
 Com as novas propriedades de dados definidos, é possível controlar o tipo, tamanho, cor, rotação e muitas outras propriedades dos símbolos através dos atributos das feições.
 
 ![image39](images/datadefinedproperties2.png)
@@ -253,15 +253,15 @@ A nova visão geral da simbologia das camadas utiliza um modelo limpo e estrutur
 
 ![image40](images/symbollayertree.png)
 ### Novidade: O suporte para a transparência na definição de cores
-In most places where you select colours, QGIS now allows you to specify the alpha channel (which determins how transparent the colour should be). This allows you to create great looking maps and to hide data easily that you don\'t want users to see.
+Na maioria dos locais onde você seleciona cores, o QGIS agora permite que você especifique o canal alfa (que determina quão transparente a cor deve ser). Isso permite que você crie mapas com ótima aparência e oculte facilmente dados que você não deseja que os usuários vejam.
 
 ![image41](images/Layer_Properties_-_nat_026_1.png)
 ### Novidade: Controle de cores para camadas raster
-QGIS 2.0 allows you to precisely control exactly how you\'d like raster layers to appear. You now have complete control over the brightness, contrast and saturation of raster layers. There\'s even options to allow display of rasters in grayscale or by colorising with a specified color.
+O QGIS 2.0 permite controlar com precisão a aparência exata das camadas raster. Agora você tem controle total sobre o brilho, o contraste e a saturação das camadas raster. Há até opções para permitir a exibição de rasters em escala de cinza ou colorindo com uma cor especificada.
 
 ![image42](images/Layer_Properties_-_blue_marble_032.png)
 ### Novidade: Cópia de simbologia entre camadas
-Its now super easy to copy symbology from one layer to another layer. If you are working with several similar layer, you can simply `right-click` on one layer, choose `Copy Style` from the context menu and then `right-click` on another layer and choose `Paste-Style`.
+Agora é super fácil copiar a simbologia de uma camada para outra. Se você estiver trabalhando com várias camadas semelhantes, basta `clicar com o botão direito` em uma camada, escolher `Copiar Estilo` no menu de contexto e, em seguida, `clicar com o botão direito` em outra camada e escolher `Colar Estilo`.
 
 ![image43](images/Selection_034.png)
 ### Novidade: Salvar estilos no seu banco de dados
@@ -269,16 +269,16 @@ Se você está armazenando os dados em um banco de dados vetoriais, você pode f
 
 ![image44](images/Selection_037.png)
 ### Novidade: Suporte a Rampa de cores
-Colour ramps are now available in many places in QGIS symbology settings and QGIS ships with a rich, extensible set of colour ramps. You can also design your own and many [cpt-city](http://soliton.vm.bytemark.co.uk/pub/cpt-city/) themes are included in QGIS now \'out of the box\'. Color ramps even have full support for transparency!
+Os gradientes de cores agora estão disponíveis em muitos lugares nas configurações de simbologia do QGIS e o QGIS é fornecido com um conjunto rico e extensível de gradientes de cores. Você também pode projetar os seus próprios e muitos temas do [cpt-city](http://soliton.vm.bytemark.co.uk/pub/cpt-city/) estão incluídos no QGIS prontos para uso. Os gradientes de cores têm suporte total à transparência!
 
 ![image45](images/Selection_038.png)
 ### Novidade: Definir estilos padrão personalizados para todos os tipos de camada
-Now QGIS lets you control how new layers will be drawn when they do not have an existing `.qml` style defined. You can also set the default transparency level for new layers and whether symbols should have random colours assigned to them.
+Agora o QGIS permite controlar como novas camadas serão desenhadas quando elas não tiverem um estilo `.qml` existente definido. Você também pode definir o nível de transparência padrão para novas camadas e se os símbolos devem receber cores aleatórias.
 
 ![image46](images/Screen_Shot_2013-09-12_at_11.18.52_PM.png)
 ## Interfaçe de usuário
-### Novidade: Novo tema de ícones 
-We have updated out icon theme to use the \'GIS\' theme which introduces an improved level of consistency and professionalism to the QGIS user interface.
+### Novidade: Novo tema de ícones
+Atualizamos o nosso tema de ícones para usar o tema \'GIS\', que introduz um nível aprimorado de consistência e profissionalismo na interface de usuário do QGIS.
 
 ![image47](images/Selection_001_1.png)
 ### Novidade: Abas laterais, grupos retraíveis
@@ -286,19 +286,19 @@ Nós padronizamos o layout das abas e introduzimos caixas de grupos retraíveis 
 
 ![image48](images/Selection_005.png)
 ### Novidade: ligeiras modificações
-In many cases we want to tell you something, but we don\'t want to stop your work or get in your way. With the new notification system QGIS can let you know about important information via a yellow message bar that appears at the top of the map canvas but doesn\'t force you to deal with it if you are busy doing something else. Programmers can create these notification (e.g. from a plugin) too using our python API.
+Em muitos casos, queremos lhe informar algo, mas não queremos interromper o seu trabalho ou entrar no seu caminho. Com o novo sistema de notificação, o QGIS pode informá-lo sobre informações importantes por meio de uma barra de mensagem amarela que aparece na parte superior da tela do mapa, mas não força você a lidar com isso se estiver ocupado fazendo outra coisa. Os programadores também podem criar essas notificações (p.ex., a partir de um complemento) usando nossa API Python.
 
 ![image49](images/Selection_030.png)
 ### Novidade: fonte padrão para o aplicativo e QT estilo
-The system font used for the application\'s user interface can now be set. Any C++ or Python plugin that is a child of the QGIS GUI application or has copied/applied the application\'s GUI stylesheet can inherit its styling, which is useful for GUI fixes across platforms and when using custom QGIS Qt widgets, like `QgsCollapsibleGroupBox`.
+A fonte do sistema usada para a interface de usuário da aplicação agora pode ser definida. Qualquer complemento em C++ ou Python que seja filho da aplicação GUI do QGIS ou tenha copiado/aplicado a folha de estilos da GUI da aplicação pode herdar sua estilização, o que é útil para correções de GUI entre plataformas e ao usar widgets Qt personalizados do QGIS, como `QgsCollapsibleGroupBox`.
 
-O QGIS folha de estilo personalizado está disponível após a conclusão (dentro PyQGIS) ::
+A folha de estilo gerada da aplicação GUI do QGIS para a plataforma atual pode ser acessada após a inicialização com (em PyQGIS):
 
     qgis.utils.iface.mainWindow().styleSheet()
     
 ![image50](images/changelog-2.0_app-font.png)
 ### Novidade: diálogos do seletor de cores
-Every color chooser button throughout the interface has been updated to give visual feedback on whether the current color has a transparent, or \'alpha,\' component. The color chooser opened by the new color buttons will now always be the default for the operating system. If the user has `Use live-updating color chooser dialogs` checked under `Options -> General -> Application`, any change in the color chooser will immediately be shown in the color button and for any item currently being edited, where applicable.
+Cada botão de seleção de cores em toda a interface foi atualizado para fornecer feedback visual sobre se a cor atual possui um componente transparente ou \'alfa\'. O seletor de cores aberto pelos novos botões de cores agora será sempre o padrão para o sistema operacional. Se o usuário tiver a opção `Usar diálogos de seletor de cores com atualização dinâmica` marcada em `Opções -> Geral -> Aplicação`, qualquer alteração no seletor de cores será imediatamente exibida no botão de cor e para qualquer item sendo editado no momento, quando aplicável.
 
 ![image51](images/changelog-2.0_live-color-dlgs.png)
 ### Novidade: Anotações SVG

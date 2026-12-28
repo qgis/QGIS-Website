@@ -58,8 +58,8 @@ Por favor, explique rotineiramente em seus materiais de curso que QGIS é um sof
 * **Links**: Se você usar o logotipo do QGIS em um website com link para nossos websites ([https://QGIS.org](https://QGIS.org)) ou qualquer um de nossos domínios, ou github, você não precisa de permissão especial.
 * **Mercadorias**: Você pode fazer camisetas, papéis de parede, bonés ou outros produtos com a marca registrada QGIS para uso não comercial. Você também pode fazer mercadorias com a marca registrada QGIS para uso comercial, desde que você anuncie honestamente aos clientes que parte do preço de venda, se houver, será doado para o projeto QGIS. Veja nossa página de doações para mais informações sobre como doar para o projeto QGIS.
 
-## Alguns usos da nossa marca comercial exigem que o usuário obtenha permissão. Se você precisar de permissão, preencha [nosso formulário](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
-A obtenção de permissão não é um endosso formal do seu projeto relacionado ao QGIS e não constitui uma declaração sobre a qualidade do seu serviço.
+## Exemplos de uso que exigem permissão
+Alguns usos da nossa marca comercial exigem que o usuário obtenha permissão. Se você precisar de permissão, preencha [nosso formulário](https://goo.gl/forms/b57Rg6IyFy0FC47p2).
 
 {{<rich-box-start icon="💭" layoutClass="tips" >}}
 
@@ -94,7 +94,7 @@ Ao se referir ao QGIS, por favor, não comprometa a validade do projeto principa
 * **Nomes de domínio e websites**: O uso adequado de nossas Marcas em websites para nomear ou descrever com precisão os produtos, serviços ou tecnologia do QGIS é permitido. O uso de nossas Marcas não deve ser enganoso ou suscetível de causar confusão quanto a se o website é patrocinado ou afiliado ao QGIS ou se os produtos, serviços ou tecnologia são oferecidos pelo QGIS. O QGIS reserva-se o direito de solicitar que você remova nossa marca do seu domínio, website ou publicação se considerarmos seu uso inadequado.
   1. **Empresas, produtos e projetos comerciais não podem usar um qgis.tld (domínio de nível superior)**: Qualquer nome de domínio de nível principal ou secundário, com ou sem intenção comercial, não deve ser idêntico ou virtualmente idêntico a nenhuma de nossas Marcas.
   2. **Empresas, produtos e projetos comerciais preferencialmente não devem usar \*\*\*\*qgis\*\*\*\*.xxxx**: O proprietário do website não deve registrar nenhum domínio contendo nossas Marcas e não deve reivindicar nenhuma marca comercial ou direitos de propriedade similares no nome de domínio. Por exemplo, “QGIStech.com”, “QGIS-group.com”, “QGISexperts.com” não são permitidos sem solicitar permissão. Qualquer violação desta política pode resultar em ação legal. O website deve, caso contrário, cumprir as políticas de registro de nomes de domínio e as leis aplicáveis relativas à infração e diluição de marcas comerciais.
-  3. **Excepções**
+  3. **Excepções**:
      * Os membros votantes do QGIS.ORG devem usar o TLD de seu país (QGIS.ch, QGIS.dk, …)
      * Projetos não comerciais podem usar qgis.xxxxx (qgis.tutorials se enquadraria nesta categoria se os tutoriais forem gratuitos), mas devem pedir permissão antes de registrar o domínio. O QGIS.ORG pode registrar o domínio e apontá-lo para os servidores de nomes fornecidos pelo solicitante ou instruir o solicitante a fazê-lo.
 

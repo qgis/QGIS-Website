@@ -12,12 +12,12 @@ type: case-study
 
 ---
 {{<content-start >}}
-# QGIS to describe the Cesena\'s Wall
+# QGIS para descrever o Muro de Cesena
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>October 30, 2015</span>
+  <span>30 de outubro de 2015</span>
 </p>
 
 A ECAMPUS UNIVERSITY foi criada como uma universidade online e foi reconhecida pelo MIUR (Ministério Italiano de Educação, Universidade e Pesquisa) por meio do Decreto Ministerial de 30 de Janeiro de 2006. Foi concebida com o intuito de prover acesso à universidade, através de sua plataforma de ensino online, para a população mais jovem, profissionais, empresários, executivos e atuantes no mundo dos negócios e na cultura, com a intenção de contribuir para o mercado de trabalho. A sede, também conhecida como Campus Internacional de Milão, ou Campus de Novedrate, está localizado no antigo centro de treinamento da IBM de Novedrate (Como, Itália), em um campus na quieta e verde Brianza.
@@ -30,19 +30,19 @@ O QGIS tem sido uma ferramenta fundamental para elaborar, analisar, comparar est
 
 <figure>
 <img src="../images/italy_cesena1.png" style="width:100.0%" alt="italy_cesena1.png" />
-<figcaption>Fig. 1 Concept Map of the QGIS project</figcaption>
+<figcaption>Fig. 1 Mapa conceitual do projeto QGIS</figcaption>
 </figure>
 
 Usando estas ferramentas, eu coletei informações sobre:
-- The precision of the Leonardo Da Vinci\'s topographic survey, realized in 1502, such as how many points of this survey are correct (Fig. 2);
-- The Cesena Wall\'s Development from the Roman Age to the 15th Century;
-- The Cesena Wall\'s Demolitions from the 19th Century to the Early 20th Century;
+- A precisão do levantamento topográfico de Leonardo Da Vinci, realizado em 1502, bem como quantos pontos deste levantamento estão corretos (Fig. 2);
+- O desenvolvimento do Muro de Cesena desde a Era Romana até o século XV;
+- As demolições do Muro de Cesena do século XIX ao início do século XX;
 - As mudanças morfológicas do Muro da Cidade, além das demolições de suas antigas torres fortificadas e seus antigos Portões da Cidade;
-- The Cesena\'s Urban Progress from the 16th Century to the Present;
+- O progresso urbano de Cesena do século XVI até o presente;
 
 <figure>
 <img src="../images/italy_cesena2.png" style="width:100.0%" alt="italy_cesena2.png" />
-<figcaption>Fig. 2: Openlayer Google Satellite overlapped by the informations recorded in different layers: the present City Wall in black, the Leonardo Da Vinci's topographic survey of the City Wall in orange, the Leonardo Da Vinci's points of survey in yellow and the present ancient City Gates in red.</figcaption>
+<figcaption>Fig. 2: Camada Google Satellite sobreposta pelas informações registradas em diferentes camadas: a Muralha da Cidade atual em preto, o levantamento topográfico de Leonardo Da Vinci da Muralha da Cidade em laranja, os pontos de levantamento de Leonardo Da Vinci em amarelo e os portões antigos atuais da Cidade em vermelho.</figcaption>
 </figure>
 
 Existem inúmeras ferramentas QGIS, e eu usei algumas delas para criar:
@@ -52,24 +52,24 @@ Existem inúmeras ferramentas QGIS, e eu usei algumas delas para criar:
 
 <figure>
 <img src="../images/italy_cesena3.png" style="width:100.0%" alt="italy_cesena3.png" />
-<figcaption>Fig. 3: The 3D model of the present City Wall and Cesena's buildings inside and outside the Wall. The ancient fortified towers and the ancient City Gates are indicated.</figcaption>
+<figcaption>Fig. 3: O modelo 3D da muralha da cidade atual e edifícios de Cesena dentro e fora da muralha. As antigas torres fortificadas e os antigos portões da cidade são indicados.</figcaption>
 </figure>
 
 ## Conclusão
 Os mapas históricos são documentos importantes mesmo se sua precisão não possa ser comparada com a precisão de documentos cartográficos atuais, e eles são representações muito comunicativas também para aqueles que não são especialistas em representações geográficas. O QGIS foi o único meio que me permitiu utilizar o conteúdo numérico dos mapas históricos em conjunto com uma representação efetiva e significativa.
 ## Índice Bibliográfico
 Os mapas históricos foram extraídos de:
-- \"Costruzione, alterazione e recupero del centro storico di Cesena\", Ballardini, Cantori, Pezzi, Righetti, Tossani, Bruno Ghigi Editore, 1977
-- \"La cinta muraria di Cesena\", Pino Montalti, Edizioni Panini, 1986
+- "Costruzione, alterazione e recupero del centro storico di Cesena", Ballardini, Cantori, Pezzi, Righetti, Tossani, Bruno Ghigi Editore, 1977
+- "La cinta muraria di Cesena", Pino Montalti, Edizioni Panini, 1986
 
 As informações históricas foram extraídas de:
-- \"La cartografia in Italia: nuovi metodi e nuovi strumenti dal Settecento ad Oggi\", Andrea Cantile, IGM Firenze, 2007
-- \"Lineamenti di storia della cartografia italiana, volume secondo, dal Seicento al Novecento\" Andrea Cantile, Geoweb, 2013
-- \"I rilievi cartografici di Leonardo per Cesena ed Urbino contenuti nel manoscritto \'L\' dell\'Istituto di Francia\", Nando De Toni, G. Barbéra Editore, 1965
-- \"La città da guerra\", Amelio Fara, Einaudi, 1993
-- \"La cartografia dall\'antichità fino al XVIII secolo\", Carlo Monti, Maggioli Editore, 2011
+- "La cartografia in Italia: nuovi metodi e nuovi strumenti dal Settecento ad Oggi", Andrea Cantile, IGM Firenze, 2007
+- "Lineamenti di storia della cartografia italiana, volume secondo, dal Seicento al Novecento" Andrea Cantile, Geoweb, 2013
+- "I rilievi cartografici di Leonardo per Cesena ed Urbino contenuti nel manoscritto 'L' dell'Istituto di Francia", Nando De Toni, G. Barbéra Editore, 1965
+- "La città da guerra", Amelio Fara, Einaudi, 1993
+- "La cartografia dall'antichità fino al XVIII secolo", Carlo Monti, Maggioli Editore, 2011
 
 ## Autor
-Camilla Fabbri has a bachelor\'s degree in Civil and Environmental Engineering. She has developed her dissertation on historical cartography of the Cesena Wall using the QGIS program with the Supervisor Alessandra Borghi, who is the University Teacher of Topography and Theoretical Mechanics of the bachelor\'s degree in Civil and Environmental Engineering in the eCampus University.
+Camilla Fabbri é bacharel em Engenharia Civil e Ambiental. Ela desenvolveu sua dissertação sobre a cartografia histórica do Muro de Cesena usando o programa QGIS com a supervisora Alessandra Borghi, que é professora universitária de Topografia e Mecânica Teórica do bacharelado em Engenharia Civil e Ambiental na Universidade eCampus.
 
 {{<content-end >}}
