@@ -5,7 +5,7 @@ heroImage: img/involve.jpg
 sidebar: true
 subtitle: Vi uppmärksammar de fantastiska personer och organisationer som gör QGIS
   möjligt
-title: QGIS Bidragsgivare
+title: QGIS-bidragsgivare
 type: page
 
 ---
@@ -32,7 +32,7 @@ Vi hyllar de QGIS-bidragsgivare som har fått det prestigefyllda Sol Katz-priset
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Bidragande organisationer
+## Organisationer som bidrar till QGIS
 Organisationer som bidrar väsentligt till QGIS genom utveckling och samarbete
 
 {{<button class="is-success" link="/community/contributors/organisations/" text="Visa lista" >}}
@@ -69,7 +69,7 @@ Vi hyllar de utvecklare och bidragsgivare som bygger QGIS genom kodbidrag och sa
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Stödjande bidragsgivare
-Vi uppmärksammar värdefulla bidrag utöver kodändringar, som stöd till gemenskapen, utåtriktat arbete och arbete bakom kulisserna.
+Vi uppmärksammar värdefulla bidrag utöver kodändringar, som stöd till gemenskapen, informationsarbete och arbete bakom kulisserna.
 
 {{<button class="is-success" link="/community/contributors/supporting/" text="Visa lista" >}}
 

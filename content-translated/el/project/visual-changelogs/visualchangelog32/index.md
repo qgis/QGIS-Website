@@ -281,7 +281,7 @@ QGIS 3.2 introduces drill-down (cascading) form support, where the values availa
 This feature was funded by Grant Boxer, NaturalGIS, Tudor Bărăscu, NotioGIS, République et canton de Neuchâtel, Arpa Piemonte, Nelson Silva, QGIS Danish User Group, Bo Victor Thomsen and Lene Fischer, North River Geographic
 
 This feature was developed by [Alessandro Pasotti (North Road)](https://north-road.com)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: Optional text on top of symbols for vector layers
 This feature allows users to add extra information to the symbols in the legend.
 
@@ -364,11 +364,11 @@ QGIS 3.2 extends the work begun in 3.0 to allow \"dynamic\" parameters for selec
 In 3.2 the following algorithms now support dynamic parameters:
 - Διαγραφή τρυπών
 - Remove Duplicate Vertices
-- Simplify
+- Απλοποίηση
 - Εξομάλυνση
 - Snap to Grid
-- Subdivide
-- Transect
+- Υποδιαίρεση
+- Εγκάρσια τομή
 - Μετέφρασε
 
 This feature was funded by [North Road](https://north-road.com)
@@ -417,7 +417,7 @@ This feature was funded by [North Road](https://north-road.com)
 
 This feature was developed by [Nyall Dawson (North Road)](https://north-road.com)
 ### Feature: Swap x/y coordinate values algorithm
-This algorithm swaps the X and Y coordinate values in input geometries. It can be used to repair geometries which have accidentally had their latitude and longitude values reversed.
+Αυτός ο αλγόριθμος εναλλάσσει τις τιμές των συντεταγμένων X και Y στις γεωμετρίες εισόδου. Μπορεί να χρησιμοποιηθεί για την επισκευή γεωμετριών στις οποίες οι τιμές γεωγραφικού πλάτους και μήκους αντιστράφηκαν κατά λάθος.
 
 This feature was funded by [North Road](https://north-road.com)
 

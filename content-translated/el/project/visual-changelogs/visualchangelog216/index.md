@@ -302,7 +302,7 @@ This feature was developed by [Paul Blottiere (Oslandia)](http://oslandia.com/)
 ### Feature: New options for on the fly simplification
 The user can select the algorithm to use when the local-side simplification runs to draw geometries faster. Now, QGIS provides three algorithms:
 - Distance (default algorithm, and the only option available in previous QGIS releases)
-- SnapToGrid
+- SnapToGrid (προσκόλληση σε πλέγμα)
 - Visvalingam
 
 This change also moves the local \"on-the-fly\" simplification from the provider and iterator classes to the rendering code. This avoids cases where simplification changes the geometry fetched from vector data providers, possibly affecting rule based and other expression based symbology. This is important when you have expressions that use the feature geometry (e.g. calculation of area) - we want to be sure that these calculations are done on the original geometry, not on the simplified ones.
@@ -450,7 +450,7 @@ Multiedit mode is only available for auto generated and drag and drop forms -it 
 This feature was funded by [Kanton Basel Stadt](http://www.geo.bs.ch/)
 
 This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: New option to zoom to a layer\'s visible scale range
 For layers with a visible scale range set, selecting this option will automatically set the scale to the closest scale where the layer is visible. Additionally, the interface has been tweaked so that layers which are outside their scale range and hidden are shown greyed out in the layer tree.
 

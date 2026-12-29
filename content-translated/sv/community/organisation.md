@@ -22,7 +22,7 @@ Styrelse
 * Anita Graser (vice ordförande) \[sedan 9.2022\]
 * Andreas Neumann (kassör; kontaktperson för stödmedlemmar) \[sedan 11.2015\]
 
-För att kontakta styrelsen, vänligen skriv till [board@qgis.org](mailto:board@qgis.org).
+Kontakta styrelsen på [board@qgis.org](mailto:board@qgis.org).
 
 Projektets styrkommitté
 -
@@ -33,16 +33,16 @@ Projektets styrkommitté
 * Alessandro Pasotti (ledamot av PSC) \[Vice ordförande 5.2020 - 9.2022\]
 * Régis Haubourg (ledamot av PSC) \[sedan 10.2022\]
 
-För att kontakta PSC, vänligen skriv till [psc@qgis.org](mailto:psc@qgis.org).
+Kontakta PSC på [psc@qgis.org](mailto:psc@qgis.org).
 ### Hedersledamöter i PSC
-* Gary Sherman (grundare och livstids hedersmedlem i PSC)
+* Gary Sherman (grundare och hedersledamot i PSC på livstid)
 * Tim Sutton (utnämnd till hedersledamot i PSC 9.2018 vid FOSS4G i Tanzania)
 
-### Tidigare ledamöter av PSC
+### Tidigare ledamöter i PSC
 * Tim Sutton (ordförande; test/QA-chef) (till 2018)
 * Paolo Cavallini \[ledamot 4.2020 - 9.2022; ordförande 4.2018 - 4.2020; vice ordförande 1.2008 - 3.2018\]
 * Marco Hugentobler \[fram till 2016\]
-* Otto Dassau (gemenskapsrådgivare) \[2007 - 2016\]
+* Otto Dassau (rådgivare för användargemenskapen) \\[2007 - 2016\\]
 * Richard Duivenvoorde (infrastrukturförvaltare) \[2013 - 2019\]
 
 Läs mer om PSC:s ansvarsområden [här]({{< ref "/community/foundation/charter.md" >}})
@@ -113,44 +113,44 @@ Tillagd 2024
 Tillagd 2026
 * Lova Andriarimalala, Madagaskar
 
-### OSGEO Röstberättigad medlem
+### Röstberättigad företrädare för OSGeo
 * Michael Smith [sedan 2015/16]
 
 ## Releasehantering
-Nuvarande Release Manager: Jürgen E. Fischer
+Nuvarande utgivningsansvarig: Jürgen E. Fischer
 
 QGIS-utgåvor hanteras av utgivningsteamet (utgivningsansvarig och utgivningsassistenter). Tillsammans med många bidragsgivare ser de till att stabila versioner av QGIS ges ut regelbundet och i tid på de plattformar som stöds. Utgivningsteamet rekryterar och stöder byggansvariga.
-### Förpackningsteam
+### Paketeringsteam
 QGIS paketeras för olika typer av operativsystem. De personer som ansvarar för dessa paket är följande:
-* Windows Team: Jürgen E. Fischer
+* Windows-teamet: Jürgen E. Fischer
 * macOS-teamet: Matthias Kuhn, OPENGIS.ch
 * Linux-team:
-  * OpenSuSE RPM Underhållare: Angelos Tzotsos
+  * Underhållsansvarig för OpenSUSE RPM: Angelos Tzotsos
   * Fedora RPM-underhållare: Daniel Viganò
-  * Debian / Ubuntu Deb-underhållsansvarig: Jürgen E. Fischer, Bas Couwenberg
+  * Underhållsansvariga för Debian-/Ubuntu-paket: Jürgen E. Fischer, Bas Couwenberg
 
 ### Testgrupp
 * Ubuntu Linux: Ricardo Soares Garcia, Giovanni Manghi, Luís de Sousa
 * Debian Linux: Paolo Cavallini, Pedro Venâncio, Ivan Mincik
-* Fönster: Giovanni Manghi, Pedro Venâncio, Duarte Carreira, Andre Mano, Rui Pedro Henriques
+* Windows: Giovanni Manghi, Pedro Venâncio, Duarte Carreira, Andre Mano, Rui Pedro Henriques
 * macOS: Denis Rouzaud, Matthias Kuhn, Isabel Kiefer
 
 ### Säkerhetsteam
-För säkerhetsfrågor, vänligen skriv till [security@qgis.org](mailto:security@qgis.org).
+Kontakta [security@qgis.org](mailto:security@qgis.org) om du har säkerhetsfrågor.
 
 Gemenskapsresurser
 -
-QGIS gemenskapsresurser hanteras av gemenskapsteamet (gemenskapsansvarig och assistenter). Tillsammans med många bidragsgivare håller de kontakten med gemenskapen, tar hand om QGIS-evenemang, dokumentation och gränssnittsöversättningar samt ser till att QGIS.org fungerar smidigt.
+QGIS-gemenskapens resurser hanteras av gemenskapsteamet (ansvarig för användargemenskapen och assistenter). Tillsammans med många bidragsgivare håller de kontakten med gemenskapen, tar hand om QGIS-evenemang, dokumentation och gränssnittsöversättningar samt ser till att QGIS.org fungerar smidigt.
 
 Nuvarande teamledare i gemenskapen:
 * Lene Fischer (gemenskapsuppgifter)
 * Matteo Ghetta (dokumentation)
 
 En lista över översättare av dokumentation och webbplatser finns på [https://github.com/qgis/QGIS-Documentation](https://github.com/qgis/QGIS-Documentation)
-### Förflyttning
+### Översättning
 Nuvarande ledare för översättningsteamet: Werner Macho
 
-QGIS-översättningen hanteras av Community Assistant (Translation Team Lead) och stöds av ytterligare språkspecifika team. Information om den aktuella dokumentationsstatusen och översättningsprocessen finns på [Translators Corner](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html).
+QGIS-översättningen hanteras av gemenskapsassistenten (ledaren för översättningsteamet) och stöds av ytterligare språkspecifika team. Information om den aktuella dokumentationsstatusen och översättningsprocessen finns på [Translators Corner](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html).
 
 Kontakt : [qgis-community-team](http://lists.osgeo.org/mailman/listinfo/qgis-community-team) lista eller [QGIS Translation Mailing list](http://lists.osgeo.org/mailman/listinfo/qgis-tr)
 ### Pressmaterial + översättning
@@ -166,6 +166,6 @@ Projektet har plats för ett obegränsat antal bidragsgivare. Engagera dig i dag
 
 Dessa [individer](https://github.com/qgis/QGIS/graphs/contributors) är erkända som bidragsgivare till huvudkoden [github repository](https://github.com/qgis/QGIS).
 
-Följ listorna över underhållare av [documentation](https://github.com/qgis/QGIS-Documentation/graphs/contributors) och [website](https://github.com/qgis/QGIS-Website/graphs/contributors). Du är välkommen att gå med i något av dessa team.
+Följ listorna över underhållare av [dokumentationen](https://github.com/qgis/QGIS-Documentation/graphs/contributors) och [webbplatsen](https://github.com/qgis/QGIS-Website/graphs/contributors). Du är välkommen att gå med i något av dessa team.
 
 {{<content-end >}}

@@ -63,7 +63,7 @@ The hiking map was printed on heavy-duty waterproof paper, folded and inserted i
 <figcaption>The final Fundy Footpath map with accompanying guidebook</figcaption>
 </figure>
 
-## Links
+## Σύνδεσμοι
 - <http://fundy-biosphere.ca/en/about-us/the-reserve>
 - <http://www.sentiernbtrail.com>
 - <http://www.snb.ca/gdam-igec/e/2900e_1.asp>

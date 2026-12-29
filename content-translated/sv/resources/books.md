@@ -265,13 +265,13 @@ Tre praktiska övningsguider för QGIS på nybörjar-, medel- och avancerad niv�
 - Datum: januari 2026
 
 ## Turkiska
-### Geologiska tillämpningar med öppna källkodskodade geografiska informationssystem
+### Geologiska tillämpningar med geografiska informationssystem med öppen källkod
 (Açık Kaynak Kodlu Coğrafi Bilgi Sistemleri ile Jeoloji Uygulamaları
 
-Boken består av 2 huvuddelar; I den första delen förklaras ämnet Geografiska Informationssystem. I den andra delen används QGIS med geologiska tillämpningar.
+Boken består av två huvuddelar. I den första förklaras geografiska informationssystem. I den andra används QGIS för geologiska tillämpningar.
 - [http://www.jmo.org.tr/yayinlar/kitap_goster.php?kodu=260](http://www.jmo.org.tr/yayinlar/kitap_goster.php?kodu=260)
 - Författare: Can Ayday, Levent Sabah, Nefise Yaman, Kübra Keser
-- Datum: Januari 2016
+- Datum: januari 2016
 
 ## Ukrainsk
 ### ARBETSHÄFTE ”ANALYS AV RYMDBILDER I GEOINFORMATIONSSYSTEM” Del 2:

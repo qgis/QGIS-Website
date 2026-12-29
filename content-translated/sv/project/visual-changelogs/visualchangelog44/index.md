@@ -172,7 +172,7 @@ Alternativet *Inaktivera höjdfilter* finns kvar.<br />**Avrundade värden**
 - Skjutreglaget snäpper till avrundade värden när du drar det, så ett reglage från 0 till 1000 flyttas i steg om 10.
 - Skjutreglaget snäpper också till höjder som är viktiga för kartans lager när någon av dem ligger närmare än det avrundade värdet, så att ett handtag fortfarande kan placeras exakt på en lageryta.
 
-**Startvärden**<br />När projektet saknar ett eget höjdintervall utgår kontrollen från intervallet<br />som beräknats från kartdukens lager i stället för standardvärdet 0 - 100.<br />Höjdintervallet för ett rasterlager beräknas nu från bandstatistiken för dess<br />höjdyta, så att rasterlager bidrar med ett faktiskt intervall.<br />**Rättningar**
+**Startvärden**<br />När projektet saknar ett eget höjdintervall utgår kontrollen från intervallet<br />som beräknats från kartdukens lager i stället för standardintervallet 0 - 100.<br />Höjdintervallet för ett rasterlager beräknas nu från bandstatistiken för dess<br />höjdyta, så att rasterlager bidrar med ett faktiskt intervall.<br />**Rättningar**
 - Vissa värden i skjutreglaget blir underliga när gränserna anges efter att ett intervall har låsts.
 - Kartdukens lager utan höjdegenskaper ignoreras, vilket tar bort varningar i meddelandefältet
 
@@ -325,7 +325,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Visa dynamisk etikettförhandsvisning när vektorobjekt redigeras
 För etiketterade vektorlager läggs en omedelbar dynamisk förhandsvisning av etikettens placering till när geometrier redigeras.<br />Gäller verktygen för att flytta, förskjuta, rotera, skala och förenkla (hörnverktyget kommer senare).<br />Några kommentarer:
-- Ingen undvikning av hinder eller överlappning görs i förhandsvisningen för att hålla den snabb. Om en annan etikett är i vägen blir placeringen därför annorlunda när ändringarna tillämpas
+- Ingen undvikning av hinder eller överlappning görs i förhandsvisningen för att den ska förbli snabb. Om en annan etikett är i vägen blir placeringen därför annorlunda när ändringen tillämpas.
 - Förhandsvisningen använder exakt samma placeringslogik som etikettningsmotorn, så allt visas som det ska – placeringslägen, avstånd, upprepningar, skuggor med mera.
 - Du ser fortfarande den nuvarande etikettplaceringen i bakgrunden, ungefär som du fortfarande ser objektets nuvarande geometri
 
@@ -501,7 +501,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Portera SAGAs verktyg för D8-flödesriktning, konnektivitet och Strahlerordning till inbyggda bearbetningsalgoritmer
 - Lägger till en inbyggd algoritm för ”flödesriktning”, direkt porterad från flödesriktningsberäkningen i SAGAs verktyg ”Channel Network and Drainage Basins”. Den har brutits ut till ett fristående verktyg i Bearbetning för att underlätta användning i QGIS-modeller och arbetsflöden.
 - Lägg till en inbyggd algoritm för ”flödeskonnektivitet”, direkt porterad från delen för flödeskonnektivitet i SAGAs verktyg ”Channel Network and Drainage Basins”.
-- Lägg till två algoritmer för att beräkna vattendragsordning enligt Strahler från höjdmodeller. De bygger på Strahlerberäkningen i SAGAs verktyg ”Channel Network and Drainage Basins”. Det finns två versioner av algoritmen:
+- Lägg till två algoritmer för att beräkna vattendragsordning enligt Strahler från höjdmodeller. De bygger på Strahlerberäkningen i SAGAs verktyg ”Channel Network and Drainage Basins”.
 - ”Strahlerordning från höjdmodell”: den enda indata som krävs är en höjdmodell, och algoritmen skapar ett rutnät för flödesriktningen internt
 - ”Strahlerordning från höjdmodell och flödesriktning”: kräver både höjdmodellen och ett förberäknat flödesriktningsraster. Denna version är effektivare när ett sådant raster redan har beräknats.
 
@@ -518,7 +518,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Portera SAGAs Upslope Area-verktyg till en inbyggd bearbetningsalgoritm
 Lägger till en inbyggd portning av SAGAs verktyg för tillrinningsarea. Det finns i två versioner som anpassats för QGIS:
-- ”Tillrinningsarea (från punkt)”: tar en punkt som indata och beräknar tillrinningsarean för den
+- ”Tillrinningsarea (från punkt)”: tar en punkt som indata och beräknar tillrinningsarean för den.
 - ”Tillrinningsarea (från lager)”: tar ett punktlager som indata och beräknar den sammanlagda tillrinningsarean för alla målpunkter i lagret.
 
 Dessa är nästan 1:1-portningar av SAGAs verktyg, anpassade för bästa möjliga prestanda i QGIS API. Undantaget är metoden ”Multiple Maximum Downslope Gradient Based Flow Direction”. SAGAs implementation har ett fel som gör att alla utdatarutor får värdet 1 eller 100. Det är rättat här, så att metoden nu följer matematiken i originalartikeln av Qin med flera (2011). (Felet upptäcktes när Gemini ombads jämföra portningens kvalitet med SAGAs ursprungliga kod och när jämförelsen gjordes med artikelns ursprungliga PDF-versioner. Jag har kontrollerat detta för hand mot originalartikeln och rättningen är korrekt och ger mer korrekta resultat. Det är noggrant kommenterat i QGIS-portningens källkod.) Jag har också rapporterat felet till SAGA så att de kan rätta det (se https://sourceforge.net/p/saga-gis/bugs/337/)
@@ -549,7 +549,7 @@ Vi har utökat dra och släpp med automatisk komplettering. När du drar visas e
 
 <img src="images/entries/50b46aecff18c5c50c048a3dd465af2b65e96aa0.png" class="img-responsive img-rounded" />
 
-Den här funktionen finansierades av [Schweiziska QGIS-användargruppen](https://www.qgis.ch/fr/)
+Den här funktionen finansierades av [den schweiziska QGIS-användargruppen](https://www.qgis.ch/fr/)
 
 Funktionen utvecklades av [Celia Buira](https://github.com/CeliaBuira)
 
@@ -614,7 +614,7 @@ Funktionen utvecklades av [Jacky Volpes](https://github.com/Djedouas)
 ### Läget ”Fast skala” för höjdprofilens intervall i layouten
 Det tidigare läget där användaren uttryckligen angav minsta och största avstånd och höjd heter nu ”Manuella intervall”. Med det nya alternativet ”Fasta skalor” går det att ange separata skalor för avstånds- och höjdaxeln.<br />Alternativet ”Minsta höjd” finns kvar i läget ”Fasta skalor”, så att höjdaxeln kan börja vid ett lämpligt minimivärde och den fasta skalan bestämma den högsta höjden.<br /><img src="https://github.com/user-attachments/assets/c7bfc858-9080-4d0c-9d6b-ff86f086fbba" width="367" height="174" alt="image" />
 
-Den här funktionen finansierades av QGIS schweiziska användargrupp
+Den här funktionen finansierades av den schweiziska QGIS-användargruppen
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
@@ -645,7 +645,7 @@ Som stöd för implementationerna av JSON-FG och FlatGeobuf i QGIS Servers OAPIF
 - fullständigt stöd för referenssystem i begäranden och svar (inklusive `storageCrs` och `storageCrsCoordinateEpoch` om de är tillgängliga)
 - stöd för ytterligare geometrikolumner (Postgres), exponerade som WKT (transformerade till begärt referenssystem)
 - kodlista för uppräkningar och `ValueMap`
-- nya överensstämmelseklasser
+- nya konformitetsklasser
 
 Den här funktionen finansierades av [Geogirafe användargrupp / OPENGIS.ch](http://opengis.ch/)
 
@@ -672,7 +672,7 @@ Funktionen utvecklades av [Julien Cabieces](https://github.com/troopa81)
 {{<rich-box-start layoutClass="rounded" id="programmability-1" githubLink="https://github.com/qgis/QGIS/pull/67314" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### Portera SAGAs algoritm ”Raster grid cell index” till det nya API:et QgsSortedRasterBlockIndex
+### Portera SAGAs algoritm ”Raster grid cell index” till det nya API:t QgsSortedRasterBlockIndex
 Skapar ett platt index över ett QgsRasterBlock, sorterat efter cellvärden.<br />Baserat på SAGAs indexerade CSG_Grid, som används flitigt i SAGAs verktyg för terränganalys.<br />Innehåller nu en portning av SAGAs verktyg ”Grid Cell Index” som den inbyggda algoritmen ”Raster grid cell index”. Algoritmen rangordnar giltiga rasterceller som inte är NoData efter deras värde och skapar ett nytt rutnät där varje cell innehåller sitt sorterade index med början på 0 (rang).
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
@@ -708,7 +708,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 | GDAL-leverantören: raster i ett GeoPackage med både raster och vektorer får vektorlagrens referenssystem (eller inget) med GDAL \>= 3.12 | [\#67777](https://github.com/qgis/QGIS/issues/67777) | [PR \#67783](https://github.com/qgis/QGIS/pull/67783) | Ej tillämpligt |
 | En WMS GetMap-begäran till QGIS Server låser sig vid visning av ett inverterat polygonlager med formtoningsfyllning inklusive oskärpans styrka | [\#67142](https://github.com/qgis/QGIS/issues/67142) | Kan inte återskapa felet, stängt |  |
 | Ett objekt som databasen avvisar betraktas som sparat och går förlorat när redigeringsläget växlas | [\#67474](https://github.com/qgis/QGIS/issues/67474) | [PR \#67792](https://github.com/qgis/QGIS/pull/67792) |  |
-| QGIS kraschar när ett nytt objekt läggs till via attributtabellen i ett tomt lager | [\#65025](https://github.com/qgis/QGIS/issues/65025) | [PR \#67816](https://github.com/qgis/QGIS/pull/67816) Ersatt av Nyalls lösning) |  |
+| QGIS kraschar när ett nytt objekt läggs till via attributtabellen i ett tomt lager | [\#65025](https://github.com/qgis/QGIS/issues/65025) | [PR \#67816](https://github.com/qgis/QGIS/pull/67816) Ersatt av Nyalls lösning |  |
 | WMS GetCapabilities misslyckas med ”Decompression failed” för stora kapabilitetsdokument (Qt6 decompressedSafetyCheckThreshold) | [\#66979](https://github.com/qgis/QGIS/issues/66979) | [PR \#67831](https://github.com/qgis/QGIS/pull/67831) | Ej tillämpligt |
 | WMS GetCapabilities misslyckas med gzip-kodade svar (QGIS 4.0 / Qt6) | [\#65418](https://github.com/qgis/QGIS/issues/65418) | [PR \#67854](https://github.com/qgis/QGIS/pull/67854) | Ej tillämpligt |
 | Färgtabellen ignoreras om det finns en tillhörande XML-fil med en attributtabell för TIFF-bilderna | [\#62579](https://github.com/qgis/QGIS/issues/62579) | [PR \#67875](https://github.com/qgis/QGIS/pull/67875) | Ej tillämpligt |
@@ -765,7 +765,7 @@ Funktionen utvecklades av [Loïc Bartoletti (Oslandia)](https://oslandia.com/en/
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Anpassa test_core_expression till GEOS 3.15 | Ej rapporterat | [PR \#67592](https://github.com/qgis/QGIS/pull/67592) | Ej tillämpligt |
-| GEOS 3.15: delning av samlingar löser upp samlingen | [\#67478](https://github.com/qgis/QGIS/issues/67478) | [PR \#67650](https://github.com/qgis/QGIS/pull/67650) | Ej tillämpligt |
+| GEOS 3.15: delning av samlingar delar upp samlingen i enskilda delar | [\#67478](https://github.com/qgis/QGIS/issues/67478) | [PR \#67650](https://github.com/qgis/QGIS/pull/67650) | Ej tillämpligt |
 | \[geos\] Rätta 'ZM' i konverteringar mellan QGIS och GEOS | Ej rapporterat | [PR \#67747](https://github.com/qgis/QGIS/pull/67747) | Ej tillämpligt |
 | M-värden försvinner när objekt delas | [\#40796](https://github.com/qgis/QGIS/issues/40796) | [PR \#67798](https://github.com/qgis/QGIS/pull/67798) | Ej tillämpligt |
 | Bygget av master misslyckas med utvecklingsversionen av GEOS | [\#67886](https://github.com/qgis/QGIS/issues/67886) | [PR \#67926](https://github.com/qgis/QGIS/pull/67926) | Ej tillämpligt |
@@ -783,7 +783,7 @@ Den här funktionen utvecklades av [Germán Carrillo (OPENGIS.ch)](https://openg
 ### Felrättningar av Alexander Bruy (QCooperative)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
-| Export till GeoParquet skriver tyst 0 objekt: dialogrutan Spara som begränsar standardvärdet för COMPRESSION_LEVEL (-1) till 0, vilket är ogiltigt för standardkodeken SNAPPY (GDAL 3.12) | [\#66822](https://github.com/qgis/QGIS/issues/66822) | Redan åtgärdat |  |
+| Export till GeoParquet skriver utan varning 0 objekt. Dialogrutan Spara som begränsar standardvärdet för COMPRESSION_LEVEL (-1) till 0, vilket är ogiltigt för standardkomprimeringen. | [\#66822](https://github.com/qgis/QGIS/issues/66822) | Redan åtgärdat |  |
 | Fel och längsta körtid för qgis:tilesxyzdirectory i QGIS 3.34.15-Prizren ”Prizren” (386f2583a69) | [\#60526](https://github.com/qgis/QGIS/issues/60526) | Redan åtgärdat |  |
 | Fel i rasterhistogrammet | [\#38298](https://github.com/qgis/QGIS/issues/38298) | Kan inte återskapa felet, stängt |  |
 | \[Processing\] ”Avstånd till närmaste nav” (native:distancetonearesthub) misslyckas om inte båda utdata anges, trots att båda är valfria | [\#67548](https://github.com/qgis/QGIS/issues/67548) | [PR \#67549](https://github.com/qgis/QGIS/pull/67549) | [PR \#67551](https://github.com/qgis/QGIS/pull/67551) |
@@ -805,8 +805,8 @@ Den här funktionen utvecklades av [Germán Carrillo (OPENGIS.ch)](https://openg
 | WCS-lager med en frågesträng förlorar frågesträngsparametern när metoden GetCoverage anropas | [\#52842](https://github.com/qgis/QGIS/issues/52842) | [PR \#67811](https://github.com/qgis/QGIS/pull/67811) | [PR \#67851](https://github.com/qgis/QGIS/pull/67851) |
 | XYZ-kakel från lokala filer fungerar inte längre i version 4.x | [\#66518](https://github.com/qgis/QGIS/issues/66518) | [PR \#67879](https://github.com/qgis/QGIS/pull/67879) | Ej tillämpligt |
 | Det går inte att stänga av symmetrisk klassificering för graderade symboler | [\#65853](https://github.com/qgis/QGIS/issues/65853) | [PR \#67902](https://github.com/qgis/QGIS/pull/67902) | [PR \#67947](https://github.com/qgis/QGIS/pull/67947) |
-| QGIS använder inte TRANSPARENT=FALSE som annonseras i WMS-kapabiliteterna | [\#42951](https://github.com/qgis/QGIS/issues/42951) | Kan inte återskapa felet, stängt |  |
-| Layoutdiagram: endast den första färgtoningen används för alla serier i ett cirkeldiagram | [\#67159](https://github.com/qgis/QGIS/issues/67159) | [PR \#67954](https://github.com/qgis/QGIS/pull/67954) | Ej tillämpligt |
+| QGIS använder inte TRANSPARENT=FALSE som anges i WMS-tjänstens kapabiliteter | [\#42951](https://github.com/qgis/QGIS/issues/42951) | Kan inte återskapa felet, stängt |  |
+| Layoutdiagram: endast den första färgskalan används för alla serier i ett cirkeldiagram | [\#67159](https://github.com/qgis/QGIS/issues/67159) | [PR \#67954](https://github.com/qgis/QGIS/pull/67954) | Ej tillämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 

@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# Automatisera snöklassificering med bearbetningsverktygslådan
+# Automatisera snöklassificering med verktygslådan Bearbetning
 Snowy Hydro Limited (SHL) producerar el för effekttoppar och har sin bas i Snowy Mountains i New South Wales i Australien. Företaget äger flera slags produktionsanläggningar runt om i landet men är mest känt som förvaltare av det välkända australiska infrastrukturprojektet Snowy Mountains Hydro Electric Scheme.
 
 Vattenkraftsystemet i Snowy Mountains är möjligt tack vare säsongens snöfall i New South Wales alpina region. Vattnet från vårens snösmältning används för att producera el vid efterfrågetoppar på den nationella elmarknaden och leds också till de torrare inlandsområdena i sydöstra Australien för bevattning och jordbruk.

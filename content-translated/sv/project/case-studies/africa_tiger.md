@@ -7,13 +7,13 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/africa_tiger1.jpg
-title: 'System för observation av och information om vatten: användning av jordobservationsdata
+title: 'System för vattenobservation och vatteninformation: användning av jordobservationsdata
   för integrerad förvaltning av vattenresurser i Afrika'
 type: case-study
 
 ---
 {{<content-start >}}
-# System för observation av och information om vatten: användning av jordobservationsdata för integrerad förvaltning av vattenresurser i Afrika
+# System för vattenobservation och vatteninformation: användning av jordobservationsdata för integrerad förvaltning av vattenresurser i Afrika
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -25,7 +25,7 @@ Water Observation and Information System (WOIS) är ett program med öppen käll
 ## Systembeskrivning
 WOIS kan ses som ett mångsidigt system med en rumslig databas, funktioner för att extrahera och bearbeta jordobservationsdata samt integrerade verktyg och modeller för beslutsstöd, till exempel hydrologisk modellering och visualisering och analys i GIS. WOIS bygger på QGIS, som fungerar som grafiskt användargränssnitt. QGIS valdes som central plattform tack vare sitt tydliga och tillgängliga gränssnitt, sin aktiva utvecklargemenskap, möjligheten att enkelt lägga till funktioner med Python-insticksmoduler och sin goda interoperabilitet med viktiga GIS-dataformat genom biblioteket Geospatial Data Abstraction Library (GDAL/OGR).
 
-Den integrerade bearbetningsverktygslådan, tidigare känd som SEXTANTE, gör det dessutom enkelt att införliva geobearbetningsalgoritmer från olika program i QGIS. Den samlar ett stort antal algoritmer, både sådana som ingår i QGIS och sådana som hämtas från externa program som GRASS GIS och Orfeo Toolbox. Under utvecklingen av WOIS lades stöd till för algoritmer från ESA:s program BEAM, NEST och Sentinel-1 Toolbox samt för att ställa in och köra SWAT-baserade hydrologiska modeller. Verktygslådan gör det också enkelt att lägga till egna R- och Python-skript. Indata och utdata från algoritmerna kan utvärderas med QGIS funktioner för in- och utmatning av data, rendering och kartskapande.
+Den integrerade verktygslådan Bearbetning, tidigare känd som SEXTANTE, gör det dessutom enkelt att införliva geobearbetningsalgoritmer från olika program i QGIS. Den samlar ett stort antal algoritmer, både sådana som ingår i QGIS och sådana som hämtas från externa program som GRASS GIS och Orfeo Toolbox. Under utvecklingen av WOIS lades stöd till för algoritmer från ESA:s program BEAM, NEST och Sentinel-1 Toolbox samt för att ställa in och köra SWAT-baserade hydrologiska modeller. Verktygslådan gör det också enkelt att lägga till egna R- och Python-skript. Indata och utdata från algoritmerna kan utvärderas med QGIS funktioner för in- och utmatning av data, rendering och kartskapande.
 
 En viktig fördel med bearbetningsverktygslådan är att den gör det möjligt att använda funktioner från olika algoritmleverantörer tillsammans för databearbetning och analys. Det går att skapa automatiska bearbetningsmodeller och, med en QGIS-insticksmodul som utvecklades inom TIGER-NET, kombinera algoritmer från olika leverantörer i stegvisa bearbetningskedjor. Funktionen användes för att skapa ett bibliotek med standardiserade arbetsflöden och instruktioner för vanliga men komplexa uppgifter inom analys av jordobservationsdata för vattenresurshantering.
 

@@ -28,7 +28,7 @@ Utgåvor och utveckling av QGIS följer ett tidsbaserat schema (färdplan).
 - Jämna versionsnummer (2.18, 3.2 osv.) betecknar utgåvor.
 - Udda versionsnummer (2.99, 3.1 osv.) betecknar utvecklingsversioner.
 
-En ny utgåva kommer var fjärde månad. Under de första tre månaderna utvecklas nya funktioner. Den sista månaden före utgivningen fryses funktionerna och tiden används för testning, felrättning, översättning och förberedelser. Vid utgivningen skapas en gren med ett jämnt utgåvenummer och master-grenen går vidare till nästa udda version. Efter utgivningen efterfrågas paket.
+En ny utgåva kommer var fjärde månad. Under de första tre månaderna utvecklas nya funktioner. Den sista månaden före utgivningen fryses funktionerna och tiden används för testning, felrättning, översättning och utgivningsförberedelser. Vid utgivningen skapas en gren med ett jämnt versionsnummer och huvudgrenen går vidare till nästa udda version. Efter utgivningen efterlyses paket för distribution.
 
 Var tredje utgåva (med början vid 2.8) är en långtidsversion (LTR) som underhålls tills nästa långtidsversion kommer.
 ## Utvecklingsfas
@@ -71,8 +71,8 @@ Schemat finns också som [iCalendar](https://qgis.org/schedule.ics).
 | FF | Funktionsfrysning, slutet på utvecklingsfasen |
 | PR | Punktutgåva av den senaste utgåvan och LTR-grenen |
 | EPR | Extra punktutgåva |
-| <span class="rm-current"> aktuell </span> | <span class="rm-current"> utgåvor som stöds nu: {{< param "ltrrelease" >}} and {{< param "release" >}} </span> |
-| <span class="rm-next"> nästa </span> | <span class="rm-next"> nästa releases </span> |
+| <span class="rm-current"> aktuell </span> | <span class="rm-current"> utgåvor som stöds nu: {{< param "ltrrelease" >}} och {{< param "release" >}} </span> |
+| <span class="rm-next"> nästa </span> | <span class="rm-next"> nästa utgåvor </span> |
 
 ## Plats för förhandsversioner/nattliga byggen{#qgis-prereleases }
 | Plattform | Plats |

@@ -11,9 +11,9 @@ type: page
 {{<content-start >}}
 # Arkiv
 Tidigare versioner av QGIS finns tillgängliga på följande platser:
-* [QGIS.org-hostade nedladdningar](/downloads)
+* [Nedladdningar från QGIS.org](/downloads)
 * [Äldre utgåvor för macOS / OS X](/downloads/macOS/)
-* [OSGeo-hostade nedladdningar](https://download.osgeo.org/qgis/)
+* [Nedladdningar från OSGeo](https://download.osgeo.org/qgis/)
 * [Äldre macOS/OS X-paket från Kyngchaos](https://www.kyngchaos.com/software/archive/).
 
 Insticksmoduler för QGIS finns också [på plugins.qgis.org](https://plugins.qgis.org/plugins/).

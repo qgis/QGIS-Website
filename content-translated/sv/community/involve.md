@@ -4,8 +4,8 @@ draft: false
 heroImage: img/involve.jpg
 sidebar: true
 subtitle: QGIS utvecklas av ett team av engagerade volontärer och organisationer.
-  Vi vill främja en välkomnande gemenskap för människor av alla etniciteter, övertygelser
-  och kön och med alla slags bakgrunder
+  Vi vill främja en välkomnande gemenskap för människor med alla etniska tillhörigheter,
+  trosuppfattningar, kön och bakgrunder.
 title: Engagera dig
 type: page
 
@@ -28,7 +28,7 @@ Använd kanalerna för att få hjälp av andra användare och utvecklare eller h
 
 Prenumerera gärna på valfri lista och bidra genom att svara på frågor och dela med dig av dina erfarenheter.
 
-[Sidan med gemenskapens supportkanaler]({{< ref "resources/support" >}})
+[Sidan med användargemenskapens supportkanaler]({{< ref "resources/support" >}})
 
 {{<rich-content-end >}}
 
@@ -44,7 +44,7 @@ Prenumerera gärna på valfri lista och bidra genom att svara på frågor och de
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Rapportera fel
-Om du stöter på problem när du arbetar med QGIS, meddela QGIS-utvecklarna.
+Om du stöter på problem när du arbetar med QGIS kan du meddela QGIS-utvecklarna.
 
 [Rapportera ett problem]({{< ref "resources/support/bug-reporting" >}})
 
@@ -62,7 +62,7 @@ Om du stöter på problem när du arbetar med QGIS, meddela QGIS-utvecklarna.
 
 {{<rich-content-start themeClass="coloring-4" >}}
 ### QGIS-dokumentation
-Att skriva dokumentation är en bra början för ditt första bidrag till projektet. Om du vill bidra till dokumentationen hittar du en introduktion och riktlinjer här:
+Att skriva dokumentation är ett bra sätt att göra ditt första bidrag till projektet. Om du vill delta i arbetet med dokumentationen hittar du en introduktion och riktlinjer här:
 
 [Så skriver du dokumentation](https://docs.qgis.org/latest/en/docs/documentation_guidelines/)
 
@@ -137,7 +137,7 @@ QGIS Core består av bibliotek för att bygga anpassade applikationer via ett ro
 {{<rich-box-start layoutClass="has-right rounded" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-### Stödja & donera
+### Stöd och donera
 Vi välkomnar två typer av finansiella bidrag:
 
 {{<button class="is-primary1" link="funding/membership" text="Bli stödmedlem" >}}

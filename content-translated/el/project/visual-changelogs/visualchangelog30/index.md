@@ -671,7 +671,7 @@ This feature was developed by [Nyall Dawson (North Road)](https://north-road.com
 ![image100](images/entries/4bfb34794edbff35e6336c165993278e9a515644.jpeg.400x300_q85_crop.webp)
 
 This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: Hide Deselected Layers action
 Allows you to quickly hide all deselected layers. This is very handy when you have a large project and want to quickly hide all except for a couple of layers
 
@@ -775,9 +775,9 @@ Many more algorithms now respect Z/M values and do not discard this information,
 The following algorithms were added to Processing from the Raster Analysis plugin:
 - Όψη
 - Κλίση
-- Ruggedness
+- Τραχύτητα
 - Λοφοσκιά
-- Relief
+- Ανάγλυφο
 
 Now these algorithms can be used in scripts, models and for batch processing.
 

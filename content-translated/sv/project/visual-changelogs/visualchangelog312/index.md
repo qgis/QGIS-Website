@@ -119,7 +119,7 @@ Funktionen finansierades av [QGIS.CH och andra genom en insamlingskampanj](https
 
 Funktionen utvecklades av [Hugo Mercier (Oslandia)](https://www.oslandia.com)
 ### Funktion: Använd det statiska värdet när utvärdering av rotation i decimalgrader misslyckas
-Teckenförklaringen fungerar nu också med datadefinierad rotation. QGIS kunde redan tillämpa datadefinierad rotation på symboler och enskilda symbollager, men då fungerade teckenförklaringen dåligt. Nu kan du styra rotationen i teckenförklaringen genom att ändra standardvärdena intill de datadefinierade egenskaperna.
+Teckenförklaringen fungerar nu också med datadefinierad rotation. QGIS kunde redan tillämpa datadefinierad rotation på symboler och enskilda symbollager, men då fungerade teckenförklaringen dåligt. Nu kan du styra rotationen av symboler och symboldelar som definierats i symbollager i teckenförklaringen genom att ändra standardvärdena intill de datadefinierade egenskaperna.
 
 Tidigare användes alltid 0 när ett uttryck misslyckades. Det gjorde det svårt att skapa en lämplig teckenförklaring i vissa fall.
 
@@ -153,7 +153,7 @@ Funktionen lägger till en densitetsbaserad metod för att ange antalet punkter 
 
 Funktionen utvecklades av Mathieu Pellerin
 ### Funktion: Ny typ av symbollager för slumpmässig markörfyllning
-Den nya fyllningssymbollagertypen ”Slumpmässig markörfyllning” låter dig rendera polygonobjekt med en markörsymbol på slumpmässiga platser innanför polygonens gräns.
+Den nya typen av fyllningssymbollager, ”Slumpmässig markörfyllning”, låter dig rendera polygonobjekt med en markörsymbol på slumpmässiga platser innanför polygonens gräns.
 
 Alternativen omfattar följande:
 - antal markörsymboler som ska ritas för polygonen
@@ -214,7 +214,7 @@ Funktionen finansierades av [SLYR](https://north-road.com/slyr/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ## Rendering
-### Funktion: Spela upp- och stoppknappar för uppspelning av meshlager
+### Funktion: Knappar för uppspelning och stopp av meshlager
 Det går att växla mellan meshlagrets datamängders tidssteg med knapparna för uppspelning och stopp. Uppspelningsinställningarna kan ändras i dialogrutan för tidsinställningar.
 
 ![bild23](images/entries/4799685965addef6ca2c788d82eea77e67e2f1f3.webp)
@@ -258,8 +258,8 @@ Det finns två sätt att rendera meshlagret i 3D-vyn:
 - Aktivera 3D-vyn i lageregenskaperna.
 
 Användaren kan välja följande inställningar:
-- aktivera eller avaktivera utjämnade trianglar
-- aktivera eller avaktivera trådmodell
+- aktivera eller inaktivera utjämnade trianglar
+- aktivera eller inaktivera trådmodell
 - välj linjebredd och linjefärg för trådmodellen
 - ändra den vertikala skalan
 - välj renderingsstil: enhetlig färg eller färgrampsskuggning
@@ -274,10 +274,10 @@ För närvarande kan meshlagret renderas som ett TIN, men rendering av datamäng
 Funktionen finansierades av [TUFLOW](http://www.tuflow.com)
 
 Funktionen utvecklades av [Vincent Cloarec (Lutra Consulting)](http://www.lutraconsulting.co.uk)
-### Funktion: Läs in 3D-vektorlagerdata i bakgrunden och i rutor
+### Funktion: Läs in data från 3D-vektorlager i bakgrunden och i plattor
 Data från vektorlager kan nu läsas in i 3D-kartvyer i bakgrunden. Tidigare låste inläsningen och tesselleringen hela gränssnittet, vilket kunde ta många sekunder beroende på hur komplexa indata var.
 
-Den grundläggande vektorlager-renderaren och den regelbaserade renderaren har ändrats för att använda QgsChunkedEntity, som redan används för terrängrendering. Utöver att gränssnittet inte längre låses finns två förbättringar:
+Den grundläggande renderaren för vektorlager och den regelbaserade renderaren har ändrats för att använda QgsChunkedEntity, som redan används för terrängrendering. Utöver att gränssnittet inte längre låses finns två förbättringar:
 - Inläsningen använder flera trådar i stället för en enda kärna
 - Data läses in i rutor, så 3D-rutorna kan visas medan andra data fortfarande läses in
 
@@ -298,7 +298,7 @@ Du kan till exempel dra en SVG-fil från en filhanterare till layouten för att 
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Ny typ av layoutobjekt: manuellt skapade fasta tabeller
-Den nya elementtypen låter dig skapa helt egna tabeller med manuellt innehåll, som i ett kalkylblad. Du kan styra cellernas innehåll samt förgrunds- och bakgrundsfärger. Fördefinierade rad- och kolumnhöjder kommer snart. En ny tabelldesigner låter dig anpassa tabellerna.
+Den nya elementtypen låter dig skapa helt egna tabeller med manuellt innehåll, som i ett kalkylblad. Du kan styra cellernas innehåll samt förgrunds- och bakgrundsfärger. Förinställda rad- och kolumnhöjder kommer snart. En ny dialogruta för tabelldesign gör att du kan anpassa tabellerna.
 
 ![bild29](images/entries/95cfa9a8c44fb0141474d80e4b3a5e7f98352e70.webp)
 
@@ -444,8 +444,8 @@ Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Förbättrad DXF-export
 Vi har byggt om DXF-exporten. Det gör exporten mer tillförlitlig och ger nya funktioner.
 - Geometrierna exporteras med sina stilar och block används
-- Z-koordinaten för 3D-geometrier bevaras
-- Etiketter exporteras med sina förankringspunkter och med hänsyn till vågrät och lodrät justering eller kvadrantinställningar
+- Z-koordinaterna för 3D-geometrier bevaras
+- Etiketter exporteras med sina förankringspunkter och med hänsyn till vågrät och lodrät justering eller kvadrantinställningar.
 
 Hela DXF-exporten har också förberetts för körning i en tråd. Nu återstår bara ett steg för att kunna köra den i bakgrunden, avbryta en pågående export eller göra den tillgänglig som en bearbetningsalgoritm.
 
@@ -454,7 +454,7 @@ Den här funktionen finansierades av [Kanton Schaffhausen](https://sh.ch/CMS/Web
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
 ## Formulär och komponenter
 ### Funktion: Skapa ett geometriskt objekt från relationsredigeraren
-Vi har lagt till möjligheten att skapa ett nytt objekt och digitalisera dess geometri direkt i relationsredigerarens komponent. Det är nu enklare att lägga till ett geografiskt objekt som är relaterat till det överordnade objekt som visas.
+Du kan nu skapa ett nytt objekt och digitalisera dess geometri direkt i relationsredigeraren. Det är därmed enklare att lägga till ett geografiskt objekt som är relaterat till det aktuella objektet.
 
 ![bild40](images/entries/fe03aefab87464e54b70569e6d05ad09a1b8fae5.gif)
 
@@ -476,7 +476,7 @@ Formulärdesignern för dra och släpp har fått flera förbättringar i använd
 
 ![bild42](images/entries/5f47cb6311a9bffef94128a703719d709deb995a.gif)
 
-Funktionen finansierades av QGIS.org för felrättningar
+Funktionen finansierades av QGIS.orgs arbete med felrättningar
 
 Den här funktionen utvecklades av [Denis Rouzaud, OPENGIS.ch](https://opengis.ch)
 ## Lagerpanelen
@@ -508,7 +508,7 @@ Funktionen finansierades av [Österrikes ministerium för jordbruk, skogsbruk, m
 
 Funktionen utvecklades av [Peter Petrik (Lutra Consulting)](http://www.lutraconsulting.co.uk)
 ## Bearbetning
-### Funktion: Paketera nya lager i en befintlig GeoPackage
+### Funktion: Lägg till nya lager i en befintlig GeoPackage-fil
 Vi har förbättrat den befintliga bearbetningsalgoritmen *paketera lager* så att den kan lägga till nya lager i befintliga GeoPackage-filer. Inaktivera parametern OVERWRITE och ange en befintlig GeoPackage-fil för att använda funktionen.
 
 ![bild46](images/entries/35d87f4826aad132de4a0b99ac7c775f6aa9b029.webp)
@@ -516,38 +516,38 @@ Vi har förbättrat den befintliga bearbetningsalgoritmen *paketera lager* så a
 Den här funktionen finansierades av [BikePlan](https://www.bikeplan.ch/)
 
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
-### Funktion: Fuzzylogik – Fuzzyfiera raster (linjärt medlemskap)
-Algoritmen Fuzzify raster (linjärt medlemskap) är en inbyggd implementation av en fuzzylogisk algoritm. Den omvandlar ett indataraster till ett fuzzifierat raster och tilldelar värden mellan 0 och 1 enligt en linjär medlemskapsfunktion. Värdet 0 innebär inget medlemskap i den definierade fuzzy mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad den linjära medlemskapsfunktionen.
+### Funktion: Fuzzylogik – Gör raster suddigt (linjärt medlemskap)
+Algoritmen Fuzzify raster (linjärt medlemskap) är en inbyggd implementation av en suddlogisk algoritm. Den omvandlar ett indataraster till ett suddigt raster och tilldelar värden mellan 0 och 1 enligt en linjär medlemskapsfunktion. Värdet 0 innebär inget medlemskap i den definierade suddiga mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad den linjära medlemskapsfunktionen.
 
 ![bild47](images/entries/bfb37d710293c252dae11b67b25bdc1431f13815.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Funktion: Fuzzylogik – Fuzzyfiera raster (potensmedlemskap)
-Algoritmen Fuzzify raster (potensbaserat medlemskap) är en inbyggd implementation av en fuzzylogisk algoritm. Den omvandlar ett indataraster till ett fuzzifierat raster och tilldelar värden mellan 0 och 1 enligt en potensbaserad medlemskapsfunktion. Värdet 0 innebär inget medlemskap i den definierade fuzzy mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad den potensbaserade medlemskapsfunktionen.
+### Funktion: Fuzzylogik – Gör raster suddigt (potensmedlemskap)
+Algoritmen Fuzzify raster (potensbaserat medlemskap) är en inbyggd implementation av en suddlogisk algoritm. Den omvandlar ett indataraster till ett suddigt raster och tilldelar värden mellan 0 och 1 enligt en potensbaserad medlemskapsfunktion. Värdet 0 innebär inget medlemskap i den definierade suddiga mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad den potensbaserade medlemskapsfunktionen.
 
 ![bild48](images/entries/7a81ecd4414ee39b37e575863687615c88e9a856.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Funktion: Fuzzylogik – Fuzzyfiera raster (litet medlemskap)
-Algoritmen Fuzzify raster (litet medlemskap) är en inbyggd implementation av en fuzzylogisk algoritm. Den omvandlar ett indataraster till ett fuzzifierat raster och tilldelar värden mellan 0 och 1 enligt medlemskapsfunktionen ”small”. Värdet 0 innebär inget medlemskap i den definierade fuzzy mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad funktionen. Funktionen konstrueras med två användardefinierade indatarastervärden som anger punkten för halvt medlemskap (mittpunkten ger 0,5) och en fördefinierad funktionsspridning som styr hur funktionen stiger.
+### Funktion: Fuzzylogik – Gör raster suddigt (litet medlemskap)
+Algoritmen Fuzzify raster (litet medlemskap) är en inbyggd implementation av en suddlogisk algoritm. Den omvandlar ett indataraster till ett suddigt raster och tilldelar värden mellan 0 och 1 enligt medlemskapsfunktionen ”small”. Värdet 0 innebär inget medlemskap i den definierade suddiga mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad funktionen. Funktionen konstrueras med två användardefinierade indatarastervärden som anger punkten för halvt medlemskap (mittpunkten ger 0,5) och en fördefinierad funktionsspridning som styr hur funktionen stiger.
 
 ![bild49](images/entries/2bef948a7b02bd26208ca98e9ddb243d46d104a6.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Funktion: Fuzzylogik – Fuzzyfiera raster (stort medlemskap)
-Algoritmen Fuzzify raster (stort medlemskap) är en inbyggd implementation av en fuzzylogisk algoritm. Den omvandlar ett indataraster till ett fuzzifierat raster och tilldelar värden mellan 0 och 1 enligt medlemskapsfunktionen ”large”. Värdet 0 innebär inget medlemskap i den definierade fuzzy mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad funktionen. Funktionen konstrueras med två användardefinierade indatarastervärden som anger punkten för halvt medlemskap (mittpunkten ger 0,5) och en fördefinierad funktionsspridning som styr hur funktionen stiger.
+### Funktion: Fuzzylogik – Gör raster suddigt (stort medlemskap)
+Algoritmen Fuzzify raster (stort medlemskap) är en inbyggd implementation av en suddlogisk algoritm. Den omvandlar ett indataraster till ett suddigt raster och tilldelar värden mellan 0 och 1 enligt medlemskapsfunktionen ”large”. Värdet 0 innebär inget medlemskap i den definierade suddiga mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad funktionen. Funktionen konstrueras med två användardefinierade indatarastervärden som anger punkten för halvt medlemskap (mittpunkten ger 0,5) och en fördefinierad funktionsspridning som styr hur funktionen stiger.
 
 ![bild50](images/entries/10963d11812664a76d4fc3fac72777c34a08c767.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Funktion: Fuzzylogik – Fuzzyfiera raster (Gaussiskt medlemskap)
-Algoritmen Fuzzify raster (gaussiskt medlemskap) är en inbyggd implementation av en fuzzylogisk algoritm. Den omvandlar ett indataraster till ett fuzzifierat raster och tilldelar värden mellan 0 och 1 enligt den gaussiska medlemskapsfunktionen. Värdet 0 innebär inget medlemskap i den definierade fuzzy mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad den gaussiska funktionen. Funktionen konstrueras med två användardefinierade indatavärden som anger funktionens mittpunkt (som ger 1) och en fördefinierad funktionsspridning som styr funktionens utbredning.
+### Funktion: Fuzzylogik – Gör raster suddigt (gaussiskt medlemskap)
+Algoritmen Fuzzify raster (gaussiskt medlemskap) är en inbyggd implementation av en suddlogisk algoritm. Den omvandlar ett indataraster till ett suddigt raster och tilldelar värden mellan 0 och 1 enligt den gaussiska medlemskapsfunktionen. Värdet 0 innebär inget medlemskap i den definierade suddiga mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad den gaussiska funktionen. Funktionen konstrueras med två användardefinierade indatavärden som anger funktionens mittpunkt (som ger 1) och en fördefinierad funktionsspridning som styr funktionens utbredning.
 
 ![bild51](images/entries/58068dc6518a0df20a39df69ea4175f7b196b049.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Funktion: Fuzzylogik – Fuzzyfiera raster (närhetsmedlemskap)
-Algoritmen Fuzzify raster (närhetsmedlemskap) är en inbyggd implementation av en fuzzylogisk algoritm. Den omvandlar ett indataraster till ett fuzzifierat raster och tilldelar värden mellan 0 och 1 enligt medlemskapsfunktionen ”near”. Värdet 0 innebär inget medlemskap i den definierade fuzzy mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad närhetsfunktionen. Funktionen konstrueras med två användardefinierade indatavärden som anger närhetsfunktionens mittpunkt (som ger 1) och en fördefinierad funktionsspridning som styr dess utbredning.
+### Funktion: Fuzzylogik – Gör raster suddigt (närhetsmedlemskap)
+Algoritmen Fuzzify raster (närhetsmedlemskap) är en inbyggd implementation av en suddlogisk algoritm. Den omvandlar ett indataraster till ett suddigt raster och tilldelar värden mellan 0 och 1 enligt medlemskapsfunktionen ”near”. Värdet 0 innebär inget medlemskap i den definierade suddiga mängden och värdet 1 innebär fullständigt medlemskap. Däremellan följer rastervärdenas medlemskapsgrad närhetsfunktionen. Funktionen konstrueras med två användardefinierade indatavärden som anger närhetsfunktionens mittpunkt (som ger 1) och en fördefinierad funktionsspridning som styr dess utbredning.
 
 ![bild52](images/entries/a4873da4c5e782a14caaa02f279ef92ba5bf5a38.webp)
 
@@ -654,7 +654,7 @@ Du kan nu uppdatera OGC-tjänster i webbläsaren. Skärmbilden nedan visar ett e
 Den här funktionen utvecklades av [Samweli Mwakisambwe](https://api.github.com/users/Samweli)
 ## Dataleverantörer
 ### Funktion: Ändrad ikon för WMTS-lagersamlingar
-Ikonen för WMTS-lagersamlingar var tidigare ett databasschema i stället för en WMTS-relaterad ikon. Nu används en allmän WMS-ikon.
+Ikonen för WMTS-lagersamlingar föreställde tidigare ett databasschema i stället för något som var kopplat till WMTS. Nu används en allmän WMS-ikon.
 
 Funktionen finansierades av [Kartoza](http://kartoza.com/)
 
@@ -675,7 +675,7 @@ Funktionen utvecklades av [Samweli Mwakisambwe](http://samweli.github.io/)
 Funktionen finansierades av [Kartoza](http://kartoza.com/)
 
 Funktionen utvecklades av [Samweli Mwakisambwe](http://samweli.github.io/)
-### Funktion: Staplade 3D-meshar
+### Funktion: Staplade 3D-meshlager
 MDAL och QGIS stöder nu staplade 3D-meshar, särskilt i TUFLOW-FV-format. I den här versionen behöver du välja en lämplig medelvärdesmetod i QGIS-gränssnittet. Därefter kan du bläddra i data på samma sätt som för andra 2D-datamängder.
 
 ![bild67](images/entries/dc3d85153d9bcecdf7ebbc6433c7cb40319e00dd.webp)
@@ -757,7 +757,7 @@ Den här funktionen finansierades av [Planet](https://planet.com)
 
 Den här funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com)
 ## QGIS Server
-### Funktion: QGIS utvecklingsserver
+### Funktion: QGIS utvecklingsserverprogram
 **QGIS HTTP-utvecklingsserver**
 
 Detta är ett litet fristående kommandoradsprogram som tillhandahåller en minimal HTTP-utvecklingsserver för QGIS Server.
@@ -791,7 +791,7 @@ Exempel på utdata:
 
 Den här funktionen utvecklades av [Alessandro Pasotti](https://api.github.com/users/elpaso)
 ### Funktion: Lägg till serverparametrarna NO_MTEXT och FORCE_2D för DXF-export
-QGIS Server stöder nu de nya parametrarna `NO_MTEXT` och `FORCE_2D` för att styra text- och linjesymboliken i genererade DXF-filer. De lägger till parametrar som saknades i GetDxf-anropet
+QGIS Server stöder nu de nya parametrarna `NO_MTEXT` och `FORCE_2D` för att styra text- och linjesymboliken i genererade DXF-filer. Parametrarna har lagts till i GetDxf-anropet.
 
 Funktionen utvecklades av [Matthias Kuhn](https://api.github.com/users/m-kuhn)
 ### Funktion: Lägg till JSON-stöd för WMS GetLegendGraphic
@@ -822,35 +822,35 @@ Funktionen utvecklades av Stephen Knox
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.10 (GitHub) |
 | --- | --- | --- | --- |
 | Gruppen ”Senaste” visas inte när dialogrutan ”Markera med uttryck” öppnas | [#33791](https://github.com/qgis/QGIS/issues/33791) | [PR #33922](https://github.com/qgis/QGIS/pull/33922) | [PR #33922](https://github.com/qgis/QGIS/pull/33922) |
-| QGIS Server hittar inte shapefilen och försöker öppna en absolut sökväg i stället för en relativ | [#33200](https://github.com/qgis/QGIS/issues/33200) | [PR #33925](https://github.com/qgis/QGIS/pull/33925) | riskabelt |
+| QGIS Server hittar inte shapefilen och försöker öppna en absolut sökväg i stället för en relativ sökväg | [#33200](https://github.com/qgis/QGIS/issues/33200) | [PR #33925](https://github.com/qgis/QGIS/pull/33925) | riskabelt |
 | Ej rapporterat: Felaktig länk på serversidan för WFS3-objekt (för många snedstreck) | Ej rapporterat | [PR #33926](https://github.com/qgis/QGIS/pull/33926) | riskabelt |
 | QGIS genomsöker rastertabeller vid anslutning till PostGIS | [#33885](https://github.com/qgis/QGIS/issues/33885) | [PR #33922](https://github.com/qgis/QGIS/pull/33922) | [PR #34288](https://github.com/qgis/QGIS/pull/34288) |
 | Fliken Information i lageregenskaperna – formateringsproblem | [#33862](https://github.com/qgis/QGIS/issues/33862) | [PR #33955](https://github.com/qgis/QGIS/pull/33955) | [PR #34289](https://github.com/qgis/QGIS/pull/34289) |
-| Det går inte att ange minimi- och maximivärden som decimaltal i rastersymbologin i QGIS för Linux | [#33859](https://github.com/qgis/QGIS/issues/33859) | Fungerar för mig i nuvarande master |  |
+| Det går inte att ange minimi- och maximivärden som decimaltal i rastersymbologin i QGIS för Linux | [#33859](https://github.com/qgis/QGIS/issues/33859) | Fungerar för mig i den aktuella huvudgrenen |  |
 | QgsVectorLayer readStyle läser inte in skalberoende synlighet | [#33840](https://github.com/qgis/QGIS/issues/33840) | [PR #33987](https://github.com/qgis/QGIS/pull/33987) | [PR #34289](https://github.com/qgis/QGIS/pull/34289) |
 | Kategoriserad symbolisering fungerar inte för bigint-kolumner i QGIS | [#33585](https://github.com/qgis/QGIS/issues/33585) | [PR #33992](https://github.com/qgis/QGIS/pull/33992) | [PR #34290](https://github.com/qgis/QGIS/pull/34290) |
 | QGIS kan inte tillämpa stilfiler på raster | [#29427](https://github.com/qgis/QGIS/issues/29427) | Ingen ändring krävs, men undersökningen pågår |  |
-| Kopiering och inklistring av objekt fungerar inte korrekt för MultilineStringZ | [#33977](https://github.com/qgis/QGIS/issues/33977) | Fungerar för mig i nuvarande master |  |
+| Kopiering och inklistring av objekt fungerar inte korrekt för MultilineStringZ | [#33977](https://github.com/qgis/QGIS/issues/33977) | Fungerar för mig i den aktuella huvudgrenen |  |
 | Redigeringsformuläret visar och sparar råa standardvärden från GeoPackage, SpatiaLite eller SQLite | [#33383](https://github.com/qgis/QGIS/issues/33383) | [PR #34012](https://github.com/qgis/QGIS/pull/34012) | [PR #34298](https://github.com/qgis/QGIS/pull/34298) |
 | Det går inte att avmarkera lager i ordningspanelen | [#33854](https://github.com/qgis/QGIS/issues/33854) | [PR #34015](https://github.com/qgis/QGIS/pull/34015) | [PR #34288](https://github.com/qgis/QGIS/pull/34288) |
 | PostgreSQLs identitetskolumn känns inte igen korrekt | [#29560](https://github.com/qgis/QGIS/issues/29560) | [PR #34017](https://github.com/qgis/QGIS/pull/34017) | [PR #34291](https://github.com/qgis/QGIS/pull/34291) |
-| SpatiaLite-leverantören känner inte igen automatiskt ökande primärnycklar när tabelldefinitionen använder grav accent | [#34085](https://github.com/qgis/QGIS/issues/34085) | [PR #34012](https://github.com/qgis/QGIS/pull/34012) | [PR #34298](https://github.com/qgis/QGIS/pull/34298) |
+| SpatiaLite-leverantören känner inte igen primärnycklar med automatisk uppräkning när tabelldefinitionen använder gravtecken | [#34085](https://github.com/qgis/QGIS/issues/34085) | [PR #34012](https://github.com/qgis/QGIS/pull/34012) | [PR #34298](https://github.com/qgis/QGIS/pull/34298) |
 | QGIS kraschar när jag klickar på knappen ”Hantera kartteman” | [#33295](https://github.com/qgis/QGIS/issues/33295) | [PR #34090](https://github.com/qgis/QGIS/pull/34090) | [PR #34098](https://github.com/qgis/QGIS/pull/34098) |
-| QGIS Server – WMS-anropet GetPrint misslyckas med ATLAS_PK | [#30817](https://github.com/qgis/QGIS/issues/30817) | Fungerar för mig i nuvarande master |  |
+| QGIS Server – WMS-anropet GetPrint misslyckas med ATLAS_PK | [#30817](https://github.com/qgis/QGIS/issues/30817) | Fungerar för mig i den aktuella huvudgrenen |  |
 | QGIS 3.10.2 ersätter 0 med NULL | [#34118](https://github.com/qgis/QGIS/issues/34118) | [PR #34152](https://github.com/qgis/QGIS/pull/34152) | [PR #34292](https://github.com/qgis/QGIS/pull/34292) |
 | Inkonsistent användning och visning av NULL-värden | [#28643](https://github.com/qgis/QGIS/issues/28643) | [PR #34157](https://github.com/qgis/QGIS/pull/34157) | [PR #34293](https://github.com/qgis/QGIS/pull/34293) |
-| DB Manager i 3.11 Master kan inte ansluta till en PostGIS-aktiverad databas | [#34132](https://github.com/qgis/QGIS/issues/34132) | [PR #34171](https://github.com/qgis/QGIS/pull/34171) | Ej tillämpligt |
+| DB Manager i 3.11 Master kan inte ansluta till en databas med PostGIS aktiverat | [#34132](https://github.com/qgis/QGIS/issues/34132) | [PR #34171](https://github.com/qgis/QGIS/pull/34171) | Ej tillämpligt |
 | QGIS följer inte OGC:s riktlinjer för KVP-parametrar | [#34148](https://github.com/qgis/QGIS/issues/34148) | [PR #34175](https://github.com/qgis/QGIS/pull/34175) | [PR #34294](https://github.com/qgis/QGIS/pull/34294) |
 | QGIS 3.10 hittar inte primärnyckeln för PostgreSQL-vyer | [#34167](https://github.com/qgis/QGIS/issues/34167) | [PR #34179](https://github.com/qgis/QGIS/pull/34179) | [PR #34295](https://github.com/qgis/QGIS/pull/34295) |
 | När ett tillfälligt lager dupliceras ignoreras tillagda fält | [#34134](https://github.com/qgis/QGIS/issues/34134) | [PR #34199](https://github.com/qgis/QGIS/pull/34199) | [PR #34203](https://github.com/qgis/QGIS/pull/34203) |
 | Projekt-XML i QGIS master är ogiltig | [#34218](https://github.com/qgis/QGIS/issues/34218) | [PR #34219](https://github.com/qgis/QGIS/pull/34219) | [PR #34297](https://github.com/qgis/QGIS/pull/34297) |
 | Villkorsstyrd formatering av hela rader formaterar fel rader | [#34122](https://github.com/qgis/QGIS/issues/34122) | [PR #34305](https://github.com/qgis/QGIS/pull/34305) | [PR #34315](https://github.com/qgis/QGIS/pull/34315) |
-| Fel i filteruttrycket returnerar true | [#34259](https://github.com/qgis/QGIS/issues/34259) | [PR #34309](https://github.com/qgis/QGIS/pull/34309) | [PR #34512](https://github.com/qgis/QGIS/pull/34512) |
+| Ett fel i filteruttrycket ger resultatet true | [#34259](https://github.com/qgis/QGIS/issues/34259) | [PR #34309](https://github.com/qgis/QGIS/pull/34309) | [PR #34512](https://github.com/qgis/QGIS/pull/34512) |
 | Fälten förskjuts vid import till GeoPackage av ett lager med ett FID-attribut | [#32927](https://github.com/qgis/QGIS/issues/32927) | [PR #32934](https://github.com/qgis/QGIS/pull/32934) | Ej tillämpligt |
 | ”Dela objekt” för PostGIS-lager har blivit långsamt sedan 3.6 | [#34326](https://github.com/qgis/QGIS/issues/34326) | Stängt: Felet kan inte återskapas med någon av de tillhandahållna datamängderna |  |
 | Det går inte att lägga till eller spara fler än en post eller ett objekt i ett SpatiaLite-lager eller en SpatiaLite-tabell | [#34379](https://github.com/qgis/QGIS/issues/34379) | [PR #34423](https://github.com/qgis/QGIS/pull/34423) | [PR #34513](https://github.com/qgis/QGIS/pull/34513) |
 | QGIS kraschar när ”Standardvärde” ändras i lageregenskaperna för ett tillfälligt punktlager efter redigering av ett objekt | [#34404](https://github.com/qgis/QGIS/issues/34404) | [PR #34428](https://github.com/qgis/QGIS/pull/34428) | [PR #34514](https://github.com/qgis/QGIS/pull/34514) |
-| Rasterkalkylatorn omvandlar en rad pixlar till nodata | [#34435](https://github.com/qgis/QGIS/issues/34435) | [PR #34460](https://github.com/qgis/QGIS/pull/34460) | [PR #34511](https://github.com/qgis/QGIS/pull/34511) |
+| Rasterkalkylatorn omvandlar en rad pixlar till pixlar utan data | [#34435](https://github.com/qgis/QGIS/issues/34435) | [PR #34460](https://github.com/qgis/QGIS/pull/34460) | [PR #34511](https://github.com/qgis/QGIS/pull/34511) |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://www.qgis.org/)
 
@@ -862,7 +862,7 @@ Funktionen utvecklades av [Alessandro Pasotti](https://www.itopen.it/)
 | Körningar av testsviten lämnar hundratals kataloger i ~/.local/share | [#34185](https://github.com/qgis/QGIS/issues/34185) | [Incheckning 96a7fb8](https://github.com/qgis/QGIS/commit/96a7fb8f5acf3a278919f88c7c5abc4d20b8b6c2) | Ej tillämpligt |
 | Sluta använda den utfasade konstruktorn QgsCoordinateReferenceSystem | [PR #34186](https://github.com/qgis/QGIS/pull/34186) | [Incheckning b4fa419](https://github.com/qgis/QGIS/commit/b4fa419f7654ea7d1bce666b99f0534c415d8634) | Ej tillämpligt |
 | Sök bara efter punktmoln i schemat för dess installerade tillägg | [#33509](https://github.com/qgis/QGIS/issues/33509) | [Incheckning 1f44b29](https://github.com/qgis/QGIS/commit/1f44b29933bff3b8806bba75b761dd47b6c349c8) | Ej tillämpligt |
-| QGIS 3.10 kan inte läsa in PostGIS-tabell på macOS Catalina | [#32558](https://github.com/qgis/QGIS/issues/32558) | [Incheckning d15ce6b](https://github.com/qgis/QGIS/commit/d15ce6b4c30f9faed8b818c575d6b729192fa064) | [Incheckning a06b164](https://github.com/qgis/QGIS/commit/a06b164b5465ee7a0f8509e737d7c71ea7c166db) |
+| QGIS 3.10 kan inte läsa in en PostGIS-tabell på macOS Catalina | [#32558](https://github.com/qgis/QGIS/issues/32558) | [Incheckning d15ce6b](https://github.com/qgis/QGIS/commit/d15ce6b4c30f9faed8b818c575d6b729192fa064) | [Incheckning a06b164](https://github.com/qgis/QGIS/commit/a06b164b5465ee7a0f8509e737d7c71ea7c166db) |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://www.qgis.org/)
 
@@ -875,10 +875,10 @@ Funktionen utvecklades av Sandro Santilli
 | Det går inte att importera en 3D-vektor till en SpatiaLite-datakälla (fungerar för GPKG) | [#33883](https://github.com/qgis/QGIS/issues/33883) | [PR #33938](https://github.com/qgis/QGIS/pull/33938) | [PR #33945](https://github.com/qgis/QGIS/pull/33945) |
 | [Oracle] Åtgärda MultiSurface med rak polygon | - | [PR #33959](https://github.com/qgis/QGIS/pull/33959) | går inte att genomföra |
 | Geometrier i Oracle-tabellen underkänns av kontrollen sdo_geom.validate_geometry_with_context(..) | [#29085](https://github.com/qgis/QGIS/issues/29085) | [PR #33959](https://github.com/qgis/QGIS/pull/33959) | går inte att genomföra |
-| QGIS WFS / OGC API – Features visar inte attribut av listtyp korrekt | [#33758](https://github.com/qgis/QGIS/issues/33758) | [PR #33983](https://github.com/qgis/QGIS/pull/33983) | Ej tillämpligt |
+| QGIS WFS / OGC API – Features visar inte attribut av listtyp på rätt sätt | [#33758](https://github.com/qgis/QGIS/issues/33758) | [PR #33983](https://github.com/qgis/QGIS/pull/33983) | Ej tillämpligt |
 | Teckenförklaringen orsakar en krasch | [#32913](https://github.com/qgis/QGIS/issues/32913) | [PR #34004](https://github.com/qgis/QGIS/pull/34004) | [PR #34063](https://github.com/qgis/QGIS/pull/34063) |
 | Enhetsinställningen för ritningseffekter sparas inte | [#34089](https://github.com/qgis/QGIS/issues/34089) | [PR #34135](https://github.com/qgis/QGIS/pull/34135) | [PR #34151](https://github.com/qgis/QGIS/pull/34151) |
-| Felaktig georeferering av OZI .map | [#34299](https://github.com/qgis/QGIS/issues/34299) | [GDAL commit](https://github.com/OSGeo/gdal/commit/7bedf61bbb8d8c331642b44f30c083abb43f4085) | - |
+| Felaktig georeferering av OZI .map-filen | [#34299](https://github.com/qgis/QGIS/issues/34299) | [GDAL commit](https://github.com/OSGeo/gdal/commit/7bedf61bbb8d8c331642b44f30c083abb43f4085) | - |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://www.qgis.org/)
 
@@ -922,7 +922,7 @@ Den här funktionen utvecklades av [Paul Blottiere](https://hytech-imaging.fr/)
 | Åtgärdar renderingen av kartlageråtgärder i attributtabellen | Ej rapporterat | [PR #34266](https://github.com/qgis/QGIS/pull/34266) | Klart |
 | Förbättringar av dra och släpp (synkroniserar markeringar) | [#28570](https://github.com/qgis/QGIS/issues/28570) | [PR #34411](https://github.com/qgis/QGIS/pull/34411) | Återstår? |
 | Förbättringar av dra och släpp (behållarkonfiguration) | [#29063](https://github.com/qgis/QGIS/issues/29063) | [PR #34433](https://github.com/qgis/QGIS/pull/34433) |  |
-| Förbättringar av dra och släpp (dölj inte bakom dubbelklick) | [#29063](https://github.com/qgis/QGIS/issues/29063) | [PR #34479](https://github.com/qgis/QGIS/pull/34479) |  |
+| Förbättringar av dra och släpp (visa utan dubbelklick) | [#29063](https://github.com/qgis/QGIS/issues/29063) | [PR #34479](https://github.com/qgis/QGIS/pull/34479) |  |
 | Avaktivera automatisk panorering och skalning vid bläddring i attributtabellen när endast synliga objekt visas | [#34486](https://github.com/qgis/QGIS/issues/34486) | [PR #34493](https://github.com/qgis/QGIS/pull/34493) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://www.qgis.org/)
@@ -934,7 +934,7 @@ Den här funktionen utvecklades av [Denis Rouzaud](https://www.opengis.ch/)
 | Snappning och vertexverktyget fungerar inte med vissa lager om snappning var aktiverad vid inläsningen | [#33449](https://github.com/qgis/QGIS/issues/33449) | [PR #33757](https://github.com/qgis/QGIS/pull/33757) | Ej tillämpligt |
 | Det går inte att snappa i ett nytt projekt med ett nytt lager | [#32969](https://github.com/qgis/QGIS/issues/32969) | Dubblett | - |
 | Vertexverktygets cache uppdateras inte efter ändringar i linjeobjekt | [#33947](https://github.com/qgis/QGIS/issues/33947) | Åtgärdas inte | - |
-| ”Fyll ring” utlöser inte korrekt beräkning av arean i uttrycket ”Standardvärde” | [#32377](https://github.com/qgis/QGIS/issues/32377) | Stängt (åtgärdat i 3.10 och master) | - |
+| ”Fyll ring” utlöser inte rätt beräkning av arean i uttrycket ”Standardvärde” | [#32377](https://github.com/qgis/QGIS/issues/32377) | Stängt (åtgärdat i 3.10 och master) | - |
 | ”Visa objektformulär” öppnar fel objekt eller post | [#33880](https://github.com/qgis/QGIS/issues/33880) | [PR #34009](https://github.com/qgis/QGIS/pull/34009) | Återstår |
 | setFilterExpression och QGIS Filter ger olika resultat | [#33454](https://github.com/qgis/QGIS/issues/33454) | Stängt (inte ett QGIS-problem) | - |
 | Krasch med Oracle-vyer där primärnyckeln definierats som number utan precision | [#31626](https://github.com/qgis/QGIS/issues/31626) | [PR #34312](https://github.com/qgis/QGIS/pull/34312) | Återstår |
@@ -950,7 +950,7 @@ Den här funktionen utvecklades av [Julien Cabieces](https://www.oslandia.com/)
 | Snappning och vertexverktyget fungerar inte med vissa lager om snappning var aktiverad vid inläsningen | [#33449](https://github.com/qgis/QGIS/issues/33449) | [PR #33757](https://github.com/qgis/QGIS/pull/33757) | Ej tillämpligt |
 | Det går inte att snappa i ett nytt projekt med ett nytt lager | [#32969](https://github.com/qgis/QGIS/issues/32969) | Dubblett | - |
 | Vertexverktygets cache uppdateras inte efter ändringar i linjeobjekt | [#33947](https://github.com/qgis/QGIS/issues/33947) | Åtgärdas inte | - |
-| ”Fyll ring” utlöser inte korrekt beräkning av arean i uttrycket ”Standardvärde” | [#32377](https://github.com/qgis/QGIS/issues/32377) | Stängt (åtgärdat i 3.10 och master) | - |
+| ”Fyll ring” utlöser inte rätt beräkning av arean i uttrycket ”Standardvärde” | [#32377](https://github.com/qgis/QGIS/issues/32377) | Stängt (åtgärdat i 3.10 och master) | - |
 | ”Visa objektformulär” öppnar fel objekt eller post | [#33880](https://github.com/qgis/QGIS/issues/33880) | [PR #34009](https://github.com/qgis/QGIS/pull/34009) | Återstår |
 | setFilterExpression och QGIS Filter ger olika resultat | [#33454](https://github.com/qgis/QGIS/issues/33454) | Stängt (inte ett QGIS-problem) | - |
 | Krasch med Oracle-vyer där primärnyckeln definierats som number utan precision | [#31626](https://github.com/qgis/QGIS/issues/31626) | [PR #34312](https://github.com/qgis/QGIS/pull/34312) | Återstår |
@@ -963,14 +963,14 @@ Den här funktionen utvecklades av [Bertrand Rix](https://www.oslandia.com/)
 ### Funktion: Felrättningar av Loïc Bartoletti
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.10 (GitHub) |
 | --- | --- | --- | --- |
-| Slut vertex för linje vid redigering | [#32359](https://github.com/qgis/QGIS/issues/32359) | [PR #34217](https://github.com/qgis/QGIS/pull/34217) | [PR #34285](https://github.com/qgis/QGIS/pull/34285) |
+| Avsluta linjen med en vertex vid redigering | [#32359](https://github.com/qgis/QGIS/issues/32359) | [PR #34217](https://github.com/qgis/QGIS/pull/34217) | [PR #34285](https://github.com/qgis/QGIS/pull/34285) |
 | Åtgärdar länkning av GRASS på FreeBSD | Rapporterat på FreeBSD:s e-postlista | [PR #34088](https://github.com/qgis/QGIS/pull/34088) | [PR #34238](https://github.com/qgis/QGIS/pull/34238) |
-| [Regelbunden form] Tillåt att ett klick ångras vid digitalisering av nya objekt | [#25597](https://github.com/qgis/QGIS/issues/25597) | [PR #34080](https://github.com/qgis/QGIS/pull/34080) | [PR #34302](https://github.com/qgis/QGIS/pull/34302) |
+| [Regelbundna former] Tillåt att ett klick ångras vid digitalisering av nya objekt | [#25597](https://github.com/qgis/QGIS/issues/25597) | [PR #34080](https://github.com/qgis/QGIS/pull/34080) | [PR #34302](https://github.com/qgis/QGIS/pull/34302) |
 | Ta bort tillagd vertex med Lägg till cirkelsträng | [#29688](https://github.com/qgis/QGIS/issues/29688) | [PR #34058](https://github.com/qgis/QGIS/pull/34058) | [PR #34301](https://github.com/qgis/QGIS/pull/34301) |
 | Gummibandsvisningen fungerar inte korrekt vid digitalisering med ”Former” i ett roterat kartfönster | [#33287](https://github.com/qgis/QGIS/issues/33287) | Dubblett |  |
 | Digitalisering: LineStringZ ärver inte Z-koordinater från punkter om linjen börjar med snappning till en punkt utan Z-koordinat | [#33201](https://github.com/qgis/QGIS/issues/33201) | [PR #33642](https://github.com/qgis/QGIS/pull/33642) | [PR #33951](https://github.com/qgis/QGIS/pull/33951) |
 | Delning av objekt får QGIS 3.4.6 att krascha | [#33408](https://github.com/qgis/QGIS/issues/33408) | Redan åtgärdat |  |
-| Åtgärdar algoritmen för orienterad minsta begränsningsruta | [#33532](https://github.com/qgis/QGIS/issues/33532) | [PR #34334](https://github.com/qgis/QGIS/pull/34334) | [PR #34338](https://github.com/qgis/QGIS/pull/34338) |
+| Åtgärdar algoritmen för minsta orienterade begränsningsruta | [#33532](https://github.com/qgis/QGIS/issues/33532) | [PR #34334](https://github.com/qgis/QGIS/pull/34334) | [PR #34338](https://github.com/qgis/QGIS/pull/34338) |
 | Fel i vinkeln som orientedMinimumBoundingBox() returnerar | [#31371](https://github.com/qgis/QGIS/issues/31371) | Stängt. Återkoppling saknas |  |
 | Åtgärdar bygget med txt2tags \>= 3.5 | Rapporterat direkt av QGIS-underhållaren för FreeBSD | [PR #34377](https://github.com/qgis/QGIS/pull/34377) | [PR #34389](https://github.com/qgis/QGIS/pull/34389) |
 | Åtgärdar identifieringsmenyn när ett uttryck används som visningsnamn | Ej rapporterat | [PR #34361](https://github.com/qgis/QGIS/pull/34361) | [PR #34402](https://github.com/qgis/QGIS/pull/34402) |
@@ -987,7 +987,7 @@ Den här funktionen utvecklades av [Loïc Bartoletti](https://www.oslandia.com/)
 | Kopiering och inklistring mellan lager misslyckas när lagret har NOT NULL-begränsningar och transaktionsgrupper är aktiverade | [#29603](https://github.com/qgis/QGIS/issues/29603) | Redan rättat genom [PR #33688](https://github.com/qgis/QGIS/pull/33688) |  |
 | QGIS låser sig när nya shapefiler skapas | [#32069](https://github.com/qgis/QGIS/issues/32069) | Redan åtgärdat |  |
 | Oracle: Tabellerna listas en gång för Polygon och en gång för MultiPolygon, men båda visar alla geometrier | [#32521](https://github.com/qgis/QGIS/issues/32521) | [PR #34358](https://github.com/qgis/QGIS/pull/34358) |  |
-| Fel: Åtgärdar ogiltigt lagerresultat när Oracle-versionen är äldre än 12 | Ej rapporterat | [PR #34546](https://github.com/qgis/QGIS/pull/34546) |  |
+| Fel: Åtgärda ogiltigt lagerresultat när Oracle-versionen är äldre än 12 | Ej rapporterat | [PR #34546](https://github.com/qgis/QGIS/pull/34546) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://www.qgis.org/)
 
@@ -1008,13 +1008,13 @@ Den här funktionen utvecklades av [Sebastien Peillet](https://www.oslandia.com/
 | [Bearbetning] Åtgärdar att vissa fältnamn avvisas i modellbyggaren för parametrar med ett enda fält | Ej rapporterat | [Incheckning 9bcd980](https://github.com/qgis/QGIS/commit/9bcd98094c015265e7e94c55f248248e56c24e51) | Ej tillämpligt – endast 3.12 |
 | Åtgärdar krasch i objektinformation på servern | Ej rapporterat | [Incheckning b3f37fde](https://github.com/qgis/QGIS/commit/b3f37fde9bc4785aebca29e6553d6c1de715f523) | Inskickat |
 | Åtgärdar spill när det största double-värdet tilldelas float, vilket ger ett ogiltigt minimum | Ej rapporterat | [Incheckning 2b15e255](https://github.com/qgis/QGIS/commit/2b15e255eaf63f1d45b8e963fca7f9f9e4bf8d40) | Ej tillämpligt – endast 3.12 |
-| Åtgärdar krasch i QgsGeometryDuplicateCheck när frigjort heap-minne används | Ej rapporterat | [Incheckning 195576e](https://github.com/qgis/QGIS/commit/195576e57f0aff064e962ce16b37533ab4924dce) | [Incheckning dc647bc](https://github.com/qgis/QGIS/commit/dc647bc56fb37207a75d55638926e7a2db75a8be) |
+| Åtgärdar en krasch i QgsGeometryDuplicateCheck när frigjort heapminne används | Ej rapporterat | [Incheckning 195576e](https://github.com/qgis/QGIS/commit/195576e57f0aff064e962ce16b37533ab4924dce) | [Incheckning dc647bc](https://github.com/qgis/QGIS/commit/dc647bc56fb37207a75d55638926e7a2db75a8be) |
 | Åtgärdar krasch när QgsPointLocator förstörs medan indexering pågår i bakgrunden | Ej rapporterat | [Incheckning 08adb23](https://github.com/qgis/QGIS/commit/08adb23a7ec284a2f84ecf7ac469fbe9004ab57e) | Ej tillämpligt – endast 3.12 |
 | Åtgärdar krascher vid inläsning av vissa omsamplade rasterfiler | [#33711](https://github.com/qgis/QGIS/issues/33711) | [Incheckning b2c5a45](https://github.com/qgis/QGIS/commit/b2c5a456fa4e9613ac33b8aaaed774ad3b7293a1) | [Incheckning 388277e](https://github.com/qgis/QGIS/commit/388277e642d99b93bd7f25197d6418b5dfb888bd) |
 | Åtgärdar användning av frigjort minne i 3D-punktsymbolen | Ej rapporterat | [Incheckning df7979c](https://github.com/qgis/QGIS/commit/df7979cf94c43352cd10db97c16075b8816ec6c4) | [Incheckning 7204de2](https://github.com/qgis/QGIS/commit/7204de27f3305146fbd6f8e32355c365030afc31) |
 | Åtgärdar minnesläckor i geometrigeneratorns symbollager | Ej rapporterat | [Incheckning 1610fb8](https://github.com/qgis/QGIS/commit/1610fb8766a13351bb303ee3bfd6301dbdc6648b) | [Incheckning 3944db4](https://github.com/qgis/QGIS/commit/3944db47dda6b08ea4b22f61c5e72d97597362b1) |
 | Åtgärdar krasch vid rendering med byggen som använder PROJ 6 | [#33902](https://github.com/qgis/QGIS/issues/33902) | [Incheckning 8a71091](https://github.com/qgis/QGIS/commit/8a7109163a9362af2a5e0187cf2b57fc0219fe59) | [Incheckning f41076d](https://github.com/qgis/QGIS/commit/f41076d45f5f259c50e3ead2cac4d664be11bbfb) |
-| Försök inte etikettmärka tomma geometrier | [#33931](https://github.com/qgis/QGIS/issues/33931) | [Incheckning 1144974](https://github.com/qgis/QGIS/commit/11449743788f3fd346c01c46cff01bcf3f84edf0) | Ej tillämpligt – endast 3.12 |
+| Försök inte etikettera tomma geometrier | [#33931](https://github.com/qgis/QGIS/issues/33931) | [Incheckning 1144974](https://github.com/qgis/QGIS/commit/11449743788f3fd346c01c46cff01bcf3f84edf0) | Ej tillämpligt – endast 3.12 |
 | Åtgärdar krascher vid försök att exportera omprojicerade rasterlager | [#33801](https://github.com/qgis/QGIS/issues/33801) | [Incheckning bbd055c](https://github.com/qgis/QGIS/commit/bbd055ca13a3d6ee150251222d73e3b9e76d94c5) | [Incheckning 2fff8e1](https://github.com/qgis/QGIS/commit/2fff8e1205daffafa257b9312cc2c005b5e3017e) |
 | Åtgärdar problem med shapefilers teckenkodning | [#21264](https://github.com/qgis/QGIS/issues/21264) | Inskickat | Uppskjutet till 3.10.4 |
 

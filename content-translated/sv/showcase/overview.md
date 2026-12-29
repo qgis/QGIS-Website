@@ -23,7 +23,7 @@ QGIS är en mycket kraftfull uppsättning verktyg med många olika funktioner. H
 
 | Fallstudier där QGIS används för verkliga problem. |
 
-{{<button fullwidth="true" icon="fa-solid fa-map" class="is-success" link="showcase/maps/" text="Maps" >}}
+{{<button fullwidth="true" icon="fa-solid fa-map" class="is-success" link="showcase/maps/" text="Kartor" >}}
 
 | Fantastiska kartor skapade med QGIS. |
 

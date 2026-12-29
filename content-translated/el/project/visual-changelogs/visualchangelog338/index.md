@@ -330,7 +330,7 @@ Grouping functionality has been added for the value relation editor widget, allo
 ![](images/entries/3ef4fa48ee89cc91babb736dd477a1db6b66bcbc.webp)
 
 This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: Show a color ramp legend for vector heatmap layers
 Instead of showing no legend for these layers, QGIS will now show the color ramp as a gradient bar.
 
@@ -432,7 +432,7 @@ This can be specified through the Elevation tab (renamed from "Terrain") in the 
 ![](images/entries/c9f0765306562047cdba7a675587d484d5a7ce51.webp)
 
 This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
-## Sensors
+## Αισθητήρες
 ### Feature: Support feature expansion
 This change allows SensorThings entities to be expanded to contain their related child feature attributes, exposing the relational SensorThings model as a traditional "flat" GIS-friendly table structure.
 

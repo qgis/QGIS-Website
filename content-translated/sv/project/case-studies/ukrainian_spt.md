@@ -31,7 +31,7 @@ I linje med sin syn på öppen källkod startade Julie’s Data (<https://julies
 ## Verktyg för fysisk planering blir verklighet
 Initiativet fick stort gensvar från allmänheten. Över 100 personer från olika delar av Ukraina ville delta, bland annat från regionerna Cherson, Zaporizjzja, Charkiv, Tjernihiv, Kyiv, Lviv, Ivano-Frankivsk, Poltava och Vinnytsia.
 
-Resultatet blev en grupp med 62 deltagare med olika specialiteter, däribland arkitekter, geodeter, lantmätare, kartografer, GIS-specialister, ekologer, forskare och företrädare för lokala myndigheter. Målet var att skapa högkvalitativa verktyg för fysisk planering (SPT) utifrån den godkända geodatabasstrukturen. Då kan alla intresserade använda dem fritt och utan onödiga driftskostnader inom professionell stadsplanering, forskning, utbildning eller samhällsverksamhet. Därför beslöt gruppen att publicera kommande SPT under licensen CC BY-SA.
+Resultatet blev en grupp med 62 deltagare med olika specialområden, däribland arkitekter, geodeter, lantmätare, kartografer, GIS-specialister, ekologer, forskare och företrädare för lokala myndigheter. Målet var att skapa högkvalitativa verktyg för fysisk planering (SPT) utifrån den godkända geodatabasstrukturen. Då kan alla intresserade använda dem fritt och utan onödiga driftskostnader inom professionell stadsplanering, forskning, utbildning eller samhällsverksamhet. Därför beslöt gruppen att publicera kommande SPT under licensen CC BY-SA.
 
 QGIS valdes för att utveckla verktygen eftersom det uppfyller deltagarnas två viktigaste krav. Varje deltagare skulle kunna medverka utan hinder och alla skulle kunna använda de utvecklade verktygen utan onödiga hinder och kostnader. De flesta deltagarna lärde känna QGIS under projektet och började använda det i sitt yrkesarbete.
 
@@ -41,7 +41,7 @@ Arbetsgruppen genomförde databasstrukturen i PostgreSQL och GeoPackage och skap
 
 <figure>
 <img src="../images/ukraine_spt1.png" class="align-left" alt="ukraine_spt1.png" />
-<figcaption><em>Ett exempel på symbolbiblioteket</em></figcaption>
+<figcaption><em>Ett exempel ur symbolbiblioteket</em></figcaption>
 </figure>
 
 
@@ -63,7 +63,7 @@ Vårt initiativ lever vidare och vi bjuder in alla som vill delta. De viktigaste
 
 I dessa tider av omvälvande förändringar ser vi hur sårbara samhällen blir när de bygger på centraliserad datainfrastruktur och deras existens är beroende av infrastrukturägarnas vilja.
 
-Vi tror att vårt SPT blir ett praktiskt verktyg som ger frihet att utforska och skapa geografiska data och delta i politiska beslut.
+Vi tror att vårt SPT blir ett praktiskt verktyg som ger frihet att utforska och skapa geografiska data och delta i politiskt beslutsfattande.
 ## Författare
 Yuliia Maksymova, teknologie kandidat, assistent vid KNUBA:s avdelning för geoinformatik och fotogrammetri, medgrundare och GIS-specialist på Julie’s Data. Facebooksida <https://www.facebook.com/profile.php?id=100006853998055>. E-post: <office@juliesdata.com>
 

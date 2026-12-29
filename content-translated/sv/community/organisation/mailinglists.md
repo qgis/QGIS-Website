@@ -10,7 +10,7 @@ type: page
 # E-postlistor
 Vi kommunicerar via e-postlistor som är indelade efter ämne och målgrupp. Prenumerera gärna på valfri lista. Bidra gärna till listan genom att svara på frågor och dela med dig av dina erfarenheter.
 
-Använd inte dessa e-postlistor för att annonsera om dina tjänster eller utbildningar. Använd den lokala användargruppens e-postlistor för att informera den lokala gemenskapen om utbildningserbjudanden.
+Använd inte dessa e-postlistor för att annonsera om dina tjänster eller utbildningar. Använd den lokala användargruppens e-postlistor för att informera de lokala användarna om utbildningserbjudanden.
 
 QGIS användarlista
 -
@@ -22,7 +22,7 @@ Du kan prenumerera på listan via länken ovan. När du prenumererar kan du anv�
 
 Sändlista för QGIS-utvecklare
 -
-Den främsta listan för frågor om utveckling av QGIS kärna eller insticksmoduler. Här kan du diskutera kodning och byggprocessen, delta i samtal och ta upp frågor om QGIS användarupplevelse och användbarhet.
+Den främsta listan för frågor om utveckling av QGIS-kärnan eller insticksmoduler. Här kan du diskutera kodning och byggprocessen, delta i samtal och ta upp frågor om användarupplevelsen i QGIS och användbarhet.
 
 {{<rich-list listLink="http://lists.osgeo.org/mailman/listinfo/qgis-developer" layoutClass="half" listTitle="Sändlista för QGIS-utvecklare" listSubtitle="http://lists.osgeo.org/mailman/listinfo/qgis-developer" >}}
 

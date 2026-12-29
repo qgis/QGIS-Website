@@ -15,7 +15,7 @@ Några studenter använder fortfarande QGIS för att göra olika arbetsplaner un
 ## Valet av QGIS
 På det hela taget lockade QGIS studenterna att ”utföra grundläggande GIS-funktioner genom att koppla samman grafiska och icke-grafiska element”, ”läsa in alfanumeriska data”, ”använda funktioner för rumslig analys”, ”skapa temakartor”, ”skapa en digital höjdmodell” och ”inse betydelsen av ett fritt GIS för analys av geografisk information och hållbar markförvaltning”. De teoretiska och praktiska målen nås tillsammans med andra viktiga utbildningsmål, som ”att skapa en varierad lärmiljö”, ”vara i kontakt med lokala förhållanden” och ”utveckla en …”
 ## Från klassrummet till utbildningsgemenskapen
-Att skapa en webbplats, <http://www.sig-na-jaime-moniz.webnode.pt>, hade två huvudsyften, att ”sprida information om studenternas projektarbeten” och samtidigt ”visa betydelsen av QGIS med öppen källkod för skolarbetena”. Webbplatsen motiverar nu till fortsatt undervisningsarbete.
+Att skapa en webbplats, <http://www.sig-na-jaime-moniz.webnode.pt>, hade två huvudsyften – att ”sprida information om studenternas projektarbeten” och samtidigt ”visa betydelsen av QGIS med öppen källkod för skolarbetena”. Webbplatsen motiverar nu till fortsatt undervisningsarbete.
 
 ![Förslag på placering av återvinningsbehållare i Santo António](./images/portugal_funchal3.jpg){.align-right}
 ## Slutsats

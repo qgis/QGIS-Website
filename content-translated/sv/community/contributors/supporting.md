@@ -4,7 +4,7 @@ draft: false
 heroImage: img/involve.jpg
 sidebar: true
 subtitle: Vi uppmärksammar värdefulla bidrag utöver kodändringar, som stöd till gemenskapen,
-  utåtriktat arbete och arbete bakom kulisserna.
+  informationsarbete och arbete bakom kulisserna.
 title: Stödjande bidragsgivare
 type: page
 

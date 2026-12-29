@@ -7,18 +7,18 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/india_guwahati1.png
-title: Utbildnings- och Utvecklingsaktiviteter med QGIS vid NIRD&PR-NERC, Guwahati,
+title: Utbildnings- och forskningsverksamhet med QGIS vid NIRD&PR-NERC, Guwahati,
   Indien
 type: case-study
 
 ---
 {{<content-start >}}
-# Utbildnings- och Utvecklingsaktiviteter med QGIS vid NIRD&PR-NERC, Guwahati, Indien
+# Utbildnings- och forskningsverksamhet med QGIS vid NIRD&PR-NERC, Guwahati, Indien
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 juli 2014</span>
+  <span>1 juli 2014</span>
 </p>
 
 National Institute of Rural Development & Panchayati Raj (NIRD&PR) är ett centralt institut under Indiens ministerium för landsbygdsutveckling. Huvudkontoret ligger i Hyderabad och institutet har tre undercentrum i Guwahati, Jaipur och Patna. Guwahati är huvudstad i Assam i nordöstra Indien. NIRD:s centrum i Guwahati ordnar korta internatkurser i GIS för statliga tjänstemän på delstats-, distrikts- och blocknivå i åtta delstater i nordöstra Indien. Kurserna varar oftast fem dagar, inklusive en dags fältmätning med handhållen GPS. Även universitetslärare, högskolelärare, forskare och etablerade ideella organisationer deltar. NIRD bekostar kurserna helt och deltagarna betalar bara resorna. Jag arbetar vid NIRD:s centrum i Guwahati som adjungerad GIS-lärare och samordnar utbildningar om GIS och landsbygdsutveckling tillsammans med dr K. Haloi, samordnare för utbildning och forskning samt tillförordnad chef för C-GARD, NIRD&PR-NERC.

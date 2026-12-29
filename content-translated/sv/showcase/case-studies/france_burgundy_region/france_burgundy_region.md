@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# Arbetsgruppen för Burgundiets historiska landskap
+# Arbetsgruppen för Burgunds historiska landskap
 En tvärvetenskaplig forskargrupp vid University of North Carolina har arbetat i den franska regionen Burgund i över 30 år. Vi försöker förstå hur bosättningsmönster och markanvändning förändrats under 2 000 år, från järnåldern, den gallo-romerska tiden och medeltiden fram till i dag. Projektet har omfattat forskare från många discipliner och behandlar också hur sådan långvarig tvärvetenskaplig forskning kan bedrivas. GIS, GPS och fjärranalys har varit centrala i arbetet. Vår GIS-databas skapades 1986 och var en av de första av sitt slag inom arkeologin. Vi har bedrivit arkeologisk, historisk, geologisk, ekologisk och etnografisk forskning kring kommunen Uxeau i södra Burgund, ett rikt och varierat landskap som behållit sin produktivitet och stabilitet under lång tid.
 
 ![Vårt undersökningsområde i södra Burgund i Frankrike. Undersökningen gjordes i och omkring kommunen Uxeau, som visas till höger i mitten.](./images/france_burgundy.jpg){.align-left}
@@ -17,7 +17,7 @@ De data och analyser vi för närvarande använder för att studera detta komple
 
 ![En vy över vår QGIS-projektdatabas. Till höger syns eVis GPS-markfoto och data om en nyligen tömd damm med anor från åtminstone 1834. I GIS-bilden upptill i mitten visas dammens läge som en gul punkt. Röda punkter visar andra eVis-markfoton av kvarnar och andra historiska eller arkeologiska platser.](./images/france_burgundy2.jpg){.align-left}
 ## Slutsats
-Projektet började använda GRASS 1986 och har fortsatt med det, liksom med kommersiella ArcGIS och andra verktyg som Photoshop, Garmins BaseCamp och eVis. Med många samarbetspartner vid olika institutioner i USA och Europa och forskarstuderande som kommer och går är det klokt att använda fri programvara och öppen källkod. Vi har funnit att kombinationen QGIS och GRASS ger kraftfull dataanalys och visualisering, enkel användning, interoperabilitet och portabilitet för projektet. Arkeologer har länge varit aktiva i gemenskaperna kring GRASS och GIS med öppen källkod och har bidragit mycket till detta arbete genom att utveckla och dela funktioner. Under årens lopp har jag hållit flera fyradagarskurser i QGIS, GRASS och R i Frankrike och därigenom delat verktygen med många arkeologer från hela landet.
+Projektet började använda GRASS 1986 och har fortsatt med det, liksom med det kommersiella programmet ArcGIS och andra verktyg som Photoshop, Garmins BaseCamp och eVis. Med många samarbetspartner vid olika institutioner i USA och Europa och forskarstuderande som kommer och går är det klokt att använda fri programvara och öppen källkod. Vi har funnit att kombinationen QGIS och GRASS ger kraftfull dataanalys och visualisering, enkel användning, interoperabilitet och portabilitet för projektet. Arkeologer har länge varit aktiva i gemenskaperna kring GRASS och GIS med öppen källkod och har bidragit mycket till detta arbete genom att utveckla och dela funktioner. Under årens lopp har jag hållit flera fyradagarskurser i QGIS, GRASS och R i Frankrike och därigenom delat verktygen med många arkeologer från hela landet.
 
 Vår forskning kommer att fortsätta undersöka den långsiktiga historien om invånarnas förhållande till landskapet. Vi kommer att utvidga arbetet från dagens fokus på kvarnar och dammar till förändringar i områdets skogar, betesmarker och ängar, åkermarker och tidigare vingårdar.
 

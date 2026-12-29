@@ -61,7 +61,7 @@ Med förbättringarna kan användaren nu använda verktyg liknande dem för mark
 Funktionen finansierades av Leicestershire County Council och East Hampshire District Council
 
 Funktionen utvecklades av [Martin Dobias och Viktor Sklencar](https://www.lutraconsulting.co.uk)
-### Funktion: Spara även expanderat eller komprimerat tillstånd för noder i kartteman
+### Funktion: Spara även expanderat eller hopfällt tillstånd för noder i kartteman
 Varje karttema sparar nu också vilka lager, grupper och poster i teckenförklaringen som är utfällda. När ett karttema väljs tillämpas dessa tillstånd i lagerträdet.
 
 ![bild3](images/entries/0cfc7d80448436d67a4b1e92773e66eda5900a57.PNG.400x300_q85_crop.webp)
@@ -85,7 +85,7 @@ Det gör det möjligt att använda olika tekniker för förenkling i det interak
 Funktionen finansierades av [North Road](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
-### Funktion: Lägg till zoomning till relaterat objekt i formulär
+### Funktion: Lägg till zoomning till relaterade objekt i formulär
 En ny knapp visas i underformuläret för objektattribut när en eller flera poster i en relaterad tabell är markerade. Knappen zoomar kartan till dessa objekt om de har geometrier.
 
 ![bild6](images/entries/697d671bf6227445e10f9c899c0740b4225c1e7f.PNG.400x300_q85_crop.webp)
@@ -119,7 +119,7 @@ Nya variabler:
 Funktionen utvecklades av Mathieu Pellerin och Nyall Dawson
 ### Funktion: En mer hjälpsam uttrycksbyggare
 Uttrycksbyggaren gör det nu enklare att bygga uttryck i QGIS!
-- Byggaren visar nu beskrivningen av datadefinierade värden, inklusive intervallet av förväntade värden från uttrycket
+- Uttrycksbyggaren visar nu beskrivningen av datadefinierade värden, inklusive intervallet av förväntade värden från uttrycket
 - Ctrl+klick på ett funktionsnamn i det aktuella uttrycket öppnar automatiskt hjälpen för funktionen
 - Den visar nu indikatorer för de delar av uttrycket som innehåller fel
 - Den visar en fullständig lista över felmeddelanden från tolkningen av uttrycket
@@ -283,7 +283,7 @@ Funktionen finansierades av Grant Boxer, NaturalGIS, Tudor Bărăscu, NotioGIS, 
 Funktionen utvecklades av [Alessandro Pasotti (North Road)](https://north-road.com)
 ## Lagerpanelen
 ### Funktion: Valfri text ovanpå symboler för vektorlager
-Funktionen gör det möjligt att lägga till extra information till symbolerna i teckenförklaringen.
+Funktionen gör det möjligt att lägga till extra information om symbolerna i teckenförklaringen.
 
 ![bild19](images/entries/2e1e6a3c4b154c35642096a4c2235c2b2d706200.png.400x300_q85_crop.webp)
 
@@ -331,7 +331,7 @@ Nytt alternativ för att läsa in bearbetningsskript från en anpassad mall
 
 Funktionen utvecklades av [Matteo Ghetta (Faunalia)](http://www.faunalia.eu/)
 ### Funktion: Algoritm för objektfilter i bearbetningsmodeller
-En ny objektfilteralgoritm har lagts till i modelldesignern. Den filtrerar objekt från en källa utifrån uttryck och skickar matchande objekt till olika utdata som slutprodukter eller till olika algoritmkedjor för vidare bearbetning.
+En ny objektfilteralgoritm har lagts till i modellbyggaren. Den filtrerar objekt från en källa utifrån uttryck och skickar matchande objekt till olika utdata som slutprodukter eller till olika algoritmkedjor för vidare bearbetning.
 
 Läs [blogginlägget för mer information](http://www.opengis.ch/2018/05/28/how-to-filter-features-in-qgis-using-the-graphical-processing-modeler/).
 
@@ -352,7 +352,7 @@ QGIS inbyggda geobearbetningsalgoritmer har porterats från Python till C++. Upp
 Funktionen finansierades av [InaSAFE DFAT](https://www.dfat.gov.au/)
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk)
-### Funktion: Algoritmen ”Projicera punkter (kartesisk)”
+### Funktion: Algoritmen ”Projicera punkter (kartesiskt)”
 Den nya bearbetningsalgoritmen projicerar punkter från ett indatapunktlager med ett angivet avstånd och en riktning (azimut). Den stöder dynamiska parametrar för avstånd och riktning, så att de kan hämtas från fältvärden eller uttryck.
 
 Funktionen finansierades av [Nyall Dawson (North Road)](https://north-road.com)
@@ -375,11 +375,11 @@ Funktionen finansierades av [North Road](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ### Funktion: Algoritm för flerringsbuffert (konstant avstånd)
-Den nya algoritmen beräknar buffertar med flera ringar (”munkar”) för alla objekt i ett indatalager med ett fast eller dynamiskt avstånd och antal ringar.
+Den nya algoritmen beräknar buffertar med flera ringar (så kallade munkar) för alla objekt i ett indatalager med ett fast eller dynamiskt avstånd och antal ringar.
 
 Funktionen utvecklades av Alex Bruy
 ### Funktion: Nya algoritmer för segmentering
-I QGIS 3.2 har två nya algoritmer för att segmentera böjda geometrier lagts till i Bearbetning.
+I QGIS 3.2 har två nya algoritmer för att segmentera kurvgeometrier lagts till i Bearbetning.
 
 ”Segmentera efter maximalt avstånd”: Segmenteringen utförs genom att ange största tillåtna avstånd mellan den ursprungliga kurvan och den segmenterade representationen.
 
@@ -502,14 +502,14 @@ I webbläsarpanelen kan poster för XYZ-rutor exporteras till och importeras fr�
 ![bild27](images/entries/678a1f4686de353f4a04fc83877e27c18d2fca7d.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Salvatore Larosa](https://github.com/slarosa)
-### Funktion: Ange projektets hemsökväg manuellt
-Den nya funktionen i QGIS 3.2 gör att användare kan ange projektets hemsökväg, som bläddraren använder för posten ”Projektets hem”. Sökvägen behöver alltså inte alltid vara platsen där projektet sparats.
+### Funktion: Ange projektets sökväg till hemmappen manuellt
+Den nya funktionen i QGIS 3.2 gör att användare kan ange sökvägen till projektets hemmapp, som QGIS webbläsarpanel använder för posten ”Projektets hem”. Sökvägen behöver alltså inte alltid vara platsen där projektet sparats.
 
-Det gör det möjligt att ange en mapp med data och annat innehåll som projektets hem. Det är särskilt användbart för organisationer där QGIS-projekt inte sparas i det organisatoriska ”projektets” rotmapp.
+Det gör det möjligt att ange en mapp med data och annat innehåll som projektets hemmapp. Det är särskilt användbart för organisationer där QGIS-projekt inte sparas i det organisatoriska ”projektets” rotmapp.
 
-Projektets hemsökväg kan också vara relativ till platsen där projektet sparats.
+Sökvägen till projektets hemmapp kan också vara relativ till platsen där projektet sparats.
 
-Sökvägen kan anges i dialogrutan Projektegenskaper eller genom att högerklicka på Projektets hem i webbläsaren och välja ”Ange projektets hem”.
+Sökvägen kan anges i dialogrutan Projektegenskaper eller genom att högerklicka på Projektets hemmapp i QGIS webbläsarpanel och välja ”Ange projektets hem”.
 
 ![bild28](images/entries/db297eb148a7d62dd58aab40dca32ee91d148831.png.400x300_q85_crop.webp)
 
@@ -518,7 +518,7 @@ Funktionen finansierades av SMEC/SJ
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ## Dataleverantörer
 ### Funktion: Stöd för meshlager
-Ett första arbete har gjorts för att införa nätlager som visar data på strukturerade eller ostrukturerade nät (rutnät), utöver raster- och vektorlager. Arbetet pågår och väntas bli helt klart i QGIS 3.4. Hittills har ett nytt bibliotek, MDAL, skapats för olika format av nätbaserade data och nya API:er har införts i bakgrunden. Användargränssnittet är ännu inte implementerat.
+Ett första arbete har gjorts för att införa meshlager som visar data på strukturerade eller ostrukturerade nät (rutnät), utöver raster- och vektorlager. Arbetet pågår och väntas bli helt klart i QGIS 3.4. Hittills har ett nytt bibliotek, MDAL, skapats för olika format av nätbaserade data och nya API:er har införts i bakgrunden. Användargränssnittet är ännu inte implementerat.
 
 Mer information finns på:
 
@@ -551,7 +551,7 @@ Tidigare gick det att begränsa sökningen till tabeller som tillhör användare
 Funktionen finansierades av [Open Spatial](http://www.openspatial.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
-### Funktion: Skrivskyddat stöd för böjda Oracle-geometrier
+### Funktion: Skrivskyddat stöd för krökta Oracle-geometrier
 Tidigare utelämnades dessa geometrier utan meddelande.
 
 Funktionen finansierades av [Open Spatial](http://www.openspatial.com)

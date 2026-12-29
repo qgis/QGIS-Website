@@ -21,7 +21,7 @@ type: case-study
 </p>
 
 ## Problemformulering
-Under de senaste åren har många EU-länder startat operativa program för att genomföra den digitala agenda för Europa som kommissionen tog fram 2010. Enligt riktlinjerna skulle alla EU-medborgare senast 2020 ha tillgång till internet med 30 Mbit/s och minst hälften till en hastighet på 100 Mbit/s eller mer.
+Under de senaste åren har många EU-länder startat operativa program för att genomföra den digitala agendan för Europa som kommissionen tog fram 2010. Enligt riktlinjerna skulle alla EU-medborgare senast 2020 ha tillgång till internet med 30 Mbit/s och minst hälften till en hastighet på 100 Mbit/s eller mer.
 
 Polen är ett av länderna där agendan genomförs. Med EU-medel kan många lokala operatörer konkurrera med stora teleoperatörer om snabbt bredband. Att ansöka om finansiering kräver dock omfattande dokumentation, bland annat konceptkartor över planerade FTTH-nät (Fiber to the Home).
 
@@ -42,14 +42,14 @@ Alla delarna kopplades samman i QGIS. Nedan beskrivs kort hur vi genomförde pro
 För att nå vårt mål behövde vi några funktionella komponenter utöver standardplattformen för GIS:
 - GRASS – en samling vektor- och nätverksalgoritmer,
 - QGIS-insticksmoduler – OpenLayer, QuickOSM, Scipy Point Clustering, WorkContextTracer (vår insticksmodul),
-- QGIS Modeler – verktyg för grafisk flödesmodellering,
+- QGIS-modelleraren – verktyg för grafisk flödesmodellering,
 - SpatiaLite – en lokal databas för lagring av in- och utdata.
 
-Lösningen byggde på guider som steg för steg tog fram ett tekniskt förslag för FTTx-nätet. Med den grafiska geobearbetningsmodelleraren skapade vi modeller där användaren bara behöver ange nödvändiga indata. Algoritmernas komplexitet hanteras i modellernas arbetsflöden, som använder befintliga QGIS-algoritmer och anropar särskilda skript.
+Lösningen byggde på guider som steg för steg tog fram ett tekniskt förslag för FTTx-nätet. Med den grafiska modelleraren för geobearbetning skapade vi modeller där användaren bara behöver ange nödvändiga indata. Algoritmernas komplexitet hanteras i modellernas arbetsflöden, som använder befintliga QGIS-algoritmer och anropar särskilda skript.
 
 ![](../images/poland_ffth/toolbox.png)
 
-För att resultaten från efterföljande analyser inte skulle blandas ihop skapade vi insticksmodulen WorkContextTracer, som grupperar vårt arbete i så kallade arbetskontexter.
+För att resultaten från efterföljande analyser inte skulle blandas ihop skapade vi insticksmodulen WorkContextTracer, som grupperar vårt arbete i så kallade arbetssammanhang.
 
 ![](../images/poland_ffth/workorder.png)
 
@@ -58,7 +58,7 @@ Nätverksalgoritmerna bygger på GRASS graffunktioner, som vi kompletterade med 
 Geobearbetningsskriptet använder ett lager för kabeldragning och Dijkstras algoritm för att föreslå en kabelsträckning med lägen för fibernoder.
 
 Operatörerna behövde också koppla de skapade nätverksnoderna till adresspunkterna för att uppskatta kostnaden för varje nätgren. Vi skapade skript som gör detta och lagrar resultatet i en lokal SpatiaLite-databas. Uppgifterna behövde kunna exporteras till ett kalkylblad, så vi använde ett bibliotek med fri programvara för det.
-## Så skapade användarna en FTTH/GPON-nätplan
+## Så skapade användarna en plan för ett FTTH/GPON-nät
 Användaren började med att öppna en ny arbetskontext och ange ett indatalager med adresspunkterna som skulle analyseras. I QGIS vanliga gränssnitt kunde användaren ange efterfrågan vid adresspunkterna och slutligen de parametrar som behövdes i algoritmens följande steg.
 
 ![](../images/poland_ffth/step1_inputlayer.png)
@@ -102,7 +102,7 @@ Användaren fick flera fördelar:
   - Webbsida för hämtning av verktyget.
 
 ## Författare
-Lösningen är ett helt fritt verktyg med öppen källkod. Det ingår i ett större projekt baserat på QGIS och FreeCAD som är avsett för telekombranschen.
+Lösningen är ett helt fritt verktyg med öppen källkod. Den ingår i ett större projekt baserat på QGIS och FreeCAD som är avsett för telekombranschen.
 
 Lösningen för QGIS har utvecklats av Softelnet (<https://www.softelnet.com>), ett företag som i över 15 år har utvecklat och integrerat programvara för telekombranschen.
 

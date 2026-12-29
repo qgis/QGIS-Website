@@ -23,7 +23,7 @@ Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med ti
 Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
 - **Guldsponsor: Asia Air Survey, Japan** <http://www.asiaairsurvey.com/>
 - Silversponsor: [Sourcepole AG, Schweiz](http://www.sourcepole.com/)
-- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Förbundslandet Vorarlberg, Österrike](http://www.vorarlberg.at/)
 - Bronssponsor: [Lutra Consulting, Storbritannien](http://www.lutraconsulting.co.uk/)
 - Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
 - Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
@@ -78,7 +78,7 @@ När du skapar en egen åtgärd för ett vektorlager kan du nu också ange en ik
 - Nytt nyckelord: `getFeature` – hämtar ett matchande objekt från ett lager.
 
 ![](images/entries/e2e079bec87be65ccc97055251fc2544be91aaab.webp)
-### Funktion: Klasser i graderade och kategoriserade renderare kan aktiveras och inaktiveras
+### Funktion: Klasser i graderade och kategoriserade renderare kan aktiveras eller inaktiveras
 Du kan nu inaktivera vissa klasser i graderade och kategoriserade renderare utan att ta bort dem.
 
 ![](images/entries/84d11c6d978775d92f6a1902092795735d1f32b3.webp)
@@ -88,7 +88,7 @@ Den andra fasen av omarbetningen av teckenförklaringen och innehållsförteckni
 - Synlighetsgrupper för kartlager i lagerträdet. Den nya knappen i verktygsfältet gör det snabbt att växla mellan grupper av synliga lager.
 - Hantera lagergrupper från verktygsfältet för teckenförklaringen
 - Det nya filtret i teckenförklaringens verktygsfält tar bort poster för klasser som inte finns inom den aktuella kartvyn. Teckenförklaringen innehåller då inga poster för objekt som inte syns på kartan. Funktionen finns i kartans huvudsakliga teckenförklaring, i kartutläggaren och för WMS-lager.
-- Teckenförklaringar för regelbaserad rendering kan nu visas som ett pseudoträd
+- Teckenförklaringar för regelbaserade renderare kan nu visas som ett pseudoträd
 
 ![](images/entries/363048a7d08ac76d35463abbef514c65031922e7.webp)
 ## Dataleverantörer
@@ -122,7 +122,7 @@ Panelen med elementträdet i kartutläggaren låter dig markera element, dölja 
 ![](images/entries/49757b3cc09839edb8af38f1cb1317458f279110.webp)
 ### Funktion: Datadefinierad styrning av layoutobjekt
 Många egenskaper hos layoutobjekt kan nu styras med databindning. Dessa omfattar:
-- Opacitet och blandningsläge.
+- Genomskinlighet och blandningsläge.
 - Elementets rotation.
 - Kartskala, utbredning och rotation.
 - Marginal för atlasobjekt.
@@ -131,11 +131,11 @@ Många egenskaper hos layoutobjekt kan nu styras med databindning. Dessa omfatta
 
 ![](images/entries/9f321489cd9c90eb4d66e577680fc5467756e58e.webp)
 ### Funktion: Ange layoutbilder med externa webbadresser
-Bildobjekt i kartlayouten stöder nu externa webbadresser som bildkälla. Källan kan också anges med data.
+Bildobjekt i kartlayouten stöder nu externa webbadresser som bildkälla. Källan kan också anges med ett datadefinierat värde.
 
 ![](images/entries/05cd7008c231df3b3af874753b840669a605cb0f.webp)
 ### Funktion: Förbättrade tabeller i utskriftslayouten
-- Du kan nu ange teckenfärger för tabellrubriker och tabellinnehåll.
+- Du kan nu ange textfärger för tabellrubriker och tabellinnehåll.
 - Tabeller kan nu delas över flera ramar så att innehållet fördelas över kolumner eller olika sidor.
 - Nytt alternativ för att visa rubriker i första ramen, alla ramar eller inga ramar.
 - Ange kolumnbredder manuellt.
@@ -167,16 +167,16 @@ Ibland behövs flera översiktsramar för en kartvy, till exempel för att visa 
 ![](images/entries/88b55cc5f5e7cfb62486fe3b4867b7133ae66953.webp)
 ### Funktion: Förbättrade HTML-objekt
 HTML-objektet i utskriftslayouten har fått flera användbara alternativ:
-- Alternativ för att ange HTML-källan manuellt
-- QGIS-uttryck i HTML-källan kan utvärderas innan HTML-innehållet renderas
-- Datadefinierad webbadress för HTML-källan
+- Alternativ för att ange HTML-källkoden manuellt
+- QGIS-uttryck i HTML-källkoden kan utvärderas innan HTML-innehållet renderas
+- Datadefinierad webbadress för HTML-källkoden
 - Skapa en egen stilmall som åsidosätter HTML-stilar
 
 ![](images/entries/7ed388f0c775b738648b2bd6eb6be0a75fa5816a.webp)
 ### Funktion: Förbättrade rutnät i layoutkartor
 - Du kan nu ha flera rutnät med olika egenskaper.
 - Du kan blanda omprojicerade rutnät och latitud-/longitudrutnät.
-- Du kan använda vanliga QGIS-symbollinjer för rutnätet.
+- Du kan använda QGIS vanliga linjesymbologi för rutnätet.
 - En ny rutnätsstil visar endast ram och koordinatetiketter. Med den stilen ritas inga rutnätslinjer eller andra markeringar över kartan.
 - Det finns nu alternativ för att styra på vilken sida av kartobjektet ramen ritas.
 - Ramar har nya markeringstyper med markeringar på insidan, utsidan eller båda sidor.
@@ -216,7 +216,7 @@ För att normalisera namngivningen av QGIS-komponenter har några mindre API-än
 <https://github.com/qgis/QGIS/commit/8888c5f0c0e0ffdf23453a20addf6abaf125845d>
 ### Funktion: Lägg till en precisionsinställning för geometrattribut i GetFeatureInfo
 ## Symbolik
-### Funktion: Bättre slumpmässigt färgval
+### Funktion: Bättre algoritm för slumpmässigt färgval
 Vi har förbättrat algoritmen för slumpmässiga färger i den klassificerade renderaren så att färgerna som skapas skiljer sig tydligare från varandra.
 
 ![](images/entries/ec29c9d6eb23d01b4dbbae32a6e20fe0b1f48198.webp)
@@ -224,7 +224,7 @@ Vi har förbättrat algoritmen för slumpmässiga färger i den klassificerade r
 - När du byter typ av symbollager behålls lagrets egenskaper där det är möjligt.
 - En redigeringsknapp för formtoningar och färgtoningar har lagts till.
 - Automatisk uppdatering av etiketter och gränser mellan angränsande intervall.
-- Klasser från kategoriserade och graderade renderare omvandlas automatiskt när du byter till regelbaserad rendering.
+- Klasser från kategoriserade och graderade renderare omvandlas automatiskt när du byter till en regelbaserad renderare.
 - Enheter och antal decimaler har lagts till för den graderade renderarens etiketter.
 - Gränssnittet reagerar snabbare på ändringar av färgtoning, inverterad färgtoning och andra alternativ.
 - Behåll symbolen när du växlar mellan enkel, graderad, kategoriserad och annan rendering.
@@ -238,7 +238,7 @@ För Python-skriptredigerare, uttrycksbyggaren, filterfönstret samt HTML- och C
 ![](images/entries/54b470a064d65d6d65aa66a8feece43ba8cbf6c4.webp)
 ### Funktion: Färgpaletter
 Du kan nu definiera egna färgpaletter för QGIS.
-- Egen global användarpalett (i dialogrutan med alternativ).
+- Global färgpalett för användaren (i dialogrutan med alternativ).
 - Färgpalett per projekt (i dialogrutan för projektegenskaper).
 - Färger visas i färgknapparnas menyer och i den nya färgväljaren.
 - Du kan importera och exportera färger till en GPL-palettfil.
@@ -259,14 +259,14 @@ QGIS har en ny egen dialogruta för färgval. Den innehåller bland annat:
 
 ![](images/entries/7189c0fe2d1ff3fdc63c531a02f74b5d32b70bfd.webp)
 ### Funktion: Verktyget för att markera ett enskilt objekt har slagits samman med rektangelverktyget
-Verktyget för enskild markering har slagits samman med rektangelverktyget. För att markera ett enda objekt aktiverar du rektangelverktyget och klickar på objektet i stället för att dra en rektangel.
+Verktyget för att markera ett enskilt objekt har slagits samman med rektangelverktyget. För att markera ett enda objekt aktiverar du rektangelverktyget och klickar på objektet i stället för att dra en rektangel.
 
 ![](images/entries/f8a68fcdfcaa59e6162185acb5c92edb9145c881.webp)
 ### Funktion: Ändrat beteende när lager läggs till i kartvyn
 I många av QGIS dialogrutor för att skapa lager är kryssrutan \"Lägg till lager i kartvyn\" nu markerad som standard. Det nya lagret läggs då automatiskt till på kartan.
 
 ![](images/entries/f36f5912d2422a439d67b1a743fe81588e709dfb.webp)
-### Funktion: Ikonstorlekarna 48 och 64 pixlar
+### Funktion: Ikonstorlekarna 48 och 64
 För dig som använder QGIS på en pekskärm eller föredrar stora ikoner går det nu att ange ikonstorlekar upp till 64 × 64 pixlar.
 
 ![](images/entries/3be3f51da2f54a8395f054f757f9fae1948a6103.webp)

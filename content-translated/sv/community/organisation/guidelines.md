@@ -54,7 +54,7 @@ Förklara gärna regelbundet i ditt kursmaterial att QGIS är fri programvara me
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-* **Tjänster**: Om du tillhandahåller tjänster för QGIS, såsom support eller utveckling, får du använda QGIS varumärke för att beskriva eller marknadsföra dina QGIS-relaterade tjänster eller produkter, förutsatt att det inte är vilseledande, till exempel genom att du framställer QGIS-projektet som ditt eget arbete. Se kraven på produktnamn nedan.
+* **Tjänster**: Om du tillhandahåller tjänster för QGIS, såsom support eller utveckling, får du använda QGIS varumärke för att beskriva eller marknadsföra dina QGIS-relaterade tjänster eller produkter, så länge användningen inte är vilseledande, exempelvis genom att du framställer QGIS-projektet som ditt eget arbete. Se kraven på produktnamn nedan.
 * **Länkning**: Om du använder QGIS-logotypen på en webbplats som länkar till våra webbplatser ([https://QGIS.org](https://QGIS.org)), någon av våra domäner eller GitHub behöver du inget särskilt tillstånd.
 * **Profilprodukter**: Du får tillverka t-tröjor, skrivbordsbakgrunder, kepsar och andra produkter med QGIS varumärke för icke-kommersiellt bruk. Du får också tillverka produkter med QGIS varumärke för kommersiellt bruk om du sanningsenligt upplyser kunderna om hur stor del av försäljningspriset som doneras till QGIS-projektet, om någon. På vår donationssida finns mer information om hur du donerar till QGIS-projektet.
 
@@ -86,7 +86,7 @@ Ett beviljat tillstånd innebär inget formellt godkännande av ditt QGIS-relate
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Hänvisningar till QGIS
-När du hänvisar till QGIS ber vi dig att inte undergräva det huvudsakliga QGIS-projektets giltighet. Vi föredrar att våra programvarupaket kallas ”Officiella paket” och inte ”Gemenskapens utgåvor” eller liknande. Om du skapar egna paket ska du tydligt ange att de är härledda paket som QGIS-projektet varken har skapat eller godkänt.
+När du hänvisar till QGIS ber vi dig att inte undergräva QGIS-huvudprojektets trovärdighet. Vi föredrar att våra programvarupaket kallas ”Officiella paket” och inte ”Gemenskapens utgåvor” eller liknande. Om du skapar egna paket ska du tydligt ange att de är härledda paket som QGIS-projektet varken har skapat eller godkänt.
 
 {{<rich-content-end >}}
 
@@ -110,7 +110,7 @@ Tillstånd innebär inget formellt stöd från QGIS-projektet och säger inget o
 * **Sociala medier**: All användning av våra kännetecken i kontonamn, profiler, avatarer eller användarnamn på plattformar för sociala medier omfattas av samma riktlinjer som övrig användning. För att använda något av våra kännetecken i ett kontonamn, profilnamn, en avatar eller ett användarnamn på sociala medier måste du ansöka om tillstånd.
 
 ## Förbjuden användning av varumärket
-QGIS tillåter inte att våra varumärken används på följande sätt:
+QGIS tillåter inte att våra kännetecken används på följande sätt:
 * som en del av ditt eget varumärke
 * för att beteckna produkter, tjänster eller teknik som inte hör till QGIS
 * på ett sätt som sannolikt skapar förväxling mellan QGIS produkter, tjänster eller teknik och en annan aktörs
@@ -126,9 +126,9 @@ QGIS tillåter inte att våra varumärken används på följande sätt:
 
 ## Är du osäker? Fråga oss!
 Många frågor besvaras i frågorna och svaren nedan. Om du inte hittar svaret på din fråga kan du kontakta vår rådgivare för ekonomi och marknadsföring (trademark@qgis.org).
-## Rapportera in en överträdelse
+## Rapportera en överträdelse
 Om du känner till personer, organisationer eller företag som använder QGIS namn eller logotyp som en del av ett varumärke utan tillstånd, eller om du ser hänvisningar till QGIS utan korrekt källangivelse, får du gärna informera dem om vårt varumärke. Vi uppskattar om du också meddelar vår rådgivare för ekonomi och marknadsföring via e-post (trademark@qgis.org).
-## Vanliga Frågor
+## Vanliga frågor
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
@@ -169,7 +169,7 @@ Om du känner till personer, organisationer eller företag som använder QGIS na
 
 {{<rich-content-start themeClass="coloring-1" >}}
 
-**F:** _Om jag får tillstånd för mitt varumärke, vägrar QGIS då att ge motsvarande tillstånd för varumärken som är identiska med eller förväxlingsbart lika mitt?_
+**F:** _Om jag får tillstånd för mitt varumärke, vägrar QGIS då att ge motsvarande tillstånd för varumärken som är identiska med eller så lika mitt att de kan förväxlas med det?_
 
 **S:** Nej, QGIS försöker inte säkerställa ensamrätt eller skydda kännetecken mot intrång. QGIS anser att det är varumärkesägarens ansvar att skydda varumärket mot intrång. QGIS är ingen instans för tvistlösning och medlar inte i sådana tvister.
 
@@ -183,7 +183,7 @@ Om du känner till personer, organisationer eller företag som använder QGIS na
 
 **F:** _Medgivande till varumärkesregistrering: Min organisation har ansökt om att registrera ett varumärke för programvarurelaterade varor eller tjänster som innehåller QGIS. Ansökan avslogs eftersom varumärket ansågs förväxlingsbart med QGIS varumärke. Om jag har tillstånd att använda varumärket, medger QGIS då registreringen?_
 
-**S:** Nej. Tillstånd att använda QGIS varumärke innebär inget medgivande till registrering av andra varumärken. För att skydda QGIS-varumärket mot urvattning medger vi inte registrering av varumärken som bedöms vara förväxlingsbart lika QGIS-varumärket.
+**S:** Nej. Tillstånd att använda QGIS varumärke innebär inget medgivande till registrering av andra varumärken. För att skydda QGIS-varumärket mot urvattning medger vi inte registrering av varumärken som bedöms vara så lika QGIS-varumärket att de kan förväxlas med det.
 
 {{<rich-content-end >}}
 

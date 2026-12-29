@@ -17,14 +17,14 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 februari 2015</span>
+  <span>1 februari 2015</span>
 </p>
 
 En fallstudie som främjar studenters grundläggande förståelse av modellering av vilda djurs livsmiljöer med hjälp av öppna data.
 ## Introduktion
 En grupp skogsvetarstudenter vid University for Sustainable Development Eberswalde (HNEE) fick för första gången i uppgift att modellera med GIS och gick igenom litteratur om den europeiska lodjursartens (*Lynx lynx*) livsmiljöer och beteende. I kursmodulen ”Applied GIS in Natural Resource Management” upptäckte studenterna under ledning av professor Mund snabbt ämnets komplexitet, särskilt arternas förmåga att anpassa sig till förändringar i miljön. Eftersom få studier om lodjurets livsmiljö på den rumänska sidan fanns publicerade på engelska fortsatte vi projektet med enbart fritt tillgängliga dataset och program med öppen källkod. Målet var att bygga upp begreppsliga kunskaper om modellering av livsmiljöer, stärka färdigheterna i vanligt använda QGIS-verktyg och skapa en **grundläggande expertmodell**.
 ## Metodik
-Alla insamlade data bearbetades i QGIS 2.6 och 2.8, projicerades till ETRS89 / ETRS-LAEA och lagrades enligt INSPIRE-direktivet för att uppfylla EU:s standarder. Ett övergripande **diskret viktindex** definierades och tillämpades på alla indata.
+Alla insamlade data bearbetades i QGIS 2.6 och 2.8, projicerades i ETRS89 / ETRS-LAEA och lagrades enligt INSPIRE-direktivet för att uppfylla EU:s standarder. Ett övergripande **diskret viktindex** definierades och tillämpades på alla indata.
 
 <figure>
 <img src="../images/europe_lynx1.png" alt="europe_lynx1.png" />

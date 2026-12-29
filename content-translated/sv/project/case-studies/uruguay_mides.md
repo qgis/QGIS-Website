@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 mars 2016</span>
+  <span>1 mars 2016</span>
 </p>
 
 ## Introduktion
@@ -57,7 +57,7 @@ Guillermo D’Angelo – chef för geografiavdelningen (DINEM-MIDES, Uruguay). E
 
 Richard Detomasi – rådgivare vid enheten för rumslig analys på den geografiska avdelningen (DINEM-MIDES, Uruguay). Doktorand i samhällsvetenskap med inriktning på befolkningsstudier. Masterexamen i samtida Latinamerikastudier. Examen i antropologi.
 
-Martín Hahn – rådgivare vid enheten för rumslig analys på geografiavdelningen (DINEM-MIDES, Uruguay). Läser för närvarande en kandidatexamen i geografi.
+Martín Hahn – rådgivare vid enheten för rumslig analys på geografiavdelningen (DINEM-MIDES, Uruguay). Läser för närvarande till en kandidatexamen i geografi.
 
 Även om artikeln skrevs av de tre ovan nämnda medverkade över hundra personer i det beskrivna arbetet. Det är därför främst deras verk.
 

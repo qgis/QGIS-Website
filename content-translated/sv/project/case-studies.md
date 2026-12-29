@@ -19,13 +19,13 @@ _______
 ## Skicka in en fallstudie
 Dela din framgångsberättelse om QGIS med gemenskapen! Vi välkomnar fallstudier som visar verkliga tillämpningar och inspirerar andra användare.
 ### Alternativ 1: Bidra direkt
-1. **Skapa din fallstudie** – Lägg till en ny Markdown-fil under `content/project/case-studies/` i [QGIS webbplatsarkiv](https://github.com/qgis/QGIS-Website/)
+1. **Skapa din fallstudie** – Lägg till en ny Markdown-fil under `content/project/case-studies/` i [arkivet för QGIS webbplats](https://github.com/qgis/QGIS-Website/)
 2. **Följ mallen** – Använd befintliga fallstudier som vägledning för strukturen
 3. **Optimera bilderna** – Lägg till bilder i mappen `images/` i formatet `.webp` för bästa prestanda
-4. **Skicka in via en pullbegäran** – Skapa en pullbegäran med ditt bidrag
+4. **Skicka in via en pull request** – Skapa en pull request med ditt bidrag
 
 ### Alternativ 2: Skicka in via ett ärende
-1. **Öppna ett ärende** – Skapa ett nytt ärende i [QGIS webbplatsarkiv](https://github.com/qgis/QGIS-Website/issues)
+1. **Öppna ett ärende** – Skapa ett nytt ärende i [arkivet för QGIS webbplats](https://github.com/qgis/QGIS-Website/issues)
 2. **Dela din berättelse** – Skriv fallstudien direkt i ärendebeskrivningen
 3. **Bifoga material** – Ladda upp bilder, skärmbilder eller andra relevanta filer till ärendet
 4. **Låt oss sköta resten** – Vårt team formaterar och infogar ditt bidrag

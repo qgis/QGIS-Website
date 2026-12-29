@@ -19,12 +19,12 @@ Under andra halvåret 2010 genomfördes de första testerna med QGIS Server. År
 
 I dag används QGIS för följande GIS-projekt:
 - visning av avloppsdata, integrering av ytterligare databaser och direkt åtkomst till filmer från ledningar och inspektionsprotokoll
-- visning och redigering för övervakning och miljö- och stadsplanering av avlopps- och hydrologisystemen (tyska: Genereller Entwässerungsplan)
+- visning och redigering för övervakning och miljö- och stadsplanering av avlopps- och vattensystemen (tyska: Genereller Entwässerungsplan)
 - visning av underjordiska ledningsdata (avlopp, vatten, gas och el, senare även telekommunikation) (tyska: Leitungskataster)
 - visning av fastighets- och mätningsdata
 - visning och redigering av kommunens förteckning över skyddade naturområden
 - visning och redigering av stads- och regionplaneringsdata
-- visning och redigering av vägarnas infrastrukturdata
+- visning och redigering av data om väginfrastrukturen
 - visning av statistik som genereras direkt från databasen över nuvarande och tidigare invånare
 - planering och visualisering för energiplanering (gasförsörjningsområden, värmeutvinning ur avloppsvatten, ytlig geotermisk energi, kvarterscentraler med mera)
 

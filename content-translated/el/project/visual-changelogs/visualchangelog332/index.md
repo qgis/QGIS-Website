@@ -186,7 +186,7 @@ This feature was funded by [Point cloud processing and 3D data enhancements crow
 This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
 ### Feature: Add filtering by rectangle and expression to PDAL algorithms
 Added the option to filter input point cloud by rectangle (extent) and expression in the following PDAL algorithms:
-- boundary
+- Σύνορο
 - clip
 - πυκνότητα
 - export to raster (normal and TIN variants)
@@ -534,7 +534,7 @@ When activated, this option ensures that the horizontal and vertical scales are 
 This feature was funded by [Point cloud processing and 3D data enhancements crowdfunding](https://www.lutraconsulting.co.uk/crowdfunding/pointcloud-processing-qgis/)
 
 This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
-## Sensors
+## Αισθητήρες
 ### Feature: Core sensors framework
 A core sensors framework provides a sensor types registry, a sensor manager, and three simple QIODevice-based sensor types as follows:
 - TCP socket

@@ -20,7 +20,7 @@ Den första långtidsversionen (LTR) av QGIS 3, QGIS 3.4, har släppts. Efter fe
 
 Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete eller finansierar andra som gör det. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-QGIS får stöd av givare och stödmedlemmar. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista]({{< ref "/funding/donate/donors.md" >}}). Vill du bli officiell stödmedlem finns mer information på [sidan för stödmedlemmar]({{< ref "/funding/membership.md" >}}). Stöd till QGIS hjälper oss att finansiera våra halvårsvisa utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över våra nuvarande stödgivare. Ett stort tack till er alla!
+QGIS får stöd av givare och stödmedlemmar. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista]({{< ref "/funding/donate/donors.md" >}}). Vill du bli officiell stödmedlem finns mer information på [sidan för stödmedlemmar]({{< ref "/funding/membership.md" >}}). Stöd till QGIS hjälper oss att finansiera våra utvecklarmöten som hålls var sjätte månad, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över våra nuvarande stödgivare. Ett stort tack till er alla!
 
 {{<fund type="active" >}}
 
@@ -60,8 +60,8 @@ Många nya uttrycksfunktioner har lagts till i QGIS 3.4, bland annat hjälpfunkt
 - **array_foreach** : Går igenom en array och kör ett uttryck för varje element. Returnerar en ny array med de beräknade värdena
 - **array_filter** : Filtrerar en array enligt ett uttryck
 - **raster_value**: Returnerar ett värde som samplats från ett rasterlager vid en angiven punkt
-- **to_dms**: Konverterar ett tal till en sträng i grader, minuter och sekunder
-- **to_dm**: Konverterar ett tal till en sträng i grader och minuter
+- **to_dms**: Konverterar ett tal till en sträng formaterad i grader, minuter och sekunder
+- **to_dm**: Konverterar ett tal till en sträng formaterad i grader och minuter
 - **line_substring**: Returnerar den del av en linje- eller kurvgeometri som ligger mellan angivna start- och slutavstånd, mätta från linjens början. Z- och M-värden interpoleras linjärt från befintliga värden.
 - **generate_series(start,stop,step)**: Skapar en array med en talföljd.
 
@@ -118,7 +118,7 @@ Funktionen finansierades av [North Road](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ### Funktion: Förbättrad uppgiftshanterare
-QGIS uppgiftshanterare, som visas i statusfältet när en bakgrundsuppgift körs, visar nu beräknad återstående tid och sluttid för långvariga uppgifter. Tiden beräknas genom enkel linjär interpolering utifrån förfluten tid och aktuellt förlopp. Användaren kan därmed bedöma om tiden räcker till en snabb kopp kaffe i köket eller en promenad till baristan innan uppgiften är klar…
+QGIS uppgiftshanterare, som visas i statusfältet när en bakgrundsuppgift körs, visar nu beräknad återstående tid och sluttid för långvariga uppgifter. Tiden beräknas genom enkel linjär interpolering utifrån förfluten tid och aktuellt förlopp. Användaren kan därmed bedöma om tiden bara räcker till en snabb kopp kaffe i köket eller också till en promenad till baristan innan uppgiften är klar…
 
 QGIS använder också operativsystemets vanliga mekanismer för förloppsrapportering på fler plattformar och i fler situationer i version 3.4. Vissa långvariga uppgifter som inte körs i bakgrunden, exempelvis atlasexport, visar nu förloppet via operativsystemet och meddelar när de är klara.
 
@@ -136,15 +136,15 @@ Funktionen utvecklades av [Mathieu Pellerin](https://www.imhere-asia.com/)
 ### Funktion: Förbättrad stilhanterare
 Dialogrutan för QGIS stilhanterare, där användaren kan skapa och hantera egna bibliotek med symboler och färgramper, öppnas nu icke-modalt. Den kan därmed användas tillsammans med huvudfönstret, precis som layouthanteraren och utskriftslayoutdesignern.
 
-Symbolförhandsvisningen i panelen för lagerstilar har också förbättrats. Det går att växla mellan stora ikoner och en detaljerad lista. När pekaren hålls över symboler eller färger visas en stor förhandsvisning. Symbollistorna fungerar dessutom bättre på skärmar med hög DPI.
+Symbolförhandsvisningen i panelen för lagerstilar har också förbättrats. Det går att växla mellan stora ikoner och en detaljerad lista. När pekaren hålls över symboler eller färger visas en stor förhandsvisning av symbolen. Symbollistorna fungerar dessutom bättre på skärmar med hög DPI.
 
 Funktionen finansierades av [North Road](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
-### Funktion: Förbättrat gränssnitt i webbläsarpanelen
-Webbläsarpanelens gränssnitt har förbättrats med rättningar för hög DPI, bättre hantering av komprimerade vektor- och rasterdataset samt nya ikoner.
+### Funktion: Förbättrat gränssnitt i datapanelen
+Datapanelens gränssnitt har förbättrats med rättningar för hög DPI, bättre hantering av komprimerade vektor- och rasterdataset samt nya ikoner.
 
-Det går nu också att skapa en ny katalog direkt från webbläsarens snabbmeny. Webbläsaren visar dessutom fler alternativ för SQL Server-anslutningar, i nivå med dem som redan fanns för andra databasanslutningar.
+Det går nu också att skapa en ny katalog direkt från datapanelens snabbmeny. Panelen visar dessutom fler alternativ för SQL Server-anslutningar, i nivå med dem som redan fanns för andra databasanslutningar.
 
 [![bild8](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)](images/entries/579042fca8a22be300449c3b55629fced75316b8.webp)
 
@@ -159,10 +159,10 @@ Funktionen finansierades av [QGIS Project](https://qgis.org/)
 Funktionen utvecklades av [David Signer och Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
 ## Symbolik
 ### Funktion: Stilar för nätlager
-- Lägg till dataset i nätlager från egenskapspanelen
+- Lägg till dataset i ett nätlager från egenskapspanelen
 - Informations- och källpaneler i egenskapspanelen
 - Val av aktivt dataset i egenskaps- eller stilpanelen
-- Stilar för konturer och skalärer i egenskaps- eller stilpanelen
+- Stilar för konturer och skalärvärden i egenskaps- eller stilpanelen
 - Stilar för nätets ram i egenskaps- eller stilpanelen
 - Stilar för vektorpilar i egenskaps- eller stilpanelen
 
@@ -174,7 +174,7 @@ Funktionen finansierades av <https://github.com/pierreloicq>
 
 Funktionen utvecklades av <https://github.com/pierreloicq>
 ### Funktion: Partiell export och import av QML
-När stilar exporteras till och importeras från `.qml`-filer går det nu att välja vissa avsnitt. Det gör att delar av en lagerkonfiguration kan sparas och återställas medan andra utelämnas. Det går till exempel att exportera enbart ett lagers symbologi. När QML-stilfilen sedan importeras till ett lager påverkas inga inställningar för formulär, komponenter eller andra egenskaper. Vid kopiering och inklistring går det också att hantera enskilda avsnitt av en stil.
+När stilar exporteras till och importeras från `.qml`-filer går det nu att välja vissa avsnitt. Det gör att delar av en lagerkonfiguration kan sparas och återställas medan andra utelämnas. Det går till exempel att exportera enbart ett lagers symbologi. När QML-stilfilen sedan importeras till ett lager påverkas inga inställningar för formulär, widgetar eller andra egenskaper. Vid kopiering och inklistring går det också att hantera enskilda avsnitt av en stil.
 
 [![bild10](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)](images/entries/93836361649c4b182b46e143014d7f30be674187.webp)
 
@@ -183,7 +183,7 @@ Funktionen finansierades av [qwat group](http://qwat.org/)
 Funktionen utvecklades av [Denis Rouzaud (OPENGIS.ch GmbH)](https://www.opengis.ch)
 ## Digitalisering
 ### Funktion: Förbättrad GPS-spårning
-I QGIS 3.4 utökas det inbyggda stödet för GPS-spårning med parametrarna "hämtningsintervall" och "avståndströskel". Alternativen kan användas för att hålla markören stilla när mottagaren står stilla.
+I QGIS 3.4 utökas det inbyggda stödet för GPS-spårning med parametrarna ”hämtningsintervall” och ”avståndströskel”. Alternativen kan användas för att hålla markören stilla när mottagaren står stilla.
 
 Funktionen finansierades av [Andrea Rossi](https://github.com/rossia)
 
@@ -266,8 +266,8 @@ En knapp har lagts till i attributtabellens verktygsfält för att växla mellan
 Funktionen finansierades av [North Road](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
-### Funktion: Nytt lokaliseringsfilter för sökning i alla lager
-Ett nytt lokaliseringsfilter gör det möjligt att söka i *alla* lager i projektet med hjälp av respektive lagers visningsuttryck.
+### Funktion: Nytt sökfilter för alla lager
+Ett nytt sökfilter i lokaliseraren gör det möjligt att söka i *alla* lager i projektet med hjälp av respektive lagers visningsuttryck.
 
 Filtret kan aktiveras med prefixet 'af' eller göras till standardsökning via QGIS alternativ -> Lokalisering -> Objekt i alla lager. Visningsuttryck anges på fliken Visning i vektorlagrets egenskaper. Enskilda lager kan markeras som ej sökbara på fliken Datakällor i dialogrutan Projektegenskaper.
 
@@ -295,8 +295,8 @@ Funktionen finansierades av [Borys Jurgiel](https://github.com/borysiasty)
 
 Funktionen utvecklades av [Borys Jurgiel](https://github.com/borysiasty)
 ## Formulär och komponenter
-### Funktion: Beroende formulär (kaskadformulär) med QGIS-komponenter för värderelationer
-Nya funktioner och ny logik i QGIS komponenter för värderelationer gör det möjligt att skapa komplexa, dynamiska filter i attributformulär. Funktionen kan användas för formulär där de tillgängliga värdena i ett fält beror på värdena i andra fält:
+### Funktion: Kaskadformulär med QGIS-widgetar för värderelationer
+Nya funktioner och ny logik i QGIS-widgetar för värderelationer gör det möjligt att skapa komplexa, dynamiska filter i attributformulär. Funktionen kan användas för kaskadformulär där de tillgängliga värdena i ett fält beror på värdena i andra fält:
 
 [![bild21](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)](images/entries/5990ff168d5b6b41176de4fa487964b97c32fafc.gif)
 
@@ -328,7 +328,7 @@ Funktionen finansierades genom en [gräsrotsfinansieringskampanj](https://north-
 
 Funktionen utvecklades av [North Road](https://north-road.com)
 ### Funktion: Lagra modeller i projektet
-Vissa Processing-modeller är så nära knutna till logiken i ett visst projekt att de saknar mening (eller inte fungerar alls) utanför projektet, exempelvis modeller som kräver vissa kartlager eller relationer. Från och med QGIS 3.4 kan Processing-modeller därför lagras i QGIS-projektfiler. Modeller som lagras i ett projekt blir tillgängliga så snart projektet öppnas. Det gör också att den ”globala” modellprovidern slipper fyllas med modeller som saknar mening där och att det blir enklare att distribuera ett projekt med alla relevanta modeller.
+Vissa bearbetningsmodeller är så nära knutna till logiken i ett visst projekt att de saknar mening (eller inte fungerar alls) utanför projektet, exempelvis modeller som kräver vissa kartlager eller relationer. Från och med QGIS 3.4 kan bearbetningsmodeller därför lagras i QGIS-projektfiler. Modeller som lagras i ett projekt blir tillgängliga så snart projektet öppnas. Det hindrar också att den ”globala” modellleverantören fylls med modeller som inte hör hemma där och gör det enklare att distribuera ett projekt med alla relevanta modeller.
 
 Modeller lagras i projekt genom att klicka på den nya knappen ”Bädda in i projekt” i verktygsfältet i modelldialogrutan. Modeller kan tas bort från ett projekt via modellens snabbmeny i verktygslådan.
 
@@ -426,7 +426,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 Funktionen finansierades av <https://qgis.org>
 
 Funktionen utvecklades av [Detlev Neumann, Rudi von Staden](https://qgis.org)
-### Funktion: Python-skript som implementerar algoritmer startar nu algoritmen vid dragning och släppning eller dubbelklickning i webbläsaren
+### Funktion: Python-skript som implementerar algoritmer startar nu algoritmen när de släpps eller dubbelklickas på i datapanelen
 När det är tillämpligt öppnar skripten nu en dialogruta för en Processing-algoritm när man
 - drar och släpper ett Python-skript i huvudfönstret
 - väljer Kör skript i webbläsarpanelens snabbmeny.
@@ -437,7 +437,7 @@ Funktionen finansierades av [iMhere Asia](https://www.imhere-asia.com/)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.imhere-asia.com/)
 ### Funktion: Ny GDAL-algoritm för att ordna om band
-En ny algoritm för att ordna om band från GDAL har lagts till i bearbetningsverktygslådan. Den kan skapa raster med ett urval av banden från ett indataraster och ändra bandens ordning.
+En ny algoritm, ”Rearrange band”, från GDAL har lagts till i bearbetningsverktygslådan. Den kan skapa raster med ett urval av banden från ett indataraster och ändra bandens ordning.
 
 [![bild26](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)](images/entries/989a55b259fe6fd44640151cf4e2b0f0bb34573b.webp)
 
@@ -451,7 +451,7 @@ Funktionen finansierades av [QGIS](https://qgis.org)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ### Funktion: Algoritmen ”Kategorisera ett lager med en stil-XML-fil”
-Den här nya algoritmen ställer in ett vektorlagers återgivning till kategoriserad återgivning med matchande symboler från en stildatabas.
+Den här nya algoritmen ställer in återgivaren för ett vektorlager på kategoriserad återgivning med matchande symboler från en stildatabas.
 
 Ett angivet uttryck (eller fältnamn) används för att skapa kategorier för återgivningen. QGIS skapar en kategori för varje unikt värde i lagret. Varje kategori matchas mot symbolerna i den angivna QGIS-stildatabasen i XML-format. När ett matchande symbolnamn hittas tilldelas kategorin den symbolen.
 
@@ -482,8 +482,8 @@ Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraco
 Funktionen finansierades av [Monsanto Company](https://monsanto.com/)
 
 Funktionen utvecklades av [Larry Shaffer, Alessandro Pasotti](https://qgis.org)
-### Funktion: Mesh-lager: Stöd för nya format
-Mesh-lager representerar data i ett rutnät med varierande cellstorlek och ytterligare komponenter (till exempel tid och vektorer). Med MDAL kan användare läsa in följande format direkt i QGIS och utforska alla övriga komponenter:
+### Funktion: Nätlager: Stöd för nya format
+Nätlager representerar data i ett rutnät med varierande cellstorlek och ytterligare komponenter (till exempel tid och vektorer). Med MDAL kan användare läsa in följande format direkt i QGIS och utforska alla övriga komponenter:
 - GRIB
 - XMDF
 - NetCDF
@@ -493,15 +493,15 @@ Mesh-lager representerar data i ett rutnät med varierande cellstorlek och ytter
 Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/blog/2018/10/18/mdal/)
 
 Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Funktion: Mesh-lager: Lägg till en funktion för att identifiera värden i mesh-lager
-Med detta API kan utvecklare undersöka mesh-element och hämta värden utifrån läge och tid. Det går till exempel att skapa ett tidsseriediagram från ett mesh-lager.
+### Funktion: Nätlager: Lägg till en funktion för att identifiera värden i nätlager
+Med detta API kan utvecklare undersöka nätelement och hämta värden utifrån läge och tid. Det går till exempel att skapa ett tidsseriediagram från ett nätlager.
 
 [![bild30](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)](images/entries/45c0ea5d14157275da7153ac31cc41987319e5eb.webp)
 
 Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
 Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Funktion: Mesh-lager: Välj olika vektor- och skalärdataset
+### Funktion: Nätlager: Välj olika vektor- och skalärdataset
 Ett mesh-lager innehåller ofta flera storheter. En NetCDF- eller GRIB-fil kan till exempel innehålla flera meteorologiska storheter. Varje storhet kan också ha flera komponenter. Vinddata kan till exempel innehålla hastighet (skalär) och värden i ett rutnät. Med det här alternativet kan du överlagra skalärer och rutnät från olika storheter. I bilden nedan visas temperatur (rutnät) och vind (skalär).
 
 [![bild31](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)](images/entries/74ce47f09e8644a2ce6a8daeae2e37e13615b956.gif)
@@ -509,8 +509,8 @@ Ett mesh-lager innehåller ofta flera storheter. En NetCDF- eller GRIB-fil kan t
 Funktionen finansierades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 
 Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
-### Funktion: Mesh-lager: Visa vektorer eller pilar i ett användardefinierat rutnät
-Skalärdata genereras vanligtvis i mitten eller hörnen av varje mesh-element. När skalärdata visas kan pilarna se glesa ut, vilket ofta gör det svårt att se den övergripande trenden. Med det här alternativet kan pilar visas i ett användardefinierat rutnät. Ytterligare skalärvärden interpoleras löpande och placeras i rutnätet.
+### Funktion: Nätlager: Visa vektorer eller pilar i ett användardefinierat rutnät
+Skalärdata genereras vanligtvis i mitten eller hörnen av varje nätelement. När data visas kan pilarna se glesa ut, vilket ofta gör det svårt att se den övergripande trenden. Med det här alternativet kan pilar visas i ett användardefinierat rutnät. Ytterligare värden interpoleras löpande och placeras i rutnätet.
 
 [![bild32](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)](images/entries/9eaa1430fee8b738a79936d7df104270e0b7f2a8.webp)
 
@@ -539,7 +539,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ### Funktion: Insticksmoduler kan hantera serverns cache
 Som standard cachelagrar QGIS Server endast WMS-dokumentet GetCapabilities i minnet. För WMTS behövs även ett sätt att cachelagra plattor. Cachehanteraren har dock inte utvecklats enbart för plattor.
 
-Cachehanterarens insticksmodul kan användas för att cachelagra:
+Insticksmodulen för cachehantering kan användas för att cachelagra:
 - WMS-, WFS-, WCS- och WMTS-dokumenten GetCapabilities
 - WFS-dokumenten DescribeFeatureType
 - WCS-dokumenten DescribeCoverage
@@ -670,7 +670,7 @@ I projektets egenskaper kan användaren ange:
 - vilken del av projektet (hela projektet, lagergrupper eller lager) som ska publiceras via WMTS
 - plattornas minsta skala
 
-QGIS Server återanvänder det referenssystem (CRS) som definierats i WMS för WMTS.
+QGIS Server återanvänder det referenssystem (KRS) som definierats i WMS för WMTS.
 
 För att hantera plattornas cache måste en insticksmodul för QGIS Server med klassen QgsServerCacheFilter installeras och läsas in av QGIS Server.
 
@@ -698,7 +698,7 @@ Insticksmodulhanteraren kan nu installera insticksmoduler från lokala zip-filer
 Funktionen finansierades av [Borys Jurgiel](https://github.com/borysiasty)
 
 Funktionen utvecklades av [Borys Jurgiel](https://github.com/borysiasty)
-### Funktion: Offline-redigering med GeoPackage
+### Funktion: Offlineredigering med GeoPackage
 Vid offlineredigering går det att välja om exporten ska skapa en SpatiaLite- eller GeoPackage-fil för användning offline.
 
 Funktionen finansierades av [Oester Messtechnik](https://messtechnik.ch/)

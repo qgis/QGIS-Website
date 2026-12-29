@@ -63,7 +63,7 @@ Funktionen finansierades av [North Road](http://north-road.com)
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Etikettering
 ### Funktion: Stöd för ersättningslistor för etiketter
-Gör det möjligt att ange en lista med textersättningar för etiketterna, till exempel för att förkorta typer av gatunamn.
+Gör det möjligt att ange en lista med textersättningar för etiketterna, till exempel för att förkorta gatuslag.
 
 Du kan exportera och importera listor med ersättningar för att lättare återanvända och dela dem.
 
@@ -114,9 +114,9 @@ Funktionen finansierades av DB Fahrwegdienste GmbH
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
 ## Formulär och komponenter
 ### Funktion: Styr etiketter för enskilda redigeringswidgetar
-Det går att styra etiketterna för enskilda redigeringskomponenter i ett formulär. I dra och släpp-redigeraren kan du dubbelklicka på ett objekt för att ange om dess etikett ska visas.
+Det går att styra etiketterna för enskilda redigeringskomponenter i ett formulär. I redigeraren för dra och släpp kan du dubbelklicka på ett objekt för att ange om dess etikett ska visas.
 
-Du kan dessutom ställa in om knapparna för att länka och avlänka ska visas i komponenten för relationsreferenser. Det är användbart att dölja dem i 1:n-relationer där ett barn inte kan finnas utan sina föräldrar.
+Du kan dessutom ställa in om knapparna för att länka och avlänka ska visas i komponenten för relationsreferenser. Det är användbart att dölja dem i 1:n-relationer där ett underordnat objekt inte kan finnas utan sitt överordnade objekt.
 
 ![bild48](images/entries/6d827c6b286f137ec9de1d97a15c745764494d0a.png.400x300_q85_crop.webp)
 
@@ -142,8 +142,8 @@ Funktionen finansierades av DB Fahrwegdienste GmbH
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Kartlayout
-### Funktion: Pilar för geografiskt norr
-QGIS 2.18 har stöd för att rikta norrpilar i kartutläggaren mot geografiskt norr. Tidigare riktades alla pilar mot kartnorr, vilket är olämpligt för polarområden och projektioner där norr inte ligger uppåt, som vissa sydafrikanska projektionssystem. Nu kan du välja kartnorr eller geografiskt norr. Du kan också ange en valfri avvikelsevinkel för meridiankonvergensen för att rikta pilarna mot magnetiskt norr!
+### Funktion: Pilar som visar geografisk nord
+QGIS 2.18 har stöd för att rikta norrpilar i kartutläggaren mot geografisk nord. Tidigare riktades alla pilar mot kartnorr, vilket är olämpligt för polarområden och projektioner där norr inte ligger uppåt, som vissa sydafrikanska projektionssystem. Nu kan du välja kartnorr eller geografisk nord. Du kan också ange en valfri avvikelsevinkel för meridiankonvergens så att pilarna pekar mot magnetisk nord!
 
 ![bild51](images/entries/b36b83066c2361e4a9647ee830b55b01a04ce4c5.png.400x300_q85_crop.webp)
 
@@ -168,7 +168,7 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Optimerad klippningsalgoritm
-Bearbetningsalgoritmen för klippning har optimerats för vanliga användningsfall, vilket ger dramatiska hastighetsökningar. Till exempel:
+Bearbetningsalgoritmen för klippning har optimerats för vanliga användningsfall, vilket ger avsevärt snabbare klippning. Till exempel:
 
 **Klippning av ett väglager med en miljon linjer mot 2 polygoner**
 
@@ -191,7 +191,7 @@ Den nya algoritmen beräknar begränsningsrutan (höljet) för varje objekt i in
 Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Algoritm för att sammanfoga anslutna linjer
+### Funktion: Algoritm för att sammanfoga sammanhängande linjer
 Algoritmen sammanfogar alla sammanhängande delar av MultiLineString-geometrier till enskilda LineString-geometrier. Om några delar av indatans MultiLineString-geometrier inte hänger samman blir resultatet en MultiLineString som innehåller både de linjer som kunde sammanfogas och de delar som inte hänger samman.
 
 ![bild56](images/entries/7ebf10a71a1c3f28d48a2c19f7ad1f08ca75bf80.PNG.400x300_q85_crop.webp)

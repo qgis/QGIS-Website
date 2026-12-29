@@ -2,17 +2,17 @@
 draft: false
 sidebar: true
 subtitle: ''
-title: Goodies
+title: Profilprodukter
 type: page
 
 ---
 {{<content-start >}}
 
-Goodies
+Profilprodukter
 =
 Om du gillar QGIS kan du besöka vår butik och köpa minnessaker som visar vilket skrivbords-GIS du föredrar. Vi har fina t-tröjor, muggar, huvtröjor, kepsar och mycket mer. Besök gärna någon av våra butiker nedan!
 
-Genom att köpa QGIS-kläder kan du inte bara visa upp att du använder QGIS, för varje såld t-shirt ges en provision till QGIS-projektet.
+Genom att köpa QGIS-kläder kan du inte bara visa upp att du använder QGIS, varje såld t-shirt ger provision till QGIS-projektet.
 
 {{<columns-start >}}
 

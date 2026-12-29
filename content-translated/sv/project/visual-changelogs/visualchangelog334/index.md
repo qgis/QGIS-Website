@@ -16,13 +16,13 @@ Utgivningsdatum: 2023-10-29
 
 Här är QGIS 3.34, en större utgåva av QGIS-projektet som ger programvaran för geospatial dataanalys och visualisering med öppen källkod betydande förbättringar.
 
-Utgåvan innehåller förbättringar av befintliga API:er, uttryck och verktyg, ändringar i utskriftslayouter och förbättrade renderingsalternativ för både 2D och 3D.
+Utgåvan innehåller förbättringar av befintliga API:er, uttryck och verktyg, ändringar i utskriftslayouter och förbättrade återgivningsalternativ för både 2D och 3D.
 
 För en snabb överblick över alla nya funktioner kan du se videon med höjdpunkterna på YouTube: <https://www.youtube.com/watch?v=LHFVo0edaXE>
 
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%" src="https://www.youtube.com/embed/LHFVo0edaXE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe></div>
 
-QGIS är ett gemensamt arbete och vi vill rikta ett stort tack till utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete (eller finansierar andra som gör det) för att möjliggöra dessa utgåvor. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [QGIS.ORG](https://qgis.org) och hjälp till!
+QGIS är ett gemensamt arbete och vi vill rikta ett stort tack till utvecklarna, dokumentationsförfattarna, testarna och alla som frivilligt lägger ned tid och arbete (eller finansierar andra som gör det) för att möjliggöra dessa utgåvor. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [QGIS.ORG](https://qgis.org) och hjälp till!
 
 QGIS får stöd av givare och stödmedlemmar. En aktuell förteckning över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). Om du vill bli officiell stödmedlem i projektet finns mer information på vår [sida för stödmedlemmar](https://qgis.org/en/site/about/sustaining_members.html). Sponsring av QGIS hjälper oss att finansiera våra regelbundna utvecklarmöten, underhålla projektets infrastruktur och finansiera felrättningar. Nedan finns en fullständig lista över våra nuvarande sponsorer. Ett stort tack till er alla!
 
@@ -62,7 +62,7 @@ När identifieringsverktyget används på rasterlager innehåller de härledda r
 Funktionen utvecklades av [Hannes & Nyall Dawson](https://github.com/kannes)
 ## Symbolik
 ### Funktion: Åsidosätt markeringsfärg och markeringssymbol för vektorlager
-Nya renderingsinställningar för lager låter användaren styra vilken färg och symbol som används i stället för systemets eller projektets standardvärden när markerade objekt framhävs.
+Nya återgivningsinställningar för lager låter användaren styra vilken färg och symbol som används i stället för systemets eller projektets standardvärden när markerade objekt framhävs.
 
 Inställningen anges per lager och kan förbättra synligheten för markerade objekt genom en uttryckligen vald symbolisering.
 
@@ -182,7 +182,7 @@ Det förbättrar hanteringen av data i filbaserade format som GeoPackage och min
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ### Funktion: Bevara relationer för kopierade objekt
-En ny funktion ser till att kopierade objekt inom samma lager fortsätter att följa styrkan hos projektets relationer.
+En ny funktion ser till att kopierade objekt inom samma lager fortsätter att följa projektets relationskopplingar.
 
 När objekt kopieras inom samma vektorlager via kartan, attributtabellen eller verktyget för att kopiera eller flytta objekt följer QGIS nu relationerna i det öppna projektet och duplicerar objekten med relationerna bevarade.
 
@@ -197,7 +197,7 @@ Funktionen finansierades av Summer is getting warmer and warmer.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Bearbetning
-### Funktion: Kantutjämning för bearbetningsinsticksmodulen för rasterkakel
+### Funktion: Kantutjämning för bearbetningsinsticksmodulen för rasterrutor
 En ny parameter, \"Enable antialiasing\", har lagts till i bearbetningsverktyget \"Generate XYZ Tiles\".
 
 Alternativet är aktiverat som standard, vilket motsvarar det tidigare beteendet, men användaren kan stänga av kantutjämning av kartinnehållet.
@@ -227,8 +227,8 @@ QGIS kan nu konvertera 3D-kakelinnehåll i GLTF- och GLB-format till redigerbara
 ![bild21](images/entries/6c95d6382b9e6abe72607df57dfefb8a4d9e8442.webp)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Överför SAGA-verktyget \"DTM Filter (slope-based)\" till en inbyggd QGIS-algoritm
-SAGA-verktyget [DTM Filter](https://saga-gis.sourceforge.io/saga_tool_doc/8.1.0/grid_filter_7.html) har överförts till en inbyggd QGIS-algoritm.
+### Funktion: Portera SAGA-verktyget \"DTM Filter (slope-based)\" till en inbyggd QGIS-algoritm
+SAGA-verktyget [DTM Filter](https://saga-gis.sourceforge.io/saga_tool_doc/8.1.0/grid_filter_7.html) har porterats till en inbyggd QGIS-algoritm.
 
 ![bild22](images/entries/740fdd036b19e5e0d2c13493d66e785fca89b46a.webp)
 
@@ -297,7 +297,7 @@ En ny funktion kan exportera innehållet i den aktuella körningsprofilerarens (
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ## Viktiga rättelser
 ### Funktion: Felrättningar av Alessandro Pasotti (itOpen / qcooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | QGIS kan inte ansluta till MySQL om användarens lösenord innehåller kommatecken. | [#54493](https://github.com/qgis/QGIS/issues/54493) | [PR #54573](https://github.com/qgis/QGIS/pull/54573) | Nej |
 | QGIS WFS-server söker efter .qgz-filen på fel plats om \"map\" ingår i sökvägen | [#54533](https://github.com/qgis/QGIS/issues/54533) | [PR #54639](https://github.com/qgis/QGIS/pull/54639) | [PR #54855](https://github.com/qgis/QGIS/pull/54855) |
@@ -322,14 +322,14 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alessandro Pasotti (itOpen / qcooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Even Rouault (Spatialys)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | qgsgeos.cpp: Rätta en -Wunused-variable-varning | Ej rapporterat | [PR #54612](https://github.com/qgis/QGIS/pull/54612) | Ej tillämpligt |
 | qgsvirtualpointcloudprovider.cpp: Lägg till saknad variabelinitiering | Ej rapporterat | [PR #54613](https://github.com/qgis/QGIS/pull/54613) | Ej tillämpligt |
 | OAPIF följer inte vyutbredningen | [QGIS e-postlista för användare](https://lists.osgeo.org/pipermail/qgis-user/2023-September/053400.html) | [PR #54617](https://github.com/qgis/QGIS/pull/54617) | [PR #54792](https://github.com/qgis/QGIS/pull/54792) |
 | Kräver QGIS enheten \"m\" för projektionskoordinatvariablerna i en netCDF/CF-fil? | [QGIS e-postlista för användare](https://lists.osgeo.org/pipermail/qgis-user/2023-September/053413.html) | [GDAL PR 8407](https://github.com/OSGeo/gdal/pull/8407) | Ej tillämpligt |
 | Syntaxfel vid användning av == i stället för = för jämförelse i WHERE-satsen | [#54608](https://github.com/qgis/QGIS/issues/54608) | Redan åtgärdat | Det går inte att skriva ytterligare lager till en befintlig FGDB |
-| Lägg till minimal KRS-information i SQLite-exporter | [#54560](https://github.com/qgis/QGIS/issues/54560) | [PR #54630](https://github.com/qgis/QGIS/pull/54630) | [PR #54715](https://github.com/qgis/QGIS/pull/54715) |
+| Lägg till minimal CRS-information i SQLite-exporter | [#54560](https://github.com/qgis/QGIS/issues/54560) | [PR #54630](https://github.com/qgis/QGIS/pull/54630) | [PR #54715](https://github.com/qgis/QGIS/pull/54715) |
 | Komplexa attribut i OGC API Feature-objekt har tomt innehåll | [#54275](https://github.com/qgis/QGIS/issues/54275) | [PR #54631](https://github.com/qgis/QGIS/pull/54631) | [PR #54679](https://github.com/qgis/QGIS/pull/54679) |
 | GPX-leverantören: Ett element saknas vid import av GPX-fil | [#54119](https://github.com/qgis/QGIS/issues/54119) | [PR #54632](https://github.com/qgis/QGIS/pull/54632) | Ej tillämpligt |
 | Det går långsamt att spara ändringar i större vektorlager | [#53043](https://github.com/qgis/QGIS/issues/53043) | [PR #54633](https://github.com/qgis/QGIS/pull/54633) | Ej tillämpligt |
@@ -345,15 +345,15 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Paul Blottiere (Hytech-imaging)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Rätta segmenteringsfel vid koordinattransformation | Ej rapporterat | [PR #54609](https://github.com/qgis/QGIS/pull/54609) | Ej tillämpligt |
-| Felaktig rendering för HIGHLIGHT_LABEL_ROTATION över 89° | [#54598](https://github.com/qgis/QGIS/issues/54598) | [PR #54667](https://github.com/qgis/QGIS/pull/54667) | Ej tillämpligt |
+| Felaktig återgivning för HIGHLIGHT_LABEL_ROTATION över 89° | [#54598](https://github.com/qgis/QGIS/issues/54598) | [PR #54667](https://github.com/qgis/QGIS/pull/54667) | Ej tillämpligt |
 | Databasens anslutningssträng visas i meddelandefältet/QGIS-loggarna | [#54437](https://github.com/qgis/QGIS/issues/54437) | [PR #54650](https://github.com/qgis/QGIS/pull/54650) | Ej tillämpligt |
 | PostGIS-anslutningens \"Session ROLE\" sparas inte | [#54638](https://github.com/qgis/QGIS/issues/54638) | [PR #54681](https://github.com/qgis/QGIS/pull/54681) | Ej tillämpligt |
 | Exempelfiler installeras vid serverbygget och hamnar dessutom på fel plats | [#54423](https://github.com/qgis/QGIS/issues/54423) | [PR #54708](https://github.com/qgis/QGIS/pull/54708) | Ej tillämpligt |
 | Verktyget Punkt till bana får QGIS att krascha | [#54686](https://github.com/qgis/QGIS/issues/54686) | [PR #54710](https://github.com/qgis/QGIS/pull/54710) | [PR #54784](https://github.com/qgis/QGIS/pull/54784) |
-| QGS/QGZ-projekt sparar inte nätsymboliseringen korrekt | [#54384](https://github.com/qgis/QGIS/issues/54384) | [PR #54711](https://github.com/qgis/QGIS/pull/54711) | Ej tillämpligt |
+| QGS/QGZ-projekt sparar inte nätlagrets symbolisering korrekt | [#54384](https://github.com/qgis/QGIS/issues/54384) | [PR #54711](https://github.com/qgis/QGIS/pull/54711) | Ej tillämpligt |
 | Oändlig loop om profilen ritas utanför lagrets utbredning | [#54349](https://github.com/qgis/QGIS/issues/54349) | [PR #54745](https://github.com/qgis/QGIS/pull/54745) | Ej tillämpligt |
 | Server: Det går inte att aktivera WFS3 API:s uppdateringsslutpunkt (PUT/PATCH) för lager utan geometri | [#46119](https://github.com/qgis/QGIS/issues/46119) | [PR #54789](https://github.com/qgis/QGIS/pull/54789) | Ej tillämpligt |
 | Lägg till skydd kring -of i GDAL-kommandot för batchbearbetning | [#54122](https://github.com/qgis/QGIS/issues/54122) | [PR #54800](https://github.com/qgis/QGIS/pull/54800) | Ej tillämpligt |
@@ -362,18 +362,18 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Paul Blottiere (Hytech-imaging)](https://hytech-imaging.fr/)
 ### Funktion: Felrättningar av Sandro Santilli (strk)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Skriv ut en null-rektangel i QgsRectangle som EMPTY i WKT | Ej rapporterat | [PR #54831](https://github.com/qgis/QGIS/pull/54831) | Ej tillämpligt |
 | Rätta beräkningen av bildförhållandet i QgsLayoutItemMap::zoomToExtent | Ej rapporterat | [PR #54827](https://github.com/qgis/QGIS/pull/54827) | Ej tillämpligt |
 | Inkludera inte en BoundingBox-tagg i GetFeatureInfo-svar när den är null | Ej rapporterat | [PR #54858](https://github.com/qgis/QGIS/pull/54858) | Ej tillämpligt |
-| Kör alltid stavnings- och skalgranskning om möjligt och skriv en varning om det inte går | Ej rapporterat | [PR #54847](https://github.com/qgis/QGIS/pull/54847) | Ej tillämpligt |
+| Kör alltid stavnings- och skalkontroll om möjligt och skriv en varning om det inte går | Ej rapporterat | [PR #54847](https://github.com/qgis/QGIS/pull/54847) | Ej tillämpligt |
 | Justera hanteringen av null-rektanglar | Ej rapporterat | [PR #54872](https://github.com/qgis/QGIS/pull/54872) | Ej tillämpligt |
 | Kör stavningskontroll endast på ändrade filer i prepare_commit.sh | Ej rapporterat | [PR #54893](https://github.com/qgis/QGIS/pull/54893) | Ej tillämpligt |
 | Rätta prepare_commit.sh | Ej rapporterat | [PR #54918](https://github.com/qgis/QGIS/pull/54918) | Ej tillämpligt |
 | Rätta beräkningen av utbredning i QgsSpatiaLiteProvider | Ej rapporterat | [PR #54917](https://github.com/qgis/QGIS/pull/54917) | Ej tillämpligt |
 | Tvinga inte detaljerad byggutdata vid bygge med MinGW | [#54932](https://github.com/qgis/QGIS/issues/54932) | [PR #54924](https://github.com/qgis/QGIS/pull/54924) | Ej tillämpligt |
-| Gör QgsBookmarks strängutdata tydligare när den är EMPTY | Ej rapporterat | [PR #54923](https://github.com/qgis/QGIS/pull/54923) | Ej tillämpligt |
+| Gör QgsBookmark strängutdata tydligare när den är EMPTY | Ej rapporterat | [PR #54923](https://github.com/qgis/QGIS/pull/54923) | Ej tillämpligt |
 | Rätta beräkningen av utbredning i QgsAFSProvider | Ej rapporterat | [PR #54944](https://github.com/qgis/QGIS/pull/54944) | Ej tillämpligt |
 | Lägg till målet `tags` i make | Ej rapporterat | [PR #54948](https://github.com/qgis/QGIS/pull/54948) | Ej tillämpligt |
 | Hantera null-rektanglar i QgsExtentWidget::outputExtent | Ej rapporterat | [PR #54953](https://github.com/qgis/QGIS/pull/54953) | Ej tillämpligt |
@@ -392,7 +392,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Sandro Santilli (strk)](http://strk.kbt.io/)
 ### Funktion: Felrättningar av Jean Felder (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | qgs3daxissettings: Läs in kartvyns bildförhållande korrekt från ett sparat projekt | Ej rapporterat | [PR #54870](https://github.com/qgis/QGIS/pull/54870) |  |
 
@@ -400,21 +400,21 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Nyall Dawson (North Road)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Visa inte hjälp för algoritmer som inte kan köras i qgis_process | [#54914](https://github.com/qgis/QGIS/issues/54914) | [PR #54920](https://github.com/qgis/QGIS/pull/54920) | väntar |
-| Rätta krascher i modelldesignern för layouter | [#52079](https://github.com/qgis/QGIS/issues/52079) | [PR #54907](https://github.com/qgis/QGIS/pull/54907) | För påträngande |
+| Rätta krascher i layoutredigeraren | [#52079](https://github.com/qgis/QGIS/issues/52079) | [PR #54907](https://github.com/qgis/QGIS/pull/54907) | För påträngande |
 | Rätta logiken för att anpassa layoutetikettens storlek efter texten | Ej rapporterat | [PR #54896](https://github.com/qgis/QGIS/pull/54896) | väntar |
 | Rätta att ändrad synlighet för grupplager återställer underordnade lagers maskblandningslägen | [#53088](https://github.com/qgis/QGIS/issues/53088) | [PR #54897](https://github.com/qgis/QGIS/pull/54897) | Ej tillämpligt |
 | Se till att identifieringsmarkeringen fungerar för mycket genomskinliga symboler | [#54830](https://github.com/qgis/QGIS/issues/54830) | [PR #54864](https://github.com/qgis/QGIS/pull/54864) | [PR #54883](https://github.com/qgis/QGIS/pull/54883) |
 | Rätta att layoutkartor tvingar fram rasterisering av hela layouten när kartobjektet har genomskinlighet | Ej rapporterat | [PR #54882](https://github.com/qgis/QGIS/pull/54882) | För påträngande |
 | Rätta krasch i dialogrutan för objektsammanslagning när ett fält har ett unikhetsvillkor | [#54856](https://github.com/qgis/QGIS/issues/54856) | [PR #54862](https://github.com/qgis/QGIS/pull/54862) | [PR #54878](https://github.com/qgis/QGIS/pull/54878) |
-| Rätta den första zoomnivån när layoutdesignerns fönster öppnas | [#44421](https://github.com/qgis/QGIS/issues/44421) | [PR #54849](https://github.com/qgis/QGIS/pull/54849) | [PR #54880](https://github.com/qgis/QGIS/pull/54880) |
+| Rätta den första zoomnivån när layoutredigerarens fönster öppnas | [#44421](https://github.com/qgis/QGIS/issues/44421) | [PR #54849](https://github.com/qgis/QGIS/pull/54849) | [PR #54880](https://github.com/qgis/QGIS/pull/54880) |
 | Rätta låsning vid export av 3D-kartor | [#50067](https://github.com/qgis/QGIS/issues/50067) | [PR #54845](https://github.com/qgis/QGIS/pull/54845) | För riskabelt |
 | Rätta att layoutetiketter inte reagerar genast på ändringar när de är halvgenomskinliga | Ej rapporterat | [PR #54839](https://github.com/qgis/QGIS/pull/54839) | [PR #54863](https://github.com/qgis/QGIS/pull/54863) |
 | Rätta krasch när lageregenskaper öppnas för ett rasterlager med trasig datakälla | [#49176](https://github.com/qgis/QGIS/issues/49176) | [PR #54812](https://github.com/qgis/QGIS/pull/54812) | [PR #54838](https://github.com/qgis/QGIS/pull/54838) |
 | Rätta undantag vid körning av SQL | [#54833](https://github.com/qgis/QGIS/issues/54833) | [PR #54837](https://github.com/qgis/QGIS/pull/54837) | [PR #54842](https://github.com/qgis/QGIS/pull/54842) |
-| Rensa alla dialogrutor för webbläsarens lageregenskaper före avslut | [#39094](https://github.com/qgis/QGIS/issues/39094) | [PR #54808](https://github.com/qgis/QGIS/pull/54808) | [PR #54822](https://github.com/qgis/QGIS/pull/54822) |
+| Rensa alla dialogrutor för lageregenskaper i QGIS webbläsarpanel före avslut | [#39094](https://github.com/qgis/QGIS/issues/39094) | [PR #54808](https://github.com/qgis/QGIS/pull/54808) | [PR #54822](https://github.com/qgis/QGIS/pull/54822) |
 | Undvik förlust av attribut när fält beräknas | [#47385](https://github.com/qgis/QGIS/issues/47385) | [PR #54815](https://github.com/qgis/QGIS/pull/54815) | [PR #54879](https://github.com/qgis/QGIS/pull/54879) |
 | Rätta krasch vid byte mellan redigerbara och icke redigerbara lager | [#54802](https://github.com/qgis/QGIS/issues/54802) | [PR #54813](https://github.com/qgis/QGIS/pull/54813) | Ej tillämpligt |
 | Rätta att QgsField::ConfigurationFlag::None orsakar syntaxfel när PyQGIS startar | Ej rapporterat | [PR #54809](https://github.com/qgis/QGIS/pull/54809) | Ej tillämpligt |
@@ -425,7 +425,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Felrättningar av Julien Cabieces (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Maskering med SVG-symbol fungerar inte | [#54926](https://github.com/qgis/QGIS/issues/54926) | [PR #54927](https://github.com/qgis/QGIS/pull/54927) |  |
 | Fel i graderad symbolisering i den franska versionen av QGIS 3.28.10 | [#54549](https://github.com/qgis/QGIS/issues/54549) | [PR #54943](https://github.com/qgis/QGIS/pull/54943) | [PR #54963](https://github.com/qgis/QGIS/pull/54963) |

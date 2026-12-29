@@ -27,7 +27,7 @@ QGIS har en hel del dokumentation. All kärndokumentation (användarhandbok, han
 
 Du hittar dokumentation för varje QGIS Long Term Release (LTR) på respektive dokumentationswebbplats.
 
-[Involvera dig]({{< ref "/community/involve" >}}) och hjälp oss skriva en bättre dokumentation.
+[Engagera dig]({{< ref "/community/involve" >}}) och hjälp oss att skriva bättre dokumentation.
 
 {{<language-select >}}
 
@@ -37,27 +37,27 @@ Du hittar dokumentation för varje QGIS Long Term Release (LTR) på respektive d
 
 **För användare (QGIS {{< param "ltrversion" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Användarhandbok för stationära datorer <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Användarhandbok för QGIS Desktop — <lang>" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS Utbildningshandbok - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS utbildningshandbok — <lang>" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="Lätt introduktion till GIS <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="Introduktion till GIS — <lang>" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Serverhandbok - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Serverhandbok — <lang>" >}}
 
 **För dokumentationsförfattare (QGIS {{< param "ltrversion" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="Riktlinjer för dokumentation - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="Riktlinjer för dokumentation — <lang>" >}}
 
 **För utvecklare (QGIS {{< param "ltrversion" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS kokbok (för insticksmodul och skript) - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS kokbok (för insticksmoduler och skript) — <lang>" >}}
 
-{{<rich-list listLink="https://qgis.org/pyqgis/|ltrversion|/" layoutClass="inline-block" listTitle="PyQGIS - QGIS Python Api-dokumentation" >}}
+{{<rich-list listLink="https://qgis.org/pyqgis/|ltrversion|/" layoutClass="inline-block" listTitle="PyQGIS – dokumentation av QGIS Python-API" >}}
 
-{{<rich-list listLink="https://qgis.org/api/|ltrversion|/" layoutClass="inline-block" listTitle="Dokumentation av C++ API" >}}
+{{<rich-list listLink="https://qgis.org/api/|ltrversion|/" layoutClass="inline-block" listTitle="Dokumentation av C++-API:t" >}}
 
-{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|ltrversion|/INSTALL.md" layoutClass="inline-block" listTitle="Bygga QGIS från källkod" >}}
+{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|ltrversion|/INSTALL.md" layoutClass="inline-block" listTitle="Bygg QGIS från källkod" >}}
 
 **För nedladdning (QGIS {{< param "ltrversion" >}}):**
 
@@ -71,27 +71,27 @@ Du hittar dokumentation för varje QGIS Long Term Release (LTR) på respektive d
 
 **För användare (QGIS {{< param "version" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Användarhandbok för stationära datorer <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Användarhandbok för QGIS Desktop — <lang>" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS Utbildningshandbok - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS utbildningshandbok — <lang>" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="Lätt introduktion till GIS <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="Introduktion till GIS — <lang>" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Serverhandbok - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Serverhandbok — <lang>" >}}
 
 **För dokumentationsförfattare (QGIS {{< param "version" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="Riktlinjer för dokumentation - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="Riktlinjer för dokumentation — <lang>" >}}
 
 **För utvecklare (QGIS {{< param "version" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS kokbok (för insticksmodul och skript) - <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS kokbok (för insticksmoduler och skript) — <lang>" >}}
 
-{{<rich-list listLink="https://qgis.org/pyqgis/|version|/" layoutClass="inline-block" listTitle="PyQGIS - QGIS Python Api-dokumentation" >}}
+{{<rich-list listLink="https://qgis.org/pyqgis/|version|/" layoutClass="inline-block" listTitle="PyQGIS – dokumentation av QGIS Python-API" >}}
 
-{{<rich-list listLink="https://qgis.org/api/|version|/" layoutClass="inline-block" listTitle="Dokumentation av C++ API" >}}
+{{<rich-list listLink="https://qgis.org/api/|version|/" layoutClass="inline-block" listTitle="Dokumentation av C++-API:t" >}}
 
-{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|version|/INSTALL.md" layoutClass="inline-block" listTitle="Bygga QGIS från källkod" >}}
+{{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|version|/INSTALL.md" layoutClass="inline-block" listTitle="Bygg QGIS från källkod" >}}
 
 **För nedladdning (QGIS {{< param "version" >}}):**
 
@@ -111,9 +111,9 @@ Vi håller fortfarande på att uppdatera dokumentationen för versioner nyare ä
 
 {{<rich-list listLink="https://docs.qgis.org/testing/en/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS utbildningsmanual" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/testing/en/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="En mjukstart i GIS" >}}
+{{<rich-list listLink="https://docs.qgis.org/testing/en/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="En introduktion till GIS för nybörjare" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/testing/en/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Serverguide/manual" >}}
+{{<rich-list listLink="https://docs.qgis.org/testing/en/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Serverhandbok" >}}
 
 **För dokumentationsförfattare (QGIS testing):**
 
@@ -123,11 +123,11 @@ Vi håller fortfarande på att uppdatera dokumentationen för versioner nyare ä
 
 {{<rich-list listLink="https://docs.qgis.org/testing/en/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="PyQGIS kokbok (för insticksmoduler och skript)" >}}
 
-{{<rich-list listLink="https://qgis.org/api/" layoutClass="inline-block" listTitle="Dokumentation av C++ API" >}}
+{{<rich-list listLink="https://qgis.org/api/" layoutClass="inline-block" listTitle="Dokumentation av C++-API:t" >}}
 
-{{<rich-list listLink="https://qgis.org/pyqgis/" layoutClass="inline-block" listTitle="PyQGIS - QGIS Python Api-dokumentation" >}}
+{{<rich-list listLink="https://qgis.org/pyqgis/" layoutClass="inline-block" listTitle="PyQGIS – dokumentation av QGIS Python-API" >}}
 
-{{<rich-list listLink="https://github.com/qgis/QGIS/blob/master/INSTALL.md" layoutClass="inline-block" listTitle="Bygga QGIS från källkod" >}}
+{{<rich-list listLink="https://github.com/qgis/QGIS/blob/master/INSTALL.md" layoutClass="inline-block" listTitle="Bygg QGIS från källkod" >}}
 
 **För nedladdning (QGIS testing):**
 
@@ -169,7 +169,7 @@ I enlighet med GDPR och tillhörande dataskyddsbestämmelser tillhandahåller vi
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ## Support
-QGIS-gemenskapen erbjuder ett stort antal utmärkta webbplatser med supportforum.
+QGIS-gemenskapen erbjuder ett stort antal webbplatser med supportforum.
 
 {{<button class="is-primary6" link="resources/support" text="Visa supportalternativ" >}}
 

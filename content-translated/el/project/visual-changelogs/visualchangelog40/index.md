@@ -417,7 +417,7 @@ This feature was developed by [North Road](https://north-road.com/)
 These functions are designed to make it easy to customise the display of a degree-based grid annotation, by allowing easy extraction of the individual components of the decimal degree value for individual formatting (e.g., displaying the degrees in bold)
 - extract_degrees: Extracts the integer number of degrees from a decimal degrees value. The minutes and seconds components are ignored. The extracted degrees values will be truncated towards zero (not rounded).
 - extract_minutes: Extracts the integer number of minutes from a decimal degrees value. The degrees and seconds components are ignored. The extracted minutes values will be truncated towards zero (not rounded), and will always be a positive value.
-- Extracts the decimal number of seconds from a decimal degrees value. The degrees and minutes components are ignored. The extracted seconds value will always be a positive value.
+- Εξάγει τον δεκαδικό αριθμό δευτερολέπτων από τιμή δεκαδικών μοιρών. Τα συστατικά μοιρών και λεπτών αγνοούνται. Η τιμή δευτερολέπτων που εξάγεται είναι πάντα θετική.
 
 <img src="images/entries/afca4fe52738eae1b242ae2720e0bbbb97f119fe.png" class="img-responsive img-rounded" />
 
@@ -539,7 +539,7 @@ QGIS Attribute Forms now include an enhanced user experience for handling the re
 This feature was funded by Funded by DB Fahrwegdienste GmbH
 
 This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: Add control over whether layers are included in automatic print layout legends
 A new setting has been added in the layer properties legend tab (for vector, raster, mesh, and point cloud layers) for "Include automatically in print layout legend items". This setting is checked by default. Users must uncheck to exclude that layer from print layout legends.<br />This has also been added to the legend page for mesh and point cloud layers, with the generic setting for controlling embedded legend widgets.
 
@@ -573,7 +573,7 @@ This feature was funded by [City of Canning](https://www.canning.wa.gov.au/)
 This feature was developed by [North Road](https://north-road.com/)
 ### Feature: Add network analysis validation algorithms
 Two new algorithms useful for validating networks have been added:
-- Validate network
+- Επικύρωση δικτύου
 - Extract network endpoints
 
 **Validate network**<br />This algorithm analyzes a network vector layer to identify data and topology errors that may affect network analysis tools (like shortest path). Optional checks include:
@@ -1102,7 +1102,7 @@ This feature was developed by [Till Frankenbach (OPENGIS)](https://opengis.ch/)
 | Update pdal_wrench to 1.2.2 from upstream |  | [PR \#63544](https://github.com/qgis/QGIS/pull/63544) |  |
 | Update MDAL to 1.3.2 from upstream |  | [PR \#63546](https://github.com/qgis/QGIS/pull/63546) |  |
 | \[3D\] Avoid clamping vertices to actual nodata value | Unreported | [PR \#64845](https://github.com/qgis/QGIS/pull/64845) |  |
-| Data corruption using "Split Features" on a LineStringZ in GeoJSON | [\#63581](https://github.com/qgis/QGIS/issues/63581) | [PR \#64986](https://github.com/qgis/QGIS/pull/64986) | Pending |
+| Data corruption using "Split Features" on a LineStringZ in GeoJSON | [\#63581](https://github.com/qgis/QGIS/issues/63581) | [PR \#64986](https://github.com/qgis/QGIS/pull/64986) | Σε εκκρεμότητα |
 | Changing styling of a VPC layer resets the previous styling | [\#59419](https://github.com/qgis/QGIS/issues/59419) | [PR \#64988](https://github.com/qgis/QGIS/pull/64988) | [PR \#65020](https://github.com/qgis/QGIS/pull/65020) |
 | Fix sip_include.sh after pyqt5 removal | Unreported | [PR \#64974](https://github.com/qgis/QGIS/pull/64974) | N/A |
 | Make the extent widget hold the full precision of the chosen extent | Unreported | [PR \#64919](https://github.com/qgis/QGIS/pull/64919) |  |

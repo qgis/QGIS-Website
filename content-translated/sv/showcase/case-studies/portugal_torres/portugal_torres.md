@@ -13,7 +13,7 @@ Associação Leonel Trindade – Sociedade de História Natural (ALT-SHN) är en
 - Skapa en geografisk databas för all information och påbörja inventeringen.
 
 ## Programvara vi använde
-QGIS var projektets huvudsakliga program. Data importerades direkt till QGIS och redigerades och bearbetades för att ge önskade resultat. GRASS-gränssnittet i QGIS gjorde det möjligt att utföra komplexa rumsliga rasteranalyser för den riskmodell som behövdes vid planering av fältarbete och framtida prospektering. Vi kunde också importera PostGIS-lager och visa dem i QGIS.
+QGIS var projektets huvudsakliga program. Data importerades direkt till QGIS och redigerades och bearbetades för att ge önskade resultat. GRASS-insticksmodulen i QGIS gjorde det möjligt att utföra komplexa rumsliga rasteranalyser för den riskmodell som behövdes vid planering av fältarbete och framtida prospektering. Vi kunde också importera PostGIS-lager och visa dem i QGIS.
 
 ![Redigering och visualisering av vektorpunktdata](./images/portugal_torres2.jpg){.align-right}
 
@@ -21,7 +21,7 @@ Stödet för flera plattformar bidrog också till valet av QGIS. Institutionen h
 
 ![Paleontologisk riskkarta](./images/portugal_torres3.jpg){.align-right}
 ## Slutsats
-Helhetsupplevelsen av QGIS kan bara beskrivas som mycket bra, och vi rekommenderar det gärna. Den största fördelen är enligt oss att det är en produktivitetssvit för geografiska data. Från QGIS kan vi arbeta med GRASS, PostGIS, GPS-data, webbtjänster och tiotals användbara insticksmoduler som utvecklats av användare världen över. Det användarvänliga gränssnittet är också en stor fördel, särskilt när du behöver utbilda användare.
+Helhetsupplevelsen av QGIS kan bara beskrivas som mycket bra, och vi rekommenderar det gärna. Den största fördelen är enligt oss att det är en produktivitetssvit för geografiska data. Från QGIS kan vi arbeta med GRASS, PostGIS, GPS-data, webbtjänster och tiotals användbara insticksmoduler som utvecklats av användare världen över. Det användarvänliga gränssnittet är också en stor fördel, särskilt när man som vi behöver utbilda förstagångsanvändare. Gränssnittets enkelhet gör kartframställning till en vardagssyssla och får fler att arbeta rumsligt \[3\].
 ## Referenser
 - \[1\] www.alt-shn.org (endast på portugisiska)
 - \[2\] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.

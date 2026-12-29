@@ -56,7 +56,7 @@ Till sist skapades en sammanfattande rapport för varje byggnad i LibreOffice. R
 
 <figure>
 <img src="../images/italy_vicenza3.png" class="align-right" alt="italy_vicenza3.png" />
-<figcaption>QGIS utskriftskompositör för den slutliga grafiska layouten</figcaption>
+<figcaption>QGIS utskriftslayout för den slutliga grafiska layouten</figcaption>
 </figure>
 
 

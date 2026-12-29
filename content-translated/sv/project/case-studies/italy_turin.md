@@ -18,7 +18,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 januari 2013</span>
+  <span>1 januari 2013</span>
 </p>
 
 Institutet för geohydrologiskt skydd i Turin (IRPI), som tillhör Italiens nationella forskningsråd (CNR), inledde sin verksamhet 1970. Sedan grundandet har institutet byggt upp kunskap inom flera områden, bland annat geologiska och hydrogeologiska förhållanden i Alpes–Pos avrinningssystem i norra Italien samt övervakning, prognoser och förebyggande av naturkatastrofer. Arbetet bedrivs tvärvetenskapligt med geovetenskap, teknik och geomatik.
@@ -29,14 +29,14 @@ För dessa ändamål förvarar institutet omkring 170 000 nya och historiska fly
 
 <figure>
 <img src="../images/italy_turin1.jpg" class="align-left" alt="italy_turin1.jpg" />
-<figcaption>Flygbild från 1929 (vänster) och flygplan från 1954 (höger).</figcaption>
+<figcaption>Flygbild från 1929 (vänster) och flygkarta från 1954 (höger).</figcaption>
 </figure>
 
 
 ## Arkivhantering
-För att hantera denna datamängd valde vi att använda GIS. Först skannades varje flygplan med bildavtryck, georefererades och digitaliserades i shape-format. Därefter skannades flygbilderna med 600 dpi och filerna fick namn enligt en kod som innehöll kartblad, insamlingsår, stråknummer, bildens löpnummer och en ägarkod för IRPI eller en extern ägare.
+För att hantera denna datamängd valde vi att använda GIS. Först skannades varje flygkarta med bildernas täckningsområden, georefererades och digitaliserades i shape-format. Därefter skannades flygbilderna med 600 dpi och filerna fick namn enligt en kod som innehöll kartblad, insamlingsår, stråknummer, bildens löpnummer och en ägarkod för IRPI eller en extern ägare.
 
-Varje bildavtryck i den digitaliserade flygplanen fick dessa koder i sina attribut. Därmed kunde shape-filen länkas till de skannade flygbilderna med eVis-insticksmodulen (Horning m.fl. 2009), vilket gav ett lättanvänt gränssnitt för sökning och visning (figur 2). Bildkoderna lagrades i attributtabellens fält. Med fältkalkylatorn skapades sedan fältet ”Link” med sökvägarna till bildfilerna.
+Varje bildavtryck i den digitaliserade flygkartan fick dessa koder i sina attribut. Därmed kunde shape-filen länkas till de skannade flygbilderna med eVis-insticksmodulen (Horning m.fl. 2009), vilket gav ett lättanvänt gränssnitt för sökning och visning (figur 2). Bildkoderna lagrades i attributtabellens fält. Med fältkalkylatorn skapades sedan fältet ”Link” med sökvägarna till bildfilerna.
 
 <figure>
 <img src="../images/italy_turin2.jpg" class="align-left" alt="italy_turin2.jpg" />
@@ -52,7 +52,7 @@ På grund av mängden sökbara data utvecklades också ett geografiskt sökgrän
 </figure>
 
 
-Samlingen av flygbilder är mycket intressant både för forskning (t.ex. Godone m.fl. 2014) och för yrkesverksamma (figur 4). Tack vare metoderna och verktygen ovan är samlingen nu fullt tillgänglig och sedan 2009 har bilderna använts i flera projekt inom och utanför institutet. QGIS funktioner och insticksmoduler gjorde det möjligt att utveckla verktyg och rutiner som förbättrar både hanteringen och användningen av flygbildsarkivet.
+Samlingen av flygbilder är av stort intresse både för forskning (t.ex. Godone m.fl. 2014) och för yrkesverksamma (figur 4). Tack vare metoderna och verktygen ovan är samlingen nu fullt tillgänglig och sedan 2009 har bilderna använts i flera projekt inom och utanför institutet. QGIS funktioner och insticksmoduler gjorde det möjligt att utveckla verktyg och rutiner som förbättrar både hanteringen och användningen av flygbildsarkivet.
 
 <figure>
 <img src="../images/italy_turin4.jpg" class="align-left" alt="italy_turin4.jpg" />

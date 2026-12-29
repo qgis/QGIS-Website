@@ -7,17 +7,17 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/india_hyderabad1.png
-title: QGIS-utbildningar vid NIRD Jaipur Centre, Indien
+title: QGIS-utbildningar vid NIRD:s centrum i Jaipur, Indien
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS-utbildningar vid NIRD Jaipur Centre, Indien
+# QGIS-utbildningar vid NIRD:s centrum i Jaipur, Indien
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 juli 2012</span>
+  <span>1 juli 2012</span>
 </p>
 
 ![](../images/india_hyderabad1.png)

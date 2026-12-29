@@ -1,12 +1,12 @@
 ---
 draft: 'true'
 subtitle: ''
-title: Policy för cookies
+title: Policy för kakor
 type: page
 
 ---
 {{<content-start classes="content narrow" >}}
-# Vår policy för cookies
+# Vår policy för kakor
 [TBD]
 
 {{<content-end >}}

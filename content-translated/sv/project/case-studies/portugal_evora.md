@@ -17,10 +17,10 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 juli 2010</span>
+  <span>1 juli 2010</span>
 </p>
 
-Jag började använda GIS i mitt arbete med biogeografi för ungefär tio år sedan. Under min praktik som färdigutbildad, mitt doktorandarbete och två andra forskningsuppdrag använde jag de proprietära programpaket som fanns på arbetsplatserna, främst CartaLinx, Idrisi, ArcView och ArcGIS. Jag tyckte dock att det var besvärligt att ständigt behöva förnya licenser och att jag inte kunde använda programmen utanför arbetsplatsen utan att skaffa en egen licens.
+Jag började använda GIS i mitt arbete med biogeografi för ungefär tio år sedan. Under min praktik efter examen, mitt doktorandarbete och två andra forskningsuppdrag använde jag de proprietära programpaket som fanns på arbetsplatserna, främst CartaLinx, Idrisi, ArcView och ArcGIS. Jag tyckte dock att det var besvärligt att ständigt behöva förnya licenser och att jag inte kunde använda programmen utanför arbetsplatsen utan att skaffa en egen licens.
 
 <figure>
 <img src="../images/portugal_evora1.png" alt="portugal_evora1.png" />
@@ -28,7 +28,7 @@ Jag började använda GIS i mitt arbete med biogeografi för ungefär tio år se
 </figure>
 
 
-Flera gånger tänkte jag att ett byte till fri programvara skulle bespara mig problemen. Det fanns dock fördomar om den fria programvarans analysförmåga. Även efter att ha hört om GRASS möjligheter tvekade jag eftersom jag trodde att det skulle vara för svårt att lära sig. Jag befarade också att det skulle bli besvärligt att flytta alla kartor och analyser jag redan hade gjort. I början av min postdoktorala tid 2008 gav jag till slut programmen en chans och gick en kurs i QGIS och GRASS. Det var antagligen det bästa beslutet i mitt yrkesliv! Jag upptäckte att QGIS gav ett intuitivt gränssnitt till GRASS, att programmen kompletterade varandra perfekt och att de gav mig alla analysmöjligheter jag behövde.
+Flera gånger tänkte jag att ett byte till fri programvara skulle bespara mig dessa problem. Det fanns dock fördomar om den fria programvarans analysförmåga. Även efter att ha hört om GRASS möjligheter tvekade jag eftersom jag trodde att det skulle vara för svårt att lära sig. Jag befarade också att det skulle bli besvärligt att flytta alla kartor och analyser jag redan hade gjort. I början av min postdoktorala tid 2008 gav jag till slut programmen en chans och gick en kurs i QGIS och GRASS. Det var antagligen det bästa beslutet i mitt yrkesliv! Jag upptäckte att QGIS gav ett intuitivt gränssnitt till GRASS, att programmen kompletterade varandra perfekt och att de gav mig alla analysmöjligheter jag behövde.
 
 Jag började använda båda programmen direkt efter kursen. Jag gjorde allt nytt GIS-arbete i QGIS och GRASS \[t.ex. 1, 2\] och följde också upp tidigare arbeten som jag gjort med kommersiella program. Jag hade till exempel byggt modeller av utterns \[3\] och desmanens \[4\] utbredning på Iberiska halvön. Efter bytet till QGIS och GRASS analyserade jag hur modellerna fungerade vid nedskalning till högre upplösning \[5\]. Ett tidigare arbete om biogeografiska samband mellan iberiskt lodjur och kanin \[6\] följdes också upp efter bytet \[7\]. Det var enkelt att flytta data och tidigare resultat. Det nya programmet gjorde det dessutom mycket lättare att utföra arbetet och genomföra ytterligare analyser som inte var möjliga med de tidigare programmen.
 

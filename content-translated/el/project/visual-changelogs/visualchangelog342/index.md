@@ -54,7 +54,7 @@ QGIS now allows raster pixels to be labeled with the value taken from a raster b
 - Selection of band to take values from
 - Using QgsNumericFormat to customize the number format for the labels
 - Uses text renderer, so supports buffers, shadows, etc
-- Label priority
+- Προτεραιότητα ετικέτας
 - Scale dependant visibility
 - Optional pixel size dependent visibility, i.e. show only when pixels are &gt; 4mm in size
 - Z index control, overlap avoidance mode

@@ -18,25 +18,25 @@ Den tyska versionen av detta dokument är juridiskt bindande. Dokumentet kan öv
 ## 2 Definitioner
 1. **QGIS-projektet** – utveckling, underhåll och spridning av GIS-programvaran QGIS och all annan programvara i de officiella QGIS-förråden som fri programvara i Free Software Foundations mening.
 2. **”Föreningen”, ”QGIS.ORG”** – den ideella juridiska personen enligt Verein im Sinne des Schweizerischen Zivilgesetzbuches (Art. 60-79 ZGB)
-3. **QGIS-gemenskapen** – alla aktiva deltagare i QGIS-gemenskapen, däribland användare, kodbidragsgivare, de som tillhandahåller korrigeringar, översättare, dokumentationsansvariga, rådgivare och bidragsgivare på Stack Exchange.
-4. **QGIS-incheckare** – Alla som har fått behörighet att checka in ändringar i något av QGIS officiella arkiv
+3. **QGIS-gemenskapen** – alla som deltar aktivt i QGIS-gemenskapen, däribland användare, kodbidragsgivare, de som bidrar med korrigeringar, översättare, dokumentationsansvariga, rådgivare och bidragsgivare på Stack Exchange.
+4. **QGIS-incheckare** – alla som har behörighet att checka in ändringar i något av QGIS officiella arkiv
 5. **QGIS styrkommitté (PSC)** – de valda representanterna för QGIS-gemenskapen som ger råd till styrelsen.
 6. **QGIS-styrelsen** – en del av PSC (se nedan) med uppdrag att svara för juridisk och ekonomisk tillsyn över QGIS.ORG. Styrelsen företräder juridiskt föreningen QGIS.ORG.
-7. **Ordförande** – En person som väljs inom styrelsen och företräder QGIS-projektet officiellt.
+7. **Ordförande** – en person som väljs av styrelsen och är QGIS-projektets officiella representant.
 8. **QGIS-användargrupp** – en formell nationell avdelning som uppfyller styrelsens kriterier för en officiell användargrupp. Den officiella listan över registrerade grupper finns här: http://www.qgis.org/en/site/forusers/usergroups.html
 9. **OSGeo** – Open Source Geospatial Foundation (OSGeo) är en ideell organisation som främjar global användning av öppen geospatial teknik genom en inkluderande programvarustiftelse med en öppen filosofi och gemenskapsdriven utveckling. QGIS är medlem i OSGeo.
 10. **Röstberättigad medlem** – en person som får rösta om gemensamma beslut som styrelsen fattar. De röstberättigade medlemmarna (föreningsstämman) godkänner årsbudgeten och valet av nya styrelseledamöter.
 11. **Stödmedlem** – En medlem som stöder QGIS.ORG ekonomiskt och saknar rösträtt.
-12. **Ekonomiska revisorer** – Nomineras av hela QGIS-gemenskapen och väljs av de röstberättigade medlemmarna. Revisorerna ska godkänna räkenskaperna varje år.
+12. **Ekonomiska revisorer** – nomineras av hela QGIS-gemenskapen och väljs av de röstberättigade medlemmarna. Revisorerna ska godkänna räkenskaperna varje år.
 
 ## 3 Mål för QGIS.ORG
-1. Att styra QGIS-projektet så att dess goda anseende i GIS-gemenskapen stärks och så att vi når så många potentiella användare som möjligt som kan ha nytta av vårt arbete.
+1. Att leda QGIS-projektet så att det får bästa möjliga anseende i GIS-gemenskapen och når så många potentiella användare som möjligt som kan ha nytta av vårt arbete.
 2. Samordna QGIS-projektets aktiviteter och fördela tillgängliga ekonomiska resurser till initiativ som säkerställer projektets långsiktiga tillväxt och hållbarhet.
 3. Marknadsföra QGIS genom introduktionskurser, fallstudier, informationsmöten, artiklar i GIS-relaterade medier och på andra sätt.
 4. Sprida information till QGIS-gemenskapen om planerade och genomförda aktiviteter, bland annat projektets ekonomiska läge och initiativ som ska genomföras för QGIS-projektets räkning.
 5. Stödja forskning och studier kring QGIS.
 6. Främja regelbundna möten inom QGIS-gemenskapen.
-7. Vara kontaktlänk mellan QGIS-användargrupperna och externa parter som vill veta mer om eller stödja QGIS.
+7. Vara en länk mellan QGIS-användargrupperna och externa parter som vill veta mer om eller stödja QGIS.
 
 ## 4 Organ inom QGIS.ORG
 1. Föreningsstämman (de röstberättigade medlemmarna)
@@ -45,7 +45,7 @@ Den tyska versionen av detta dokument är juridiskt bindande. Dokumentet kan öv
 
 Dessa tre organ finns för att stödja och företräda den bredare QGIS-gemenskapen.
 ## 5 Föreningsstämman
-De röstberättigade medlemmarna på föreningsstämman beslutar om policy. PSC kan lägga fram större beslut som påverkar föreningens ställning för omröstning bland de röstberättigade medlemmarna. De röstar om alla motioner som väcks på årsmötet.
+De röstberättigade medlemmarna på föreningsstämman beslutar om policy. PSC kan lägga fram större beslut som påverkar föreningens ställning för omröstning bland de röstberättigade medlemmarna. De röstar om alla motioner som väcks på årsmötet. De nominerar och väljer också ledamöterna i PSC.
 ### 5.1 Typer av röstberättigade medlemmar
 1. Röstberättigade medlemmar från QGIS-användargrupper
 2. Röstberättigade medlemmar från QGIS-gemenskapen
@@ -65,7 +65,7 @@ De röstberättigade medlemmarna utses enligt följande ordning:
 
 Användargruppen bör demokratiskt nominera en person ur den egna gruppen som företrädare på föreningsstämman.
 ### 5.4 Val och valbarhet för röstberättigade från QGIS-gemenskapen
-* Medlemmar från QGIS-gemenskapen nomineras och väljs av etablerade QGIS-kodansvariga.
+* Etablerade QGIS-kodansvariga nominerar och röstar på medlemmar i QGIS-gemenskapen.
 * Alla aktiva medlemmar i QGIS-gemenskapen kan nomineras till röstberättigad medlem i QGIS.ORG.
 * Röstberättigat medlemskap tilldelas efter flest röster. Först väljs den nominerade som fått flest röster och sedan övriga i fallande röstordning tills alla röstberättigade platser har tillsatts.
 
@@ -145,7 +145,7 @@ Vid årsstämman ska följande behandlas:
 
 Alla övriga beslut och befogenheter tillkommer QGIS styrelse.
 
-Extra möten kan sammankallas av styrelsen eller på begäran av minst 2/5 av de röstberättigade medlemmarna.
+Extra föreningsstämmor kan sammankallas av styrelsen eller på begäran av minst 2/5 av de röstberättigade medlemmarna.
 
 Varje stadgeenligt sammankallad föreningsstämma är beslutsför. Vid val och omröstningar avgör enkel majoritet (mer än 50 %) av de närvarande medlemmarna, utom i de fall som anges i avsnitt 7.1, 8.1 och 5.4.
 
@@ -155,7 +155,7 @@ Föreningen QGIS.ORG ska sköta sin korrespondens på engelska om myndigheterna 
 
 Föreningen kan endast upplösas genom ett stämmobeslut där mer än 3⁄4 av de röstberättigade medlemmarna röstar för förslaget. Vid likvidation kan föreningsstämman besluta hur föreningens tillgångar ska användas med enkel majoritet (mer än 50 % av de röstande).
 ## 10 Ekonomiska förhållanden
-QGIS.ORG:s intäkter ska komma från donationer, medlemskap, bidrag och andra källor.
+QGIS.ORG:s intäkter ska komma från donationer, medlemsavgifter, bidrag och andra källor.
 
 Föreningsstämman ska varje år välja två ekonomiska revisorer.
 

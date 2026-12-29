@@ -17,12 +17,12 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 juli 2010</span>
+  <span>1 juli 2010</span>
 </p>
 
 Instituto de Información Territorial del Estado de Jalisco är en myndighet som bildades 1998 för att dela geografisk information mellan myndigheterna i Jalisco i Mexiko.
 
-<figure> <img src="../images/mexico_jalisco1.jpg" class="align-right" alt="mexico_jalisco1.jpg" /> <figcaption>Utforska data i kartvisaren på nätet</figcaption> </figure> 
+<figure> <img src="../images/mexico_jalisco1.jpg" class="align-right" alt="mexico_jalisco1.jpg" /> <figcaption>Utforskning av data i kartvisaren på nätet</figcaption> </figure> 
 Under årens lopp har institutet samlat stora mängder information i bland annat SHP, DWG, DXF, GeoTIFF och ECW. Vi ville därför organisera all information i ett gemensamt format så att den kunde tillhandahållas och visas via internet.
 
 <figure> <img src="../images/mexico_jalisco2.jpg" class="align-right" alt="mexico_jalisco2.jpg" /> <figcaption>Anslutning till infrastrukturen för geodata via WMS</figcaption> </figure> 

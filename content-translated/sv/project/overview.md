@@ -48,7 +48,7 @@ Skapa atlaser och rapporter med kartor, medier och tabellinnehåll.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Exceptionell skicklighet i digitalisering
+###### Avancerade möjligheter till digitalisering
 Skapa och redigera punkter, linjer, polygoner och nät med hög precision.
 ###### Avancerade konstruktionsverktyg
 Skapa geometrier med kurvor, CAD-liknande verktyg och ett stort antal geometriska transformationer.
@@ -68,7 +68,7 @@ Skapa användarvänliga formulär med hjälp av formulärredigeraren.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Omfattande analysverktyg
+###### Omfattande uppsättning analysverktyg
 Upptäck nya insikter i dina data med vårt omfattande utbud av hundratals analysverktyg.
 ###### Automatiserade arbetsflöden för analys
 Kombinera enkelt analysverktyg visuellt för att skapa reproducerbara arbetsflöden.
@@ -88,12 +88,12 @@ Utforska vårt breda utbud av insticksmoduler från tredje part för utökade an
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Stöd för branschledande format
+###### Branschledande formatstöd
 Lös problem med dataintegrering med stöd för en mängd datakällor och format.
 ###### Standarder och interoperabilitet
 Utöka dina möjligheter genom att utforska, använda och skapa webbtjänster som bygger på branschstandarder.
 ###### Publicera ditt arbete
-Utöka QGIS till molnet och mobila enheter för ökad tillgänglighet.
+Gör QGIS tillgängligt i molnet och på mobila enheter.
 
 {{<column-end >}}
 
@@ -196,7 +196,7 @@ Skapa, redigera, visualisera, analysera och publicera geografisk information.
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
-### QGIS Webbklient
+### QGIS webbklient
 Publicera enkelt dina QGIS-projekt på webben.
 
 Dra nytta av de kraftfulla funktionerna för symbolik, etikettering och blandning för att visa världen dina kartor.
@@ -214,7 +214,7 @@ Dra nytta av de kraftfulla funktionerna för symbolik, etikettering och blandnin
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
-### QGIS på mobiler och surfplattor
+### QGIS på mobiltelefoner och surfplattor
 Du kan använda QGIS även utanför kontoret. Flera pekskärmsanpassade appar från tredje part låter dig ta med dig QGIS ut i fält.
 * [QField]({{< ref "download.md" >}})
 * [Mergin Maps mobilapp]({{< ref "download.md" >}})

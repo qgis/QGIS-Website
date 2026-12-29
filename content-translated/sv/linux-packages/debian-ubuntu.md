@@ -4,14 +4,14 @@ aliases:
 - /sv/linux-packages/debian
 draft: false
 sidebar: true
-subtitle: QGIS paket för Debian och Ubuntu
+subtitle: QGIS-paket för Debian och Ubuntu
 title: 'Debian / Ubuntu: paket'
 type: page
 
 ---
 {{<content-start >}}
 # Debian / Ubuntu: paket
-Bläddra bland och hämta QGIS paket för distributionerna Debian och Ubuntu.
+Bläddra bland och hämta QGIS-paket för distributionerna Debian och Ubuntu.
 
 {{<linux-packages-explorer distribution="debian_ubuntu" >}}
 

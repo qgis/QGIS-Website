@@ -28,7 +28,7 @@ QGIS är fri programvara och du behöver inte betala något för att använda de
 
 {{<table-of-contents >}}
 ## Allmänt
-### Lägg till ett dolt påskägg för användargrupper
+### Lägg till ett påskägg för användargrupper
 Skriv orden ”user groups” i fönstret för aktuella koordinater och se vad som händer.
 
 ![bild2](images/entries/079434bceb5004b0ee2c4ad5d62edd1290c28575.webp)
@@ -75,7 +75,7 @@ Flera förbättringar har införts för redigering av komplexa stilar för vekto
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Låt användare ange en valfri webbadress för standardstilen i vektorrutanslutningar
-När du konfigurerar en källa för vektorplattor finns ett nytt alternativ för att ange en URL till en MapBox GL JSON-stilkonfiguration. Om en sådan har angetts tillämpas stilen när lager från anslutningen läggs till i QGIS.
+När du konfigurerar en källa för vektorrutor finns ett nytt alternativ för att ange en URL till en Mapbox GL JSON-stilkonfiguration. Om en sådan har angetts tillämpas stilen när lager från anslutningen läggs till i QGIS.
 
 Detta fungerar även med ArcGIS Vector Tile Service-anslutningar, som använder standardstilen i serverkonfigurationen.
 
@@ -91,7 +91,7 @@ Användare kan nu läsa in Mapbox GL JSON-konfigurationsfiler när de importerar
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Visa alternativet att förskjuta streckmönstret för enkla linjer med ett förinställt värde
-Gör det möjligt att justera streckens och mellanrummens placering längs linjen så att de passar bättre vid hörnen. Det kan också användas för att ”justera” intilliggande kanter med streckmönster.
+Gör det möjligt att justera streckens och mellanrummens placering längs linjen så att de passar bättre vid hörnen. Det kan också användas för att anpassa intilliggande streckmönsters kanter till varandra.
 
 Förskjutningen kan anges i flera enheter, inklusive kartenheter, och kan också vara datadefinierad.
 
@@ -155,7 +155,7 @@ Negativa värden hanteras felaktigt i staplade stapeldiagram, både med och utan
 
 Den här funktionen utvecklades av [Dan Minor](https://api.github.com/users/dminor)
 ## Mesh
-### Datamängder för mesh i minnet med möjlighet att spara
+### Datamängder för meshlager i minnet med möjlighet att spara
 Funktionen gör det möjligt att skapa datamängdsgrupper i minnet för meshlager. Grupperna är tillfälliga och finns inte kvar när projektet stängs.
 
 Ett nytt alternativ i meshkalkylatorn gör det möjligt att skapa datamängdsgrupper i minnet.
@@ -169,7 +169,7 @@ Det går också att ta bort grupperna i minnet eller spara dem till en fil med a
 Den här funktionen finansierades av [Artelia Group](https://www.arteliagroup.com/en)
 
 Den här funktionen utvecklades av [Lutra Consulting (Vincent Cloarec)](https://www.lutraconsulting.co.uk)
-### Multipel identifiering för meshlager
+### Identifiering av flera objekt i meshlager
 Identifieringsverktyget har anpassats för meshlager och visar nu datamängdsvärdet för den aktuella tiden i tidshanteraren för alla datamängdsgrupper. Först visas de aktiva grupperna, skalära och, när sådana finns, vektorbaserade, och sedan övriga grupper. Även följande information visas:
 - Källan där datamängden lagras
 - Tidssteget för datamängden som visas (kan skilja sig från tidskontrollens tid). Inget visas om datamängdsgruppen saknar tidsdimension
@@ -212,7 +212,7 @@ Klasserna Triangulation och DualEdgeTriangulation fick också nya namn och omarb
 
 Den här funktionen utvecklades av [Vincent Cloarec](https://api.github.com/users/vcloarec)
 ### Skapa TIN-mesh
-TIN-meshlager kan skapas från vektorlagerdata, hörn och/eller brytlinjer. Meshen konstrueras med en begränsad Delaunay-triangulering. Meshlagret kan skapas med Python-API:et eller via en algoritm i verktygslådan för bearbetning.
+TIN-meshlager kan skapas från vektorlagerdata, närmare bestämt hörn och/eller brytlinjer. Meshen konstrueras med en begränsad Delaunay-triangulering. Meshlagret kan skapas med Python-API:et eller via en algoritm i verktygslådan för bearbetning.
 
 ![bild18](images/entries/fc8a9633b87b29bba052dacd166c0735b4449c90.webp)
 
@@ -230,7 +230,7 @@ Lägger också till ett renderingstest för ljus- och kontrastfiltret, som helt 
 Den här funktionen utvecklades av [Alexander Bruy](https://api.github.com/users/alexbruy)
 ## 3D-funktioner
 ### Tillåt att 3D-materialens texturfiler bäddas in i stilen eller projektet
-Några mindre städningar av API och kod gjordes. Dessutom används QgsImageCache för 3D-texturfiler så att de kan bäddas in i projekt.
+Några mindre justeringar av API och kod har gjorts. Dessutom används QgsImageCache för 3D-texturfiler så att de kan bäddas in i projekt.
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Rendering av skuggor
@@ -258,7 +258,7 @@ Riktade ljus har lagts till i QGIS 3D
 Den här funktionen utvecklades av [Nedjima Belgacem](https://api.github.com/users/NEDJIMAbelgacem)
 ### Texturstöd för vektorlager
 Texturstöd har lagts till i QGIS 3D med följande nya funktioner:
-- Användare kan nu välja en bild som diffus karta för byggnadernas ytor i symbolegenskaperna.
+- I symbolegenskaperna kan användare nu välja en bild som diffus textur på byggnadernas ytor.
 - Användaren kan också ändra texturernas skala i symbolegenskaperna.
 
 Vissa visuella problem kan uppstå med texturer. Problemen rör ytornas normaler och kan möjligen rättas genom att markera ”Lägg till baksidor” och justera inställningarna för invertering av normaler och bortsortering i symbolegenskaperna.
@@ -304,14 +304,14 @@ Funktionen finansierades av City of Canning
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Använd QgsTextRenderer för att rita kartnätets text i layouter
-Gör det möjligt för rutnätsanteckningar att använda buffertar, skuggor, bakgrundsformer med mera.
+Gör det möjligt för rutnätsannoteringar att använda buffertar, skuggor, bakgrundsformer med mera.
 
 ![bild26](images/entries/86863750-26550e00-c10f-11ea-8dd4-1b740017949e.gif)
 
 ![bild27](images/entries/349efbc988ccbf3499e18ec4453b637abf893c38.webp)
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
-### Visa alternativet för att styra PDF-bildkomprimering när layouter exporteras till PDF
+### Visa alternativet för att styra metoden för bildkomprimering i PDF när layouter exporteras till PDF
 Alternativen är komprimering med kvalitetsförlust, som använder standardmetoden JPEG, och förlustfri komprimering, som oftast ger större filer men lämpar sig mycket bättre för professionell tryckning och efterbearbetning i exempelvis Illustrator
 
 Alternativet är tyvärr bara tillgängligt i byggen som använder Qt 5.13 eller senare.
@@ -326,7 +326,7 @@ Det går att:
   - ”Klipp endast vid rendering”: Klipper vid uppritningen så att de delar av vektorobjekten som ligger utanför atlasobjektet blir osynliga
   - ”Klipp objekt före rendering”: Klipper objekten före renderingen så att kanterna för objekt som delvis ligger utanför atlasobjektet fortfarande syns vid dess gräns
   - ”Rendera skärande objekt oförändrade”: Ritar alla objekt som skär det aktuella atlasobjektet utan att klippa deras geometri
-- Styra om etiketter måste placeras inom atlasobjektet eller får placeras utanför
+- Styr om etiketter måste placeras inom atlasobjektet eller får placeras utanför det.
 - Begränsa klippningen till vissa lager i projektet
 
 ![bild28](images/entries/86433831-191ad680-bd3f-11ea-9289-cc6d2b3e2e11.gif)
@@ -342,7 +342,7 @@ För närvarande är funktionen endast tillgänglig via API:et, men det finns nu
 Funktionen infördes främst för att automatiskt klippa kartelement till det aktuella atlasobjektets geometri i utskriftslayouter. API:et har utformats flexibelt för olika användningsfall där områden behöver klippas vid kartrendering.
 
 För andra lager än vektorlager tillämpas klippningen med en klippbana i QPainter. För vektorlager erbjuder API:et flera sätt att tillämpa klippningen:
-1. Enbart som ett ”skär”-test: Alla vektorobjekt som skär banan ritas utan att objektens geometri faktiskt klipps
+1. Enbart som ett skärningstest: Alla vektorobjekt som skär banan ritas utan att deras geometri klipps.
 2. Genom att ändra objektets geometri och klippa den till området: Symbolens linje- och konturinställningar renderas längs klippområdets gräns även om objektet delvis ligger utanför området.
 
 eller
@@ -388,7 +388,7 @@ Följande alternativ har lagts till:
 Den här funktionen finansierades av [Kanton Solothurn](https://geo.so.ch/)
 
 Den här funktionen utvecklades av [Olivier Dalang, OPENGIS.ch](https://www.opengis.ch)
-### Lägg till sidoförskjutningsuttryck för Y-positioner
+### Lägg till ett uttryck för sidornas Y-förskjutning
 Uttrycket `layout_pageoffsets` har lagts till för utskriftslayouter och returnerar en lista med Y-koordinater för överkanten av varje sida i layouten. Det gör att användare kan placera objekt dynamiskt på sidor även när sidstorlekarna ändras.
 
 För att till exempel placera ett objekt 2,5 mm från överkanten av sida 2 (för ett kartobjekts datadefinierade Y-position): `@layout_pageoffsets[1] + 2.5`
@@ -413,7 +413,7 @@ Användbart för datadefinierade åsidosättningar i symbolik för etikettuttryc
 Den här funktionen finansierades av [Kanton Solothurn](https://geo.so.ch/)
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
-### Porta refFunctions till kärnan
+### Flytta refFunctions till kärnan
 Flera överlagringsåtgärder har lagts till i uttrycksmotorn. De täcker insticksmodulen refFunctions funktioner.
 
 ![bild35](images/entries/90797864-7bd92900-e311-11ea-945f-0c2ade14e801.gif)
@@ -442,7 +442,7 @@ För enheter som rapporterar felaktiga bäringar kan alternativet i stället ber
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Digitalisera och dela böjda objekt
-En ny funktion gör det möjligt att växla mellan linjära och cirkulära stränggeometrier när objekt i vektorlager digitaliseras eller delas.
+En ny funktion gör det möjligt att växla mellan linjära och cirkulära strängar när objekt i vektorlager digitaliseras eller delas.
 
 Användaren kan växla mellan linjär och cirkulär med kortkommandot **Ctrl+Shift+G**.
 
@@ -472,7 +472,7 @@ Flera relationswidgetar med separata inställningar kan nu skapas för en enda r
 
 Funktionen ändrar beteendet för relationskomponenter som skapas i gränssnittet för dra och släpp och löser [ärende 37675](https://github.com/qgis/QGIS/issues/37675).
 
-När ett projekt som konfigurerats i äldre QGIS-versioner läses in förs konfigurationen över till den nya komponentkonfigurationen. Automatiskt skapade formulär tillåter inte längre konfigurering av relationsredigerarens komponenter, men attributformuläret läser fortfarande konfiguration som gjorts i en äldre QGIS-version.
+När ett projekt som konfigurerats i äldre QGIS-versioner läses in förs konfigurationen över till den nya widgetens inställningar. Automatiskt skapade formulär tillåter inte längre konfiguration av relationsredigerarens widgetar, men attributformuläret läser fortfarande in inställningar som gjorts i äldre QGIS-versioner.
 
 ![bild44](images/entries/d3a51f9b7ea6ffa3c8c8c457e3d6278d57bcf125.gif)
 
@@ -497,7 +497,7 @@ Den här funktionen utvecklades av [Ivan Ivanov](https://api.github.com/users/su
 
 Det nya grupp-API:et visar hur lång tid projektinläsningens olika steg tar i felsökningspanelen, tillsammans med befintlig profilering av QGIS start. Det gör det möjligt att hitta orsaker till långsam projektinläsning.
 
-Att göra: Prestandaproblem orsakas oftast av ett eller flera lager. Det vore därför bra att dela upp inläsningstiden för varje lager ytterligare. För ett WFS-lager skulle man till exempel kunna visa tiden för den första förfrågan om serverns kapaciteter eller andra förfrågningar. Lägg också till en grupp med profiltider för kartrendering så att det framgår vilka lager som gör kartuppdateringen långsam.
+Att göra: Prestandaproblem orsakas oftast av ett eller flera lager. Det vore därför bra att dela upp inläsningstiden för varje lager ytterligare. För ett WFS-lager skulle man till exempel kunna visa tiden för den första förfrågan om serverns kapaciteter eller andra förfrågningar. Lägg också till en grupp med profileringstider för kartrendering så att det framgår vilka lager som gör kartuppdateringen långsam.
 
 I den aktuella formen visas bara den totala inläsningstiden för varje enskilt lager.
 
@@ -586,32 +586,32 @@ Vi har lagt till rasteranalysalgoritmen **Cellstatistik**. Den beräknar statist
 ![bild49](images/entries/fca13f48b118ed13ebe84191a226ca0e20c37bfa.webp)
 
 Den här funktionen utvecklades av [Clemens Raffler](https://api.github.com/users/root676)
-### Ny algoritm för lika med frekvens
+### Ny algoritm för frekvens av lika värden
 Vi har lagt till nya rasteralgoritmer som arbetar lokalt, cell för cell, i en rasterstapel. Algoritmen för frekvens av lika värden beräknar för varje cell hur många gånger värdena i indatarastren är lika med värdet i ett värderaster.
 
 ![bild50](images/entries/e368e10cfa5e19992176930121e0cb846c3d1ca8.webp)
 
 Den här funktionen utvecklades av [Clemens Raffler](https://api.github.com/users/root676)
-### Ny algoritm för större än frekvens
+### Ny algoritm för frekvens av värden som är större än tröskelvärdet
 Vi har lagt till nya rasteralgoritmer som arbetar lokalt, cell för cell, i en rasterstapel. Algoritmen för frekvens av större värden beräknar för varje cell hur många gånger värdena i indatarastren är större än värdet i ett värderaster.
 
 ![bild51](images/entries/97228db861367c2875dab0533ab616bb2ac2432c.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Ny algoritm för mindre än frekvens
+### Ny algoritm för frekvens av värden som är mindre än tröskelvärdet
 Vi har lagt till nya rasteralgoritmer som arbetar lokalt, cell för cell, i en rasterstapel. Algoritmen för frekvens av mindre värden beräknar för varje cell hur många gånger värdena i indatarastren är mindre än värdet i ett värderaster.
 
 ![bild52](images/entries/114853cd3d7c245b56edea0024704c853997275c.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Ny algoritm för lägsta position i rasterstacken
-Vi har lagt till verktyg för att analysera positioner för rastervärden i den nya QGIS-versionen: Algoritmen *Lägsta position i rasterstapel* beräknar för varje cell positionen för rastret med lägst värde i en rasterstapel. Positionerna räknas från 1 till det totala antalet indataraster. Indatarastrens ordning är relevant för algoritmen.
+### Ny algoritm för lägsta position i rasterstapeln
+Vi har lagt till verktyg för att analysera positioner för rastervärden i den nya QGIS-versionen: Algoritmen *Lägsta position i rasterstapeln* beräknar för varje cell positionen för rastret med lägst värde i en rasterstapel. Positionerna räknas från 1 till det totala antalet indataraster. Indatarastrens ordning är relevant för algoritmen.
 
 ![bild53](images/entries/f3383f5583c9096b1b8d1873679e1a495fac0485.webp)
 
 Funktionen utvecklades av [Clemens Raffler](https://github.com/root676)
-### Ny algoritm för högsta position i rasterstacken
-Vi har lagt till verktyg för att analysera positioner för rastervärden i den nya QGIS-versionen: Algoritmen *Högsta position i rasterstapel* beräknar för varje cell positionen för rastret med högst värde i en rasterstapel. Positionerna räknas från 1 till det totala antalet indataraster. Indatarastrens ordning är relevant för algoritmen.
+### Ny algoritm för högsta position i rasterstapeln
+Vi har lagt till verktyg för att analysera positioner för rastervärden i den nya QGIS-versionen: Algoritmen *Högsta position i rasterstapeln* beräknar för varje cell positionen för rastret med högst värde i en rasterstapel. Positionerna räknas från 1 till det totala antalet indataraster. Indatarastrens ordning är relevant för algoritmen.
 
 ![bild54](images/entries/a730b8c1566c99bdebff09c783ae320b0c138d76.webp)
 
@@ -760,11 +760,11 @@ Den här funktionen utvecklades av [3Liz](https://www.3liz.com)
 | Spara som GeoPackage: TEXT-fält konverteras till TEXT(255) | [#25405](https://github.com/qgis/QGIS/issues/25405) | Redan åtgärdat |  |
 | Verktyget ”Sammanfoga attribut efter närmaste” väljer som standard ”Ingen” när maxavståndet är 0 | [#38761](https://github.com/qgis/QGIS/issues/38761) | [PR #38773](https://github.com/qgis/QGIS/pull/38773) | Nej, inte lämpligt (se [PR #38778](https://github.com/qgis/QGIS/pull/38778)) |
 | Redigeringar går förlorade i lager inom samma transaktionsgrupp | [#38697](https://github.com/qgis/QGIS/issues/38697) | [PR #38779](https://github.com/qgis/QGIS/pull/38779) + [PR #38780](https://github.com/qgis/QGIS/pull/38780) | [PR #38824](https://github.com/qgis/QGIS/pull/38824) |
-| Förhandsvisningen i uttrycksbyggaren låser sig om objektets id är högre än de tillgängliga | [#38646](https://github.com/qgis/QGIS/issues/38646) | [PR #38797](https://github.com/qgis/QGIS/pull/38797) | Ej tillämpligt |
+| Förhandsvisningen i uttrycksbyggaren låser sig om objektets id är högre än högsta tillgängliga objekt-id | [#38646](https://github.com/qgis/QGIS/issues/38646) | [PR #38797](https://github.com/qgis/QGIS/pull/38797) | Ej tillämpligt |
 | VectorFileWriter/OGR-leverantören: Kringgå GDAL 3.1.x-felet vid skapande av XLSX och ODS | Ej rapporterat | [PR #38837](https://github.com/qgis/QGIS/pull/38837) | [PR #38853](https://github.com/qgis/QGIS/pull/38853) |
-| Koordinatåtgärdswidgeten: Undvik att upprepa omfattning och kommentarer | Ej rapporterat | [PR #38847](https://github.com/qgis/QGIS/pull/38847) | Ej tillämpligt |
+| Kontrollen för koordinatoperationer: Undvik att upprepa tillämpningsområde och kommentarer | Ej rapporterat | [PR #38847](https://github.com/qgis/QGIS/pull/38847) | Ej tillämpligt |
 | Programmet låser sig när attributtabellen för ett WFS-lager visas | [#37224](https://github.com/qgis/QGIS/issues/37224) | [PR #38952](https://github.com/qgis/QGIS/pull/38952) | [PR #38956](https://github.com/qgis/QGIS/pull/38956) |
-| OGR-fel vid redigering av en KML-fil | [#39087](https://github.com/qgis/QGIS/issues/39087) | [GDAL-incheckning 72e1a4d7c96e0381d2d335857697b5f8e1668450](https://github.com/OSGeo/gdal/commit/72e1a4d7c96e0381d2d335857697b5f8e1668450) | Även bakåtporterat till GDAL 3.1-grenen |
+| OGR-fel vid redigering av en KML-fil | [#39087](https://github.com/qgis/QGIS/issues/39087) | [GDAL-ändring 72e1a4d7c96e0381d2d335857697b5f8e1668450](https://github.com/OSGeo/gdal/commit/72e1a4d7c96e0381d2d335857697b5f8e1668450) | Även bakåtporterat till GDAL 3.1-grenen |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://www.qgis.org/)
 
@@ -787,21 +787,21 @@ Funktionen utvecklades av [Even Rouault](http://www.spatialys.com/)
 | Problem med VUV WMS | [#38924](https://github.com/qgis/QGIS/issues/38924) | Fungerar för mig |  |
 | Datakällhanteraren: WMS/WMTS-fönstret kan inte storleksändras | [#38903](https://github.com/qgis/QGIS/issues/38903) | Fungerar för mig, väntar på återkoppling |  |
 | Formulärflikens alternativ ”Visa som gruppruta” sparas eller tillämpas inte | [#38539](https://github.com/qgis/QGIS/issues/38539) | Fungerar för mig |  |
-| Skallåset ignoreras vid panorering av kartan | [#38953](https://github.com/qgis/QGIS/issues/38953) | [PR #38954](https://github.com/qgis/QGIS/pull/38954) | Ej tillämpligt |
+| Skalspärren ignoreras vid panorering av kartan | [#38953](https://github.com/qgis/QGIS/issues/38953) | [PR #38954](https://github.com/qgis/QGIS/pull/38954) | Ej tillämpligt |
 | Zooma till lager åsidosätter låst skala | [#38417](https://github.com/qgis/QGIS/issues/38417) | [PR #38954](https://github.com/qgis/QGIS/pull/38954) | Ej tillämpligt |
 | Upprepade kolumnnamn orsakar visningsproblem i DB Manager | [#38976](https://github.com/qgis/QGIS/issues/38976) | [PR #38981](https://github.com/qgis/QGIS/pull/38981) | Ej tillämpligt |
 | ”show search_path” returnerar 0 rader | [#38975](https://github.com/qgis/QGIS/issues/38975) | [PR #38981](https://github.com/qgis/QGIS/pull/38981) | Ej tillämpligt |
 | PG NOTIFY är inte tillgängligt | [#38986](https://github.com/qgis/QGIS/issues/38986) | Fungerar för mig |  |
 | Åtgärdar namnbyte av schema i PG DB Manager | [#38998](https://github.com/qgis/QGIS/issues/38998) | [PR #39000](https://github.com/qgis/QGIS/pull/39000) | Ej tillämpligt |
-| Flera problem med användarupplevelsen för PG-objekt i webbläsaren | [#39001](https://github.com/qgis/QGIS/issues/39001) | [PR #39006](https://github.com/qgis/QGIS/pull/39006) | Ej tillämpligt |
+| Flera problem med användarupplevelsen för PG-objekt i QGIS webbläsarpanel | [#39001](https://github.com/qgis/QGIS/issues/39001) | [PR #39006](https://github.com/qgis/QGIS/pull/39006) | Ej tillämpligt |
 | Virtuell vektor läses inte in korrekt på Windows | [#35016](https://github.com/qgis/QGIS/issues/35016) | Fungerar för mig på Windows med nuvarande master |  |
 | DB Manager: PostgreSQL-fältens kommentarer visas felaktigt | [#38394](https://github.com/qgis/QGIS/issues/38394) | [PR #39026](https://github.com/qgis/QGIS/pull/39026) |  |
 | Endast första raden visas för PostGIS-rastertabellen i DB Managers förhandsvisning och när lagret läggs till på kartduken | [#39017](https://github.com/qgis/QGIS/issues/39017) | [PR #39039](https://github.com/qgis/QGIS/pull/39039) | Ej tillämpligt |
 | Felaktig PostGIS-fråga vid identifiering av relationer | [#39036](https://github.com/qgis/QGIS/issues/39036) |  |  |
 | Många ytterligare tabeller som redan finns i projektet läses in igen vid projektinläsning på grund av lagerberoenden | [#39025](https://github.com/qgis/QGIS/issues/39025) | [PR #39043](https://github.com/qgis/QGIS/pull/39043) | Ej tillämpligt |
-| Delvis rättning av felaktig tilldelning av rastervärden till symboliken Palett/Unika värden eller Enbands pseudofärger | [#39058](https://github.com/qgis/QGIS/issues/39058) | [PR #39071](https://github.com/qgis/QGIS/pull/39071) | Ej tillämpligt |
+| Delvis rättning av felaktig tilldelning av rastervärden till symboliken Palett/unika värden eller enbands pseudofärger | [#39058](https://github.com/qgis/QGIS/issues/39058) | [PR #39071](https://github.com/qgis/QGIS/pull/39071) | Ej tillämpligt |
 | Gör det möjligt att ange precision för klassificering med enbands pseudofärger | Ej rapporterat | [PR #39079](https://github.com/qgis/QGIS/pull/39079) |  |
-| Fullständig rättning av felaktig tilldelning av rastervärden till symboliken Palett/Unika värden eller Enbands pseudofärger | [#39058](https://github.com/qgis/QGIS/issues/39058) | [PR #39088](https://github.com/qgis/QGIS/pull/39088) | Riskabelt |
+| Fullständig rättning av felaktig tilldelning av rastervärden till symboliken Palett/unika värden eller enbands pseudofärger | [#39058](https://github.com/qgis/QGIS/issues/39058) | [PR #39088](https://github.com/qgis/QGIS/pull/39088) | Riskabelt |
 | Fel i identifierarsekvensen när ett objekt läggs till | [#39093](https://github.com/qgis/QGIS/issues/39093) | Fungerar för mig |  |
 | Export av rapport till PDF får QGIS att krascha om ingen layout är i redigeringsläge | [#39086](https://github.com/qgis/QGIS/issues/39086) | [PR #39135](https://github.com/qgis/QGIS/pull/39135) | Återstår |
 | PG-raster: Flyttalsraster visar inte nodata-värden korrekt i master/3.14 | [#39142](https://github.com/qgis/QGIS/issues/39142) | [#39142](https://github.com/qgis/QGIS/issues/39142) |  |
@@ -811,7 +811,7 @@ Funktionen utvecklades av [Even Rouault](http://www.spatialys.com/)
 | Lager X: Objektet har för många attribut (5 förväntades, 7 togs emot) när ”Automatiskt skapande av transaktionsgrupp” är aktiverat | [#39230](https://github.com/qgis/QGIS/issues/39230) | [PR #39267](https://github.com/qgis/QGIS/pull/39267) | [PR #39278](https://github.com/qgis/QGIS/pull/39278) |
 | Ej rapporterad krasch när dataleverantörens lastError anropas trots att inga fel finns | Ej rapporterat | [PR #39267](https://github.com/qgis/QGIS/pull/39267) | Ej tillämpligt |
 | Krasch vid digitalisering av ett objekt när transaktionsgruppen är aktiverad (efter att ha sparat) | [#39265](https://github.com/qgis/QGIS/issues/39265) | [PR #39283](https://github.com/qgis/QGIS/pull/39283) |  |
-| Transaktionsgrupper: Lager som inte är aktuella blir oredigerbara efter att ha sparat | [#39282](https://github.com/qgis/QGIS/issues/39282) | [PR #39286](https://github.com/qgis/QGIS/pull/39286) | Inte kritiskt |
+| Transaktionsgrupper: Andra lager än det aktuella blir oredigerbara efter att ändringarna sparats | [#39282](https://github.com/qgis/QGIS/issues/39282) | [PR #39286](https://github.com/qgis/QGIS/pull/39286) | Inte kritiskt |
 | OGR decodeUri: Tolerera skillnader i skiftläge för layerName | Ej rapporterat men påverkar QGIS-dokumentationen | [PR #39328](https://github.com/qgis/QGIS/pull/39328) | Ej tillämpligt |
 | Felaktig hantering av filändelser i länkar när lagernamnet innehåller punkter | Ej rapporterat | [PR #39346](https://github.com/qgis/QGIS/pull/39346) | Ej tillämpligt |
 | Lösenord URL-kodas före base64-kodning vid HTTP Basic-autentisering | [#39243](https://github.com/qgis/QGIS/issues/39243) | [PR #39347](https://github.com/qgis/QGIS/pull/39347) | [PR #39382](https://github.com/qgis/QGIS/pull/39382) |
@@ -828,36 +828,36 @@ Funktionen utvecklades av [Alessandro Pasotti](https://www.itopen.it/)
 | Hanteraren för rumsliga bokmärken beter sig felaktigt och får programmet att krascha | [#35348](https://github.com/qgis/QGIS/issues/35348) | Kan inte återskapa felet |  |
 | Segmenteringsfel 11 när QGIS avslutas på macOS | Ej rapporterat | [PR #38806](https://github.com/qgis/QGIS/pull/38806) | [PR #38748](https://github.com/qgis/QGIS/pull/38748) |
 | Krasch när en ny MSSQL-anslutning skapas på macOS | [#35026](https://github.com/qgis/QGIS/issues/35026) | [PR #39084](https://github.com/qgis/QGIS/pull/39084) | annat paketeringssystem … |
-| qgis_process installeras på fel plats på macOS | [#38447](https://github.com/qgis/QGIS/issues/38447) | [Mac Packager-incheckning 97b0ec974e2309e447ebb69c4117580db27af6f0](https://github.com/qgis/QGIS-Mac-Packager/commit/97b0ec974e2309e447ebb69c4117580db27af6f0) | Ej tillämpligt |
-| Det går inte att köra GRASS-insticksmodulen på macOS | [#32511](https://github.com/qgis/QGIS/issues/32511) | [Mac Packager-incheckning 218a571f6f268dcc4490ebe1a00068bfe363b2ae](https://github.com/qgis/QGIS-Mac-Packager/commit/218a571f6f268dcc4490ebe1a00068bfe363b2ae) | annat paketeringssystem … |
-| Bearbetning: GRASS r.drain misslyckas på macOS: ”No module named site”, ”Raster not found” | [#36126](https://github.com/qgis/QGIS/issues/36126) | [Mac Packager-incheckning 218a571f6f268dcc4490ebe1a00068bfe363b2ae](https://github.com/qgis/QGIS-Mac-Packager/commit/218a571f6f268dcc4490ebe1a00068bfe363b2ae) | annat paketeringssystem … |
+| qgis_process installeras på fel plats på macOS | [#38447](https://github.com/qgis/QGIS/issues/38447) | [Mac Packager-ändring 97b0ec974e2309e447ebb69c4117580db27af6f0](https://github.com/qgis/QGIS-Mac-Packager/commit/97b0ec974e2309e447ebb69c4117580db27af6f0) | Ej tillämpligt |
+| Det går inte att köra GRASS-insticksmodulen på macOS | [#32511](https://github.com/qgis/QGIS/issues/32511) | [Mac Packager-ändring 218a571f6f268dcc4490ebe1a00068bfe363b2ae](https://github.com/qgis/QGIS-Mac-Packager/commit/218a571f6f268dcc4490ebe1a00068bfe363b2ae) | annat paketeringssystem … |
+| Bearbetning: GRASS r.drain misslyckas på macOS: ”No module named site”, ”Raster not found” | [#36126](https://github.com/qgis/QGIS/issues/36126) | [Mac Packager-ändring 218a571f6f268dcc4490ebe1a00068bfe363b2ae](https://github.com/qgis/QGIS-Mac-Packager/commit/218a571f6f268dcc4490ebe1a00068bfe363b2ae) | annat paketeringssystem … |
 | Alternativdialogrutan för Grass7 i Bearbetning bör låta användaren ange sökvägen till GRASS-programfilen och åsidosätta Grass7Utils.command | [#29454](https://github.com/qgis/QGIS/issues/29454) | Kan inte återskapa felet |  |
 | Felaktig sökväg för GRASS-insticksmodulen i QGIS 3.14 | [#38595](https://github.com/qgis/QGIS/issues/38595) | [PR #38840](https://github.com/qgis/QGIS/pull/38840) | annat paketeringssystem … |
 | Dialogrutorna Skriv ut och Utskriftsformat saknas i macOS | [#30791](https://github.com/qgis/QGIS/issues/30791) | Kan inte återskapa felet |  |
 | Startbilden ligger kvar medan dialogrutan ”Hantera ogiltiga lager” är öppen | [#34784](https://github.com/qgis/QGIS/issues/34784) | [PR #38842](https://github.com/qgis/QGIS/pull/38842) | Olämpligt |
 | Fel i popupfönstret för QGIS licensvillkor | [#38588](https://github.com/qgis/QGIS/issues/38588) | Kan inte återskapa felet |  |
 | Det går inte längre att läsa in bilder i anpassade formulär | [#30833](https://github.com/qgis/QGIS/issues/30833) | Redan rättat genom [Mac Packager-ärende 3](https://github.com/qgis/QGIS-Mac-Packager/issues/3) | Olämpligt |
-|  | [Mac Packager ärende #83](https://github.com/qgis/QGIS-Mac-Packager/issues/83) | [Mac Packager-incheckning 36f86759649abc4cb8f6875f6ad934070c13d56e](https://github.com/qgis/QGIS-Mac-Packager/commit/36f86759649abc4cb8f6875f6ad934070c13d56e) | annat paketeringssystem … |
+|  | [Mac Packager ärende #83](https://github.com/qgis/QGIS-Mac-Packager/issues/83) | [Mac Packager-ändring 36f86759649abc4cb8f6875f6ad934070c13d56e](https://github.com/qgis/QGIS-Mac-Packager/commit/36f86759649abc4cb8f6875f6ad934070c13d56e) | annat paketeringssystem … |
 | Projektioner läses inte in i nattbygget för macOS | [#38919](https://github.com/qgis/QGIS/issues/38919) | [PR #38922](https://github.com/qgis/QGIS/pull/38922) | annat paketeringssystem … |
-| Lager i .osm-format läses inte in | [Mac Packager ärende #84](https://github.com/qgis/QGIS-Mac-Packager/issues/84) | Kan inte återskapa felet | Fungerar i 3.10 |
-| Python-paketet metadata saknas | [Mac Packager ärende #87](https://github.com/qgis/QGIS-Mac-Packager/issues/87) | [Mac Packager-incheckning 7c94749579acaf059e9b6c5094c7a2cb74d17f7a](https://github.com/qgis/QGIS-Mac-Packager/commit/7c94749579acaf059e9b6c5094c7a2cb74d17f7a) | annat paketeringssystem … |
-| GeoPDF-export misslyckas | [Mac Packager ärende #75](https://github.com/qgis/QGIS-Mac-Packager/issues/75) | Fungerar nu med qgis-deps-0.5.5 | annat paketeringssystem … |
-| GRASS-konsolen fungerar inte på Mac | [#38961](https://github.com/qgis/QGIS/issues/38961) | [Mac Packager-incheckning bfc4ca0717de0e496d98f91e7a28e85216763ab1](https://github.com/qgis/QGIS-Mac-Packager/commit/bfc4ca0717de0e496d98f91e7a28e85216763ab1) | annat paketeringssystem … |
-| Bearbetning kraschar QGIS i nattbygget för macOS | [#38960](https://github.com/qgis/QGIS/issues/38960) | [PR #38973](https://github.com/qgis/QGIS/pull/38973) | annat paketeringssystem … |
+| Lager i .osm-format läses inte in | [Mac Packager-ärende #84](https://github.com/qgis/QGIS-Mac-Packager/issues/84) | Kan inte återskapa felet | Fungerar i 3.10 |
+| Python-paketet metadata saknas | [Mac Packager-ärende #87](https://github.com/qgis/QGIS-Mac-Packager/issues/87) | [Mac Packager-ändring 7c94749579acaf059e9b6c5094c7a2cb74d17f7a](https://github.com/qgis/QGIS-Mac-Packager/commit/7c94749579acaf059e9b6c5094c7a2cb74d17f7a) | annat paketeringssystem … |
+| GeoPDF-export misslyckas | [Mac Packager-ärende #75](https://github.com/qgis/QGIS-Mac-Packager/issues/75) | Fungerar nu med qgis-deps-0.5.5 | annat paketeringssystem … |
+| GRASS-konsolen fungerar inte på Mac | [#38961](https://github.com/qgis/QGIS/issues/38961) | [Mac Packager-ändring bfc4ca0717de0e496d98f91e7a28e85216763ab1](https://github.com/qgis/QGIS-Mac-Packager/commit/bfc4ca0717de0e496d98f91e7a28e85216763ab1) | annat paketeringssystem … |
+| Insticksmodulen Bearbetning får QGIS att krascha i nattbygget för macOS | [#38960](https://github.com/qgis/QGIS/issues/38960) | [PR #38973](https://github.com/qgis/QGIS/pull/38973) | annat paketeringssystem … |
 | Programmet kraschar när ett filnamn klistras in | [#38939](https://github.com/qgis/QGIS/issues/38939) | Kan inte återskapa felet |  |
-| Felaktig standardsökväg för Python i QGIS Server på macOS | [#29843](https://github.com/qgis/QGIS/issues/29843) | [Mac Packager-incheckning 1a6ccb6e60adbfbbe05839e0c507e675a71c2491](https://github.com/qgis/QGIS-Mac-Packager/commit/1a6ccb6e60adbfbbe05839e0c507e675a71c2491) | annat paketeringssystem … |
-| qgis_map.fcgi hittar inte biblioteken på macOS | [#29399](https://github.com/qgis/QGIS/issues/29399) | [Mac Packager-incheckning 1a6ccb6e60adbfbbe05839e0c507e675a71c2491](https://github.com/qgis/QGIS-Mac-Packager/commit/1a6ccb6e60adbfbbe05839e0c507e675a71c2491) | annat paketeringssystem … |
-| GRASS-leverantören kan inte hämta projektionen | [#31397](https://github.com/qgis/QGIS/issues/31397) | [Mac Packager-incheckning bfdeab3f5c2ae9465efd1a55a29c0bbc9a88cd95](https://github.com/qgis/QGIS-Mac-Packager/commit/bfdeab3f5c2ae9465efd1a55a29c0bbc9a88cd95) | annat paketeringssystem … |
+| Felaktig standardsökväg för Python i QGIS Server på macOS | [#29843](https://github.com/qgis/QGIS/issues/29843) | [Mac Packager-ändring 1a6ccb6e60adbfbbe05839e0c507e675a71c2491](https://github.com/qgis/QGIS-Mac-Packager/commit/1a6ccb6e60adbfbbe05839e0c507e675a71c2491) | annat paketeringssystem … |
+| qgis_map.fcgi hittar inte biblioteken på macOS | [#29399](https://github.com/qgis/QGIS/issues/29399) | [Mac Packager-ändring 1a6ccb6e60adbfbbe05839e0c507e675a71c2491](https://github.com/qgis/QGIS-Mac-Packager/commit/1a6ccb6e60adbfbbe05839e0c507e675a71c2491) | annat paketeringssystem … |
+| GRASS-leverantören kan inte hämta projektionen | [#31397](https://github.com/qgis/QGIS/issues/31397) | [Mac Packager-ändring bfdeab3f5c2ae9465efd1a55a29c0bbc9a88cd95](https://github.com/qgis/QGIS-Mac-Packager/commit/bfdeab3f5c2ae9465efd1a55a29c0bbc9a88cd95) | annat paketeringssystem … |
 | QGIS kraschar vid start på Mac | [#38858](https://github.com/qgis/QGIS/issues/38858) | Skadad användarprofil | Ej tillämpligt |
 | Webbläsaren kan inte öppna Volymer i macOS | [#29702](https://github.com/qgis/QGIS/issues/29702) | [PR #39096](https://github.com/qgis/QGIS/pull/39096) | Nej, inte kritiskt |
 | MetaSearch: Oväntat nyckelordsargument ”auth” | [#38074](https://github.com/qgis/QGIS/issues/38074) | Kan inte återskapa i master | annat paketeringssystem … |
 | Inga QGIS-insticksmoduler hittades i /Applications/QGIS3.10.app/Contents/MacOS/../PlugIns/qgis | [#39044](https://github.com/qgis/QGIS/issues/39044) | Kan inte återskapa i master | annat paketeringssystem … |
-| Webbläsarpanelen hittar inte alla anslutna enheter | [#24641](https://github.com/qgis/QGIS/issues/24641) | Dubblett av [#29702](https://github.com/qgis/QGIS/issues/29702) för macOS |  |
+| QGIS webbläsarpanel hittar inte alla anslutna enheter | [#24641](https://github.com/qgis/QGIS/issues/24641) | Dubblett av [#29702](https://github.com/qgis/QGIS/issues/29702) för macOS |  |
 | Leverantörsinställningar för GRASS hindrar aktivering av OTB | [#39112](https://github.com/qgis/QGIS/issues/39112) | Kan inte återskapa i master |  |
 | Det går inte att öppna GeoJSON-vektor via HTTP på Windows och macOS | [#37107](https://github.com/qgis/QGIS/issues/37107) | ”[Mac Packager-incheckning d06bc3ac933c75071f36937aaf8189920dccc503](https://github.com/qgis/QGIS-Mac-Packager/commit/d06bc3ac933c75071f36937aaf8189920dccc503) | annat paketeringssystem … |
 | QGIS 3.0.1 kraschar vid inzoomning medan en nod flyttas | [#26509](https://github.com/qgis/QGIS/issues/26509) | Kan inte återskapa felet |  |
 | Krasch vid byte av användarprofil (för tidigt?) | [#26993](https://github.com/qgis/QGIS/issues/26993) | Kan inte återskapa felet |  |
-| Avbröts vid felsökning av Python-insticksmodul med pdb | [#27201](https://github.com/qgis/QGIS/issues/27201) | Kan inte återskapas/ogiltigt |  |
+| Avbröts vid felsökning av Python-insticksmodul med pdb | [#27201](https://github.com/qgis/QGIS/issues/27201) | Går inte att återskapa/ogiltigt |  |
 | Anpassning: Widgetväljaren kan inte välja en ikon i verktygsfältet när den ingår i en ikongrupp | [#22967](https://github.com/qgis/QGIS/issues/22967) | [PR #39209](https://github.com/qgis/QGIS/pull/39209) | Inte kritiskt |
 | QGIS på macOS kan spara filer i qgz-format men öppnar dem inte | [#39204](https://github.com/qgis/QGIS/issues/39204) | Kan inte återskapa felet |  |
 | Muspekaren växlar ständigt typ | [#32947](https://github.com/qgis/QGIS/issues/32947) | Troligen önskad funktion, inget fel |  |
@@ -865,7 +865,7 @@ Funktionen utvecklades av [Alessandro Pasotti](https://www.itopen.it/)
 | Rensning av filter i Snappningsverktygsfältet → Redigera avancerad konfiguration orsakar en krasch | [#29750](https://github.com/qgis/QGIS/issues/29750) | Kan inte återskapa i master |  |
 | Dålig läsbarhet i dialogrutan för snappningsinställningar med nattkartering | [#29751](https://github.com/qgis/QGIS/issues/29751) | Redan åtgärdat |  |
 | Sammanslagning av raster misslyckas i macOS | [#39213](https://github.com/qgis/QGIS/issues/39213) | Kan inte återskapa i master | annat paketeringssystem … |
-| Det går inte att hämta information om WFS-objekt i nattbygget för macOS | [#39223](https://github.com/qgis/QGIS/issues/39223) | [Mac Packager-incheckning 54872e06a43ef61bf6dae8242e121bd5cec8be11](https://github.com/qgis/QGIS-Mac-Packager/commit/54872e06a43ef61bf6dae8242e121bd5cec8be11) | annat paketeringssystem … |
+| Det går inte att hämta information om WFS-objekt i nattbygget för macOS | [#39223](https://github.com/qgis/QGIS/issues/39223) | [Mac Packager-ändring 54872e06a43ef61bf6dae8242e121bd5cec8be11](https://github.com/qgis/QGIS-Mac-Packager/commit/54872e06a43ef61bf6dae8242e121bd5cec8be11) | annat paketeringssystem … |
 | QGIS 3.4.10 kraschar – Python | [#31304](https://github.com/qgis/QGIS/issues/31304) | Redan åtgärdat | Redan åtgärdat |
 | Export av GRASS-vektor (Spara som …) får QGIS att krascha | [#37508](https://github.com/qgis/QGIS/issues/37508) | [PR #39284](https://github.com/qgis/QGIS/pull/39284) | Återstår |
 | Krasch vid inläsning av ett 3D-projekt med DEM-terräng och symboler som använder höjd över terrängen | [#35483](https://github.com/qgis/QGIS/issues/35483) | [PR #39287](https://github.com/qgis/QGIS/pull/39287) | Återstår |
@@ -881,12 +881,12 @@ Funktionen utvecklades av [Peter Petrik](https://www.lutraconsulting.co.uk/)
 | Problem med radbrytningar vid redigering av uttrycket för ”Titeldekoration” | [#37803](https://github.com/qgis/QGIS/issues/37803) | [PR #38817](https://github.com/qgis/QGIS/pull/38817) | [PR #38748](https://github.com/qgis/QGIS/pull/38748) |
 | QGIS Server GetPrint: EXTERNAL_WMS-lager ovanpå QGIS-lager | [#35873](https://github.com/qgis/QGIS/issues/35873) | [PR #38548](https://github.com/qgis/QGIS/pull/38548) | Ej tillämpligt |
 | Åtgärdar certifiering för OGC API Features | Ej rapporterat | [PR #37622](https://github.com/qgis/QGIS/pull/37622) | Ej tillämpligt |
-| Föråldrad hjälp för gruppalternativen ”datadefinierad” placering av etiketter | [#36680](https://github.com/qgis/QGIS/issues/36680) | [PR #37344](https://github.com/qgis/QGIS/pull/37344) |  |
+| Föråldrad hjälp för gruppalternativen datadefinierad placering av etiketter | [#36680](https://github.com/qgis/QGIS/issues/36680) | [PR #37344](https://github.com/qgis/QGIS/pull/37344) |  |
 | GetFeatureInfo på servern returnerar 0 i stället för NULL | [#37781](https://github.com/qgis/QGIS/issues/37781) | [PR #38807](https://github.com/qgis/QGIS/pull/38807) |  |
 | z-funktionen returnerar NaN för en 2D-punktgeometri | [#37772](https://github.com/qgis/QGIS/issues/37772) | [PR #38831](https://github.com/qgis/QGIS/pull/38831) |  |
 | m-funktionen returnerar NaN för en 2D-punktgeometri | Ej rapporterat | [PR #38831](https://github.com/qgis/QGIS/pull/38831)/commits/829ee25d431b2b3d1ea08fa8a930bb519ab2dd2f |  |
 | processing.algorithmHelp från terminalen (utanför QGIS Desktop) | [#37524](https://github.com/qgis/QGIS/issues/37524) | Kan inte återskapa felet |  |
-| Alternativet ”Cacha sammanfogat lager i minnet” växlar inte när sammanfogningens egenskaper redigeras | [#37326](https://github.com/qgis/QGIS/issues/37326) | [PR #38838](https://github.com/qgis/QGIS/pull/38838) |  |
+| Alternativet ”Cacha det sammanfogade lagret i minnet” växlar inte när sammanfogningens egenskaper redigeras | [#37326](https://github.com/qgis/QGIS/issues/37326) | [PR #38838](https://github.com/qgis/QGIS/pull/38838) |  |
 | Karttips bör inte visas för osynliga objekt | [#37066](https://github.com/qgis/QGIS/issues/37066) | [PR #38861](https://github.com/qgis/QGIS/pull/38861) |  |
 | Sammanfoga objekt: Manuellt värde respekteras inte | [#37659](https://github.com/qgis/QGIS/issues/37659) | [PR #39083](https://github.com/qgis/QGIS/pull/39083) |  |
 
@@ -916,7 +916,7 @@ Funktionen utvecklades av [Matthias Kuhn](https://www.opengis.ch/)
 | Om kortkommandot anges för kopiering av objekt fungerar Ctrl+C inte längre | [#37401](https://github.com/qgis/QGIS/issues/37401) | Dubblett av #37503 |  |
 | Ordna kolumner fungerar inte om tabellen är tom | [#38653](https://github.com/qgis/QGIS/issues/38653) | Uppströms (Qt) |  |
 | Kopiering och inklistring av formulärstil ignorerar redigeringswidgetens typ | [#37702](https://github.com/qgis/QGIS/issues/37702) | [PR #38836](https://github.com/qgis/QGIS/pull/38836) |  |
-| Behåll ordningen vid dra och släpp av flera widgetar | [#37038](https://github.com/qgis/QGIS/issues/37038) | [PR #38844](https://github.com/qgis/QGIS/pull/38844) | [PR #39239](https://github.com/qgis/QGIS/pull/39239) |
+| Behåll ordningen vid dragning och släpp av flera widgetar | [#37038](https://github.com/qgis/QGIS/issues/37038) | [PR #38844](https://github.com/qgis/QGIS/pull/38844) | [PR #39239](https://github.com/qgis/QGIS/pull/39239) |
 | QGIS kraschar när QgsAnnotation tas bort i Python | [#36098](https://github.com/qgis/QGIS/issues/36098) | Återkoppling |  |
 | Fel i SQL-satsen för virtuella lager kan låsa lager på kartduken | [#34378](https://github.com/qgis/QGIS/issues/34378) | [PR #38949](https://github.com/qgis/QGIS/pull/38949) | [PR #39023](https://github.com/qgis/QGIS/pull/39023) |
 | Virtuellt fält i virtuellt lager hittas inte | [#38523](https://github.com/qgis/QGIS/issues/38523) | Återkoppling |  |
@@ -938,7 +938,7 @@ Den här funktionen utvecklades av [Julien Cabieces](https://www.oslandia.com/)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.10 (GitHub) |
 | --- | --- | --- | --- |
 | Avgör korrekt om variabler är statiska i aggregatuttryck och filter och tillhandahåll @parent i generiska aggregat | [#33382](https://github.com/qgis/QGIS/issues/33382) | [PR #39391](https://github.com/qgis/QGIS/pull/39391) | Nej |
-| Låsning vid användning av aggregate i ett virtuellt fält | [#39366](https://github.com/qgis/QGIS/issues/39366) | Åtgärdas inte |  |
+| Låsning vid användning av aggregatfunktionen i ett virtuellt fält | [#39366](https://github.com/qgis/QGIS/issues/39366) | Åtgärdas inte |  |
 | Åtgärdar beräkning av SVG-markörens förankring och förbättrar utbredningen | [PR #39336](https://github.com/qgis/QGIS/pull/39336) |  |  |
 | Förbättra SVG-gränssnittet och ta bort duplicerad kod | [PR #39421](https://github.com/qgis/QGIS/pull/39421) |  |  |
 | Förbättra SVG-gränssnittet och ta bort duplicerad kod | [PR #39519](https://github.com/qgis/QGIS/pull/39519) |  |  |
@@ -960,19 +960,19 @@ Den här funktionen utvecklades av [Olivier Dalang](https://www.opengis.ch/)
 ### Felrättningar av Nyall Dawson
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.10 (GitHub) |
 | --- | --- | --- | --- |
-| Åtgärdar krasch i DB Manager | [#38393](https://github.com/qgis/QGIS/issues/38393) | [Incheckning 8c623b268ed94ef65aa19e2271be10b75e1ef36a](https://github.com/qgis/QGIS/commit/8c623b268ed94ef65aa19e2271be10b75e1ef36a) | Ej tillämpligt |
-| Åtgärdar problem med GeoPDF-sidstorlek vid öppning i Acrobat Reader | [#33465](https://github.com/qgis/QGIS/issues/33465) | [Incheckning 460bf8e534eb32ccba665918a615b55a8cbccadd](https://github.com/qgis/QGIS/commit/460bf8e534eb32ccba665918a615b55a8cbccadd) | Uppskjutet tills fler användare har testat det |
-| Förbättra standardbelysningen i 3D-scener | Ej rapporterat | [Incheckning 350bc602e0ecd0f93dc2cc90ab34ce09993a687b](https://github.com/qgis/QGIS/commit/350bc602e0ecd0f93dc2cc90ab34ce09993a687b) | Ej tillämpligt |
-| Tillåt konvertering av QgsFeatureStoreList-resultat till Python-objekt | [#39479](https://github.com/qgis/QGIS/issues/39479) | [Incheckning 49c508921d7ccb59b1f1abaff4f890456cca1455](https://github.com/qgis/QGIS/commit/49c508921d7ccb59b1f1abaff4f890456cca1455) | För riskabelt |
-| Åtgärdar felaktig symbolförhandsvisning vid förskjutning av punktsymboler | Ej rapporterat | [Incheckning 62409b92ce20a84dd92188cf42a98d7cdc0b08c3](https://github.com/qgis/QGIS/commit/62409b92ce20a84dd92188cf42a98d7cdc0b08c3) | Ej tillämpligt |
-| Använd klick-klick-beteende för verktygen för rotation och förskjutning av markörer | Ej rapporterat | [Incheckning 00a3a6b8057f96dfa6c37943427a276cd3a5065d](https://github.com/qgis/QGIS/commit/00a3a6b8057f96dfa6c37943427a276cd3a5065d) | Ej tillämpligt |
-| Undvik långvariga låsningar i gränssnittet när ett lager har komplicerade åtgärder | Ej rapporterat | [Incheckning 9aa805c15bb2cf8f9ba33fd2905f5784d6eb4668](https://github.com/qgis/QGIS/commit/9aa805c15bb2cf8f9ba33fd2905f5784d6eb4668) | För riskabelt |
-| Säkerställ att kartåtgärdsverktyget använder visningsuttrycket och inte råa objekt-id:n | Ej rapporterat | [Incheckning e304d4d7e3eae0f48f336c7eb34542be6055df5d](https://github.com/qgis/QGIS/commit/e304d4d7e3eae0f48f336c7eb34542be6055df5d) | Låg prioritet |
-| Förbättra användarupplevelsen vid konfiguration av ljus i en 3D-scen och åtgärda förvirrande gränssnitt | Ej rapporterat | [Incheckning 3019b82100d4fc405f64cebcddf9aaae253c4293](https://github.com/qgis/QGIS/commit/3019b82100d4fc405f64cebcddf9aaae253c4293) | Ej tillämpligt |
-| Åtgärdar att objekt med ogiltiga geometrier inte kan markeras | [#38460](https://github.com/qgis/QGIS/issues/38460) | [Incheckning 22c2c5a41c7ca25cb1fdbb0e121578a2d9386d4d](https://github.com/qgis/QGIS/commit/22c2c5a41c7ca25cb1fdbb0e121578a2d9386d4d) | Ej tillämpligt |
-| Visa metadatafliken för meshlager | Ej rapporterat | [Incheckning 9482b1be70f36f778f6a409847244c5ff8a6a739](https://github.com/qgis/QGIS/commit/9482b1be70f36f778f6a409847244c5ff8a6a739) | Ej tillämpligt |
-| Åtgärda saknade textkodare i Windows-installationer | [#36871](https://github.com/qgis/QGIS/issues/36871) | [Incheckning c3ca85e60bec73056bd87c426fd71c8f578363cb](https://github.com/qgis/QGIS/commit/c3ca85e60bec73056bd87c426fd71c8f578363cb) | För riskabelt |
-| Tvinga inte hela layoutkartan att rasteriseras bara för att ett vektorlager har en opacitet under 100 % | Ej rapporterat | [Incheckning 2d15a4cfad6c732cf640fbb0eabd625856b643ca](https://github.com/qgis/QGIS/commit/2d15a4cfad6c732cf640fbb0eabd625856b643ca) | För riskabelt |
+| Åtgärdar krasch i DB Manager | [#38393](https://github.com/qgis/QGIS/issues/38393) | [Ändring 8c623b268ed94ef65aa19e2271be10b75e1ef36a](https://github.com/qgis/QGIS/commit/8c623b268ed94ef65aa19e2271be10b75e1ef36a) | Ej tillämpligt |
+| Åtgärdar problem med GeoPDF-sidstorlek vid öppning i Acrobat Reader | [#33465](https://github.com/qgis/QGIS/issues/33465) | [Ändring 460bf8e534eb32ccba665918a615b55a8cbccadd](https://github.com/qgis/QGIS/commit/460bf8e534eb32ccba665918a615b55a8cbccadd) | Uppskjutet tills fler användare har testat det |
+| Förbättra standardbelysningen i 3D-scener | Ej rapporterat | [Ändring 350bc602e0ecd0f93dc2cc90ab34ce09993a687b](https://github.com/qgis/QGIS/commit/350bc602e0ecd0f93dc2cc90ab34ce09993a687b) | Ej tillämpligt |
+| Tillåt konvertering av QgsFeatureStoreList-resultat till Python-objekt | [#39479](https://github.com/qgis/QGIS/issues/39479) | [Ändring 49c508921d7ccb59b1f1abaff4f890456cca1455](https://github.com/qgis/QGIS/commit/49c508921d7ccb59b1f1abaff4f890456cca1455) | För riskabelt |
+| Åtgärdar felaktig symbolförhandsvisning vid förskjutning av punktsymboler | Ej rapporterat | [Ändring 62409b92ce20a84dd92188cf42a98d7cdc0b08c3](https://github.com/qgis/QGIS/commit/62409b92ce20a84dd92188cf42a98d7cdc0b08c3) | Ej tillämpligt |
+| Använd klick-klick-beteende för verktygen för rotation och förskjutning av markörer | Ej rapporterat | [Ändring 00a3a6b8057f96dfa6c37943427a276cd3a5065d](https://github.com/qgis/QGIS/commit/00a3a6b8057f96dfa6c37943427a276cd3a5065d) | Ej tillämpligt |
+| Undvik långvariga låsningar i gränssnittet när ett lager har komplicerade åtgärder | Ej rapporterat | [Ändring 9aa805c15bb2cf8f9ba33fd2905f5784d6eb4668](https://github.com/qgis/QGIS/commit/9aa805c15bb2cf8f9ba33fd2905f5784d6eb4668) | För riskabelt |
+| Säkerställ att kartåtgärdsverktyget använder visningsuttrycket och inte råa objekt-id:n | Ej rapporterat | [Ändring e304d4d7e3eae0f48f336c7eb34542be6055df5d](https://github.com/qgis/QGIS/commit/e304d4d7e3eae0f48f336c7eb34542be6055df5d) | Låg prioritet |
+| Förbättra användarupplevelsen vid konfiguration av ljus i en 3D-scen och åtgärda förvirrande gränssnitt | Ej rapporterat | [Ändring 3019b82100d4fc405f64cebcddf9aaae253c4293](https://github.com/qgis/QGIS/commit/3019b82100d4fc405f64cebcddf9aaae253c4293) | Ej tillämpligt |
+| Åtgärdar att objekt med ogiltiga geometrier inte kan markeras | [#38460](https://github.com/qgis/QGIS/issues/38460) | [Ändring 22c2c5a41c7ca25cb1fdbb0e121578a2d9386d4d](https://github.com/qgis/QGIS/commit/22c2c5a41c7ca25cb1fdbb0e121578a2d9386d4d) | Ej tillämpligt |
+| Visa metadatafliken för meshlager | Ej rapporterat | [Ändring 9482b1be70f36f778f6a409847244c5ff8a6a739](https://github.com/qgis/QGIS/commit/9482b1be70f36f778f6a409847244c5ff8a6a739) | Ej tillämpligt |
+| Åtgärda saknade textkodekar i Windows-installationer | [#36871](https://github.com/qgis/QGIS/issues/36871) | [Ändring c3ca85e60bec73056bd87c426fd71c8f578363cb](https://github.com/qgis/QGIS/commit/c3ca85e60bec73056bd87c426fd71c8f578363cb) | För riskabelt |
+| Tvinga inte hela layoutkartan att rasteriseras bara för att ett vektorlager har en opacitet under 100 % | Ej rapporterat | [Ändring 2d15a4cfad6c732cf640fbb0eabd625856b643ca](https://github.com/qgis/QGIS/commit/2d15a4cfad6c732cf640fbb0eabd625856b643ca) | För riskabelt |
 | Säkerställ att meshlagrets egenskaper ser likadana ut som för andra lagertyper | Ej rapporterat | [Incheckning 3c67e1acde24a49bcb0356c2ef5ed6cb8102fdac](https://github.com/qgis/QGIS/commit/3c67e1acde24a49bcb0356c2ef5ed6cb8102fdac) | Ej tillämpligt |
 | Påskynda trianguleringsalgoritmen för mesh genom att undvika onödiga frikopplingar av QVector | Ej rapporterat | [Incheckning 46ef391a7acf10515a11c19b69fafa4548046448](https://github.com/qgis/QGIS/commit/46ef391a7acf10515a11c19b69fafa4548046448) | Ej tillämpligt |
 | Tillåt inte mesh eller DEM som 3D-terräng utan valt höjdlager. Visa i stället en tydlig varning. | Ej rapporterat | [Incheckning 0d9f1da846c70764fa6840309b5460f713b30e1f](https://github.com/qgis/QGIS/commit/0d9f1da846c70764fa6840309b5460f713b30e1f) | Ej tillämpligt |
@@ -988,17 +988,17 @@ Den här funktionen utvecklades av [Olivier Dalang](https://www.opengis.ch/)
 | Påskynda QGIS geometrivalidering | Ej rapporterat | [Incheckning 2a15c3b0a4a631db1b55ac7e46256fdbd89949f9](https://github.com/qgis/QGIS/commit/2a15c3b0a4a631db1b55ac7e46256fdbd89949f9) | För riskabelt |
 | [Bearbetning] Kasta korrekt bort fid-fältvärden när algoritmer med flaggan RegeneratePrimaryKey körs på plats | [#37761](https://github.com/qgis/QGIS/issues/37761), [#33816](https://github.com/qgis/QGIS/issues/33816) | [Incheckning db7b97705967041d4eaca7e7f69cbf49f5692aef](https://github.com/qgis/QGIS/commit/db7b97705967041d4eaca7e7f69cbf49f5692aef) | För riskabelt |
 | [Bearbetning] Ange även lagernamnet när ett objekt rapporteras som ogiltigt | [#26664](https://github.com/qgis/QGIS/issues/26664) | [Incheckning a53bb3d49b59a3f814d862f30202ff156f74d6bc](https://github.com/qgis/QGIS/commit/a53bb3d49b59a3f814d862f30202ff156f74d6bc) | För riskabelt |
-| Tillåt att XLS-, ODS-, GPX- och PDF-filer expanderas i webbläsaren så att lagerkällor kan repareras för dessa filtyper | Ej rapporterat | [Incheckning 252976b739527e213f5d1c8c98a345911dfeab32](https://github.com/qgis/QGIS/commit/252976b739527e213f5d1c8c98a345911dfeab32) | Ej tillämpligt |
+| Tillåt att XLS-, ODS-, GPX- och PDF-filer expanderas i QGIS webbläsarpanel så att lagerkällor kan repareras för dessa filtyper | Ej rapporterat | [Incheckning 252976b739527e213f5d1c8c98a345911dfeab32](https://github.com/qgis/QGIS/commit/252976b739527e213f5d1c8c98a345911dfeab32) | Ej tillämpligt |
 | [Bearbetning] Åtgärdar att algoritmen ”Dela med linjer” kan fastna i en oändlig loop | Ej rapporterat | [Incheckning 05645b320d8547f50a308843e961e343c383036d](https://github.com/qgis/QGIS/commit/05645b320d8547f50a308843e961e343c383036d) | För riskabelt |
 | Visa inte varningar och återkoppling om kaskadradering om de sammanfogade objekten som raderats kom från ett hjälplager | Ej rapporterat | [Incheckning 8c79b94fcc14e41d4442a018554e889f81b8e080](https://github.com/qgis/QGIS/commit/8c79b94fcc14e41d4442a018554e889f81b8e080) | Ej tillämpligt |
 | Åtgärdar krasch i ångrapanelen när projektet rensas eller QGIS avslutas | [#38157](https://github.com/qgis/QGIS/issues/38157) | [Incheckning d87d230bb4bcbe091fe35bb047d54f7d9fcaabb8](https://github.com/qgis/QGIS/commit/d87d230bb4bcbe091fe35bb047d54f7d9fcaabb8) | [Incheckning 5c97ff66dd90d450a1ec60583da9626c14c9c08c](https://github.com/qgis/QGIS/commit/5c97ff66dd90d450a1ec60583da9626c14c9c08c) |
 | Åtgärdar att kortkommandona för kopiering, inklistring och markering av allt inte fungerar när lagerträdet är markerat | [#38849](https://github.com/qgis/QGIS/issues/38849) | [Incheckning 02d7afae3f8699e83efacc781d3266700397d8b8](https://github.com/qgis/QGIS/commit/02d7afae3f8699e83efacc781d3266700397d8b8) | Ej tillämpligt |
 | Åtgärdar att redigerade och nya objekt inte längre visas med rätt färgskuggning i objektlistan | Ej rapporterat | [Incheckning a195b056624c2fabe231be7c0e96c3d63e052e5b](https://github.com/qgis/QGIS/commit/a195b056624c2fabe231be7c0e96c3d63e052e5b) | För riskabelt/låg prioritet |
-| Läs ALLTID in bearbetningsinsticksmodulen i qgis_process | [#37989](https://github.com/qgis/QGIS/issues/37989) | [Incheckning bc0df6d25e929a575d0821208f7d187737d80709](https://github.com/qgis/QGIS/commit/bc0df6d25e929a575d0821208f7d187737d80709) | Ej tillämpligt |
+| Läs alltid in bearbetningsinsticksmodulen i qgis_process | [#37989](https://github.com/qgis/QGIS/issues/37989) | [Incheckning bc0df6d25e929a575d0821208f7d187737d80709](https://github.com/qgis/QGIS/commit/bc0df6d25e929a575d0821208f7d187737d80709) | Ej tillämpligt |
 | Lägg till alternativet --json i qgis_process | <https://github.com/paleolimbot/qgisprocess/issues/21> | [Incheckning fc8d916b8dd444b3edaee3c18ec308e74a9bb91e](https://github.com/qgis/QGIS/commit/fc8d916b8dd444b3edaee3c18ec308e74a9bb91e) | Ej tillämpligt |
 | Säkerställ att alla kodredigerare i QGIS har samma utseende och beteende | Ej rapporterat | (många) | Ej tillämpligt |
 | När ett CRS skapas från WKT med ett inbäddat CRS-namn ska det användas som beskrivning i QgsCoordinateReferenceSystem | Ej rapporterat | [Incheckning 9a35b27630982d63101c57c3e3440dcbf1a7786f](https://github.com/qgis/QGIS/commit/9a35b27630982d63101c57c3e3440dcbf1a7786f) | Möjligt efter ytterligare användartester |
-| Kraftig hastighetsökning för skript som gör många enskilda objektförfrågningar till en minnesleverantör | Ej rapporterat | [Incheckning 1d2bb41752c51e6c9b84124a1ce1599d3d42b41c](https://github.com/qgis/QGIS/commit/1d2bb41752c51e6c9b84124a1ce1599d3d42b41c) | För riskabelt |
+| Kraftig hastighetsökning för skript som gör många enskilda objektförfrågningar till en minnesbaserad lagerleverantör | Ej rapporterat | [Incheckning 1d2bb41752c51e6c9b84124a1ce1599d3d42b41c](https://github.com/qgis/QGIS/commit/1d2bb41752c51e6c9b84124a1ce1599d3d42b41c) | För riskabelt |
 | [Konsol] Åtgärdar undantag vid körning av skript | Ej rapporterat | [Incheckning 5c8013df6129a2bc06d25a98ff20dbf27621bff5](https://github.com/qgis/QGIS/commit/5c8013df6129a2bc06d25a98ff20dbf27621bff5) | Ej tillämpligt |
 | [Layouter] Åtgärdar storleksändring av flerradiga etikettobjekt så att de anpassas till texten | Ej rapporterat | [Incheckning 6829e6351e1dab18f1fa0c0443107eb7617794c7](https://github.com/qgis/QGIS/commit/6829e6351e1dab18f1fa0c0443107eb7617794c7) | För riskabelt |
 | Förbättra utseendet på PyQGIS-dokumentationen för funktioner som returnerar flera värden | Ej rapporterat | [Incheckning 0001ec27a43cbf4c99d1525c3c5f75183e96f5c3](https://github.com/qgis/QGIS/commit/0001ec27a43cbf4c99d1525c3c5f75183e96f5c3) | Ej tillämpligt |
@@ -1010,16 +1010,16 @@ Den här funktionen utvecklades av [Olivier Dalang](https://www.opengis.ch/)
 | Åtgärdar att inställningar visas för fel lagertyper i etiketteringsdialogrutan | [#39168](https://github.com/qgis/QGIS/issues/39168) | [Incheckning 2e948884c029c9f79639201943ec4bc36dba3573](https://github.com/qgis/QGIS/commit/2e948884c029c9f79639201943ec4bc36dba3573) | Ej tillämpligt |
 | [Bearbetning] Åtgärdar felrapportering från batchdialogrutan | [#39197](https://github.com/qgis/QGIS/issues/39197) | [Incheckning 5243a8594cc39540f2c01201415633801a22ff43](https://github.com/qgis/QGIS/commit/5243a8594cc39540f2c01201415633801a22ff43) | Ej tillämpligt |
 | [Bearbetning] Åtgärdar krasch vid namnbyte av villkorsgren i modellbyggaren | [#39053](https://github.com/qgis/QGIS/issues/39053) | [Incheckning ddae53b7b789467bf17b21d6f4b884e827fbd3c5](https://github.com/qgis/QGIS/commit/ddae53b7b789467bf17b21d6f4b884e827fbd3c5) | Ej tillämpligt |
-| [Bearbetning] Åtgärdar krasch i modelldesignern när en underordnad algoritm har dolda parametrar | Ej rapporterat | [Incheckning f3c9f9bfbc2fc456c77965be4c1e65cc692bc0d0](https://github.com/qgis/QGIS/commit/f3c9f9bfbc2fc456c77965be4c1e65cc692bc0d0) | Ej tillämpligt |
+| [Bearbetning] Åtgärdar krasch i modellbyggaren när en underordnad algoritm har dolda parametrar | Ej rapporterat | [Incheckning f3c9f9bfbc2fc456c77965be4c1e65cc692bc0d0](https://github.com/qgis/QGIS/commit/f3c9f9bfbc2fc456c77965be4c1e65cc692bc0d0) | Ej tillämpligt |
 | Säkerställ att True/False behandlas som Python-nyckelord i Python-kodredigeraren | Ej rapporterat | [Incheckning 5f661045c078b7938550c2c9d0798664c6f65f5a](https://github.com/qgis/QGIS/commit/5f661045c078b7938550c2c9d0798664c6f65f5a) | Ej tillämpligt |
 | Avsluta inte QGIS utan att varna om konsolens skriptredigerare har osparade ändringar | [#38529](https://github.com/qgis/QGIS/issues/38529) | [Incheckning 9093bdfd1e46ba65af78c5fc01bcb4df1ed6a0e9](https://github.com/qgis/QGIS/commit/9093bdfd1e46ba65af78c5fc01bcb4df1ed6a0e9) | För riskabelt |
 | Åtgärdar att en bearbetningsalgoritm i en .py-fil inte längre körs när filen släpps på QGIS | Ej rapporterat | [Incheckning 64bf347d7e1d664fc674c5ca602ce6c4bedecdf9](https://github.com/qgis/QGIS/commit/64bf347d7e1d664fc674c5ca602ce6c4bedecdf9) | Ej tillämpligt |
 | Åtgärdar att meddelandeloggens dockningspanel stör andra paneler i samma område | [#31955](https://github.com/qgis/QGIS/issues/31955) | [Incheckning 384f6a1d9257a05eaa58942921c94f1dd4941cd3](https://github.com/qgis/QGIS/commit/384f6a1d9257a05eaa58942921c94f1dd4941cd3) | För riskabelt |
-| När ett anpassat referenssystem återställs från XML ska dess tidigare sparade namn återställas även om systemet INTE matchar något av de användardefinierade systemen i QGIS-profilen | Ej rapporterat | [Incheckning e6d316ace7031821e04ca625e35f7c2c4d57f639](https://github.com/qgis/QGIS/commit/e6d316ace7031821e04ca625e35f7c2c4d57f639) | Möjligt efter ytterligare användartester |
+| När ett anpassat referenssystem återställs från XML ska dess tidigare sparade namn återställas även om systemet inte matchar något av de användardefinierade systemen i QGIS-profilen | Ej rapporterat | [Incheckning e6d316ace7031821e04ca625e35f7c2c4d57f639](https://github.com/qgis/QGIS/commit/e6d316ace7031821e04ca625e35f7c2c4d57f639) | Möjligt efter ytterligare användartester |
 | Kalla inte giltiga anpassade CRS för ”Okänt CRS” utan använd ”Anpassat CRS” | Ej rapporterat | [Incheckning d3833fd8d6c4b4f0673c4c2337044c224675185f](https://github.com/qgis/QGIS/commit/d3833fd8d6c4b4f0673c4c2337044c224675185f) | Möjligt efter ytterligare användartester |
 | Förbättra prestandan i batchdialogrutan för bearbetning med många filer | [#38987](https://github.com/qgis/QGIS/issues/38987) | [Incheckning 776768eb9f4ee2a8d13909b4ced5c175a0d05b3d](https://github.com/qgis/QGIS/commit/776768eb9f4ee2a8d13909b4ced5c175a0d05b3d) | För riskabelt |
 | Förbättra beteendet i CRS-väljaren och transformationswidgetarna | Ej rapporterat | många | Ej tillämpligt |
-| [Layouter] Använd standardwidgeten för CRS-val när kartnätets CRS väljs | [#26548](https://github.com/qgis/QGIS/issues/26548) | [Incheckning 4c7fbc0260ef95f7dd6dd4b6954ee2086ad3da70](https://github.com/qgis/QGIS/commit/4c7fbc0260ef95f7dd6dd4b6954ee2086ad3da70) | För riskabelt |
+| [Layouter] Använd standardkontrollen för CRS när referenssystemet för kartnätet väljs | [#26548](https://github.com/qgis/QGIS/issues/26548) | [Incheckning 4c7fbc0260ef95f7dd6dd4b6954ee2086ad3da70](https://github.com/qgis/QGIS/commit/4c7fbc0260ef95f7dd6dd4b6954ee2086ad3da70) | För riskabelt |
 | [Layouter] Visa inte det missvisande alternativet utan CRS överst i dialogrutan när ett CRS väljs för ett kartobjekt | Ej rapporterat | [Incheckning c3a26db4babbef46ae1b7904bb9d1f0ee9e273ad](https://github.com/qgis/QGIS/commit/c3a26db4babbef46ae1b7904bb9d1f0ee9e273ad) | För riskabelt |
 | Åtgärdar att meddelandet ”Lagret saknar CRS” felaktigt visas överst i många dialogrutor för projektionsval | Ej rapporterat | [Incheckning c68d05cc40f8f2c828e5204e6e4f5f11e68b4a7c](https://github.com/qgis/QGIS/commit/c68d05cc40f8f2c828e5204e6e4f5f11e68b4a7c) | För riskabelt |
 | Åtgärdar krasch när en stil redigeras och ett projekt öppnas | [#38920](https://github.com/qgis/QGIS/issues/38920) | [Incheckning 67ec244864ca6f9290e1f35a1a0c60b4888fe686](https://github.com/qgis/QGIS/commit/67ec244864ca6f9290e1f35a1a0c60b4888fe686) | [PR #38748](https://github.com/qgis/QGIS/pull/38748)/commits/ecf96231aefa5628539f0b63ca313ea8b20c9548 |

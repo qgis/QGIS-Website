@@ -46,9 +46,9 @@ Det är enklare när du bara behöver definiera en projektion för ett enstaka �
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Symbolik
 ### Funktion: Markör- och strecklinjer kan förskjutas längs linjen med en procentandel av dess längd (även negativt!)
-Du kan nu ange *förskjutning längs linjen* i procent för både markör- och strecklinjeskikt. Förskjutningen räknas som en andel av linjens totala längd.
+Du kan nu ange *förskjutning längs linjen* i procent för både markör- och strecklinjesymbollager. Förskjutningen räknas som en andel av linjens totala längd.
 
-När inställningen *förskjutning längs linjen* för ett markör- eller strecklinjeskikt är längre än en **sluten** ring fortsätter QGIS nu förskjutningen runt ringen. En förskjutning på 150 % behandlas exempelvis som 50 % av den slutna ringens längd.
+När inställningen *förskjutning längs linjen* för ett markör- eller strecklinjesymbollager är längre än en **sluten** ring fortsätter QGIS nu förskjutningen runt ringen. En förskjutning på 150 % behandlas exempelvis som 50 % av den slutna ringens längd.
 
 Slutligen går det att ange en negativ *förskjutning längs linjen* för en sluten ring. Negativa avstånd beräknas bakåt längs ringen.
 
@@ -236,8 +236,8 @@ Funktionen finansierades av [North Road med stöd från SLYR](https://north-road
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Rendering
-### Funktion: Rendera lager som grupper
-Denna kartografiska förbättring öppnar nya möjligheter för symbolik och kartvisualisering i QGIS!
+### Funktion: Återge lager som grupper
+Denna kartografiska förbättring öppnar nya möjligheter för symbolisering och kartvisualisering i QGIS!
 
 Tidigare kunde QGIS gruppera lager i lagerträdet för att strukturera projekt, men grupperna påverkade inte hur de ingående lagren återgavs. I QGIS 3.24 har vi infört alternativet *Återge som grupp*, som gör att alla ingående lager återges som ett enda sammanfogat objekt när kartan ritas.
 
@@ -257,13 +257,13 @@ Med det nya rasterlinjesymbollagret kan QGIS 3.24 nu återge Mapbox GL-linjemön
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
 ### Funktion: Stöd för bakgrundsstilar i vektorrutlager med Mapbox GL-stilar
-Vi återger nu fördefinierade bakgrundsstilar i vektorplattelager med Mapbox GL-stil korrekt. Det förbättrar utseendet på vektorplattelager med mörka stilar avsevärt!
+Vi återger nu fördefinierade bakgrundsstilar i vektorrutlager med Mapbox GL-stil korrekt. Det förbättrar utseendet på vektorrutlager med mörka stilar avsevärt!
 
 ![bild23](images/entries/38d362b08812fcb3d9129f2f8881d3bf02e77703.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
 ## 3D-funktioner
-### Funktion: Ta hänsyn till Z-ordning vid rendering av punktmoln i 2D
+### Funktion: Ta hänsyn till Z-ordning vid återgivning av punktmoln i 2D
 Ett nytt alternativ återger punktmoln enligt deras Z-ordning i 2D-kartvyer. När ordningen *nedifrån och upp* är aktiverad täcker punkter med större Z-värden de lägre punkterna, vilket ger utseendet av ett riktigt ortofoto. Det finns också en omvänd sortering (*uppifrån och ned*), där scenen ser ut att betraktas underifrån.
 
 ![bild24](images/entries/7edd9bfb77f56b17d2c74c43a8ca1a8ab7456298.webp)
@@ -298,7 +298,7 @@ Funktionen finansierades av ett bidrag från QGIS.org (2021)
 
 Funktionen utvecklades av [Nedjima Belgacem (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ## Utskriftslayouter
-### Funktion: Fullständigt stöd för textrendering i layoutetiketter
+### Funktion: Fullständigt stöd för textåtergivning i layoutetiketter
 I äldre QGIS-versioner behövdes omvägar med HTML och CSS för att exempelvis lägga till skuggor på text i kartlayouter. I QGIS 3.24 går det att använda de välbekanta textalternativen för etiketter även för layouttext. Nu kan du lägga till skuggor, textbuffertar, bakgrunder och bokstavs- och ordavstånd för layoutens textobjekt.
 
 ![bild27](images/entries/42e4f30b9e1adc647a7b7ef774186d8b90374a9f.gif)
@@ -436,7 +436,7 @@ De två åtgärderna skiljer sig åt i hur formulärdata kodas:
 
 I båda fallen skickas data till åtgärden i en URL-kodad adress.
 
-En ny funktion, `url_encode(<map>)`, konverterar en ordlista (en karta) till det kodade formatet.
+En ny funktion, `url_encode(<map>)`, konverterar en ordlista (en avbildning) till det kodade formatet.
 
 När innehållet har lagrats i en tillfällig fil öppnas svaret från den skickade adressen via operativsystemets `QDesktopServices::openUrl()`.
 
@@ -477,7 +477,7 @@ Om ett karttema anges vid extraheringen motsvarar de exporterade etiketterna tem
 Funktionen finansierades av [TEKSI](https://www.teksi.ch/)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-### Funktion: Valfri utbredningsparameter för utdatat i GDAL:s rasterkalkylator
+### Funktion: Valfri utbredningsparameter för utdatalagret i GDAL:s rasterkalkylator
 Med GDAL 3.3 eller senare kan du nu ange en valfri ”utdatautbredning” i bearbetningsverktyget GDAL:s rasterkalkylator i QGIS. Det är användbart för stora datamängder och gör det ofta onödigt att först skapa ett mellanliggande beskuret raster.
 
 ![bild43](images/entries/7ebbfa145decc6a81678410d53e4d96709d6b2c7.webp)
@@ -489,7 +489,7 @@ Vi har lagt till en valfri utbredningsparameter i GDAL-algoritmen ”Klipp raste
 ![bild44](images/entries/08731bc9d93110cb048f5ac8c9256c9b7556694d.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: OmArbetad bearbetningshistorik
+### Funktion: Omarbetad bearbetningshistorik
 QGIS 3.24 innehåller en delvis implementerad version av ramverket i [QEP 130](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/130). Bearbetningsloggen har porterats till ramverket.
 
 Det nya sättet att lagra bearbetningshistorik är flexiblare och låter oss spara obegränsad ytterligare information om verktyget, inklusive alla indataparametrar, utdataresultat och hela textloggen. Historiken lagras nu i en SQLite-databas i stället för i en textfil, vilket effektiviserar lagring, hämtning och filtrering.
@@ -531,7 +531,7 @@ Vi har lagt till en undermeny i menyn ”Projekt” som listar alla bearbetnings
 Funktionen finansierades av Kanton Solothurn
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
-### Funktion: Lägg till punktmoln som utdataparameter i bearbetning
+### Funktion: Lägg till en målparameter och utdata för punktmoln i bearbetning
 Vi har utökat och förbättrat stödet för punktmoln i bearbetningsverktygen genom att:
 - Rätta filtreringen av punktmolnslager i komponenten baserad på `QgsProcessingMapLayerComboBox` som används för parametrar
 - Lägga till en målparametertyp för punktmoln och utdatatyper för punktmoln med motsvarande komponenter. De är för närvarande användbara för tredjepartsleverantörer och insticksmoduler som skapar punktmolnsutdata.
@@ -540,7 +540,7 @@ Vi har utökat och förbättrat stödet för punktmoln i bearbetningsverktygen g
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 ### Funktion: Stöd för arrayfält
 I QGIS 3.24 har vi gett arrayfält fullvärdigt stöd i bearbetningsverktygslådan! Följande algoritmer har uppdaterats för att stödja arrayfält:
-- Omstruktureringsalgoritmen;
+- Algoritmen Omstrukturera;
 - Aggregeringsalgoritmen;
 - Algoritmen Lägg till fält i attributtabell;
 - Algoritmen Fältkalkylator; och
@@ -556,7 +556,7 @@ Den nya valfria kommandoradsparametern för qgis_process gör det möjligt att h
 Funktionen finansierades av [North Road](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Dölj hanteraren för ”felaktiga lager” vid start
+### Funktion: Inaktivera hanteraren för ”felaktiga lager” vid start
 Programmet `qgis` stöder nu en ny kommandoradsflagga som stänger av standarddialogrutan som visas när ett projekt med saknade eller trasiga lager öppnas:
 
     [--skipbadlayers]       don't prompt for missing layers
@@ -606,7 +606,7 @@ Kommandoradsverktyget qgis_process stöder nu att köra en Python-skriptalgoritm
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Dataleverantörer
 ### Funktion: Tydligare felmeddelanden från XYZ-rasterrutor, WMS och vektorrutor
-Serverfel vid nätverksförfrågningar för XYZ, vektorplattor eller WMS visas nu direkt i QGIS-fönstrets meddelanderad. Felmeddelandena har gjorts tydligare och mer informativa genom att serverns ursprungliga feltext tas med när det är möjligt!
+Serverfel vid nätverksförfrågningar för XYZ, vektorrutor eller WMS visas nu direkt i QGIS-fönstrets meddelanderad. Felmeddelandena har gjorts tydligare och mer informativa genom att serverns ursprungliga feltext tas med när det är möjligt!
 
 ![bild50](images/entries/006a532d89422cfe5ddb6638ae635384e4f8b8f2.gif)
 
@@ -653,7 +653,7 @@ Funktionen finansierades av [MapTiler](https://www.maptiler.com/)
 
 Funktionen utvecklades av [Lutra Consulting (Vincent Cloarec)](http://www.lutraconsulting.co.uk)
 ### Funktion: Arrayfältstyper för tillfälliga lager
-Du kan nu lägga till fälttyper för arrayer direkt när du skapar arbetslager. Arbetslager har tidigare stött dessa fälttyper, men de gick inte att välja när ett nytt lager skapades.
+Du kan nu lägga till fälttyper för arrayer direkt när du skapar tillfälliga lager. Arbetslager har tidigare stött dessa fälttyper, men de gick inte att välja när ett nytt lager skapades.
 
 ![bild54](images/entries/57bd4059d12ad5ef94acb42989824a746de92582.webp)
 
@@ -664,10 +664,10 @@ Vi har lagt till stöd för att skapa JSON-fält direkt i nya GeoPackage-lager. 
 ![bild55](images/entries/a96a3edb24bb7e7132fdb353b77ea1a1c98ed9ef.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: Åsidosätt typer i avgränsad text och andra förbättringar
+### Funktion: Åsidosätt fälttyper i avgränsad text och andra förbättringar
 Vi har förbättrat dataleverantören för avgränsad text i 3.24 på flera sätt:
 
-**Stöd och automatisk identifiering för booleska typer**
+**Stöd och automatisk identifiering av booleska typer**
 
 Booleska datatyper identifieras nu automatiskt när alla poster i en kolumn innehåller något av följande värden, oavsett skiftläge:
 - t/f
@@ -742,7 +742,7 @@ Nya filter kan styra anropskedjan genom nya filteråteranrop som returnerar ett 
 Funktionen utvecklades av [David Marteau](https://github.com/dmarteau)
 ## Viktiga rättelser
 ### Felrättningar av Alessandro Pasotti
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Felaktig rasterprojektion på skärmar med hög bildpunktstäthet | [#46882](https://github.com/qgis/QGIS/issues/46882) | [PR #46931](https://github.com/qgis/QGIS/pull/46931) | Återstår |
 | Titeln i Datakällhanteraren går inte att översätta | [#46929](https://github.com/qgis/QGIS/issues/46929) | [PR #46932](https://github.com/qgis/QGIS/pull/46932) | Återstår |
@@ -755,10 +755,10 @@ Funktionen utvecklades av [David Marteau](https://github.com/dmarteau)
 | Funktionen ”Sortera” i attributtabellen sorterar numeriska fält som text | [#34935](https://github.com/qgis/QGIS/issues/34935) | [PR #47035](https://github.com/qgis/QGIS/pull/47035) | Återstår |
 | OAPIF: api-key inkluderas inte vid begäran till /collections | [#46535](https://github.com/qgis/QGIS/issues/46535) | [PR #47145](https://github.com/qgis/QGIS/pull/47145) | Återstår |
 | XML-notation saknas i verktygstipsen i dialogrutan för vektorfilskrivaren | [#46508](https://github.com/qgis/QGIS/issues/46508) | [PR #47148](https://github.com/qgis/QGIS/pull/47148) | Återstår |
-| Alternativet att ignorera värden utanför intervallet i interpolerad symbolrenderare skapar artefakter om startvärdet ligger utanför intervallet | [#46362](https://github.com/qgis/QGIS/issues/46362) | [PR #47174](https://github.com/qgis/QGIS/pull/47174) | Återstår |
+| Alternativet att ignorera värden utanför intervallet i interpolerad symbolåtergivare skapar artefakter om startvärdet ligger utanför intervallet | [#46362](https://github.com/qgis/QGIS/issues/46362) | [PR #47174](https://github.com/qgis/QGIS/pull/47174) | Återstår |
 | Startbredd större än slutbredd ignoreras vid användning av metoden för ”exakt” färginterpolering | [#46371](https://github.com/qgis/QGIS/issues/46371) | [PR #47195](https://github.com/qgis/QGIS/pull/47195) | Återstår |
 | QGIS Layouter: ”Datadefinierat åsidosättande” för HTML-källans webbadress fungerar inte | [#34395](https://github.com/qgis/QGIS/issues/34395) | Fungerar för mig (stängt – inget fel) |  |
-| Tvinga eller tvinga inte dolt formulär i relationswidgeten | [#47226](https://github.com/qgis/QGIS/issues/47226) | [PR #47245](https://github.com/qgis/QGIS/pull/47245) | Återstår |
+| Tvinga eller upphäv döljning av formulär i relationswidgeten | [#47226](https://github.com/qgis/QGIS/issues/47226) | [PR #47245](https://github.com/qgis/QGIS/pull/47245) | Återstår |
 | OAuth2-protokollet respekterar inte angivet portnummer i omdirigeringsadressen i QGIS 3.22.1 | [#46354](https://github.com/qgis/QGIS/issues/46354) | Fungerar för mig (lämnat öppet) |  |
 | HTML/String-liknande QByteArray som resultat från en uttrycksfunktion förstör uttryckets förhandsvisning | [#46174](https://github.com/qgis/QGIS/issues/46174) | [PR #47229](https://github.com/qgis/QGIS/pull/47229) | Återstår |
 | Rasterlager som exporterats till GeoPackage med tecknet ”ß” i namnet läses inte in omedelbart i projektet | [#45965](https://github.com/qgis/QGIS/issues/45965) | Fungerar för mig (stängt) |  |
@@ -767,16 +767,16 @@ Funktionen utvecklades av [David Marteau](https://github.com/dmarteau)
 | Åtgärda serverkrasch | Ej rapporterat | [PR #47271](https://github.com/qgis/QGIS/pull/47271) | Återstår |
 | Läs in QGIS-projekt från kommandoraden från ett PostgreSQL-projekt | [#47270](https://github.com/qgis/QGIS/issues/47270) | [PR #47272](https://github.com/qgis/QGIS/pull/47272) | Återstår |
 | Aggregatfunktionen med filter fungerar inte i layouthanteraren | [#45552](https://github.com/qgis/QGIS/issues/45552) | Fungerar för mig (stängt) |  |
-| Värdekartwidgeten: Inkonsistens mellan ”värde” och ”beskrivning” när en tabell läggs till i utskriftslayouter | [#41798](https://github.com/qgis/QGIS/issues/41798) | [PR #47300](https://github.com/qgis/QGIS/pull/47300) | Återstår |
+| Värdekartkontrollen: Inkonsistens mellan ”värde” och ”beskrivning” när en tabell läggs till i utskriftslayouter | [#41798](https://github.com/qgis/QGIS/issues/41798) | [PR #47300](https://github.com/qgis/QGIS/pull/47300) | Återstår |
 | Poster saknas i layoutens attributtabell vid sidbrytning i atlasen | [#44086](https://github.com/qgis/QGIS/issues/44086) | [PR #47303](https://github.com/qgis/QGIS/pull/47303) | Återstår |
 | Server OAPIF: bbox-filtret fungerar inte om datakällans CRS inte är EPSG:4326/WGS84 | [#47302](https://github.com/qgis/QGIS/issues/47302) | [PR #47318](https://github.com/qgis/QGIS/pull/47318) | Återstår |
-| Synlighet med uttrycket field IS NOT NULL fungerar inte i dra och släpp-designern om fältet är konfigurerat med HTML | [#47363](https://github.com/qgis/QGIS/issues/47363) | [PR #47432](https://github.com/qgis/QGIS/pull/47432) | Riskabelt? |
+| Synlighet med uttrycket field IS NOT NULL fungerar inte i designern för dra och släpp om fältet är konfigurerat med HTML | [#47363](https://github.com/qgis/QGIS/issues/47363) | [PR #47432](https://github.com/qgis/QGIS/pull/47432) | Riskabelt? |
 
 Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Felen rättades av [Alessandro Pasotti](https://www.qcooperative.net/)
 ### Felrättningar av Sandro Santilli
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Algoritmen DistanceWithin misslyckas med PostgreSQL-leverantören | [#45352](https://github.com/qgis/QGIS/issues/45352) | [PR #46971](https://github.com/qgis/QGIS/pull/46971) | [PR #47076](https://github.com/qgis/QGIS/pull/47076) |
 | GH_WORKSPACE → QGIS_WORKSPACE | [PR #47060](https://github.com/qgis/QGIS/pull/47060) |  |  |
@@ -790,7 +790,7 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Sandro Santilli](https://strk.kbt.io/)
 ### Felrättningar av Even Rouault
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | QGIS 3.21.0: Förinställd transformation kräver ”nehpgn.gsb” men hämtar ”nehpgn.tif”, som inte fungerar | [#45470](https://github.com/qgis/QGIS/issues/45470) | [PR #46918](https://github.com/qgis/QGIS/pull/46918) | [PR #46952](https://github.com/qgis/QGIS/pull/46952) |
 | Rasterlagret ligger fel när bbox är större än det projicerade rasterlagret | [#34518](https://github.com/qgis/QGIS/issues/34518) | [PR #46939](https://github.com/qgis/QGIS/pull/46939) | [PR #46956](https://github.com/qgis/QGIS/pull/46956) |
@@ -805,7 +805,7 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Even Rouault](https://www.spatialys.com/)
 ### Felrättningar av Denis Rouzaud
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Försök att lägga till GPKG från Datakällhanteraren kraschar QGIS master | [#46463](https://github.com/qgis/QGIS/issues/46463) | [PR #46928](https://github.com/qgis/QGIS/pull/46928) | Inte relevant |
 | Visningsnamnet i lageregenskaperna fylls inte i automatiskt | [#28353](https://github.com/qgis/QGIS/issues/28353) | [PR #47016](https://github.com/qgis/QGIS/pull/47016) |  |
@@ -815,7 +815,7 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Denis Rouzaud](http://www.opengis.ch/)
 ### Felrättningar av Alex Bruy
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Layoutbild: Datadefinierade SVG-parametrar bör vara avaktiverade för inkompatibla bilder | [#26524](https://github.com/qgis/QGIS/issues/26524) | [PR #46976](https://github.com/qgis/QGIS/pull/46976) |  |
 | TypeError i MetaSearch när WFS-data läggs till | [#46135](https://github.com/qgis/QGIS/issues/46135) | [PR #46993](https://github.com/qgis/QGIS/pull/46993) | [PR #47003](https://github.com/qgis/QGIS/pull/47003) |
@@ -830,32 +830,32 @@ Felen rättades av [Denis Rouzaud](http://www.opengis.ch/)
 | Felaktig signatur för QgsProcessingParameterMeshDatasetGroups vid export till Python | Ej rapporterat | [PR #47152](https://github.com/qgis/QGIS/pull/47152) | [PR #47156](https://github.com/qgis/QGIS/pull/47156) |
 | Felmeddelandet när GRASS-verktyg inte kan köras är nu felaktigt | [#46052](https://github.com/qgis/QGIS/issues/46052) | [PR #47163](https://github.com/qgis/QGIS/pull/47163) |  |
 | Placeringen av bearbetningsinställningen ”Ignorera ogiltiga indataobjekt” är missvisande | [#42557](https://github.com/qgis/QGIS/issues/42557) | [PR #47163](https://github.com/qgis/QGIS/pull/47163) |  |
-| Inkonsistent antal decimaler i identifieringsverktyget | [#27929](https://github.com/qgis/QGIS/issues/27929) | [PR #47173](https://github.com/qgis/QGIS/pull/47173) |  |
+| Varierande antal decimaler i identifieringsverktyget | [#27929](https://github.com/qgis/QGIS/issues/27929) | [PR #47173](https://github.com/qgis/QGIS/pull/47173) |  |
 | qgis_process visar inte algoritmleverantörer som installerats via en Python-insticksmodul | [#41120](https://github.com/qgis/QGIS/issues/41120) | [PR #47258](https://github.com/qgis/QGIS/pull/47258) | [PR #47263](https://github.com/qgis/QGIS/pull/47263) |
 | Det går inte att radera .shp- och .dbf-filer med Python-kod (removeMapLayers, deleteShapeFile) | [#39428](https://github.com/qgis/QGIS/issues/39428) | Fungerar för mig |  |
 | Alternativ för filändelse i QgsProcessingParameterFile | [#45633](https://github.com/qgis/QGIS/issues/45633) | Inget fel |  |
-| Gör etikettwidgeten ”Redigera regel” till en riktig dialogruta med knappar | [#36761](https://github.com/qgis/QGIS/issues/36761) | [PR #47305](https://github.com/qgis/QGIS/pull/47305) |  |
+| Gör etikettkontrollen ”Redigera regel” till en riktig dialogruta med knappar | [#36761](https://github.com/qgis/QGIS/issues/36761) | [PR #47305](https://github.com/qgis/QGIS/pull/47305) |  |
 | Förväxling av tabbar och blanksteg i formulärets Python-redigerare | [#46988](https://github.com/qgis/QGIS/issues/46988) | [PR #47345](https://github.com/qgis/QGIS/pull/47345) | [PR #47352](https://github.com/qgis/QGIS/pull/47352) |
-| Fel när en buffert skapas från ett tomt lager med alternativet ”Lös upp resultat” markerat | [#46396](https://github.com/qgis/QGIS/issues/46396) | [PR #47348](https://github.com/qgis/QGIS/pull/47348) | [PR #47384](https://github.com/qgis/QGIS/pull/47384) |
+| Fel när en buffert skapas från ett tomt lager med alternativet ”Sammanfoga resultat” markerat | [#46396](https://github.com/qgis/QGIS/issues/46396) | [PR #47348](https://github.com/qgis/QGIS/pull/47348) | [PR #47384](https://github.com/qgis/QGIS/pull/47384) |
 | QGIS ersätter inte kommatecken i lagernamn vid DXF-export och resultatet blir inkompatibelt med AutoCAD | [#47381](https://github.com/qgis/QGIS/issues/47381) | [PR #47418](https://github.com/qgis/QGIS/pull/47418) | [PR #47430](https://github.com/qgis/QGIS/pull/47430) |
 
 Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Fel rättade av Alex Bruy
 ### Felrättningar av Paul Blottiere
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Rättar tolkningen av WFS EXP_FILTER i GetFeature-begäran | [E-postlista](https://www.mail-archive.com/qgis-user@lists.osgeo.org/msg50029.html) | [PR #47029](https://github.com/qgis/QGIS/pull/47029) | För riskabelt |
 | Rättar filnamnet för utdata när ett raster sparas i ett format utan filändelse | Ej rapporterat | [PR #46992](https://github.com/qgis/QGIS/pull/46992) | Återstår |
 | WFS GetFeature-dokument och undantag | Ej rapporterat | [PR #47198](https://github.com/qgis/QGIS/pull/47198) | Återstår |
-| När en utskriftslayout utesluts i projektegenskaperna tillåter servern ändå GetPrint-begäranden för layouten | [#46140](https://github.com/qgis/QGIS/issues/46140) | [PR #47199](https://github.com/qgis/QGIS/pull/47199) | Återstår |
+| När en utskriftslayout utesluts i projektegenskaperna hindrar servern ändå inte GetPrint-begäranden för layouten | [#46140](https://github.com/qgis/QGIS/issues/46140) | [PR #47199](https://github.com/qgis/QGIS/pull/47199) | Återstår |
 | Server: Det går inte att aktivera WFS3 API:s uppdateringsslutpunkt (PUT/PATCH) för lager utan geometri | [#46119](https://github.com/qgis/QGIS/issues/46119) | Fungerar för mig |  |
 
 Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Felen rättades av [Pau Blottiere](https://hytech-imaging.fr/)
 ### Felrättningar av Matthias Kuhn
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Åtgärdar HTTP POST med MultiPart | [#46989](https://github.com/qgis/QGIS/issues/46989) | [PR #47006](https://github.com/qgis/QGIS/pull/47006) | Behövs inte |
 
@@ -863,7 +863,7 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Matthias Kuhn](https://www.opengis.ch/)
 ### Felrättningar av Nyall Dawson
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Lägg till .tsv i filfiltret för avgränsad text | Rapporterat i en skärminspelning på YouTube | [PR #47181](https://github.com/qgis/QGIS/pull/47181) | väntar |
 | Åtgärdar omvända förankringspunkter för etiketter under linjer | Ej rapporterat | [PR #47181](https://github.com/qgis/QGIS/pull/47181) | [PR #47181](https://github.com/qgis/QGIS/pull/47181) |
@@ -874,7 +874,7 @@ Felen rättades av [Matthias Kuhn](https://www.opengis.ch/)
 | Färglägg inte ikonerna för markerade poster i listor | [#47065](https://github.com/qgis/QGIS/issues/47065) | [PR #47133](https://github.com/qgis/QGIS/pull/47133) | Olämpligt |
 | Åtgärdar Python-undantag efter körning av en algoritm på plats som saknar parametrar | Rapporterat i en skärminspelning på YouTube | [PR #47108](https://github.com/qgis/QGIS/pull/47108) | [PR #47130](https://github.com/qgis/QGIS/pull/47130) |
 | Åtgärdar att etiketter visas för objekt utanför tidskontrollens datumintervall | [#45160](https://github.com/qgis/QGIS/issues/45160) | [PR #47119](https://github.com/qgis/QGIS/pull/47119) | [PR #47126](https://github.com/qgis/QGIS/pull/47126) |
-| Åtgärdar linjeberoende orientering vid rendering av böjda etiketter | [#45051](https://github.com/qgis/QGIS/issues/45051) | [PR #47118](https://github.com/qgis/QGIS/pull/47118) | [PR #47137](https://github.com/qgis/QGIS/pull/47137) |
+| Åtgärdar linjeberoende orientering vid återgivning av böjda etiketter | [#45051](https://github.com/qgis/QGIS/issues/45051) | [PR #47118](https://github.com/qgis/QGIS/pull/47118) | [PR #47137](https://github.com/qgis/QGIS/pull/47137) |
 | När Bearbetning initieras i externa skript ska leverantörerna GRASS, SAGA och OTB inkluderas som standard | [#45935](https://github.com/qgis/QGIS/issues/45935) | [PR #47114](https://github.com/qgis/QGIS/pull/47114) | [PR #47121](https://github.com/qgis/QGIS/pull/47121) |
 | Visa ett beskrivande fel när verktyget för etikettrotation inte kan användas på grund av ogiltiga uttryck | [#47091](https://github.com/qgis/QGIS/issues/47091) | [PR #47112](https://github.com/qgis/QGIS/pull/47112) | Olämpligt |
 | QgsRasterDataProvider.block() returnerar ett ogiltigt QgsRasterBlock om begärd blockstorlek överskrider ett visst tröskelvärde | [#47097](https://github.com/qgis/QGIS/issues/47097) | [PR #47106](https://github.com/qgis/QGIS/pull/47106) | [PR #47129](https://github.com/qgis/QGIS/pull/47129) |
@@ -885,7 +885,7 @@ Felen rättades av [Matthias Kuhn](https://www.opengis.ch/)
 | ”Spara alla stilar/Spara aktuell stil” visas först när dialogrutan för lageregenskaper stängts och öppnats igen | [#46596](https://github.com/qgis/QGIS/issues/46596) | [PR #47080](https://github.com/qgis/QGIS/pull/47080) | Olämpligt |
 | Förbättrar textens läsbarhet med mörka teman | [#47065](https://github.com/qgis/QGIS/issues/47065) | [PR #47071](https://github.com/qgis/QGIS/pull/47071) | [PR #47074](https://github.com/qgis/QGIS/pull/47074) |
 | Åtgärdar SQLite-fel vid start som orsakas av importlogiken för standardstilens databas | Ej rapporterat | [PR #47070](https://github.com/qgis/QGIS/pull/47070) | Olämpligt |
-| Färgwidgetar ändrar felaktigt färg när muspekaren hålls över dem | Ej rapporterat | [PR #47069](https://github.com/qgis/QGIS/pull/47069) | [PR #47077](https://github.com/qgis/QGIS/pull/47077) |
+| Färgkontroller ändrar felaktigt färg när muspekaren hålls över dem | Ej rapporterat | [PR #47069](https://github.com/qgis/QGIS/pull/47069) | [PR #47077](https://github.com/qgis/QGIS/pull/47077) |
 | Undvik fel i CRS-definitioner när alternativdialogrutan stängs | [#47014](https://github.com/qgis/QGIS/issues/47014) | [PR #47061](https://github.com/qgis/QGIS/pull/47061) | Ej tillämpligt |
 | Åtgärdar varning om dubbelt registrerat kortkommando vid start | Ej rapporterat | [PR #46983](https://github.com/qgis/QGIS/pull/46983) | Olämpligt |
 | Åtgärdar att mushjulshändelser fastnar vid rullning till nederkanten av områden | Ej rapporterat | [PR #46958](https://github.com/qgis/QGIS/pull/46958) | [PR #46987](https://github.com/qgis/QGIS/pull/46987) |
@@ -899,7 +899,7 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Nyall Dawson](https://north-road.com/)
 ### Felrättningar av Damiano Lombardi
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Åtgärdar #47089: Fel rotationspunkt i förhandsvisningen för verktyget Rotera etikett | [#47089](https://github.com/qgis/QGIS/issues/47089) | [PR #47124](https://github.com/qgis/QGIS/pull/47124) |  |
 

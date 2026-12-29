@@ -49,7 +49,7 @@ Alternativen **Läs in stil...** och **Spara stil...** läggs till direkt på la
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 ### Funktion: Redigera etiketter i teckenförklaringen direkt från lagerpanelen
-Etiketterna för element i teckenförklaringen, exempelvis för kategoriserade, graderade och regelbaserade återgivare, kan nu byta namn direkt i panelen **Lager**. Tryck på **F2** på ett element för att redigera dess etikett.
+Etiketterna för element i teckenförklaringen, exempelvis för kategoriserade, graderade och regelbaserade återgivare, kan nu få nya namn direkt i panelen **Lager**. Tryck på **F2** på ett element för att redigera dess etikett.
 
 <img src="images/entries/35e66a67e68cb36039b4407ed01f1efe75c5445d.gif" class="img-responsive img-rounded" />
 
@@ -76,7 +76,7 @@ En ny 3D-materialtyp gör fysikbaserat material med fullt stöd för texturkarto
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Lägg till start- och slutavstånd för trimning i symbollager för streck och markörlinjer
-Detta utökar funktioner som redan finns för enkla linjer till symbollager för streck och markörlinjer.
+Detta utökar funktioner som redan finns för enkla linjer till symbollager för tvärstreck och markörlinjer.
 
 <img src="images/entries/bb0088d635bc91e52e14fec777c191861410d687" class="img-responsive img-rounded" />
 
@@ -84,7 +84,7 @@ Funktionen finansierades av Stadt Frankfurt am Main och Oslandia
 
 Funktionen utvecklades av [Julien Cabieces](https://github.com/troopa81)
 ### Funktion: Lägg till datadefinierad styrning av metalliskhet, grovhet, basfärg och emissionsfärg
-Datadefinierad styrning av metalliskhet, grovhet, basfärg och emissionsfärg har lagts till. Det sluter en av de få återstående funktionsskillnaderna mellan äldre Phong-material och fysikbaserat material.
+Datadefinierad styrning av metalliskhet, grovhet, basfärg och emissionsfärg har lagts till. Det minskar en av de få återstående funktionsskillnaderna mellan äldre Phong-material och fysikbaserat material.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Datadefinierad styrning av texturskala, rotation och förskjutning för Phong och metalliskhet/grovhet
@@ -143,7 +143,7 @@ Nya inställningar finns för tonmappning, exponeringsjustering och gamma i 3D-s
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Valfria effekter för ljusspridning
-En ny fysikbaserad ljusspridningseffekt ger ljusa delar av 3D-kartan ett realistiskt sken. Det får dem att se ut som om de avger ljus och kan ge 3D-scener ett mer dramatiskt uttryck.
+En ny fysikbaserad ljusspridningseffekt ger ljusa delar av 3D-kartan ett realistiskt sken. Det får dem att se ut som om de avger ljus, i stället för att bara ha ljusa färger, och kan ge 3D-scener ett mer dramatiskt uttryck.
 
 <img src="images/entries/0c981146a38a83d08ffff1f8c49193662e5cf725.png" class="img-responsive img-rounded" />
 
@@ -167,7 +167,7 @@ Stöd för instansierade nät har lagts till i 3D Tiles. Det gör att upprepade 
 - Stöder 3D Tiles 1.0 med formatet i3dm.
 - Stöder 3D Tiles 1.1 via GPU-instansiering i glTF.
 - Korrigerar automatiskt plattornas rotation för projicerade koordinatsystem.
-- Kvantiserade positioner och oktagonalt kodade rotationer stöds ännu inte.
+- Kvantiserade positioner och oktaedriskt kodade rotationer stöds ännu inte.
 - Objekt-ID:n läses inte in i denna implementation.
 
 <img src="images/entries/adb08002b421eee278c571fd52325e7e93251b69.png" class="img-responsive img-rounded" />
@@ -176,7 +176,7 @@ Funktionen finansierades av Natural Resources Canada
 
 Funktionen utvecklades av [Martin Dobias](https://github.com/wonder-sk)
 ### Funktion: Lägg till implicit plattindelning för 3D Tiles
-Stöd har lagts till för implicita plattor enligt standarden 3D Tiles 1.1. Funktionen effektiviserar inläsning och tolkning av stora 3D-datamängder genom strukturerad uppdelning.<br />Logiken körs via den nya kärnklassen `QgsCesiumImplicitTiling`. För närvarande stöds kvartsträd och stöd för oktreder är möjligt i en framtida uppdatering.
+Stöd har lagts till för implicita plattor enligt standarden 3D Tiles 1.1. Funktionen effektiviserar inläsning och tolkning av stora 3D-datamängder genom strukturerad uppdelning.<br />Logiken körs via den nya kärnklassen `QgsCesiumImplicitTiling`. För närvarande stöds kvartsträd. Stöd för oktträd kan tillkomma i en framtida uppdatering.
 
 <img src="images/entries/3031b5c8facbd4e11ddd450b7314d92f9684c083.png" class="img-responsive img-rounded" />
 
@@ -269,7 +269,7 @@ QGIS kan nu klippa ett bildelement i en layout efter ett element av typen form.<
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ### Funktion: Förbättrad lagerhantering för geospatial PDF
-Nya alternativ låter export till geospatial PDF följa QGIS lagerträd med grupper, ordning, namn, synlighet och gruppering av lager. Därmed kan lagerstrukturen med nästlade grupper bevaras vid exporten. Funktionen stöds i utskriftslayouter och inte vid vanlig kartrendering.
+Nya alternativ låter export till geospatial PDF följa QGIS lagerträd med grupper, ordning, namn, synlighet och gruppering av lager. Därmed kan lagerstrukturen med nästlade grupper bevaras vid exporten. Funktionen stöds i utskriftslayouter men inte vid vanlig kartrendering.
 - Funktionen kräver en karta utan låsta lager.
 - Både synliga och osynliga projektlager exporteras.
 - PDF-filer återger anpassad ordning och behåller den vanliga trädstrukturen.
@@ -319,10 +319,10 @@ Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 ## Bearbetning
 ### Funktion: Visa antalet objekt i underordnade steg dynamiskt när modellen körs
 När modellen körs i modellredigerarens dialogruta visar QGIS nu ett uppdaterat antal objekt som passerar genom modellens länkar. För detta har ett nytt flexibelt märke som fästs vid pilarna införts.<br />Observera:
-- Märkena vid pilarna visar nu också andra utdata än objektantal, exempelvis värdet av numeriska utdata som är kopplade till en annan algoritm. Strängar kortas av för att undvika ett överlastat gränssnitt
+- Märkena vid pilarna visar nu också andra utdata än objektantal, exempelvis värdet av numeriska utdata som är kopplade till en annan algoritm. (Strängar kortas av för att undvika ett överlastat gränssnitt.)
 - Märkena ärver nu färgen från mittpunkten på sina respektive pillinjer.
 - Av prestandaskäl uppdateras objektantalet bara för varje hundratal objekt.
-- Eftersom inte alla algoritmer rapporterar objektantalet löpande, exempelvis tredjepartsalgoritmer i insticksmoduler innan utvecklarna använder det uppgraderade API:t, uppdaterar QGIS alltid antalen med de exakta slutvärdena när hela modellen har körts klart. För dessa modeller uppdateras antalet på pilen alltså på en gång i slutet.
+- Eftersom inte alla algoritmer rapporterar objektantalet löpande, exempelvis algoritmer i tredjepartsinsticksmoduler innan utvecklarna använder det uppgraderade API:t, uppdaterar QGIS alltid antalen med de exakta slutvärdena när hela modellen har körts klart. För dessa modeller uppdateras antalet på pilen på en gång i slutet, inte medan det underordnade steget körs.
 
 <img src="images/entries/e78e514a83f210185705a81bc6e1a8311bc025c0.png" class="img-responsive img-rounded" />
 
@@ -374,7 +374,7 @@ På menyn för profildiagrammets inställningar finns nu alternativet ”Visa pr
 Funktionen utvecklades av [Dominik Cindric](https://github.com/ViperMiniQ)
 ## Bläddraren
 ### Funktion: Omarbeta visningen av Esri REST-tjänster i webbläsaren
-Visningen av ESRI REST-tjänster i webbläsaren har förenklats på följande sätt
+Visningen av ESRI REST-tjänsternas innehåll i webbläsaren har förenklats på följande sätt:
 - Dubbletter för samma tjänst som visas både som MapServer (raster) och FeatureServer (vektor) döljs nu. Bara FeatureServer-posten visas, och möjligheten att läsa in den som raster finns i snabbmenyn vid högerklick. Det liknar hur ArcGIS Pro visar tjänsterna, men där kan de ENDAST läsas in som vektorer. Det går inte att läsa in som raster när tjänsten erbjuder frågefunktionen.
 - Det virtuella lagret ”Alla lager” visas inte längre för MapServer-poster. Funktionen finns nu i snabbmenyn för karttjänstposten. Därmed slipper webbläsaren visa sällan använda poster som inte motsvarar tjänstens faktiska innehåll.
 
@@ -408,7 +408,7 @@ QGIS stöder nu STAC-resurser från fler molnbaserade objektlagringstjänster, d
 Funktionen utvecklades av [Norman Barker](https://github.com/normanb)
 ## QGIS Server
 ### Funktion: Stöd för WMS-parametrar för HIGHLIGHT_LABELFRAME
-Nya parametrar för WMS-tjänster gör det möjligt att konfigurera ramens stilegenskaper för etiketter, bland annat
+Nya parametrar för WMS-tjänster gör det möjligt att konfigurera ramens stilegenskaper för etiketter, bland annat:
 - `HIGHLIGHT_LABELFRAMEBACKGROUNDCOLOR`
 - `HIGHLIGHT_LABELFRAMEOUTLINECOLOR`
 - `HIGHLIGHT_LABELFRAMEOUTLINEWIDTH`
@@ -424,7 +424,7 @@ Funktionen utvecklades av [Sandro Mani](https://github.com/manisandro)
 ### Funktion: export av FlatGeobuf via OAPIF samt diverse rättningar
 Exportformatet FlatGeobuf har lagts till i QGIS Servers OAPIF-tjänst enligt [QEP 414](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-414-server-oapif-jsonfg-flatgeobuf.md)
 
-Funktionen finansierades av [QGIS användargrupp i Tyskland (QGIS Anwendergruppe Deutschland e.V.)](https://www.qgis.org/)
+Funktionen finansierades av [QGIS användargrupp i Tyskland (QGIS Anwendergruppe Deutschland e.V.)](https://www.qgis.de/)
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Programmerbarhet
@@ -441,11 +441,11 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | .ASC saknas i rasterextraheringen | [\#66319](https://github.com/qgis/QGIS/issues/66319) | [PR \#66368](https://github.com/qgis/QGIS/pull/66368) | Ej tillämpligt |
-| \\[OAPIF\\] Zoomning utlöser nedladdning av redan inlästa data | [\#66358](https://github.com/qgis/QGIS/issues/66358) | Inget fel |  |
+| \[OAPIF\] Zoomning utlöser nedladdning av redan inlästa data | [\#66358](https://github.com/qgis/QGIS/issues/66358) | Inget fel |  |
 | Gdb-formatet i QGIS visar även .gdbtable och .gdbtablex, inte bara .gdb | [\#66279](https://github.com/qgis/QGIS/issues/66279) | Inget fel / inte önskvärt |  |
 | Gör konfigurationsalternativet AZURE_STORAGE_SAS_TOKEN tillgängligt i webbläsarens anslutning för molnlagring | [\#66274](https://github.com/qgis/QGIS/issues/66274) | [PR \#14731](https://github.com/OSGeo/gdal/pull/14731) | Ej tillämpligt |
 | Filtrering av WFS gör att lagret inte visas alls | [PR \#66373](https://github.com/qgis/QGIS/pull/66373) | [PR \#66373](https://github.com/qgis/QGIS/pull/66373) | [PR \#66373](https://github.com/qgis/QGIS/pull/66373) |
-| \\[OAPIF\\]\\[server\\] Sidindelning fungerar inte med FlatGeobuf-formatet från QGIS Server | [\#66365](https://github.com/qgis/QGIS/issues/66365) | [PR \#66399](https://github.com/qgis/QGIS/pull/66399) | Ej tillämpligt |
+| \[OAPIF\]\[server\] Sidindelning fungerar inte med FlatGeobuf-formatet från QGIS Server | [\#66365](https://github.com/qgis/QGIS/issues/66365) | [PR \#66399](https://github.com/qgis/QGIS/pull/66399) | Ej tillämpligt |
 | GML till GML – konverteringen lyckades, men indata och utdata är olika i QGIS | [\#66413](https://github.com/qgis/QGIS/issues/66413) | Inget fel |  |
 | Ingen tidsgräns för vsicurl-lager när ett projekt läses in | [\#66496](https://github.com/qgis/QGIS/issues/66496) | [PR \#66510](https://github.com/qgis/QGIS/pull/66510) | [PR \#66539](https://github.com/qgis/QGIS/pull/66539) |
 | Rasterattributtabell: konvertera tomma DateTime-strängar från GDAL till NULL | [\#66544](https://github.com/qgis/QGIS/issues/66544) | [PR \#66547](https://github.com/qgis/QGIS/pull/66547) | Ej tillämpligt |
@@ -458,7 +458,7 @@ Den här funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatia
 | --- | --- | --- | --- |
 | QgsSettings + QGIS4.ini + XYZ Tile-leverantören = krasch | [\#66424](https://github.com/qgis/QGIS/issues/66424) | [PR \#66450](https://github.com/qgis/QGIS/pull/66450) | Ej tillämpligt |
 | Kan inte läsa in ett VT-lager enbart från stilen i dialogrutan (fungerar i webbläsaren) | Ej rapporterat | [PR \#66500](https://github.com/qgis/QGIS/pull/66500) | Återstår |
-| "fix" varje post i widgeten för relationsreferenser visas med kursiv stil | Ej rapporterat | [PR \#66649](https://github.com/qgis/QGIS/pull/66649) |  |
+| ”fix” Varje post i widgeten för relationsreferenser visas med kursiv stil | Ej rapporterat | [PR \#66649](https://github.com/qgis/QGIS/pull/66649) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -466,7 +466,7 @@ Den här funktionen utvecklades av [Denis Rouzaud (OPENGIS.ch)](http://opengis.c
 ### Funktion: Felrättningar av Alessandro Pasotti (QCooperative)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
-| \\[OAPIF\\] QGIS Servers OGC API identifieras som WFS 1.1 | [\#66362](https://github.com/qgis/QGIS/issues/66362) | [PR \#66369](https://github.com/qgis/QGIS/pull/66369) | Ej tillämpligt |
+| \[OAPIF\] QGIS Servers OGC API identifieras som WFS 1.1 | [\#66362](https://github.com/qgis/QGIS/issues/66362) | [PR \#66369](https://github.com/qgis/QGIS/pull/66369) | Ej tillämpligt |
 | \[OAPIF\] Ändring av objektsformatet har ingen effekt | [\#66359](https://github.com/qgis/QGIS/issues/66359) | [PR \#66386](https://github.com/qgis/QGIS/pull/66386) | Ej tillämpligt |
 | represent_value fungerar inte | [\#66339](https://github.com/qgis/QGIS/issues/66339) | [PR \#66392](https://github.com/qgis/QGIS/pull/66392) | [PR \#66436](https://github.com/qgis/QGIS/pull/66436) |
 | Ta bort &key=pk från testerna för minneslager | [\#66350](https://github.com/qgis/QGIS/issues/66350) | [PR \#66397](https://github.com/qgis/QGIS/pull/66397) | Ej tillämpligt |
@@ -496,7 +496,7 @@ Funktionen utvecklades av [Alessandro Pasotti (QCooperative)](https://www.qcoope
 ### Funktion: Felrättningar av Julien Cabieces (Oslandia)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
-| Anpassade verktygsfältets position försvinner | [\#65862](https://github.com/qgis/QGIS/issues/65862) | [PR \#66483](https://github.com/qgis/QGIS/pull/66483) | Ej tillämpligt |
+| Det anpassade verktygsfältets position försvinner | [\#65862](https://github.com/qgis/QGIS/issues/65862) | [PR \#66483](https://github.com/qgis/QGIS/pull/66483) | Ej tillämpligt |
 | Export till PDF från layouten ändrar färgerna | [\#42935](https://github.com/qgis/QGIS/issues/42935) | Inget fel (enligt min mening var det ett Adobe-problem) |  |
 | Layoutinnehåll flödar utanför kartfönstrets kant | [\#49638](https://github.com/qgis/QGIS/issues/49638) | Rättat |  |
 | Rätta det instabila testet test_gui_fileuploader | Ej rapporterat | [PR \#66543](https://github.com/qgis/QGIS/pull/66543) |  |
@@ -513,7 +513,7 @@ Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
 | Låt QGIS komma åt kurvor från OGC API-leverantören | Ej rapporterat | [PR \#66452](https://github.com/qgis/QGIS/pull/66452) | Ej tillämpligt |
 | Höjdprofil – ändrad lagersymbologi får QGIS att krascha / Fel ritordning för höjdprofilens objekt efter att färgen på ett profilobjekt ändrats / Höjdprofilen följer inte längre lagerordningen när lageregenskaper ändras | [\#64952](https://github.com/qgis/QGIS/issues/64952), [\#62677](https://github.com/qgis/QGIS/issues/62677), [\#64806](https://github.com/qgis/QGIS/issues/64806) | [PR \#66360](https://github.com/qgis/QGIS/pull/66360) | Ej tillämpligt |
 | QGIS kraschar när en anpassad profilkälla registreras med ”Synkronisera lager med projektet” aktiverat | [\#65056](https://github.com/qgis/QGIS/issues/65056) | [PR \#66455](https://github.com/qgis/QGIS/pull/66455) | Ej tillämpligt |
-| QGIS låser sig när rasterkalkylatorn öppnas | [\#66327](https://github.com/qgis/QGIS/issues/66327) | Kan inte återskapa felet |  |
+| QGIS låser sig när rasterkalkylatorn öppnas (Meu Qgis está travando ao tentar abrir a calculadora raster) | [\#66327](https://github.com/qgis/QGIS/issues/66327) | Kan inte återskapa felet |  |
 | Säkerställ konsekvens i MultiCurves: tillåt inte NurbsCurves | Ej rapporterat | [PR \#66676](https://github.com/qgis/QGIS/pull/66676) | Ej tillämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
@@ -522,7 +522,7 @@ Den här funktionen utvecklades av [Germán Carrillo (OPENGIS.ch)](https://openg
 ### Funktion: felrättningar av David Signer (OPENGIS.ch)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
-| Rätta field displayString för primitiva JSON-värden | Ej rapporterat | [PR \#66575](https://github.com/qgis/QGIS/pull/66575) | Ej tillämpligt |
+| Rätta displayString för fält med primitiva JSON-värden | Ej rapporterat | [PR \#66575](https://github.com/qgis/QGIS/pull/66575) | Ej tillämpligt |
 | Rätta felaktigt beteende vid identifiering av widgetar för JSON-fält | [\#62377](https://github.com/qgis/QGIS/issues/62377) | [PR \#66494](https://github.com/qgis/QGIS/pull/66494) | Ej tillämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
@@ -558,7 +558,7 @@ Funktionen utvecklades av [Loïc Bartoletti (Oslandia)](https://oslandia.com/en/
 | Ubuntu 23.04: Det går inte att läsa in biblioteket /usr/lib/qgis/plugins/libplugin_grass8.so | [\#55159](https://github.com/qgis/QGIS/issues/55159) | Inget fel/återkoppling |  |
 | Resultatet från layer_property (layer, 'type') beror på gränssnittets språk | [\#65009](https://github.com/qgis/QGIS/issues/65009) | [PR \#66300](https://github.com/qgis/QGIS/pull/66300) | [PR \#66446](https://github.com/qgis/QGIS/pull/66446) |
 | Det flytande fönstret för avancerad digitalisering bör inte tillåta redigering av alla fält | [\#65173](https://github.com/qgis/QGIS/issues/65173) | [PR \#66303](https://github.com/qgis/QGIS/pull/66303) | [PR \#66447](https://github.com/qgis/QGIS/pull/66447) |
-| Antalet från Sammanfoga attribut efter position (sammanfattning) blir Null | [\#40108](https://github.com/qgis/QGIS/issues/40108) | [PR \#66322](https://github.com/qgis/QGIS/pull/66322) | [PR \#66448](https://github.com/qgis/QGIS/pull/66448) |
+| Antalet från Sammanfoga attribut efter position (sammanfattning) blir NULL | [\#40108](https://github.com/qgis/QGIS/issues/40108) | [PR \#66322](https://github.com/qgis/QGIS/pull/66322) | [PR \#66448](https://github.com/qgis/QGIS/pull/66448) |
 | Portering till Qt 6: använd size_t som returtyp för qHash() | [\#44351](https://github.com/qgis/QGIS/issues/44351) | [PR \#66477](https://github.com/qgis/QGIS/pull/66477) | Ej tillämpligt |
 | Filväljaren för bildkällan öppnas inte i programmets symbolbiblioteksmapp (Windows) | [\#37308](https://github.com/qgis/QGIS/issues/37308) | [PR \#66342](https://github.com/qgis/QGIS/pull/66342) | [PR \#66449](https://github.com/qgis/QGIS/pull/66449) |
 | TestQgsProcessingAlgsPt2::exportMeshOnGrid() | [\#48605](https://github.com/qgis/QGIS/issues/48605) | Kan inte återskapa felet |  |
@@ -569,13 +569,13 @@ Funktionen utvecklades av [Loïc Bartoletti (Oslandia)](https://oslandia.com/en/
 | Bygg virtuellt punktmoln (VPC): dialogrutan lägger till filändelsen .las för utdata | [\#61934](https://github.com/qgis/QGIS/issues/61934) | Kan inte återskapa felet |  |
 | QGIS hävdar att det kan öppna alla .jpg-filer (på Lubuntu) | [\#60911](https://github.com/qgis/QGIS/issues/60911) | [PR \#66472](https://github.com/qgis/QGIS/pull/66472) |  |
 | QGIS vill öppna alla .json-filer, även sådana som saknar koppling till geodata | [\#61215](https://github.com/qgis/QGIS/issues/61215) | Kan inte återskapa felet |  |
-| Avståndsmatrisen ger fel fält när matristypen N x T används | [\#29165](https://github.com/qgis/QGIS/issues/29165) | [PR \#66101](https://github.com/qgis/QGIS/pull/66101) |  |
+| Avståndsmatrisen ger fel fält när matristypen N × T används | [\#29165](https://github.com/qgis/QGIS/issues/29165) | [PR \#66101](https://github.com/qgis/QGIS/pull/66101) |  |
 | Avståndsmatrisen returnerar fel post eller resultat när linjär avståndsmatris används med k=1 | [\#45493](https://github.com/qgis/QGIS/issues/45493) | [PR \#66101](https://github.com/qgis/QGIS/pull/66101) |  |
 | QLR-filer är inte kopplade till QGIS | [\#56844](https://github.com/qgis/QGIS/issues/56844) | Kan inte återskapa felet |  |
 | TestQgsDatumTransformDialog misslyckas | [\#48883](https://github.com/qgis/QGIS/issues/48883) | Kan inte återskapa felet |  |
 | TestProcessingGui::testDatabaseSchemaWrapper() fångade ett ohanterat undantag | [\#48885](https://github.com/qgis/QGIS/issues/48885) | Kan inte återskapa felet |  |
 | Pilobjektet i layouten har en startmarkör som pekar åt fel håll | [\#59078](https://github.com/qgis/QGIS/issues/59078) | [PR \#66558](https://github.com/qgis/QGIS/pull/66558) |  |
-| Användardefinierat referenssystem försvinner | [\#57806](https://github.com/qgis/QGIS/issues/57806) | [PR \#66572](https://github.com/qgis/QGIS/pull/66572) |  |
+| Det användardefinierade referenssystemet försvinner | [\#57806](https://github.com/qgis/QGIS/issues/57806) | [PR \#66572](https://github.com/qgis/QGIS/pull/66572) |  |
 | Rasterverktyg – Generera XYZ-kakel (katalog) skapar alltid 0 kakel | [\#60069](https://github.com/qgis/QGIS/issues/60069) | Inget fel |  |
 | Fel vid räkning av kakel på varje nivå i Generera XYZ-kakel (katalog) | [\#62157](https://github.com/qgis/QGIS/issues/62157) | [PR \#66606](https://github.com/qgis/QGIS/pull/66606) | Ej tillämpligt |
 
@@ -595,14 +595,14 @@ Funktionen utvecklades av [Alexander Bruy (QCooperative)](https://www.qcooperati
 | Rätta storleksproblem för symbologin på skärmar med hög pixeltäthet | [\#55349](https://github.com/qgis/QGIS/issues/55349) | [PR \#66531](https://github.com/qgis/QGIS/pull/66531) | Olämpligt |
 | Rätta storleksproblem för symbologin på skärmar med hög pixeltäthet | [\#55349](https://github.com/qgis/QGIS/issues/55349) | [PR \#66530](https://github.com/qgis/QGIS/pull/66530) | Olämpligt |
 | Rätta färghjulets widget på enheter med olika pixelförhållanden | [\#55349](https://github.com/qgis/QGIS/issues/55349) | [PR \#66529](https://github.com/qgis/QGIS/pull/66529) | Olämpligt |
-| Använd rätt förlustfria metod för att lagra färger för metalliskhet och grovhet | Ej rapporterat | [PR \#66521](https://github.com/qgis/QGIS/pull/66521) | Ej tillämpligt |
+| Använd rätt förlustfria metod för att lagra färger för metalliskhet och strävhet | Ej rapporterat | [PR \#66521](https://github.com/qgis/QGIS/pull/66521) | Ej tillämpligt |
 | Se till att färgväljaren öppnas på plats för 3D-inställningar i stilpanelen | Ej rapporterat | [PR \#66520](https://github.com/qgis/QGIS/pull/66520) | Olämpligt |
 | Rätta feljusterade talrutor i färgdialogrutan | Ej rapporterat | [PR \#66498](https://github.com/qgis/QGIS/pull/66498) | Olämpligt |
 | Använd obelyst material i stället för Phong-material när det passar bättre | Ej rapporterat | [PR \#66490](https://github.com/qgis/QGIS/pull/66490) | Olämpligt |
 | Höj gränsen för antalet rutnätsmarkeringar som ritas ut | [\#45113](https://github.com/qgis/QGIS/issues/45113) | [PR \#66403](https://github.com/qgis/QGIS/pull/66403) | Olämpligt |
 | Rättar felaktig HTML i metadata för Postgres-lager | Rapporterat på e-postlistan | [PR \#66402](https://github.com/qgis/QGIS/pull/66402) | Ej tillämpligt – endast Qt 6 |
 | Rätta långsam objekträkning för filtrerade SQL Server-lager | [\#64894](https://github.com/qgis/QGIS/issues/64894) | [PR \#66401](https://github.com/qgis/QGIS/pull/66401) | Olämpligt |
-| Rätta delvis den långsamma konstruktionen av uttrycksbyggarens widget | Ej rapporterat | [PR \#66385](https://github.com/qgis/QGIS/pull/66385) | Olämpligt |
+| Åtgärda delvis de långa tiderna för att skapa uttrycksbyggarens widget | Ej rapporterat | [PR \#66385](https://github.com/qgis/QGIS/pull/66385) | Olämpligt |
 | Använd rätt standardtypsnitt för legendtext på symbolen | Relaterat till [\#63431](https://github.com/qgis/QGIS/issues/63431) | [PR \#66384](https://github.com/qgis/QGIS/pull/66384) | Olämpligt |
 | Visa inga varningar om saknat typsnitt för MS Shell Dlg | [\#63431](https://github.com/qgis/QGIS/issues/63431) | [PR \#66383](https://github.com/qgis/QGIS/pull/66383) | Olämpligt |
 | Lägg till en explicit boolesk operator för QgsLayerTreeNode | [\#65755](https://github.com/qgis/QGIS/issues/65755) | [PR \#66381](https://github.com/qgis/QGIS/pull/66381) | Endast QGIS 4 |

@@ -25,7 +25,7 @@ Nameri Tiger Reserve (NTR) är ett av Assams tre tigerreservat och ligger i norr
 
 ![](../images/india_assam1.png)
 
-Bland de arter som är viktiga för naturvården i landskapet finns bengalisk tiger, asiatisk elefant, gaur, leopard, trädleopard, dhole, sambarhjort, muntjaker, svin­hjort och vildsvin samt flera andra arter. Fler än 370 fågelarter har hittills identifierats i NTR. Reservatet förvaltas av Assams skogsmyndighet.
+Bland de arter som är viktiga för naturvården i landskapet finns bengalisk tiger, asiatisk elefant, gaur, leopard, trädleopard, dhole, sambarhjort, muntjaker, svinhjort och vildsvin samt flera andra arter. Fler än 370 fågelarter har hittills identifierats i NTR. Reservatet förvaltas av Assams skogsmyndighet.
 ## Användning av QGIS för att utforma en studie med kamerafällor
 Från 2011 har Indiens National Tiger Conservation Authority (NTCA) krävt att alla landets tigerreservat övervakar tigrar med kamerafällor. Enligt det nya protokollet ska 25 kamerapar installeras per 100 kvadratkilometer reservat och provtagningsperioden är 40–60 dagar. Det nya protokollet bygger i hög grad på GIS.
 
@@ -38,9 +38,8 @@ Under 2012–2013 införde vi det nya övervakningsprotokollet i NTR med hjälp 
 
 <figure>
 <img src="../images/india_assam3.png" alt="india_assam3.png" />
-<figcaption>Fördelning av kamerafällornas lägen per block och tilldelning till olika skogsläger med hjälp av Voronoi-polygoner och avstånd till knutpunkter.</figcaption>
+<figcaption>Blockvis fördelning av kamerafällornas placering och tilldelning av kamerafällor till olika skogsläger med hjälp av Voronoi-polygoner och avstånd till knutpunkter.</figcaption>
 </figure>
-
 Därefter skapade vi ett rutnätslager med rutor på 4 kvadratkilometer med mmqgis-insticksmodulen. Shape-filen med spårinventeringen lades ovanpå rutnätet för att visa kamerafällornas fördelning i NTR. Avståndsmatrisen bland vektoranalysverktygen var till stor hjälp för att bestämma avstånden mellan kamerorna. Platser med mindre än 1,8 kilometers avstånd till en annan kamera togs bort för att följa protokollet. Eftersom kamerorna inte räckte för hela reservatet samtidigt delade vi in det i två block på vardera 100 kvadratkilometer. Blockens gränser digitaliserades och sparades i separata shape-filer. Med RGB-kompositionsmodulen skapade vi en falskfärgsbild av reservatet och lade spårlagret ovanpå för att bedöma vilka livsmiljöer tigrarna använde. Fältpersonalen behöver kontrollera kamerafällorna ofta under studien. För att planera logistiken använde vi verktyget för Voronoipolygoner bland geometriverktygen och avstånd till nav i mmqgis. Kamerornas geografiska koordinater behövs för att uppskatta tigertätheten och modellera andra arters förekomst. Koordinaterna skapades enkelt från kamerornas shape-filer med vektorverktygets ”Exportera/lägg till geometrikolumner”.
 
 <figure>

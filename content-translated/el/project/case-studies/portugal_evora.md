@@ -38,7 +38,7 @@ I started using both programs immediately after the course. Not only did I begin
 
 ## Conclusion
 All in all, switching to QGIS/GRASS brought me nothing but advantages. I can now work freely at work, at home and on my laptop on the move, without having to worry about software licenses or moving to new institutions. Open-source software covers all my research needs and gives me the freedom I longed for.
-## References
+## Αναφορές
 - \[1\] Barbosa A.M., Fontaneto D., Marini L. & Pautasso M. (2010) Is the human population a large-scale indicator of the species richness of ground beetles? Animal Conservation, early view. doi: 10.1111/j.1469-1795.2010.00363.x.
 - \[2\] Fontaneto D., Barbosa A.M., Pautasso M. & Segers H. (submitted) The \'rotiferologist\' effect and the drivers of species richness in rotifers.
 - \[3\] Barbosa, A.M., R. Real, J. Olivero & J.M. Vargas, 2003. Otter (Lutra lutra) distribution modeling at two resolution scales suited to conservation planning in the Iberian Peninsula. Biological Conservation, 114:377-387.

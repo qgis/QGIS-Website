@@ -25,19 +25,19 @@ I vår region, argentinska Patagonien, finns få exempel på hur GIS används p�
 
 Vi började med att inventera och digitalisera fastighetskvarteren och grönområdena (trädens kronor) med hjälp av satellitbilder från Google Earth. Som begreppslig ram gick vi igenom kartografisk utformning samt läsning och tolkning av satellitbilder. Vi betonade särskilt lägesanalys för att jämföra grönområdenas yta per invånare (i m^2^) i kuststaden Rada Villa med Världshälsoorganisationens (WHO) riktvärde på minst 9 m^2^ grönyta per invånare i städer.
 ## Om projektet
-Huvudsyftet med projektet var att föreläsa för elever i 12:e klass, i genomförandet av GIS som ett verktyg för att optimera och förbättra hanteringen av geografisk information, och för att ge ett stöd till beslutsprocessen.
+Huvudsyftet med projektet var att undervisa eleverna i årskurs 12 om hur GIS kan användas för att optimera och förbättra hanteringen av geografisk information och ge stöd åt beslutsfattandet.
 
 **Särskilda mål:**
 - Eleverna tog sig an en lokal fråga, Rada Tillys grönområden i förhållande till WHO:s föreslagna 9 m^2^ per invånare, ur ett geografiskt perspektiv med hjälp av GIS-verktyg.
-- Användning av GIS som ett tekniskt verktyg för att bekräfta social-rumsliga hypoteser.
-- Kontroll av om insamling, bearbetning, lagring, analys, hämtning och uppdatering av geografiska data är genomförbara med den fria programvaran QGIS.
+- Användning av GIS som ett tekniskt verktyg för att bekräfta rumsliga samhällsvetenskapliga hypoteser.
+- Kontroll av om det går att samla in, bearbeta, lagra, analysera, hämta och uppdatera geografiska data med det fria programmet QGIS.
 
 **Metodik:**
 
 För att genomföra projektet följer vi denna metod:
-- Praktiska och teoretiska lektioner; framförallt genom användandet av QGIS och fördelen av urbana grönområden och dess geografiska konsekvenser.
-- Kartografisk modellering, definiering av vektorlager, utveckling av GIS-databaser.
-- Fältarbeten (trädens registrerade data och GPS-positioner)
+- Praktiska och teoretiska lektioner, främst om användningen av QGIS och nyttan med urbana grönområden samt deras geografiska betydelse.
+- Kartografisk modellering, definition av vektorlager och utveckling av GIS-databaser.
+- Fältarbete med registrering av träddata och GPS-positioner.
 - Vi vektoriserade urbana fastighetskvarter och trädkronor med hjälp av en bild från Google Earth (GeoEye). För att uppskatta antalet invånare per fastighetskvarter använde vi ett genomsnitt på 4 invånare per fastighet.
 - Presentation av resultaten med tematisk kartografi.
 

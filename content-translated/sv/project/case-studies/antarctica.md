@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 augusti 2013</span>
+  <span>1 augusti 2013</span>
 </p>
 
 Quantarctica är en samling geografiska datauppsättningar för Antarktis, till exempel baskartor, satellitbilder samt glaciologiska och geofysiska data från datacentraler runt om i världen, förberedda för visning i QGIS. Norska polarinstitutet utvecklar paketet som ett verktyg för forskare, undervisning och praktiskt arbete i Antarktis. Det är fritt tillgängligt för icke-kommersiellt bruk.

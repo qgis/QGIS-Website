@@ -7,7 +7,7 @@ Nameri Tiger Reserve (NTR) är ett av Assams tre tigerreservat och ligger i norr
 
 ![](./images/india_assam1.png){.align-right}
 
-Bland de arter som är viktiga för naturvården i landskapet finns bengalisk tiger, asiatisk elefant, gaur, leopard, trädleopard, dhole, sambarhjort, muntjaker, svin­hjort och vildsvin samt flera andra arter. Fler än 370 fågelarter har hittills identifierats i NTR. Reservatet förvaltas av Assams skogsmyndighet.
+Bland de arter som är viktiga för naturvården i landskapet finns bengalisk tiger, asiatisk elefant, gaur, leopard, trädleopard, dhole, sambarhjort, muntjaker, svinhjort och vildsvin samt flera andra arter. Fler än 370 fågelarter har hittills identifierats i NTR. Reservatet förvaltas av Assams skogsmyndighet.
 ## Användning av QGIS för att utforma en studie med kamerafällor
 Från 2011 har Indiens National Tiger Conservation Authority (NTCA) krävt att alla landets tigerreservat övervakar tigrar med kamerafällor. Enligt det nya protokollet ska 25 kamerapar installeras per 100 kvadratkilometer reservat och provtagningsperioden är 40–60 dagar. Det nya protokollet bygger i hög grad på GIS.
 

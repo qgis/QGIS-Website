@@ -7,17 +7,17 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/france_burgundy.jpg
-title: Arbetsgruppen för Burgundiets historiska landskap
+title: Arbetsgruppen för Burgunds historiska landskap
 type: case-study
 
 ---
 {{<content-start >}}
-# Arbetsgruppen för Burgundiets historiska landskap
+# Arbetsgruppen för Burgunds historiska landskap
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 augusti 2013</span>
+  <span>1 augusti 2013</span>
 </p>
 
 En tvärvetenskaplig forskargrupp vid University of North Carolina har arbetat i den franska regionen Burgund i över 30 år. Vi försöker förstå hur bosättningsmönster och markanvändning förändrats under 2 000 år, från järnåldern, den gallo-romerska tiden och medeltiden fram till i dag. Projektet har omfattat forskare från många discipliner och behandlar också hur sådan långvarig tvärvetenskaplig forskning kan bedrivas. GIS, GPS och fjärranalys har varit centrala i arbetet. Vår GIS-databas skapades 1986 och var en av de första av sitt slag inom arkeologin. Vi har bedrivit arkeologisk, historisk, geologisk, ekologisk och etnografisk forskning kring kommunen Uxeau i södra Burgund, ett rikt och varierat landskap som behållit sin produktivitet och stabilitet under lång tid.
@@ -38,7 +38,7 @@ De data och analyser vi för närvarande använder för att studera detta komple
 </figure>
 
 ## Slutsats
-Projektet började använda GRASS 1986 och har fortsatt med det, liksom med kommersiella ArcGIS och andra verktyg som Photoshop, Garmins BaseCamp och eVis. Med många samarbetspartner vid olika institutioner i USA och Europa och forskarstuderande som kommer och går är det klokt att använda fri programvara och öppen källkod. Vi har funnit att kombinationen QGIS och GRASS ger kraftfull dataanalys och visualisering, enkel användning, interoperabilitet och portabilitet för projektet. Arkeologer har länge varit aktiva i gemenskaperna kring GRASS och GIS med öppen källkod och har bidragit mycket till detta arbete genom att utveckla och dela funktioner. Under årens lopp har jag hållit flera fyradagarskurser i QGIS, GRASS och R i Frankrike och därigenom delat verktygen med många arkeologer från hela landet.
+Projektet började använda GRASS 1986 och har fortsatt med det, liksom med det kommersiella programmet ArcGIS och andra verktyg som Photoshop, Garmins BaseCamp och eVis. Med många samarbetspartner vid olika institutioner i USA och Europa och forskarstuderande som kommer och går är det klokt att använda fri programvara och öppen källkod. Vi har funnit att kombinationen QGIS och GRASS ger kraftfull dataanalys och visualisering, enkel användning, interoperabilitet och portabilitet för projektet. Arkeologer har länge varit aktiva i gemenskaperna kring GRASS och GIS med öppen källkod och har bidragit mycket till detta arbete genom att utveckla och dela funktioner. Under årens lopp har jag hållit flera fyradagarskurser i QGIS, GRASS och R i Frankrike och därigenom delat verktygen med många arkeologer från hela landet.
 
 Vår forskning kommer att fortsätta undersöka den långsiktiga historien om invånarnas förhållande till landskapet. Vi kommer att utvidga arbetet från dagens fokus på kvarnar och dammar till förändringar i områdets skogar, betesmarker och ängar, åkermarker och tidigare vingårdar.
 
@@ -54,7 +54,7 @@ Vår forskning kommer att fortsätta undersöka den långsiktiga historien om in
 ## Författare
 <figure>
 <img src="../images/france_burgundy4.png" class="align-left" height="220" alt="france_burgundy4.png" />
-<figcaption>Jones, Tickner och Madry utför fältarbete</figcaption>
+<figcaption>Jones, Tickner och Madry doing field work</figcaption>
 </figure>
 
 Artikeln skrevs i augusti 2013 av doktor Scott Madry. Han är biträdande forskningsprofessor vid arkeologiutbildningens forskningslaboratorier vid University of North Carolina i Chapel Hill. Han är också verksam vid International Space University i Strasbourg i Frankrike och associerad forskare vid Laboratoire Archéologie et Territoires, UMR 7324 CITERES, Université François-Rabelais/CNRS. Forskningsprojektet genomförs i samarbete med doktor Elizabeth A. Jones, historisk antropolog (UNC), doktor Amanda B. Tickner, paleobotaniker med inriktning på människans bruk av växter (UNC), och doktor D. Seth Murray, etnograf och muntlig historiker (NCSU).

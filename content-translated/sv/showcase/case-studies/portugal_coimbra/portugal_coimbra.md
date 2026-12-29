@@ -13,7 +13,7 @@ Landskapsmåtten beräknades med Corine Land Cover (CLC) för 1990 och 2006. Fö
 
 ![Landskapsmått beräknade för olika år (1990 och 2006).](./images/portugal_coimbra3.png){.align-left}
 
-Vi beräknade marktäckets areal, landskapsandel, kanttäthet, antal fläckar, största och minsta fläckarea, genomsnittligt avstånd mellan fläckar och effektiv maskstorlek (tabell 1). Landskapets mångfald beräknades med Shannons index, jämnhet och Simpsons index.
+Vi beräknade marktäckets areal, landskapsandel, kanttäthet, antal fläckar, största och minsta fläckareal, genomsnittligt avstånd mellan fläckar och effektiv maskstorlek (tabell 1). Landskapets mångfald beräknades med Shannons index, jämnhet och Simpsons index.
 ## Resultat
 Analysen av landskapsmåtten visade att den mänskliga påverkan ökade och att markanvändningen blev mer fragmenterad mellan 1990 och 2006. Antalet fläckar med ”Skog och halvnaturliga områden” och ”Jordbruksområden” minskade under perioden (tabell 1). Måttet kan ge en antydan om ekologiska processer som stärker eller försvagar sambanden mellan populationer och livsmiljöer (Viana och Aranha 2008). Även medelavståndet mellan fläckarna är ett mått på landskapets fragmentering. Skog och halvnaturliga områden minskade mellan 1990 och 2006 till förmån för anlagda områden (tabell 1).
 

@@ -18,7 +18,7 @@ I en andra fas försökte vi påskynda processen genom att använda modeller fö
 
 ![Gränssnittet för Sextante-modellen som beräknar sannolikheten för skogsbrandfara.](./images/portugal_pinhel3.png){.align-right}
 
-I den andra fasen använde vi Python-versionen av SEXTANTE. Den fungerar integrerat i QGIS och samlar många fristående program och verktyg, bland annat GRASS GIS, SAGA GIS, OTB, R, GDAL/OGR, Pymorph, LASTools och Python-skript, i ett gemensamt gränssnitt. QGIS-användarna får därmed en omfattande verktygslåda för geobearbetning. SEXTANTE har också ett verktyg för att skapa modeller som kombinerar moduler från programmen. Vi skapade därför en modell som automatiserar framställningen av kartor över skogsbrandfara och skogsbrandsrisk med verktyg från GRASS, SAGA, fTools och MMQGIS.
+I den andra fasen använde vi Pythonversionen av SEXTANTE. Den fungerar integrerat i QGIS och samlar många fristående program och verktyg, bland annat GRASS GIS, SAGA GIS, OTB, R, GDAL/OGR, Pymorph, LASTools och Python-skript, i ett gemensamt gränssnitt. QGIS-användarna får därmed en omfattande verktygslåda för geobearbetning. SEXTANTE har också ett verktyg för att skapa modeller som kombinerar moduler från programmen. Vi skapade därför en modell som automatiserar framställningen av kartor över skogsbrandfara och skogsbrandsrisk med verktyg från GRASS, SAGA, fTools och MMQGIS.
 
 ![Del av modellen för automatiserad kartframställning av skogsbrandfara och skogsbrandrisk.](./images/portugal_pinhel4.png){.align-right}
 
@@ -30,4 +30,4 @@ Program med öppen källkod bygger på standarder och stöder de flesta öppna d
 ## Skapare
 ![Pedro Venâncio](./images/portugal_pinhelaut.png){.align-left height="200px"}
 
-Pedro Venâncio har kandidatexamen i geologi, vidareutbildning i fri programvara och masterexamen i geografiska informationssystem. Han har forskat vid geofysiska centrumet vid University of Coimbra och vid det nationella laboratoriet för anläggningsteknik. Nu ansvarar han för kartografi och geografiska informationssystem i kommunen Pinhel.
+Pedro Venâncio har kandidatexamen i geologi, vidareutbildning i fri programvara och masterexamen i geografiska informationssystem. Han har forskat vid det geofysiska centrumet vid University of Coimbra och vid det nationella laboratoriet för anläggningsteknik. Nu ansvarar han för kartografi och geografiska informationssystem i kommunen Pinhel.

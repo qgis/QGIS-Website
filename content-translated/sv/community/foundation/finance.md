@@ -1,7 +1,7 @@
 ---
 HasBanner: false
-description: Läs våra rapporter och se hur ditt bidrag och sponsorskap är viktigt
-  för utvecklingen av projektet.
+description: Läs rapporterna och se vilken betydelse dina donationer och ditt sponsorskap
+  har för projektets utveckling.
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
@@ -11,7 +11,7 @@ type: page
 ---
 {{<content-start >}}
 # Ekonomi
-Läs våra rapporter och se hur ditt bidrag och sponsorskap är viktigt för utvecklingen av projektet.
+Läs rapporterna och se vilken betydelse dina donationer och ditt sponsorskap har för projektets utveckling.
 ## 2026
 {{<rich-list listLink="../annual-budgets/QGISBudget2026.pdf" linkAttr="download" layoutClass="third" listTitle="Budget 2026" listSubtitle="Hämta PDF" >}}
 ## 2025

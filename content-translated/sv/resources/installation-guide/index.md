@@ -55,9 +55,9 @@ Du kan i stället välja _Advanced Install_, gå till avsnittet _Desktop_ och v�
 | Utgåva | Version | Paket | Beskrivning |
 | --- | --- | --- | --- |
 | Senaste utgåvan | {{< param "release" >}} {{< param "codename" >}} {{< param "releasenote" >}} | qgis | Utgåva |
-|  |  | qgis-rel-dev [[1]](#id1) | Nattligt bygge av den kommande punktutgåvan |
+|  |  | qgis-rel-dev [[1]](#id1) | Nattligt bygge av den kommande delversionen |
 | Långtidsversion | {{< param "ltrrelease" >}} {{< param "ltrcodename" >}} {{< param "ltrnote" >}} | qgis-ltr | Utgåva |
-|  |  | qgis-ltr-dev [[1]](#id1) | Nattligt bygge av den kommande långsiktigt stödda punktutgåvan (Qt 5) |
+|  |  | qgis-ltr-dev [[1]](#id1) | Nattligt bygge av den kommande delversionen med långtidsstöd (Qt 5) |
 | Utveckling | {{< param "devversion" >}} master | qgis-dev [[1]](#id1) | Nattligt bygge av utvecklingsversionen[[2]](#id2) |
 
 {{< footnote "1" >}} Nattliga byggen är felsökningsbyggen med felsökningsutdata som utvecklare kan använda för att bättre förstå problem med bygget.
@@ -103,7 +103,7 @@ Installera först några verktyg som behövs för dessa instruktioner:
 ```
 sudo apt install gnupg software-properties-common
 ```
-Installera nu QGIS signeringsnyckel så att QGIS-programvara från QGIS-arkivet kan betros och installeras:
+Installera nu QGIS signeringsnyckel så att programvara från QGIS-paketförrådet kan verifieras och installeras:
 ```
 sudo mkdir -m755 -p /etc/apt/keyrings  # not needed since apt version 2.4.0 like Debian 12 and Ubuntu 22 or newer
 sudo wget -O /etc/apt/keyrings/qgis-archive-keyring.gpg https://download.qgis.org/downloads/qgis-archive-keyring.gpg
@@ -359,7 +359,7 @@ Detta är den enklaste metoden och sparar data och diskutrymme, men gör systemu
 ```
 rpm-ostree install qgis python3-qgis qgis-grass qgis-server
 ```
-3. Installera i en verktygslåda eller distributionslåda
+3. Installera i Toolbx eller Distrobox
 
 Följ instruktionerna för [toolbx och distrobox](#distrobox--toolbx).
 
@@ -399,7 +399,7 @@ environment.systemPackages = [
     pkgs.qgis
   ];
 ```
-### Kör utvecklingsögonblicksbilder – fjärrkällor
+### Kör utvecklingsversioner – fjärrkällor
 Du kan köra utvecklingsversioner av QGIS med ett enda kommando direkt från GitHub för valfri Git-revision efter den 9 juli 2025, från en gren eller pullbegäran. Nix bygger och kör automatiskt den version du anger.
 
 Kör QGIS från den aktuella incheckningen i master-grenen:
@@ -414,7 +414,7 @@ Kör en pullbegäran eller gren:
 ```
 nix run github:qgis/QGIS/<git branch>#qgis
 ```
-### Kör utvecklingsögonblicksbilder – lokalt
+### Kör utvecklingsversioner – lokalt
 Om du har en lokal Git-utcheckning av QGIS kan du köra ditt lokala källkodsträd:
 ```
 nix run .#qgis
@@ -532,7 +532,7 @@ spack install
 ```
 Problem med Spack bör rapporteras på https://github.com/spack/spack/issues
 ## Distrobox och Toolbx
-För att installera QGIS på valfritt Linuxsystem kan du också använda `distrobox` eller `toolbx`. De låter dig installera vanliga distributioner som Fedora, OpenSUSE eller Ubuntu i en behållare. Där kan du använda en annan version än i ditt huvudsakliga operativsystem och därmed få en nyare, en test- eller en stabilare QGIS-version.
+För att installera QGIS på valfritt Linuxsystem kan du också använda `distrobox` eller `toolbx`. De låter dig installera vanliga distributioner som Fedora, openSUSE eller Ubuntu i en container. Containern kan ha en annan version än huvudoperativsystemet, så att du kan använda en nyare, en test- eller en stabilare version av QGIS.
 
 {{<rich-box-start icon="🙋‍♀️" layoutClass="tips" >}}
 
@@ -569,7 +569,7 @@ toolbx run -c box sudo dnf update
 ```
 # Mac OS X / macOS
 ## Binary packages (installers)
-Officiella allt-i-ett-installationsprogram för macOS, signerade och notariserade, kan hämtas från [QGIS nedladdningssida]({{< ref "download" >}}). De är kompatibla med High Sierra (10.14) och senare på Intel x64 och Apple silicon (ARM).
+Officiella allt-i-ett-installationsprogram för macOS, signerade och notariserade, kan hämtas från [QGIS nedladdningssida]({{< ref "download" >}}).
 
 När du har hämtat QGIS öppnar du DMG-filen. Dra QGIS-programmet till mappen Program.
 | Utgåva | Version | Paket | Alternativ |
@@ -735,12 +735,12 @@ För QGIS-versioner 3.34.0 till 3.40.3 används `glcr.b-data.ch/jupyterlab/cuda/
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-# Varning för QGIS testing
+# Varning för QGIS testversion
 {{<rich-box-start icon="⚠️" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ##### Varning
-För vissa plattformar finns paket för QGIS testing utöver den stabila versionen. QGIS testing innehåller ännu inte utgiven programvara som det pågår arbete med. Paketen erbjuds enbart för att tidiga användare ska kunna testa om fel har rättats och om nya fel har tillkommit. Vi försöker noga undvika problem, men programmet kan när som helst sluta fungera eller skada dina data. Var försiktig. Du är varnad!
+För vissa plattformar finns paket för QGIS testversion utöver den stabila versionen. QGIS testversion innehåller ännu inte utgiven programvara som det pågår arbete med. Paketen erbjuds endast för att tidiga användare ska kunna testa om fel har rättats och om nya fel har tillkommit. Trots att vi noga försöker undvika problem kan programmet när som helst sluta fungera eller skada dina data. Var försiktig. Du är varnad!
 
 {{<rich-content-end >}}
 

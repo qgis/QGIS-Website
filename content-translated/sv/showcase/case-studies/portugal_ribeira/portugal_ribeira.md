@@ -3,7 +3,7 @@ draft: 'true'
 
 ---
 # QGIS och GRASS för modellering av ekologiska korridorer för vargar i norra Portugal
-Den iberiska vargen är en underart av vargen som bara finns i norra Portugal och Spanien, med små isolerade grupper söder om floden Douro. Under förra århundradet minskade stammen kraftigt. Arten betraktas som sårbar i Spanien och hotad i Portugal. I dag finns bara omkring 300 vargar i Portugal till följd av förföljelse samt förstörelse och fragmentering av livsmiljöerna.
+Den iberiska vargen är en underart av gråvargen som bara finns i norra Portugal och Spanien, med små isolerade grupper söder om floden Douro. Under förra århundradet minskade stammen kraftigt. Arten betraktas som sårbar i Spanien och hotad i Portugal. I dag finns bara omkring 300 vargar i Portugal till följd av förföljelse samt förstörelse och fragmentering av livsmiljöerna.
 
 ![Undersökningsområde i Portugal](./images/portugal_ribeira1.png){.align-right}
 

@@ -7,17 +7,17 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/china_hydro1.jpg
-title: Skapa resultat liknande dem från arcHYDRO med QGIS
+title: Skapa resultat som liknar dem från ArcHydro med QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Skapa resultat liknande dem från arcHYDRO med QGIS
+# Skapa resultat som liknar dem från ArcHydro med QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 januari 2015</span>
+  <span>1 januari 2015</span>
 </p>
 
 Jag arbetar för ett stadsplaneringsföretag i Kina. Det är ofta svårt att utforma ett bra miljöskydd eftersom vanliga datakällor kan vara statshemliga eller saknas helt. Vi ombeds ofta göra planer utan tillräckligt kartunderlag. Dessutom finns det vanligen för lite tid för en ordentlig studie. Min bakgrund är stadsplanering med miljövetenskap som biämne.
@@ -36,7 +36,7 @@ Nätverket rangordnades med r.stream-tillägget i GRASS enligt Hortons och Hacks
 
 ![](../images/china_hydro4.jpg)
 
-När det grundläggande hydrologiska nätverket var klart använde jag FN:s och FAO:s jordartsdatabas och tabellsammanfogningar för att klassificera jordarterna. Med frågefunktionerna i QGIS omvandlades sedan FAO:s jordartsklasser till USDA:s. Ett tidigare nedladdat USGS-raster för ETM7+ klassificerades med i.cluster och r.maxlik i GRASS till ett NLCD-raster. Med omklassificeringstabeller omvandlade jag marktäcket till ett raster med Mannings n-värden för ytavrinning. Slutligen skrev jag en uppslagstabell i r.mapcalc och slog samman jordarts- och marktäckesrastren till kurvtal enligt NRCS TR-55 med metoden från arcHYDRO.
+När det grundläggande hydrologiska nätverket var klart använde jag FN:s och FAO:s jordartsdatabas och sammanfogningar av tabeller för att klassificera jordarterna. Med frågefunktionerna i QGIS omvandlades sedan FAO:s jordartsklasser till USDA:s. Ett tidigare nedladdat USGS-raster för ETM7+ klassificerades med i.cluster och r.maxlik i GRASS till ett NLCD-raster. Med omklassificeringstabeller omvandlade jag marktäcket till ett raster med Mannings n-värden för ytavrinning. Slutligen skrev jag en uppslagstabell i r.mapcalc och slog samman jordarts- och marktäckesrastren till kurvtal enligt NRCS TR-55 med metoden från arcHYDRO.
 
 ![](../images/china_hydro5.jpg)
 

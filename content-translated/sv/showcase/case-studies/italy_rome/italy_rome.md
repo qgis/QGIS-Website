@@ -10,7 +10,7 @@ Institute of Environmental Geology and Geoengineering (IGAG) vid Italiens nation
 - Geologisk utveckling i nutid;
 - Minskning av naturrelaterade risker;
 - Geoarkeologi och arkeometri.
-- marin geologi,
+- Marin geologi,
 - geomatik samt GIS-analys och GIS-utveckling.
 
 Studien av seismisk mikrozonering på nivå 1 i Pietramontecorvino i Apulien i södra Italien, längs centrala och södra Apenninerna, ingår i ett projekt för seismisk mikrozonering av 63 kommuner i Foggiaområdet. Projektet genomfördes tillsammans med Apuliens avrinningsmyndighet (Puglia AdB) och institutionen för geologi och geofysik (DGG) vid universitetet i Bari. Italiens civilskyddsdepartement (DPC) främjade arbetet och den interministeriella kommittén för ekonomisk planering finansierade det (CIPE nr 20/2004).
@@ -19,7 +19,7 @@ Seismisk mikrozonering bedömer seismisk fara lokalt genom att identifiera områ
 
 Skador efter en jordbävning varierar ofta lokalt. Skillnaderna beror både på geologiska strukturer och på byggnadernas varierande kvalitet och konstruktion, vilket ger olika seismisk risk.
 
-Seismisk mikrozonering bedömer den lokala faran genom att identifiera områden med likartat seismiskt beteende.
+Seismisk mikrozonering bedömer den lokala risken för jordbävningar genom att identifiera områden med likartat seismiskt beteende.
 
 Riktlinjerna och kriterierna för seismisk mikrozonering från 2008 (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>) anger standarder för studier i Italien och skiljer mellan tre nivåer med ökande detaljeringsgrad.
 

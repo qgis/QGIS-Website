@@ -4,7 +4,7 @@ draft: false
 heroImage: img/involve.jpg
 sidebar: true
 subtitle: Organisationer som bidrar väsentligt till QGIS genom utveckling och samarbete
-title: Bidragande organisationer
+title: Organisationer som bidrar till QGIS
 type: page
 
 ---
@@ -13,7 +13,7 @@ type: page
 {{<rich-box-start icon="🏢" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Bidragande organisationer
+## Organisationer som bidrar till QGIS
 Dessa organisationer bidrar aktivt till QGIS, vilket framgår av deras incheckningar på GitHub.
 
 <div style="text-align:center;">

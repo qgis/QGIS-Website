@@ -7,12 +7,12 @@ featured: true
 section: projekt
 sidebar: true
 thumbnail: images/portugal_trees_inventory3.webp
-title: Skapa inventeringar av stadsträd i Portugal med QGIS och Mergin Maps
+title: Inventering av stadsträd i Portugal med QGIS och Mergin Maps
 type: case-study
 
 ---
 {{<content-start >}}
-# Skapa inventeringar av stadsträd i Portugal med QGIS och Mergin Maps
+# Inventering av stadsträd i Portugal med QGIS och Mergin Maps
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -32,7 +32,7 @@ Mergin Maps \[<https://merginmaps.com>\] är en plattform för geodata som gör 
 </figure>
 
 
-## Utforma en trädinventering som följer föreskrifterna med QGIS
+## Utforma med QGIS en trädinventering som följer föreskrifterna
 Enligt föreskrifterna måste följande uppgifter samlas in för varje träd på kommunal mark:
 - Art eller annan särskild klass
 - Dimensioner (totalhöjd, diameter med mera)

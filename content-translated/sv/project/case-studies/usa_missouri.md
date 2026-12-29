@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 februari 2013</span>
+  <span>1 februari 2013</span>
 </p>
 
 Missouri Herpetological Atlas Project (MOHAP) startades 1997 för att ta fram och enkelt uppdatera detaljerade utbredningskartor för grod- och kräldjur i Missouri i USA. En databas skapades för alla giltiga fyndlokaler, inklusive fynduppgifter i äldre litteratur och beläggexemplar från museer. Med databasen kan man skapa en serie kartor som för varje art visar både fyndlokaler och fynd på countynivå.
@@ -61,6 +61,6 @@ QGIS har inbyggt stöd för PostGIS och en arkitektur för insticksmoduler i Pyt
 </figure>
 
 
-Artikeln bidrog Brian Edmond med i februari 2013. Han är senior systemanalytiker vid datortjänsterna på Missouri State University. Han har en kandidatexamen i viltbiologi från University of Missouri och har under sin karriär arbetat i gränslandet mellan biologi och teknik.
+Artikeln skrevs av Brian Edmond i februari 2013. Han är senior systemanalytiker vid datortjänsterna på Missouri State University. Han har en kandidatexamen i viltbiologi från University of Missouri och har under sin karriär arbetat i gränslandet mellan biologi och teknik.
 
 {{<content-end >}}

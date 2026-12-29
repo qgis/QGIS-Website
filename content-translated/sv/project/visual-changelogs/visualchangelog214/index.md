@@ -12,7 +12,7 @@ type: visual-changelog
 # Ändringslogg för QGIS 2.14{#changelog214 }
 ![bild1](images/projects/596e7e353771d2802f065352548e512b8d902d83.png)
 
-Releasedatum: 2016-02-26
+Utgivningsdatum: 2016-02-26
 
 Detta är ändringsloggen för nästa utgåva av QGIS, version 2.14 ”Essen”. Essen stod värd för våra utvecklarträffar i oktober 2012 och 2014.
 
@@ -50,7 +50,7 @@ Projektfiler från tidigare QGIS-versioner behöver uppdateras för att återspe
 ![bild47](images/entries/74ddb567a30e840405ca83656e76dd6476d00226.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av Jürgen Fischer
-### Funktion: Zooma till objekt via högerklick i attributtabellen
+### Funktion: Zooma till objekt med högerklick i attributtabellen
 Du kan nu zooma till ett valfritt objekt direkt från attributtabellen utan att först markera det. Högerklicka och välj att zooma till objektet.
 
 ![bild48](images/entries/7a400f577a7d554f309297f8a1af05a61e448a27.png.400x300_q85_crop.webp)
@@ -66,10 +66,10 @@ Du kan nu zooma till ett valfritt objekt direkt från attributtabellen utan att 
 
 ### Funktion: Fler uttrycksvariabler
 Vid rendering blir följande nya variabler tillgängliga:
-- `@geometry_part_count`: Antal delar i den geometri som renderas (intressant för flerdelade objekt)
+- `@geometry_part_count`: Antal delar i den geometri som renderas (särskilt användbart för flerdelade objekt)
 - `@geometry_part_num`: Index för den geometridel som renderas, räknat från 1
 
-Dessa är användbara för att tillämpa olika stilar på olika delar av flerdelade objekt:
+Med dessa kan du tillämpa olika stilar på olika delar av flerdelade objekt:
 - `@map_extent_width`: Kartans aktuella bredd i kartenheter
 - `@map_extent_height`: Kartans aktuella höjd i kartenheter
 - `@map_extent_center`: Mittpunkten i den aktuella kartan, i kartenheter
@@ -85,11 +85,11 @@ Dessutom har variabler för operativsystemets miljö lagts till:
 Funktionen finansierades av Andreas Neumann (variablerna för operativsystem och användare)
 
 Funktionen utvecklades av Nyall Dawson och Matthias Kuhn
-### Funktion: Bättre kontroll över kartornas elementplacering
+### Funktion: Bättre kontroll över hur kartelement placeras
 I QGIS 2.14 går det att styra placeringen av norrpilar, skalstockar och upphovsrättsmeddelanden på den huvudsakliga kartduken mer exakt. Du kan ange elementens position med flera olika enheter, bland annat millimeter, pixlar och procent.
 
 ![bild50](images/entries/e2390ce8f4bc93ebf00228e1545b192315d2cb57.png.400x300_q85_crop.webp)
-### Funktion: Program för betald felrättning
+### Funktion: Program för finansierad felrättning
 Inför varje utgåva driver vi ett program för betald felrättning där vi finansierar utvecklare som kan rätta så många fel som möjligt. Vi har beslutat att börja redovisa arbetet med programmet i ändringsloggen. Observera att listan **inte är fullständig**.
 - Sandro Santilli: [PostGIS-anslutningen låser sig om du trycker på ”Set filter” när data läses in](http://hub.qgis.org/issues/13141)
 - Sandro Santilli: [db_manager kan inte läsa in raster från anslutningar utan angivet databasnamn](http://hub.qgis.org/issues/10600)
@@ -104,7 +104,7 @@ Inför varje utgåva driver vi ett program för betald felrättning där vi fina
 - Sandro Santilli: Överflöde i primärnyckeln vid negativa värden får QGIS att krascha vid redigering [#13958](http://hub.qgis.org/issues/13958) [#14262](http://hub.qgis.org/issues/14262)
 - Sandro Santilli: [Testet PyQgsPostgresProvider hänger sig om testdatabasen saknas](http://hub.qgis.org/issues/14269)
 - Sandro Santilli: [TestVectorLayerJoinBuffer hänger sig om databasen inte är tillgänglig](http://hub.qgis.org/issues/14308)
-- Nyall Dawson: [BLOCKERANDE: Krasch när lageregenskaper öppnas för ett vektorlager utan geometri](http://hub.qgis.org/issues/14116)
+- Nyall Dawson: [BLOCKERANDE fel: Krasch när lageregenskaper öppnas för ett vektorlager utan geometri](http://hub.qgis.org/issues/14116)
 - Nyall Dawson: Felaktig serverfiltrering för OGR-, Oracle- och SpatiaLite-lager
 - Nyall Dawson: [BLOCKERANDE: Fel vid digitalisering av polygoner i utvecklingsversionen](http://hub.qgis.org/issues/14117)
 - Nyall Dawson: [BLOCKERANDE: Värmekarta med uttryck ger segmenteringsfel](http://hub.qgis.org/issues/14127)
@@ -114,13 +114,13 @@ Inför varje utgåva driver vi ett program för betald felrättning där vi fina
 - Nyall Dawson: [BLOCKERANDE: Verktyget ”Merge Attributes” ändrar inte värden när de skrivs in](http://hub.qgis.org/issues/14146)
 - Nyall Dawson: [HÖG: Filtrering av teckenförklaringen efter innehåll fungerar inte när renderaren innehåller dubbla symboler](http://hub.qgis.org/issues/14131)
 - Nyall Dawson: Rätta fel som gör att renderaren inte fungerar efter konvertering till en regelbaserad renderare
-- Nyall Dawson: Rätta att den kategoriserade renderaren inte sparar ändringar av källsymbolen
+- Nyall Dawson: Rätta felet att den kategoriserade renderaren inte sparar ändringar av källsymbolen
 - Nyall Dawson: [HÖG: Undvik krasch i rasterkalkylatorn med mycket stora rasterdata](http://hub.qgis.org/issues/13336)
 - Nyall Dawson: [HÖG: Variabeln @value för en enkel symbols fyllningsfärg ändras felaktigt i datadefinierade uttryck](http://hub.qgis.org/issues/14148)
 - Nyall Dawson: [HÖG: Det går inte att redigera layoutens teckenförklaring när den är filtrerad](http://hub.qgis.org/issues/11459)
 - Nyall Dawson: [NORMAL: Inkonsekvent beteende när noder tas bort](http://hub.qgis.org/issues/14168)
 - Nyall Dawson: Rätta hanteringen av tidsvärden i attribut
-- Nyall Dawson: Rätta tabbordningen i dialogrutor
+- Nyall Dawson: Rätta ordningen vid tabbnavigering i dialogrutor
 - Nyall Dawson: [BLOCKERANDE: Krasch när flera filer läggs till från bläddrarpanelen](http://hub.qgis.org/issues/14223)
 - Nyall Dawson: [HÖG: Verktyget för att slå samman markerade objekt skadar data när kolumner är inställda på ”hidden”](http://hub.qgis.org/issues/14235)
 - Nyall Dawson: Hantera LongLong-fält korrekt i dialogrutan för sammanslagning av attribut
@@ -146,12 +146,12 @@ Inför varje utgåva driver vi ett program för betald felrättning där vi fina
 - Martin Dobias: BLOCKERANDE: Rätta markering och identifiering i SpatiaLite-vyer [#14232](http://hub.qgis.org/issues/14232) [#14233](http://hub.qgis.org/issues/14233)
 - Martin Dobias: [BLOCKERANDE: Rätta dra och släpp för SpatiaLite-tabeller](http://hub.qgis.org/issues/14237)
 - Jürgen Fischer: [Zoomning till lager fungerar felaktigt när lagret redigeras](http://hub.qgis.org/issues/3155)
-- Jürgen Fischer: [Hjälpvisarens process körs i bakgrunden trots att varken hjälpvisaren eller QGIS är öppet](http://hub.qgis.org/issues/8305)
+- Jürgen Fischer: [Hjälpvisarens process körs i bakgrunden trots att varken hjälpvisaren eller QGIS är öppna](http://hub.qgis.org/issues/8305)
 - Jürgen Fischer: [Sökvägen till Spatialindex inkluderingsfiler saknas i vissa komponenter](http://hub.qgis.org/issues/13197)
 - Jürgen Fischer: [Kompileringen misslyckas när qgsversion.h ska skapas](http://hub.qgis.org/issues/13680)
 - Jürgen Fischer: [Konfigurationen för redigeringswidgeten lagras två gånger](http://hub.qgis.org/issues/13960)
 - Jürgen Fischer: [Extra blanksteg i operatorn ”IS NOT” gör att uttrycket ger fel markering](http://hub.qgis.org/issues/13938)
-- Jürgen Fischer: [QGIS allokerar minne glupskt och kraschar när måttligt stora shapefiler redigeras med nodverktyget](http://hub.qgis.org/issues/13963)
+- Jürgen Fischer: [QGIS allokerar för mycket minne och kraschar när måttligt stora shapefiler redigeras med nodverktyget](http://hub.qgis.org/issues/13963)
 - Jürgen Fischer: [Fransk omprojektion använder ntf_r93.gsb (IGNF:LAMBE med flera)](http://hub.qgis.org/issues/14101)
 - Jürgen Fischer: [Digitalisering: ”Reuse last entered attribute values” bör inte skriva över primärnyckelkolumnen](http://hub.qgis.org/issues/14154)
 - Jürgen Fischer: [Problem i beskrivningen av Case-uttrycket](http://hub.qgis.org/issues/14189)
@@ -237,15 +237,15 @@ Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
 ## Bläddraren
 ### Funktion: Förbättringar av webbläsaren
 QGIS-bläddraren är en panel för filsystemet, OGC-webbtjänster och databasanslutningar. Därifrån kan du enkelt dra och släppa valfritt lager från dessa källor till kartduken eller fönstret för DB Manager. Två användbara förbättringar har lagts till i denna utgåva:
-- **Dölj valda sökvägar i webbläsarpanelen** – det förenklar listan över källor så att du kan fokusera på relevanta kataloger.
-- **Läs in projekt direkt från webbläsaren** – dra och släpp ett helt projekt på QGIS kartduk för att läsa in det.
+- **Dölj valda sökvägar i bläddrarpanelen** – det förenklar listan över källor så att du kan fokusera på relevanta kataloger.
+- **Läs in projekt direkt från bläddraren** – dra och släpp ett helt projekt på kartduken i QGIS för att läsa in det.
 
 ![bild30](images/entries/8479ec7c4077c9602d6eacdb11d518bd55922074.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av Nathan Woodrow
 ## Dataleverantörer
 ### Funktion: Cacha WMS-funktioner
-QGIS mellanlagrar nu WMS-anrop till `GetCapabilities` så att svarstiderna blir kortare nästa gång tjänsten används. Som standard är cacheperioden 24 timmar, men du kan ändra den på fliken `Network` i QGIS inställningsdialogruta.
+QGIS mellanlagrar nu WMS-anrop till `GetCapabilities` så att svarstiderna blir kortare nästa gång tjänsten används. Som standard är lagringstiden i cachen 24 timmar, men du kan ändra den på fliken `Network` i inställningsdialogrutan i QGIS.
 
 ![bild31](images/entries/743840449ddf09f45251e9710e9666cf4da86081.png.400x300_q85_crop.webp)
 
@@ -256,13 +256,13 @@ Leverantören för avgränsad text stöder nu böjda WKT-strängar, och minnesle
 ![bild32](images/entries/79f4b8256ab3507b192277c4f14d3bb04423dc52.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
-### Funktion: Bättre hantering av tids- och datum/tid-fält
+### Funktion: Bättre hantering av fält för tid och datum/tid
 QGIS 2.14 hanterar fälttyperna tid och datum/tid bättre, bland annat på följande sätt:
 - PostgreSQLs tidsstämpelfält hanteras korrekt
 - Uttrycksmotorn har nu fullt stöd för tidsfält
-- Uttrycksbyggaren visar nu beräknade förhandsresultat för datum, tid, datum/tid och intervall
+- Uttrycksbyggaren visar nu förhandsvisningar av beräkningsresultat för datum, tid, datum/tid och intervall
 - Tidsfält stöds fullt ut av PostgreSQL, MS SQL Server, tillfälliga arbetslager och vektorfillager vars format stöder dem
-- När lager sparas i vektorfiler bevaras tidsfälten om lagerformatet stöder dem (t.ex. MapInfo .tab-filer)
+- När lager sparas i vektorfiler bevaras tidsfälten om lagerformatet stöder dem (t.ex. MapInfo-filer med ändelsen .tab)
 
 ![bild33](images/entries/2511118cd31ca53892ef5764cf8e80d9491d131a.png.400x300_q85_crop.webp)
 
@@ -277,11 +277,11 @@ Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
 Ett nytt alternativ har införts för att aktivera transaktionsbaserad redigering.
 
 När alternativet är aktiverat
-- läggs alla lager från samma databas i en transaktionsgrupp
+- Alla lager från samma databas läggs i en transaktionsgrupp
 - sätts alla lager i redigeringsläge automatiskt när det första lagret i gruppen sätts i redigeringsläge
 - skickas ändringar av ett lager genast till databasen, så att utlösare och begränsningar kan tillämpas omedelbart
-- checkas ändringarna i alla lager in när ett lager i transaktionsgruppen checkas in (databastransaktion)
-- återställs alla lager när ett lager i transaktionsgruppen återställs (databastransaktion)
+- sparas ändringarna i alla lager när ändringarna i ett lager i transaktionsgruppen sparas (databastransaktion)
+- rullas ändringarna i alla lager tillbaka när ändringarna i ett lager i transaktionsgruppen rullas tillbaka (databastransaktion)
 
 Den här funktionen är för närvarande **experimentell**. Om du hittar problem kan du [rapportera dem](https://www.qgis.org/en/site/getinvolved/development/bugreporting.html).
 
@@ -292,8 +292,8 @@ Det här är för närvarande bara implementerat för PostgreSQL-databaser.
 Funktionen finansierades av [SIGE](http://www.sige.ch/)
 
 Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch, med utgångspunkt i arbete av Sourcepole](https://opengis.ch)
-### Funktion: PKI-autentisering för PostgreSQL-leverantören
-Möjligheten att använda QGIS autentiseringshanterare, som infördes i 2.12, har utökats till att omfatta PostGIS-leverantören. Du kan därmed ansluta till PostgreSQL med grundläggande autentisering eller PKI-autentisering och lagra inloggningsuppgifterna i QGIS-konfigurationen. Den nya autentiseringen för PostgreSQL-leverantören kan också användas i DB Manager.
+### Funktion: PKI-autentisering för PostgreSQL-datakällan
+Möjligheten att använda autentiseringshanteraren i QGIS, som infördes i 2.12, har utökats till att omfatta PostGIS-datakällan. Du kan därmed ansluta till PostgreSQL med grundläggande autentisering eller PKI-autentisering och lagra inloggningsuppgifterna i QGIS-konfigurationen. Den nya autentiseringen för PostgreSQL-leverantören kan också användas i DB Manager.
 
 ![bild36](images/entries/6e8f65042bd5981e585812ce2d957d0c6055ba3f.jpg.400x300_q85_crop.webp)
 
@@ -305,9 +305,9 @@ Dynamiska SQL-frågor kan nu användas på alla typer av vektorlager som QGIS ka
 
 För detta finns nu en ny typ av vektorlager som kallas ”virtuellt lager”. Du kan skapa ett virtuellt lager genom att definiera en fråga från andra lager i projektet, med stöd för aggregeringar och kopplingar. Det resulterande lagret är en levande, dynamisk vy av frågeresultatet, så alla ändringar i källagren återspeglas automatiskt och omedelbart i det virtuella lagret!
 
-SQL-dialekten som stöds är SQLite med Spatialite-funktioner. QGIS uttrycksfunktioner kan också användas i frågorna. Alla slags vektorlager kan nås i frågan, även flera lager från olika dataleverantörer så att du kan göra kopplingar.
+Den SQL-dialekt som stöds är SQLite med Spatialite-funktioner. Uttrycksfunktionerna i QGIS kan också användas i frågorna. Alla slags vektorlager kan nås i frågan, även flera lager från olika dataleverantörer så att du kan göra kopplingar.
 
-Stöd för virtuella lager har också lagts till i DB Manager och bearbetningsverktygslådan, där det nya verktyget Kör SQL finns.
+Stöd för virtuella lager har också lagts till i DB Manager och verktygslådan för bearbetning, där det nya verktyget Kör SQL finns.
 
 ![bild37](images/entries/58bc1a2fea31fe8d6ab70ff33c763c9ddac40ade.png.400x300_q85_crop.webp)
 
@@ -315,19 +315,19 @@ Funktionen finansierades av [MEDDE (Frankrikes ministerium för hållbar utveckl
 
 Funktionen utvecklades av [Hugo Mercier / Oslandia](http://oslandia.com)
 ### Funktion: Fler filändelser i filväljare för GDAL- och OGR-leverantörer
-För vektor- och rasterfiler använder QGIS biblioteket GDAL/OGR. Det innebär att nästan alla filformat som GDAL eller OGR kan öppna också kan öppnas direkt i QGIS. Hittills har vissa filändelser saknats i GDAL:s och OGR:s filväljare, vilket fått användare att tro att QGIS inte kunde öppna eller hantera dessa format. För att minska problemet har några nya ändelser lagts till i filväljarnas filter för GDAL och OGR:
+För vektor- och rasterfiler använder QGIS biblioteket GDAL/OGR. Det innebär att nästan alla filformat som GDAL eller OGR kan öppna också kan öppnas direkt i QGIS. Hittills har vissa filändelser saknats i GDAL:s och OGR:s filväljare, vilket fått användare att tro att QGIS inte kunde öppna eller hantera dessa format. För att minska problemet har några nya filändelser lagts till i filväljarnas filter för GDAL och OGR:
 
 **För vektorfiler:**
 - .thf för franskt fastighetsregisterformat (EDIGEO)
-- .ods för kalkylbladsformatet OpenDocument för LibreOffice
-- .xls för Microsoft Excel-format
-- .xlsx för Microsoft Excel Open XML-format
+- .ods för LibreOffices kalkylbladsformat OpenDocument
+- .xls för Microsoft Excel
+- .xlsx för Microsoft Excels Open XML-format
 - .xml för NAS-ALKIS-format
 - .map för WAsP-format
 - .pix för PCIDSK-format
 - .gtm och .gtz för GPSTrackMaker-format
 - .vfk för VFK-format
-- .osm and .pbf för OpenStreetMap-format
+- .osm och .pbf för OpenStreetMap-format
 - .sua för SUA-format
 - .txt för OpenAir-format
 - .xml för Planetary Data Systems TABLE-format
@@ -336,7 +336,7 @@ För vektor- och rasterfiler använder QGIS biblioteket GDAL/OGR. Det innebär a
 - .gen för ARCGEN
 - .sxf för Storage and eXchange Format
 - .pdf för geospatialt PDF-vektorformat
-- .sgy and .segy för SEG-Y-format
+- .sgy och .segy för SEG-Y-format
 - .seg, .seg1, .sp1, .uko, .ukooa för SEGUKOOA-format
 - .ovf för VRT-vektorformat
 - .kmz för komprimerat KML-format (KMZ)
@@ -353,7 +353,7 @@ Funktionen utvecklades av [Médéric Ribreux](https://medspx.fr)
 ### Funktion: Använd ST_RemoveRepeatedPoints för förenkling på serversidan med PostGIS 2.2 eller senare
 När du använder en instans av PostGIS 2.2 använder QGIS nu funktionen ST_RemoveRepeatedPoints i stället för ST_SnapToGrid för förenkling på serversidan, enligt [Paul Ramseys beskrivning](http://blog.cartodb.com/smaller-faster/).
 
-Metoden minskar antalet hörn i de geometrier som QGIS behöver hämta från servern. Det ökar renderingshastigheten och sparar bandbredd mellan QGIS och PostgreSQL-servern.
+Metoden minskar antalet hörn i de geometrier som QGIS behöver hämta från servern. Det ökar renderingshastigheten och minskar bandbreddsbehovet mellan QGIS och PostgreSQL-servern.
 
 ![bild39](images/entries/bea701efeedd257314f507dfb2689fbf95403095.png.400x300_q85_crop.webp)
 
@@ -374,7 +374,7 @@ Funktionen utvecklades av Jürgen Fischer
 ### Funktion: Geometritypen kan åsidosättas i dialogrutan Spara vektorlager som
 Du kan nu till exempel spara en tabell utan geometri med en geometrityp, så att du sedan kan lägga till geometrier manuellt på raderna. Tidigare krävdes tillfälliga kopplingar eller andra lösningar i QGIS för att göra detta.
 
-Dessutom har alternativ lagts till för att tvinga utdatafilen att använda flerdelad geometrityp eller inkludera en z-dimension.
+Dessutom har alternativ lagts till för att tvinga utdatafilen att använda flerdelad geometrityp eller inkludera en Z-dimension.
 
 ![bild42](images/entries/886630cb835b72865c5442a73a79b46cc5a7b60f.png.400x300_q85_crop.webp)
 
@@ -382,15 +382,15 @@ Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
 ### Funktion: Vektorsammanfogningar sparas nu i QLR-filer med lagerdefinitioner
 ### Funktion: Widget för externa resurser
 En ny formulärwidget finns nu. Den heter ”External resource” och ger mer fullständig hantering av attribut som lagrar filsökvägar. Här följer en sammanfattning av widgetens funktioner:
-- Du kan ange ett **filändelsefilter** som begränsar lagringen till vissa filformat. Om ett filter är inställt visar filväljaren bara filnamn som matchar filtret. Det går fortfarande att välja valfri fil genom att använda tecknet ”*” i sökfältet. Filtersyntaxen är densamma som för [Qt-widgeten QFileDialog::getOpenFileName](https://doc.qt.io/qt-4.8/qfiledialog.html#getOpenFileName).
+- Du kan ange ett **filter för filändelser** som begränsar lagringen till vissa filformat. Om ett filter är inställt visar filväljaren bara filnamn som matchar filtret. Det går fortfarande att välja valfri fil genom att använda tecknet ”*” i sökfältet. Filtersyntaxen är densamma som för [Qt-widgeten QFileDialog::getOpenFileName](https://doc.qt.io/qt-4.8/qfiledialog.html#getOpenFileName).
 - Du kan ange en **standardsökväg**. Varje gång en användare aktiverar widgeten öppnas filväljaren på standardsökvägen, om den är inställd. Om ingen standardsökväg har angetts används den senaste sökvägen som valts i en widget av typen ”External resource”. Om widgeten aldrig har använts öppnas filväljaren i projektets katalog.
 - Du kan ange att **relativa sökvägar ska lagras**. Då sparas bara den del av sökvägen som följer efter standardsökvägen, om en sådan finns, eller efter det aktuella projektets sökväg. Det är särskilt användbart när du vill spara långa sökvägar i attribut med begränsad längd, till exempel textattribut i shapefiler som är begränsade till 254 tecken, eller skapa självständiga arkiv med projekt- och datafiler för distribution.
 - En annan nyhet som gör widgeten enklare att använda är att **filsökvägar nu kan visas som hyperlänkar**. Om du klickar på länken öppnas filen direkt från QGIS. Du kan välja att visa hela sökvägen eller bara filnamnet. Filen öppnas med operativsystemets standardprogram för filformatet.
-- Du kan också **använda en URL i stället för en filsökväg**. Widgeten tolkar den som en URL och du kan öppna den länkade webbsidan direkt i din vanliga webbläsare.
+- Du kan också **använda en URL i stället för en filsökväg**. Widgeten tolkar den som en URL och du kan öppna den länkade webbsidan direkt i din standardwebbläsare.
 - Du kan välja att **lagra katalogsökvägar i stället för filsökvägar**.
 - Widgeten har en **inbyggd dokumentvisare**. Du kan visa bilder eller webbsidor direkt i QGIS. Filväljaren för dokumentvisaren har stöd för alla ovan nämnda alternativ.
 
-Mer information om konfigurationsalternativen finns i konfigurationsdialogrutans verktygstips.
+Mer information om konfigurationsalternativen finns i verktygstipsen i konfigurationsdialogrutan.
 
 Huvudsyftet med den nya widgeten är att rätta och förbättra de två befintliga widgetarna ”File name” och ”Photo” och ersätta dem med en gemensam widget. Tills vidare kan du fortfarande använda de gamla widgetarna, men de kommer att fasas ut och tas bort i QGIS 3.0. Vi rekommenderar att du redan nu går över till den nya widgeten ”External Resource”.
 
@@ -411,7 +411,7 @@ QGIS är inget databashanteringssystem.
 
 QGIS utgår från vissa antaganden om det underliggande databassystemet. I synnerhet
 - förutsätter det att den andra relationen har `ON DELETE CASCADE` eller en liknande åtgärd
-- det anger inte primärnyckeln när objekt läggs till. Användarna måste antingen instrueras att ange den manuellt eller, om värdet härleds av databasen, måste lagren vara i transaktionsläge
+- QGIS anger inte primärnyckeln när objekt läggs till. Användarna måste antingen instrueras att ange den manuellt eller, om värdet härleds av databasen, måste lagren vara i transaktionsläge
 
 ![bild44](images/entries/9f033883617b01432aae23c35be54070c1a9f5b3.png.400x300_q85_crop.webp)
 
@@ -427,8 +427,8 @@ Du kan nu ange bredd och färg på hjälplinjen som används vid digitalisering.
 Det nya spårningsverktyget för digitalisering är ett avancerat verktyg som låter dig digitalisera objekt i ett lager genom att följa objekt i ett annat.
 
 Spårningsverktyget
-- använder Dijkstras algoritm för kortaste väg för att hitta rutter som kan följas
-- kan följa rutter över flera separata objekt
+- använder Dijkstras algoritm för kortaste väg för att hitta sträckor som kan följas
+- kan följa sträckor över flera separata objekt
 - kan användas med verktygen för avancerad digitalisering (t.ex. omformning)
 - kan aktiveras och inaktiveras med **T** på tangentbordet under digitalisering
 - är snabbt och lätt att använda
@@ -442,13 +442,13 @@ Funktionen finansierades av The Royal Borough of Windsor and Maidenhead, Neath P
 Funktionen utvecklades av [Lutra Consulting](http://www.lutraconsulting.co.uk)
 ## Etikettering
 ### Funktion: Placeringsläget ”Cartographic” för punktetiketter
-I det här placeringsläget skapas förslag på punktetiketternas placering enligt idealiska kartografiska regler. Placeringarna prioriteras exempelvis i följande ordning:
+I det här placeringsläget skapas förslag på punktetiketternas placering enligt ideala kartografiska placeringsregler. Placeringarna prioriteras exempelvis i följande ordning:
 - uppe till höger
 - uppe till vänster
 - nere till höger
 - nere till vänster
-- mitten till höger
-- mitten till vänster
+- mitt till höger
+- mitt till vänster
 - upptill, något åt höger
 - nedtill, något åt vänster
 
@@ -478,7 +478,7 @@ Logiken har dessutom justerats så att följande gäller om två etiketter har s
 - Om de kommer från samma lager ritas en mindre etikett alltid ovanför en större
 - Om de kommer från olika lager ritas etiketterna i samma ordning som lagren (enligt ordningen i teckenförklaringen)
 
-Även diagrammens z-index kan anges, dock inte databaserat, så att ordningen mellan etiketter och diagram kan styras.
+Även diagrammens z-index kan anges, dock inte med datadefinierade värden, så att ordningen mellan etiketter och diagram kan styras.
 
 Observera att detta *INTE* gör det möjligt att rita etiketter under objekt från andra lager. Det styr bara ordningen i vilken etiketterna ritas ovanpå kartan.
 
@@ -496,8 +496,8 @@ Funktionen finansierades av staden Uster
 
 Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
 ## Lagerpanelen
-### Funktion: Klistra in en stil på flera lager
-Funktionen gör det möjligt att klistra in stilen från ett lager på en lagergrupp eller markerade lager.
+### Funktion: Klistra in en stil på flera lager eller alla lager i en grupp i teckenförklaringen
+Funktionen gör det möjligt att klistra in stilen från ett lager på alla lager i en grupp eller markerade lager.
 
 ![bild57](images/entries/63fd1bfff18a108796c400edf127367f30f93c4b.png.400x300_q85_crop.webp)
 
@@ -516,7 +516,7 @@ Funktionen utvecklades av [Hugo Mercier / Oslandia](http://oslandia.com)
 ### Funktion: Nya alternativ för att filtrera teckenförklaringen
 Det här inför två nya alternativ för att filtrera delar av teckenförklaringen.
 
-Det första, filtrering med uttryck, låter dig ange ett uttryck för att filtrera vilka objekt som ska visas i teckenförklaringen. Bara symboler med ett matchande objekt visas.
+Det första, filtrering med uttryck, låter dig ange ett uttryck för att filtrera vilka objekt som ska visas i teckenförklaringen. Bara symboler med ett objekt som matchar uttrycket visas.
 
 Det andra alternativet filtrerar layoutens teckenförklaring så att bara objekt inom den aktuella atlaspolygonen visas.
 
@@ -551,13 +551,13 @@ Funktionen utvecklades av Larry Shaffer
 - Vänder linjernas riktning.
 
 #### GDAL/OGR-geobearbetningsalgoritmer:
-- gdal2tiles: skapar en katalog med TMS-rutor, KML-filer och enkla webbläsare.
-- gdal_retile: delar om ett antal rutor och bygger vid behov rutindelade pyramidnivåer.
+- gdal2tiles: skapar en katalog med TMS-rutor, KML-filer och enkla webbvisare.
+- gdal_retile: delar om en uppsättning rutor och bygger vid behov rutindelade pyramidnivåer.
 
 ### Funktion: Enhetstester för kvalitetssäkring
 För att säkerställa bearbetningsmodulens långsiktiga stabilitet har ett nytt testramverk införts.
 
-Bearbetningens geoalgoritmer körs efter varje ändring i QGIS källkod och resultatet jämförs med en kontrolldatamängd för att säkerställa korrekt beteende. Det ger omedelbar återkoppling om möjliga regressioner.
+Bearbetningens geoalgoritmer körs efter varje ändring i källkoden till QGIS och resultatet jämförs med en kontrolldatamängd för att säkerställa korrekt beteende. Det ger omedelbar återkoppling om möjliga regressioner.
 
 Det går bra, och är önskvärt, att lägga till fler tester. Läs mer om [hur du kan bidra](https://www.opengis.ch/2016/02/04/increasing-the-stability-of-processing-algorithms/).
 
@@ -567,16 +567,16 @@ Funktionen finansierades av [QGIS-projektet](https://www.qgis.org)
 
 Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
 ### Funktion: Förbättrad verktygslåda
-Det förenklade gränssnittet har tagits bort och ett nytt, mer lättanvänt system för att hantera leverantörer har införts. Algoritmsökningen söker nu även hos leverantörer som inte är aktiva och föreslår att du aktiverar dem.
+Det förenklade gränssnittet har tagits bort och ett nytt, mer lättanvänt system för att hantera datakällor har införts. Algoritmsökningen söker nu även bland datakällor som inte är aktiva och föreslår att du aktiverar dem.
 
 ![bild64](images/entries/2a135d5384f592e77938c59c0563cc2d0f6c3ebf.jpg.400x300_q85_crop.webp)
 
 Funktionen finansierades av [Boundless Spatial](http://boundlessgeo.com/)
 
 Funktionen utvecklades av Víctor Olaya
-### Funktion: Batchprocesser kan sparas och hämtas senare
+### Funktion: Batchprocesser kan sparas och hämtas senare i gränssnittet för batchbearbetning
 ![bild65](images/entries/f8dec7fbc9e74dc3f4078f9710984d44b26c4fa3.jpg.400x300_q85_crop.webp)
-### Funktion: Mer informativ algoritmdialog
+### Funktion: Mer informativ dialogruta för algoritmer
 En kort beskrivning visas nu tillsammans med algoritmens parametrar, så att syftet med algoritmen blir lätt att förstå.
 
 Du kan också starta batchbearbetning från algoritmdialogrutan med knappen ”Kör som batchprocess…”.
@@ -617,18 +617,18 @@ Använd fliken ”Help” för varje v.net-algoritm i bearbetningsverktyget för
 
 Funktionen utvecklades av [Médéric Ribreux](https://medspx.fr)
 ## Programmerbarhet
-### Funktion: Omformad redigerare för uttrycksfunktioner
+### Funktion: Omformning av redigerare för uttrycksfunktioner
 Med automatisk lagring
 
 ![bild68](images/entries/b42e959476310932713777f75f5eced4826df20a.png.400x300_q85_crop.webp)
-### Funktion: Lagra Python-initieringskod i projektet
-Lägger till ett alternativ och en kodredigerare för att lagra Python-kod för formulärinitiering i projektet (och i databasen eftersom funktionen finns i stilavsnittet).
+### Funktion: Lagra initieringskod i Python i projektet
+Lägger till ett alternativ och en kodredigerare för att lagra Python-kod för att initiera formulär i projektet (och i databasen eftersom funktionen finns i stilavsnittet).
 
 ![bild69](images/entries/67bad1306d40aa9b32b64f4d025b77649ae2f775.png.400x300_q85_crop.webp)
 ### Funktion: Nya filter- och sorteringsalternativ för QgsFeatureRequest
-QgsFeatureRequest stöder nu en övre gräns för antalet objekt som returneras. I många fall skickas gränsen vidare till leverantören, vilket ger betydligt bättre prestanda när bara ett visst antal objekt behövs.
+QgsFeatureRequest stöder nu en övre gräns för antalet objekt som returneras. I många fall skickas gränsen vidare till datakällan, vilket ger betydligt bättre prestanda när bara ett visst antal objekt behövs.
 
-Dessutom kan du nu ange ordningen för de returnerade objekten i QgsFeatureRequest. Även här delegeras sorteringen ofta till leverantören så att den utförs på serversidan för bästa prestanda.
+Dessutom kan du nu ange ordningen för de returnerade objekten i QgsFeatureRequest. Även här delegeras sorteringen ofta till datakällan så att den utförs på serversidan för bästa prestanda.
 
 ![bild70](images/entries/6e136c8a4bdf4361b9307f88175369b62d4648d6.png.400x300_q85_crop.webp)
 ### Funktion: Alternativ för Python-kod i anpassade objektformulär
@@ -637,7 +637,7 @@ Funktionen lägger till fler alternativ för anpassad Python-kod i objektformul�
 - läs in från miljön (dvs. en insticksmodul eller en Python-initieringsfunktion)
 - ange koden direkt i en inmatningswidget (nytt alternativ)
 
-Konfigurationsalternativen, inklusive den egna Python-kod som anges i dialogrutan, lagras i projektet och i stilinställningarna för QML. De kan också exporteras till och återställas från en databas.
+Konfigurationsalternativen, inklusive den egna Python-koden som anges i dialogrutan, lagras i projektet och i stilinställningarna för QML. De kan också exporteras till och återställas från en databas.
 
 ![bild71](images/entries/65e82ab529ee1287c631712127e1ac75f78d05c6.png.400x300_q85_crop.webp)
 
@@ -662,7 +662,7 @@ Funktionen utvecklades av [Alessandro Pasotti (ItOpen)](http://www.itopen.it)
   ger ett gränssnitt för att ändra en QgsFeatureRequest direkt och lägga till filter i begäran
 - [QgsTracer](https://qgis.org/api/classQgsTracer.html) – skapar grafer och söker efter kortaste vägar för vektorlager
 - [QgsTransactionGroup](https://qgis.org/api/classQgsTransactionGroup.html)
-  - gränssnitt för att gruppera lager i enskilda redigeringstransaktioner
+  - gränssnitt för att gruppera lager i gemensamma redigeringstransaktioner
 - [QgsUnitTypes](https://qgis.org/api/classQgsUnitTypes.html) – hjälpfunktioner för olika enhetstyper och omräkning mellan enheter, till exempel avstånds- och areaenheter
 - [QgsVirtualLayerDefinition](https://qgis.org/api/classQgsVirtualLayerDefinition.html)
   - klass för att hantera definitioner av virtuella lager
@@ -672,7 +672,7 @@ Funktionen utvecklades av [Alessandro Pasotti (ItOpen)](http://www.itopen.it)
 - [QgsGeometryGeneratorSymbolLayerV2](https://qgis.org/api/classQgsGeometryGeneratorSymbolLayerV2.html)
   - symbollager för geometrigenerering
 - [QgsFeatureRequest.OrderByClause](https://qgis.org/api/classQgsFeatureRequest_1_1OrderByClause.html)
-  - klass för att ange sorteringsordning för fält i objektbegäranden
+  - klass för att ange sorteringsordning för fält i objektförfrågningar
 - [QgsFeatureRequest.OrderBy](https://qgis.org/api/classQgsFeatureRequest_1_1OrderBy.html)
   - prioriterad lista med sorteringsvillkor
 
@@ -680,7 +680,7 @@ Funktionen utvecklades av [Alessandro Pasotti (ItOpen)](http://www.itopen.it)
 #### Återanvändbara widgetar:
 - [QgsExternalResourceWidget](https://qgis.org/api/classQgsExternalResourceWidget.html)
   
-  – widget som visar en filsökväg med en knapp för dialogrutan ”open file” och vid behov visar bilder eller HTML-filer
+  – widget som visar en filsökväg med en knapp för dialogrutan ”Öppna fil” och vid behov visar bilder eller HTML-filer
 - [QgsFileWidget](https://qgis.org/api/classQgsFileWidget.html) – widget för att välja en fil eller katalog
 - [QgsLegendFilterButton](https://qgis.org/api/classQgsLegendFilterButton.html)
   
@@ -703,7 +703,7 @@ Funktionen utvecklades av [Alessandro Pasotti (ItOpen)](http://www.itopen.it)
 
 ## QGIS Server
 ### Funktion: Parametern STARTINDEX i WFS GetFeature-begäran
-`STARTINDEX` är standard i WFS 2.0, men en utökning för WFS 1.0 som implementerats i QGIS Server.
+`STARTINDEX` är standard i WFS 2.0, men en utökning för WFS 1.0 som har implementerats i QGIS Server.
 
 Med `STARTINDEX` kan du hoppa över vissa objekt i resultatet. Tillsammans med `MAXFEATURES` gör det att du kan bläddra sida för sida i resultaten från WFS GetFeature. Observera att `STARTINDEX=0` betyder att du börjar med det första objektet utan att hoppa över något.
 
@@ -716,7 +716,7 @@ Den här funktionen kräver en virtuell X-server.
 ![bild72](images/entries/95f13aa3a1f4cb4ca8cbf7ce30e6bb278e6b9cd8.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [3Liz](http://3liz.com)
-### Funktion: Alternativ för att undvika renderingsartefakter vid rutkanter
+### Funktion: Alternativ för att undvika renderingsartefakter längs rutornas kanter
 ![bild73](images/entries/1ded32aa2bb962fde1b9f00b891b2a04406be621.png.400x300_q85_crop.webp)
 ### Funktion: Konfigurationskontroll i projektegenskaperna
 För att underlätta konfigurationen av projekt för QGIS Server har en ny konfigurationskontroll lagts till i projektegenskaperna.
@@ -735,7 +735,7 @@ Funktionen utvecklades av [3Liz](http://3liz.com)
 I projektegenskaperna kan du:
 - aktivera INSPIRE-funktioner
 - välja tjänstens språk bland 24 officiella EU-språk och 5 regionala språk
-- välja scenario för tjänstens metadata och ange deras parametrar
+- välja scenario för tjänstens metadata och ange dess parametrar
 
 WMS 1.3.0-funktionsbeskrivningen återspeglar INSPIRE-konfigurationen.
 
@@ -745,14 +745,14 @@ Funktionen utvecklades av [3Liz](http://3liz.com)
 ### Funktion: Lägg till kortnamn för lager, grupper och projekt
 Flera element har både ett **Name** och en **Title**. Namnet är en textsträng som används för kommunikation mellan maskiner, medan titeln är avsedd för människor. En datamängd kan till exempel ha den beskrivande titeln *Maximum Atmospheric Temperature* och begäras med det förkortade namnet *ATMAX*.
 
-Användare kan redan ange en titel för lager och projekt. Namnet för webbtjänster (OWS) (WMS, WFS, WCS), bygger på namnet i lagerträdet. Det namnet fungerar mer som en etikett för människor än som ett namn för kommunikation mellan maskiner.
+Användare kan redan ange en titel för lager och projekt. Namnet för webbtjänster (OWS: WMS, WFS, WCS) bygger på namnet i lagerträdet. Det namnet fungerar mer som en etikett för människor än som ett namn för kommunikation mellan maskiner.
 
-För att användare ska kunna ange namn som en textsträng för maskin-till-maskin-kommunikation lägger funktionen till:
+För att användare ska kunna ange namn som en textsträng för kommunikation mellan maskiner lägger funktionen till:
 - textrutor för kortnamn i lageregenskaperna
 - dialogrutan WMS-data för grupper i lagerträdet (kortnamn, titel, sammanfattning)
 - textrutor för kortnamn i projektegenskaperna
 - en validerare med reguljärt uttryck `^[A-Za-z][A-Za-z0-9._-]*` för kortnamnsfältet, tillgänglig via en statisk metod
-- lägg till ett TreeName-element i fullProjectSettings
+- lägg till ett TreeName-element i `fullProjectSettings`
 
 Om ett kortnamn har angetts för lager, grupper och projekt använder QGIS Server det som lagernamn.
 
@@ -791,14 +791,14 @@ Eftersom varje del av systemet bygger på QGIS interna motor för rendering och 
 - Matthias Kuhn på [OPENGIS.ch](https://opengis.ch)
 
 **Funktionen finansierades av**:
-- Regional Council of Picardy
+- Regionala rådet i Picardie
 - ADUGA
 - Ville de Nyon
 - Wetu GIT cc
 
 ![bild79](images/entries/8d66f8838011e7bc8fae540d56bf9ef6db20db68.jpg.400x300_q85_crop.webp)
 ### Funktion: Ange renderingsordning för objekt
-När objekt behöver renderas i en viss ordning kan du ange den med ett valfritt uttryck.
+När objekt behöver renderas i en viss ordning kan du ange ordningen med ett valfritt uttryck.
 
 Du kan konfigurera detta i lagrets symbolikinställningar med ett enkelt fält eller ett komplext uttryck.
 
@@ -808,11 +808,11 @@ Om möjligt skickas begäran till databasen. Det beror på uttryckets komplexite
 
 2,5D-renderaren använder detta för att rendera objekt utifrån deras avstånd från ”kameran”.
 
-Detta är också tillgängligt för insticksmoduler:
+Detta är också tillgängligt för insticksmodulerna:
 
     layer.getFeatures( QgsFeatureRequest().setOrderBy( 'name' ) ) -- alphabetical by name
     
-**Funktionen utvecklades av**: Matthias Kuhn på [OPENGIS.ch](https://opengis.ch) **Funktionen finansierades av**: Regional Council of Picardy, ADUGA, Ville de Nyon, Wetu GIT cc
+**Funktionen utvecklades av**: Matthias Kuhn på [OPENGIS.ch](https://opengis.ch) **Funktionen finansierades av**: Regionala rådet i Picardie, ADUGA, Ville de Nyon, Wetu GIT cc
 
 ![bild80](images/entries/e06cf21a35e070a28ce5b3b98c92f2fb1c1b881d.png.400x300_q85_crop.webp)
 
@@ -836,7 +836,7 @@ Olika symbollager kan innehålla olika geometrigeneratorer, så att flera versio
 
 ![bild81](images/entries/b06b6bc93644c051c13de162b45d9486b7af769a.png.400x300_q85_crop.webp)
 
-Funktionen finansierades av Regional Council of Picardy, ADUGA, Ville de Nyon och Wetu GIT cc
+Funktionen finansierades av Regionala rådet i Picardie, ADUGA, Ville de Nyon och Wetu GIT cc
 
 Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
 ## Användargränssnitt
@@ -844,14 +844,14 @@ Funktionen utvecklades av [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
 Nu finns ett alternativ för att läsa in attributen på nytt i attributtabellen.
 
 ![bild82](images/entries/4623399cb1f63e2c6fa80c72a6aea17b6c63bb3e.png.400x300_q85_crop.webp)
-### Funktion: Ange färger för renderare och klassymboler direkt i teckenförklaringens snabbmeny
+### Funktion: Ange färger för renderaren och klassymbolerna direkt i teckenförklaringens snabbmeny
 Menyn visar ett färghjul där du kan redigera en symbols färg direkt utan att öppna någon dialogruta!
 
 ![bild83](images/entries/3159457a414ea61f8f40659af5c9561882a44fe1.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Nyall Dawson](http://nyalldawson.net)
 ### Funktion: Redigera symboler i teckenförklaringen direkt från lagerträdet
-En ny post, ”edit symbol”, läggs till i snabbmenyn för en underordnad post i renderarens teckenförklaring, till exempel en kategori i en kategoriserad renderare. När du väljer den öppnas en symbolredigerare där du kan redigera klassens symbol direkt. Det går mycket snabbare än att öppna lageregenskaperna och gå till stilfliken. Du kan också dubbelklicka på en underordnad post för att genast öppna symbolredigeraren.
+En ny post, ”Redigera symbol”, läggs till i snabbmenyn för en underordnad post i renderarens teckenförklaring, till exempel en kategori i en kategoriserad renderare. När du väljer den öppnas en symbolredigerare där du kan redigera klassens symbol direkt. Det går mycket snabbare än att öppna lageregenskaperna och gå till stilfliken. Du kan också dubbelklicka på en underordnad post för att genast öppna symbolredigeraren.
 
 ![bild84](images/entries/e7b2447e329507f0b27e855111ffa038b1ccc353.png.400x300_q85_crop.webp)
 

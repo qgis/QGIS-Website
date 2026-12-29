@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 november 2010</span>
+  <span>1 november 2010</span>
 </p>
 
 Associação Leonel Trindade – Sociedade de História Natural (ALT-SHN) är en ideell institution med huvudkontor i Torres Vedras i Portugal som är specialiserad på paleontologi. Den förvaltar en stor fossilsamling, främst från yngre jura. En viktig uppgift är att bedöma det geografiska sammanhanget för fyndplatserna, hundratals platser med tusentals olika exemplar.
@@ -30,7 +30,7 @@ Associação Leonel Trindade – Sociedade de História Natural (ALT-SHN) är en
 - Skapa en geografisk databas för all information och påbörja inventeringen.
 
 ## Programvara vi använde
-QGIS var projektets huvudsakliga program. Data importerades direkt till QGIS och redigerades och bearbetades för att ge önskade resultat. GRASS-gränssnittet i QGIS gjorde det möjligt att utföra komplexa rumsliga rasteranalyser för den riskmodell som behövdes vid planering av fältarbete och framtida prospektering. Vi kunde också importera PostGIS-lager och visa dem i QGIS.
+QGIS var projektets huvudsakliga program. Data importerades direkt till QGIS och redigerades och bearbetades för att ge önskade resultat. GRASS-insticksmodulen i QGIS gjorde det möjligt att utföra komplexa rumsliga rasteranalyser för den riskmodell som behövdes vid planering av fältarbete och framtida prospektering. Vi kunde också importera PostGIS-lager och visa dem i QGIS.
 
 <figure>
 <img src="../images/portugal_torres2.jpg" class="align-right" alt="portugal_torres2.jpg" />
@@ -38,7 +38,7 @@ QGIS var projektets huvudsakliga program. Data importerades direkt till QGIS och
 </figure>
 
 
-Stödet för flera plattformar talade också för QGIS. Institutionen har tre anläggningar med olika system, Mac, Windows och Linux. Det är därför mycket viktigt att vi fritt kan installera programmet på valfri dator och slipper vara bundna till en viss dator.
+Stödet för flera plattformar talade också för QGIS. Institutionen har tre anläggningar med olika system, macOS, Windows och Linux. Det är därför mycket viktigt att vi fritt kan installera programmet på valfri dator och slipper vara bundna till en viss dator.
 
 <figure>
 <img src="../images/portugal_torres3.jpg" class="align-right" alt="portugal_torres3.jpg" />

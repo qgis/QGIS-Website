@@ -3,13 +3,13 @@ draft: 'true'
 
 ---
 # Kartläggning av livsmiljöer och fågelfauna i Amurum Forest Reserve i Nigeria med QGIS
-Amurumskogens reservat ligger nära staden Jos i delstaten Plateau i Nigeria. Det inrättades tillsammans med A.P. Leventis Ornithological Research Institute (APLORI) för naturvård, utbildning och forskning. APLORI finns vid zoologiska institutionen vid University of Jos. Varje år får omkring åtta motiverade studenter från hela Nigeria utbildning i bevarandebiologi, statistik med R och sedan 2011 även GIS. Under två veckor i december 2011 studerade vi grundläggande GIS-begrepp och tillämpade dem i QGIS för olika naturvårdsändamål.
+Skogsreservatet Amurum ligger nära staden Jos i delstaten Plateau i Nigeria. Det inrättades tillsammans med A.P. Leventis Ornithological Research Institute (APLORI) för naturvård, utbildning och forskning. APLORI finns vid zoologiska institutionen vid University of Jos. Varje år får omkring åtta motiverade studenter från hela Nigeria utbildning i bevarandebiologi, statistik med R och sedan 2011 även GIS. Under två veckor i december 2011 studerade vi grundläggande GIS-begrepp och tillämpade dem i QGIS för olika naturvårdsändamål.
 
 ![Utbildningsgrupp](./images/nigeria_jos1.jpg){.align-right}
 ## Kartläggning av höjd, terrängskuggning, lutning och livsmiljöer
 1) Kartläggning av höjd och fältkontroll: Vi hämtade kostnadsfria höjddata från NASA:s Shuttle Radar Topographic Mission (SRTM) för området kring Amurum. Information om den globala höjddatabasen finns här: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>.
 2) Med GdalTools slogs de ursprungliga dataseten samman och ett mindre område kring reservatet klipptes ut för att hålla rasterfilerna små. Med GPS mätte vi höjden på flera platser i reservatet.
-3) Höjderna i SRTM-datasetet stämde överlag väl med GPS-mätningarna. Med terrängmodellerna i GdalTools beräknades terrängskuggning och lutning för området. Dessa variabler är ekologiskt viktiga eftersom de har stark koppling till typen av livsmiljö.
+3) Höjderna i SRTM-datamängden stämde överlag väl med GPS-mätningarna. Med terrängmodellerna i GdalTools beräknades terrängskuggning och lutning för området. Dessa variabler är ekologiskt viktiga eftersom de har stark koppling till typen av livsmiljö.
 
 ![Skärmbild från QGIS](./images/nigeria_jos2.jpg){.align-right}
 4) För att få en mer lättläst karta interpolerade vi den ursprungliga, utklippta höjdkartan till högre upplösning. Vi använde skevningsverktyget i GdalTools. Med verktyget för höjdkurvor fick vi jämna kurvor.

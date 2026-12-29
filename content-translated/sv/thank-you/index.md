@@ -35,7 +35,7 @@ Projektet är resultatet av stora gemensamma insatser från många medlemmar som
 
 Oavsett om du väljer att donera eller inte hoppas vi att du har glädje av att använda det vi har skapat. Vi uppmuntrar dig att dela din nedladdade kopia så att fler kan få nytta av den.
 
-Våra allra bästa hälsningar!
+Med våra allra bästa hälsningar!
 
 {{<rich-content-end >}}
 
@@ -67,7 +67,7 @@ Om du har frågor när du börjar använda QGIS kan du läsa vår fullständiga 
 
 {{<rich-box-end >}}
 ## Vad händer nu?
-För test- och inlärningssyften finns [en exempeldataset](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
+För test- och inlärningssyften finns [en exempeldatauppsättning](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
 
 Du kan också titta på fallstudierna. Där finns många inspirerande berättelser.
 

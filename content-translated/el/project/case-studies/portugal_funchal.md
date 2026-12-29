@@ -48,7 +48,7 @@ The idea of creating a website: <http://www.sig-na-jaime-moniz.webnode.pt> impli
 
 ## Conclusion
 In a flashback analysis of the whole process, I feel that the idea of using QGIS, as a tool, to accomplish some teaching purposes, was an excellent choice. At first, its use involved a lot of expectation. I had never used GIS before and, therefore, I was learning and teaching at the same time. The fact that the GIS turned out to be extremely user friendly together, with the information available online, was a blessing for me. Moreover, the school did not have to pay for another software license nor it was dependent on license renewals, which substantially improved the teaching quality, without any extra expenses. At present, students use QGIS almost on their own to accomplish their different work plans. I hope the final result shows the amount of effort involved in the whole learning process.
-## References
+## Αναφορές
 - <http://sitio.dgidc.min-edu.pt>
 - <http://www.sres.pt/?page=drgc_loc_atend&separador=6&buttons=1>
 - <http://www.sig-na-jaime-moniz.webnode.pt>

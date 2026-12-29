@@ -18,10 +18,10 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 juli 2012</span>
+  <span>1 juli 2012</span>
 </p>
 
-Den iberiska vargen är en underart av vargen som bara finns i norra Portugal och Spanien, med små isolerade grupper söder om floden Douro. Under förra århundradet minskade stammen kraftigt. Arten betraktas som sårbar i Spanien och hotad i Portugal. I dag finns bara omkring 300 vargar i Portugal till följd av förföljelse samt förstörelse och fragmentering av livsmiljöerna.
+Den iberiska vargen är en underart av gråvargen som bara finns i norra Portugal och Spanien, med små isolerade grupper söder om floden Douro. Under förra århundradet minskade stammen kraftigt. Arten betraktas som sårbar i Spanien och hotad i Portugal. I dag finns bara omkring 300 vargar i Portugal till följd av förföljelse samt förstörelse och fragmentering av livsmiljöerna.
 
 <figure>
 <img src="../images/portugal_ribeira1.png" class="align-right" alt="portugal_ribeira1.png" />
@@ -43,7 +43,7 @@ För att modellera de ekologiska korridorerna använde vi QGIS tillsammans med G
 - r.slope.aspect.slope i GRASS: beräknar lutningen från höjdmodellen
 - r.mapcalculator i GRASS: utför enkel kartalgebra
 - r.cost.coord i GRASS för att skapa ett raster över den sammanlagda kostnaden för att förflytta sig mellan geografiska platser i ett inraster vars cellvärden anger kostnaden.
-- r.drain i GRASS: följer ett flöde genom en höjdmodell på ett raster, det som används för att skapa korridorerna
+- r.drain i GRASS: följer ett flöde genom en höjdmodell på ett raster som används för att skapa korridorerna
 
 Arbetet gav en karta över möjliga ekologiska korridorer för varg i kommunen Ribeira de Pena. Kommunens handläggare bör ta hänsyn till dessa områden när de planerar bevarandeåtgärder. Korridorerna är mycket viktiga eftersom de kan förena de sårbara vargflockarna i Vila Real i söder med flockarna längre norrut, som hänger samman med de betydligt stabilare bestånden i Peneda-Gerês och Spanien. Särskilt viktiga är korridorer som korsar bebyggelse, små byar, städer och vägar. Dessa områden måste betraktas som kritiska för vargens bevarande och lämpliga åtgärder vidtas.
 

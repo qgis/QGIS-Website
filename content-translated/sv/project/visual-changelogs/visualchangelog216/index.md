@@ -14,7 +14,7 @@ type: visual-changelog
 
 Releasedatum: 2016-07-08
 
-Detta är loggen för nästa utgåva av QGIS, version 2.16.0 ”Nødebo”. Department of Geoscience and Natural Resource Management och Forest and Landscape College i Nødebo stod värdar för den första internationella QGIS-konferensen och utvecklarträffen i maj 2015.
+Detta är loggen för nästa utgåva av QGIS, version 2.16.0 ”Nødebo”. Department of Geoscience and Natural Resource Management och Forest and Landscape College i Nødebo stod som värdar för den första internationella QGIS-konferensen och utvecklarträffen i maj 2015.
 
 **Det här är ingen långtidsversion**
 
@@ -34,7 +34,7 @@ Så uttalas Nødebo ...
 
 Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete eller finansierar andra som gör det. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-QGIS får stöd av givare och sponsorer. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell sponsor för projektet kan du läsa mer på [vår sponsorsida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Genom att sponsra QGIS hjälper du oss att finansiera våra utvecklarträffar var sjätte månad, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över nuvarande sponsorer. Ett varmt tack till alla våra sponsorer!
+QGIS får stöd av givare och sponsorer. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med såväl stora som små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell sponsor för projektet kan du läsa mer på [vår sponsorsida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Genom att sponsra QGIS hjälper du oss att finansiera våra utvecklarträffar var sjätte månad, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över nuvarande sponsorer. Ett varmt tack till alla våra sponsorer!
 
 QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten. Om du kan stödja QGIS kan du [![Donera här](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://qgis.org/en/site/getinvolved/donations.html).
 
@@ -57,13 +57,13 @@ När du skapar ett geografiskt bokmärke kan du nu välja att lagra det i det ak
 
 Funktionen utvecklades av [Stéphane Brunner](http://www.camptocamp.com/)
 ### Funktion: Stöd för GNSS-meddelanden av typen GNRMC
-QGIS kan nu hantera GLONASS-satellitdata (\$GN\* rader) för att få en mer exakt position från externa GPS/GNSS-mottagare.
+QGIS kan nu hantera GLONASS-satellitdata (rader av typen \$GN\*) för att ge en mer exakt position från externa GPS/GNSS-mottagare.
 
 ![bild97](images/entries/9d13c0c632da1e70199f035ce5a186c018da2cef.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av Ondřej Fibich
 ### Funktion: Klistra in GeoJSON-objekt direkt i QGIS
-QGIS urklippshanterare kan nu tolka många fler textformat, inklusive direkt stöd för GeoJSON-objektsamlingar. Du kan kopiera GeoJSON-strängar och klistra in dem direkt i QGIS, där de automatiskt omvandlas till QGIS-objekt och geometrier.
+Urklippshanteraren i QGIS kan nu tolka många fler textformat, inklusive direkt stöd för GeoJSON-objektsamlingar. Du kan kopiera GeoJSON-strängar och klistra in dem direkt i QGIS, där de automatiskt omvandlas till QGIS-objekt och geometrier.
 
 ![bild98](images/entries/b649df59dc031b26896e9bba2e20c8380081b741.gif)
 
@@ -122,8 +122,8 @@ I tidigare QGIS-versioner öppnades attributdialogrutan alltid i tabellvyn. Nu k
 ![bild44](images/entries/53f72a9cf1bf32d73eb5174c37e54c60002b9707.gif)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Förbättrade kalendrar
-Dagens datum markeras nu i kalenderns popup-widgetar, vilket gör det lättare att välja ett datum i förhållande till dagens datum.
+### Funktion: Förbättrade popupfönster för kalendrar
+Dagens datum markeras nu i kalendrarnas popupfönster, vilket gör det lättare att välja ett datum i förhållande till dagens datum.
 
 ![bild45](images/entries/83b0414698c309c7afacb9da1b01370cff94497d.gif)
 
@@ -152,13 +152,13 @@ Beteendet hos kartans markeringsverktyg har förfinats på följande sätt:
 När du klickar och drar för att markera:
 - håll ned `Skift` = lägg till i markeringen
 - håll ned `Ctrl` = ta bort från markeringen
-- håll ned `Ctrl+Skift` = ta fram snittet med den aktuella markeringen
+- håll ned `Ctrl+Skift` = markera överlappningen med den aktuella markeringen
 - håll ned `Alt` (kan också användas med `Skift`/`Ctrl`) = växla från läget ”skär” till ”innehåller helt”
 
 När du markerar med ett enda klick:
 - håll ned `Skift` eller `Ctrl` = växla objektets markering (lägg till det i eller ta bort det från markeringen)
 
-Ändringen gör kartdukens beteende enhetligt med andra designprogram och med utskriftslayouten.
+Ändringen gör kartdukens beteende mer likt beteendet i andra designprogram och med utskriftslayouten.
 
 ![bild49](images/entries/4688ab87c97f9c773a62e3c1d5ceaa615cab8b0e.gif)
 
@@ -171,7 +171,7 @@ Dokumentationsteamet har arbetat hårt med tre QGIS-utgåvor, 2.10, 2.12 och 2.1
 
 Om du tycker att någon funktion saknas i dokumentationen får du gärna skapa ett nytt ärende, skriva en kort beskrivning eller, ännu hellre, skicka in ett bidrag.
 
-Dokumentationsteamet har också arbetat med att förbättra dokumentationsriktlinjerna för att göra det enklare för nya dokumentationsförfattare att bidra och för översättare att arbeta.
+Dokumentationsteamet har också arbetat med att förbättra riktlinjerna för dokumentation för att göra det enklare för nya dokumentationsförfattare att bidra och för översättare att arbeta.
 
 Dokumentationsteamet kommer nu att arbeta intensivt under de kommande månaderna med att dokumentera den aktuella stabila utgåvan av QGIS (2.16).
 
@@ -232,20 +232,20 @@ Det här är en praktisk genväg för lager där du bara vill visa etiketter ell
 ![bild56](images/entries/4e02691b64446f5a36f4faf3cc4906726cf57aad.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Mer kontroll över rendering av centroidmarkörer
+### Funktion: Mer kontroll över rendering av centroidpunkter i fyllningssymboler
 Ett alternativ har lagts till för att styra om markören ritas på alla delar eller en enda del av flerdelade objekt.
 
 ![bild57](images/entries/1a5e1daeefff5beb028c3230fffd86624974acea.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](http://imhere-asia.com/)
-### Funktion: Konturinställning för teckenmarkörsymboler
+### Funktion: Konturinställning för markörsymboler av teckensnittstecken
 Teckensnittsmarkörer kan nu ha en kontur. Genom att ange en konturfärg kan du göra symbolerna tydligare. Tecken från teckensnitt med emojistöd fungerar bra som markörer med en tjock kontur.
 
 ![bild58](images/entries/be266e3dace9cc7011bfea6bab34ee8e4ade414e.jpeg.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](http://imhere-asia.com/)
 ### Funktion: Styr konturernas sammanfogning för enkla markörer, ellipsmarkörer och teckenmarkörer
-Du kan nu ändra sammanfogningsstilen för konturer hos enkla markörer, ellipsmarkörer och teckenmarkörer för att finjustera symbologin.
+Du kan nu ändra sammanfogningsstilen för konturer hos enkla markörer, ellipsmarkörer och markörer av teckensnittstecken för att finjustera symbologin.
 
 ![bild59](images/entries/c6b3a2f051a8c4e3f82c5cb6a995ae150acccb4b.png.400x300_q85_crop.webp)
 
@@ -271,7 +271,7 @@ I tidigare QGIS-versioner kunde du inte använda kartverktygen för etikettering
 Funktionen utvecklades av Martin Dobias
 ## Diagram
 ### Funktion: Poster för diagramstorlek i teckenförklaringen
-En ny flik, ”legend”, har lagts till i diagramegenskaperna. Där kan du aktivera eller inaktivera både den befintliga attributförklaringen och den nya storleksförklaringen. Storleksförklaringen har en konfigurerbar markörsymbol.
+En ny flik, ”Teckenförklaring”, har lagts till i diagramegenskaperna. Där kan du aktivera eller inaktivera både den befintliga attributförklaringen och den nya storleksförklaringen. Storleksförklaringen har en konfigurerbar markörsymbol.
 
 ![bild63](images/entries/eb51ab12f096acf0422786510fc15324060fe9e1.png.400x300_q85_crop.webp)
 
@@ -287,7 +287,7 @@ Funktionen utvecklades av [Mathieu Pellerin](http://imhere-asia.com/)
 ### Funktion: Diagram fungerar som etiketter och kan hanteras från verktygsfältet
 Tidigare fanns ett verktygsfält för etiketter där du kunde:
 - ange etikettalternativ för det aktuella lagrets etiketter
-- markera fastnålade etiketter. Markeringen är grön i redigerbara lager och annars blå.
+- framhäva fastnålade etiketter. Framhävningen är grön i redigerbara lager och annars blå.
 - nåla fast eller lossa etiketter
 - flytta, visa och dölja etiketter
 
@@ -311,12 +311,12 @@ Du kan välja vilken algoritm som används när förenkling på klientsidan rita
 
 Funktionen utvecklades av [Alvaro Huarte](https://es.linkedin.com/in/alvarohuarte)
 ### Funktion: Kvantilbaserad klassificering för rasterlager
-Alternativet finns i dialogrutan för klassificeringens `läge` för enfärgspseudofärgsraster med ett band.
+Alternativet finns i dialogrutan för klassificeringens `läge` för pseudofärgsrenderade raster med ett band.
 
 ![bild67](images/entries/844d12273c1d3d42e5f1b20367e92bc1144b77fe.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av Piers Titus van der Torren
-### Funktion: Direktuppdaterad terrängskuggningsrenderare
+### Funktion: Terrängskuggning i realtid
 QGIS 2.16 har en ny rasterrenderare som dynamiskt skapar en terrängskuggningsmodell från en digital höjdmodell.
 
 ![bild68](images/entries/62f9492d1949677e316625b415ec732e63fcd3ec.gif)
@@ -358,10 +358,10 @@ När du använder dra-och-släpp-redigeraren kan du ange hur många kolumner fä
 
 Så aktiverar du flera kolumner på fliken ”Fält” i lageregenskaperna:
 - Se till att formulärläget för dra-och-släpp-redigeraren används
-- Dubbelklicka på gruppbehållare, till exempel flikar eller grupper
+- Dubbelklicka på grupperingsbehållare, till exempel flikar eller grupper
 - en liten dialogruta visas där du kan välja antalet kolumner
 
-Ordningen blir första kolumnen, andra kolumnen, den sista kolumnen, nästa rad och så vidare.
+Ordningen blir första kolumnen, andra kolumnen, den n:te kolumnen, nästa rad och så vidare.
 
 ![bild73](images/entries/f8297ba9ee600c3d41114db96f56b00bb278ba4e.gif)
 
@@ -369,7 +369,7 @@ Funktionen finansierades av [Kanton Zug, Schweiz](http://geo.zg.ch/)
 
 Funktionen utvecklades av [Matthias Kuhn](http://www.opengis.ch/)
 ### Funktion: Styr vilka attribut som exporteras när ett vektorlager sparas
-Kryssrutor har lagts till så att du kan välja vilka attribut som ska ingå i exporten. Du kan också skriva ut ”visade” värden i stället för råvärden. Det är användbart för lager med relationer när du vill inkludera ett läsbart värde i stället för en numerisk identifierare.
+Kryssrutor har lagts till så att du kan välja vilka attribut som ska ingå i exporten. Du kan också skriva ”visade” värden i stället för råvärden. Det är användbart för lager med relationer när du vill inkludera ett läsbart värde i stället för en numerisk identifierare.
 
 Beroende på dataformat aktiveras ”Visat värde” som standard, till exempel vid export till kalkylbladsformat (ODF, XLSX, CSV/text).
 
@@ -379,7 +379,7 @@ Funktionen delfinansierades av [Kanton Zug, Schweiz](http://geo.zg.ch/)
 
 Funktionen utvecklades av Jürgen Fischer och Even Rouault
 ### Funktion: Sidokolumnen i formulärvyn kan nu sorteras
-I attributtabellens formulärläge finns en sidokolumn där du kan gå direkt till ett visst objekt. Tidigare gick den inte att sortera. Du behövde byta till tabelläget för att sortera och sedan tillbaka till formulärläget. Nu kan du sortera objekten direkt efter attributförhandsvisningen i sidopanelen genom att välja sorteringsfunktionen på uttrycksknappens rullgardinsmeny ovanför sidokolumnen.
+I attributtabellens formulärläge finns en sidokolumn där du kan gå direkt till ett visst objekt. Tidigare gick den inte att sortera. Du behövde byta till tabelläget för att sortera och sedan tillbaka till formulärvyn. Nu kan du sortera objekten direkt efter attributförhandsvisningen i sidopanelen genom att välja sorteringsfunktionen på uttrycksknappens rullgardinsmeny ovanför sidokolumnen.
 
 ![bild75](images/entries/3d6b97523db9d4389e5dbac8f0befb10d9d8f020.png.400x300_q85_crop.webp)
 
@@ -400,7 +400,7 @@ Stöd har lagts till för regelbaserad etikettering, roterade symboler och utmat
 ![bild77](images/entries/8a21b400f4e417df6e25f32c8b23191f1ff83628.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av Jürgen Fischer
-### Funktion: Widgetar på översta nivån i dra-och-släpp-redigeraren
+### Funktion: Widgetar på den översta nivån i dra-och-släpp-redigeraren
 Du kan nu lägga widgetar direkt på formuläret i redigeraren med dra och släpp. Ett sådant formulär kan alltså finnas utan några flikar.
 
 ![bild78](images/entries/720df275d40a2d527f2492bde7db4dcdc94fc3da.png.400x300_q85_crop.webp)
@@ -409,7 +409,7 @@ Funktionen utvecklades av [Matthias Kuhn](http://www.opengis.ch)
 ### Funktion: Formulärbaserad markering och filtrering
 I QGIS 2.16 fick attributtabellens dialogruta ett nytt läge för att söka efter och filtrera objekt. När du aktiverar det med en knapp i verktygsfältet eller genom att trycka på `CTRL+F` växlar dialogrutan till formulärvyn och alla widgetar ersätts med motsvarande sökwidgetar.
 
-Bredvid varje widget finns en verktygsknapp med alternativ för hur fältet ska genomsökas eller filtreras, till exempel ”equal to”, ”not equal to”, ”is null” och ”greater than”. Alternativen anpassas till respektive fält och widgettyp.
+Bredvid varje widget finns en verktygsknapp med alternativ för hur fältet ska genomsökas eller filtreras, till exempel ”lika med”, ”inte lika med”, ”är null” och ”större än”. Alternativen anpassas till respektive fält och widgettyp.
 
 Längst ned i formuläret finns nya knappar för att antingen markera matchande objekt eller filtrera objekten i tabellen. Du kan lägga till i eller ta bort från markeringen och välja inom den aktuella markeringen. För filter kan du lägga till objekt i ett befintligt filter eller begränsa det ytterligare.
 
@@ -421,7 +421,7 @@ Funktionen finansierades av SIGE, staden Uster och Morges
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Skapa GeoPackage-lager
-Formatet [GeoPackage](http://www.geopackage.org) är en öppen standard för geodata som kan ersätta ESRI:s shapefilformat. Det löser många av shapefilformatets problem, bland annat begränsningarna i antalet fält och deras bredd. I QGIS 2.16 är det nu enkelt att skapa ett nytt GeoPackage eftersom funktionen finns i verktygsfältet `Layer` och i menyn `Layer -> Create Layer`.
+[GeoPackage](http://www.geopackage.org) är en öppen standard för geodata som kan ersätta ESRI:s shapefilformat. Det löser många av shapefilformatets problem, bland annat begränsningarna i antalet fält och deras bredd. I QGIS 2.16 är det nu enkelt att skapa ett nytt GeoPackage eftersom funktionen finns i verktygsfältet `Layer` och i menyn `Layer -> Create Layer`.
 
 ![bild80](images/entries/34cfb4a4532464ab1983e561228a9a16d16dfd54.png.400x300_q85_crop.webp)
 
@@ -437,13 +437,13 @@ Funktionen finansierades av [QWAT-projektet](https://github.com/qwat) och [Kanto
 
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch) och [Paul Blottiere (Oslandia)](http://oslandia.com/)
 ### Funktion: Redigera attribut för flera objekt samtidigt
-Nu kan du redigera attribut för flera objekt samtidigt. Funktionen aktiveras med en ny knapp för flerredigering i verktygsfältet när attributtabellen är i ”form mode”. Du kan också redigera flera markerade objekt via `Edit -> Modify Attributes of Selected Features`.
+Nu kan du redigera attribut för flera objekt samtidigt. Funktionen aktiveras med en ny knapp för flerredigering i verktygsfältet när attributtabellen är i formulärläge. Du kan också redigera flera markerade objekt via `Edit -> Modify Attributes of Selected Features`.
 
 I det här läget gäller ändringar av attributvärden för alla markerade objekt. Nya widgetar visas bredvid varje redigeringswidget och visar det aktuella flerredigeringsläget. Med dem kan du också återställa ändringar för enskilda fält.
 
-Ändringarna görs som ett enda redigeringskommando, så Ångra återställer attributändringarna för alla markerade objekt samtidigt.
+Ändringarna görs som ett enda redigeringskommando, så kommandot Ångra återställer attributändringarna för alla markerade objekt samtidigt.
 
-Läget för samtidig redigering är bara tillgängligt för automatiskt skapade formulär och dra-och-släpp-formulär. Anpassade UI-formulär stöds inte.
+Läget för samtidig redigering är bara tillgängligt för automatiskt genererade formulär och formulär skapade med dra och släpp. Anpassade UI-formulär stöds inte.
 
 ![bild82](images/entries/d0d864bec8d2ec5bd1fa12e48ad7268a30455c82.gif)
 
@@ -478,7 +478,7 @@ Etiketter och HTML-rutor kan nu innehålla relativa webbadresser. Om en basadres
 Funktionen finansierades av [MEEM (Frankrikes ministerium för hållbar utveckling)](http://www.developpement-durable.gouv.fr/)
 
 Funktionen utvecklades av [Patrick Valsecchi (Camptocamp)](http://www.camptocamp.com/)
-### Funktion: Bädda in atlasobjekt som GeoJSON i layoutens HTML-källa
+### Funktion: Bädda in atlasobjekt som GeoJSON i layoutens HTML-källkod
 Ändringen gör det aktuella atlasobjektet och alla attribut för relaterade underordnade objekt tillgängliga för HTML-källan i ett layoutobjekt. Då kan objektet dynamiskt anpassa sin renderade HTML efter objektets egenskaper. Ett exempel är att dynamiskt fylla en HTML-tabell med alla attribut för de underordnade objekt som hör till atlasobjektet.
 
 För att använda detta måste HTML-källan implementera JavaScript-funktionen `setFeature(feature)`. Funktionen anropas varje gång atlasobjektet ändras och får atlasobjektet och alla relaterade attribut som ett GeoJSON-objekt av typen Feature.
@@ -488,7 +488,7 @@ För att använda detta måste HTML-källan implementera JavaScript-funktionen `
 Funktionen finansierades av [Kanton Zug, Schweiz](http://geo.zg.ch/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com/)
-### Funktion: Stöd för parametriserad SVG i layoutens SVG-bilder
+### Funktion: Stöd för SVG-filer med parametrar i layoutens SVG-bilder
 Nu kan du ändra fyllnings- och konturfärger samt konturbredd i SVG-filer med parametrar, som de som medföljer QGIS. Läs mer om sådana SVG-filer i [den här artikeln](http://blog.sourcepole.ch/2011/06/30/svg-symbols-in-qgis-with-modifiable-colors/).
 
 ![bild87](images/entries/f9766e2ad952c9a3d4a7fe2ddbdfa20d63b2aff4.png.400x300_q85_crop.webp)
@@ -532,7 +532,7 @@ Du kan nu välja fler avståndsenheter, bland annat kilometer, yard och engelska
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Ändringar i uttryck
-- Stöd för beräkningen `datum + tid` = datum/tid
+- Stöd för beräkningar av typen `date + time` = datum/tid
 - Stöd för beräkningarna `date - date`, `time - time` och `datetime - datetime`, som returnerar ett intervall.
 - Ny funktion `char()` som returnerar tecknet som motsvarar ett Unicode-värde
 
@@ -559,7 +559,7 @@ I samtliga fall cachelagras beräkningarna i uttryckskontexten, så att de bara 
 Funktionen finansierades av [Kanton Zug, Schweiz](http://geo.zg.ch/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Insticksmodulmet fTools har ersatts av bearbetningsalgoritmer
+### Funktion: Insticksmodulen fTools har ersatts av bearbetningsalgoritmer
 fTools är en inbyggd insticksmodul som i många år har tillhandahållit verktygen i QGIS-menyn `Vector`. När QGIS ramverk för bearbetning infördes började fTools innebära dubbelarbete, och många verktyg har förbättrats i sina motsvarigheter i bearbetningsverktyget. Därför har fTools tagits bort från QGIS och motsvarande menyalternativ har lagts till i vektormenyn med hänvisningar till de bearbetningsverktyg som gör samma sak.
 
 ![bild94](images/entries/99f9e994013dd63cdbba44a765ae5b5a0595d533.png.400x300_q85_crop.webp)
@@ -583,7 +583,7 @@ Tidigare behövde du utveckla algoritmerna manuellt och skapa en ny algoritmleve
 
 Funktionen utvecklades av Victor Olaya
 ### Funktion: Använd autentiseringshanteraren i PostGIS-relaterade algoritmer
-PostGIS-relaterade algoritmer använder nu QGIS autentiseringshanterare för att hämta inloggningsuppgifter till PostGIS-databasen.
+PostGIS-relaterade algoritmer använder nu autentiseringshanteraren i QGIS för att hämta inloggningsuppgifter till PostGIS-databasen.
 - Om en autentiseringsmetod har angetts för PostGIS-anslutningen får användaren ange sitt huvudlösenord.
 - Om ingen autentiseringsmetod har angetts för anslutningen hämtas inloggningsuppgifterna från cachen. Om de saknas där ombeds användaren ange dem, varefter de sparas i cachen för senare bruk.
 
@@ -601,7 +601,7 @@ Funktionen finansierades av [MEEM (Frankrikes ministerium för hållbar utveckli
 
 Funktionen utvecklades av [Arnaud Morvan (Camptocamp)](http://www.camptocamp.com/)
 ### Funktion: Fler GRASS-algoritmer i bearbetningsverktygen
-I denna utgåva omfattar QGIS bearbetningsverktyg nu alla [vektor-](https://grass.osgeo.org/grass70/manuals/vector.html), [raster-](https://grass.osgeo.org/grass70/manuals/raster.html) och [bildalgoritmer](https://grass.osgeo.org/grass70/manuals/imagery.html) från GRASS 7. Du kan nu använda fler än 300 algoritmer direkt i QGIS gränssnitt. Hela GRASS 7 finns integrerat i QGIS och du kan kombinera GRASS-algoritmer med andra bearbetningsalgoritmer utan att använda en GRASS 7-databas.
+I denna utgåva omfattar bearbetningsverktygen i QGIS nu alla [vektor-](https://grass.osgeo.org/grass70/manuals/vector.html), [raster-](https://grass.osgeo.org/grass70/manuals/raster.html) och [bildalgoritmer](https://grass.osgeo.org/grass70/manuals/imagery.html) från GRASS 7. Du kan nu använda fler än 300 algoritmer direkt i QGIS gränssnitt. Hela GRASS 7 finns integrerat i QGIS och du kan kombinera GRASS-algoritmer med andra bearbetningsalgoritmer utan att använda en GRASS 7-databas.
 
 För vissa algoritmer har även enhetstester lagts till, främst för raster och bilder. Det gör det enklare att upptäcka och hantera fel.
 
@@ -649,17 +649,17 @@ I QGIS 2.16 kan du byta namn på fält i Postgres-, Oracle-, OGR- och minneslage
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Grundläggande stöd för Oracle Workspace Manager
-Stöd för Oracle Workspace Manager har lagts till vid användning av Oracle-leverantören.
+Stöd för Oracle Workspace Manager har lagts till vid användning av Oracle-datakällan.
 
 Se <https://github.com/qgis/QGIS/commit/d161612bd216d36dc23ab2307636cf1bc0a36192>
 
 Funktionen finansierades av [ENEL](https://www.enel.com)
 
 Funktionen utvecklades av [Jürgen Fischer för Faunalia](http://faunalia.it)
-### Funktion: Omfattande förbättringar av WFS-leverantören
-I QGIS 2.16 har WFS-leverantören byggts om, bland annat med stöd för
+### Funktion: Omfattande förbättringar av WFS-datakällan
+I QGIS 2.16 har WFS-datakällan byggts om, bland annat med stöd för
 - Automatisk identifiering av version
-- Cachning av hämtade objekt på disk
+- Cachelagring av hämtade objekt på disk
 - Hämtning i bakgrunden och stegvis rendering
 - Stöd för WFS 1.1 och 2.0
 - Sidindelning för WFS 2.0 GetFeature
@@ -676,7 +676,7 @@ I QGIS 2.16 har WFS-leverantören byggts om, bland annat med stöd för
 Funktionen finansierades av [Land Information New Zealand och kantonen Zug i Schweiz](http://www.linz.govt.nz/)
 
 Funktionen utvecklades av [Even Rouault](http://www.spatialys.com/)
-### Funktion: Generering av standardvärden för Postgres-lager \"precis i rätt tid\"
+### Funktion: Generering av standardvärden för PostgreSQL-lager \"precis i rätt tid\"
 Uttrycket som används för att generera standardvärden för ett fält i PostgreSQL-databasen visas nu i objektformuläret.
 
     nextval('serial')
@@ -704,13 +704,13 @@ Funktionen utvecklades av [Marco Hugentobler (Sourcepole)](https://www.sourcepol
 ## Insticksmoduler
 ### Funktion: Uppdaterad globinsticksmodul
 - Uppdatering till OsgEarth 2.8
-- Omstrukturering av QGIS drivrutin för globrutor
+- Omstrukturering av drivrutinen i QGIS för globrutor
 - Omskriven synkroniseringslogik mellan 2D och 3D
 - Övergång till en ny geometrikärna
 - Stöd för flera bakgrundslager
 - Menyer inbäddade i globfönstret
 - Oberoende lagerval för globen
-- Portering av arbetet från Mathias Kuhns masteruppsats från QGIS 2.1/OsgEarth 2.4
+- Portering av Mathias Kuhns arbete med masteruppsatsen från QGIS 2.1/OsgEarth 2.4
 
 ![bild104](images/entries/f709cc02852b833f459f30431f38f868d69ebfad.jpg.400x300_q85_crop.webp)
 
@@ -735,7 +735,7 @@ När lager visas på globen bevaras vektordata.
 Funktionen finansierades genom ett masterarbete vid UZH
 
 Funktionen utvecklades av [Matthias Kuhn](http://www.opengis.ch)
-### Funktion: Glob: vertikal överdrift för terrängmodeller
+### Funktion: Glob: vertikal överhöjning för terrängmodeller
 Ibland är det helt enkelt trevligt att överdriva storleken.
 
 Funktionen utvecklades av [Matthias Kuhn](http://www.opengis.ch)
@@ -747,7 +747,7 @@ Funktionen innehåller en komponent för genomskinlighet. I framtiden kan fler s
 
 ![bild105](images/entries/f6cd05f9d927a47543b0c3b1fba740d86a226076.png.400x300_q85_crop.webp)
 
-Funktionen utvecklades av Martian Dobias
+Funktionen utvecklades av Martin Dobias
 ### Funktion: Insticksmoduler kan lägga till sidor i vektorlagerets egenskaper
 Funktionen utvecklades av [Sandro Mani (Sourcepole)](https://www.sourcepole.com/)
 ### Funktion: Nya PyQGIS-klasser i 2.16
@@ -759,7 +759,7 @@ Funktionen utvecklades av [Sandro Mani (Sourcepole)](https://www.sourcepole.com/
 - [QgsConstWkbSimplifierPtr](https://qgis.org/api/classQgsConstWkbSimplifierPtr.html) – en WKB-läsare som förenklar geometrier löpande
 - [QgsAction](https://qgis.org/api/classQgsAction.html) – en hjälpklass som kapslar in en åtgärd baserad på vektorattribut
 - [QgsActionManager](https://qgis.org/api/classQgsActionManager.html) – lagrar och hanterar åtgärder som hör till ett lager
-- [QgsAggregateCalculator](https://qgis.org/api/classQgsAggregateCalculator.html) – en hjälpklass som beräknar aggregat för ett fält eller uttryck för objekten i ett vektorlager
+- [QgsAggregateCalculator](https://qgis.org/api/classQgsAggregateCalculator.html) – en hjälpklass som beräknar aggregerade värden för ett fält eller uttryck för objekten i ett vektorlager
 - [QgsAttributeTableConfig](https://qgis.org/api/classQgsAttributeTableConfig.html) – en behållare för konfiguration av attributtabellen för ett vektorlager
 - [QgsDateTimeStatisticalSummary](https://qgis.org/api/classQgsDateTimeStatisticalSummary.html) – beräknar sammanfattande statistik och aggregat för en lista med datum och tider
 - [QgsInterval](https://qgis.org/api/classQgsInterval.html) – en representation av intervallet mellan två datum och tider
@@ -782,14 +782,14 @@ Funktionen utvecklades av [Sandro Mani (Sourcepole)](https://www.sourcepole.com/
 - [QgsLayerTreeEmbeddedWidgetProvider](https://qgis.org/api/classQgsLayerTreeEmbeddedWidgetProvider.html) – ett leverantörsgränssnitt som implementeras för att lägga till nya typer av inbäddade komponenter i lagerträdet
 - [QgsLayerTreeEmbeddedWidgetRegistry](https://qgis.org/api/classQgsLayerTreeEmbeddedWidgetRegistry.html) – ett register över komponenter som kan bäddas in i lagerträdsvyn
 - [QgsAttributeFormEditorWidget](https://qgis.org/api/classQgsAttributeFormEditorWidget.html) – en komponent som består av en redigeringskomponent och ytterligare komponenter som styr dess beteende i olika lägen
-- [QgsComposerItemComboBox](https://qgis.org/api/classQgsComposerItemComboBox.html) – en ruta som visar element av en viss typ från en layout
+- [QgsComposerItemComboBox](https://qgis.org/api/classQgsComposerItemComboBox.html) – en kombinationsruta som visar element av en viss typ från en layout
 - [QgsCompoundColorWidget](https://qgis.org/api/classQgsCompoundColorWidget.html) – en anpassad QGIS-komponent för färgval, med bland annat färghjul, färgrutor och färgplockare
-- nyanshjul, färgrutor och en färgprovtagare
+- färghjul för nyansval, färgrutor och en färgprovtagare
 - [QgsDockWidget](https://qgis.org/api/classQgsDockWidget.html) – en underklass till QDockWidget med mer detaljerad kontroll över hur komponenten stängs och öppnas
 - [QgsFocusWatcher](https://qgis.org/api/classQgsFocusWatcher.html) – ett händelsefilter som bevakar fokusändringar hos ett överordnat objekt
 - [QgsGradientStopEditor](https://qgis.org/api/classQgsGradientStopEditor.html) – en interaktiv redigerare för att förhandsvisa en övertoning och flytta färgstoppen längs den
 - [QgsMapLayerConfigWidget](https://qgis.org/api/classQgsMapLayerConfigWidget.html) – en panelkomponent som kan visas i panelen för kartstil
-- [QgsMapLayerConfigWidgetFactory](https://qgis.org/api/classQgsMapLayerConfigWidgetFactory.html) – en fabriksklass för anpassade egenskapssidor för kartlager
+- [QgsMapLayerConfigWidgetFactory](https://qgis.org/api/classQgsMapLayerConfigWidgetFactory.html) – en fabriksklass för att skapa för anpassade egenskapssidor för kartlager
 - [QgsPanelWidget](https://qgis.org/api/classQgsPanelWidget.html) – basklass för alla komponenter som kan visas som en inbäddad panel
 - [QgsPanelWidgetWrapper](https://qgis.org/api/classQgsPanelWidgetWrapper.html) – en panelomslutare för befintliga komponenter vars arvshierarki inte kan ändras, till exempel dialogrutor
 - [QgsPanelWidgetStack](https://qgis.org/api/classQgsPanelWidgetStack.html) – en panelstack för att hantera paneler i gränssnittet
@@ -823,7 +823,7 @@ Här är hela listan, sorterad efter prioritet:
 - Rätta krasch vid användning av inverterade polygoner med värmekartsrenderaren (#14968 – hög)
 - Spara rasterstilens värden med full precision (#14950 – normal)
 - Åtgärder aktiveras inte när ett lager med standardstil läses in (#13910 – normal)
-- Ta bort texten \"attributtabell\" från dialogrutans titel (#14959 – normal)
+- Ta bort texten ”attributtabell” från dialogrutans titel (#14959 – normal)
 - Rätta att komponentfångaren för anpassning inte kan inaktiveras (#9732 – normal)
 - Rätta att pilsymbollagrets pilspetsbredd och pilspetshöjd har bytt plats (#15002 – normal)
 - Rätta att kopplingar inte återskapas när ett projekt med ogiltiga lager läses in (#10500 – normal)
@@ -841,7 +841,7 @@ Här är hela listan, sorterad efter prioritet:
 - Lägg till saknade proxyobjekt för teckenförklaringens kryssbeteende i underrenderarna för inverterade polygoner och förskjutning (ej rapporterad)
 - Rätta att kopplade attribut inte kan användas i filteruttryck (#13176 – låg)
 - Visa WKB-typ i vektorlagrets metadata (ej rapporterad)
-- Lägg till saknade kapacitetstexter i lagrets metadata (ej rapporterad)
+- Lägg till saknade funktionsbeskrivningar i lagrets metadata (ej rapporterad)
 - Rätta överflödiga felsökningsmeddelanden vid användning av lager med 25D-geometri (ej rapporterad)
 - Rätta att vissa komponenter i statusfältet inte kan döljas med anpassningsfunktionen (ej rapporterad)
 - Låt stilkomponenten komma ihåg inställningen för direkt tillämpning (ej rapporterad)
@@ -850,12 +850,12 @@ Här är hela listan, sorterad efter prioritet:
 - Gör knappen Tillämpa i stilpanelen alltid aktiverad (ej rapporterad)
 - Rätta saknade automatiska uppdateringar från stilpanelen (ej rapporterad)
 
-Jag överförde också ett antal rättningar från Sourcepoles förgrening.
+Jag överförde också ett antal rättningar från Sourcepoles kodförgrening.
 ### Even Rouault
 Här är ärendena som han hanterade under sin tilldelade tid för felrättning i QGIS 2.16.
 
 **Allvarligt/hög:**
-- <https://issues.qgis.org/issues/15006>: Krascher i fristående webbläsaren
+- <https://issues.qgis.org/issues/15006>: Krascher i fristående bläddraren
 - <https://issues.qgis.org/issues/14876>: WFS-klienten fungerar inte i QGIS master
 - <https://issues.qgis.org/issues/13762>: Fel vid åtkomst till extern WMS-server \--WMS-datakälla: Kan inte beräkna utbredningen
 - <https://issues.qgis.org/issues/14927>: Problem med sortering i attributtabellen i qgis-rel-dev (regression från 2.14.X)
@@ -877,7 +877,7 @@ Här är ärendena som han hanterade under sin tilldelade tid för felrättning 
 
 **Övrigt:**
 - <https://issues.qgis.org/issues/14981>: Import av shapefil till GeoPackage-databas i DB Manager misslyckas (analys)
-- <https://issues.qgis.org/issues/15011>: Webbläsarpanelen går inte att använda (bisektering och analys)
+- <https://issues.qgis.org/issues/15011>: Bläddrarpanelen går inte att använda (bisektering och analys)
 - <https://issues.qgis.org/issues/14909>: Regression: QGIS kraschar när en dockad attributtabell stängs (analys)
 - <https://issues.qgis.org/issues/13353>: QGIS och GDAL 2.0.0 (stängt, inga fler åtgärder behövs)
 - <https://issues.qgis.org/issues/15053>: WMS med EPSG:31255 är förskjutet (datum=hermannskogel) (analys, troligen en föråldrad PROJ.4-version)
@@ -888,18 +888,18 @@ Här är ärendena som han hanterade under sin tilldelade tid för felrättning 
 - <http://hub.qgis.org/issues/11371>: Kartutläggaren kraschar vid gruppering, flyttning, avgruppering och ångring
 - <http://hub.qgis.org/issues/14976>: \"make check\" ändrar filer i kodförrådet
 - <http://hub.qgis.org/issues/13635>: Olika hantering av ogiltiga geometrier i LTR och master
-- <http://hub.qgis.org/issues/13952>: QGIS nodverktyg gör att ett annat objekt slumpmässigt snäpps
+- <http://hub.qgis.org/issues/13952>: Nodverktyget i QGIS gör att ett annat objekt slumpmässigt snäpps
 
 ### Martin Dobias
 - Digitalisering: \"Förenkla objekt\" bör inte öppna en dialogruta när inget objekt har klickats på
 - Digitalisering: Det är inte självklart hur man avbryter verktygen \"Förenkla objekt\" och \"Rotera objekt\"
 - En väg saknas när ett vektorlager läggs till!
-- Automatisk snappning vid spårning misslyckas för geometrier med cirkelbågar
+- Automatisk spårning misslyckas för geometrier med cirkelbågar
 - WMS fungerar inte i master a625eeb (2.15.0-80)
 - Python-fel i förkonfigurerade bearbetningsalgoritmer
 - GPS registrerar inte punktens geometri utan bara attributvärdena\...
 - Stilpanelen: Panelen för genomskinlighet (global genomskinlighet, genomskinlig pixel osv.) fungerar inte för terrängskuggningsrenderaren
-- Stilpanelen: Tillbakaknappen och sökvägen saknas när en regel för regelbaserade etiketter redigeras
+- Stilpanelen: Tillbakaknappen och navigeringsspåret saknas när en regel för regelbaserade etiketter redigeras
 - Rätta ångra/gör om för regelbaserad rendering och etikettering i stilpanelen
 - Rätta uppdateringarna av ångrakomponenten i stilpanelen
 - Stilpanelen: Terrängskuggningsrenderarens globala genomskinlighet återställs när symbolinställningarna ändras
@@ -916,10 +916,10 @@ Här är ärendena som han hanterade under sin tilldelade tid för felrättning 
   - Attributtabell: Visa alltid löpande kolumnnummer i rubrikerna
   - Komponenten för referens till relationer: Aktivera bara formulärknappen när ett objekt har angetts
   - Visa objektets id i attributtabellens verktygstips
-  - Initialt fokus för komponenter i dialogrutan för inloggningsuppgifter
+  - Inledande fokus för komponenter i dialogrutan för inloggningsuppgifter
   - Standardtid innan meddelanden i meddelandefältet försvinner
   - Tillstånd för knappen Lägg till i dialogrutan för val av PostGIS-källa
-- Installera saknade huvudfiler
+- Installera saknade rubrikfiler
 - Krasch vid avslut
 - Katalog för nätverkscache
 - Objektformuläret döljs bakom huvudfönstret i Windows

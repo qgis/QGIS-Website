@@ -495,7 +495,7 @@ Now, the actual size and offset of the rendered symbol are considered when detec
 This feature was funded by City of Uster
 
 This feature was developed by [Nyall Dawson](http://nyalldawson.net)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: Paste a style to multiple selected layers or to all layers in a legend group
 This feature adds the possibility to paste the style of one layer to a layer group or selected layers.
 
@@ -821,7 +821,7 @@ This feature was developed by [Matthias Kuhn, OPENGIS.ch](https://opengis.ch)
 Geometry generator symbols allow using the expression engine to modify the geometry before rendering or even creating new geometries while rendering based on feature attributes.
 
 This can use all kinds of spatial operators like buffer, translate, intersect or extrude with parameters based on attributes only for the rendering without actually modifying the data in the source.
-### Examples
+### Παραδείγματα
 #### Translate a geometry
 Used for the roof of the 2.5D renderer
 

@@ -24,7 +24,7 @@ För en snabb överblick över alla nya funktioner kan du se [videon med höjdpu
 
 [![](https://img.youtube.com/vi/oktjj7xBZ54/0.jpg)](https://www.youtube.com/watch?v=oktjj7xBZ54)
 
-QGIS är ett gemensamt arbete och vi vill rikta ett stort tack till utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete (eller finansierar andra som gör det) för att möjliggöra dessa utgåvor. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [QGIS.ORG](https://qgis.org) och hjälp till!
+QGIS är ett gemensamt arbete och vi vill rikta ett stort tack till utvecklarna, dokumentationsförfattarna, testarna och alla som frivilligt lägger ned tid och arbete (eller finansierar andra som gör det) för att möjliggöra dessa utgåvor. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [QGIS.ORG](https://qgis.org) och hjälp till!
 
 QGIS får stöd av givare och stödmedlemmar. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). Vill du bli officiell stödmedlem i projektet finns mer information på vår [sida för stödmedlemmar](https://qgis.org/en/site/about/sustaining_members.html). Sponsring av QGIS hjälper oss att finansiera regelbundna utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över våra nuvarande sponsorer. Ett stort tack till er alla!
 
@@ -101,13 +101,13 @@ Vindfjädrar anger vindhastigheten i knop (nautiska mil per timme). Användaren 
 Funktionen utvecklades av [Stefanos Natsis](https://github.com/uclaros)
 ## Etikettering
 ### Funktion: Inställning för maximalt avstånd för punktetiketter
-En ny valfri inställning för placeringslägena ”Around point” och ”Cartographic” anger etikettens största avstånd från objektet. Tillsammans med den befintliga avståndsinställningen definierar den intervallet där etiketter kan placeras från sina punktobjekt.
+En ny valfri inställning för placeringslägena ”Around point” och ”Cartographic” anger etikettens största avstånd från objektet. Tillsammans med den befintliga avståndsinställningen definierar den ett intervall för hur långt från respektive punktobjekt etiketterna får placeras.
 
 Det ger större flexibilitet i placeringen och gör det möjligt att placera fler etiketter på tätt befolkade kartor.
 
 I läget ”around point” prioriteras alltid etikettplaceringar närmare punkten framför dem längre bort.
 
-I läget ”cartographic” prioriteras också närmare etiketter som standard. En ny kombinationsruta låter användaren styra prioriteringen och välja att prioritera positionsordningen. Då föredras till exempel övre vänstra positionen oavsett avstånd. Andra positioner används först när ingen etikett kan placeras där inom det maximala avståndet.
+I läget ”cartographic” prioriteras också närmare etiketter som standard. En ny kombinationsruta låter användaren välja att prioritera positionsordningen. Då föredras exempelvis den övre vänstra positionen oavsett avstånd från punkten. Andra positioner används först när inga etiketter kan placeras inom det maximala etikettavståndet.
 
 ![](images/entries/cf8223309d9bf77cf5634a7166706e3b9841bda9.webp)
 
@@ -128,7 +128,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Datadefinierad styrning av värmekartans radie och maxvärde
 Det gör det möjligt att ange radie och maxvärde utifrån exempelvis aktuell kartskala, aktuellt utskriftsatlasobjekt eller aktuellt tidsintervall.
 
-Ändringen omfattar också grundstödet för datadefinierade egenskaper på objektrenderarnivå, vilket kan användas för andra klasser av vektorrenderare, till exempel punktkluster och punktförskjutning.
+Ändringen omfattar också det grundstöd som behövs för datadefinierade egenskaper på objektrenderarnivå. Det kan användas för att utöka andra klasser av vektorrenderare, till exempel punktkluster och punktförskjutning.
 
 Funktionen finansierades av Rubicon Concierge Real Estate Services
 
@@ -160,8 +160,8 @@ Z-intervallet kan också vara datadefinierat, så att olika intervall används f
 ![](images/entries/c7f2cc35cfaf4a101ee2be654688142fb83ac055.gif)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Knappar för att expandera och fälla ihop layoutens teckenförklaringsträd
-Nya knappar gör det enkelt att expandera eller fälla ihop teckenförklaringsträden i utskriftslayouter.
+### Funktion: Knappar för att expandera och fälla ihop trädet med teckenförklaringar i layouten
+Nya knappar gör det enkelt att expandera eller fälla ihop träden med teckenförklaringar i utskriftslayouter.
 
 ![](images/entries/e3ada0021b7137123133b645093168bd483530a7.webp)
 
@@ -181,7 +181,7 @@ Beteendet kan konfigureras i gränssnittet för principer i lagrets objektformul
 
 Det finns för närvarande tre principer:
 - **Duplicate Value** (standardläge): Skapar en kopia av attributvärdet från källobjektet.
-- **Default Value**: Återställer nya objekt till objektformulärets standardvärde enligt formulärdesignern, vanligen ett QGIS-uttryck.
+- **Default Value**: Till skillnad från standardläget återställer inställningen nya objekt till objektformulärets standardvärde enligt formulärdesignern, vanligen ett QGIS-uttryck.
 - **Remove Value**: Tar bort fältvärdet (NULL).
 
 ![](images/entries/76e7f27309a07b9bb7e61a074efa81c1340bfbed.webp)
@@ -198,7 +198,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Fast höjdintervall för rasterlager
 Ett nytt alternativ anger hur höjd kopplas till rasterlager. Ett fast höjdintervall kan anges för lager med en enda fast höjd eller ett intervall av höjdvärden.
 
-Användaren kan ange lagrets nedre och övre höjdgräns och om gränserna ska ingå i intervallet.
+Användaren kan ange lagrets nedre och övre höjdgräns och om respektive gräns ska ingå i intervallet.
 
 När alternativet är aktiverat visas lagret i 2D-kartor med höjdfiltrering bara om lagrets intervall ingår i kartans z-intervall.
 
@@ -208,7 +208,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Fast höjdintervall för nätlager
 Ett nytt läge med fast höjdintervall finns för nätlager, motsvarande läget för rasterlager. Det låter användaren ange en enda fast höjd eller ett intervall av höjdvärden för lagret.
 
-Användaren kan ange lagrets nedre och övre höjdgräns och om gränserna ska ingå i intervallet.
+Användaren kan ange lagrets nedre och övre höjdgräns och om respektive gräns ska ingå i intervallet.
 
 När alternativet är aktiverat visas lagret i 2D-kartor med höjdfiltrering bara om lagrets intervall ingår i kartans z-intervall.
 
@@ -224,7 +224,7 @@ Vid rendering väljs det ÖVERSTA matchande bandet för lagrets data. Renderaren
 
 Lagerkonfigurationen visas som en redigerbar tabell med rasterbandens nedre och övre värden. Användaren kan fylla i värdena manuellt eller låta ett QGIS-uttryck fylla i alla bandvärden automatiskt.
 
-Med uttryck går det att hämta användbar information ur filmetadata som annars är svåra att hantera, till exempel själva bandnamnen: ”Band 001: depth=-5500 (meters)”.
+Med uttryck går det att hämta användbar information ur filmetadata som annars kan vara svår att bearbeta, till exempel själva bandnamnen, som ”Band 001: depth=-5500 (meters)”.
 
 ![](images/entries/9622032fd646ac79cc63e48ed30eca1841c9993b.webp)
 
@@ -325,14 +325,14 @@ Det tidigare beteendet är fortfarande standard, så användaren måste aktivera
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Gruppering i värderelationer
-Widgeten för värderelationer har fått stöd för att gruppera om poster efter värde. Användaren kan också visa gruppvärdet som grupprubrik i listrutor och tabellwidgetar.
+Widgeten för värderelationer har fått stöd för att gruppera om poster efter värde. Användaren kan också visa gruppvärdet som grupprubrik i kombinationsrutor och tabeller.
 
 ![](images/entries/3ef4fa48ee89cc91babb736dd477a1db6b66bcbc.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ## Lagerpanelen
 ### Funktion: Visa färgramp i teckenförklaringen för vektorlager med värmekarta
-I stället för att sakna teckenförklaring visar dessa lager nu färgrampen som ett tonat färgfält.
+QGIS visar nu färgrampen som en gradientstapel i stället för att utelämna teckenförklaringen för dessa lager.
 
 Användaren kan styra texten för minimi- och maximietiketterna, färgfältets riktning och typsnittsinställningarna.
 
@@ -343,15 +343,15 @@ Uppdateringen ändrar också det interna API:et för vektorrenderare så att de 
 Funktionen finansierades av Rubicon Concierge Real Estate Services
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Filter för \"Show Broken Layers Only\" i lagerträdet
+### Funktion: Filter för "Show Broken Layers Only" i lagerträdet
 När alternativet är markerat visas bara lager med trasiga datakällor i trädet.
 
-Det gör det enkelt att hitta trasiga lager som annars kan vara svåra att upptäcka i stora, komplexa projekt!
+Det gör det enkelt att hitta lager med trasiga datakällor som annars kan vara svåra att upptäcka i stora, komplexa projekt!
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Bearbetning
 ### Funktion: Visa fler detaljer i historikdialogrutan
-Bearbetningshistoriken visas nu som ett träd. När en rotpost klickas visas hela algoritmloggen, och motsvarande Python- eller qgis_process-kommandon visas som underordnade poster.
+Bearbetningshistoriken visas nu som ett träd. När användaren klickar på en rotpost visas hela algoritmloggen och motsvarande Python- eller qgis_process-kommandon visas som underordnade poster.
 
 Det ger mer användbar information när användaren bläddrar i historiken, samtidigt som all tidigare information finns kvar.
 
@@ -436,11 +436,11 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Stöd för objektexpansion
 SensorThings-entiteter kan nu utökas med attribut från relaterade underordnade objekt. Då visas den relationella SensorThings-modellen som en traditionell platt tabell som passar för GIS.
 
-När platsentiteter väljs kan användaren exempelvis expandera till ”Things &gt; Datastreams &gt; Observations”. Det ger flera överlagrade punktobjekt, ett per observation, med attribut från platsen, saken, dataströmmen och observationen.
+När platsentiteter väljs kan användaren exempelvis expandera till ”Things &gt; Datastreams &gt; Observations”. Det ger flera överlagrade punktobjekt, ett per observation, med attribut från platsen, företeelsen, dataströmmen och observationen.
 
 Funktionen bör kombineras med utbredning, objektgräns eller eget filter, eftersom begärandena annars kan bli mycket krävande för bakomliggande tjänst!
 
-Ett alternativ begränsar antalet underordnade objekt som returneras vid expansion. Som standard returneras ett försiktigt antal för att minska belastningen på tjänsterna. Användaren måste uttryckligen välja att hämta stora mängder objekt.
+Ett alternativ begränsar antalet underordnade objekt som returneras vid expansion. Som standard returneras ett begränsat antal för att minska belastningen på tjänsterna. Användaren måste uttryckligen välja att hämta stora mängder objekt.
 
 ![](images/entries/457f84d686c8c91d0fc894920ab462511226c0d2.webp)
 
@@ -502,7 +502,7 @@ Dialogrutorna för ArcGIS-inställningar har fått ett prefixfält där använda
 
 Funktionen utvecklades av [Vytax](https://github.com/Vytax)
 ### Funktion: Snabb uppskattning av utbredning vid SAP HANA-anslutningar
-Med den nya anslutningsinställningen \"use estimated metadata\" kan lagrade metadata om utbredning användas. Det ger förberäknad utbredning och betydligt snabbare anslutning för stora tabeller.
+Med den nya anslutningsinställningen ”use estimated metadata” kan lagrade metadata om utbredning användas. Det ger förberäknad utbredning och betydligt snabbare anslutning för stora tabeller.
 
 Dyra aggregeringsfunktioner undviks när utbredningen beräknas på nytt, men utbredningsinformationen för HANA-tabeller finns först efter en deltasammanslagning. Som standard används den vanliga metoden med aggregeringsfunktioner om informationen saknas eller ännu inte har beräknats.
 
@@ -538,9 +538,9 @@ Dessutom har skriptredigeraren för bearbetning anpassats för att använda klas
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Registrera egna höjdprofilkällor
-En ny klass, `QgsProfileSourceRegistry`, låter både kärnans utvecklare och utvecklare av insticksmoduler registrera andra profilkällor än kartlager, exempelvis källor baserade på profiltjänster på webben.
+En ny klass, `QgsProfileSourceRegistry`, låter utvecklare av både kärnan och insticksmoduler registrera andra profilkällor än kartlager, exempelvis källor baserade på profiltjänster på webben.
 
-Dessa egna källor kan skapa höjdprofiler som visas i huvudpanelen för höjdprofiler och som layoutobjekt.
+Dessa egna källor kan skapa höjdprofiler som visas i den huvudsakliga dockningspanelen för höjdprofiler och som layoutobjekt.
 
 Insticksmoduler bör skapa en underklass till `QgsAbstractPluginSource` och skicka den till registret via `registerProfileSource()`. Registrerade källor bör på motsvarande sätt avregistreras med `unregisterProfileSource()`, troligen i metoden `unload()`.
 
@@ -576,10 +576,10 @@ Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 | Ballongannoteringar tar inte över textformateringen | [#57423](https://github.com/qgis/QGIS/issues/57423) | Kan inte återskapa felet |  |
 | Generera XYZ-kakel återger inte etiketter från ArcGIS Vector Tile Service-lager | [#57443](https://github.com/qgis/QGIS/issues/57443) | [PR #57517](https://github.com/qgis/QGIS/pull/57517) | I kö |
 | Ett blanksteg efter värdnamnet i SQL Server ger inkonsekventa fel | [#57358](https://github.com/qgis/QGIS/issues/57358) | [PR #57518](https://github.com/qgis/QGIS/pull/57518) | I kö |
-| GDAL/OGR-algoritmer för bearbetning kan utan varning ge felaktiga resultat om indata är ett vektorminneslager med en fid-kolumn | [#57343](https://github.com/qgis/QGIS/issues/57343) | [PR #57522](https://github.com/qgis/QGIS/pull/57522) | I kö |
+| GDAL/OGR-algoritmer för bearbetning kan utan varning ge felaktiga resultat om indata är ett vektorlager i minnet med en "fid"-kolumn | [#57343](https://github.com/qgis/QGIS/issues/57343) | [PR #57522](https://github.com/qgis/QGIS/pull/57522) | I kö |
 | Sortering av attributtabellens rader fungerar inte | [#57338](https://github.com/qgis/QGIS/issues/57338) | [PR #57624](https://github.com/qgis/QGIS/pull/57624) | I kö |
 | Det går inte att redigera element i utskriftslayouten efter att ett element låsts | [#57331](https://github.com/qgis/QGIS/issues/57331) | [PR #57543](https://github.com/qgis/QGIS/pull/57543) | I kö |
-| QGIS 3.34 LTR läser inte in REST-tjänster med hänvisare | [#57288](https://github.com/qgis/QGIS/issues/57288) | Kan inte återskapa felet (på master) |  |
+| QGIS 3.34 LTR läser inte in REST-tjänster med hänvisningsinformation | [#57288](https://github.com/qgis/QGIS/issues/57288) | Kan inte återskapa felet (på master) |  |
 | En ny PostGIS/PostgreSQL-anslutning sparar INTE användarnamn och lösenord när det begärs | [#57284](https://github.com/qgis/QGIS/issues/57284) | [PR #57544](https://github.com/qgis/QGIS/pull/57544) |  |
 | QGIS låser sig när typsnittsstorleken för etiketter sätts till mindre än 0,3 med meter som enhet | [#57336](https://github.com/qgis/QGIS/issues/57336) | [PR #57560](https://github.com/qgis/QGIS/pull/57560) |  |
 | Server: OAPIF/WFS3-tjänstens samlings-ID stämmer inte | [#57556](https://github.com/qgis/QGIS/issues/57556) | [PR #57561](https://github.com/qgis/QGIS/pull/57561) | I kö |
@@ -587,11 +587,11 @@ Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 | [UX][Layouter] Rätta mutex för teckenförklaringsobjektets stil | Ej rapporterat | [PR #57605](https://github.com/qgis/QGIS/pull/57605) | Ej tillämpligt |
 | Uttryckets utdata visas inte förrän attributtabellen öppnas (PostGIS-lager) | [#57578](https://github.com/qgis/QGIS/issues/57578) | Kan inte återskapa felet (på master och 3.36) |  |
 | QGIS Server placerar kartobjekten fel i utdata när det finns fler än en karta | [#57631](https://github.com/qgis/QGIS/issues/57631) | Inget fel |  |
-| Det markerade objektet är fortfarande markerat som ”dirty” efter sparande i attributtabellens formulärvy | [#57644](https://github.com/qgis/QGIS/issues/57644) | [PR #57674](https://github.com/qgis/QGIS/pull/57674) |  |
+| Det markerade objektet är fortfarande markerat som ”dirty” efter att det sparats i attributtabellens formulärvy | [#57644](https://github.com/qgis/QGIS/issues/57644) | [PR #57674](https://github.com/qgis/QGIS/pull/57674) |  |
 | JSON-sträng läses inte från GPKG | [#57673](https://github.com/qgis/QGIS/issues/57673) | [PR #57707](https://github.com/qgis/QGIS/pull/57707) | Ej tillämpligt |
 | Värdekartor ignorerar fältlängden | [#57634](https://github.com/qgis/QGIS/issues/57634) | [PR #57690](https://github.com/qgis/QGIS/pull/57690) |  |
 | Identifieringsresultaten för rastervärden använder fel decimaltecken | [#57765](https://github.com/qgis/QGIS/issues/57765) | [PR #57769](https://github.com/qgis/QGIS/pull/57769) | I kö |
-| Listrutan för värderelationer återgår till standardvärdet när ett undertypsalternativ väljs | [#57808](https://github.com/qgis/QGIS/issues/57808) | Kan inte återskapa felet (inväntar återkoppling) |  |
+| Problem med listrutan för värderelationer – valet återgår till standardvärdet när ett undertypsalternativ väljs | [#57808](https://github.com/qgis/QGIS/issues/57808) | Kan inte återskapa felet (inväntar återkoppling) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -600,8 +600,8 @@ Funktionen utvecklades av [Alessandro Pasotti (itOpen / qcooperative)](https://w
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Åtgärdswidgeten visas felaktigt | [#33464](https://github.com/qgis/QGIS/issues/33464), [#57398](https://github.com/qgis/QGIS/issues/57398), [#56966](https://github.com/qgis/QGIS/issues/56966) | [PR #57475](https://github.com/qgis/QGIS/pull/57475) | Olämpligt |
-| Anpassade egenskaper variableNames och variableValues rensas när lagret har fler än en anpassad variabel | [#57334](https://github.com/qgis/QGIS/issues/57334) | [PR #57490](https://github.com/qgis/QGIS/pull/57490) | Olämpligt |
-| Standardvärden som beror på andra fält tillämpas inte korrekt när fältet saknas i ett formulär skapat med dra och släpp-designern | [#57411](https://github.com/qgis/QGIS/issues/57411) | [PR #57527](https://github.com/qgis/QGIS/pull/57527) | Olämpligt |
+| De anpassade egenskaperna variableNames och variableValues rensas när lagret har fler än en anpassad variabel | [#57334](https://github.com/qgis/QGIS/issues/57334) | [PR #57490](https://github.com/qgis/QGIS/pull/57490) | Olämpligt |
+| Standardvärden som beror på andra fält tillämpas inte korrekt när fältet saknas i ett formulär skapat med dra och släpp-redigeraren | [#57411](https://github.com/qgis/QGIS/issues/57411) | [PR #57527](https://github.com/qgis/QGIS/pull/57527) | Olämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -633,7 +633,7 @@ Funktionen utvecklades av [Sandro Santilli (strk)](https://strk.kbt.io/)
 | QGIS kraschar vid digitalisering av linjer | [#57617](https://github.com/qgis/QGIS/issues/57617) | Kan inte återskapa felet |  |
 | Krasch när topologikontrollen körs för att validera korrigerande redigeringar. | [#53425](https://github.com/qgis/QGIS/issues/53425) | [PR #57695](https://github.com/qgis/QGIS/pull/57695) | [PR #57712](https://github.com/qgis/QGIS/pull/57712) |
 | Topologikontrollen kraschar | [#57627](https://github.com/qgis/QGIS/issues/57627) | [PR #57695](https://github.com/qgis/QGIS/pull/57695) | [PR #57712](https://github.com/qgis/QGIS/pull/57712) |
-| Kompilering med Qt 6 i Debian sid misslyckas vid byggnad av sip-bindningar för Python | [#57760](https://github.com/qgis/QGIS/issues/57760) | Fel uppströms, inväntar svar från PyQt/sips e-postlista |  |
+| Kompilering med Qt 6 i Debian sid misslyckas när SIP-bindningarna för Python byggs | [#57760](https://github.com/qgis/QGIS/issues/57760) | Fel uppströms, inväntar svar från PyQt/sips e-postlista |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -643,7 +643,7 @@ Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/)
 | --- | --- | --- | --- |
 | Verktyget för att kopiera och klistra in objekt sätter heltals- och decimaltalsfält i målobjektet till 0 när källfälten är NULL | [#57710](https://github.com/qgis/QGIS/issues/57710) | [PR #57851](https://github.com/qgis/QGIS/pull/57851) | [PR #57855](https://github.com/qgis/QGIS/pull/57855) |
 | Export av PostgreSQL-lager med flera geometrikolumner misslyckas | [#57757](https://github.com/qgis/QGIS/issues/57757) | Inget fel |  |
-| Georefereringsverktyget: Standardnamnet för export har ett accenttecken på franska (_modifié) | [#55389](https://github.com/qgis/QGIS/issues/55389) | [Transifex](https://app.transifex.com/qgis/QGIS/translate/#fr/$/412589941?q=text%3A_modified) |  |
+| Georefereringsverktyget: Standardnamnet vid export innehåller en fransk accent (_modifié) | [#55389](https://github.com/qgis/QGIS/issues/55389) | [Transifex](https://app.transifex.com/qgis/QGIS/translate/#fr/$/412589941?q=text%3A_modified) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -651,8 +651,8 @@ Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Jean Felder (Oslandia)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
-| qgsabstractmaterialsettings: Hantera markering i addParametersToEffect | Ej rapporterat | [PR #57803](https://github.com/qgis/QGIS/pull/57803) | Inte återporterat |
-| qgs3daxis: Rätta val av kubsida | Ej rapporterat | [PR #57848](https://github.com/qgis/QGIS/pull/57848) |  |
+| qgsabstractmaterialsettings: Hantera markering i addParametersToEffect | Ej rapporterat | [PR #57803](https://github.com/qgis/QGIS/pull/57803) | Har inte bakåtporterats |
+| qgs3daxis: Rätta valet av kubsida | Ej rapporterat | [PR #57848](https://github.com/qgis/QGIS/pull/57848) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -665,14 +665,14 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 | Rätta fel som rör vektorexporter med selektiv maskering | [PR #57623](https://github.com/qgis/QGIS/pull/57623) | För påträngande |  |
 | Rätta fel som rör vektorexporter med selektiv maskering | [PR #57498](https://github.com/qgis/QGIS/pull/57498) | För påträngande |  |
 | Escape ska rensa aktuella identifieringsresultat | [#47984](https://github.com/qgis/QGIS/issues/47984) | [PR #57774](https://github.com/qgis/QGIS/pull/57774) | Ej tillämpligt |
-| Rätta att vissa GRASS-vektorer felaktigt visas som dataset | Ej rapporterat | [PR #57780](https://github.com/qgis/QGIS/pull/57780) | [PR #57786](https://github.com/qgis/QGIS/pull/57786) |
+| Rätta felet att vissa GRASS-vektorer visas som dataset | Ej rapporterat | [PR #57780](https://github.com/qgis/QGIS/pull/57780) | [PR #57786](https://github.com/qgis/QGIS/pull/57786) |
 | Försök inte läsa in utbredningssträngar som lager | [#57758](https://github.com/qgis/QGIS/issues/57758) | [PR #57772](https://github.com/qgis/QGIS/pull/57772) | [PR #57787](https://github.com/qgis/QGIS/pull/57787) |
-| Begränsa klassificering med fast intervall till högst 999 klasser | [PR #50290](https://github.com/qgis/QGIS/pull/50290) | [PR #57722](https://github.com/qgis/QGIS/pull/57722) | Olämpligt |
-| Försök inte ansluta widgeten till null-värda vektorkakellager | Ej rapporterat | [PR #57721](https://github.com/qgis/QGIS/pull/57721) | Ej tillämpligt |
+| Begränsa klassificeringen med fast intervall till högst 999 klasser | [PR #50290](https://github.com/qgis/QGIS/pull/50290) | [PR #57722](https://github.com/qgis/QGIS/pull/57722) | Olämpligt |
+| Försök inte ansluta widgeten till vektorkakellager som är null | Ej rapporterat | [PR #57721](https://github.com/qgis/QGIS/pull/57721) | Ej tillämpligt |
 | Visa inte den ogiltiga varningen ”Style not found in database” när vektorkakellager läggs till | Ej rapporterat | [PR #57714](https://github.com/qgis/QGIS/pull/57714) | Olämpligt |
 | Ersätt bearbetningens standardinställning för filändelse med en strängbaserad inställning | [#57676](https://github.com/qgis/QGIS/issues/57676) | [PR #57702](https://github.com/qgis/QGIS/pull/57702) | Olämpligt |
 | Rätta felaktiga försök att läsa in modellutdata i projekt | [#57698](https://github.com/qgis/QGIS/issues/57698) | [PR #57701](https://github.com/qgis/QGIS/pull/57701) | [PR #57715](https://github.com/qgis/QGIS/pull/57715) |
-| Rätta att dialogrutan för att lägga till objekt inte återställer sin position när den visas modalt | Ej rapporterat | [PR #57686](https://github.com/qgis/QGIS/pull/57686) | [PR #57700](https://github.com/qgis/QGIS/pull/57700) |
+| Rätta felet att dialogrutan för att lägga till objekt inte återställer sin position när den visas modalt | Ej rapporterat | [PR #57686](https://github.com/qgis/QGIS/pull/57686) | [PR #57700](https://github.com/qgis/QGIS/pull/57700) |
 | Rätta åtgärden ”open in external editor” i Python-skriptredigeraren | Ej rapporterat | [PR #57682](https://github.com/qgis/QGIS/pull/57682) | Olämpligt |
 | Rätta trasigt stöd för förhämtning för rasterlager | Ej rapporterat | [PR #57663](https://github.com/qgis/QGIS/pull/57663) | [PR #57667](https://github.com/qgis/QGIS/pull/57667) |
 | Rätta saknad information om fälttyp, exempelvis i attributtabellens vågräta rubrikers verktygstips | Ej rapporterat | [PR #57621](https://github.com/qgis/QGIS/pull/57621) | Olämpligt |

@@ -478,15 +478,15 @@ New 'Favorites' functionality has been added for Processing alogrithms, allowing
 This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
 ### Feature: Add creation options support to some native raster Processing algorithms
 More raster creation options have been added to native Processing algorithms for more control of the output format (compression level, world file generation etc.). Affected algorithms include:
-- Cell statistics
+- Στατιστικά κελιών
 - Constant raster
 - Export mesh
 - Συμπλήρωση εικονοστοιχείων χωρίς τιμές
 - Fuzzify raster
-- Line density
-- Random raster
-- DTM filter (slope-based)
-- Equal to frequency
+- Πυκνότητα γραμμών
+- Τυχαίο ψηφιδωτό
+- Φίλτρο DTM (βάσει κλίσης)
+- Συχνότητα (ίσο προς)
 - Raster boolean AND/OR
 - Raster stack position
 - Reclassify

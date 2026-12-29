@@ -12,7 +12,7 @@ type: visual-changelog
 # Ändringslogg för QGIS 2.12{#changelog212 }
 ![bild1](images/projects/3648539707d0789903fdfedac3705584f12fa6ac.png)
 
-Releasedatum: 2015-10-23
+Utgivningsdatum: 2015-10-23
 
 Det här är ändringsloggen för nästa QGIS-utgåva, version 2.12.0 ”Lyon”, efter staden som stod värd för utvecklarmötet i april 2012.
 
@@ -33,7 +33,7 @@ Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med ti
 Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
 - **Guldsponsor:** [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
 - Silversponsor: [AGH University of Science and Technology, Kraków, Polen](http://www.agh.edu.pl/en)
-- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Förbundslandet Vorarlberg, Österrike](http://www.vorarlberg.at/)
 - Silversponsor: [Office of Public Works, Irland](http://www.opw.ie/)
 - Silversponsor: [Sourcepole AG, Schweiz](http://www.sourcepole.com/)
 - Bronssponsor: [Lutra Consulting, Storbritannien](http://www.lutraconsulting.co.uk/)
@@ -47,7 +47,7 @@ Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomi
 - Bronssponsor: [Chartwell Consultants Ltd, Kanada](http://www.chartwell-consultants.com/)
 - Bronssponsor: [Trage Wegen vzw, Belgien](http://www.tragewegen.be/)
 - Bronssponsor: [GFI - Gesellschaft fr Informations technologie mbH, Tyskland](http://www.gfi-gis.de/)
-- Bronssponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
+- Bronssponsor: [GKG Kassel (Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
 - Bronssponsor: [GIS-Support, Polen](http://www.gis-support.com/)
 - Bronssponsor: [ADLARES GmbH, Tyskland](http://www.adlares.com/)
 - Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
@@ -75,7 +75,7 @@ I stället för en tom, vit kartduk visar QGIS nu en lista över dina senaste pr
 Med biblioteket AddressSanitizer har hundratals minnesläckor identifierats och rättats. Automatiska kodgranskningar med Coverity Scan har regelbundet använts för att hitta potentiella problem. Antalet fel enligt Coverity är nu imponerande lågt, bara 0,02 fel per 1 000 kodrader. Biblioteket med automatiska enhetstester har också vuxit betydligt under arbetet med 2.12, vilket har gjort att fler regressioner kunnat upptäckas och rättas omedelbart. I 2.12 lade vi också till kontinuerlig testning på OS X, så att varje incheckning testas med enhetstestsviten på både Linux och OS X.
 
 ![bild12](images/entries/774d1839283f357009c64811bd000e2f8ad97c7a.webp)
-### Funktion: Avancerad inställningsredigerare
+### Funktion: Redigerare för avancerade inställningar
 En ny panel i inställningsdialogrutan låter dig redigera alla alternativ som redan har definierats i din profil. Den är endast avsedd för avancerade användare eftersom ändringar som görs utan full förståelse för inställningarna kan leda till oväntat beteende i QGIS.
 
 **Funktionen utvecklades av:** Matthias Kuhn på [OpenGIS](http://www.opengis.ch/)
@@ -89,7 +89,7 @@ Med den här funktionen kan du skapa lagergrupper där bara ett lager i taget f�
 **Den här funktionen finansierades av:** Regionen Toscana (Italien) – SITA (CIG: 63526840AE)
 
 ![bild14](images/entries/5c68a4deab4d6058d05d3129fec89c6f9abb8530.webp)
-### Funktion: Filtrera fältvärden i uttryckswidgeten
+### Funktion: Filtrera fältvärden i uttrycksredigeraren
 När du skapar ett uttryck som använder värden från ett fält kan du nu filtrera panelen med förhandsvisade fältvärden.
 
 **Den här funktionen utvecklades av:** Salvatore Larosa
@@ -116,7 +116,7 @@ Fler geometribaserade funktioner har lagts till, bland annat:
 En ny funktion, `project_color`, har lagts till. Den hämtar en färg från projektets färgschema med hjälp av namnet. Det gör att du kan skapa ”länkade färger” där färgen för symbol- eller etikettkomponenter binds till en färg i projektets färgschema. När du uppdaterar färgen i schemat uppdateras alla länkade färger automatiskt så att de stämmer överens!
 
 Dessutom har några användbara uttryck flyttats från insticksmodulen expressions+, bland annat:
-- `color_part`: hämtar en viss färgkomponent, till exempel röd, nyans eller alfa, från en färg
+- `color_part`: hämtar en viss färgkomponent, till exempel rödkanal, nyans eller alfa, från en färg
 - `set_color_part`: låter dig ändra en viss färgkomponent, till exempel alfavärdet (opaciteten)
 - `day_of_week`: returnerar veckodagen som ett tal från ett datum
 
@@ -138,7 +138,7 @@ Du kan hantera globala variabler via menyn `Inställningar -> Alternativ` och pr
 
 ![bild18](images/entries/19aca1d680543a4013c53ba80406bdd5ebff88c5.webp)
 ## Analysverktyg
-### Funktion: Antal hörn som härlett fält i identifieringsverktyget
+### Funktion: Antal hörn som härlett attribut i identifieringsverktyget
 När du använder identifieringsverktyget på ett linjeobjekt visas nu antalet hörn i objektet som ett extra härlett attribut.
 ### Funktion: Verktyg för rasterjustering
 Det nya verktyget i biblioteket qgis_analysis kan ta emot flera raster som indata och:
@@ -167,8 +167,8 @@ Med verktyget **Geometry Snapper** kan du anpassa kanter och hörn i ett vektorl
 QGIS 2.12 introducerar ett nytt autentiseringssystem (se [PR 2330, QEP 14](https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/qep-14-authentication-system.rst)). Det omfattar följande:
 - Autentiseringskonfigurationer krypterade med ett huvudlösenord och lagrade i en SQLite-databas
 - Arkitektur för insticksmoduler med autentiseringsmetoder (liknande den för dataleverantörer)
-- Insticksmoduler för grundläggande autentisering
-- Insticksmodulen för grundläggande autentisering är integrerat med PostGIS- och OWS-anslutningar
+- Insticksmodul för grundläggande autentisering
+- Insticksmodulen för grundläggande autentisering är integrerad med PostGIS- och OWS-anslutningar
 - Fungerar parallellt med den befintliga inställningen för användarnamn och lösenord (som fortfarande fungerar fullt ut)
 - Konfigurationer för SSL-serveranslutningar (spara undantag eller egna inställningar för SSL-anslutningsfel)
 
@@ -176,7 +176,7 @@ Relaterat till PKI-autentisering:
 - Importera ytterligare certifikatutfärdare, mellanliggande utfärdare och paket med personliga identiteter
 - Hantera certifikatens delar på samma sätt som i Firefox
 - Insticksmoduler för autentiseringsmetoder för PEM- och PKCS#12-paket på disken samt för lagrade personliga identiteter
-- Integrerat med OWS-leverantörsanslutningar (PostGIS och andra databaser kräver lite mer arbete)
+- Integrerat med anslutningar till OWS-datakällor (PostGIS och andra databaser kräver lite mer arbete)
 
 För delade projekt, även sådana på en nätverksenhet, kan du ändra ID:t för autentiseringskonfigurationen (authcfg) till ett värde som delas av användarna.
 
@@ -206,7 +206,7 @@ QGIS-bläddraren stöder nu fler funktioner för PostGIS-anslutningar, bland ann
 ![bild5](images/entries/00820dbcf67c97b61154e7e1f41af0397009b548.webp)
 ## Dataleverantörer
 ### Funktion: Förbättrad PostGIS-leverantör
-Följande förbättringar har gjorts av PostGIS-leverantören:
+Följande förbättringar har gjorts i PostGIS-datakällestödet:
 - bättre prestanda för regelbaserad rendering av PostGIS-lager
 - stöd för sammansatta nycklar i vyer
 
@@ -228,7 +228,7 @@ Det här är en stor förbättring av hur QGIS återger attributtabeller. Du kan
 **Funktionen utvecklades av:** [Nathan Woodrow](http://nathanw.net/)
 
 ![bild8](images/entries/ae9afefda043d31ef7718528d506d98e90e7a1f7.webp)
-### Funktion: Stöd för relativa sökvägar i widgetar
+### Funktion: Stöd för relativa sökvägar i gränssnittselement
 För följande typer av redigeringswidgetar:
 - Filnamn
 - Foto
@@ -257,7 +257,7 @@ Dessutom har fler verktyg för redigering och ändring av geometrier uppdaterats
 
 ![bild10](images/entries/215ead2dd5e43e394d47169a7fd82aa5cc08b6b6.webp)
 ## Etikettering
-### Funktion: Datadefinierad kvadrant i läget ”around point”
+### Funktion: Datadefinierad kvadrant i läget ”Around Point”
 Du kan nu ange kvadranten med data när en punktetikett placeras i läget Around Point. Det gör att du manuellt kan åsidosätta kvadrantplaceringen för en viss etikett medan övriga etiketter placeras automatiskt.
 
 Läs mer i [den här artikeln](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/).
@@ -319,7 +319,7 @@ Läs mer i det här [blogginlägget](http://www.lutraconsulting.co.uk/blog/2015/
 ### Funktion: Förbättrad atlasnavigering
 Du kan nu ange ett fält eller uttryck som ”sidnamn” för atlaslayouter. En kombinationsruta för sidnummer har lagts till i atlasverktygsfältet och visar både tillgängliga sidnummer och namn. Därmed kan du gå direkt till en viss sida i atlasen.
 
-Sidnamnet kan också användas i uttryck för symbologi och etiketter för att möjliggöra avancerad stil i atlasobjekt utifrån deras sidnamn.
+Sidnamnet kan också användas i uttryck för symbolik och etikettering för att möjliggöra avancerad stil i atlasobjekt utifrån deras sidnamn.
 
 **Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
@@ -385,8 +385,8 @@ Nu kan du dölja sidorna när du redigerar och exporterar layouter. Det är anv�
 ## Insticksmoduler
 ### Funktion: Uppdatering av GRASS-insticksmodulen
 GRASS-insticksmodulen har uppdaterats med stöd för GRASS 7. Du kan bläddra bland och läsa in GRASS-lager från QGIS-bläddraren eller bläddrarpanelen. Vektordata från GRASS kan redigeras direkt i QGIS. Projektet omfattar följande arbetspaket:
-- Uppgradering av insticksbiblioteket och bygge för flera versioner
-- Integrering av QGIS webbläsare och webbläsarpanel
+- Uppgradering av insticksbiblioteket och byggen för flera versioner
+- Integrering av QGIS bläddrare och bläddrarpanel
 - Stöd för kartuppsättningar, moduler och kommandoskal för dataanalys
 - vektorredigering
 
@@ -425,7 +425,7 @@ Syftet är att göra motorn mer flexibel än implementationen i QgsPalLabeling:
 > - tillåta flera typer av etiketter per lager
 > - stödja egna etikettleverantörer (till exempel i insticksmoduler)
 > - göra etikettmotorn oberoende av kartrenderingsmotorn
-> - göra det enklare att automatiskt testa etikettmotorn och dess komponenter
+> - göra det enklare att testa automatiskt etikettmotorn och dess komponenter
 
 Läs mer i det här [blogginlägget](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/)
 
@@ -455,7 +455,7 @@ Mer information finns i [den här artikeln](http://www.itopen.it/qgis-server-bin
 ### Funktion: getMap i DXF-format
 Nu går det att hämta resultatet av en GetMap-begäran till WMS i DXF-format. Det har samma funktioner, alternativ och begränsningar som i QGIS för skrivbordet.
 
-| Sample URL: | `http://yourserver.org/cgi-bin/qgismapserver.fcgi?` | `map=/path/to/your/projectfile.qgs&` | `SERVICE=WMS&` | `VERSION=1.3.0&` | `REQUEST=GetMAP&` | `FORMAT=application/dxf&` | `FORMAT_OPTIONS=SCALE:500;MODE:SYMBOLLAYERSYMBOLOGY&` | `FILE_NAME=youroutputfilename.dxf&` | `CRS=EPSG:EPSG:21781&` | `BBOX=695558.73070825,244430.77224034,697158.88528251,245722.25976142&` | `WIDTH=1042&` | `HEIGHT=841&` | `LAYERS=yourdxfexportlayers`
+| Exempel på URL: | `http://yourserver.org/cgi-bin/qgismapserver.fcgi?` | `map=/path/to/your/projectfile.qgs&` | `SERVICE=WMS&` | `VERSION=1.3.0&` | `REQUEST=GetMAP&` | `FORMAT=application/dxf&` | `FORMAT_OPTIONS=SCALE:500;MODE:SYMBOLLAYERSYMBOLOGY&` | `FILE_NAME=youroutputfilename.dxf&` | `CRS=EPSG:EPSG:21781&` | `BBOX=695558.73070825,244430.77224034,697158.88528251,245722.25976142&` | `WIDTH=1042&` | `HEIGHT=841&` | `LAYERS=yourdxfexportlayers`
 
 Se även [QGIS som OGC-dataserver](http://docs.qgis.org/2.18/en/docs/user_manual/working_with_ogc/ogc_server_support.html#dxf-export) för alla tillgängliga alternativ.
 
@@ -498,7 +498,7 @@ Dessa problem har rättats i QGIS 2.12. Om du tidigare har gjort symbolernas kon
 
 ![bild40](images/entries/a678d22393345b4fcc07b5bd023babe383151b46.webp)
 ### Funktion: Lägg till pixlar som storleksenhet för all symbologi
-För alla storleksfält finns nu ett tredje alternativ, ”pixel”, utöver ”mm” och ”map units”. Det gäller symbolstorlekar, linjebredder, strecklängder, förskjutningar med mera. Det kan vara till hjälp när du utformar för skärm i stället för utskrift.
+För alla storleksfält finns nu ett tredje alternativ, ”pixel”, utöver ”mm” och ”kartenheter”. Det gäller symbolstorlekar, linjebredder, strecklängder, förskjutningar med mera. Det kan vara till hjälp när du utformar för skärm i stället för utskrift.
 
 **Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 

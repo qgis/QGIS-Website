@@ -886,12 +886,12 @@ Bugs fixed by [Matthias Kuhn](https://www.opengis.ch/)
 | Fix readability of text when using dark themes | [#47065](https://github.com/qgis/QGIS/issues/47065) | [PR #47071](https://github.com/qgis/QGIS/pull/47071) | [PR #47074](https://github.com/qgis/QGIS/pull/47074) |
 | Fix sqlite errors on startup caused by default style database import logic | unreported | [PR #47070](https://github.com/qgis/QGIS/pull/47070) | not suitable |
 | Fix color widgets incorrectly change colors when mouse is hovered over widget | unreported | [PR #47069](https://github.com/qgis/QGIS/pull/47069) | [PR #47077](https://github.com/qgis/QGIS/pull/47077) |
-| Avoid crs definition errors when closing options dialog | [#47014](https://github.com/qgis/QGIS/issues/47014) | [PR #47061](https://github.com/qgis/QGIS/pull/47061) | n/a |
+| Avoid crs definition errors when closing options dialog | [#47014](https://github.com/qgis/QGIS/issues/47014) | [PR #47061](https://github.com/qgis/QGIS/pull/47061) | N/A |
 | Fix duplicate shortcut registered warning on startup | unreported | [PR #46983](https://github.com/qgis/QGIS/pull/46983) | not suitable |
 | Fix scroll wheel events get \"stuck\" when scrolling to bottom of areas | unreported | [PR #46958](https://github.com/qgis/QGIS/pull/46958) | [PR #46987](https://github.com/qgis/QGIS/pull/46987) |
 | Flag a lot of situations where ballpark transforms are appropriate so warnings are not shown | [#45621](https://github.com/qgis/QGIS/issues/45621) | [PR #46957](https://github.com/qgis/QGIS/pull/46957) | [PR #46961](https://github.com/qgis/QGIS/pull/46961) |
 | Fix crashes when saving layer styles | [#46954](https://github.com/qgis/QGIS/issues/46954) | [PR #46955](https://github.com/qgis/QGIS/pull/46955) | not suitable |
-| Fix broken merge features tool | unreported | [PR #46924](https://github.com/qgis/QGIS/pull/46924) | n/a |
+| Fix broken merge features tool | unreported | [PR #46924](https://github.com/qgis/QGIS/pull/46924) | N/A |
 | \[mssql\] Fix provider on case-sensitive database locales | [#46907](https://github.com/qgis/QGIS/issues/46907) | [PR #46923](https://github.com/qgis/QGIS/pull/46923) | [PR #46949](https://github.com/qgis/QGIS/pull/46949) |
 | \[mssql\] Fix inserting features when pk attribute name contains special chars | [#42290](https://github.com/qgis/QGIS/issues/42290) | [PR #46876](https://github.com/qgis/QGIS/pull/46876) | [PR #46903](https://github.com/qgis/QGIS/pull/46903) |
 

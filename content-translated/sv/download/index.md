@@ -21,11 +21,11 @@ Projektet är resultatet av stora gemensamma insatser från många medlemmar som
 
 Oavsett om du väljer att donera eller inte hoppas vi att du har glädje av att använda det vi har skapat. Vi uppmuntrar dig att dela din nedladdade kopia så att fler kan få nytta av den.
 
-Våra allra bästa hälsningar!
+Med våra allra bästa hälsningar!
 
 {{<paragraph-start textClasses="is-size-7 has-text-weight-medium" >}}
 
-Donationer till QGIS kan vara avdragsgilla i vissa länder. Kontakta din lokala skattemyndighet för mer information. Om du vill göra avdrag som tyskt företag eller tysk organisation ska du donera via [den tyska QGIS-användargruppen](https://qgis.de/doku.php/verein/spenden). De kan utfärda ett donationsintyg.
+Donationer till QGIS kan vara avdragsgilla i vissa länder. Kontakta din lokala skattemyndighet för mer information. Om du vill göra avdrag som tyskt företag eller som tysk organisation ska du donera via [den tyska QGIS-användargruppen](https://qgis.de/doku.php/verein/spenden). De kan utfärda ett donationsintyg.
 
 {{<paragraph-end >}}
 
@@ -61,7 +61,7 @@ Du kan också installera QGIS via MacPorts. Se [installationsanvisningarna för 
 
 {{<platform-content-start platform="linux" >}}
 ## Linux
-GNU/Linux är ett fritt operativsystem som bygger på samma principer som QGIS. Vi tillhandahåller installationsprogram för binärpaket för många GNU/Linux-varianter, däribland rpm- och deb-paket. Välj distribution nedan:
+GNU/Linux är ett fritt operativsystem som bygger på samma principer som QGIS. Vi tillhandahåller installationsprogram för binärpaket för många GNU/Linux-varianter, däribland RPM- och DEB-paket. Välj distribution nedan:
 - [Debian/Ubuntu]({{< ref "resources/installation-guide#debian--ubuntu" >}})
 - [Fedora]({{< ref "resources/installation-guide#fedora" >}})
 - [NixOS]({{< ref "resources/installation-guide#nixos" >}})
@@ -96,19 +96,19 @@ GNU/Linux är ett fritt operativsystem som bygger på samma principer som QGIS. 
 
 {{<platform-content-start platform="source" >}}
 ## Källkod
-QGIS är fri programvara med öppen källkod som omfattas av **GNU General Public License**. Det innebär att källkoden kan hämtas som tar-arkiv eller från Git-arkivet.
+QGIS är fri programvara med öppen källkod som omfattas av **GNU General Public License**. Det innebär att källkoden kan hämtas som tararkiv eller från Git-förrådet.
 
-Källkoden till QGIS finns [här (senaste utgåvan)](/downloads/qgis-latest.tar.bz2) och [här (senaste långtidssupportutgåvan)](/downloads/qgis-latest-ltr.tar.bz2)
+Källkoden till QGIS finns [här (senaste utgåvan)](/downloads/qgis-latest.tar.bz2) och [här (senaste utgåvan med långtidssupport)](/downloads/qgis-latest-ltr.tar.bz2)
 
-Se installationsguiden för hur du kompilerar QGIS från källkod för de olika plattformarna: [här](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
+Se installationsguiden för hur du kompilerar QGIS från källkoden på olika plattformar: [här](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
 
-Du kan också hämta källkoden genom att klona eller skapa en förgrening av vårt [GitHub-arkiv](https://github.com/qgis/QGIS).
+Du kan också hämta källkoden genom att klona eller gaffla vårt [GitHub-arkiv](https://github.com/qgis/QGIS).
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="example" >}}
 ## Exempeldatauppsättningar
-För test- och inlärningssyften finns [en exempeldataset](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
+För test- och inlärningssyften finns [en exempeldatauppsättning](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), som innehåller samlingar av data från olika källor och i olika format.
 
 {{<platform-content-end >}}
 

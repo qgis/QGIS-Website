@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 januari 2015</span>
+  <span>1 januari 2015</span>
 </p>
 
 ## Introduktion
@@ -46,12 +46,12 @@ I genomsnitt använde 93 % av kursens studenter QGIS och undervisningsmaterialet
 Bland svaren på frågan *”Vad var bäst med kursen?”* fanns följande:
 - *Detaljrikedomen i det inspelade audiovisuella materialet om QGIS.*
 - *Att använda och lära sig QGIS*
-- *QGIS-programvaran var intressant*
+- *QGIS var intressant*
 - *Jag tyckte om kursen, särskilt att använda QGIS*
-- *Bra val att använda öppen källkod*
+- *Bra att använda programvara med öppen källkod*
 - *Videorna som hjälpte oss att orientera oss i QGIS var fantastiska*
 - *De praktiska övningarna och undervisningen i QGIS*
-- *Att få använda programmen praktiskt genom QGIS*
+- *Att få använda programmen i praktiken genom QGIS*
 - *QGIS var ett bra sätt att få erfarenhet av GIS-programvara*
 - *Utbildningsvideorna om QGIS hjälpte oss att lära oss grunderna i ett GIS-paket*
 - *Föreläsningarna om QGIS hjälpte genom att visa exakt hur man använder programmet*

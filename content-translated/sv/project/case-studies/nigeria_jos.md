@@ -21,7 +21,7 @@ type: case-study
   <span>31 december 2011</span>
 </p>
 
-Amurumskogens reservat ligger nära staden Jos i delstaten Plateau i Nigeria. Det inrättades tillsammans med A.P. Leventis Ornithological Research Institute (APLORI) för naturvård, utbildning och forskning. APLORI finns vid zoologiska institutionen vid University of Jos. Varje år får omkring åtta motiverade studenter från hela Nigeria utbildning i bevarandebiologi, statistik med R och sedan 2011 även GIS. Under två veckor i december 2011 studerade vi grundläggande GIS-begrepp och tillämpade dem i QGIS för olika naturvårdsändamål.
+Skogsreservatet Amurum ligger nära staden Jos i delstaten Plateau i Nigeria. Det inrättades tillsammans med A.P. Leventis Ornithological Research Institute (APLORI) för naturvård, utbildning och forskning. APLORI finns vid zoologiska institutionen vid University of Jos. Varje år får omkring åtta motiverade studenter från hela Nigeria utbildning i bevarandebiologi, statistik med R och sedan 2011 även GIS. Under två veckor i december 2011 studerade vi grundläggande GIS-begrepp och tillämpade dem i QGIS för olika naturvårdsändamål.
 
 <figure>
 <img src="../images/nigeria_jos1.jpg" class="align-right" alt="nigeria_jos1.jpg" />
@@ -32,7 +32,7 @@ Amurumskogens reservat ligger nära staden Jos i delstaten Plateau i Nigeria. De
 ## Kartläggning av höjd, terrängskuggning, lutning och livsmiljöer
 1) Kartläggning av höjd och fältkontroll: Vi hämtade kostnadsfria höjddata från NASA:s Shuttle Radar Topographic Mission (SRTM) för området kring Amurum. Information om den globala höjddatabasen finns här: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>.
 2) Med GdalTools slogs de ursprungliga dataseten samman och ett mindre område kring reservatet klipptes ut för att hålla rasterfilerna små. Med GPS mätte vi höjden på flera platser i reservatet.
-3) Höjderna i SRTM-datasetet stämde överlag väl med GPS-mätningarna. Med terrängmodellerna i GdalTools beräknades terrängskuggning och lutning för området. Dessa variabler är ekologiskt viktiga eftersom de har stark koppling till typen av livsmiljö.
+3) Höjderna i SRTM-datamängden stämde överlag väl med GPS-mätningarna. Med terrängmodellerna i GdalTools beräknades terrängskuggning och lutning för området. Dessa variabler är ekologiskt viktiga eftersom de har stark koppling till typen av livsmiljö.
 
 <figure>
 <img src="../images/nigeria_jos2.jpg" class="align-right" alt="nigeria_jos2.jpg" />
@@ -49,7 +49,7 @@ Kartorna över livsmiljöer användes för att generera slumpmässiga platser. A
 
 <figure>
 <img src="../images/nigeria_jos3.jpg" class="align-right" alt="nigeria_jos3.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Utbildningsgruppen</figcaption>
 </figure>
 
 För detta använde vi verktyget för slumpmässiga punkter i fTools. Fyra studentgrupper med två personer i varje besökte samtliga platser under två förmiddagar. Totalt besöktes 38 slumpmässiga platser utspridda i reservatet. Observationerna fördes in i ett kalkylblad och analyserades med R. Vi beräknade också Shannon–Wieners diversitetsindex i R. När platsfilen hade slagits samman med observationerna exporterades den som CSV och lästes in i QGIS med verktyget ”Lägg till avgränsat textlager”. Utifrån lagren skapades en karta som visar några av Amurumreservatets viktigaste landskapselement och fåglarnas mångfald.

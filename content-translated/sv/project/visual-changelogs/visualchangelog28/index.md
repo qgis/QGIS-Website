@@ -37,13 +37,13 @@ Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med ti
 Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
 - **Guldsponsor: Asia Air Survey, Japan** <http://www.asiaairsurvey.com/>
 - Silversponsor: [Sourcepole AG, Schweiz](http://www.sourcepole.com/)
-- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Förbundslandet Vorarlberg, Österrike](http://www.vorarlberg.at/)
 - Silversponsor: [Office of Public Works, Irland](http://www.opw.ie/)
 - Bronssponsor: [GIS3W, Italien](http://www.gis3w.it/)
 - Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
 - Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
 - Bronssponsor: [www.openrunner.com, Frankrike](http://www.openrunner.com)
-- Bronssponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
+- Bronssponsor: [GKG Kassel (Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
 - Bronssponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
 - Bronssponsor: [Urbsol, Australien](http://www.urbsol.com.au/)
 - Bronssponsor: [MappingGIS, Spanien](http://www.mappinggis.com/)
@@ -73,7 +73,7 @@ Du kan nu spara bokmärken i en fil och läsa in dem därifrån. Det gör det l�
 ### Funktion: Förbättrade uttryck
 - **Heltalsdivision ger ett decimaltal när det behövs**: Tidigare gav division av två heltal i ett uttryck alltid ett heltal, till exempel `5 / 2 = 2`. Nu blir resultatet ett decimaltal när det behövs, så att `5 / 2 = 2.5`, vilket användarna förväntar sig. En ny operator för heltalsdivision, `//`, har lagts till för att efterlikna det tidigare beteendet, till exempel `5 // 2 = 2`.
 - **Ny funktion `if()`**: Det finns nu ett nytt uttryck, `if(cond, true, false)`
-- **Lat utvärdering av uttryck**
+- **Kortsluten utvärdering av uttryck**
 - **Hämta och transformera geometri**: Dessa nya nyckelord kan användas med `getFeature` för geometriska tester som intersects, crosses och contains.
 - `geometry` – returnerar objektets geometri
 - `transform` – returnerar den transformerade geometrin
@@ -82,7 +82,7 @@ Du kan nu spara bokmärken i en fil och läsa in dem därifrån. Det gör det l�
 ### Funktion: Ramverk för kontinuerlig testning och förbättrad kvalitetssäkring
 För att fortlöpande förbättra QGIS stabilitet och kvalitet testas nu varje incheckning mot en växande testsvit som automatiskt upptäcker regressioner. I bilden till höger ser du hur inkommande pull-begäranden på vår GitHub-sida automatiskt märks med en bock eller ett kryss beroende på om testsviten lyckades på [Travis.ci](https://travis-ci.org/qgis/QGIS) när begäran skapades eller uppdaterades.
 
-Vi genomsöker också regelbundet QGIS källkod med Coverity. På så sätt har vi identifierat och rättat över 1 000 flaggade problem, bland annat minnesläckor och möjliga krascher. QGIS har en feltäthet på 0,01, medan genomsnittet för program av liknande storlek är omkring 1,0.
+Vi genomsöker också regelbundet källkoden till QGIS med Coverity. På så sätt har vi identifierat och rättat över 1 000 flaggade problem, bland annat minnesläckor och möjliga krascher. QGIS har en feltäthet på 0,01, medan genomsnittet för program av liknande storlek är omkring 1,0.
 
 ![](images/entries/4ec86080ff150743f1bdc88d3ac7881a6cd405de.webp)
 ## Analysverktyg
@@ -140,7 +140,7 @@ Förenklingsverktyget har byggts om och fått följande funktioner:
 
 ![](images/entries/20b7f96ffc7d37b8c2ae09189d7957a929a716e5.webp)
 ### Funktion: Förbättrad snäppning
-Det finns ett nytt snäppläge: **Snäpp till alla lager**. Det som snabbt aktiverar snäppning mellan alla lager. QGIS underliggande snäppningsarkitektur har också gjorts om, vilket gör snäppningen mycket snabbare i stora projekt och förbättrar precisionen. Det är också tydligare om toleranser anges i kart- eller lagerenheter, så att en avsedd tolerans på 1 meter inte omärkligt blir 1 grad.
+Det finns ett nytt snäppläge: **Snäpp till alla lager**. Det gör det snabbt att aktivera snäppning mellan alla lager. QGIS underliggande snäppningsarkitektur har också gjorts om, vilket gör snäppningen mycket snabbare i stora projekt och förbättrar precisionen. Det är också tydligare om toleranser anges i kart- eller lagerenheter, så att en avsedd tolerans på 1 meter inte omärkligt blir 1 grad.
 
 **Funktionen finansierades av:** [Ville de Vevey, SITNyon](http://www.vevey.ch/) och [QGIS Usergroup Switzerland](http://www.qgis.ch/)
 
@@ -149,7 +149,7 @@ Det finns ett nytt snäppläge: **Snäpp till alla lager**. Det som snabbt aktiv
 ![](images/entries/8454af2743154585eb82325ab2694e50e7d9efcd.webp)
 ## Lagerpanelen
 ### Funktion: Visa den regelbaserade renderarens teckenförklaring som ett träd
-Avancerade användare av QGIS regelbaserade rendering kan nu se reglerna som ett träd i teckenförklaringen. Varje nod i **trädet** kan dessutom **aktiveras och inaktiveras** individuellt. Det ger stor frihet att välja vilka dellager som renderas på kartan.
+Avancerade användare av den regelbaserade renderaren i QGIS kan nu se reglerna som ett träd i teckenförklaringen. Varje nod i **trädet** kan dessutom **aktiveras och inaktiveras** individuellt. Det ger stor frihet att välja vilka dellager som renderas på kartan.
 
 **Funktionen finansierades av:** [SIGE](http://www.sige.ch/)
 
@@ -212,12 +212,12 @@ Du kan nu definiera egna uttrycksfunktioner i uttryckskomponenten. Läs mer i [d
 QGIS kan nu byggas med Qt5-bibliotek. Observera att de flesta binärfiler fortfarande använder Qt4 som standard.
 
 ![](images/entries/c702d89260cbab35323c052a15ab5c5728fc7115.webp)
-### Funktion: Massinläsning i rumsligt index
+### Funktion: Massinläsning av rumsliga index
 I API:et har vi lagt till stöd för att läsa in ett rumsligt index i ett enda steg. Det är ett mycket snabbare sätt att initiera ett rumsligt index. I Python är det så enkelt som:
 
 `index = QgsSpatialIndex( layer.getFeatures() )`
 
-Från ett enkelt test med 50 000 punkter i ett minneslager:
+I ett enkelt test med 50 000 punkter i ett minneslager:
 
 **massinläsning ~ 100 ms**
 
@@ -232,7 +232,7 @@ I DB Managers SQL-redigerare kan du nu markera en del av SQL-frågan. När du tr
 ![](images/entries/0d1343e84aa0946becab1e37880a58ceeffbd491.webp)
 ## QGIS Server
 ### Funktion: Python-insticksmoduler för servern
-Stödet för Python-insticksmoduler i QGIS Server gör att du kan använda Python på serversidan och utveckla och driftsätta nya funktioner snabbt och effektivt.
+Stödet för insticksmoduler i Python i QGIS Server gör att du kan använda Python på serversidan och utveckla och driftsätta nya funktioner snabbt och effektivt.
 
 **Funktionen utvecklades av:** [Alessandro Pasotti (ItOpen)](http://www.itopen.it/)
 ### Funktion: Stöd för lagerstilar
@@ -276,7 +276,7 @@ Gränssnittet för datadefinierad symbolik har förbättrats. Alternativet för 
 ![](images/entries/1af9b133ea80a4469e9be81107449b0e22df442b.webp)
 ### Funktion: DXF-export: förbättrad export av markörsymboler
 Exporten till DXF har förbättrats så att exporterade markörsymboler bättre motsvarar symboliken i QGIS.
-### Funktion: Karrotation i kartvyn och förbättrad rotation i kartutläggaren
+### Funktion: Kartrotation i kartvyn och förbättrad rotation i kartutläggaren
 Den här utgåvan har inledande stöd för rotation i kartvyn. Du kan rotera kartvyn med den nya rotationskomponenten i statusfältet. Stödet har också utökats i kartutläggaren så att bland annat etikettering och symbolik hanteras korrekt.
 
 **Funktionen finansierades av:** [Japan Space Imaging Corporation (JSI)](http://www.spaceimaging.co.jp/)

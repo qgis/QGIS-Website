@@ -476,7 +476,7 @@ This allows users to manually override the legend\'s default setting for \"split
 - Follows the default legend setting for splitting
 - Can ALWAYS be split over multiple columns (regardless of the legend\'s setting)
 
-or
+ή
 - Can NEVER be split over multiple columns (regardless of the legend\'s setting)
 
 Sponsored by SLYR
@@ -814,7 +814,7 @@ Note: the final label is **Force hide form on add feature**
 This feature was funded by [ARPA Piemonte](http://www.arpa.piemonte.it/)
 
 This feature was developed by [Alessandro Pasotti](https://www.itopen.it)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: Added move to bottom in layertreeview context menu
 Moving around layers on big projects was made easier with *Move to top* but one still had to manually move basemaps to the bottom of the layer list, a cumbersome task in big layer trees. This feature adds a *Move to bottom* option to the layer tree context menu that works in the same way as Move to top.
 
@@ -836,7 +836,7 @@ This feature was developed by [Ivan Ivanov](https://github.com/suricactus)
 ## Analysis Tools
 ### Feature: Network logger - more functionality
 Adds some more useful tools to the network logger:
-- Copy URL
+- Αντιγραφή URL
 - Copy request as JSON
 - Save log to file (after a big warning to users that the log may contain sensitive information and should be treated as confidential)
 
@@ -861,13 +861,13 @@ This feature was developed by [Nyall Dawson (for Kartoza)](https://api.github.co
 ## Επεξεργασία
 ### Feature: Collection of random raster generation algorithms
 With this feature we added a large collection of random number raster generation algorithms. The algorithms are capable of outputting random rasters following specific random number distributions. The following distributions are available:
-1. Create random raster layer (binomial distribution)
-2. Create random raster layer (exponential distribution)
-3. Create random raster layer (gamma distribution)
-4. Create random raster layer (negative binomial distribution)
-5. Create random raster layer (normal distribution)
-6. Create random raster layer (poisson distribution)
-7. Create random raster layer (uniform distribution)
+1. Δημιουργία τυχαίου επιπέδου ψηφιδωτού (διωνυμική κατανομή)
+2. Δημιουργία τυχαίου επιπέδου ψηφιδωτού (εκθετική κατανομή)
+3. Δημιουργία τυχαίου επιπέδου ψηφιδωτού (κατανομή gamma)
+4. Δημιουργία τυχαίου επιπέδου ψηφιδωτού (αρνητική διωνυμική κατανομή)
+5. Δημιουργία τυχαίου επιπέδου ψηφιδωτού (κανονική κατανομή)
+6. Δημιουργία τυχαίου επιπέδου ψηφιδωτού (κατανομή Poisson)
+7. Δημιουργία τυχαίου ψηφιδωτού επιπέδου (ομοιόμορφη κατανομή)
 
 ![image86](images/entries/6304472935d29f8292cf24c7cb0198e95a4de137.webp)
 
@@ -1097,7 +1097,7 @@ Running:
 
     qgis_process run native:centroids --INPUT="my_shapefile.shp" --OUTPUT="centroids.kml"
     
-or
+ή
 
     qgis_process run native:buffer --INPUT=/home/me/my.shp --DISTANCE=20 --OUTPUT=/home/me/buffered.shp
     

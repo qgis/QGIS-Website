@@ -15,14 +15,14 @@ Sidan bör visa all infrastruktur och alla tjänster som QGIS använder, samt ak
 
 {{< rich-content-start themeClass="coloring-1" >}}
 
-##### I think 
-It is not wise to put accountnames here, but let me know if that is better. We can also use nicks.
+##### Jag tror 
+Det är nog inte lämpligt att ange kontonamn här, men säg till om det är bättre. Vi kan också använda smeknamn.
 
 {{< rich-content-end >}}
 
 {{< rich-box-end >}}
 
-Please add (yourself) and or change
+Lägg gärna till dig själv eller gör ändringar
 
 -->
 
@@ -46,9 +46,9 @@ Dokumentation och hemsida
 
 **Ansvariga:** Harrissou S, Richard D, Matteo G …
 
-Github administration
+GitHub-administration
 -
-{{<rich-list listLink="https://github.com/qgis" layoutClass="half" listTitle="GitHub-arkiv" listSubtitle="https://github.com/qgis" >}}
+{{<rich-list listLink="https://github.com/qgis" layoutClass="half" listTitle="GitHub-förråd" listSubtitle="https://github.com/qgis" >}}
 
 **Rättigheter beror på delprojektet, kontakta** Marco B, Alessandro P, Tim S, Richard D
 
@@ -56,7 +56,7 @@ Flickr-grupper
 -
 {{<rich-list listLink="http://www.flickr.com/groups/qgis/pool/" layoutClass="half" listTitle="Skärmbilder" listSubtitle="http://www.flickr.com/groups/qgis/pool/" >}}
 
-{{<rich-list listLink="http://www.flickr.com/groups/qgis-screenshots/" layoutClass="half" listTitle="Maps" listSubtitle="http://www.flickr.com/groups/qgis-screenshots/" >}}
+{{<rich-list listLink="http://www.flickr.com/groups/qgis-screenshots/" layoutClass="half" listTitle="Kartor" listSubtitle="http://www.flickr.com/groups/qgis-screenshots/" >}}
 
 **Gruppgrundare:** Nathan W, Anita G, Matieu
 
@@ -80,7 +80,7 @@ IRC
 -
 **Ansvariga:** Jurgen F
 
-Planet flöden
+Planet-flöden
 -
 **Ansvariga:** Tim S, Marco B
 

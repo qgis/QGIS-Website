@@ -5,7 +5,7 @@ draft: false
 sidebar: true
 subtitle: Ditt stöd är avgörande för att förbättra och marknadsföra QGIS som ett viktigt
   verktyg för det globala GIS-samhället
-title: Donate
+title: Donera
 type: page
 
 ---
@@ -15,7 +15,7 @@ QGIS utvecklas av ett team av engagerade volontärer, företag och organisatione
 
 Vi är beroende av sponsring och donationer för en stor del av vår finansiering. Om du vill stödja oss är donationer mycket välkomna. Donationer kan göras genom elektronisk överföring, med kreditkort eller PayPal.
 
-Donationer till QGIS kan vara avdragsgilla i vissa länder. Vänligen kontakta ditt lokala skattekontor för mer information. Om du vill göra skatteavdrag som ett tyskt företag eller en tysk organisation, vänligen donera genom [German QGIS user group](https://qgis.de/doku.php/verein/spenden). De kan utfärda en betalningsbekräftelse som en skattebefriad tysk förening.
+Donationer till QGIS kan vara avdragsgilla i vissa länder. Kontakta din lokala skattemyndighet för mer information. Om du vill göra skatteavdrag som ett tyskt företag eller en tysk organisation, donera via [den tyska QGIS-användargruppen](https://qgis.de/doku.php/verein/spenden). Som skattebefriad tysk förening kan den utfärda en betalningsbekräftelse.
 
 {{<rich-box-start layoutClass="mt-6" >}}
 
@@ -48,7 +48,7 @@ Vi använder [stripe.com](https://stripe.com) för att ta emot donationer med kr
 {{<rich-box-start layoutClass="has-right mt-6" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Payrexx Donation
+## Donation via Payrexx
 Vi använder också [payrexx.com](https://payrexx.com) för att ta emot donationer med kreditkort. Payrexx har betydligt lägre betalningsavgifter än PayPal, så vi uppskattar om du använder [Stripe](#stripe-donation) eller Payrexx. Du behöver inte registrera dig.
 
 {{<rich-content-end >}}
@@ -84,10 +84,10 @@ Kontonamn: QGIS.ORG Adress: Via Geinas 2 CH-7031 Laax BIC/SWIFT: POFICHBEXXX IBA
 {{<rich-box-start layoutClass="has-right paypal mt-6 mb-6" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Paypal-donation
-Du kan använda Paypal för att donera med ditt eget kreditkort (men vi föredrar att använda [Payrexx](#payrexx-donation) för det). Betalningen behandlas av PayPal, men du behöver inte ha ett PayPal-konto eller registrera dig för ett om du betalar med kreditkort.
+## PayPal-donation
+Du kan använda PayPal för att donera med ditt eget kreditkort (men vi föredrar att använda [Payrexx](#payrexx-donation) för det). Betalningen behandlas av PayPal, men du behöver inte ha ett PayPal-konto eller registrera dig för ett om du betalar med kreditkort.
 
-Du kan också använda ditt eget Paypalkonto för donering.
+Du kan också använda ditt eget PayPal-konto för att donera.
 
 {{<paypal-button >}}
 
@@ -101,7 +101,7 @@ Du kan också använda ditt eget Paypalkonto för donering.
 
 {{<rich-box-end >}}
 ## Ditt stöd är avgörande för att QGIS ska fortsätta att förbättras
-Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Ditt ekonomiska bidrag kommer att stödja underhåll, förbättring och marknadsföring av QGIS. Att bli en stödjande medlem är ett sätt att säkerställa projektets livslängd och övergripande hälsa.
+Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Ditt ekonomiska bidrag kommer att stödja underhåll, förbättring och marknadsföring av QGIS. Att bli en stödjande medlem är ett sätt att säkerställa projektets långsiktiga fortlevnad och utveckling.
 
 {{<columns-start >}}
 
@@ -114,9 +114,9 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-#### Upprätthållande av kärninfrastruktur
+#### Underhåll av den centrala infrastrukturen
 * Den officiella webbplatsen QGIS.org, ett centralt nav för allt som rör QGIS.
-* Vårt system för problemspårning för effektiv rapportering av buggar och funktioner.
+* Vårt system för problemspårning för effektiv rapportering av fel och funktionsförslag.
 * Systemet för kontinuerlig integration säkerställer kodens kvalitet och stabilitet genom automatiserade tester.
 
 {{<rich-content-end >}}
@@ -126,10 +126,10 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-#### Programvaruutveckling & QA
+#### Programvaruutveckling och kvalitetssäkring
 * Kontinuerligt förbättra och paketera QGIS för olika operativsystem, så att det blir tillgängligt för fler användare över hela världen.
 * Åtgärda buggar och andra problem snabbt, vilket förbättrar användarupplevelsen.
-* Hantera pullbegäranden och genomför noggranna kodgranskningar för att säkerställa högsta standard i programutvecklingen.
+* Hantera pull requests och genomför noggranna kodgranskningar för att säkerställa högsta standard i programutvecklingen.
 
 {{<rich-content-end >}}
 
@@ -142,7 +142,7 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 {{<columns-start class="mb-6" >}}
 
 {{<column-start class="is-flex-direction-column is-one-third left-title" >}}
-## Tillväxt och engagemang i samhället
+## Tillväxt och engagemang i gemenskapen
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-two-thirds " >}}
@@ -173,6 +173,6 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 
 {{<columns-end >}}
 
-QGIS.ORG vill vara transparent med de medel vi får och hur vi spenderar dem. Ta gärna en titt på de finansiella rapporterna och budgetarna i vår [Finans]({{< ref "/community/foundation/finance" >}}) sektion.
+QGIS.ORG vill vara transparent med de medel vi får och hur vi spenderar dem. Ta gärna en titt på de finansiella rapporterna och budgetarna på vår sida om [ekonomi]({{< ref "/community/foundation/finance" >}}).
 
 {{<content-end >}}

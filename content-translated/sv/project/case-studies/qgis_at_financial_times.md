@@ -29,7 +29,7 @@ Steven är redaktör för interaktiv design på Financial Times. Du hittar honom
 
 Det nya teamet ger mycket större möjligheter att dela kompetens mellan de olika medierna.
 
-Alan har infört ett gemensamt digitalt arbetsflöde för teamet, bland annat genom att använda D3 för att bredda möjligheterna att skapa grafik och minska tiden det tar.
+Alan har infört ett gemensamt digitalt arbetsflöde för teamet, bland annat genom att använda D3.js för att bredda möjligheterna att skapa grafik och minska tiden det tar.
 
 ![](../images/ft_europe_migration_balkan-route.png)
 
@@ -112,7 +112,7 @@ Om jag ska vara helt ärlig kan jag inte komma på några svagheter. Det finns e
 
 **QGIS**: Vilka principer eller funktioner tycker du bäst om i QGIS?
 
-**Steven**: Det finns många funktioner som jag skulle kalla räddare i nöden! Framför allt har Quick OSM och Georeferencer sparat mig så mycket tid. Det är helt avgörande när tidsfristerna är knappa, vilket de brukar vara 90 procent av tiden när man arbetar på en nyhetsredaktion.
+**Steven**: Det finns många funktioner som jag skulle kalla räddare i nöden! Framför allt har QuickOSM och Georeferencer sparat mig så mycket tid. Det är helt avgörande när tidsfristerna är knappa, vilket de brukar vara 90 procent av tiden när man arbetar på en nyhetsredaktion.
 
 ![](../images/ft_china_henanGuangdong.png)
 
@@ -127,7 +127,7 @@ Stöd för Bézierkurvor. Det skulle vara särskilt användbart tillsammans med 
 
 Möjligheten att spara som bild i större format. För närvarande är det enda sättet för mig att skapa ett georefererat utsnitt av en DEM-fil som jag kan ta in i Blender. Storleken är dock begränsad till skärmens storlek. Om jag hade en höjdmodell på 8 000 pixlar inläst i QGIS skulle jag vilja kunna exportera utsnittet i ett större format än min skärm, till exempel för användning i HD-video.
 
-**QGIS**: Om du saknar vissa funktioner i QGIS som skulle hjälpa dig, skulle du överväga att själv förbättra QGIS genom att skriva kod i QGIS kärna eller i insticksmoduler i Python? Skulle du överväga att anlita en QGIS-utvecklare för att införa den saknade funktionen? Eller skulle du söka andra verktyg för att fylla behovet?
+**QGIS**: Om du saknar vissa funktioner i QGIS som skulle hjälpa dig, skulle du överväga att själv förbättra QGIS genom att skriva kod i QGIS-kärnan eller i insticksmoduler i Python? Skulle du överväga att anlita en QGIS-utvecklare för att införa den saknade funktionen? Eller skulle du söka andra verktyg för att fylla behovet?
 
 **Steven**: Jag har definitivt inte de kunskaper som krävs för att skriva koden själv. Jag kan JavaScript ganska bra men skulle ha svårt med Python. Jag skulle gärna anlita en utvecklare för att få funktionerna införda, men tyvärr bestämmer jag inte över några budgetar, så jag använder andra verktyg för att lösa det.
 
@@ -135,7 +135,7 @@ Möjligheten att spara som bild i större format. För närvarande är det enda 
 
 *Exempel: Andelen hushåll med bredbandsabonnemang i USA.*
 
-**QGIS**: Låt oss prata om användarupplevelsen. QGIS-teamet är medvetet om att flera delar av gränssnittet, som dialogrutor och paneler, skulle kunna förbättras avsevärt. Var i gränssnittet ser du störst potential för en omarbetning?
+**QGIS**: Låt oss prata om användarupplevelsen. QGIS-teamet är medvetet om att flera delar av gränssnittet, såsom dialogrutor och paneler, skulle kunna förbättras avsevärt. Var i gränssnittet ser du störst potential för en omarbetning?
 
 **Steven**: Jag tycker att de viktigaste verktygen fungerar bra som de är. När man väl känner till dem är de ganska självklara. En sak som jag däremot tycker är lite frustrerande är att försöka hitta en insticksmodul när det har installerats. De skapar antingen en egen meny (MMQGIS), hamnar under någon av menyerna (Georeferencer) eller skapar en egen ikon (threejs). Det vore praktiskt med ett fönster som visar alla installerade insticksmoduler. Det är heller inget avgörande problem, men det skulle vara enklare än att leta på flera olika ställen.
 

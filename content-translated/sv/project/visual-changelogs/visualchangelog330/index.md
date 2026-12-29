@@ -26,7 +26,7 @@ För en snabb överblick över alla nya funktioner kan du se videon med höjdpun
 
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%" src="https://www.youtube.com/embed/q7O819lFKc4" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe></div>
 
-QGIS är ett gemensamt arbete och vi vill rikta ett stort tack till utvecklarna, dokumentationsförfattarna, testarna och alla de många som frivilligt lägger ned tid och arbete (eller finansierar andra som gör det) för att möjliggöra dessa utgåvor. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [QGIS.ORG](https://qgis.org) och hjälp till!
+QGIS är ett gemensamt arbete och vi vill rikta ett stort tack till utvecklarna, dokumentationsförfattarna, testarna och alla som frivilligt lägger ned tid och arbete (eller finansierar andra som gör det) för att möjliggöra dessa utgåvor. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [QGIS.ORG](https://qgis.org) och hjälp till!
 
 QGIS får stöd av givare och stödmedlemmar. En aktuell förteckning över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). Om du vill bli officiell stödmedlem i projektet finns mer information på vår [sida för stödmedlemmar](https://qgis.org/en/site/about/sustaining_members.html). Sponsring av QGIS hjälper oss att finansiera våra regelbundna utvecklarmöten, underhålla projektets infrastruktur och finansiera felrättningar. Nedan finns en fullständig lista över våra nuvarande sponsorer. Ett stort tack till er alla!
 
@@ -89,11 +89,11 @@ Tidigare fanns **alla** GPS-funktioner på programnivå i en enda panel, \"Infor
 
 GPS-funktionerna har nu delats upp i separata delar:
 1. De GPS-inställningar på programnivå som sällan ändras finns på fliken GPS i menyn Alternativ under QGIS inställningar.
-2. Ett nytt flytande \"GPS Toolbar\" har lagts till med de vanligaste GPS-relaterade åtgärderna.
+2. Ett nytt flytande \"GPS-verktygsfält\" har lagts till med de vanligaste GPS-relaterade åtgärderna.
 3. Den sista åtgärden i GPS-verktygsfältet öppnar en popup för GPS-inställningar. Där finns inställningar som kan behöva ändras under en session och därför ska vara lättåtkomliga.
-4. GPS-informationswidgeten har gjorts om för att bara visa GPS-**information**. Endast flikarna \"information\" och \"signal\" finns kvar. Widgeten har fortfarande en genväg för att ansluta eller koppla från och en inställningsknapp som visar samma meny som GPS-verktygsfältet.
+4. GPS-informationskontrollen har gjorts om för att bara visa GPS-**information**. Endast flikarna \"information\" och \"signal\" finns kvar. Widgeten har fortfarande en genväg för att ansluta eller koppla från och en inställningsknapp som visar samma meny som GPS-verktygsfältet.
 
-Klassen för GPS-informationswidgeten ansvarar nu ENDAST för att visa GPS-informationen i panelen. Nya särskilda klasser hanterar digitalisering från GPS, det nya GPS-verktygsfältet och GPS-inställningarna.
+Klassen för GPS-informationskontrollen ansvarar nu endast för att visa GPS-informationen i panelen. Nya särskilda klasser hanterar digitalisering från GPS, det nya GPS-verktygsfältet och GPS-inställningarna.
 
 ![bild6](images/entries/206ae34a728a37cae967f60887b5a7f2bbd94c0f.webp)
 
@@ -131,7 +131,7 @@ Inställningarna för höjdskuggning finns i gränssnittet på följande ställe
 Funktionen finansierades av [QGIS Community Crowdfunding Efforts](https://www.lutraconsulting.co.uk/crowdfunding/pointcloud-processing-qgis)
 
 Funktionen utvecklades av [Vincent Cloarec](https://github.com/vcloarec)
-### Funktion: Stöd för upphöjd och nedsänkt text i textrenderaren
+### Funktion: Stöd för upphöjd och nedsänkt text i textåtergivaren
 Textobjekt i QGIS stöder nu upphöjd och nedsänkt text.
 
 Detta ger stöd för:
@@ -178,8 +178,8 @@ En liknande dialogruta för att konfigurera snabbtangenter har nu lagts till i u
 ![bild11](images/entries/ce065abd5dfe0a678e461a12e0efef92c5acaae3.gif)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-### Funktion: Använd textrenderaren i layouternas teckenförklaringar
-Ändringen gör textrenderarens samtliga funktioner tillgängliga för rubriker, underrubriker och objekttext i teckenförklaringar.
+### Funktion: Använd textåtergivaren i layouternas teckenförklaringar
+Ändringen gör textåtergivarens samtliga funktioner tillgängliga för rubriker, underrubriker och objekttext i teckenförklaringar.
 
 Det går att konfigurera buffertar, skuggor och teckenavstånd samt andra tillgängliga alternativ för textformat, däribland blandad HTML-formatering.
 
@@ -308,8 +308,8 @@ Uttrycket `current_value( "<field_name>" )` utvärderas och uppdaterar formulär
 Den här funktionen finansierades av [Kanton Solothurn](https://geo.so.ch/)
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
-### Funktion: Dynamiska HTML-widgetar med stöd för current_value
-HTML-widgetar stöder nu dynamisk konfiguration utifrån fältvärden i det aktuella formuläret genom funktionen `current_value`.
+### Funktion: Dynamiska HTML-komponenter med stöd för current_value
+HTML-komponenter stöder nu dynamisk konfiguration utifrån fältvärden i det aktuella formuläret genom funktionen `current_value`.
 
 Uttrycket `current_value( "<field_name>" )` utvärderas och uppdaterar formuläret när formulärfältets värde ändras.
 
@@ -318,8 +318,8 @@ Uttrycket `current_value( "<field_name>" )` utvärderas och uppdaterar formulär
 Den här funktionen finansierades av [Kanton Solothurn](https://geo.so.ch/)
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
-### Funktion: Flerval med filtrering i widgeten för värderelationer
-Widgeten för värderelationer ignorerade tidigare alternativet \"Use completer\" när \"Allow multiple selections\" var aktiverat. Nu fungerar alternativen tillsammans och en sökruta överst i tabellen gör det möjligt att filtrera värdena. När \"Use completer\" är avstängt visas ingen sökruta, precis som tidigare.
+### Funktion: Flerval med filtrering i kontrollen för värderelationer
+Kontrollen för värderelationer ignorerade tidigare alternativet \"Use completer\" när \"Allow multiple selections\" var aktiverat. Nu fungerar alternativen tillsammans och en sökruta överst i tabellen gör det möjligt att filtrera värdena. När \"Use completer\" är avstängt visas ingen sökruta, precis som tidigare.
 
 ![bild20](images/entries/3ec355e558ca705d17be8f21c79c613d1022630a.gif)
 
@@ -346,7 +346,7 @@ Funktionen finansierades av [QGIS användargrupp i Schweiz](https://www.qgis.ch/
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ## Bearbetning
-### Funktion: Ytterligare alternativ för XYZ-kakelexport med Leaflet-HTML
+### Funktion: Ytterligare alternativ för export av XYZ-rutor med Leaflet-HTML
 Tre nya valfria avancerade parametrar har lagts till i algoritmen för att skapa XYZ-rutor:
 - Titel för Leaflet-HTML-utdata
 - Tillskrivning för Leaflet-HTML-utdata
@@ -425,7 +425,7 @@ En ny höjdprofilkomponent finns för [QGIS Quick](https://api.qgis.org/api/qgsq
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ### Funktion: Höjdprofildiagram i utskriftslayouter
-Det går nu att lägga till höjdprofildiagram i utskriftslayouter. Den nya knappen \"Add Elevation Profile\" i verktygsfältet skapar först ett tomt diagram. Det kan fyllas med den aktiva höjdprofilen från QGIS huvudfönster genom att klicka på \"Copy From Profile\" i höjdprofilobjektets egenskaper.
+Det går nu att lägga till höjdprofildiagram i utskriftslayouter. Den nya knappen \"Lägg till höjdprofil\" i verktygsfältet skapar först ett tomt diagram. Det kan fyllas med den aktiva höjdprofilen från QGIS huvudfönster genom att klicka på \"Copy From Profile\" i höjdprofilobjektets egenskaper.
 
 Höjdprofilen har många inställningsalternativ. Du kan ange:
 - vilka lager som ska ingå
@@ -566,7 +566,7 @@ Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQ
 ### Funktion: Lägg till åtgärden \"toggle comment\" i den inbyggda Pythonkonsolen
 Åtgärderna för att kommentera och avkommentera i den inbyggda Pythonredigeraren har ersatts med en åtgärd som växlar kommentarer. Den finns nu även i skriptredigeraren för bearbetning.
 
-Det ger redigeraren ett arbetssätt som liknar andra utvecklingsmiljöers, exempelvis VS Code, där kommentarer kan växlas.
+Det ger redigeraren ett arbetssätt som liknar andra utvecklingsmiljöers, exempelvis VS Code, där man kan kommentera och avkommentera kod.
 
 Standardsnabbtangenten för åtgärden är `Ctrl+:`
 
@@ -577,7 +577,7 @@ Standardsnabbtangenten för åtgärden är `Ctrl+:`
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ## Viktiga rättelser
 ### Funktion: Felrättningar av Even Rouault
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Uppgift: Ta hänsyn till GDT_Int8 | [#50907](https://github.com/qgis/QGIS/issues/50907) | [PR #51586](https://github.com/qgis/QGIS/pull/51586) | [PR #51602](https://github.com/qgis/QGIS/pull/51602) |
 | Uppgift: Ta hänsyn till GDT_Int8 | [#50907](https://github.com/qgis/QGIS/issues/50907) | [PR #51587](https://github.com/qgis/QGIS/pull/51587) | Ej tillämpligt |
@@ -597,23 +597,23 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Even Rouault](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Alessandro Pasotti
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| Add Row fungerar inte med PostgreSQL-identitetskolumner med många tecken | [#51563](https://github.com/qgis/QGIS/issues/51563) | [PR #51641](https://github.com/qgis/QGIS/pull/51641) | [PR #52059](https://github.com/qgis/QGIS/pull/52059) |
+| Lägg till rad fungerar inte med PostgreSQL-identitetskolumner med många tecken | [#51563](https://github.com/qgis/QGIS/issues/51563) | [PR #51641](https://github.com/qgis/QGIS/pull/51641) | [PR #52059](https://github.com/qgis/QGIS/pull/52059) |
 | Om vissa lager inte kan identifieras returnerar QGIS Server WMS \"GetFeatureInfo\" LayerNotQueryable | [#51613](https://github.com/qgis/QGIS/issues/51613) | [PR #51646](https://github.com/qgis/QGIS/pull/51646) (endast tester, felet kan inte återskapas) | Ej tillämpligt |
 | Undersökning och diagnostik: Fel eller nytt beteende för standardvärden i fält i QGIS 3.28.X | [#51543](https://github.com/qgis/QGIS/issues/51543) | Bad den ursprungliga utvecklaren av ”funktionen” om återkoppling |  |
 | \[OGR-leverantör\] Det går mycket långsamt att spara ändringar i stora CSV-filer när hela filen måste uppdateras, till exempel när ett nytt fält läggs till | [#51668](https://github.com/qgis/QGIS/issues/51668) | [PR #51686](https://github.com/qgis/QGIS/pull/51686) | [PR #51700](https://github.com/qgis/QGIS/pull/51700) |
 | Vektordata – graderad symbolisering – förklaringsformat – använd endast den övre gränsen | [#51691](https://github.com/qgis/QGIS/issues/51691) | [PR #51692](https://github.com/qgis/QGIS/pull/51692) | [PR #51696](https://github.com/qgis/QGIS/pull/51696) |
 | Oväntat beteende hos QgsDoubleSpinbox för intervall vid graderad symbolisering med fast intervall | [#51687](https://github.com/qgis/QGIS/issues/51687) | [PR #51714](https://github.com/qgis/QGIS/pull/51714) | Nej |
 | Projektets fördefinierade skalor kapas vid tusentalsavgränsaren efter omstart av projektet eller när egenskaperna öppnas igen | [#51735](https://github.com/qgis/QGIS/issues/51735) | [PR #51749](https://github.com/qgis/QGIS/pull/51749) | [PR #51766](https://github.com/qgis/QGIS/pull/51766) |
-| WMS getLegendGraphic anropar gruppen och inte lagret när flera stilskikt läggs till från webbläsaren | [#51759](https://github.com/qgis/QGIS/issues/51759) | [PR #51765](https://github.com/qgis/QGIS/pull/51765) | Nej |
+| WMS getLegendGraphic anropar gruppen och inte lagret när flera stillager läggs till från QGIS webbläsarpanel | [#51759](https://github.com/qgis/QGIS/issues/51759) | [PR #51765](https://github.com/qgis/QGIS/pull/51765) | Nej |
 | overlay_intersects fungerar inte med WFS-lager | [#51492](https://github.com/qgis/QGIS/issues/51492) | [PR #51773](https://github.com/qgis/QGIS/pull/51773) | [PR #51793](https://github.com/qgis/QGIS/pull/51793) |
 | Redigering av flera objekt i attributtabellen fungerar inte korrekt i versioner från 3.22 | [#48077](https://github.com/qgis/QGIS/issues/48077) | [PR #51801](https://github.com/qgis/QGIS/pull/51801) | Riskabelt? |
 | Begränsningen för nyckel/värde-uttrycket uppdateras inte | [#51791](https://github.com/qgis/QGIS/issues/51791) | [PR #51804](https://github.com/qgis/QGIS/pull/51804) | [PR #51811](https://github.com/qgis/QGIS/pull/51811) |
 | Flyttalsfält skapade i ArcGIS konverteras till Real 12, 11 – precisionen är för hög | [#51849](https://github.com/qgis/QGIS/issues/51849) | Kommer inte att åtgärdas |  |
 | CSV-datakällan konverteras inte korrekt från 3.16 till 3.22 och projekten går inte längre att använda | [#48587](https://github.com/qgis/QGIS/issues/48587) | [PR #51881](https://github.com/qgis/QGIS/pull/51881) | [PR #51950](https://github.com/qgis/QGIS/pull/51950) |
 | Geometriändringar förkastas när redigeringar sparas och lagerfiltret är aktiverat (GPKG-lager) | [#51934](https://github.com/qgis/QGIS/issues/51934) | Fungerar för mig |  |
-| Om widgetens standardvärde anges som NULL fungerar det inte, eftersom databasfältets standardvärde åsidosätter det | [#51818](https://github.com/qgis/QGIS/issues/51818) | Kommer inte att åtgärdas (troligen, diskuteras fortfarande) |  |
+| Om kontrollens standardvärde anges som NULL fungerar det inte, eftersom databasfältets standardvärde åsidosätter det | [#51818](https://github.com/qgis/QGIS/issues/51818) | Kommer inte att åtgärdas (troligen, diskuteras fortfarande) |  |
 | Det går inte att använda symbolisering med unika rastervärden för heltalsraster med enbart värdet 1 | [#51822](https://github.com/qgis/QGIS/issues/51822) | [PR #51975](https://github.com/qgis/QGIS/pull/51975) | [PR #51979](https://github.com/qgis/QGIS/pull/51979) |
 | Skapande av QgsPolygon i PyQGIS kraschar | [#51978](https://github.com/qgis/QGIS/issues/51978) | [PR #52004](https://github.com/qgis/QGIS/pull/52004) | Återstår |
 
@@ -621,11 +621,11 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alessandro Pasotti](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Julien Cabieces
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Förenkling efter area tappar Z- och M-värden | [#50742](https://github.com/qgis/QGIS/issues/50742) | [PR #51695](https://github.com/qgis/QGIS/pull/51695) | [PR #51742](https://github.com/qgis/QGIS/pull/51742) |
-| NULL-värdet visas som en HTML-länk med texten NULL i filwidgeten | [#50892](https://github.com/qgis/QGIS/issues/50892) | [PR #51770](https://github.com/qgis/QGIS/pull/51770) | [PR #51775](https://github.com/qgis/QGIS/pull/51775) |
-| Nodredigerarens tabell visar fel kolumner i QGIS 3.28 | [#51433](https://github.com/qgis/QGIS/issues/51433) | [PR #51774](https://github.com/qgis/QGIS/pull/51774) | [PR #51986](https://github.com/qgis/QGIS/pull/51986) |
+| NULL-värdet visas som en HTML-länk med texten NULL i filkontrollen | [#50892](https://github.com/qgis/QGIS/issues/50892) | [PR #51770](https://github.com/qgis/QGIS/pull/51770) | [PR #51775](https://github.com/qgis/QGIS/pull/51775) |
+| Brytpunktsredigerarens tabell visar fel kolumner i QGIS 3.28 | [#51433](https://github.com/qgis/QGIS/issues/51433) | [PR #51774](https://github.com/qgis/QGIS/pull/51774) | [PR #51986](https://github.com/qgis/QGIS/pull/51986) |
 | Attributvärdet med samma namn kopieras inte när objekt kopieras till ett PostgreSQL-lager | [#51121](https://github.com/qgis/QGIS/issues/51121) | Kommer inte att åtgärdas |  |
 | Krasch vid byte till punktförskjutning från geometrigeneratorn | [#51070](https://github.com/qgis/QGIS/issues/51070) | [PR #51784](https://github.com/qgis/QGIS/pull/51784) | Återstår |
 | Rätta att trust-parametern varken sparas eller läses in | Ej rapporterat | [PR #51854](https://github.com/qgis/QGIS/pull/51854) | Återstår |
@@ -636,7 +636,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Julien Cabieces](https://oslandia.com/)
 ### Funktion: Felrättningar av Sandro Santilli
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | CI misslyckas när src/test/qgistest.h ändras | [#51917](https://github.com/qgis/QGIS/issues/51917) |  |  |
 | TestQgsTileDownloadManager::testIdleThread är instabilt | [#48927](https://github.com/qgis/QGIS/issues/48927) | [PR #51916](https://github.com/qgis/QGIS/pull/51916) |  |
@@ -648,7 +648,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Sandro Santilli (strk)](https://strk.kbt.io/)
 ### Funktion: Felrättningar av Jean Felder
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | WMS GetCapabilities kraschar för dimensionsdata utan värden | Rapporterades inte | [PR #51930](https://github.com/qgis/QGIS/pull/51930) | [PR #51933](https://github.com/qgis/QGIS/pull/51933) |
 | \[3D\] Rätta omkastningen av Y och Z i point3dsymbolwidget | Rapporterades inte | [PR #51855](https://github.com/qgis/QGIS/pull/51855) | [PR #51938](https://github.com/qgis/QGIS/pull/51938) |
@@ -657,7 +657,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jean Felder](https://oslandia.com/)
 ### Funktion: Felrättningar av Jacky Volpes
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Ikonen \"Save style\" saknas i panelen för lagerstilar | [#51515](https://github.com/qgis/QGIS/issues/51515) | [PR #52037](https://github.com/qgis/QGIS/pull/52037) | Riskabelt? |
 
@@ -665,9 +665,9 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jacky Volpes](https://oslandia.com/)
 ### Funktion: Felrättningar av Stefanos Natsis
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| När punktmoln dras från webbläsaren läggs lagret till två gånger | Rapporterades inte | [PR #51685](https://github.com/qgis/QGIS/pull/51685) |  |
+| När punktmoln dras från QGIS webbläsarpanel läggs lagret till två gånger | Rapporterades inte | [PR #51685](https://github.com/qgis/QGIS/pull/51685) |  |
 | Programmet kraschar när fler än 16 vektorlager öppnas samtidigt | Rapporterades inte | [PR #51782](https://github.com/qgis/QGIS/pull/51782) |  |
 | Krasch vid försök att dela en linje med en punkt | [#51501](https://github.com/qgis/QGIS/issues/51501) | [PR #51797](https://github.com/qgis/QGIS/pull/51797) | [PR #51951](https://github.com/qgis/QGIS/pull/51951) |
 | QGIS 3.26 kraschar när \"split with line\" utförs. | [#50948](https://github.com/qgis/QGIS/issues/50948) | [PR #51797](https://github.com/qgis/QGIS/pull/51797) | [PR #51951](https://github.com/qgis/QGIS/pull/51951) |
@@ -680,7 +680,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Stefanos Natsis](https://www.lutraconsulting.co.uk/)
 ### Funktion: Felrättningar av Nyall Dawson
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | Rätta användningen av interpolerat linjesymbollager för polygonkonturer | Ej rapporterat | [PR #52030](https://github.com/qgis/QGIS/pull/52030) | [PR #52032](https://github.com/qgis/QGIS/pull/52032) |
 | \[Bearbetning\] Utlös inte ohanterade undantag vid försök att skapa GDAL-kommandon för ogiltiga lager | [#51958](https://github.com/qgis/QGIS/issues/51958) | [PR #51994](https://github.com/qgis/QGIS/pull/51994) | [PR #52001](https://github.com/qgis/QGIS/pull/52001) |
@@ -699,7 +699,7 @@ Funktionen utvecklades av [Stefanos Natsis](https://www.lutraconsulting.co.uk/)
 | Hantera konvertering av geometrivärden för geometrifält korrekt | [#49380](https://github.com/qgis/QGIS/issues/49380) | [PR #51845](https://github.com/qgis/QGIS/pull/51845) | [PR #51859](https://github.com/qgis/QGIS/pull/51859) |
 | Visa en ikon för geometrifält | Ej rapporterat | [PR #51844](https://github.com/qgis/QGIS/pull/51844) | Olämpligt |
 | Rätta att geometrifält felaktigt visas som typen \"range\" i fältlistan | Ej rapporterat | [PR #51842](https://github.com/qgis/QGIS/pull/51842) | [PR #51860](https://github.com/qgis/QGIS/pull/51860) |
-| Se till att QgsMapCanvas har rätt KRS för de platser som är anslutna till extentsChanged när kartytans KRS ändras | [#51833](https://github.com/qgis/QGIS/issues/51833) | [PR #51841](https://github.com/qgis/QGIS/pull/51841) | [PR #51873](https://github.com/qgis/QGIS/pull/51873) |
+| Se till att QgsMapCanvas har rätt CRS för de funktioner som är anslutna till extentsChanged när kartytans CRS ändras | [#51833](https://github.com/qgis/QGIS/issues/51833) | [PR #51841](https://github.com/qgis/QGIS/pull/51841) | [PR #51873](https://github.com/qgis/QGIS/pull/51873) |
 | Rätta beteendet hos array_remove_all när NULL-värden tas bort från en array | [#51820](https://github.com/qgis/QGIS/issues/51820) | [PR #51838](https://github.com/qgis/QGIS/pull/51838) | [PR #51869](https://github.com/qgis/QGIS/pull/51869) |
 | Använd en bättre metod för att uppdatera virtuella lagerfrågor utan att förlora alla lagrets egenskaper | [#51118](https://github.com/qgis/QGIS/issues/51118) | [PR #51780](https://github.com/qgis/QGIS/pull/51780) | [PR #51872](https://github.com/qgis/QGIS/pull/51872) |
 | \[Layouter\] Använd tydligare talformat för dynamiska kartskaleetiketter | [#51764](https://github.com/qgis/QGIS/issues/51764) | [PR #51768](https://github.com/qgis/QGIS/pull/51768) | Inte möjligt |
@@ -710,7 +710,7 @@ Funktionen utvecklades av [Stefanos Natsis](https://www.lutraconsulting.co.uk/)
 | Rätta krasch när verktygstips för ogiltiga lager visas | Ej rapporterat | [PR #51703](https://github.com/qgis/QGIS/pull/51703) | [PR #51708](https://github.com/qgis/QGIS/pull/51708) |
 | Rätta att karttips inte visas för vektorlager där alternativet för HTML-karttips inte används | Ej rapporterat | [PR #51702](https://github.com/qgis/QGIS/pull/51702) | Påverkas inte |
 | Rätta skapandet av GeoPDF när exporterade teman innehåller snedstreck | [#51480](https://github.com/qgis/QGIS/issues/51480) | [PR #51633](https://github.com/qgis/QGIS/pull/51633) | [PR #51677](https://github.com/qgis/QGIS/pull/51677) |
-| Undvik att upprepa symbolträfftestet för ändringar i teckenförklaringen som inte påverkar vilka symboler som visas på kartan | [#51455](https://github.com/qgis/QGIS/issues/51455) | [PR #51681](https://github.com/qgis/QGIS/pull/51681) | [PR #51738](https://github.com/qgis/QGIS/pull/51738) |
+| Undvik att upprepa träfftestet för symboler för ändringar i teckenförklaringen som inte påverkar vilka symboler som visas på kartan | [#51455](https://github.com/qgis/QGIS/issues/51455) | [PR #51681](https://github.com/qgis/QGIS/pull/51681) | [PR #51738](https://github.com/qgis/QGIS/pull/51738) |
 | Optimera beräkningarna för filtrering av teckenförklaringen efter karta eller uttryck | [#51233](https://github.com/qgis/QGIS/issues/51233) | [PR #51675](https://github.com/qgis/QGIS/pull/51675) | För riskabelt |
 | \[Georefererare\] Rätta att varningen om saknat utdatafilnamn inte visas i alla situationer | Ej rapporterat | [PR #51673](https://github.com/qgis/QGIS/pull/51673) | [PR #51739](https://github.com/qgis/QGIS/pull/51739) |
 | Se till att användning av variablerna \@geometry/@feature utlöser hämtning av geometri vid uttrycksberäkning | [#50791](https://github.com/qgis/QGIS/issues/50791) | [PR #51655](https://github.com/qgis/QGIS/pull/51655) | [PR #51678](https://github.com/qgis/QGIS/pull/51678) |
@@ -723,9 +723,9 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Nyall Dawson](https://north-road.com/)
 ### Funktion: Felrättningar av David Signer
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.28 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| WMS-symbolen i teckenförklaringen saknas för ”Meters at Scale”-symbolisering och projicerat KRS | [#50366](https://github.com/qgis/QGIS/issues/50366) | [PR #52015](https://github.com/qgis/QGIS/pull/52015) |  |
+| WMS-symbolen i teckenförklaringen saknas för ”Meters at Scale”-symbolisering och projicerat CRS | [#50366](https://github.com/qgis/QGIS/issues/50366) | [PR #52015](https://github.com/qgis/QGIS/pull/52015) |  |
 | Attributtabellens formulärvy tappar sitt index när ett lager den är beroende av ändras | [#43902](https://github.com/qgis/QGIS/issues/43902) | [PR #52046](https://github.com/qgis/QGIS/pull/52046) |  |
 | Attributtabellens formulärvy tappar sitt index när urvalet ”yellow” ändras | Ej rapporterat | [PR #52045](https://github.com/qgis/QGIS/pull/52045) |  |
 | Objekt i relationsredigeraren går inte längre att markera | Ej rapporterat | [PR #51914](https://github.com/qgis/QGIS/pull/51914) | Påverkas inte |

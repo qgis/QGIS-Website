@@ -12,7 +12,7 @@ type: page
 
 {{<contributors-map >}}
 ## Om kartan
-Den här interaktiva kartan visar hur QGIS-bidragsgivare är fördelade över världen. Varje markör motsvarar en bidragsgivare och storleken visar hur mycket denne har bidragit till projektet.
+Den här interaktiva kartan visar hur QGIS-bidragsgivare är fördelade över världen. Varje markör motsvarar en bidragsgivare och storleken visar hur mycket personen har bidragit till projektet.
 ### Funktioner
 - **3D-glob**: En animerad, roterande glob visar gradvis bidragsgivarna
 - **Interaktiva markörer**: Klicka på en bidragsgivare för att se detaljerad bidragsstatistik

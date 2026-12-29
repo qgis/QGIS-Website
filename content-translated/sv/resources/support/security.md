@@ -40,7 +40,7 @@ De är mycket ovanliga men kan förekomma, som i all programvara.
 QGIS Server och QGIS Desktop har skrivits för att begränsa möjligheten till SQL-injektioner och andra kända angreppsvägar och har använts av stora företag och myndigheter i många år.
 ## Vad gör jag om jag tror att jag har hittat ett säkerhetsproblem?
 Om du tror att du har hittat ett säkerhetsproblem, exempelvis en sårbarhet i QGIS eller dess beroenden, gör följande:
-- Kontrollera att du använder den senaste QGIS-versionen och kasta en blick på den nattliga versionen för att se om pågående ändringar kan ha rättat eller orsakat problemet.
+- Kontrollera att du använder den senaste QGIS-versionen och granska det nattliga bygget för att se om pågående ändringar kan ha rättat problemet.
 - Kontrollera om problemet gäller QGIS Desktop eller QGIS Server.
 - Kontrollera vår [ärendehanterare](https://github.com/qgis/QGIS/issues) för att se om det redan finns en möjlig rättning.
 - Om du fortfarande behöver rapportera problemet, lämna en privat rapport till säkerhetsteamet via [vår säkerhetssida på GitHub](https://github.com/qgis/QGIS/security). Undvik att offentliggöra sårbarheten innan den har åtgärdats för att förhindra att den utnyttjas.
@@ -60,8 +60,8 @@ Om du arbetar i en känslig miljö rekommenderar vi att du:
 
 ### Tilldelar vi identifierare för kända sårbarheter (CVE)?
 Vi kan tillhandahålla CVE-identifierare om du rapporterar sårbarheten via [GitHub-rådgivningarna](https://github.com/qgis/QGIS/security). Vi tilldelar inte CVE om sårbarheten gäller ett uppströmsberoende.
-### Hantering och offentliggörande av säkerhetssårbarheter
-Rapporter diskuteras i privata [GitHub-rådgivningar](https://github.com/qgis/QGIS/security).
+### Hantering och offentliggörande av säkerhetsbrister
+Rapporter diskuteras i privata [säkerhetsrapporter på GitHub](https://github.com/qgis/QGIS/security).
 
 Rättningar levereras så snart som möjligt i punktutgåvor, beroende på hur allvarligt problemet är.
 

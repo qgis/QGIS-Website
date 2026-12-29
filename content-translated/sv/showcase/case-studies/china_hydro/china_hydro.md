@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# Skapa resultat liknande dem från arcHYDRO med QGIS
+# Skapa resultat som liknar dem från ArcHydro med QGIS
 Jag arbetar för ett stadsplaneringsföretag i Kina. Det är ofta svårt att utforma ett bra miljöskydd eftersom vanliga datakällor kan vara statshemliga eller saknas helt. Vi ombeds ofta göra planer utan tillräckligt kartunderlag. Dessutom finns det vanligen för lite tid för en ordentlig studie. Min bakgrund är stadsplanering med miljövetenskap som biämne.
 
 ![](./images/china_hydro1.jpg){.align-center width="600px"}
@@ -19,7 +19,7 @@ Nätverket rangordnades med r.stream-tillägget i GRASS enligt Hortons och Hacks
 
 ![](./images/china_hydro4.jpg){.align-left height="220px"}
 
-När det grundläggande hydrologiska nätverket var klart använde jag FN:s och FAO:s jordartsdatabas och tabellsammanfogningar för att klassificera jordarterna. Med frågefunktionerna i QGIS omvandlades sedan FAO:s jordartsklasser till USDA:s. Ett tidigare nedladdat USGS-raster för ETM7+ klassificerades med i.cluster och r.maxlik i GRASS till ett NLCD-raster. Med omklassificeringstabeller omvandlade jag marktäcket till ett raster med Mannings n-värden för ytavrinning. Slutligen skrev jag en uppslagstabell i r.mapcalc och slog samman jordarts- och marktäckesrastren till kurvtal enligt NRCS TR-55 med metoden från arcHYDRO.
+När det grundläggande hydrologiska nätverket var klart använde jag FN:s och FAO:s jordartsdatabas och sammanfogningar av tabeller för att klassificera jordarterna. Med frågefunktionerna i QGIS omvandlades sedan FAO:s jordartsklasser till USDA:s. Ett tidigare nedladdat USGS-raster för ETM7+ klassificerades med i.cluster och r.maxlik i GRASS till ett NLCD-raster. Med omklassificeringstabeller omvandlade jag marktäcket till ett raster med Mannings n-värden för ytavrinning. Slutligen skrev jag en uppslagstabell i r.mapcalc och slog samman jordarts- och marktäckesrastren till kurvtal enligt NRCS TR-55 med metoden från arcHYDRO.
 
 ![](./images/china_hydro5.jpg){.align-left height="220px"}
 

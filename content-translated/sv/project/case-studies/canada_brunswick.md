@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 januari 2013</span>
+  <span>1 januari 2013</span>
 </p>
 
 ![](../images/canada_brunswick1.jpg)
@@ -26,7 +26,7 @@ Fundy Footpath är en vandringsled i vildmarken längs Fundykusten i New Brunswi
 
 Leden skapades och underhålls och främjas av en grupp volontärer i Fundy Hiking Trail Association Inc. (FHTA), som bildades 1975. Som ideell organisation samlar FHTA in pengar till sin verksamhet genom att sälja guideböcker med en ledkarta. År 2011 erbjöd jag mig att uppdatera den officiella kartan. För en volontär som gjorde en karta åt en ideell organisation passade QGIS bra för både databearbetning och den slutliga kartlayouten. Tillsammans skapade jag och medlemmarna i FHTA den nya officiella kartan över Fundy Footpath helt i QGIS. Den följer med guideboken.
 
-<figure> <img src="../images/canada_brunswick2.jpg" class="align-right" alt="canada_brunswick2.jpg" /> <figcaption>QGIS insticksmodul för GPS-verktyg vid datainsamling</figcaption> </figure> 
+<figure> <img src="../images/canada_brunswick2.jpg" class="align-right" alt="canada_brunswick2.jpg" /> <figcaption>QGIS-insticksmodul för GPS-verktyg vid datainsamling</figcaption> </figure> 
 ## Projektet
 Arbetet med att skapa den nya kartan över Fundy Footpath i QGIS kan delas in i tre delar:
 - Datainsamling.
@@ -41,7 +41,7 @@ För att förbereda data för den färdiga kartan användes följande verktyg i 
 - Vektordata från NRCan och SNB sammanfogades, bearbetades med frågor och klipptes till det slutliga kartområdet med vektorverktygen.
 - En kommaseparerad fil från SNB importerades till QGIS som ett punktlager med insticksmodulen Lägg till avgränsat textlager. Med interpoleringsmodulen skapades ett höjdraster som sedan användes för att skapa ett skuggningsraster och ett höjdkurvelager med insticksmodulen för GDAL:s rasterverktyg.
 
-<figure> <img src="../images/canada_brunswick4.jpg" class="align-right" alt="canada_brunswick4.jpg" /> <figcaption>Vandringskartan i utskriftskompositören</figcaption> </figure> 
+<figure> <img src="../images/canada_brunswick4.jpg" class="align-right" alt="canada_brunswick4.jpg" /> <figcaption>Vandringskartan i utskriftslayouten</figcaption> </figure> 
 När alla data för kartan hade samlats in och fått användbart format började arbetet med den slutliga kartan. För vandringskartan gavs data symboler i dialogrutan för symboliseringsegenskaper och etiketter med QGIS funktioner för etiketter. När etiketter och symboler var på plats skapades layouten med kartkompositören. Det var mycket enkelt att lägga till användbara kartelement, till exempel en egen norrpil och en höjdprofil, i utskriftskompositören. Två layouter skapades eftersom kartan skulle vara dubbelsidig. Båda exporterades sedan som PDF-filer och skickades till tryckeriet.
 ## Slutsats
 Vandringskartan trycktes på kraftigt vattentätt papper, veks och lades i slutet av den nya utgåvan av Fundy Footpath Hiker’s Guide Book. QGIS var det bästa och mest funktionella valet för att skapa kartan. Eftersom programmet är gratis passade priset en volontär som gjorde en karta åt en ideell organisation. Den verkliga fördelen var att QGIS hade alla funktioner och verktyg som behövdes för att skapa en användbar och detaljerad vandringskarta från början till slut. Jag rekommenderar QGIS till både erfarna och nya GIS-användare.

@@ -119,7 +119,7 @@ The update provides the following unit choices:
 - Map units (the default, previous behavior)
 - Χιλιοστόμετρα
 - Εικονοστοιχεία
-- Inches
+- ίντσες
 - Σημεία
 
 When millimeters, pixels, inches or points are selected, then the \@map_geometry variable will be available for use within the expression, containing the feature geometry in the specified units (relative to the map frame), whilst the \$geometry variable remains available within the expression in the layer CRS map units.
@@ -322,8 +322,8 @@ Layout map items gained support for the predefined scale mode when controlled by
 This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
 ### Feature: Indentation of legend groups and subgroups
 Two new entries have been added to the \"Spacing\" section of the Legend properties:
-- Indent of group items
-- Indent of subgroup items
+- Εσοχή στοιχείων ομάδας
+- Εσοχή στοιχείων υποομάδας
 
 Items belonging to groups or subgroups will be shifted right by the specified amount. When legend patches are added to the left of entries they will be indented as well.
 
@@ -448,7 +448,7 @@ Layer actions are now available in forms using the drag and drop designer
 This feature was funded by [Kanton Solothurn, Amt für Geoinformation](https://geo.so.ch/)
 
 This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: Use placeholder icon in legend for raster layers
 A new feature has been added to allow the selection of a placeholder image which may be used in the legend item of a raster or vector layer. This is very useful in certain instances such as when using raster layers with QGIS server, preventing long lists of palleted values from GetLegendGraphic requests and instead returning a tailored result, among various other use cases.
 
@@ -511,9 +511,9 @@ A new point cloud parameter has been added to the QGIS Processing. Framework. th
 This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
 ### Feature: Remove the GPS importer plugin
 The last of the GPS tools functionality has been ported to three new processing algorithms, namely:
-- Convert GPS data
-- Upload GPS data to device
-- Download GPS data from device
+- Μετατροπή δεδομένων GPS
+- Αποστολή δεδομένων GPS σε συσκευή
+- Λήψη δεδομένων GPS από συσκευή
 
 As a result, the GPS importer plugin has been made redundant and has been completely removed from QGIS.
 
@@ -739,7 +739,7 @@ Bugs fixed by [Even Rouault](https://www.spatialys.com/)
 ### Bug fixes by Alessandro Pasotti
 | Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.16 backport commit (GitHub) | Remark |
 | --- | --- | --- | --- | --- |
-| Data Source Manager - ArcGIS REST Server - dialog/window closes when adding a layer | [#45050](https://github.com/qgis/QGIS/issues/45050) | [PR #45059](https://github.com/qgis/QGIS/pull/45059) | n/a |  |
+| Data Source Manager - ArcGIS REST Server - dialog/window closes when adding a layer | [#45050](https://github.com/qgis/QGIS/issues/45050) | [PR #45059](https://github.com/qgis/QGIS/pull/45059) | N/A |  |
 | \"Display no data value as\" option is not available in raster layer properties | [#44949](https://github.com/qgis/QGIS/issues/44949) | [PR #45063](https://github.com/qgis/QGIS/pull/45063) | Not critical |  |
 | Raster layer not rendering after data-source change when combined with certain layout element | [#44929](https://github.com/qgis/QGIS/issues/44929) | [PR #45074](https://github.com/qgis/QGIS/pull/45074) | [PR #45083](https://github.com/qgis/QGIS/pull/45083) |  |
 | Update selected feature ids before emitting featuresDeleted | [#44921](https://github.com/qgis/QGIS/issues/44921) | [PR #45078](https://github.com/qgis/QGIS/pull/45078) | Not critical |  |
@@ -750,7 +750,7 @@ Bugs fixed by [Even Rouault](https://www.spatialys.com/)
 | Adding a new point onto a memory multipoint layer kills QGIS | [#45152](https://github.com/qgis/QGIS/issues/45152) | [PR #45157](https://github.com/qgis/QGIS/pull/45157) |  |  |
 | Attributes - Update All button - Creates Corrupted Fields - GeoJSON file | [#45139](https://github.com/qgis/QGIS/issues/45139) | [PR #45174](https://github.com/qgis/QGIS/pull/45174) | Όχι |  |
 | WMS parent layer added via QGIS Browser doesn\'t use default style | [#45192](https://github.com/qgis/QGIS/issues/45192) | [PR #45209](https://github.com/qgis/QGIS/pull/45209) | Όχι |  |
-| \"Display nodata as\" color widget is not automatically updated in layer styling panel | [#45132](https://github.com/qgis/QGIS/issues/45132) | [PR #45264](https://github.com/qgis/QGIS/pull/45264) | n/a |  |
+| \"Display nodata as\" color widget is not automatically updated in layer styling panel | [#45132](https://github.com/qgis/QGIS/issues/45132) | [PR #45264](https://github.com/qgis/QGIS/pull/45264) | N/A |  |
 | PostGIS error while changing attributes (field value and geometry): prepared statement \"updatefeature\" already exists | [#45100](https://github.com/qgis/QGIS/issues/45100) | [PR #45266](https://github.com/qgis/QGIS/pull/45266) | queued |  |
 | Attribute Table in Layout Manager Font Style Override Doesn\'t Show Fields | [#45098](https://github.com/qgis/QGIS/issues/45098) | [PR #45269](https://github.com/qgis/QGIS/pull/45269) | queued |  |
 | WFS Layer from QGIS Server is not rendered because of an issue with coordinate axis order | [#45216](https://github.com/qgis/QGIS/issues/45216) | [PR #45270](https://github.com/qgis/QGIS/pull/45270) | Not critical |  |
@@ -772,12 +772,12 @@ Bugs fixed by [Alessandro Pasotti](https://www.qcooperative.net/)
 ### Bug fixes by Peter Petrik
 | Bug Title | URL issues.qgis.org (if reported) | URL Commit (Github) | 3.16 backport commit (GitHub) | Remark |
 | --- | --- | --- | --- | --- |
-| QGIS 3.20 on Mac crashes when certain Qt signals are emitted | [#44182](https://github.com/qgis/QGIS/issues/44182) | [QGIS-Mac-Packager Commit bf925f311](https://github.com/qgis/QGIS-Mac-Packager/commit/bf925f3118a5d51080dfed46dddcb7cba3bbbc00) | n/a |  |
+| QGIS 3.20 on Mac crashes when certain Qt signals are emitted | [#44182](https://github.com/qgis/QGIS/issues/44182) | [QGIS-Mac-Packager Commit bf925f311](https://github.com/qgis/QGIS-Mac-Packager/commit/bf925f3118a5d51080dfed46dddcb7cba3bbbc00) | N/A |  |
 | Unable to view LAS files written in WGS84 (EPSG:4326) coordinates | [#44755](https://github.com/qgis/QGIS/issues/44755) | duplicate of [#41765](https://github.com/qgis/QGIS/issues/41765) |  |  |
 | macOS: Symbol not found: \_\_cg_jpeg_resync_to_restart when reprojecting raster layer with GDAL warp on macOS | [#40164](https://github.com/qgis/QGIS/issues/40164) | όχι | όχι | Not an issue with the nightly (qgis-deps-0.9) anymore |
 | Data Source Manager incorrectly identifies PostGIS raster extent on macOS | [#43042](https://github.com/qgis/QGIS/issues/43042) | [PR #45322](https://github.com/qgis/QGIS/pull/45322) | queued |  |
-| icons not visible in the Layer Notes | [#44425](https://github.com/qgis/QGIS/issues/44425) | [PR #45332](https://github.com/qgis/QGIS/pull/45332) | n/a |  |
-| unable to open any ascii FLO-2D files in Mesh Layer | unreported | [PR #45349](https://github.com/qgis/QGIS/pull/45349) | n/a |  |
+| icons not visible in the Layer Notes | [#44425](https://github.com/qgis/QGIS/issues/44425) | [PR #45332](https://github.com/qgis/QGIS/pull/45332) | N/A |  |
+| unable to open any ascii FLO-2D files in Mesh Layer | unreported | [PR #45349](https://github.com/qgis/QGIS/pull/45349) | N/A |  |
 | encoding issue when using GRASS processing tool on macOS | [#41870](https://github.com/qgis/QGIS/issues/41870) | [PR #45399](https://github.com/qgis/QGIS/pull/45399) | Not critical - workaround exists |  |
 | Matplotlib QT backend imports not working on MacOS | [#45398](https://github.com/qgis/QGIS/issues/45398) | investigation |  |  |
 

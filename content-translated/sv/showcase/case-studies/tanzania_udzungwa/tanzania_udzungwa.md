@@ -14,7 +14,7 @@ Efter de två dagarna kunde alla lägga till hämtade GPS-data, skapa och redige
 
 QGIS hade flera fördelar för oss. Det är helt kostnadsfritt och eftersom källkoden är öppen kan programmet anpassas till särskilda utvecklingsbehov. Det fungerar bra på äldre datorer och har ett förhållandevis litet installationspaket. Överlag har vi också upplevt att det är lättanvänt för personer som är nya inom GIS.
 
-Udzungwa Elephant Project har sin bas intill nationalparken Udzungwabergen i Tanzania, en bergskedja med ständigt grön skog som når över 2 500 meter. Projektet studerar elefanternas ekologi i och omkring bergen för att förstå hur de förflyttar sig mellan olika parker och reservat i Tanzania och hur sådana korridorer kan bevaras samtidigt som skador på grödor minskas. I ett vidare perspektiv är elefanterna en ”symbolart” för bevarandet av södra Tanzanias enastående djurliv och landskap.
+Udzungwa Elephant Project har sin bas intill nationalparken Udzungwabergen i Tanzania, en bergskedja med städsegrön skog som når över 2 500 meter. Projektet studerar elefanternas ekologi i och omkring bergen för att förstå hur de förflyttar sig mellan olika parker och reservat i Tanzania och hur sådana korridorer kan bevaras samtidigt som skador på grödor minskas. I ett vidare perspektiv är elefanterna en ”symbolart” för bevarandet av södra Tanzanias enastående djurliv och landskap.
 
 ![QGIS i Udzungwa 2](./images/tanzania_udzungwa2.jpg){.align-right}
 

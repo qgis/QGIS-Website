@@ -82,7 +82,7 @@ QGIS 4.0 har en ny välkomstsida med en utbyggbar utformning som förbättrar an
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ### Funktion: Gör det möjligt att leverera teman via insticksmoduler
-Nya teman i QGIS kärna, som Night Mapping och Blend of Gray, medför höga underhållskostnader och begränsar upphovspersonernas kreativitet eftersom temana i regel måste vara neutrala, allmängiltiga och tillgängliga.<br />QGIS stöder nu teman via API:t för insticksmoduler. Gemenskapen kan därmed använda teman och egna programstilar utan att ändra QGIS kärna, vilket öppnar helt nya möjligheter att anpassa användarupplevelsen.
+Att lägga till nya teman i QGIS kärna, som Night Mapping och Blend of Gray, medför höga underhållskostnader och begränsar upphovspersonernas kreativitet eftersom temana i regel måste vara neutrala, allmängiltiga och tillgängliga.<br />QGIS stöder nu teman via API:t för insticksmoduler. Gemenskapen kan därmed använda teman och egna programstilar utan att ändra QGIS kärna, vilket öppnar helt nya möjligheter att anpassa användarupplevelsen.
 
 Funktionen finansierades av [fritid, inspirerad av :)](https://github.com/qgis/QGIS/pull/64495)
 
@@ -165,7 +165,7 @@ Funktionen utvecklades av [North Road](https://north-road.com/)
 ### Funktion: Placeringslägen för böjda etiketter
 Nya placeringslägen för böjda etiketter ger mer detaljerad kontroll över textens placering enligt [QEP 404](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-404-curved-placement-modes.md).<br />Lägena visas och aktiveras när ett lager med linjegeometri använder böjd etikettplacering. De kan också åsidosättas med datadefinierade värden, så att olika lägen används för objekt i samma lager.<br />De nya lägena omfattar:
 - **Standard**: Befintligt beteende utan ändring. Glyfer placeras med vanliga tecken- och ordavstånd längs den böjda linjegeometrin.
-- **Placera tecken vid vertex**: Varje tecken i etikettexten placeras med sin vänstra baslinjepunkt vid motsvarande vertex i den böjda linjen. Det första tecknet placeras i linjens början, det andra vid andra vertex och så vidare. Om det finns färre vertex än tecken ignoreras de överflödiga tecknen. Om etikettens avståndsinställning inte är noll förskjuts tecknet lodrätt från vertex med detta avstånd. Tecknen roteras efter linjens vinkel vid respektive vertex.
+- **Placera tecken vid noder**: Varje tecken i etikettexten placeras med sin vänstra baslinjepunkt vid motsvarande nod i den böjda linjen. Det första tecknet placeras i linjens början, det andra vid den andra noden och så vidare. Om det finns färre noder än tecken ignoreras de överflödiga tecknen. Om etikettens avståndsinställning inte är noll förskjuts tecknet lodrätt från noden med detta avstånd. Tecknen roteras efter linjens vinkel vid respektive nod.
 - **Anpassa teckenavståndet till linjen**: Läget ökar eller minskar teckenavståndet för varje etikett så att hela texten ryms längs den böjda linjens faktiska längd.
 - **Anpassa ordavståndet till linjen**: Läget ökar eller minskar ordavståndet för varje etikett så att hela texten ryms längs den böjda linjens faktiska längd.
 
@@ -261,7 +261,7 @@ Funktionen finansierades av [Danish Agency for Climate Data](https://www.klimada
 
 Funktionen utvecklades av [Jan Caha (Lutra Consulting)](https://github.com/JanCaha)
 ### Funktion: Ny Processing-algoritm för att jämföra punktmoln (M3C2)
-En ny algoritm för att jämföra två punktmolnslager finns nu tillgänglig.<br />M3C2 (Multiscale Model to Model Cloud Comparison) beräknar avstånd mellan två 3D-punktmoln längs lokalt uppskattade ytnormaler, i stället för i en fast projektionsriktning. Den arbetar i flera skalor för att robust uppskatta både ytans riktning och det tecknade avståndet. Den passar därför för att upptäcka förändringar på komplexa 3D-ytor som klippväggar eller flodbankar.<br />Obs! Algoritmen använder `filters.m3c2` från PDAL och fungerar bara om QGIS-installationen innehåller PDAL version \>2.10.
+En ny algoritm för att jämföra två punktmolnslager finns nu tillgänglig.<br />M3C2 (Multiscale Model to Model Cloud Comparison) beräknar avstånd mellan två 3D-punktmoln längs lokalt uppskattade ytnormaler, i stället för i en fast projektionsriktning. Den arbetar i flera skalor för att robust uppskatta både ytans riktning och det teckenbestämda avståndet. Den passar därför för att upptäcka förändringar på komplexa 3D-ytor som klippväggar eller flodbankar.<br />Obs! Algoritmen använder `filters.m3c2` från PDAL och fungerar bara om QGIS-installationen innehåller PDAL version \>2.10.
 
 <img src="images/entries/d9a6459aac43a28b79857ac0c6a48870abbe1681.png" class="img-responsive img-rounded" />
 
@@ -329,7 +329,7 @@ QGIS har infört synkroniseringslägen för lager i utskriftslayouternas teckenf
 - **Synkronisera med synliga lager**: Läget utgår från lagren som är synliga i kartan som är länkad till teckenförklaringen, eller i huvudprojektets lagerträd om ingen karta är länkad. När de synliga lagren ändras anpassas teckenförklaringens lager därefter. Till skillnad från ”Visa endast element i den länkade kartan” tar läget inte hänsyn till kartans utbredning. Ett markerat och synligt lager visas även om alla dess objekt ligger utanför den synliga utbredningen. Precis som i läget för alla projektlager överförs ändringar av namn och andra teckenförklaringsinställningar i projektets lagerträd automatiskt till layoutens teckenförklaring.
 - **Manuellt lagerval**: Användaren styr allt innehåll i teckenförklaringen och inga lager synkroniseras automatiskt. Det motsvarar nuvarande beteende när ”Uppdatera automatiskt” är avmarkerat.
 
-Den tidigare åtgärden ”Uppdatera alla” för teckenförklaringar har ändrats till funktionen ”Återställ”, som återställer teckenförklaringens konfiguration enligt valt läge.<br />En ny global inställning på sidan Alternativ – Layout styr standardläget för nya teckenförklaringar. Som standard använder QGIS ”Synkronisera med synliga lager” för att ge bättre prestanda i stora projekt. Det tidigare standardbeteendet kan återställas genom att ändra inställningen.
+Den tidigare åtgärden ”Uppdatera alla” för teckenförklaringar har ändrats till funktionen ”Återställ”, som återställer teckenförklaringens konfiguration enligt valt läge.<br />En ny global inställning på sidan Alternativ – Layout styr standardläget för nya teckenförklaringar. Som standard använder QGIS ”Synkronisera med synliga lager” för att ge ett bättre utgångsläge för användare med stora projekt. Det tidigare standardbeteendet kan återställas genom att ändra inställningen.
 
 <img src="images/entries/3b47cf11887bdd0717b6cef55fdcb5f7b7ac0c13.gif" class="img-responsive img-rounded" />
 
@@ -400,7 +400,7 @@ Den nya geometrifunktionen `equals(geometry1, geometry2)` testar om två geometr
 
 Funktionen utvecklades av [Andrea Giudiceandrea](https://github.com/agiudiceandrea)
 ### Funktion: Lägg till uttrycksfunktioner för magnetiska modeller
-Nya uttryck för magnetiska modeller finns nu tillgängliga, bland annat::
+Nya uttryck för magnetiska modeller finns nu tillgängliga, bland annat:
 - magnetic_declination: Returnerar magnetfältets deklination vid en punkt i grader öster om norr
 - magnetic_inclination: Returnerar magnetfältets inklination vid en punkt i grader nedåt från horisontalplanet
 - magnetic_declination_rate_of_change: Returnerar magnetfältets deklinationsändring vid en punkt i grader per år
@@ -505,7 +505,7 @@ Den här funktionen finansierades av Ocean Winds
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 ### Funktion: Tillåt namngivna lager som tillfälliga utdata
-Användaren kan namnge ett tillfälligt utdatalager som skapas av en Processing-algoritm. En tillfällig ikon i form av ett minneschip före det angivna lagernamnet visar att lagret är tillfälligt.
+Användaren kan namnge ett tillfälligt utdatalager som skapas av en bearbetningsalgoritm. En ikon för tillfälliga lager i form av ett minneschip före det angivna lagernamnet visar att lagret är tillfälligt.
 
 <img src="images/entries/3fec097dc50545f03ab62e3cff5688b719d23916" class="img-responsive img-rounded" />
 
@@ -513,7 +513,7 @@ Funktionen finansierades av QGIS DK user group
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 ### Funktion: Möjlighet att ändra namnet i lagerpanelen när ett tillfälligt lager sparas
-När ett tillfälligt lager sparas som ett permanent lager med ett nytt namn, alltså ett annat filnamn än namnet i lagerpanelen, visas ett meddelandefält. Där kan användaren välja att automatiskt ändra namnet i lagerpanelen till det nya lagernamnet.<br />Fältet visas bara när lagret sparas med ett nytt namn. Funktionen fungerar för närvarande för vissa filtyper, exempelvis GeoPackage men inte Shape-filer.
+När ett tillfälligt lager sparas som ett permanent lager med ett nytt namn, alltså ett annat filnamn än namnet i lagerpanelen, visas ett meddelandefält. Där kan användaren välja att automatiskt ändra namnet i lagerpanelen till det nya lagernamnet.<br />Fältet visas bara när lagret sparas med ett nytt namn. Funktionen fungerar för närvarande för vissa filtyper, exempelvis GeoPackage men inte shapefiler.
 
 <img src="images/entries/f4d0c0c524eed26129c8c59c406018085e071220" class="img-responsive img-rounded" />
 
@@ -541,7 +541,7 @@ Funktionen finansierades av DB Fahrwegdienste GmbH
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ## Lagerpanelen
 ### Funktion: Styr om lager automatiskt tas med i utskriftslayoutens teckenförklaringar
-På fliken Teckenförklaring i lageregenskaperna för vektor-, raster-, nät- och punktmolnslager finns nu inställningen ”Inkludera automatiskt i utskriftslayoutens teckenförklaringar”. Den är markerad som standard. Avmarkera den för att utesluta lagret från utskriftslayoutens teckenförklaringar.<br />Inställningen har också lagts till på teckenförklaringssidan för nät- och punktmolnslager tillsammans med den allmänna inställningen för inbäddade teckenförklaringskomponenter.
+På fliken Teckenförklaring i lageregenskaperna för vektor-, raster-, nät- och punktmolnslager finns nu inställningen ”Inkludera automatiskt i utskriftslayoutens teckenförklaringar”. Den är markerad som standard. Avmarkera den för att utesluta lagret.
 
 <img src="images/entries/798344535f33fdaf2047bfbd3070def6d28bb6fb.png" class="img-responsive img-rounded" />
 
@@ -564,7 +564,7 @@ De nya algoritmerna **Tvinga polygoner medurs** (`native:forcecw`) och **Tvinga 
 
 Funktionen utvecklades av [Andrea Giudiceandrea](https://github.com/agiudiceandrea)
 ### Funktion: Konfigurera modellkomponenter i en panel i stället för i modala dialogrutor
-En ny konfigurationspanel är dockad på höger sida av Processing-modellredigeraren. Där kan modellkomponenter redigeras med samma arbetssätt som i lagerstilspanelen. Det förbättrar användningen och gör att modala dialogrutor inte blockerar andra delar av QGIS när komponenter redigeras. Dialogrutorna kan fortfarande öppnas genom att dubbelklicka på ett element.
+En ny konfigurationspanel är dockad på höger sida av den grafiska modellredigeraren. Där kan modellkomponenter redigeras utan modala dialogrutor, med samma arbetssätt som i lagerstilspanelen. Det förbättrar användningen och gör att dialogrutor inte blockerar andra delar av QGIS när komponenter redigeras. Dialogrutorna kan fortfarande öppnas genom att dubbelklicka på ett element.
 
 <img src="images/entries/c6368e5609a680adf719ca6cd1a95739278db0d2.png" class="img-responsive img-rounded" />
 
@@ -603,14 +603,14 @@ Algoritmen är porterad från motsvarande Whitebox-verktyg och bygger på den lo
 Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [North Road](https://north-road.com/)
-### Funktion: Lägg till en inbyggd algoritm för Gaussisk rasteroskärpa
-Gör det möjligt att tillämpa Gaussisk oskärpa på ett rasterlager
+### Funktion: Lägg till en inbyggd algoritm för gaussisk rasteroskärpa
+Gör det möjligt att tillämpa gaussisk oskärpa på ett rasterlager
 
 Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [North Road](https://north-road.com/)
 ### Funktion: Lägg till den inbyggda algoritmen total krökning från biblioteket för terränganalys
-Algoritmen Total krökning läggs till i Processing. Filtret har funnits i biblioteket för terränganalys i flera år och är nu tillgängligt i gränssnittet via Processing tillsammans med övriga terränganalysfilter.
+Algoritmen Total krökning läggs till i bearbetningsverktygen. Filtret har funnits i biblioteket för terränganalys i flera år och är nu tillgängligt i gränssnittet via bearbetningsverktygen tillsammans med övriga terränganalysfilter.
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 ### Funktion: Visa NODATA och alternativ för att skapa raster som utdata i terränganalysverktygen
@@ -666,7 +666,7 @@ Den här funktionen finansierades av Ocean Winds
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 ### Funktion: Lägg till SFCGAL-algoritmen Approximate Medial Axis i Processing
-En ny Processing-algoritm för att approximera en mittaxel har lagts till med stöd av den nyligen integrerade SFCGAL-motorn.<br />Approximate Medial Axis skapar ett förenklat skelett av en form genom att approximera dess mittaxel. Resultatet är en samling tunna, stabila kurvor som följer formens centrala struktur och fångar dess huvudsakliga topologi utan att följa bruset. Algoritmen ignorerar Z-dimensionen och beräknar mittaxeln från geometrins 2D-projektion om den är tredimensionell.
+En ny bearbetningsalgoritm för att approximera en mittaxel har lagts till med stöd av den nyligen integrerade SFCGAL-motorn.<br />Approximate Medial Axis skapar ett förenklat skelett av en form genom att approximera dess mittaxel. Resultatet är en samling tunna, stabila kurvor som följer formens centrala struktur och fångar dess huvudsakliga topologi utan att följa bruset. Algoritmen ignorerar Z-dimensionen och beräknar mittaxeln från geometrins 2D-projektion om den är tredimensionell.
 
 <img src="images/entries/0804299923000a846f55b0b8fb0b50e19e3893d5.png" class="img-responsive img-rounded" />
 
@@ -782,8 +782,8 @@ Flera tabeller kan nu flyttas till det angivna schemat samtidigt.
 Den här funktionen finansierades av Ocean Winds
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
-### Funktion: Tabellkommentarer i webbläsarens databaser
-QGIS webbläsare har nu ett alternativ för att direkt redigera ”Tabellkommentar” för databaser som stöder funktionen.
+### Funktion: Tabellkommentarer i datapanelens databaser
+QGIS datapanel har nu ett alternativ för att direkt redigera **Tabellkommentar** för databaser som stöder funktionen.
 
 <img src="images/entries/84b05ee5021e434fc16c6bc60bb1695584de7ecb.png" class="img-responsive img-rounded" />
 
@@ -821,7 +821,7 @@ Nya menyalternativ gör det möjligt att uppdatera och ta bort fältdomäner i G
 Den här funktionen finansierades av Ocean Winds
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
-### Funktion: Spara och importera QGIS-projekt till PostgreSQL via webbläsaren
+### Funktion: Spara och importera QGIS-projekt till PostgreSQL via datapanelen
 QGIS stöder nu direkt sparande av det aktuella projektet i en PostgreSQL-databas och import av QGIS-projekt från en katalog till databasen.<br />Två nya menyalternativ har lagts till för PostgreSQL-anslutningar:
 - Det ena sparar det öppna QGIS-projektet direkt i schemat.
 - Det andra gör det möjligt att importera flera QGIS-projekt till schemat. Projektnamnen kontrolleras för namnkonflikter. Om namnet redan finns i schemat läggs ett automatiskt numrerat suffix till, exempelvis `_1`, `_2`.
@@ -843,7 +843,7 @@ Den här funktionen finansierades av Ocean Winds
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 ### Funktion: Lägg till autentiseringsmetod för Planetary Computer
-En ny autentiseringsmetod finns för Microsoft Planetary Computers STAC-katalog. Planetary Computer kräver SAS-signeringstoken för åtkomst till de flesta resurser. Stöd för detta fanns i den äldre STAC-insticksmodulen men saknades i kärnans STAC-implementation.<br />Den nya metoden har två lägen:
+En ny autentiseringsmetod finns för Microsoft Planetary Computers STAC-katalog. Planetary Computer kräver SAS-signeringstoken för åtkomst till de flesta resurser. Stöd för detta fanns i den äldre STAC-insticksmodulen men saknades i QGIS kärna.
 - Det ena är för den öppna versionen av Planetary Computer och SAS-signerar resurserna
 - Det andra är för Planetary Computer Pro GeoCatalogs, där resurserna SAS-signeras och OAuth2-autentisering också krävs.<br />Den nya autentiseringsmetoden kan användas med STAC-anslutningar eller direkt för enskilda GDAL- eller punktmolnslager med datakällor på Planetary Computer. När ett lager läggs till från en STAC-katalog eller direkt via datakällhanteraren läggs `authcfg` till i dess URI så att QGIS använder konfigurationen för nätverksbegäranden. Kodning och avkodning av authcfg har också lagts till för punktmolnslager.
 
@@ -893,7 +893,7 @@ Funktionen finansierades av [QGIS-DE – Anwendergruppe Deutschland e.V.](https:
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Programmerbarhet
 ### Funktion: Lägg till stöd för area3D i QgsGeometry
-Klassen QgsGeometry har utökats med `area3D`, geometrins tredimensionella yta.
+Klassen QgsGeometry har utökats med `area3D`, geometrins tredimensionella ytarea.
 - För Point och LineString är värdet alltid 0.
 - För Polygon är värdet den tredimensionella arean av ytterringen minus den tredimensionella arean av innerringarna.
 - För Polyhedral och TIN är det summan av de tredimensionella areorna för alla dess ytdelar.
@@ -913,18 +913,18 @@ PyQGIS-API:t har nu en metod för att direkt konvertera QgsVectorLayer-objekt ti
 
 Funktionen utvecklades av [Till Frankenbach](https://github.com/merydian)
 ### Funktion: Gör 3D-kartverktyg tillgängliga i PyQGIS-API:t
-Användaren kan nu skapa egna kartverktyg för att interagera med 3D-kartduken med basklassen `Qgs3DMapTool`.
+Användaren kan nu skapa egna kartverktyg för att interagera med 3D-kartvyn med basklassen `Qgs3DMapTool`.
 
 Funktionen finansierades av [SIGNON Deutschland GmbH](https://signon-group.com/en)
 
 Funktionen utvecklades av [Stefanos Natsis](https://github.com/uclaros)
-### Funktion: Gör 3D-kartdukens tvärsnittsläge tillgängligt i PyQGIS-API:t
+### Funktion: Gör 3D-kartvyns tvärsnittsläge tillgängligt i PyQGIS-API:t
 Funktionen *Tvärsnittsverktyg* i 3D är nu tillgänglig i PyQGIS-API:t. Med Python och kartkoordinaterna i en 3D-vy går det enkelt att skapa och tillämpa de fyra klippningsplanen i vyn.
 
 Funktionen finansierades av [SIGNON Deutschland GmbH](https://signon-group.com/en)
 
 Funktionen utvecklades av [Stefanos Natsis](https://github.com/uclaros)
-### Funktion: Omstrukturera funktionerna för strålkastning och gör dem tillgängliga i PyQGIS-API:t
+### Funktion: Omstrukturera strålkastningen och gör den tillgänglig i PyQGIS-API:t
 Den duplicerade klassen `Ray3D` har tagits bort till förmån för `QgsRay3D`, som har fått de metoder som saknades. Genom att göra `Qgs3DMapCanvas::castRay()` tillgänglig i PyQGIS-API:t kan Python-insticksmoduler kasta strålar i 3D-kartdukar och hantera träffarna.
 
 Funktionen finansierades av [SIGNON Deutschland GmbH](https://signon-group.com/en)
@@ -955,11 +955,11 @@ Funktionen finansierades av [City of Frankfurt – Stadtplanungsamt](https://www
 Funktionen utvecklades av [Benoit D.-M. – Oslandia](https://github.com/benoitdm-oslandia)
 ## Viktiga rättelser
 ### Funktion: Felrättningar av Alessandro Pasotti (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | QGIS Server återger inte VRT i WMS-begäranden | [\#64733](https://github.com/qgis/QGIS/issues/64733) | Inget fel: Lokalt problem med miljöinställningen |  |
 | QGIS Server ignorerar MAP-åsidosättning när QGIS_PROJECT_FILE är angiven | [\#64723](https://github.com/qgis/QGIS/issues/64723) | Åtgärdas inte (inget fel) |  |
-| Server: Webbappen för landningssidan fungerar bara om den byggts med stöd för Python-insticksmoduler på servern | [\#64556](https://github.com/qgis/QGIS/issues/64556) | [PR \#64763](https://github.com/qgis/QGIS/pull/64763) | Nej |
+| Server: Webbappen för landningssidan fungerar bara om den byggts med stöd för Python-insticksmoduler för servern | [\#64556](https://github.com/qgis/QGIS/issues/64556) | [PR \#64763](https://github.com/qgis/QGIS/pull/64763) | Nej |
 | Rasterkalkylatorn misslyckas när OpenCL-acceleration är aktiverad | [\#64574](https://github.com/qgis/QGIS/issues/64574) | [PR \#64779](https://github.com/qgis/QGIS/pull/64779) | Nej |
 | Singleband Gray Shader bör skapa 32-bitarsvärden i stället för enbart 16-bitarsvärden | [\#64560](https://github.com/qgis/QGIS/issues/64560) | Åtgärdas inte (inget fel) |  |
 | Den virtuella rasterleverantören läcker minne som inte frigörs förrän QGIS stängs | [\#64559](https://github.com/qgis/QGIS/issues/64559) | [PR \#64785](https://github.com/qgis/QGIS/pull/64785) | Återstår |
@@ -982,9 +982,9 @@ Funktionen utvecklades av [Benoit D.-M. – Oslandia](https://github.com/benoitd
 | QGIS Server: Undantaget ”Layer(s) not valid” vid flera projekt som använder samma WMS-lager | [\#62608](https://github.com/qgis/QGIS/issues/62608) | Kan inte återskapa felet |  |
 | Justering av kumulativa minimi- och maximigränser för raster i stilpanelen | [\#63075](https://github.com/qgis/QGIS/issues/63075) | Kan inte återskapas (återkoppling) |  |
 | Inställningen att uppdatera lagret med ett visst intervall har ingen effekt efter att projektet lästs in | [\#63007](https://github.com/qgis/QGIS/issues/63007) | [PR \#63389](https://github.com/qgis/QGIS/pull/63389) |  |
-| Webbläsaren visar inte CurvePolygons i LTR eller senaste versionen |  | [PR \#63404](https://github.com/qgis/QGIS/pull/63404) |  |
+| Datapanelen visar inte CurvePolygons i LTR eller senaste versionen |  | [PR \#63404](https://github.com/qgis/QGIS/pull/63404) |  |
 | När en stilkategori kopieras och klistras in i flera lager samtidigt tas inställningarna för övriga stilkategorier bort | [\#63167](https://github.com/qgis/QGIS/issues/63167) | [PR \#63408](https://github.com/qgis/QGIS/pull/63408) |  |
-| Komponenten Värderelation gör för många anrop till PostGIS-databasen | [\#63410](https://github.com/qgis/QGIS/issues/63410) | [PR \#63418](https://github.com/qgis/QGIS/pull/63418) |  |
+| Widgeten Värderelation gör för många anrop till PostGIS-databasen | [\#63410](https://github.com/qgis/QGIS/issues/63410) | [PR \#63418](https://github.com/qgis/QGIS/pull/63418) |  |
 | När ett vektorlager från en nätverksfil läggs till görs många serveranrop för samma data | [\#63407](https://github.com/qgis/QGIS/issues/63407) | Kan inte återskapas (återkoppling) |  |
 | SLD-export ger fel med uttrycksbaserade etiketter | [\#63402](https://github.com/qgis/QGIS/issues/63402) | [PR \#63419](https://github.com/qgis/QGIS/pull/63419) |  |
 | Selektiv inklistring av stil ändrar inte inställningen ”Infoga automatiskt i utskriftslayoutens teckenförklaring” för rasterlager | [\#63346](https://github.com/qgis/QGIS/issues/63346) | [PR \#63430](https://github.com/qgis/QGIS/pull/63430) |  |
@@ -998,20 +998,20 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alessandro Pasotti (QCooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Even Rouault (Spatialys)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Skräpsamling i QGIS/GDAL orsakar segmenteringsfel | [\#58724](https://github.com/qgis/QGIS/issues/58724) | [PR \#64766](https://github.com/qgis/QGIS/pull/64766) | Nej |
 | NetCDF med EPSG:3416 är feljusterat i senaste QGIS LTR | [\#64873](https://github.com/qgis/QGIS/issues/64873) | [PR \#13886](https://github.com/OSGeo/gdal/pull/13886) | Ej tillämpligt |
 | Fel i QgsVectorFileWriter när namnet på FID-fältet anges | [\#63320](https://github.com/qgis/QGIS/issues/63320) | [PR \#64878](https://github.com/qgis/QGIS/pull/64878) | [PR \#64903](https://github.com/qgis/QGIS/pull/64903) |
-| QgsVectorFileWriter: Åtgärda skrivning av NurbsCurve till OGR genom att konvertera till LineString | Ej rapporterat | [PR \#64906](https://github.com/qgis/QGIS/pull/64906) | Ej tillämpligt |
+| QgsVectorFileWriter: Åtgärda skrivning av NurbsCurve till OGR genom att konvertera kurvorna till LineString | Ej rapporterat | [PR \#64906](https://github.com/qgis/QGIS/pull/64906) | Ej tillämpligt |
 | Byggproblem på NixOS | [\#64937](https://github.com/qgis/QGIS/issues/64937) | Ogiltigt |  |
 | Float16-raster återges felaktigt | [\#64923](https://github.com/qgis/QGIS/issues/64923) | [PR \#64990](https://github.com/qgis/QGIS/pull/64990) | [PR \#65024](https://github.com/qgis/QGIS/pull/65024) |
 | Bygger master i pkgsrc, det mesta fungerar! | [E-posttråd](https://lists.osgeo.org/pipermail/qgis-developer/2026-February/068072.html) | Inget fel |  |
 | Raster med GCP och översiktslager återges fel vid utzoomning | [\#65011](https://github.com/qgis/QGIS/issues/65011) | [PR \#13968](https://github.com/OSGeo/gdal/pull/13968) | Ej tillämpligt |
 | Mycket försämrad prestanda med VRT i versioner \> 3.40.6 | [\#63293](https://github.com/qgis/QGIS/issues/63293) | [PR \#13116](https://github.com/OSGeo/gdal/pull/13116) | Ej tillämpligt (rättning i GDAL) |
-| Problem vid inläsning av Shape-fil | [\#63787](https://github.com/qgis/QGIS/issues/63787) | [PR \#4599](https://github.com/OSGeo/PROJ/pull/4599) | Ej tillämpligt (rättning i PROJ) |
+| Problem vid inläsning av shapefil | [\#63787](https://github.com/qgis/QGIS/issues/63787) | [PR \#4599](https://github.com/OSGeo/PROJ/pull/4599) | Ej tillämpligt (rättning i PROJ) |
 | Problem med USE_PRECOMPILED_HEADERS | [E-posttråd](https://lists.osgeo.org/pipermail/qgis-developer/2025-November/067871.html) | [PR \#63794](https://github.com/qgis/QGIS/pull/63794) | [PR \#63811](https://github.com/qgis/QGIS/pull/63811) |
-| Krasch vid försök att öppna en Shape-fil | [\#63826](https://github.com/qgis/QGIS/issues/63826) | [PR \#13350](https://github.com/OSGeo/gdal/pull/13350) | Ej tillämpligt (rättning i GDAL) |
+| Krasch vid försök att öppna en shapefil | [\#63826](https://github.com/qgis/QGIS/issues/63826) | [PR \#13350](https://github.com/OSGeo/gdal/pull/13350) | Ej tillämpligt (rättning i GDAL) |
 | Ersätt alla återstående anrop till connect(,SIGNAL,,SLOT) i src/ | Ej rapporterat | [PR \#63832](https://github.com/qgis/QGIS/pull/63832) | Ej tillämpligt |
 | Krasch med ogiltig WMS-/WMTS-källa | [\#62372](https://github.com/qgis/QGIS/issues/62372) | [PR \#63833](https://github.com/qgis/QGIS/pull/63833) | [PR \#64016](https://github.com/qgis/QGIS/pull/64016) |
 | JSON-kolumn från GeoPackage läses inte in korrekt | [\#62377](https://github.com/qgis/QGIS/issues/62377) | Går inte längre att återskapa, troligen åtgärdat |  |
@@ -1023,9 +1023,9 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Julien Cabieces (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| pyqt5_to_pyqt6.py: Vissa kända inkompatibiliteter ger inte en felaktig avslutningskod | [\#62559](https://github.com/qgis/QGIS/issues/62559) | [PR \#63526](https://github.com/qgis/QGIS/pull/63526) | Nej |
+| pyqt5_to_pyqt6.py: Vissa kända inkompatibiliteter leder inte till en felkod vid avslut | [\#62559](https://github.com/qgis/QGIS/issues/62559) | [PR \#63526](https://github.com/qgis/QGIS/pull/63526) | Nej |
 | \[PyQt5_to_PyQt6\] Åtgärda alla importer från Qt-modulen | Ej rapporterat | [PR \#63565](https://github.com/qgis/QGIS/pull/63565) |  |
 | QgsLayoutExporter.exportToPdf() returnerar olika typer av värden beroende på om en iterator anges | [\#62501](https://github.com/qgis/QGIS/issues/62501) | Åtgärdas inte? |  |
 | Trasiga teman i geospatial PDF | [\#62014](https://github.com/qgis/QGIS/issues/62014) | [PR \#63580](https://github.com/qgis/QGIS/pull/63580) | Återstår |
@@ -1041,9 +1041,9 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Felrättningar av Denis Rouzaud (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| Attributtabellen är inställd på dockningsbart och icke-modalt läge och kraschar flera gånger | [\#62416](https://github.com/qgis/QGIS/issues/62416) | [PR \#64954](https://github.com/qgis/QGIS/pull/64954) | [PR \#64954](https://github.com/qgis/QGIS/pull/64954) |
+| Attributtabellen tvingas till dockningsbart och icke-modalt läge och kraschar flera gånger | [\#62416](https://github.com/qgis/QGIS/issues/62416) | [PR \#64954](https://github.com/qgis/QGIS/pull/64954) | [PR \#64954](https://github.com/qgis/QGIS/pull/64954) |
 | \- | \- | [PR \#65055](https://github.com/qgis/QGIS/pull/65055) | ? |
 | Med sammansatta främmande nycklar konfigureras alla komponenter som standard | [\#32048](https://github.com/qgis/QGIS/issues/32048) | [PR \#65059](https://github.com/qgis/QGIS/pull/65059) | Nej |
 
@@ -1051,9 +1051,9 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Denis Rouzaud (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Germán Carrillo (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| Projektfunktioner i redigeraren: Spara sparar egentligen inte ...? | [\#62752](https://github.com/qgis/QGIS/issues/62752) | [PR \#63425](https://github.com/qgis/QGIS/pull/63425) |  |
+| Projektfunktioner i redigeraren: Spara verkar inte spara ...? | [\#62752](https://github.com/qgis/QGIS/issues/62752) | [PR \#63425](https://github.com/qgis/QGIS/pull/63425) |  |
 | Diagramegenskaper som rör variabler och uttryck sparas inte | [\#62936](https://github.com/qgis/QGIS/issues/62936) | [PR \#63479](https://github.com/qgis/QGIS/pull/63479) |  |
 | Krasch i lagerstilspanelen när ett projekt stängs medan assistenten för datadefinierade egenskaper är öppen | Ej rapporterat | [PR \#63549](https://github.com/qgis/QGIS/pull/63549) |  |
 | QGIS kraschar när en utskriftslayout öppnas | [\#64218](https://github.com/qgis/QGIS/issues/64218) | [PR \#64813](https://github.com/qgis/QGIS/pull/64813) | Ej tillämpligt |
@@ -1067,7 +1067,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Till Frankenbach (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Tabbning till början av ett datum-/tidsfält med anpassat format i attributformuläret fungerar inte | [\#65022](https://github.com/qgis/QGIS/issues/65022) | [PR \#65023](https://github.com/qgis/QGIS/pull/65023) |  |
 | Insticksmodulshanteraren visar ändringsloggen för den aktuella versionen även för insticksmoduler som kan uppgraderas | [\#64792](https://github.com/qgis/QGIS/issues/64792) | Återstår att ange |  |
@@ -1077,13 +1077,13 @@ Funktionen utvecklades av [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 | \[mvt\] WMS-rasterkällor fungerar inte | [\#61040](https://github.com/qgis/QGIS/issues/61040) | [PR \#65087](https://github.com/qgis/QGIS/pull/65087) |  |
 | Lägg till enhetstester för funktionen unzip i pyplugin-installationsprogrammet | Begärt i [PR \#65051](https://github.com/qgis/QGIS/pull/65051) | [PR \#65119](https://github.com/qgis/QGIS/pull/65119) |  |
 | Åtgärda valet av temporal resourceURL för WMTS-T-lager | [\#54043](https://github.com/qgis/QGIS/issues/54043) | [PR \#65190](https://github.com/qgis/QGIS/pull/65190) |  |
-| Välj det första avsnittet vid fokus i QgsDateTimeEdit | [\#65022](https://github.com/qgis/QGIS/issues/65022) | [PR \#65023](https://github.com/qgis/QGIS/pull/65023) |  |
+| Välj det första avsnittet när QgsDateTimeEdit får fokus | [\#65022](https://github.com/qgis/QGIS/issues/65022) | [PR \#65023](https://github.com/qgis/QGIS/pull/65023) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Till Frankenbach (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Stefanos Natsis (LutraConsulting)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Funktionen ”Identify” i en underklass till QgsMapToolIdentify kraschar | [\#61372](https://github.com/qgis/QGIS/issues/61372) |  |  |
 | VPC: Punktmolnet visas inte eller visas mycket sent i Vue2D | [\#59793](https://github.com/qgis/QGIS/issues/59793) |  |  |
@@ -1101,11 +1101,11 @@ Funktionen utvecklades av [Till Frankenbach (OPENGIS)](https://opengis.ch/)
 | Uppdatera untwine till 1.5.1 |  | [PR \#63543](https://github.com/qgis/QGIS/pull/63543) |  |
 | Uppdatera pdal_wrench från uppströmsprojektet till 1.2.2 |  | [PR \#63544](https://github.com/qgis/QGIS/pull/63544) |  |
 | Uppdatera MDAL från uppströmsprojektet till 1.3.2 |  | [PR \#63546](https://github.com/qgis/QGIS/pull/63546) |  |
-| \[3D\] Undvik att fästa vertex vid det faktiska NoData-värdet | Ej rapporterat | [PR \#64845](https://github.com/qgis/QGIS/pull/64845) |  |
+| \[3D\] Undvik att fästa noder vid det faktiska NoData-värdet | Ej rapporterat | [PR \#64845](https://github.com/qgis/QGIS/pull/64845) |  |
 | Data skadas vid användning av ”Dela objekt” på en LineStringZ i GeoJSON | [\#63581](https://github.com/qgis/QGIS/issues/63581) | [PR \#64986](https://github.com/qgis/QGIS/pull/64986) | Väntar |
 | Ändring av stilen för ett VPC-lager återställer den tidigare stilen | [\#59419](https://github.com/qgis/QGIS/issues/59419) | [PR \#64988](https://github.com/qgis/QGIS/pull/64988) | [PR \#65020](https://github.com/qgis/QGIS/pull/65020) |
 | Åtgärda sip_include.sh efter borttagningen av pyqt5 | Ej rapporterat | [PR \#64974](https://github.com/qgis/QGIS/pull/64974) | Ej tillämpligt |
-| Låt utbredningskomponenten behålla hela precisionen för den valda utbredningen | Ej rapporterat | [PR \#64919](https://github.com/qgis/QGIS/pull/64919) |  |
+| Låt utbredningswidgeten behålla hela precisionen för den valda utbredningen | Ej rapporterat | [PR \#64919](https://github.com/qgis/QGIS/pull/64919) |  |
 | Åtgärda oändlig generering av terrängnivåer | Ej rapporterat | [PR \#64875](https://github.com/qgis/QGIS/pull/64875) |  |
 | Kontrollera alltid pekare som initieras i en if-sats | Ej rapporterat | [PR \#64871](https://github.com/qgis/QGIS/pull/64871) |  |
 | Fliken ”Stilhanterare” saknas för punktmoln i lagerstilspanelen | [\#64789](https://github.com/qgis/QGIS/issues/64789) | [PR \#64868](https://github.com/qgis/QGIS/pull/64868) |  |
@@ -1122,7 +1122,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Stefanos Natsis (LutraConsulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Felrättningar av Jean Felder (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | qgs3daxis: Åtgärda synligheten för axeletiketter i Qt 6 | Ej rapporterat | [PR \#63585](https://github.com/qgis/QGIS/pull/63585) |  |
 | qgs3daxis: Åtgärda val av kub i Qt 6 vid klick på en etikett | Ej rapporterat | [PR \#63585](https://github.com/qgis/QGIS/pull/63585) |  |
@@ -1132,11 +1132,11 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Felrättningar av Alexander Bruy (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| Processing-algoritmerna för PDAL visas inte om QGIS byggts utan PDAL-stöd | [\#63106](https://github.com/qgis/QGIS/issues/63106) | [PR \#63181](https://github.com/qgis/QGIS/pull/63181) |  |
+| Bearbetningsalgoritmerna för PDAL visas inte om QGIS byggts utan PDAL-stöd | [\#63106](https://github.com/qgis/QGIS/issues/63106) | [PR \#63181](https://github.com/qgis/QGIS/pull/63181) |  |
 | Georefereraren: Fönstret ”Transformationsinställningar” är för högt och försvinner vid försök att ändra storlek | [\#63157](https://github.com/qgis/QGIS/issues/63157) | [PR \#63192](https://github.com/qgis/QGIS/pull/63192) |  |
-| Vektorns fönster ”Lageregenskaper -> Teckenförklaring” är för högt och försvinner när storleken ändras | [\#63159](https://github.com/qgis/QGIS/issues/63159) | [PR \#63204](https://github.com/qgis/QGIS/pull/63204) | [PR \#63290](https://github.com/qgis/QGIS/pull/63290) |
+| Fönstret ”Lageregenskaper -> Teckenförklaring” för vektorlager är för högt och försvinner när man försöker ändra storlek | [\#63159](https://github.com/qgis/QGIS/issues/63159) | [PR \#63204](https://github.com/qgis/QGIS/pull/63204) | [PR \#63290](https://github.com/qgis/QGIS/pull/63290) |
 | Svårtolkat meddelande för inkompatibla insticksmoduler i insticksmodulshanteraren | [\#62606](https://github.com/qgis/QGIS/issues/62606) | [PR \#63205](https://github.com/qgis/QGIS/pull/63205) |  |
 | Algoritmen ExecuteSQL tillåter inte indatalager utan geometri | [\#63218](https://github.com/qgis/QGIS/issues/63218) | [PR \#63229](https://github.com/qgis/QGIS/pull/63229) | [PR \#63237](https://github.com/qgis/QGIS/pull/63237) |
 | Verktyget Importera geotaggade foton läser inte EXIF-data från HEIC | [\#60853](https://github.com/qgis/QGIS/issues/60853) |  |  |
@@ -1152,8 +1152,8 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/en/)
 | Listan ”Senaste teckensnitt” är alltid tom | [\#52169](https://github.com/qgis/QGIS/issues/52169) | [PR \#63423](https://github.com/qgis/QGIS/pull/63423) | [PR \#63485](https://github.com/qgis/QGIS/pull/63485) |
 | Ett element med ”Etikettinställningar” blir ett element med ”Textformat” när det kopieras och klistras in | [\#40217](https://github.com/qgis/QGIS/issues/40217) | [PR \#63440](https://github.com/qgis/QGIS/pull/63440) | [PR \#63490](https://github.com/qgis/QGIS/pull/63490) |
 | Panelen Projektinställningar: Dialogknapparna går inte att nå vid stora teckenstorlekar | [\#58290](https://github.com/qgis/QGIS/issues/58290) |  |  |
-| Rullgardinsmenyn ”Datakällans kodning” visas inte i lageregenskaperna för textavgränsade lager | [\#55443](https://github.com/qgis/QGIS/issues/55443) | [PR \#63478](https://github.com/qgis/QGIS/pull/63478) | [PR \#63552](https://github.com/qgis/QGIS/pull/63552) |
-| Lägg till ett alternativ för att välja favoritverktyg på Processing-menyn | [\#56806](https://github.com/qgis/QGIS/issues/56806) |  |  |
+| Rullgardinsmenyn ”Datakällans kodning” visas inte i lageregenskaperna för lager med avgränsad text | [\#55443](https://github.com/qgis/QGIS/issues/55443) | [PR \#63478](https://github.com/qgis/QGIS/pull/63478) | [PR \#63552](https://github.com/qgis/QGIS/pull/63552) |
+| Lägg till ett alternativ för att välja favoritverktyg på bearbetningsmenyn | [\#56806](https://github.com/qgis/QGIS/issues/56806) |  |  |
 | Ångra och gör om i stilpanelen uppdaterar inte kartduken vid ändringar av etiketteringen | [\#60250](https://github.com/qgis/QGIS/issues/60250) | [PR \#63493](https://github.com/qgis/QGIS/pull/63493) | [PR \#63506](https://github.com/qgis/QGIS/pull/63506) |
 | Kontrollen av geometrivinklar kontrollerar inte om objekt-ID är unikt | [\#61398](https://github.com/qgis/QGIS/issues/61398) | [PR \#63304](https://github.com/qgis/QGIS/pull/63304) |  |
 | Bygget av master (63a8d7b) misslyckas eftersom ”call of overloaded (... QByteArray ...) is ambiguous” | [\#63560](https://github.com/qgis/QGIS/issues/63560) | [PR \#63574](https://github.com/qgis/QGIS/pull/63574) | [PR \#63606](https://github.com/qgis/QGIS/pull/63606) |
@@ -1169,7 +1169,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 Funktionen utvecklades av [Alexander Bruy (QCooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Nyall Dawson (North Road)
 ## Nyall Dawson
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Åtgärda att inget händer vid zoomning till ett linjeobjekts mycket lilla utbredning | Ej rapporterat | [PR \#65215](https://github.com/qgis/QGIS/pull/65215) | [PR \#65274](https://github.com/qgis/QGIS/pull/65274) |
 | Validera inte underordnade algoritmer i modeller omedelbart | Ej rapporterat | [PR \#65183](https://github.com/qgis/QGIS/pull/65183) | Ej tillämpligt |

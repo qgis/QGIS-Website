@@ -20,7 +20,7 @@ QGIS 3.8 innehåller en omfattande lista med ändringar och många förbättring
 
 Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla andra som bidrar med sin tid och sitt arbete eller finansierar andras insatser. Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt göra QGIS ännu bättre kan du besöka qgis.org och hjälpa till!
 
-QGIS får stöd av givare och sponsormedlemmar. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista]({{< ref "/funding/donate/donors.md" >}}). Om du vill bli officiell sponsormedlem kan du läsa mer på [sidan för sponsormedlemmar]({{< ref "/funding/membership.md" >}}). Stödet till QGIS hjälper oss att finansiera våra halvårsvisa utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över nuvarande sponsormedlemmar. Ett stort tack till alla våra supportrar!
+QGIS får stöd av givare och stödmedlemmar. En aktuell lista över givare som har bidragit ekonomiskt till projektet, med stora eller små belopp, finns i vår [givarlista]({{< ref "/funding/donate/donors.md" >}}). Om du vill bli officiell stödmedlem kan du läsa mer på [sidan för stödmedlemmar]({{< ref "/funding/membership.md" >}}). Stödet till QGIS hjälper oss att finansiera våra utvecklarmöten som hålls var sjätte månad, underhålla projektets infrastruktur och bekosta felrättningar. Nedan finns en fullständig lista över nuvarande stödmedlemmar. Ett stort tack till alla våra supportrar!
 
 {{<fund type="active" >}}
 
@@ -28,7 +28,7 @@ QGIS är fri programvara och du behöver inte betala något för att använda de
 
 {{<table-of-contents >}}
 ## Kartverktyg
-### Funktion: Tvinga kartesiska mätningar vid mätning av avstånd och areor
+### Funktion: Använd alltid kartesiska mätningar för avstånd och areor
 I 3.8 lade vi till ett alternativ i mätverktyget som tvingar fram kartesiska mätningar av avstånd eller areor. Tidigare använde verktygen alltid ellipsoidiska eller geodetiska beräkningar, men ibland är det olämpligt och användaren behöver rent kartesiska beräkningar.
 
 ![bild2](images/entries/e912304d18194a43111a2f054b7f1dba931985d4.webp)
@@ -50,7 +50,7 @@ Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
 ### Funktion: Dra och släpp lager till komponenter för kartlager
 För att förenkla arbetet med stora QGIS-projekt går det nu att dra lager direkt från lagerträdet till alla komponenter där ett kartlager ska väljas, exempelvis i Processing-algoritmer. I komplexa projekt är det mycket enklare att hitta ett lager i lagerträdet och dra det än att välja det i kartlagerkomponentens platta kombinationsruta!
 
-För Processing-algoritmer går det dessutom att dra lager direkt från webbläsarpanelen till fälten för indatalager.
+För bearbetningsalgoritmer går det dessutom att dra lager direkt från datapanelen till fälten för indatalager.
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Symbolik
@@ -66,8 +66,8 @@ En av de nya symbolfunktionerna i 3.8 är en inställning för etikettavståndsf
 ![bild6](images/entries/7be374a464bde6d79745c1fedfc6075886f09b31.webp)
 
 Funktionen utvecklades av henrik
-### Funktion: Symboltypen strecklinje
-QGIS är utvecklat för kartografi och vi vet att ni gillar att göra fina kartor! Därför har vi lagt till ett nytt linjesymbolalternativ för streckade linjer. Symboltypen motsvarar ArcGIS symbollager av typen Hash Line och ritar ett upprepat linjesegment längs objektet med en undersymbol för varje segment.
+### Funktion: Symboltypen tvärstreckslinje
+QGIS är utvecklat för kartografi och vi vet att ni gillar att göra fina kartor! Därför har vi lagt till ett nytt linjesymbolalternativ för tvärstreckslinjer. Symboltypen motsvarar ArcGIS symbollager av typen Hash Line och ritar ett upprepat linjesegment längs objektet med en undersymbol för varje segment.
 
 Alla alternativ för befintliga markörlinjer finns också för strecklinjer, exempelvis första och sista vertex, mittpunkter, regelbundna intervall och datadefinierade intervall. Streckens längd och vinkel kan också åsidosättas med datadefinierade värden som utvärderas för varje segment. Därmed kan längden och vinkeln variera längs ett enda objekt.
 
@@ -139,7 +139,7 @@ Funktionen finansierades genom [gräsrotsfinansiering: More QGIS 3D](https://www
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk)
 ### Funktion: Konfigurera kamerans synvinkel
-I QGIS 3.8 går det att konfigurera synvinkeln för kameran som används för att återge 3D-scener.
+I QGIS 3.8 går det att konfigurera synfältet för kameran som används för att återge 3D-scener.
 
 ![bild13](images/entries/13a7660953586fea69df8afea7f75dd5d457fce8.webp)
 
@@ -190,8 +190,8 @@ Det är helt enkelt en snabbare kortform!
 Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Hämta vertex från slutet av geometrier
-Funktionerna point_n(), angle_at_vertex() och distance_to_vertex() stöder nu negativa index. Det gör att vertex kan hämtas räknat bakåt från geometrins slut.
+### Funktion: Hämta noder från slutet av geometrier
+Funktionerna point_n(), angle_at_vertex() och distance_to_vertex() stöder nu negativa index. Det gör att noder kan hämtas räknat bakåt från geometrins slut.
 
 ![bild17](images/entries/6eac3dcc7d9053f16733306878fb0cebf993737a.webp)
 
@@ -210,7 +210,7 @@ Nya uttrycksfunktioner utvecklade av Nyall Dawson från North Road:
 - **is_file:** Returnerar true om en sökväg avser en fil
 
 Nya uttrycksfunktioner utvecklade av Mathieu Pellerin från iMHere Asia:
-- **array_all:** Returnerar true om en matris innehåller alla värden i en angiven matris.
+- **array_all:** Returnerar true om en array innehåller alla värden i en angiven array.
 - **concatenate_unique:** Returnerar alla unika strängar från ett fält eller uttryck sammanfogade med en avgränsare.
 
 ![bild18](images/entries/e83795c8c525c092fa9b68172ecdf9f713e5f15a.webp)
@@ -230,7 +230,7 @@ Funktionen finansierades av [Kanton Schaffhausen](https://sh.ch/CMS/Webseite/Kan
 
 Funktionen utvecklades av [Olivier Dalang och OPENGIS.ch](https://www.opengis.ch)
 ### Funktion: Lägg till flera vertex i följd vid ändpunkten
-I QGIS 3.0 blev det möjligt att förlänga ett befintligt linjeobjekt genom att klicka på en ”+”-indikator i linjens början eller slut med nodverktyget. I version 3.8 har funktionen utökats så att flera vertex kan läggas till med knappen ”+”.
+I QGIS 3.0 blev det möjligt att förlänga ett befintligt linjeobjekt genom att klicka på en ”+”-indikator i linjens början eller slut med nodverktyget. I version 3.8 har funktionen utökats så att flera noder kan läggas till med knappen ”+”.
 
 ![bild21](images/entries/a58caabea738a7e34529b9aeb2bb1d4cd307cf50.gif)
 
@@ -238,7 +238,7 @@ Funktionen finansierades av [Kanton Schaffhausen](https://sh.ch/CMS/Webseite/Kan
 
 Funktionen utvecklades av [Olivier Dalang och OPENGIS.ch](https://www.opengis.ch)
 ### Funktion: Förbättringar i vertexredigeraren
-I den här utgåvan har vi förbättrat vertexredigeraren så att *valda vertex på kartduken* nu kopplas korrekt till *vertex för manuell koordinatredigering i tabellen*.
+I den här utgåvan har vi förbättrat nodredigeraren så att *markerade noder på kartvyn* nu kopplas korrekt till *noder för manuell koordinatredigering i tabellen*.
 
 ![bild22](images/entries/e518f5fc5b2decdbaba6272249cdfb3b6c2ad2fe.gif)
 
@@ -249,7 +249,7 @@ Funktionen utvecklades av [Denis Rouzaud, OPENGIS.ch](https://www.opengis.ch)
 ### Funktion: Bläddra i objektlistan
 | Med pilarna kan du bläddra i attributtabellens objektlista i formulärvyn | Objektet som redigeras kan markeras och kartduken automatiskt panoreras eller zoomas
 ### Funktion: HTML-formulärkomponent
-Med generöst stöd från A.R.P.A Piemonte, en av Italiens regionala miljömyndigheter, har vi utvecklat en ny formulärkomponent med HTML-innehåll och åtkomst till objektvärden och uttryck.
+Med generöst stöd från A.R.P.A Piemonte, en av Italiens regionala miljömyndigheter, har vi utvecklat en ny formulärwidget med HTML-innehåll och åtkomst till objektvärden och uttryck.
 
 ![bild23](images/entries/3932162893e8bb8d20d284d7a99ead2de9dac601.gif)
 
@@ -306,7 +306,7 @@ Vi har lagt till en parameter i Processing-algoritmen ”Extract Layer Extent”
 Funktionen utvecklades av Raymond Nijssen
 ### Funktion: Nya alternativ för automatisk ifyllnad vid batchbearbetning
 I QGIS 3.8 flyttade vi funktionen för att fylla värden nedåt från dubbelklick på en kolumnrubrik till en ny knapp, ”Fyll i automatiskt”, i dialogrutan för batchbearbetning i Processing. Därmed blir funktionen lättare att upptäcka! Dessutom finns många nya möjligheter att automatiskt fylla i batchtabellen, bland annat följande:
-- Fil- eller lagerparametrar kan nu fyllas i genom att söka efter filer med ett matchande filnamnsmönster i en katalog, även rekursivt! Behöver du konvertera hundratals Shape-filer från flera mappar? Nu går det enkelt!
+- Fil- eller lagerparametrar kan nu fyllas i genom att söka efter filer med ett matchande filnamnsmönster i en katalog, även rekursivt! Behöver du konvertera hundratals shapefiler från flera mappar? Nu går det enkelt!
 - Ett alternativ lägger till värden som beräknas med ett QGIS-uttryck. Det gör det möjligt att ange komplexa värdeintervall i dialogrutan, exempelvis 100–1000 med steg om 50
 - Med alternativet ”Beräkna med uttryck” kan befintliga celler i batchtabellen uppdateras med resultatet av ett QGIS-uttryck. Uttrycken kan använda andra parametervärden i indataraderna, så att det blir enkelt att skapa önskat filnamn för utdata utifrån de andra kolumnerna i raden.
 
@@ -324,7 +324,7 @@ Funktionen finansierades av Hansestadt Herford, SWK mbH, Datenbankgesellschaft m
 
 Funktionen utvecklades av [Lutra Consulting](https://www.lutraconsulting.co.uk/)
 ### Funktion: Återinförd OTB-leverantör
-I QGIS 3.8 återkommer Processing-leverantören OTB, som togs bort i uppdateringen till QGIS 3.0. Leverantören har uppdaterats för att använda de nya möjligheterna i Processing i QGIS 3 och finns åter tillgänglig direkt för bildanalys!
+I QGIS 3.8 återkommer OTB-leverantören för bearbetning, som togs bort i uppdateringen till QGIS 3.0. Leverantören har uppdaterats för att använda de nya möjligheterna i bearbetningsverktygen i QGIS 3 och finns åter tillgänglig direkt för bildanalys!
 
 (*Observera att OTB är ett tredjepartsberoende som användaren måste installera manuellt. Anvisningar för installation av OTB finns \`here \<https://gitlab.orfeo-toolbox.org/orfeotoolbox/qgis-otb-plugin#open-processing-settings\>\`\_\_*)
 
@@ -354,7 +354,7 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Markera algoritmer med kända problem
-Som standard döljer vi nu tredjepartsalgoritmer med kända problem i Processing-verktygslådan. Det hjälper dig att undvika frustration och missvisande resultat. En ny inställning i Processing-alternativen visar dessa algoritmer med en varningsikon i verktygslådan. Använd dem på egen risk!
+Som standard döljer vi nu tredjepartsalgoritmer med kända problem i bearbetningsverktygslådan. Det hjälper dig att undvika frustration och missvisande resultat. Med en ny inställning i bearbetningsalternativen kan algoritmerna visas, men då markeras de med en varningsikon i verktygslådan. Använd dem på egen risk!
 
 Funktionen finansierades av [North Road](http://north-road.com)
 
@@ -362,7 +362,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Rasteralgoritmer för booleska ELLER-/OCH-operationer
 I version 3.8 har vi lagt till algoritmer som beräknar booleskt ELLER eller OCH för en uppsättning indataraster. För OCH sätts en pixel i utdatarastret till 1 om den har ett värde skilt från noll i alla indataraster, annars till 0. För ELLER räcker det att värdet är skilt från noll i NÅGOT indataraster för att resultatet ska bli 1, annars 0.
 
-Med parametern för referenslager kan du ange ett befintligt rasterlager som referens när utdatarastret skapas. Utdatarastret får samma utbredning, CRS och pixelmått som detta lager.
+Med parametern för referenslager kan du ange ett befintligt rasterlager som referens när utdatarastret skapas. Utdatarastret får samma utbredning, referenssystem och pixelmått som detta lager.
 
 Som standard ger en pixel utan data i NÅGOT indatalager en pixel utan data i utdatarastret. Om du markerar alternativet ”Behandla värden utan data som falska” behandlas dessa indatavärden som 0.
 
@@ -372,7 +372,7 @@ Funktionen finansierades av SMEC/SJ
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Nya typer av indataparametrar för utskriftslayouter och layoutelement
-De nya parametertyperna för utskriftslayouter och deras element öppnar många möjligheter för Processing-algoritmer i QGIS 3.8. De gör det möjligt att skapa algoritmer och grafiska modeller som vid körning ber användaren välja en utskriftslayout eller ett element i layouten, eller båda.
+De nya parametertyperna för utskriftslayouter och deras element öppnar många möjligheter för bearbetningsalgoritmer i QGIS 3.8. De gör det möjligt att skapa algoritmer och grafiska modeller som vid körning ber användaren välja en utskriftslayout eller ett element i layouten, eller båda.
 
 Funktionen finansierades av SMEC/SJ
 
@@ -386,7 +386,7 @@ Funktionen finansierades av SMEC/SJ
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Förbättrad hantering av parametern ”punkt”
-Vi har förbättrat arbetsflödet för algoritmer med en punktparameter som indata. När du väljer punktens koordinat från kartan kan du nu använda QGIS snappningsverktyg för att placera punkten exakt på ett objekts gräns.
+Vi har förbättrat arbetsflödet för algoritmer med en punktparameter som indata. När du väljer punktens koordinat från kartan kan du nu använda QGIS verktyg för fästning för att placera punkten exakt på ett objekts gräns.
 
 Funktionen finansierades av [North Road](http://north-road.com)
 
@@ -402,7 +402,7 @@ Funktionen finansierades av SMEC/SJ
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Lägg till X-/Y-fält i lager
-Den nya algoritmen gör det enkelt att lägga till X- och Y-fält eller latitud- och longitudfält i ett punktlager. Du kan även beräkna värdena i ett annat koordinatreferenssystem än lagrets, exempelvis skapa latitud- och longitudfält för ett lager med ett projicerat CRS.
+Den nya algoritmen gör det enkelt att lägga till X- och Y-fält eller latitud- och longitudfält i ett punktlager. Du kan även beräkna värdena i ett annat koordinatreferenssystem än lagrets, exempelvis skapa latitud- och longitudfält för ett lager med ett projicerat referenssystem.
 
 ![bild34](images/entries/5633452beec85bb6486092463af4553c02aa6165.webp)
 
@@ -410,7 +410,7 @@ Funktionen finansierades av SMEC/SJ
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Algoritmen ”Join attributes by nearest”
-Nu kan du sammanfoga med de K närmaste grannarna från Processing-verktygslådan!
+Nu kan du koppla ihop objekt med deras K närmaste grannar från bearbetningsverktygslådan!
 
 QGIS 3.8 har fått en ny algoritm som tar ett vektorlager som indata och skapar ett nytt vektorlager med ytterligare attribut i attributtabellen. Attributen och deras värden hämtas från ett andra vektorlager genom att de närmaste objekten i respektive lager kopplas ihop.
 
@@ -443,7 +443,7 @@ Det kan vara mycket användbart för att undvika godtyckliga namnbyten när fäl
 Funktionen utvecklades av [Mathieu Pellerin](http://imhere-asia.com/)
 ## Bläddraren
 ### Funktion: Direkt åtkomst till blad i XLSX-/ODS-filer
-QGIS 3.8 har förbättrat webbläsarpanelen ytterligare. Den visar nu alla blad i kalkylbladsfiler, exempelvis från Microsoft Excel och LibreOffice Calc, i webbläsarens filträd.
+QGIS 3.8 har förbättrat datapanelen ytterligare. Den visar nu alla blad i kalkylbladsfiler, exempelvis från Microsoft Excel och LibreOffice Calc, i panelens filträd.
 
 ![bild38](images/entries/f311137d05c73b9ba673d6b68669b7117589dacd.webp)
 
@@ -485,8 +485,8 @@ Funktionen utvecklades av Mathieu Pellerin
 Vi har byggt om ArcGIS MapServer-leverantören och gjort stora förbättringar jämfört med tidigare versioner:
 - Plattindelade lager läses nu in stegvis med omedelbar återkoppling
 - Leverantören har optimerats avsevärt, vilket ger mycket snabbare omritning av kartor
-- MapServer-lager följer nu inställningarna för autentisering och HTTP-referens korrekt.
-- ”Nästlade” tjänster visas korrekt i QGIS webbläsarpanel
+- MapServer-lager följer nu inställningarna för autentisering och HTTP-hänvisare korrekt.
+- ”Nästlade” tjänster visas korrekt i QGIS datapanel
 - ImageServer-tjänster kan läggas till via leverantören
 
 Resultatet: MapServer-lager fungerar nu smidigt i QGIS!
@@ -547,7 +547,7 @@ Funktionen finansierades av [GISCE TI](https://gisce.net/)
 Funktionen utvecklades av [Alessandro Pasotti](http://www.itopen.it/)
 ## Programmerbarhet
 ### Funktion: Stöd för SQL-syntaxen REGEXP i SpatiaLite-leverantören och Python-anslutningar
-REGEX kan nu användas med SpatiaLite-leverantören, vilket är användbart när du anger filter! Vi har också lagt till stöd för syntaxen i Python-anslutningar via Qgis.utils API ”spatialite_connection”. Därmed kan du använda REGEXP i SQL-frågor från DB Manager.
+REGEXP kan nu användas med SpatiaLite-leverantören, vilket är användbart när du anger filter! Vi har också lagt till stöd för syntaxen i Python-anslutningar via Qgis.utils API ”spatialite_connection”. Därmed kan du använda REGEXP i SQL-frågor från DB Manager.
 
 Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
 ### Funktion: Sökning efter närmaste granne i QgsSpatialIndex
@@ -558,7 +558,7 @@ Funktionen finansierades av [North Road](http://north-road.com)
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Viktiga rättelser
 ### Funktion: Felrättningar av Alessandro Pasotti
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.4 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
 | Rasterkalkylatorn ger felaktiga resultat | [#21405](https://issues.qgis.org/issues/21405) | Åtgärdat i master |  |
 | QGIS Server ignorerar anpassad återgivningsordning när en överordnad grupp läses in | [#21917](https://issues.qgis.org/issues/21917) | [PR #9878](https://github.com/qgis/QGIS/pull/9878) | Klart |
@@ -592,16 +592,16 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 | Etikettegenskaper sparas inte i projektfilerna (buffert och bakgrund) | [#29882](https://github.com/qgis/QGIS/issues/29882) | Fungerar för mig i release-3_4 och master |  |
 | Ett fel uppstår när ändringar i ett lager med ett JSON-fält sparas | [#30131](https://github.com/qgis/QGIS/issues/30131) | [PR #30137](https://github.com/qgis/QGIS/pull/30137) | Riskabelt? |
 | Inställningarna för komponenten Värderelation försvinner vid import av en lagerdefinitionsfil | [#30115](https://github.com/qgis/QGIS/issues/30115) | [PR #30151](https://github.com/qgis/QGIS/pull/30151) | Riskabelt? |
-| Det går inte att lägga till nya objekt i QGIS för en PostGIS-tabell som använder en sekvens för gid. Datatyp serial: ”heltalsspill” | [#30041](https://github.com/qgis/QGIS/issues/30041) | [PR #30184](https://github.com/qgis/QGIS/pull/30184) | Klart |
+| Det går inte att lägga till nya objekt i QGIS för en PostGIS-tabell som använder en sekvens för gid. Datatyp serial: ”heltalsöverflöd” | [#30041](https://github.com/qgis/QGIS/issues/30041) | [PR #30184](https://github.com/qgis/QGIS/pull/30184) | Klart |
 
 Funktionen finansierades av [QGIS.ORG:s givare och sponsorer](https://www.qgis.org/)
 
 Funktionen utvecklades av [Alessandro Pasotti](https://www.itopen.it/)
 ### Funktion: Felrättningar av Alexander Bruy
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.4 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
 | v.net.distance – kolumn för nodkostnad | [#22013](https://issues.qgis.org/issues/22013) | [PR #10060](https://github.com/qgis/QGIS/pull/10060) | Klart |
-| Konvertering från Shape-fil till raster fungerar inte | [#21922](https://issues.qgis.org/issues/21922) |  |  |
+| Konvertering från shapefil till raster fungerar inte | [#21922](https://issues.qgis.org/issues/21922) |  |  |
 | GRASS r.in.lidar.info: Det går bara att välja *.txt, inte avsedda .las | [#21910](https://issues.qgis.org/issues/21910) | [PR #10061](https://github.com/qgis/QGIS/pull/10061) | Klart |
 | SAGA OpenCV-bildanalys | [#21746](https://issues.qgis.org/issues/21746) |  |  |
 | SAGA-verktyget ”saga split rgb bands” finns inte i någon SAGA-verktygsgrupp | [#21849](https://issues.qgis.org/issues/21849) | [PR #10062](https://github.com/qgis/QGIS/pull/10062) | Klart |
@@ -620,10 +620,10 @@ Funktionen finansierades av [QGIS.ORG:s givare och sponsorer](https://www.qgis.o
 
 Funktionen utvecklades av [Alexander Bruy](https://bruy.me/)
 ### Funktion: Felrättningar av Victor Olaya
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.4 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
 | Processing: ”iterate” fungerar inte längre | [#21524](https://issues.qgis.org/issues/21524) | [PR #10078](https://github.com/qgis/QGIS/pull/10078) |  |
-| Fel parametertyp i SAGA Gaussian Filter | [#21797](https://issues.qgis.org/issues/21797) | [Incheckning](https://github.com/qgis/QGIS/commit/83e6dd3efe302de4749d68be23217d8dd4e667d2) |  |
+| Fel parametertyp i SAGA Gaussian Filter | [#21797](https://issues.qgis.org/issues/21797) | [Ändring](https://github.com/qgis/QGIS/commit/83e6dd3efe302de4749d68be23217d8dd4e667d2) |  |
 | Avståndsmatrisen bevarar inte datatyp och precision för indatapunktlagret i linjärt läge (N\*k x 3) | [#21501](https://issues.qgis.org/issues/21501) |  |  |
 | Bearbetning: ”Bygg virtuell vektor” misslyckas nu i vissa fall | [#21519](https://issues.qgis.org/issues/21519) | [PR #10083](https://github.com/qgis/QGIS/pull/10083) |  |
 | SAGA-rasterkalkylatorn läser in fler rutnät än de valda när en sdat-fil anges i XGRIDS | [#22131](https://issues.qgis.org/issues/22131) | [PR #10085](https://github.com/qgis/QGIS/pull/10085) |  |
@@ -637,9 +637,9 @@ Funktionen finansierades av [QGIS.ORG:s givare och sponsorer](https://www.qgis.o
 
 Funktionen utvecklades av Victor Olaya
 ### Funktion: Felrättningar av Even Rouault
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.4 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
-| ENVI-drivrutinen ignorerar metadata för ”geo point” (GCP) vid inläsning | [#1528](https://github.com/OSGeo/gdal/issues/1528) | [Incheckning](https://github.com/rouault/gdal/commit/f2f29cd3a7708a4a9553f127b2d19b3cd72f9180) |  |
+| ENVI-drivrutinen ignorerar metadata för ”geo point” (GCP) vid inläsning | [#1528](https://github.com/OSGeo/gdal/issues/1528) | [Ändring](https://github.com/rouault/gdal/commit/f2f29cd3a7708a4a9553f127b2d19b3cd72f9180) |  |
 | WFS GetFeature misslyckas med parametern TypeNames | [#21768](https://issues.qgis.org/issues/21768) | [PR #29946](https://github.com/qgis/QGIS/pull/29946) | Klart |
 | GPX-filen kan inte läsas in automatiskt efter att den skapats i QGIS 3.4.7 och QGIS 3.6.2 | [#22005](https://issues.qgis.org/issues/22005) | [PR #29947](https://github.com/qgis/QGIS/pull/29947) | Klart |
 | Det går inte att skapa en tillfällig SpatiaLite-cache | [#29819](https://github.com/qgis/QGIS/issues/29819) | [PR #29949](https://github.com/qgis/QGIS/pull/29949) | Klart |
@@ -653,7 +653,7 @@ Funktionen finansierades av [QGIS.ORG:s givare och sponsorer](https://www.qgis.o
 
 Funktionen utvecklades av [Even Rouault](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Denis Rouzaud
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.4 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
 | Problem i inbäddade lager | [#29678](https://github.com/qgis/QGIS/issues/29678) | [PR #9993](https://github.com/qgis/QGIS/pull/9993) och [PR #10004](https://github.com/qgis/QGIS/pull/10004) |  |
 
@@ -661,7 +661,7 @@ Funktionen finansierades av [QGIS.ORG:s givare och sponsorer](https://www.qgis.o
 
 Den här funktionen utvecklades av [Denis Rouzaud](https://www.opengis.ch/)
 ### Funktion: Felrättningar av Peter Petrik
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.4 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
 | Redigering av ett GeoPackage-objekt med blanksteg i fältnamnen kan krascha QGIS | [#29630](https://github.com/qgis/QGIS/issues/29630) | [PR #29997](https://github.com/qgis/QGIS/pull/29997) | Återstår |
 | Krasch vid uppdatering av PostgreSQL-lager | [#29814](https://github.com/qgis/QGIS/issues/29814) | Dubblett | Ej tillämpligt |
@@ -675,7 +675,7 @@ Funktionen finansierades av [QGIS.ORG:s givare och sponsorer](https://www.qgis.o
 
 Funktionen utvecklades av [Peter Petrik](https://www.lutraconsulting.co.uk/)
 ### Funktion: Felrättningar av Loïc Bartoletti
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.4 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
 | Ingen snappning vid val av rotationspunkt | [#29706](https://github.com/qgis/QGIS/issues/29706) | Dubblett/inget fel |  |
 | Krasch vid arbete med etiketter i hjälplagringen och datadefinierade inställningar | [#30078](https://github.com/qgis/QGIS/issues/30078) | Kan inte återskapas |  |

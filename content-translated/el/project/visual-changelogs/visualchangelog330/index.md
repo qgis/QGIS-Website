@@ -326,7 +326,7 @@ The Value Relation widget previously ignored \"Use completer\" option when \"All
 This feature was funded by [QGIS Norway](http://www.qgis.no/)
 
 This feature was developed by [Stefanos Natsis (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Layer Legend
+## Υπόμνημα επιπέδου
 ### Feature: New layer ordering improvements
 New options for configurable layer tree insertion methods, and the automated sorting of layers added via drag and drop functions, are now available in QGIS.
 
@@ -348,9 +348,9 @@ This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
 ## Επεξεργασία
 ### Feature: Additional options for XYZ Tile exports when using Leaflet html output
 Three new optional advanced parameters have been exposed for the XYZ Tile generation algorithm:
-- Leaflet HTML output title
-- Leaflet HTML output attribution
-- Include OpenStreetMap basemap in Leaflet HTML output
+- Τίτλος εξόδου HTML Leaflet
+- Απόδοση εξόδου HTML Leaflet
+- Συμπερίληψη υποβάθρου OpenStreetMap στην έξοδο HTML Leaflet
 
 ![image22](images/entries/a96f4972c9664c8887220b0a218103c053050e71.webp)
 

@@ -7,17 +7,17 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/australia_snowyhydro1.jpg
-title: Automatisera snöklassificering med bearbetningsverktygslådan
+title: Automatisera snöklassificering med verktygslådan Bearbetning
 type: case-study
 
 ---
 {{<content-start >}}
-# Automatisera snöklassificering med bearbetningsverktygslådan
+# Automatisera snöklassificering med verktygslådan Bearbetning
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 augusti 2014</span>
+  <span>1 augusti 2014</span>
 </p>
 
 Snowy Hydro Limited (SHL) producerar el för effekttoppar och har sin bas i Snowy Mountains i New South Wales i Australien. Företaget äger flera slags produktionsanläggningar runt om i landet men är mest känt som förvaltare av det välkända australiska infrastrukturprojektet Snowy Mountains Hydro Electric Scheme.
@@ -66,17 +66,17 @@ Det omkodade rastret omvandlades sedan till ett dataset med vektorpolygoner och 
 
 <figure>
 <img src="../images/australia_snowyhydro5.jpg" class="align-left" width="300" alt="australia_snowyhydro5.jpg" />
-<figcaption>Map 1.5 - Extracted Snow</figcaption>
+<figcaption>Karta 1.5 – Extraherad snö</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro6.jpg" class="align-center" width="300" alt="australia_snowyhydro6.jpg" />
-<figcaption>Map 1.6 - Snow inside the SWC</figcaption>
+<figcaption>Karta 1.6 – Snö inom SWC</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro7.jpg" class="align-left" width="300" alt="australia_snowyhydro7.jpg" />
-<figcaption>Map 1.7 - Final snow covered area</figcaption>
+<figcaption>Karta 1.7 – Slutlig snötäckt yta</figcaption>
 </figure>
 
 Modellen ger en vektorpolygon som visar den snötäckta ytan inom Snowys avrinningsområde. Polygonens attribut omfattar snötäckets areal och hur stor andel av avrinningsområdet som är täckt. Hela modellen visas nedan i ”Bild 1.1 – Modell för Normalised Difference Snow Index (NDSI) i QGIS bearbetningsverktygslåda”.

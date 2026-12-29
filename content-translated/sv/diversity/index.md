@@ -9,12 +9,12 @@ type: page
 # Uttalande om mångfald
 QGIS-projektet välkomnar och uppmuntrar alla att delta.
 
-Oavsett hur du identifierar dig själv eller hur andra uppfattar dig så välkomnar vi dig. Vi välkomnar bidrag från alla så länge som de samverkar konstruktivt med vår gemenskap.
+Oavsett hur du identifierar dig själv eller hur andra uppfattar dig så välkomnar vi dig. Vi välkomnar bidrag från alla så länge de bidrar konstruktivt till vår gemenskap.
 
 Även om mycket av arbetet med projektet är tekniskt värdesätter och uppmuntrar vi bidrag från personer med expertis inom andra områden och välkomnar dem till vår gemenskap.
 
 Användbara kontakter:
 
-QGIS PSC (projektstyrningsgrupp: [psc@qgis.org](mailto:psc@qgis.org))
+QGIS PSC (projektstyrkommittén: [psc@qgis.org](mailto:psc@qgis.org))
 
 {{<content-end >}}

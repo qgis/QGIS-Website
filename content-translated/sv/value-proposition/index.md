@@ -16,10 +16,10 @@ QGIS är ett globalt projekt med stor genomslagskraft. QGIS.org ger öppen tillg
 QGIS används av myndigheter, stora multinationella organisationer, företag och akademiska institutioner såväl som småföretag och hobbyanvändare. Vår utvecklingsmodell med öppen källkod gör programvaran tillgänglig för alla dessa användare till en kostnad de har råd med, så att alla kan dra nytta av QGIS.
 
 {{<button-bar "fa-solid fa-download:License:license/" >}}
-## QGIS är gratis att använda men utvecklingen är inte kostnadsfri
+## QGIS är gratis att använda, men utvecklingen är inte kostnadsfri.
 Det har krävts och kommer även framöver att krävas stora insatser för att utveckla verktyg av hög kvalitet som de på QGIS.org. Till en början bars kostnaden helt av engagerade volontärers arbete. När projektet mognade växte ett ekonomiskt ekosystem fram kring det. Kunder började anlita medlemmar i gemenskapen för att utöka QGIS-projektet, dess programvara, dokumentation och nätinfrastruktur, så att det bättre skulle motsvara deras behov.
 
-Parallellt med denna riktade finansiering utvecklade vi program för att stödja projektet med medel som vi själva kan disponera genom donationer och stödmedlemskap. Med dessa medel kan vi tillhandahålla all stödjande infrastruktur kring projektet. Dessutom kan vi finansiera:
+Parallellt med den riktade finansieringen utvecklade vi program för att stödja projektet med medel som vi själva kan disponera genom donationer och stödmedlemskap. Dessa fria medel låter oss tillhandahålla all stödjande infrastruktur kring projektet. De gör det också möjligt att finansiera:
 - kvalitetsförbättringar i programvaran
 - utvecklarmöten
 - anställning av tekniska bidragsgivare för att förbättra delar av projektet som når många, och
@@ -30,7 +30,7 @@ Många användare går över till QGIS från proprietära alternativ som deras o
 
 {{<button-bar "fa-solid fa-file-pdf:View our License:license/" "fa-solid fa-money-bill:Annual Financial Reports:reports/" >}}
 ## Styrning
-QGIS.org är registrerat som en schweizisk ideell förening (Verein). Det leds av en vald styrelse och har bidrag från hundratals människor världen över. Precis som programvaran vi utvecklar har öppen källkod drivs projektet enligt samma öppenhetsprincip. Alla ekonomiska rapporter, styrelserapporter och beslut i gemenskapen hanteras öppet och transparent.
+QGIS.org är registrerat som en schweizisk ideell förening (Verein). Det leds av en vald styrelse och har bidragsgivare från hundratals personer världen över. Precis som programvaran vi utvecklar har öppen källkod bedrivs projektet enligt samma princip om öppenhet. Alla finansiella rapporter, styrelserapporter och beslut i gemenskapen hanteras öppet och transparent.
 
 {{<button-bar "fa-solid fa-file-pdf:Annual Reports:reports/annual/" >}}
 

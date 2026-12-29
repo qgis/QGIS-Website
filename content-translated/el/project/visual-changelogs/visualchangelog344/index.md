@@ -151,8 +151,8 @@ This feature was developed by [Jan Caha](https://github.com/JanCaha)
 It is now possible to edit point cloud layers in the 3D map views. Users can pick which attribute to modify, the target value and then interactively select points that should be modified.
 
 There are several map tools to select points for editing:
-- Select by Polygon
-- Select by Paintbrush
+- Επιλογή ανά πολύγωνο
+- Επιλογή με πινέλο
 - Select Above/Below Line
 
 Users can set up filtering of edited points using QGIS expressions, so that only some points get their attribute value modified.
@@ -433,9 +433,9 @@ This feature was funded by QGIS grant program 2025
 This feature was developed by [Nyall Dawson](https://github.com/nyalldawson)
 ### Feature: Improved project management for PostgreSQL stored Projects
 QGIS now includes options in the browser that allow manipulating QGIS Projects stored in a PostGIS database. New functionalities include the ability to:
-- Rename Project
-- Delete Project
-- Duplicate Project
+- Μετονομασία έργου
+- Διαγραφή έργου
+- Διπλασιασμός έργου
 - Move Project to Schema
 
 <img src="images/entries/2ab1e23aae557053f6271e23db145fc791f425ee" class="img-responsive img-rounded" />
@@ -523,7 +523,7 @@ Users can now edit additional server properties on a layer tree group that will 
 - Λέξεις κλειδιά
 - Data URL (with format)
 - Attribution title and URL
-- Metadata URLs
+- URL μεταδεδομένων
 - Legend URL and format (by default, one will be generated)
 
 <img src="images/entries/41632eca99d103daf60c2d90b21ce9a543dfc53f.png" class="img-responsive img-rounded" />

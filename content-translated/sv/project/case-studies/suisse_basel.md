@@ -18,7 +18,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 juni 2010</span>
+  <span>1 juni 2010</span>
 </p>
 
 Nästan 35 procent av Schweiz yta täcks av skog. Förändrade krav på skogen och skogsföretagens dåliga ekonomiska situation i Schweiz ledde för omkring femton år sedan till att ett nytt koncept för skogsbruksplanering utvecklades. Det införde en tydlig åtskillnad mellan planering på myndighetsnivå och på ägarnivå¹. Som ny aktör inom skogsbruksplanering arbetar guaraci främst i Baselregionen i Schweiz på båda dessa planeringsnivåer. Fallstudien handlar om användningen av QGIS på skogsägarnivå. På denna nivå behövs ett enkelt, dynamiskt och kompatibelt geografiskt informationssystem för att upprätta en skogsförvaltningsplan. Planen omfattar omkring 1 000 hektar skog, gäller i cirka 20 år och genomförs av den lokala skogsförvaltaren. Området ligger i Baselregionen (se Google Maps).

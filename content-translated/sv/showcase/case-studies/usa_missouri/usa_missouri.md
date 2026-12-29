@@ -27,4 +27,4 @@ QGIS har inbyggt stöd för PostGIS och en arkitektur för insticksmoduler i Pyt
 ## Skapare
 ![Brian Edmond](./images/usa_missouriaut.jpg){.align-left height="200px"}
 
-Artikeln bidrog Brian Edmond med i februari 2013. Han är senior systemanalytiker vid datortjänsterna på Missouri State University. Han har en kandidatexamen i viltbiologi från University of Missouri och har under sin karriär arbetat i gränslandet mellan biologi och teknik.
+Artikeln skrevs av Brian Edmond i februari 2013. Han är senior systemanalytiker vid datortjänsterna på Missouri State University. Han har en kandidatexamen i viltbiologi från University of Missouri och har under sin karriär arbetat i gränslandet mellan biologi och teknik.

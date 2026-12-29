@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 januari 2011</span>
+  <span>1 januari 2011</span>
 </p>
 
 ## Introduktion
@@ -29,7 +29,7 @@ Projektet ska öka fullmäktiges och invånarnas medvetenhet om riskerna och ge 
 ## Projektet
 Eftersom skogsbränder är ett problem i hela Queensland, inklusive SDRC, kräver delstatsregeringen att varje kommun identifierar skogsbrandsrisken i sitt område enligt State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. Sådant arbete utförs normalt av konsulter, men här gjorde kommunen det själv med QGIS och GRASS.
 
-GIS-delen av projektet var uppdelad i 6 steg
+GIS-delen av projektet delades upp i sex steg
 - Kartläggning och bedömning av lutningar
 - Kartläggning och bedömning av sluttningsriktning
 - Kartläggning och bedömning av vegetation
@@ -46,7 +46,7 @@ GRASS-insticksmodulen i QGIS användes för att importera regionens nivåkurvor 
 
 Den sista delen i processen var fältverifiering via den lokala brandorganisationen. Efter en genomgång så användes QGIS till att skriva ut de slutliga kartorna för presentation.
 
-Eftersom alla GRASS-kommandon kan köras från kommandoraden spelades alla kommandon som behövdes för att skapa skogsbrandsriskkartorna in för dokumentation och för att kartorna skulle kunna återskapas senare.
+Eftersom alla GRASS-kommandon kan köras från kommandoraden dokumenterades alla kommandon som behövdes för att skapa skogsbrandsriskkartorna för dokumentation och för att kartorna skulle kunna återskapas senare.
 ## Slutsats
 Sammantaget gav QGIS tillsammans med GRASS-insticksmodulen kommunen ett bra stöd och ett gott slutresultat när den kartlade skogsbrandsrisken på egen hand. Insticksmodulen ger ett lättanvänt gränssnitt till GRASS via QGIS. Eftersom QGIS kan öppna GRASS-rasterformatet direkt fungerar integrationen smidigt och kartor kan skapas enkelt.
 
@@ -61,6 +61,6 @@ Projektet fick ett uppmuntringspris vid Queensland Planning Institute of Austral
 <figcaption>Nathan Woodrow</figcaption>
 </figure>
 
-Denna artikel skrevs i januari 2011 av Nathan Woodrow. Nathan är GIS-handläggare vid Southern Downs Regional Council och studerar för en associate degree i rumsvetenskap vid University of Southern Queensland.
+Denna artikel skrevs i januari 2011 av Nathan Woodrow. Nathan är GIS-handläggare vid Southern Downs Regional Council och studerar för en kortare högskoleexamen i geografisk vetenskap vid University of Southern Queensland.
 
 {{<content-end >}}

@@ -56,11 +56,11 @@ The photogram collection is of great interest both in research (e.g. Godone et a
 <figcaption>Pie chart showing different area of interest employing photograms in year 2013</figcaption>
 </figure>
 
-## References
+## Αναφορές
 - Godone D., Garbarino M., Sibona E., Garnero G., Godone F. (2014) "Progressive fragmentation of a traditional Mediterranean landscape by hazelnut plantations: The impact of CAP over time in the Langhe region (NW Italy)", Land use policy, ISSN: 0264-8377
 - Horning N., Koy K., Ersts P. (2009) "eVis (v1.1.0) User\'s Guide. American Museum of Natural History, Center for Biodiversity and Conservation" Available from <http://biodiversityinformatics.amnh.org/>
 
-## Links
+## Σύνδεσμοι
 - Aerial photo archive website: <http://www.irpi.to.cnr.it/index_en.php?page=aerofototeca_en>
 
 ## Authors

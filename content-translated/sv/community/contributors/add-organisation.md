@@ -48,17 +48,17 @@ Kopiera och anpassa den här mallen med organisationens uppgifter:
 | --- | --- | --- |
 | **name** | Organisationens fullständiga namn | `"Kartoza"` |
 | **subtitle** | Kort slogan eller motto | `"Kartlägger framtiden"` |
-| **image** | Logotypens filnamn (lägg till den i `static/img/contributors/`) | `"img/contributors/kartoza-logo.png"` |
+| **image** | Logotypens filnamn (lägg filen i `static/img/contributors/`) | `"img/contributors/kartoza-logo.png"` |
 | **width** | Visningsbredd för logotypen | `"200px"` (låt värdet vara oförändrat) |
 | **url** | Din webbplats | `"https://kartoza.com"` |
 | **description** | Kort beskrivning (2–3 meningar) | `"Kartoza tillhandahåller GIS-lösningar med öppen källkod ..."` |
 | **members** | GitHub-användarnamn för teammedlemmarna | Se nedan |
-| **contributions** | Lämna som det är, skripten uppdaterar automatiskt | Behåll nollor och null-värden |
+| **contributions** | Lämna som det är – skripten uppdaterar värdet automatiskt | Behåll nollor och null-värden |
 
 ### Förklaring av medlemslistan:
 - **username**: GitHub-användarnamn (måste stämma exakt)
-- **author_names**: Fullständigt namn som det anges i Git-committar. Använd `"Jean Luc"` eller `"Jean Luc,Jean Lucas"` för flera namn.
-- **from**: Datum då personen började bidra för er organisation (ÅÅÅÅ-MM-DD)
+- **author_names**: Fullständigt namn som det anges i Git-incheckningar. Använd `"Jean Luc"` eller `"Jean Luc,Jean Lucas"` för flera namn.
+- **from**: Datum då personen började bidra till er organisation (ÅÅÅÅ-MM-DD)
 - **to**: Lämna som `null` om personen fortfarande är aktiv, eller ange slutdatum (ÅÅÅÅ-MM-DD)
 
 💡 **Tips:** Du kan lägga till flera medlemmar genom att duplicera medlemsobjektet för varje person.
@@ -69,7 +69,7 @@ ____
    - GitHub skapar automatiskt en förgrening av arkivet åt dig
 2. **Bläddra längst ned** i filen
 3. **Lägg till ett kommatecken** efter det sista `}` i föregående post
-4. **Klistra in uppgifterna om organisationen** (från steg 2)
+4. **Klistra in organisationens uppgifter** (från steg 2)
 5. **Klicka på ”Commit changes”** och ange en beskrivning, till exempel *"Add [Your Org Name] to contributors"*
 6. **Skapa en pullbegäran** genom att klicka på den gröna knappen
 

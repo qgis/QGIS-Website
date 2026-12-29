@@ -10,13 +10,13 @@ type: page
 ---
 {{<content-start >}}
 # Användargrupper
-Lokala användargrupper samlar QGIS-användare i det egna landet och på det egna språket. De ordnar möten, delar kunskap och bidrar till att utveckla QGIS. Här beskrivs hur en grupp fungerar och hur man startar en.
+Lokala användargrupper samlar QGIS-användare i deras eget land och på deras eget språk. De ordnar möten, delar kunskap och bidrar till att utveckla QGIS. Här beskrivs hur en grupp fungerar och hur man startar en.
 
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Hitta en grupp nära dig
-Sök efter grupper efter namn, land eller världsdel. Växla mellan kort och en sorterbar tabell.
+Sök efter grupper efter namn, land eller världsdel. Växla mellan kort och en tabell som går att sortera.
 
 {{<button class="is-success" link="/community/groups/list/" text="Bläddra i listan" >}}
 
@@ -52,16 +52,16 @@ Varje markerat land har en lokal grupp. Välj en logotyp för att läsa om grupp
 * Samordna utvecklingen med särskild tonvikt på regionala och nationella standarder och krav
 * Sprida information om QGIS genom möten, artiklar i GIS-tidskrifter, sociala medier, GIS-diskussionsforum med mera
 * Samla fallstudier om lokal användning av QGIS
-* Sponsring: Lokala användargrupper uppmuntras att ta ut rimliga årsavgifter utifrån förhållandena i landet. Pengarna kan användas för att utveckla relevanta funktioner, bidra till att rätta fel eller doneras till det internationella QGIS-projektet.
+* Sponsring. Lokala användargrupper uppmuntras att ta ut rimliga årsavgifter utifrån förhållandena i landet. Pengarna kan användas för att utveckla relevanta funktioner, rätta fel eller ge ett bidrag till det internationella QGIS-projektet.
 * Bildande av intressegrupper, till exempel för mätning, stadsplanering eller server- och webbklienter.
 * Start och samordning av programmoduler, till exempel för mätning, stadsplanering eller server- och webbklienter.
 * Välja en företrädare som ska vara [röstberättigad QGIS-medlem]({{< ref "/community/organisation#voting-members" >}})
 
 ## Allmänna antaganden och rekommendationer
 * Lokala användargrupper bör vara neutrala gentemot leverantörer och företag
-* Skapa demokratiska former för den lokala styrkommitténs arbete, omröstningar och viktiga beslut
-* Var öppna, särskilt med medlemsavgifter och hur pengarna används
-* Informera det internationella projektet om den lokala verksamheten då och då
+* Skapa demokratiska former för den lokala styrkommitténs arbete, omröstningar och viktiga beslut.
+* Var öppna med verksamheten, särskilt med medlemsavgifterna och hur pengarna används.
+* Informera det internationella projektet om den lokala verksamheten då och då.
 
 ## Organisation
 Beroende på land kan en mindre juridisk person bildas, till exempel en förening eller en ideell organisation. Beroende på lokal lagstiftning kan det innebära att ni måste hålla föreningsstämma minst en gång om året, publicera en årsberättelse och göra den ekonomiska rapporten tillgänglig för medlemmarna. Ofta behöver ni också ta fram stadgar.

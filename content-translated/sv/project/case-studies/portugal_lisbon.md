@@ -18,7 +18,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 januari 2012</span>
+  <span>1 januari 2012</span>
 </p>
 
 HABEaS (Hotspot Areas for Biodiversity and Ecosystem Services) är ett geografiskt informationssystem på nätet (WebGIS) som skapades av [Centre for Applied Ecology](http://www.isa.utl.pt/ceabn/content/2/123/homepage) vid [Instituto Superior de Agronomia](http://www.isa.utl.pt/home/), Tekniska universitetet i Lissabon, tillsammans med Världsnaturfonden (WWF) och Faunalia.

@@ -26,7 +26,7 @@ Om du tänker ställa en QGIS-relaterad fråga via [e-postlistorna]({{< ref "com
   - hur du installerade programmet (OSGeo4W, fristående installationsprogram eller eget bygge)
   - när problemet uppstod (ominstallation, nyinstallation, systemuppdatering eller projektändringar)
 
-Tänk på att ett mer precist svar kan ges snabbare ju tydligare din fråga är.
+Tänk på att ju tydligare din fråga är, desto snabbare och mer precist kan du få svar.
 
 {{<rich-box-start icon="💁" layoutClass="tips" mode="html" >}}
 
@@ -105,7 +105,7 @@ QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Informati
 
 QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System API Documentation. QGIS Association. Electronic document: {{< param-link "servercite" >}}
 
-**Citera QGIS API-dokumentation**
+**Citera dokumentationen av QGIS API**
 
 QGIS.org, {{< yeartag >}}. QGIS {{< param "ltrversion" >}}. Geographic Information System API Documentation. QGIS Association. Electronic document: {{< param-link "apicite" >}}
 

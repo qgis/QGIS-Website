@@ -16,15 +16,15 @@ type: page
 # Program för stödjande medlemskap
 QGIS är ett projekt med öppen källkod. Utvecklingen av QGIS, dess dokumentation, webbplatser och infrastruktur utförs till stor del av frivilliga. Sedan projektet startade 2002 har vi byggt upp en stor, värdefull och användbar kodbas som är fri för alla att använda och förbättra.
 
-Vi ger fri tillgång till QGIS källkod och binärfiler på vår webbplats. Trots de enorma framsteg som gjorts genom denna volontärstrategi behövs ytterligare finansiering för att stödja vårt arbete.
+Vi ger fri tillgång till QGIS källkod och binärfiler på vår webbplats. Trots de enorma framsteg som gjorts genom detta ideella arbete behövs ytterligare finansiering för att stödja vårt arbete.
 ## Hur medlen används
-Här är några av de saker som vi använder de medel vi får till:
+Vi använder bland annat medlen till:
 * betala utvecklare för att åtgärda buggar
 * vårt årliga bidragsprogram som finansierar betydande förbättringar av QGIS-projektet
-* hostingavgifter för vår serverinfrastruktur
+* avgifter för värdtjänster för vår serverinfrastruktur
 * förbättringar av uppströmsbibliotek som QGIS är beroende av,
-* en heltidsanställd underhållare av webbinfrastruktur
-* en dokumentationsskribent på heltid
+* en person som på heltid underhåller webbinfrastrukturen
+* en person som skriver dokumentation på heltid
 
 I framtiden hoppas vi kunna utöka dessa aktiviteter i takt med att finansieringen tillåter.
 ## Medlemskapsnivåer
@@ -88,9 +88,9 @@ Liten medlem (t.ex. mindre städer eller företag med upp till 10 anställda)
 
 {{<columns-end >}}
 
-Understödjande medlemskap gäller i ett år, varefter det kan fortsätta med en ny betalning eller upphöra att gälla. Stödmedlemskap omfattar inte rösträtt. Befintliga rösträtter förblir opåverkade.
+Stödjande medlemskap gäller i ett år, varefter det kan fortsätta med en ny betalning eller upphöra att gälla. Stödjande medlemskap omfattar inte rösträtt. Befintlig rösträtt påverkas inte.
 
-Medlemsavgifterna godkänns eller ändras av QGIS generalförsamling. De definieras som minimiavgifter per kategori, men den stödjande medlemmen kan välja att betala mer än minimibeloppet om de så önskar.
+Medlemsavgifterna godkänns eller ändras av QGIS generalförsamling. De definieras som minimiavgifter per kategori, men den stödjande medlemmen kan välja att betala mer än minimibeloppet om medlemmen så önskar.
 
 Eftersom QGIS.ORG är ett globalt projekt och företag, ideella organisationer och myndigheter har olika ekonomiska förutsättningar finns inga obligatoriska medlemsnivåer. Stödmedlemmar väljer själva den nivå de har råd med.
 
@@ -106,7 +106,7 @@ Att stödja QGIS-projektet som en stödjande medlem ger följande fördelar:
 
 {{<rich-content-start themeClass="coloring-4 rich-content-text" >}}
 #### Offentligt erkännande
-Alla stödjande medlemmar och donatorer kommer att listas på projektets [Medlemssida]({{< ref "/funding/membership.md" >}}), ordnade efter medlemskategori med en länk tillbaka till den stödjande medlemmens organisations- eller företagswebbplats och deras logotyp i storlek enligt deras medlemskategori.
+Alla stödjande medlemmar och donatorer kommer att listas på projektets [Medlemssida]({{< ref "/funding/membership.md" >}}), ordnade efter medlemskategori med en länk tillbaka till den stödjande medlemmens organisations- eller företagswebbplats och deras logotyp i en storlek som motsvarar medlemskategorin.
 
 {{<rich-content-end >}}
 
@@ -159,7 +159,7 @@ Flaggskeppsmedlemmar, stora och medelstora stödmedlemmar kommer att ha sin logo
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-4" >}}
-#### Utvalda i Programuppdateringar
+#### Uppmärksammas i programuppdateringar
 Stödmedlemmarna uppmärksammas i de visuella ändringsloggarna för QGIS-utgåvor, som visar deras fortsatta stöd till projektet.
 
 {{<rich-content-end >}}
@@ -198,8 +198,8 @@ Stödjande medlemskap bidrar till att säkerställa att vi inte behöver använd
 
 {{<columns-end >}}
 
-Beslutet om hur medlen ska användas kommer att fattas av QGIS-projektets styrkommitté och föreslås i en budget som kommer att godkännas eller avslås av QGIS.ORG:s generalförsamling.
-## Hur blir jag stödmedlem
+Beslutet om hur medlen ska användas kommer att fattas av QGIS-projektets styrkommitté och läggs fram i ett budgetförslag som kan godkännas eller avslås av QGIS.ORG:s generalförsamling.
+## Hur blir jag stödjande medlem?
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
@@ -219,12 +219,12 @@ Du kan kontakta kassören på finance@qgis.org eller någon annan medlem i PSC (
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Förtydligande och fakturautställande
+#### Förtydliganden och fakturering
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-Kassören samlar in nödvändiga uppgifter (t.ex. kontaktuppgifter, adress och tillstånd att använda organisationens logotyp på sidan för QGIS stödmedlemskap) och skickar en faktura på medlemsavgiften.
+Kassören samlar in nödvändiga uppgifter (t.ex. kontaktuppgifter, adress och tillstånd att använda organisationens logotyp på QGIS sida för stödjande medlemskap) och skickar en faktura på medlemsavgiften.
 
 {{<column-end >}}
 
@@ -252,9 +252,9 @@ Kassören verifierar mottagandet av betalningen för att officiellt erkänna org
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
 
-Vi tillhandahåller en webbplats där stödmedlemmar listas, kategoriseras efter nivå och sorteras efter datum för introduktion eller förnyelse etc.
+Vi tillhandahåller en webbplats där stödmedlemmar listas, kategoriseras efter nivå och sorteras efter datum för inträde eller förnyelse med mera.
 
-[Öppen stödmedlem](https://members.qgis.org/)
+[Visa stödjande medlemmar](https://members.qgis.org/)
 
 {{<column-end >}}
 

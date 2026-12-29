@@ -14,7 +14,7 @@ Vi tackar våra stödjande medlemmar och donatorer som ofta ger regelbundet stö
 {{<rich-box-start icon="💁" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-##### Hur blir man stödmedlem?
+##### Hur blir man stödjande medlem?
 Information om hur du blir stödjande medlem finns i [översikten över programmet för stödjande medlemmar]({{< ref "/funding/membership" >}}).
 
 {{<rich-content-end >}}

@@ -345,7 +345,7 @@ For non-vector layers, the clipping is applied through a QPainter clipping path.
 1. As an \"intersects\" style test only: All vector features which intersect the path are rendered, without actually clipping the feature\'s geometry
 2. By modifying the feature\'s geometry and clipping the geometry to the region: Any stroke or outline settings for the symbol will be rendered along the boundary of the clipping region, even if the feature actually partially falls outside this region.
 
-or
+ή
 1. Using a painter clip path: Features are clipped to the region, but only at painter time. Boundaries of the feature which fall outside the clip region will not be visible.
 
 This feature was funded by City of Canning
@@ -575,7 +575,7 @@ We added a **Cell statistics** raster analysis algorithm. It performs cell-wise 
 - Μέσος
 - Διάμεσος
 - Τυπική Απόκλιση
-- Variance
+- Διασπορά
 - Μέγιστο
 - Ελάχιστο
 - Majority (most frequent value)
@@ -667,7 +667,7 @@ First part of QEP <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/171
 Exposes field columns in the browser for providers that implement connections API:
 - PG
 - GPKG
-- Spatialite
+- SpatiaLite
 - MSSQL
 
 The following operations are supported on fields:

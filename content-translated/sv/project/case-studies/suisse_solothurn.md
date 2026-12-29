@@ -17,7 +17,7 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>01 maj 2009</span>
+  <span>1 maj 2009</span>
 </p>
 
 ![](../images/suisse_solothurn1.png)
@@ -26,7 +26,7 @@ Kantonen Solothurn tillhandahåller tjänster och infrastruktur för 250 000 inv
 
 Det första steget var att införa UMN MapServer och skapa en SO!MAP-klient som erbjuder alla 3 500 anställda en lättanvänd webb-GIS-klient. Det andra steget var att flytta alla geodata från shapefiler till databasmotorn PostGIS. Införandet gick mycket bra, men ett lättanvänt GIS för skrivbordet saknades.
 
-Efter att ha utvärderat olika GIS-program för skrivbordet beslutade vi 2006 att använda QGIS tillsammans med GRASS och ersätta ESRI ArcInfo och ArcView3.
+Efter att ha utvärderat olika GIS-program för skrivbordet beslutade vi 2006 att använda QGIS tillsammans med GRASS och ersätta Esri ArcInfo och ArcView3.
 
 Beslutet grundades på följande:
 - Eftersom vi använder GIS-program i en Linux-terminalservermiljö var Java inget alternativ.
@@ -59,7 +59,7 @@ För att slutanvändarna inte ska behöva hantera PostGIS-anslutningar och dialo
 <figcaption>Insticksmodulen ”SO!GIS Suche”, utvecklad i kantonen Solothurn</figcaption>
 </figure>
 
-Ett annat nödvändigt insticksmoduler för QGIS som vi skapade heter ”SO!GIS Suche”. Det gör det möjligt att söka efter exempelvis orter, adresser eller fastigheter (se figur 2). Därmed kan användaren mycket enkelt navigera till ett intressant område.
+En annan nödvändig insticksmodul för QGIS som vi skapade heter ”SO!GIS Suche”. Det gör det möjligt att söka efter exempelvis orter, adresser eller fastigheter (se figur 2). Därmed kan användaren mycket enkelt navigera till ett intressant område.
 
 Just nu utvecklas många andra insticksmoduler. De ska stödja databearbetning, analys eller kartläggning i olika projekt. De insticksmoduler som utvecklas omfattar bland annat naturreservat, markskydd, kontroll av fastighetsdata, krishantering och övergivna platser.
 ## Slutsats

@@ -2,8 +2,8 @@
 draft: 'true'
 
 ---
-# Användandet av python konsol för att förbereda offline-kartor från WMS (tile-nerladdning)
-Denna studie förklarar hur man förbereder offline-kartor från WMS/WFS eller andra kartor laddade i QGIS kartvy genom att ladda hem delar med hjälp av ett script i Python console. Skriptet genererar även en mosaik av alla delar för framtida bruk.
+# Använd Python-konsolen för att skapa offlinekartor från WMS (hämtning av kartrutor)
+Denna studie förklarar hur man förbereder offlinekartor från WMS/WFS eller andra kartor laddade i QGIS kartvy genom att ladda hem delar med hjälp av ett skript i Python-konsolen. Skriptet genererar även en mosaik av alla delar för framtida bruk.
 
 Det är vanligt och effektivt att komma åt raster- och vektorkartor via Web Map Service (WMS). Fördelarna omfattar säkerhet samt centraliserade och flexibla kartstilar. Exempel är Google Maps, Yahoo, Bing, MODIS och Landsat samt kartor som publiceras av NASA och NRSC i Indien. Nackdelen är att WMS kräver internet eller intranät. En internetanslutning finns inte alltid, särskilt vid fältarbete. WMS är också långsammare än lokala bildformat som GeoTIFF, JPG och IMG.
 ## Användning av QGIS
@@ -29,4 +29,4 @@ Erfarenheterna visar att QGIS kan användas på en avancerad nivå. Med grundlä
 ## Författare
 Artikeln skrevs i maj 2014 av Prashant Kadgi, som bor i Pune i Indien och arbetar som konsult vid GIS APP Consultancy Services. Sedan 2009 har han använt GIS och fjärranalys i projekt om naturresursförvaltning, skogsbruk, e-förvaltning och programutveckling i olika delar av Indien och världen.
 - Kontakt: <kadgiprashant@gmail.com>
-- Hemsida www.gisappco.com (under utveckling)
+- Hemsida www.gisappco.com (under uppbyggnad)

@@ -10,7 +10,7 @@ type: visual-changelog
 ---
 {{<content-start >}}
 # Ändringslogg för QGIS 2.10{#changelog210 }
-Releasedatum: 2015-06-26
+Utgivningsdatum: 2015-06-26
 
 Det här är ändringsloggen för nästa QGIS-utgåva, version 2.10.0 ”Pisa”, efter staden som stod värd för utvecklarmötet i mars 2010.
 
@@ -31,13 +31,13 @@ Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med ti
 Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
 - **Guldsponsor:** [Asia Air Survey, Japan,](http://www.asiaairsurvey.com/)
 - Silversponsor: [Sourcepole AG, Schweiz](http://www.sourcepole.com/)
-- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Förbundslandet Vorarlberg, Österrike](http://www.vorarlberg.at/)
 - Silversponsor: [Office of Public Works, Irland](http://www.opw.ie/)
 - Silversponsor: [AGH University of Science and Technology, Kraków, Polen](http://www.agh.edu.pl/en)
 - Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
 - Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
 - Bronssponsor: [www.openrunner.com, Frankrike](http://www.openrunner.com)
-- Bronssponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
+- Bronssponsor: [GKG Kassel (Dr.-Ing. Claas Leiner), Tyskland](http://www.gkg-kassel.de/)
 - Bronssponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
 - Bronssponsor: [Urbsol, Australien](http://www.urbsol.com.au/)
 - Bronssponsor: [MappingGIS, Spanien](http://www.mappinggis.com/)
@@ -60,19 +60,19 @@ QGIS är fri programvara och du behöver inte betala något för att använda de
 
 {{<table-of-contents >}}
 ## Allmänt
-### Funktion: Sammanfogningsparametrar kan nu redigeras
+### Funktion: Kopplingsparametrar kan nu redigeras
 Nu kan du redigera parametrar som prefix eller vilka kolumner som ska ingå även efter att en koppling har skapats. Tidigare behövde du ta bort hela kopplingen och skapa den på nytt.
 
 ![bild14](images/entries/bb09241b7b997dfa07942ee5172ad466ebb777f7.webp)
-### Funktion: Lager med sammanfogningar kan nu filtreras
-Före version 2.10 gick det inte att filtrera ett lager som hade minst en sammanfogning. Nu går det att filtrera även sådana lager, men bara med kolumner från den ursprungliga huvudtabellen.
+### Funktion: Lager med kopplingar kan nu filtreras
+Före version 2.10 gick det inte att filtrera ett lager som hade minst en koppling. Nu går det att filtrera även sådana lager, men bara med kolumner från den ursprungliga huvudtabellen.
 
 ![bild15](images/entries/a2a93d4e621c1a2cfd976f3b0ec9673739aafda3.webp)
 ### Funktion: Allmänna förbättringar
 Utöver de många punkterna nedan har följande förbättringar gjorts:
 - Stöd för punktmolnslager i PostGIS
 - Förbättrade ikonfält och ikoner i dockningsbara widgetar som tar mindre plats och ser bättre ut i OS X
-- Förbättringar av GRASS-insticksmodulen och -leverantören
+- Förbättringar av insticksmodulen och datakällestödet för GRASS
 - Stöd för andra skriftsystem än latinska i böjda etiketter
 - Avsevärt förbättrade och robustare verktyg för rasterkalkylering och georeferering
 - Förbättrat gränssnitt och arbetsflöde för fönstret med datadefinierade etikettegenskaper
@@ -106,7 +106,7 @@ Lägg sedan till lagret `curves` i projektet.
 
 ![bild18](images/entries/4f070e4075b4703edb40d8cb91d5fb527d1d3a93.webp)
 ## Analysverktyg
-### Funktion: Ny dockningspanel för statistisk sammanfattning
+### Funktion: Ny dockningspanel för statistisk sammanställning
 Kan visa sammanfattande statistik (till exempel medelvärde, standardavvikelse, ...) för ett fält eller uttryck i ett vektorlager eller ett urval. Funktionen finns i en ny dockningspanel som du kan aktivera via menyn `View -> Panels -> Statistics`. Observera att du bara kan beräkna statistik för **vektorlager** med en **numerisk kolumn**.
 
 ![bild1](images/entries/7d52fdffac5546ea3f39ee4dac5dbe19f961703a.webp)
@@ -120,16 +120,16 @@ Zonal statistik gör det möjligt att beräkna sammanfattande värden för pixla
 - ytterligare statistik har lagts till (median, standardavvikelse, min, max, variationsbredd, minoritet, majoritet och variation)
 - du kan välja vilket rasterband statistiken ska beräknas från
 
-Observera att zonstatistik är en ”inbyggd insticksmodul”, alltså en insticksmodul som följer med installationen av QGIS, men det är inaktiverat som standard. Aktivera det i hanteraren för insticksmoduler så visas ett menyalternativ för zonstatistik i menyn `Raster`.
+Observera att zonstatistik är en ”inbyggd insticksmodul”, alltså en insticksmodul som följer med installationen av QGIS, men den är inaktiverad som standard. Aktivera den i hanteraren för insticksmoduler så visas ett menyalternativ för zonstatistik i menyn `Raster`.
 
 ![bild3](images/entries/d86b8eb8a72d26a0fcb0bf043c9189e14a4ae125.webp)
 ## Bläddraren
-### Funktion: Ny egenskapspanel i webbläsaren
+### Funktion: Ny egenskapspanel i bläddraren
 När du använder QGIS dockningsbara bläddrarpaneler (`View -> Panels -> Browser`) kan du nu aktivera en egenskapswidget längst ned i filsystemsträdet. När du klickar på en datakälla visas dess egenskaper i panelen. Det gör det snabbt och enkelt att se grundläggande information om den valda datamängden. Klicka på ikonen `i` överst i bläddrarpanelen för att visa eller dölja egenskaperna.
 
 ![bild4](images/entries/2f3fed9a32d761418704da2a7da378ba172164da.webp)
-### Funktion: Ny webbläsarikon
-QGIS-bläddraren är ett separat fristående program där du kan bläddra bland och visa tillgängliga GIS-datamängder från filsystemet, databasanslutningar, webbtjänstanslutningar med mera. I tidigare QGIS-versioner använde vi en ikon som var mycket lik själva QGIS-programmets ikon, vilket förvirrade många användare. För att minska risken att öppna fel program har vi skapat en ny ikon för QGIS-bläddraren.
+### Funktion: Ny bläddrarikon
+QGIS Bläddrare är ett separat fristående program där du kan bläddra bland och visa tillgängliga GIS-datamängder från filsystemet, databasanslutningar, webbtjänstanslutningar med mera. I tidigare QGIS-versioner använde vi en ikon som var mycket lik själva QGIS-programmets ikon, vilket förvirrade många användare. För att minska risken att öppna fel program har vi skapat en ny ikon för QGIS Bläddrare.
 
 ![bild5](images/entries/e76e98dffc99404f3cad540c42baebb434a696fe.webp)
 ## Dataleverantörer
@@ -171,7 +171,7 @@ Redigeringswidgeten för värderelationer i vektorlager (`Layer -> Properties ->
 ### Funktion: Förbättringar av DB Manager
 DB Manager har två nya funktioner:
 
-**Frågor som lager kräver inte längre en unik heltalskolumn**
+**SQL-frågor som lager kräver inte längre en unik heltalskolumn**
 
 Du behöver inte längre en kolumn med unika heltal för att läsa in en SQL-fråga som ett QGIS-lager. I stället används ett automatiskt uppräknat värde.
 
@@ -194,10 +194,10 @@ Med widgetar för relationsreferenser kan du välja kopplade poster från andra 
 ![bild11](images/entries/fd0d2e726135033e8e5a61b8a718535074a2ac0c.webp)
 ## Diagram
 ### Funktion: Förbättrade diagram
-Med QGIS diagramfunktion kan du lägga små cirkeldiagram eller histogram över objekt i kartan. I denna utgåva har vi gjort följande förbättringar av diagramstödet:
+Med diagramfunktionen i QGIS kan du lägga små cirkeldiagram eller histogram över objekt i kartan. I denna utgåva har vi gjort följande förbättringar av diagramstödet:
 - Diagram kan inaktiveras utan att inställningarna går förlorade
 - Lägg till en kryssruta för att alltid visa diagram för ett lager
-- Diagrammens gränssnitt har uppdaterats för att förenkla dialogrutan och göra den mer lättanvänd
+- Diagrammens användargränssnitt har uppdaterats för att förenkla dialogrutan och göra den mer lättanvänd
 - Diagramklasser visas nu i lagrets teckenförklaring
 
 ![bild12](images/entries/cc5753de0538c89e3231f18c7ce62c7bc0afa5e8.webp)
@@ -211,7 +211,7 @@ Verktyget för geometrirotation är ett avancerat digitaliseringsverktyg som lå
 
 ![bild13](images/entries/7ff32dd8c7ead358f9ffab4576dff33503154eb2.webp)
 ## Etikettering
-### Funktion: Justeringen ”Follow point” för flerradiga etiketter
+### Funktion: Justering enligt ”Follow point” för flerradiga etiketter
 I det här läget beror textjusteringen på var etiketten till slut placeras i förhållande till punkten. Om etiketten till exempel placeras till vänster om punkten högerjusteras den. Till höger om punkten vänsterjusteras den. Det förbättrar utseendet på flerradiga etiketter för punktlager.
 
 ![bild19](images/entries/851e7234a9509e2452dee69939d9de933a8bb90a.webp)
@@ -233,7 +233,7 @@ Vi har gjort ett antal ändringar och förbättringar som kan vara av intresse f
 - Den nya klassen `QgsStatisticalSummary` beräknar statistik från en lista med tal.
 - Gör det möjligt att ändra datakälla för vektorlager.
 - Implicit delning av klasserna `QgsField`, `QgsFields`, `QgsDataDefined`, `QgsFeature`, `QgsGeometry`.
-- Insticksmoduler kan nu skapa egna poster i webbläsarwidgeten med de två nya klasserna `QgsDataItemProvider` och `QgsDataItemProviderRegistry`.
+- Insticksmoduler kan nu skapa egna poster i bläddrarpanelen med de två nya klasserna `QgsDataItemProvider` och `QgsDataItemProviderRegistry`.
 
 ![bild21](images/entries/c702d89260cbab35323c052a15ab5c5728fc7115.webp)
 ## QGIS Server
@@ -266,7 +266,7 @@ Renderare är den del av QGIS som låter dig skapa innehållsrika kartografiska 
 Det här alternativet, som finns i symbolens avancerade meny, inaktiverar automatisk beskärning av linjer och polygoner till kartdukens utbredning. I vissa fall ger beskärningen olämplig symbolik, till exempel vid fyllning med centroider där centroiden alltid måste vara det faktiska objektets centroid.
 
 ![bild25](images/entries/ecd30b6893fd93d65c95df8f069cc3c3e0fff7be.webp)
-### Funktion: Storleksskala och rotation har tagits bort från den avancerade menyn
+### Funktion: Storleksskalning och rotation har tagits bort från den avancerade menyn
 Vi har tagit bort `SizeScale` och `Rotation` från `Layer -> Properties -> Symbology tab -> Advanced Menu`. Ange i stället rotationen för varje symbollager med ett uttryck eller fält. Uttrycken i äldre projekt konverteras till egenskaperna **datadefinierad storlek och vinkel** på symbolnivå.
 
 **Funktionen utvecklades av:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
@@ -286,7 +286,7 @@ Den graderade renderaren har fått en ny histogramflik som visar ett interaktivt
 **Funktionen utvecklades av:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![bild28](images/entries/b519e61b5b50de563203adf8ef35a7c037536332.webp)
-### Funktion: Uttryck för storlek, rotation och linjebredd på symbollistnivå
+### Funktion: Uttryck för storlek, rotation och linjebredd på symbollagernivå
 Storlek och rotation kan definieras med ett uttryck för alla symbollager som bygger upp en markör. Bredden kan definieras med ett uttryck för alla symboler som bygger upp en linje.
 
 För symboler skapas en teckenförklaring med varierande storlekar. Det möjliggör en teckenförklaring för multivariat analys vid klassificerade eller graderade färger.

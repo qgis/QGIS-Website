@@ -17,7 +17,7 @@ Artikeln presenterar projektet [openko.de](https://www.openko.de/), som tillhand
 ## Om KOSTRA
 KOSTRA, även kallat KOSTRA-DWD, är en katalog över kraftig nederbörd som publiceras av Tysklands meteorologiska tjänst (Deutscher Wetterdienst, DWD). Förkortningen står för *Coordinated Heavy Precipitation Regionalization and Evaluation* (tyska ”Koordinierte Starkniederschlagsregionalisierung und -auswertung”).
 
-Katalogen innehåller rasterdata om nederbördsmängder och intensiteter beroende på nederbördens varaktighet och återkomsttid. Datasetet täcker hela Tyskland.
+Katalogen innehåller rasterdata om nederbördsmängder och intensiteter beroende på nederbördens varaktighet och återkomsttid. Datamängden täcker hela Tyskland.
 
 I årtionden var KOSTRA-data endast tillgängliga mot avgift från DWD. Efter en ändring av DWD-lagen 2017 blev dessa data fritt tillgängliga.
 

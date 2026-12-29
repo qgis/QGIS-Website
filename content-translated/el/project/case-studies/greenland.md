@@ -28,7 +28,7 @@ During 2019-2025, the QGreenland team has released three main versions, with tot
 ![QGreenland supports teaching GIS, easy data access, visualizations, and serves as a research tool](../images/QGreenland.webp)
 
 *Figure 2: QGreenland supports teaching GIS, easy data access, visualizations, and serves as a research tool*
-## Links
+## Σύνδεσμοι
 - QGreenland website: https://qgreenland.org/
 - QGreenland GitHub: https://github.com/nsidc/qgreenland
 - QGreenland DataONE Data Portal: https://search.dataone.org/portals/QGreenland/About

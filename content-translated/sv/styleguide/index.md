@@ -41,7 +41,7 @@ De föreslagna ändringarna listas nedan.
 ### Minimal
 ![Minimal](visual/minimal.png)
 
-**Hämta minimal logotyp**
+**Hämta förenklad logotyp**
 
 [`SVG 128 px`](visual/qgis-icon128.svg) [`SVG 64 px`](visual/qgis-icon64.svg) [`SVG 32 px`](visual/qgis-icon32.svg)
 
@@ -49,7 +49,7 @@ De föreslagna ändringarna listas nedan.
 
 ![Minimal i svart](visual/minimal_black.png)
 
-**Hämta minimal logotyp i svart**
+**Hämta förenklad logotyp i svart**
 
 [`SVG svart 128 px`](visual/qgis-icon-black128.svg) [`SVG svart 64 px`](visual/qgis-icon-black64.svg) [`SVG svart 32 px`](visual/qgis-icon-black32.svg)
 
@@ -57,7 +57,7 @@ De föreslagna ändringarna listas nedan.
 
 ![Minimal i grönt](visual/minimal_green.png)
 
-**Hämta minimal logotyp i grönt**
+**Hämta förenklad logotyp i grönt**
 
 [`SVG grön 128 px`](visual/qgis-icon-green128.svg) [`SVG grön 64 px`](visual/qgis-icon-green64.svg) [`SVG grön 32 px`](visual/qgis-icon-green32.svg)
 
@@ -65,7 +65,7 @@ De föreslagna ändringarna listas nedan.
 
 ![Minimal i vitt](visual/minimal_white.png)
 
-**Hämta minimal logotyp i vitt**
+**Hämta förenklad logotyp i vitt**
 
 [`SVG vit 128 px`](visual/qgis-icon-white128.svg) [`SVG vit 64 px`](visual/qgis-icon-white64.svg) [`SVG vit 32 px`](visual/qgis-icon-white32.svg)
 

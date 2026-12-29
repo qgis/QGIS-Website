@@ -36,7 +36,7 @@ Företag och enskilda får gärna publicera QGIS-relaterade produkter och tjäns
 ### Tydlighet
 Var tydlig och saklig. Försök bifoga skärmbilder. Visa att du har försökt genom att läsa QGIS officiella dokumentation. Visa exempelvis att du har läst dokumentationen, sökt på Google eller frågat ChatGPT. Markera lösta problem som lösta så att ingen lägger ned onödig möda på dem.
 ## Discourse
-Vi har nyligen startat ett Discourse-forum för QGIS-relaterad support. Med tiden räknar vi med att flytta mer av gemenskapens supportarbete dit. Forumen finns på [OSGeos värdbaserade Discourse-sida](https://discourse.osgeo.org/tag/qgis).
+Vi har nyligen startat ett Discourse-forum för QGIS-relaterad support. Med tiden räknar vi med att flytta mer av gemenskapens supportarbete dit. Forumen finns på [OSGeo:s Discourse-server](https://discourse.osgeo.org/tag/qgis).
 ## StackExchange
 Du kan ställa frågor på [GIS StackExchange](http://gis.stackexchange.com). Med taggen `qgis` ser du alla QGIS-relaterade frågor och svar: http://gis.stackexchange.com/?tags=qgis
 ## Kommunikationskanaler

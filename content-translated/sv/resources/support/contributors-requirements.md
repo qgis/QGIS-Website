@@ -27,7 +27,7 @@ QGIS är ett samarbetsprojekt med öppen källkod. Vi hoppas att intresserade de
 - Se till att all kod du skickar som korrigering eller checkar in i versionshanteringen är ordentligt dokumenterad
 - Se till att all kod du skickar som korrigering eller checkar in följer våra kodningsstandarder
 - Skicka ingen kod utan tillstånd att skicka den
-- Skicka ingen kod som bryter mot GNU Public License
+- Skicka ingen kod som bryter mot GNU General Public License
 - Följ de [krav på bidragsgivare](#contributor-requirements) som nämns ovan
 - Se så långt det är möjligt till att dina incheckningar i Git lämnar arkivet i ett kompilerbart skick
 - Se till att varje ny klass i källkoden åtföljs av ett enhetstest

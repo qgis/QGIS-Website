@@ -42,7 +42,7 @@ The Udzungwa Elephant Project is based next to Tanzania\'s Udzungwa Mountains Na
 </figure>
 
 Special thanks to the US Fish and Wildlife Service African Elephant Fund for supporting this training.
-## Links
+## Σύνδεσμοι
 - <http://www.facebook.com/pages/Udzungwa-Elephant-Project/157164174392263>
 - <http://udzungwa.wildlifedirect.org/2012/02/10/qgis-training-for-park-staff/>
 - <http://www.udzungwacentre.org/>

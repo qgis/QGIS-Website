@@ -20,7 +20,7 @@ En snabb översikt över alla nya funktioner finns i videon på YouTube <https:/
 
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%" src="https://www.youtube.com/embed/pZmrw_zR7sA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe></div>
 
-QGIS-gemenskapen har också varit aktiv i olika gräsrotsfinansieringskampanjer och [Open Day-evenemang](https://github.com/qgis/QGIS/wiki#qgis-open-day). Utvecklingen av [STAC-ekosystemet](https://medium.com/radiant-earth-insights/stac-updates-february-2022-e02a194861e) har lett till samarbete mellan myndigheter, bland annat genom [insticksmodulen STAC Browser för QGIS](https://stac-utils.github.io/qgis-stac-plugin/). Den gör det mycket enkelt att skapa [rastermosaiker](https://www.youtube.com/watch?v=se2Xd7CKhHg) av jordobservationsdata med öppen källkod och öppna data. En ny [analysöversikt på nätet](https://blog.qgis.org/2022/06/16/qgis-userbase-analytics/) samlar information från QGIS-flödet för att visa hur och var QGIS används. Det ger utvecklarna och QGIS-gemenskapen värdefulla insikter.
+QGIS-gemenskapen har också varit aktiv i olika gräsrotsfinansieringskampanjer och [evenemang med öppet hus](https://github.com/qgis/QGIS/wiki#qgis-open-day). Utvecklingen av [STAC-ekosystemet](https://medium.com/radiant-earth-insights/stac-updates-february-2022-e02a194861e) har lett till samarbete mellan myndigheter, bland annat genom [insticksmodulen STAC Browser för QGIS](https://stac-utils.github.io/qgis-stac-plugin/). Den gör det mycket enkelt att skapa [rastermosaiker](https://www.youtube.com/watch?v=se2Xd7CKhHg) av jordobservationsdata med öppen källkod och öppna data. En ny [analysöversikt på nätet](https://blog.qgis.org/2022/06/16/qgis-userbase-analytics/) samlar information från QGIS-flödet för att visa hur och var QGIS används. Det ger utvecklarna och QGIS-gemenskapen värdefulla insikter.
 
 Vi vill också rikta ett stort tack till utvecklarna, dokumentationsförfattarna, testarna och alla andra som frivilligt lägger ner tid och arbete (eller finansierar andras insatser) för att möjliggöra dessa utgåvor. Vi i QGIS-gemenskapen hoppas att du får glädje av den här versionen! Om du vill bidra med tid, pengar eller på annat sätt göra QGIS ännu bättre kan du besöka [QGIS.ORG](https://qgis.org) och hjälpa till!
 
@@ -79,7 +79,7 @@ Det senast angivna uttrycket för statistikberäkning sparas separat för varje 
 
 Funktionen utvecklades av [Jacky Volpes](https://github.com/Djedouas)
 ### Funktion: Använd mushjulet på färg- och symbolknappar
-När du rullar med mushjulet över ett symbolskikt justeras nu automatiskt en av stilegenskaperna. Det gör vanliga symboliseringsregler enklare att ändra. Effekten beror på symboltypen och vilken gränssnittskomponent som används.
+När du rullar med mushjulet över ett symbollager justeras nu automatiskt en av stilegenskaperna. Det gör vanliga symboliseringsregler enklare att ändra. Effekten beror på symboltypen och vilken gränssnittskomponent som används.
 - För markörsymboler ökar eller minskar markörstorleken
 - För linjesymboler ökar eller minskar linjebredden
 
@@ -226,7 +226,7 @@ Funktionen finansierades genom [gräsrotsfinansiering för förbättringar av ra
 
 Funktionen utvecklades av [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
 ### Funktion: 3D-axlar i 3D-kartvisaren
-En 3D-axelmarkering har lagts till i 3D-kartvisaren så att användarna lättare kan orientera vyn efter sina data.
+En Axelmarkering i 3D har lagts till i 3D-kartvisaren så att användarna lättare kan orientera vyn efter sina data.
 
 Tillägget innehåller reglage och alternativ för följande:
 - Visa axlarna X/Y/Z eller använd norr/öster/söder/väster utifrån ramens koordinatreferenssystem
@@ -440,8 +440,8 @@ Funktionen finansierades av ARPA Piemonte
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Analysverktyg
-### Funktion: Alternativet ”Behåll åtskilda objekt separata” i upplösningsalgoritmen
-Upplösningsalgoritmen har fått alternativet ”Behåll åtskilda objekt separata”. Objekt och delar som varken överlappar eller berör varandra exporteras då som separata objekt i stället för delar av ett enda flerdelat objekt. Det förenklar upplösningar baserade på aggregering inom en enda klass.
+### Funktion: Alternativet ”Behåll åtskilda objekt åtskilda” i upplösningsalgoritmen
+Upplösningsalgoritmen har fått alternativet ”Behåll åtskilda objekt åtskilda”. Objekt och delar som varken överlappar eller berör varandra exporteras då som åtskilda objekt i stället för delar av ett enda flerdelat objekt. Det förenklar upplösningar baserade på aggregering inom en enda klass.
 
 ![bild37](images/entries/350b223b3d7b647643338f57158c2b139df11f87.webp)
 
@@ -455,7 +455,7 @@ Ett verktyg för att skriva meddelanden har lagts till i modellverktygen. Det l�
 ![bild38](images/entries/e2433bb4fe23b076129ea4accd516e3b7939d64f.gif)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: Kör batchbearbetningens steg som uppgifter i bakgrunden
+### Funktion: Kör batchbearbetningens steg som uppgifter
 Enskilda steg från dialogrutan för batchbearbetning körs nu som separata uppgifter när det är möjligt. Stegen körs fortfarande i följd, vilket håller gränssnittet responsivt och gör att körningen snabbt kan avbrytas och förloppet rapporteras.
 
 Funktionen finansierades av NRCan, kontrakt 3000739399
@@ -470,7 +470,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road Consulting)](https://north-r
 ### Funktion: Ange exempel i hjälpen för grafiska modeller
 Ett nytt avsnitt, ”Exempel”, har lagts till i redigeraren för grafisk modellhjälp. Där kan användare ange egna exempel som förklarar hur modellen används.
 
-Hjälpen för modeller i qgis_process visar nu mer information, inklusive eventuella angivna användningsexempel.
+Hjälpen för modeller i qgis_process visar nu mer information, inklusive eventuella angivna exempel på användning.
 
 ![bild39](images/entries/64e788f716481fbb085a0ba70e8cc4f2333ad744.gif)
 
@@ -492,14 +492,14 @@ Höjd- och terränginställningar anges nu på projektnivå via fliken Terräng 
 Ramverket har inställningar för:
 - **Plan terräng** med inställning för terränghöjd
 - **DEM (rasterlager)** med inställningar för källans rasterlager, vertikal skala och förskjutning
-- **Mesh** med inställningar för källans meshlager, vertikal skala och förskjutning
+- **Nät** med inställningar för källans nätlager, vertikal skala och förskjutning
 
 ![bild41](images/entries/c58fa193b00b77b743b17b9ef50336f1b13d1b9f.webp)
 
 Funktionen finansierades genom [gräsrotsfinansiering för förbättringar av raster och punktmoln](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
 Funktionen utvecklades av [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Funktion: Lagra gränssnittsinställningar i projekt vid behov
+### Funktion: Lagra gränssnittsinställningar i projekt valfritt
 En valfri projektinställning, ”Kom ihåg attributtabellfönster och paneler mellan sessioner”, har lagts till. Om den är markerad sparas öppna attributtabeller i projektet och återställs direkt när projektet läses in.
 
 Det underlättar arbetsflöden där användaren har skapat ett projekt med särskilda attributtabellsinställningar som annars är besvärliga att återskapa.
@@ -510,7 +510,7 @@ Funktionen finansierades av City of Canning
 
 Funktionen utvecklades av [Nyall Dawson (North Road Consulting)](https://north-road.com)
 ### Funktion: Lagra lagrens redigeringsstatus i projekt vid behov
-En valfri inställning i projektegenskaperna, ”Kom ihåg redigerbar lagerstatus mellan sessioner”, har lagts till. Om den är markerad sparas vilka lager som är redigerbara och görs omedelbart redigerbara när projektet återställs. Det förenklar lagringen av konfigurationer per projekt för användare med komplexa, redigeringsinriktade projekt.
+En valfri inställning i projektegenskaperna, ”Kom ihåg lagrens redigeringsstatus mellan sessioner”, har lagts till. Om den är markerad sparas vilka lager som är redigerbara och görs omedelbart redigerbara när projektet återställs. Det förenklar lagringen av konfigurationer per projekt för användare med komplexa, redigeringsinriktade projekt.
 
 ![bild43](images/entries/04bf91d7cd37549d0949e2d3c67be6e7a809a3a5.webp)
 
@@ -561,7 +561,7 @@ Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
 QGIS innehåller nu ett inbyggt verktyg för att rita höjdprofiler.
 
 Verktyget har följande funktioner:
-- Stöd för vektor-, raster-, mesh- och punktmolnslager utifrån respektive lagers höjdinställningar.
+- Stöd för vektor-, raster-, nät- och punktmolnslager utifrån respektive lagers höjdinställningar.
 - Interaktiv ritning av profillinjer med ett kartverktyg som stöder snappning, spårning, strömmande digitalisering och kurvor
 - Välj ett befintligt linjeobjekt som profillinje. När verktyget är aktivt kan du klicka på ett linjeobjekt på kartan för att skapa en profilkurva längs linjen. Om flera objekt finns vid punkten visas en snabbmeny där du kan välja objekt.
 - Diagram kan exporteras till PDF som högkvalitativa vektorobjekt eller till olika bildformat
@@ -677,7 +677,7 @@ Nya parametrar ger bättre kontroll över placeringen av etiketter för markerin
 - `HIGHLIGHT_LABELHALI`: Horisontell justering för att placera etiketten direkt på en punkt
 
 Funktionen utvecklades av [mhugent](https://github.com/mhugent)
-### Funktion: Stöd för tidsegenskaper i WMS Server
+### Funktion: Stöd för tidsegenskaper i WMS-servern
 Tidigare QGIS Server-utgåvor stödde bara tids- och höjddimensionerna för vektorlager och saknade integration med QGIS uppdaterade API för tidsegenskaper.
 
 QGIS Server stöder nu tidsdimensionen i svaret på `GetCapabilities` för WMS-tjänster och accepterar frågesträngsparametern `TIME` för filtrering av tidsdata.
@@ -706,7 +706,7 @@ En åtgärd för att sätta till null eller rensa aktuell symbol har lagts till 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
 ## Viktiga rättelser
 ### Felrättningar av Even Rouault
-| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | WFS-leverantören känner inte igen andra CRS-strängar än OGC-URN:er | [#46485](https://github.com/qgis/QGIS/issues/46485) | [PR #48550](https://github.com/qgis/QGIS/pull/48550) | Ej tillämpligt |
 | Åtkomstfel i QgsMapCanvas::showEvent / QGIS kraschar | [#48438](https://github.com/qgis/QGIS/issues/48438) | [PR #48551](https://github.com/qgis/QGIS/pull/48551) | [PR #48558](https://github.com/qgis/QGIS/pull/48558) |
@@ -728,7 +728,7 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Even Rouault](https://www.spatialys.com/)
 ### Felrättningar av Alessandro Pasotti
-| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | \@project_keywords testas inte längre i regelbaserade filter | [#48480](https://github.com/qgis/QGIS/issues/48480) | Inget fel |  |
 | Stilar försvinner efter duplicering av lager och ändring av filter i frågebyggaren i version 3.22.6 | [#48467](https://github.com/qgis/QGIS/issues/48467) | Fungerar för mig i 3.24.2 och master |  |
@@ -739,12 +739,12 @@ Felen rättades av [Even Rouault](https://www.spatialys.com/)
 | Relationsreferenswidgeten: Filteruttrycket fungerar inte med variabler | [#48190](https://github.com/qgis/QGIS/issues/48190) | [PR #48619](https://github.com/qgis/QGIS/pull/48619) | Återstår |
 | Slumpmässig ordning på attributen i en Oracle-objektfråga | [#35309](https://github.com/qgis/QGIS/issues/35309) | [PR #48668](https://github.com/qgis/QGIS/pull/48668) | Nej |
 | CSV-datakällan konverteras inte korrekt från 3.16 till 3.22 och projekten går inte längre att använda | [#48587](https://github.com/qgis/QGIS/issues/48587) | Fungerar för mig i 3.24 och master |  |
-| Dokumentationens doctest misslyckas | [QGIS utvecklarlista](https://lists.osgeo.org/pipermail/qgis-developer/2022-May/064720.html) | [QGIS-dokumentationens pullbegäran 7581](https://github.com/qgis/QGIS-Documentation/pull/7581) | Nej |
+| Dokumentationens doctest misslyckas | [QGIS utvecklarlista](https://lists.osgeo.org/pipermail/qgis-developer/2022-May/064720.html) | [Pullbegäran för QGIS-dokumentationen 7581](https://github.com/qgis/QGIS-Documentation/pull/7581) | Nej |
 | Alternativet ”Lägg till i grupp” i fönstret för underlager lägger alltid till lagret överst i lagerträdet | [#48694](https://github.com/qgis/QGIS/issues/48694) | [PR #48696](https://github.com/qgis/QGIS/pull/48696) | Nej |
 | Namn och id för kartobjekt i GetProjectSettings följer omvänd ordning mot den som används när kartobjekten läggs till i en layout | [#46143](https://github.com/qgis/QGIS/issues/46143) | [PR #48728](https://github.com/qgis/QGIS/pull/48728) | Nej |
 | Avbrutna infogningar i PostGIS-tabeller utan geometri sparas ändå | [#48171](https://github.com/qgis/QGIS/issues/48171) | [PR #48741](https://github.com/qgis/QGIS/pull/48741) | Nej |
 | Inkonsekvent avrundning av koordinater i rasterlagrets egenskaper | [#48767](https://github.com/qgis/QGIS/issues/48767) | [PR #48790](https://github.com/qgis/QGIS/pull/48790) | Återstår |
-| Dra och släpp av en PostGIS-tabell i QGIS webbläsare ändrar geometrikolumnens namn | [#48748](https://github.com/qgis/QGIS/issues/48748) | [PR #48796](https://github.com/qgis/QGIS/pull/48796) | Nej |
+| När man drar och släpper en PostGIS-tabell i QGIS webbläsarpanel ändras geometrikolumnens namn | [#48748](https://github.com/qgis/QGIS/issues/48748) | [PR #48796](https://github.com/qgis/QGIS/pull/48796) | Nej |
 | Lagerfiltret fungerar inte för flerradiga strängvärden med radbrytningar | [#47530](https://github.com/qgis/QGIS/issues/47530) | [PR #48818](https://github.com/qgis/QGIS/pull/48818) | Inget behov |
 | QGIS kraschar vid sökning i uttrycksbyggaren | [#48189](https://github.com/qgis/QGIS/issues/48189) | [PR #48856](https://github.com/qgis/QGIS/pull/48856) | [PR #48864](https://github.com/qgis/QGIS/pull/48864) |
 | GetPrint på servern tillämpar prefixet LAYERS (map0:LAYERS) på alla kartor när flera kartor följer kartteman | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | Återstår |
@@ -753,25 +753,25 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Alessandro Pasotti](https://www.qcooperative.net/)
 ### Felrättningar av Alex Bruy
-| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | QgsProcessingParameterMultipleLayers lägger till ett extra listelement när indata ordnas om | [#45634](https://github.com/qgis/QGIS/issues/45634) | Fungerar för mig i 3.24 och master |  |
 | GDAL Vektor till raster (gdal_rasterize) misslyckas med att skapa ESRI ASCII-utdata | [#39140](https://github.com/qgis/QGIS/issues/39140) | Inget fel |  |
 | Bearbetning: Drape / qgis:setzfromraster hanterar NODATA inkonsekvent | [#43650](https://github.com/qgis/QGIS/issues/43650) | Fungerar för mig i master |  |
-| Algoritmens utdatanod placeras till hälften utanför modellens arbetsyta | [#48132](https://github.com/qgis/QGIS/issues/48132) | [PR #48600](https://github.com/qgis/QGIS/pull/48600) | [PR #48661](https://github.com/qgis/QGIS/pull/48661) |
+| Algoritmens utdatanod placeras halvvägs utanför modellens arbetsyta | [#48132](https://github.com/qgis/QGIS/issues/48132) | [PR #48600](https://github.com/qgis/QGIS/pull/48600) | [PR #48661](https://github.com/qgis/QGIS/pull/48661) |
 | Inkonsistenta CRS-namn och id:n i Kopiera koordinat på kartduken | [#37226](https://github.com/qgis/QGIS/issues/37226) | [PR #48599](https://github.com/qgis/QGIS/pull/48599) |  |
 | QGIS batchläge skapar mellanrum mellan rader när formuläret fylls i | [#43869](https://github.com/qgis/QGIS/issues/43869) | [PR #48601](https://github.com/qgis/QGIS/pull/48601) | [PR #48636](https://github.com/qgis/QGIS/pull/48636) |
 | Dialogrutan för bearbetningsinställningar töms efter en sökning i inställningsdialogrutan | [#34543](https://github.com/qgis/QGIS/issues/34543) | [PR #48602](https://github.com/qgis/QGIS/pull/48602) | [PR #48633](https://github.com/qgis/QGIS/pull/48633) |
-| QgsProcessingAlgorithm med flaggan FlagHideFromModeler visas ändå i modelldesignern | [#48586](https://github.com/qgis/QGIS/issues/48586) | [PR #48603](https://github.com/qgis/QGIS/pull/48603) | [PR #48632](https://github.com/qgis/QGIS/pull/48632) |
-| Utdata från Nominatim-geokodning i omgångar saknar CRS när de sparas direkt till fil | [#48385](https://github.com/qgis/QGIS/issues/48385) | [PR #48618](https://github.com/qgis/QGIS/pull/48618) | [PR #48708](https://github.com/qgis/QGIS/pull/48708) |
+| QgsProcessingAlgorithm med flaggan FlagHideFromModeler visas ändå i modellbyggaren | [#48586](https://github.com/qgis/QGIS/issues/48586) | [PR #48603](https://github.com/qgis/QGIS/pull/48603) | [PR #48632](https://github.com/qgis/QGIS/pull/48632) |
+| Utdata från massgeokodning med Nominatim saknar CRS när de sparas direkt till fil | [#48385](https://github.com/qgis/QGIS/issues/48385) | [PR #48618](https://github.com/qgis/QGIS/pull/48618) | [PR #48708](https://github.com/qgis/QGIS/pull/48708) |
 | Iteration över objekt i en bearbetningsalgoritm skapar inte rätt målmapp | [#48383](https://github.com/qgis/QGIS/issues/48383) | [PR #48646](https://github.com/qgis/QGIS/pull/48646) | [PR #48657](https://github.com/qgis/QGIS/pull/48657) |
-| QGIS kraschar när flera lager dras i lagerurvalswidgeten för en bearbetningsalgoritm | [#47728](https://github.com/qgis/QGIS/issues/47728) | [PR #48649](https://github.com/qgis/QGIS/pull/48649) | [PR #48656](https://github.com/qgis/QGIS/pull/48656) |
+| QGIS kraschar när flera lager dras i kontrollen för lagervalet för en bearbetningsalgoritm | [#47728](https://github.com/qgis/QGIS/issues/47728) | [PR #48649](https://github.com/qgis/QGIS/pull/48649) | [PR #48656](https://github.com/qgis/QGIS/pull/48656) |
 
 Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Felen rättades av [Alex Bruy](https://www.qcooperative.net/)
 ### Felrättningar av Sandro Santilli
-| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | Lägg till ett enkelt Bash-skript för att köra tester som i CI | [QGIS QEP nr 244](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/244) | [PR #48617](https://github.com/qgis/QGIS/pull/48617) | Olämpligt |
 | test_provider_eptprovider avbryts ibland | [#48778](https://github.com/qgis/QGIS/issues/48778) | [PR #48793](https://github.com/qgis/QGIS/pull/48793) | Behövs inte |
@@ -789,7 +789,7 @@ Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedle
 
 Felen rättades av [Sandro Santilli (strk)](https://strk.kbt.io/)
 ### Felrättningar av Nyall Dawson
-| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Incheckning för bakåtportering till 3.22 (GitHub) |
+| Felrubrik | URL till ärenden (om rapporterat, GitHub) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.22 (GitHub) |
 | --- | --- | --- | --- |
 | layer_property(..., 'path') bör fungera för alla lagertyper | [#49011](https://github.com/qgis/QGIS/issues/49011) | [PR #49042](https://github.com/qgis/QGIS/pull/49042) | [PR #49046](https://github.com/qgis/QGIS/pull/49046) |
 | Förbättra gränssnittet för att skapa virtuella lager | Ej rapporterat | [PR #49015](https://github.com/qgis/QGIS/pull/49015) | Olämpligt |
@@ -802,18 +802,18 @@ Felen rättades av [Sandro Santilli (strk)](https://strk.kbt.io/)
 | Rätta regressionen som gör att villkorsstyrda stilar för attributtabeller i layouter inte tillämpas | [#48965](https://github.com/qgis/QGIS/issues/48965) | [PR #48968](https://github.com/qgis/QGIS/pull/48968) | [PR #48973](https://github.com/qgis/QGIS/pull/48973) |
 | Granska och slutför öppen PR [PR #48314](https://github.com/qgis/QGIS/pull/48314) |  |  |  |
 | Rätta geometribaserade uttrycksattribut för diagram | [#47800](https://github.com/qgis/QGIS/issues/47800) | [PR #48893](https://github.com/qgis/QGIS/pull/48893) | [PR #48911](https://github.com/qgis/QGIS/pull/48911) |
-| Rätta precisionsförlust när en utbredning anges manuellt i Bearbetnings utbredningswidgetar | [#48887](https://github.com/qgis/QGIS/issues/48887) | [PR #48895](https://github.com/qgis/QGIS/pull/48895) | [PR #48910](https://github.com/qgis/QGIS/pull/48910) |
+| Rätta precisionsförlust när en utbredning anges manuellt i kontrollerna för utbredning i Bearbetning | [#48887](https://github.com/qgis/QGIS/issues/48887) | [PR #48895](https://github.com/qgis/QGIS/pull/48895) | [PR #48910](https://github.com/qgis/QGIS/pull/48910) |
 | Rätta vissa för små ikoner på skärmar med hög bildpunktstäthet | Ej rapporterat | [PR #48875](https://github.com/qgis/QGIS/pull/48875) | Olämpligt |
 | Gör atlasens täckningslager tillgängligt i uttrycksbyggaren för anpassat rutnätsformat | [#48833](https://github.com/qgis/QGIS/issues/48833) | [PR #48839](https://github.com/qgis/QGIS/pull/48839) | [PR #48894](https://github.com/qgis/QGIS/pull/48894) |
 | Rätta regressionen där användardefinierad standardstil inte tillämpas på MapInfo TAB-filer | [#48667](https://github.com/qgis/QGIS/issues/48667) | [PR #48840](https://github.com/qgis/QGIS/pull/48840) | [PR #48892](https://github.com/qgis/QGIS/pull/48892) |
 | Rätta val av värden från QgsFeatureListComboBox | [#48459](https://github.com/qgis/QGIS/issues/48459) | [PR #48841](https://github.com/qgis/QGIS/pull/48841) | [PR #48881](https://github.com/qgis/QGIS/pull/48881) |
 | Rätta rensning av värden i spinnrutorna för förskjutning längs linjen | Ej rapporterat | [PR #48872](https://github.com/qgis/QGIS/pull/48872) | [PR #48878](https://github.com/qgis/QGIS/pull/48878) |
 | Rätta den tvetydiga inställningen ”Visa alla etiketter” och regressioner som uppstår när den misstolkas vid etikettering | [#41043](https://github.com/qgis/QGIS/issues/41043) | [PR #48771](https://github.com/qgis/QGIS/pull/48771) | För påträngande |
-| Huvudannoteringslagret bör följa projektets referenssystem så länge det saknar objekt | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | För påträngande |
+| Huvudanteckningslagret bör följa projektets referenssystem så länge det saknar objekt | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | För påträngande |
 | Rätta vissa missvisande varningar om transformationer för referenssystem utanför jorden | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | För påträngande |
 | Visa aldrig dialogrutan för val av transformation för det första lagret som läggs till i ett projekt | Ej rapporterat | [PR #48811](https://github.com/qgis/QGIS/pull/48811) | [PR #48814](https://github.com/qgis/QGIS/pull/48814) |
 | Se till att uttryck på lagernivå fungerar korrekt för diagram | [#47800](https://github.com/qgis/QGIS/issues/47800)0 | [PR #48803](https://github.com/qgis/QGIS/pull/48803) | [PR #48813](https://github.com/qgis/QGIS/pull/48813) |
-| Rätta hantering av WMTS-källor med dimensioner i bläddraren | [#36264](https://github.com/qgis/QGIS/issues/36264) | [PR #48800](https://github.com/qgis/QGIS/pull/48800) | [PR #48812](https://github.com/qgis/QGIS/pull/48812) |
+| Rätta hantering av WMTS-källor med dimensioner i QGIS webbläsarpanel | [#36264](https://github.com/qgis/QGIS/issues/36264) | [PR #48800](https://github.com/qgis/QGIS/pull/48800) | [PR #48812](https://github.com/qgis/QGIS/pull/48812) |
 | Se till att alla enheter ändras när utdataenheten för en symbol ställs in | [#45961](https://github.com/qgis/QGIS/issues/45961) | [PR #48786](https://github.com/qgis/QGIS/pull/48786) |  |
 | Rätta att nätlagrets stil försvinner när en bruten sökväg till lagret repareras | Ej rapporterat | [PR #48765](https://github.com/qgis/QGIS/pull/48765) | [PR #48768](https://github.com/qgis/QGIS/pull/48768) |
 | Visa markeringar för förankrade etiketter även för förankrade böjda etiketter | [#48753](https://github.com/qgis/QGIS/issues/48753) | [PR #48764](https://github.com/qgis/QGIS/pull/48764) | Ej tillämpligt |

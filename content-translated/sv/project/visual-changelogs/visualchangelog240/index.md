@@ -21,17 +21,17 @@ Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som f
 Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
 Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
-- GULDSsponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
+- GULDsponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
 - SILVERsponsor: [G.A.I.A. mbH, Tyskland](http://www.gaia-mbh.de/)
-- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Förbundslandet Vorarlberg, Österrike](http://www.vorarlberg.at/)
 - Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
 - Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
 - Bronssponsor: [www.openrunner.com, Frankrike](http://www.openrunner.com)
-- Brons­sponsor: [www.eschenlaub.de, Tyskland](http://www.eschenlaub.de)
+- Bronssponsor: [www.eschenlaub.de, Tyskland](http://www.eschenlaub.de)
 
 En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag till projektet finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
 
-Om du vill ge ett bidrag eller sponsra projektet kan du läsa mer på vår [sponsringssida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). QGIS är fri programvara och du har ingen skyldighet att bidra. Sponsring av QGIS hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning.
+Om du vill ge ett bidrag eller sponsra projektet kan du läsa mer på vår [sponsorsida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). QGIS är fri programvara och du har ingen skyldighet att bidra. Sponsring av QGIS hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning.
 
 {{<table-of-contents >}}
 ## Allmänt
@@ -44,7 +44,7 @@ I vissa rasterdatakällor lagras data som heltal med en skala och en förskjutni
 
 ![bild2](images/entries/9ec1681e4318f92a886405cf8215ec98068cf8ba.webp)
 ### Funktion: Snabb fältkalkylator i attributtabellen
-Vi har en ny funktion för dem som arbetar med beräknade fält i vektorlagrens attributtabeller. Det nya snabbfältet för beräkning gör det enkelt att snabbt uppdatera värdena i en kolumn i attributtabellen.
+Vi har en ny funktion för dem som arbetar med beräknade fält i vektorlagrens attributtabeller. Det nya snabbfältkalkylatorn gör det enkelt att snabbt uppdatera värdena i en kolumn i attributtabellen.
 
 ![bild3](images/entries/386f372e4b7be45426a62005813c8d58a9a2cb43.webp)
 ### Funktion: Färgförhandsvisningslägen i layouten och på kartduken

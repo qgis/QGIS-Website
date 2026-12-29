@@ -21,15 +21,15 @@ Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som f
 Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
 Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
-- GULDSsponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
+- GULDsponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
 - SILVERsponsor: [G.A.I.A. mbH, Tyskland](http://www.gaia-mbh.de/)
-- Silversponsor: [Delstaten Vorarlberg, Österrike](http://www.vorarlberg.at/)
+- Silversponsor: [Förbundslandet Vorarlberg, Österrike](http://www.vorarlberg.at/)
 - Bronssponsor: [www.molitec.it, Italien](http://www.molitec.it/)
 - Bronssponsor: [www.argusoft.de, Tyskland](http://www.argusoft.de)
 
 En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag till projektet finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
 
-Om du vill ge ett bidrag eller sponsra projektet kan du läsa mer på vår [sponsringssida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). QGIS är fri programvara och du har ingen skyldighet att bidra. Sponsring av QGIS hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning.
+Om du vill ge ett bidrag eller sponsra projektet kan du läsa mer på vår [sponsorsida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). QGIS är fri programvara och du har ingen skyldighet att bidra. Sponsring av QGIS hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning.
 
 {{<table-of-contents >}}
 ## Program- och projektalternativ
@@ -78,7 +78,7 @@ Alla typer av element i kartutläggaren kan nu roteras, däribland skalstockar, 
 
 ![bild9](images/entries/700e0999552bc2e2bb2cef86ed14240b05f1da4e.webp)
 ### Funktion: Skala i utskriftslayouten och förbättrade linjaler
-Linjalerna har fått ett förbättrat utseende med justerad logiken för skalor, finare gradering och roterad text på de lodräta linjalerna. Det finns också en ny åtgärd i kartutläggaren för att dölja och visa linjalerna. Med det nya verktyget `Zooma till 100%` i verktygsfältet kan du snabbt visa sidan i skala 1:1. Du kan nu också snabbt ändra sidskalan med en ny kombinationsruta i statusfältet. En ny indikator visar markörens exakta pixelposition. Knapparna `Stäng` och `Hjälp` har tagits bort från nederkanten av kartutläggarens fönster för att ge layoutarbetet så mycket skärmutrymme som möjligt.
+Linjalerna har fått ett förbättrat utseende med justerad skalningslogik för skalor, finare gradering och roterad text på de lodräta linjalerna. Det finns också en ny åtgärd i kartutläggaren för att dölja och visa linjalerna. Med det nya verktyget `Zooma till 100%` i verktygsfältet kan du snabbt visa sidan i skala 1:1. Du kan nu också snabbt ändra sidskalan med en ny kombinationsruta i statusfältet. En ny indikator visar markörens exakta pixelposition. Knapparna `Stäng` och `Hjälp` har tagits bort från nederkanten av kartutläggarens fönster för att ge layoutarbetet så mycket skärmutrymme som möjligt.
 
 ![bild10](images/entries/8b148acf4ef24204b42f14ee7cec43d57c87911a.webp)
 ### Funktion: Skapa världsfil
@@ -96,7 +96,7 @@ Du kan nu markera flera element genom att dra en ruta runt dem. Det finns kortko
 ### Funktion: Bättre navigering i layouter
 QGIS 2.2 innehåller många förbättringar som gör det enklare att navigera i layouter. Du kan nu zooma in och ut med mushjulet. Ett särskilt panoreringsverktyg låter dig dra layouten, och du kan växla direkt till panorering genom att hålla ned blanksteg eller musens mittknapp. Ett nytt zoomverktyg låter dig zooma exakt till ett visst område i layouten. Du kan också när som helst växla till zoomläge genom att hålla ned Ctrl och blanksteg och rita ett zoomområde i layouten.
 ### Funktion: Förbättrad stilhantering för sidor och former
-Du kan nu styra layoutens bakgrund med alla QGIS alternativ för symbolik. Det går att exportera layouter med genomskinlig eller delvis genomskinlig bakgrund. Formelement som rektanglar, trianglar och ellipser kan också formges med samma alternativ som polygonlager. Du kan till och med styra sidbakgrunden eller formerna med datadefinierade inställningar utifrån det aktuella atlasobjektet! Det finns också ett nytt alternativ för att avrunda rektanglarnas hörn.
+Du kan nu styra layoutens bakgrund med alla alternativ för symbolik i QGIS. Det går att exportera layouter med genomskinlig eller delvis genomskinlig bakgrund. Formelement som rektanglar, trianglar och ellipser kan också formges med samma alternativ som polygonlager. Du kan till och med styra sidbakgrunden eller formerna med datadefinierade inställningar utifrån det aktuella atlasobjektet! Det finns också ett nytt alternativ för att avrunda rektanglarnas hörn.
 ## QGIS Server
 ### Funktion: WCS-stöd i QGIS Server
 QGIS Server stöder redan standarderna Web Map Service (WMS version 1.3.0 och 1.1.1), Web Feature Service (WFS version 1.0.0) och Web Feature Service med transaktioner (WFS-T). I denna utgåva av QGIS kan du även tillhandahålla rasterlager enligt standarden Web Coverage Service (WCS version 1.0.0).
@@ -173,7 +173,7 @@ Vi har uppdaterat kortkommandona i QGIS för att göra återkommande uppgifter e
 - `Delete` eller `Backspace` – ta bort markerade objekt (åtgärden kan ångras) eller ett hörn med nodverktyget.
 - `F5` uppdaterar kartduken (i stället för Ctrl+R)
 
-Se även [Ärende 9094](http://hub.qgis.org/issues/9094) och [Pull-begäran 1010](https://github.com/qgis/QGIS/pull/1010) för mer information.
+Se även [Ärende 9094](http://hub.qgis.org/issues/9094) och [Pull request 1010](https://github.com/qgis/QGIS/pull/1010) för mer information.
 
 ![bild26](images/entries/e8766bfccf2da60b09acde28f5d766eb3d76cec9.webp)
 

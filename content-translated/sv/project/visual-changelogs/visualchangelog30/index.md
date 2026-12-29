@@ -29,10 +29,10 @@ QGIS är fri programvara och du behöver inte betala något för att använda de
 {{<fund type="changelog" relativeImgPath=true >}}
 ### Funktion: Ta bort insticksmodulen dxf2shp
 Funktionen finns i OGR och det behövs därför inte längre någon särskild QGIS-insticksmodul för uppgiften.
-### Funktion: Ta bort den underhållslösa Oracle-rastermodulen
-### Funktion: Ta bort TauDEM-leverantören från bearbetningens kärna
+### Funktion: Ta bort den Oracle-rasterinsticksmodulen som saknar underhåll
+### Funktion: Ta bort datakällan TauDEM från bearbetningens kärna
 TauDEM är en mycket specialiserad uppsättning verktyg som kräver installation av ytterligare verktyg. Vi har därför gjort den till en separat datakälla för att minska kodbasen i kärnan och underhållsarbetet.
-### Funktion: Mer hjälp och konfigurerbar plats för QGIS hjälpfiler
+### Funktion: Mer hjälp och konfigurerbar plats för hjälpfilerna för QGIS
 Fler hjälpknappar har lagts till för algoritmer och dialogrutor och pekar nu på QGIS dokumentation på nätet.
 
 I inställningarna kan du ange att sammanhangsberoende hjälp ska hämtas från nätet, organisationens nätverk eller den lokala datorn. Du kan också kombinera olika hjälpkällor.
@@ -71,7 +71,7 @@ Det är enkelt att utöka verktyget. Vem som helst kan skapa ett QgsLocatorFilte
 Funktionen utvecklades av Nyall Dawson
 ### Funktion: Mer direktredigering utan blockerande dialogrutor
 - skalning i kartenheter
-- färgbryggare och redigerare för begränsade slumpmässiga färggradienter
+- redigerare för ColorBrewer och redigerare för begränsade slumpmässiga färggradienter
 - redigera färger direkt i en färglista i stilpanelen
 - redigera färger och symboler direkt i utskriftslayouten
 
@@ -107,7 +107,7 @@ Tillgängligt via menyn Visa > Växla panelernas synlighet eller kortkommandot *
 
 Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
 ### Funktion: Enhetligare användargränssnitt
-Arbetet med att göra gränssnittets kontroller enhetligare, som sponsrades av QGIS bidragsprogram, är klart och har sammanfogats med master. Följande uppgifter ingick i arbetet:
+Arbetet med att göra gränssnittets kontroller enhetligare, som sponsrades av bidragsprogrammet för QGIS, är klart och har sammanfogats med master. Följande uppgifter ingick i arbetet:
 - Alla API:er för **genomskinlighet, opacitet och alfa** har standardiserats till **setOpacity()** och **opacity()**. Metoderna tar ett flyttalsvärde mellan 0 (genomskinlig) och 1 (ogenomskinlig), i enlighet med Qt:s API.
 - En **ny komponent, QgsOpacityWidget**, har skapats och används nu överallt i gränssnittet där opacitet anges. Det ger kontrollerna ett enhetligt beteende och utseende.
 - **Rotation** har standardiserats i API:et och gränssnittet så att den alltid sker medurs. Alla rotationskomponenter har uppdaterats för att godta värden från -360 till 360.
@@ -117,9 +117,9 @@ Arbetet med att göra gränssnittets kontroller enhetligare, som sponsrades av Q
 - Etiketter använder nu samma definition av minimi- och maximiskala som resten av gränssnittet. Befintliga projekt uppgraderas automatiskt när de öppnas i 3.0.
 - De flesta kvarvarande felen kring skalor har rättats, däribland fel som bröt mot de regelbaserade skalgränserna
 
-Tack till QGIS styrkommitté och projektets givare som finansierade arbetet och gjorde det möjligt!
+Tack till styrkommittén för QGIS och projektets givare som finansierade arbetet och gjorde det möjligt!
 
-Funktionen finansierades av QGIS sponsorer och givare
+Funktionen finansierades av QGIS-sponsorer och givare
 
 Funktionen utvecklades av [Nyall Dawson](https://north-road.com)
 ### Funktion: Öppna lager i en enda grupp
@@ -146,7 +146,7 @@ Funktionen finansierades av [QGIS.ORG](https://qgis.org/)
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: 3D-renderare för kartlager
 I standardkonfigurationen renderas kartlagren till 2D-kartbilder ovanpå terrängen. För vissa kartlager kan du dock använda 3D-renderare för att bättre utnyttja 3D-vyn. Med dem visas data som verkliga 3D-objekt. För närvarande stöds detta för vektorlager med alla geometrityper, alltså punkter, linjer och polygoner. Det möjliggör till exempel följande visualiseringar:
-- polygoner med byggnaders fotavtryck kan extruderas, eventuellt med datadefinierad höjd, för att ge ett tredimensionellt utseende
+- polygoner med byggnaders markytor kan extruderas, eventuellt med datadefinierad höjd, för att ge ett tredimensionellt utseende
 - Punkter som anger trädens lägen kan renderas med 3D-symboler för träd, antingen enkla geometriska former eller befintliga 3D-modeller som läses in från ett filformat som stöds
 
 För att konfigurera 3D-renderare använder du stilpanelen eller dialogrutan med vektorlagrets egenskaper. Där finns en ny flik för 3D-renderare.
@@ -174,7 +174,7 @@ Funktionen finansierades av [North Road](https://north-road.com/)
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Nya uttrycksfunktioner
 **Atlasuttryck**
-- **atlas_layerid** och **atlas_layername**: Returnerar ID och namn för det aktuella lagret i atlasen.
+- **atlas_layerid** och **atlas_layername**: Returnerar id och namn för det aktuella lagret i atlasen.
 
 **Aggregatuttryck**
 - **array_agg(expression, group_by, filter)**: Returnerar en array med aggregerade värden från ett fält eller uttryck.
@@ -215,14 +215,14 @@ Allmänna uttryck
 - **with_variable(name, value, node)**: Funktionen anger en variabel för den uttryckskod som ges som tredje argument. Det är användbart för komplicerade uttryck där samma beräknade värde behövs på flera ställen.
 
 Geometriuttryck
-- **extend(geometry, start_distance, end_distance)**: Förlänger linjesträngar med angivet avstånd i början och slutet.
+- **extend(geometry, start_distance, end_distance)**: Förlänger linjesträngar med angivna avstånd i början och slutet.
 - **hausdorff_distance(geometry a, geometry b, densify_fraction)**: Returnerar Hausdorff-avståndet mellan två geometrier. Ett mindre avstånd innebär att geometrierna är mer lika.
-- **inclination(point_a, point_b)**: Returnerar lutningen från zenit (0) till nadir (180) från point_a till point_b.
+- **inclination(point_a, point_b)**: Returnerar lutningen från zenit (0) till nadir (180) för riktningen från point_a till point_b.
 - **make_circle(center, radius, segment)**: Skapar en cirkelformad, segmenterad polygon.
 - **make_ellipse(center, semi_major_axis, semi_minor_axis, azimuth, segment)**: Skapar en elliptisk, segmenterad polygon.
 - **make_regular_polygon(center, radius, number_sides, circle)**: Skapar en regelbunden polygon.
 - **make_triangle()**: Hjälptext saknas ännu
-- **minimal_circle(geometry, segment)**: Returnerar den minsta cirkel som omsluter en geometri.
+- **minimal_circle(geometry, segment)**: Returnerar den minsta cirkeln som omsluter en geometri.
 - **offset_curve(geometry, distance, segments, join, miter_limit)**: Returnerar en geometri som skapas genom att förskjuta en linjesträng åt sidan. Avstånden anges i geometrins koordinatreferenssystem.
 - **oriented_bbox(geom)**: Returnerar en geometri som motsvarar indatageometrins minsta orienterade begränsningsruta.
 - **pole_of_inaccessibility(geometry, tolerance)**: Beräknar den ungefärliga otillgänglighetspolen för en yta, alltså den inre punkt som ligger längst från ytans gräns. Funktionen använder polylabel-algoritmen (Vladimir Agafonkin, 2016), en iterativ metod som garanterat hittar den verkliga polen inom angiven tolerans.
@@ -234,7 +234,7 @@ Geometriuttryck
 **Egenskap för lager**
 - **crs_description** returnerar lagrets beskrivning av koordinatreferenssystemet.
 
-Avbildningsuttryck
+Uttryck för avbildningar
 
 Den här gruppen innehåller uttrycksfunktioner för att skapa och bearbeta avbildningsstrukturer (även kallade ordboksobjekt, nyckel–värde-par eller associativa arrayer). Du kan tilldela värden till angivna nycklar. Ordningen på paren saknar betydelse.
 - **map(key1, value1, key2, value2, , ...)**: Returnerar en avbildning med alla nycklar som skickats in tillsammans med sina värden.
@@ -276,8 +276,8 @@ Ny grupp som listar alla tillgängliga tabellrelationer i ett projekt. Användba
 - Ändring i funktionen **substr()**
   - stöd för negativt startvärde (t.ex. returnerar substr('hello',-2) 'lo')
   - stöd för negativ längd (t.ex. returnerar substr('hello',3,-1) 'll')
-  - längdargumentet är nu valfritt och går som standard till strängens slut (t.ex. returnerar substr('hello world',7) 'world')
-- **strpos()** använder nu enkel sökning efter en sträng i en annan sträng
+  - Längdargumentet är nu valfritt och går som standard till strängens slut (t.ex. returnerar substr('hello world',7) 'world')
+- **strpos()** använder nu en enkel sökning efter en sträng i en annan sträng
 - **regexp_match()** returnerar nu positionen för en matchning av det reguljära uttrycket
 
 Funktionen utvecklades av flera utvecklare
@@ -315,7 +315,7 @@ Bearbetningsalgoritmerna har setts över och dokumenterats. När du klickar på 
 
 ![bild65](images/entries/ca710bbcb3e67a83217d5894ccccfcb5103b1bf4.png.400x300_q85_crop.webp)
 
-Funktionen finansierades genom QGIS bidragsprogram
+Funktionen finansierades genom bidragsprogrammet för QGIS
 
 Funktionen utvecklades av [Matteo Ghetta (Faunalia), Alexander Bruy](http://www.faunalia.eu/)
 ## Symbolik
@@ -355,7 +355,7 @@ Du kan nu ändra färg och genomskinlighet för flera värden samtidigt i render
 ![bild75](images/entries/dc60a3f5fdc3a6568e8f3b9bf635066fcde9926d.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Funktion: Visa ett alfagreglage i färgknappens rullgardinsmeny
+### Funktion: Visa ett alfareglage i färgknappens rullgardinsmeny
 Gör det möjligt att snabbt justera färgens alfavärde
 
 ![bild76](images/entries/669437f416c6ef5c18dd87ecdfc52772e0b597c7.png.400x300_q85_crop.webp)
@@ -382,7 +382,7 @@ Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Annoteringar kan formges med fyllningssymboler
-Anteckningsramar renderas nu med QGIS symbolmotor, vilket innebär att alla befintliga fyllningsstilar kan användas för att formge ramarna.
+Annoteringsramar renderas nu med QGIS symbolmotor, vilket innebär att alla befintliga fyllningsstilar kan användas för att formge ramarna.
 
 Även ritanpassningseffekter och datadefinierade symbolparametrar.
 
@@ -397,7 +397,7 @@ Dessutom har renderaren för punktförskjutning fått följande förbättringar:
 - Enskilda punkter visas nu korrekt med sitt eget markeringstillstånd
 - Även omfattande kodrensning och dokumentation.
 
-För utvecklare: QgsPointDisplacementRenderer QgsPointDisplacementRenderer har delats upp så att en ny abstrakt basklass, QgsPointDistanceRenderer, hanterar identifiering av kluster och gruppering av punkter. Den nya klusterrenderaren återanvänder basklassen för att undvika duplicerad kod.
+För utvecklare: QgsPointDisplacementRenderer har delats upp så att en ny abstrakt basklass, QgsPointDistanceRenderer, hanterar identifiering av kluster och gruppering av punkter. Den nya klusterrenderaren återanvänder basklassen för att undvika duplicerad kod.
 
 Läs mer om [insamlingsprogrammet](https://north-road.com/qgis-cluster-renderer-crowdfunding/).
 
@@ -412,7 +412,7 @@ Se <http://nyalldawson.net/2017/02/new-map-coloring-algorithms-in-qgis-3-0/>
 ![bild79](images/entries/1a507363f0c35065d8c2751e167531b96600d700.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av Nyall Dawson
-### Funktion: Nytt färgtoningsalternativ för \"förinställda\" färger
+### Funktion: Nytt färggradientsalternativ för \"förinställda\" färger
 Det går att använda en färgtoning som består av en lista med valda färger. Tidigare gick det inte att klassificera en renderare med en lista över färger som du redan hade valt. Du kunde ändra färgerna manuellt efter klassificeringen, men det blir omständligt om du ofta använder samma färgschema. Funktionen liknar färgtoningsalternativen i ColorBrewer, men låter dig välja en egen förinställd färglista (Cynthia Brewer är ju inte den enda kartografiska färgexperten!)
 
 ![bild80](images/entries/ea1e2fe7215ea888b9de00329e230f6b665610a6.png.400x300_q85_crop.webp)
@@ -433,7 +433,7 @@ I QGIS 3.0 har den befintliga paletterade rasterrenderaren anpassats för att g�
 
 Beräkningen av unika värden sker i en bakgrundstråd så att gränssnittet förblir responsivt för stora rasterlager och fjärrlager. Du kan också lägga till enskilda klasser manuellt och ändra tillhörande pixelvärde för befintliga klasser. Det går att ta bort flera klasser samtidigt och ändra färg, genomskinlighet och etiketter för flera klasser på en gång.
 
-Färgpaletter kan läsas in från textfiler i formaten ESRI clr, GDAL och GRASS färgtabell. Du kan spara paletter i en clr-textfil för delning.
+Färgpaletter kan läsas in från textfiler i formaten ESRI clr, GDAL och GRASS färgtabeller. Du kan spara paletter i en clr-textfil för delning.
 
 ![bild82](images/entries/536a7bce4d526e2d5fbeeb3189de6f60b2d79256.png.400x300_q85_crop.webp)
 
@@ -466,7 +466,7 @@ Stöd för fler datadefinierade egenskaper för diagram:
 - Visa alltid
 - Diagrammets startvinkel
 
-Funktionen finansierades av QGIS bidragsprogram
+Funktionen finansierades av bidragsprogrammet för QGIS
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ## Rendering
@@ -486,7 +486,7 @@ Se <https://vimeo.com/236604742>
 Funktionen finansierades genom [QGIS.orgs bidragsansökan](https://qgis.org)
 
 Funktionen utvecklades av [OSLANDIA - Vincent Mora](https://github.com/vmora)
-### Funktion: Cacha etiketteringsresultat för att undvika onödig omritning
+### Funktion: Cachelagra etiketteringsresultat för att undvika onödig omritning
 Ändringen gör att etiketteringsresultatet kan sparas som en bild i cachen efter att kartan har renderats. Om bilden kan återanvändas vid nästa rendering slipper alla lager som deltar i etiketteringen ritas om och etikettplaceringen beräknas på nytt. **Kartvyn uppdateras alltså mycket snabbare när ett lager UTAN ETIKETTER ändras**. Om ett lager som ingår i etiketteringen ändras måste alla etiketterade lager fortfarande ritas om helt.
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
@@ -500,7 +500,7 @@ Funktionen utvecklades av [Muhammad Yarjuna Rohmat (Kartoza)](http://www.kartoza
 ### Funktion: Markera ett intervall av hörn med nodverktyget
 Med funktionen kan du välja ett **intervall av hörn** i ett objekt.
 
-Aktivera funktionen med **Skift+R** och klicka sedan på start- och slutpunkten i ett objekt. Då markeras alla vertexar mellan dem.
+Aktivera funktionen med **Skift+R** och klicka sedan på start- och slutpunkten i ett objekt. Då markeras alla hörn mellan dem.
 
 Du kan avbryta intervallmarkeringen när som helst genom att högerklicka eller trycka på Esc.
 
@@ -537,10 +537,10 @@ Funktionen finansierades av [d.b.g. Datenbankgesellschaft mbH](http://www.datenb
 Funktionen utvecklades av [Martin Dobias](http://www.lutraconsulting.co.uk)
 ### Funktion: Ombyggt hörnverktyg
 Nodverktyget, som nu heter hörnverktyget, har byggts om för att bli flexiblare. Några av de viktigaste ändringarna är:
-1. Tidigare behövde du först välja ett objekt och sedan redigera dess vertexar. Nu kan verktyget arbeta med flera objekt samtidigt. Du kan enkelt markera vertexar från flera objekt och flytta eller ta bort dem på en gång. Om du vill begränsa urvalet till vissa objekt markerar du dem först med markeringsverktyget. Vertexverktyget arbetar då bara med dessa objekts vertexar.
+1. Tidigare behövde du först välja ett objekt och sedan redigera dess hörn. Nu kan verktyget arbeta med flera objekt samtidigt. Du kan enkelt markera hörn från flera objekt och flytta eller ta bort dem på en gång. Om du vill begränsa urvalet till vissa objekt markerar du dem först med markeringsverktyget. Vertexverktyget arbetar då bara med dessa objekts hörn.
 2. Verktyget kan nu arbeta med alla lager i redigeringsläge samtidigt. Det gör det mycket enklare att flytta objekt som hör ihop men finns i olika lager. Det aktuella lagret prioriteras fortfarande om det finns flera vertexar att välja mellan.
 3. Objekt och deras hörn markeras när du för muspekaren över dem, vilket ger tydligare visuell återkoppling.
-4. I QGIS 2.x flyttades vertexar genom att klicka på en vertex, dra med vänster musknapp nedtryckt och släppa knappen på målplatsen. Nu klickar du först på en vertex, flyttar den utan att hålla ned någon musknapp och klickar igen på målplatsen. Skälen till ändringen är följande:
+4. I QGIS 2.x flyttades hörn genom att klicka på ett hörn, dra det med vänster musknapp nedtryckt och släppa knappen på målplatsen. Nu klickar du först på ett hörn, flyttar det utan att hålla ned någon musknapp och klickar igen på målplatsen. Skälen till ändringen är följande:
 5. det är lättare att placera noder exakt utan att hålla musknappen nedtryckt hela tiden
 6. det går att undvika att flytta noder av misstag
 7. det går att avbryta åtgärden
@@ -554,7 +554,7 @@ Funktionen finansierades av [QWAT](http://qwat.org/)
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Hörnverktyget: mittpunktsmarkörer för att lägga till hörn
-Det förbättrade vertexverktyget visar nu extra markörer mitt på objektens linjesegment. När du klickar på en sådan markör läggs en ny vertex till. Det går fortfarande att lägga till vertexar genom att dubbelklicka på segment.
+Det förbättrade hörnverktyget visar nu extra markörer mitt på objektens linjesegment. När du klickar på en sådan markör läggs ett nytt hörn till. Det går fortfarande att lägga till hörn genom att dubbelklicka på segment.
 
 ![bild91](images/entries/b47f105d5ea3ecf5176a8296cc386c65bce21da7.gif)
 
@@ -562,7 +562,7 @@ Funktionen finansierades av [QWAT](http://qwat.org/)
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Hörnverktyget: fortsätt en linje
-När du redigerar linjesträngar med vertexverktyget och för musen mot den första eller sista vertexen visas en extra markör strax intill ändpunkten. Klicka på markören för att lägga till en vertex i geometrins ände.
+När du redigerar linjesträngar med hörnverktyget och för musen mot den första eller sista hörnet visas en extra markör strax intill ändpunkten. Klicka på markören för att lägga till ett hörn i geometrins ände.
 
 ![bild92](images/entries/b355e0701d6b395d25a965cc7d31b9f8acce49d7.gif)
 
@@ -570,7 +570,7 @@ Funktionen finansierades av [QWAT](http://qwat.org/)
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Hörnverktyget: stöd för panelen för avancerad digitalisering
-Panelen för avancerad digitalisering fungerar nu även med vertexverktyget. Du kan ange koordinater för nya eller befintliga vertexar i panelen, precis som med andra digitaliseringsverktyg.
+Panelen för avancerad digitalisering fungerar nu även med hörnverktyget. Du kan ange koordinater för nya eller befintliga hörn i panelen, precis som med andra digitaliseringsverktyg.
 
 ![bild93](images/entries/297f18356a626066332b4c28e13ce4c94bb70166.gif)
 
@@ -624,7 +624,7 @@ Funktionen utvecklades av [Alessandro Pasotti](https://www.itopen.it)
 Vi har tagit bort verktyget OSM Downloader som fanns i QGIS 2.x. Vi rekommenderar att du i stället använder insticksmodulen QuickOSM, som har anpassats till QGIS 3.0.
 ## Formulär och komponenter
 ### Funktion: Styr etiketter för enskilda redigeringswidgetar
-I dra-och-släpp-redigeraren kan du dubbelklicka på ett objekt för att styra om dess etikett ska visas.
+I redigeraren för dra och släpp kan du dubbelklicka på ett objekt för att styra om dess etikett ska visas.
 
 Funktionen utvecklades av Matthias Kuhn
 ### Funktion: Konfigurera knapparna för att länka och avlänka objekt i relationsredigeraren
@@ -661,7 +661,7 @@ Den används nu som sökkomponent för textfält. Du ser den i bläddrarfönstre
 Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
-### Funktion: Kortkommandon för att zooma till och blinka med objekt i formulärmarkeringen
+### Funktion: Kortkommandon för att zooma till och blinka till objekt i formulärmarkeringen
 Gör det mycket snabbt att navigera till och identifiera objekt som matchar kriterierna i formuläret
 
 Funktionen finansierades av [North Road](https://north-road.com/)
@@ -717,7 +717,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Fler datadefinierbara reglage
 **Ram- och bakgrundsfärger** för element. Datadefinierade **SVG-färger och konturbredd för bildelement i kartutläggaren**, särskilt användbart för norrpilar. Datadefinierade **titlar och kolumnantal för teckenförklaringar**. Datadefinierade **färger och linjebredd för skalstockar**.
 
-Funktionen finansierades av QGIS bidragsprogram
+Funktionen finansierades av bidragsprogrammet för QGIS
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Ombyggd kartlayout
@@ -752,7 +752,7 @@ Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Välj förenklingsmetod i förenklingsverktyget
-Nu kan användaren välja metod när algoritmen för att förenkla geometrier körs. Alternativen är den befintliga avståndsbaserade algoritmen (Douglas–Peucker), den areabaserade algoritmen (Visvalingam) och snäppning till rutnät.
+Nu kan användaren välja metod när algoritmen för att förenkla geometrier körs. Alternativen är den befintliga avståndsbaserade algoritmen (Douglas–Peucker), den areabaserade algoritmen (Visvalingam) och snäppninging till rutnät.
 
 I synnerhet Visvalingams metod ger ofta en mer kartografiskt tilltalande förenkling än de vanliga avståndsbaserade metoderna.
 
@@ -785,7 +785,7 @@ Algoritmerna kan nu användas i skript, modeller och batchbearbetning.
 
 Funktionen utvecklades av Alexander Bruy
 ### Funktion: Ny algoritm för att extrahera specifika noder
-Algoritmen gör det möjligt att extrahera specifika noder från geometrier.
+Algoritmen gör det möjligt att extrahera specifika noder från geometrier. Du kan till exempel extrahera den första eller sista noden i geometrin.
 
 Algoritmen tar emot en kommaseparerad lista med nodindex, där 0 anger den första noden, 1 den andra och så vidare. Negativa index används för att extrahera noder från slutet av geometrin. Exempelvis anger -1 den sista noden och -2 den näst sista.
 
@@ -859,7 +859,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Algoritm för att skapa attributindex
 Gör det möjligt att skapa ett index för ett attribut i ett lager för snabbare attributbaserad filtrering
 
-Stödet beror på lagrets underliggande dataleverantör
+Stödet beror på lagrets underliggande datakälla
 
 Funktionen finansierades av [North Road](https://north-road.com/)
 
@@ -871,7 +871,7 @@ Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Ny allmän algoritm för grundläggande fältstatistik
-Ersätter de befintliga algoritmerna för grundläggande statistik för numeriska fält och strängfält samt lägger till stöd för datum-, tids- och datum/tid-fält.
+Ersätter de befintliga algoritmerna för grundläggande statistik för numeriska fält och strängfält och lägger till stöd för datum-, tids- och datum/tid-fält.
 
 En enda gemensam algoritm gör modellerna flexiblare när fälttypen inte är känd i förväg.
 
@@ -882,7 +882,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
-### Funktion: Ny algoritm för att räta upp geometrier
+### Funktion: Ny algoritm för att ortogonalisera geometrier
 Lägger till en algoritm som försöker göra vinklar i geometrier räta eller räta ut dem till raka linjer
 
 Funktionen finansierades av [North Road](https://north-road.com/)
@@ -944,8 +944,8 @@ En ny algoritm har lagts till i bearbetningsverktygen som returnerar antal och a
 ![bild107](images/entries/096af77b050265c85d7ee203c2ab4d974b8be126.jpg.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Funktion: Ta bort TauDEM-leverantören från bearbetningens kärna
-Vi har tagit bort TauDEM-leverantören från bearbetningsverktygen.
+### Funktion: Ta bort datakällan TauDEM från bearbetningens kärna
+Vi har tagit bort datakällan TauDEM från bearbetningsverktygen.
 
 ![bild108](images/entries/c48a25965a147b866502d10771bea3e831a4d28e.jpeg.400x300_q85_crop.webp)
 ### Funktion: Hämta en fil från bearbetningsverktygen
@@ -953,7 +953,7 @@ Hämta en fil från bearbetningsverktygen. Fråga ett fjärr-API efter GeoJSON
 
 Funktionen utvecklades av [Etienne Trimaille](https://github.com/Gustry)
 ### Funktion: Optimerad algoritm för punkter längs geometri
-Hanterar även polygongeometrier och null-geometrier samt registrerar den ursprungliga linjens vinkel tillsammans med avståndet för varje punkt.
+Hanterar även polygongeometrier och NULL-geometrier samt registrerar den ursprungliga linjens vinkel tillsammans med avståndet för varje punkt.
 
 ![bild109](images/entries/9b24dc337e4896a8be9b0e651e32b3dc9cb11593.png.400x300_q85_crop.webp)
 
@@ -1001,7 +1001,7 @@ Funktionen utvecklades av [Alessandro Pasotti](https://www.itopen.it)
 - Bearbetningsverktygen använder GPKG som standard
 - Spara som använder GPKG som standard
 - Skapa nytt lager använder GPKG som standard
-- Importera lager genom att dra dem från webbläsaren
+- Importera lager genom att dra dem från bläddraren
 
 Funktionen utvecklades av Alessandro Pasotti
 ### Funktion: Stöd för alla rasterformat som GDAL kan skriva i dialogrutan Spara som för rasterlager
@@ -1015,7 +1015,7 @@ Funktionen finansierades av [QWAT group, http://www.imhere-asia.com/](http://www
 
 Funktionen utvecklades av Mathieu Pellerin, Alexander Bury och Paul Blottiere
 ### Funktion: Hantering av unikhets- och icke-NULL-begränsningar
-Unikhets- och icke-NULL-begränsningar hos leverantören identifieras automatiskt för PostgreSQL, SpatiaLite och OGR.
+Unikhets- och icke-NULL-begränsningar i datakällan identifieras automatiskt för PostgreSQL, SpatiaLite och OGR.
 
 Unikhets- och icke-NULL-begränsningar på klientsidan kan anges i QGIS.
 
@@ -1036,11 +1036,11 @@ Det finns också Python-bindningar så att du kan lägga till GeoServer-lager i 
 Funktionen finansierades av [WorldBank/GFDRR](https://www.gfdrr.org)
 
 Funktionen utvecklades av [Kartoza](http://kartoza.com)
-### Funktion: Identifiera bokstavliga standardvärden för SpatiaLite-leverantören
+### Funktion: Identifiera bokstavliga standardvärden för SpatiaLite-datakällan
 Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
-### Funktion: Stöd för att skapa attributindex i SpatiaLite-leverantören
+### Funktion: Stöd för att skapa attributindex i SpatiaLite-datakällan
 Gör det möjligt att skapa attributindex för SpatiaLite-lager
 
 Funktionen finansierades av [North Road](https://north-road.com/)
@@ -1050,7 +1050,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 Stöds av PostgreSQL och SpatiaLite
 
 Funktionen utvecklades av Patrick Valsecchi
-### Funktion: Stöd för HStore i PostGIS-dataleverantören
+### Funktion: Stöd för HStore i PostGIS-datakällan
 ### Funktion: Identifiera automatiskt relationer i PostgreSQL
 Funktionen utvecklades av Patrick Valsecchi
 ### Funktion: Databeroenden mellan lager
@@ -1099,7 +1099,7 @@ Infrastrukturarbete
 - Bygg en plattform för att kontrollera OGC-överensstämmelse och integrera den i en plattform för kontinuerlig integration. Rapporter om överensstämmelse publiceras nu på tests.qgis.org
 - Lägg till enhetstester … och ännu fler enhetstester
 - Belasta QGIS Server för att upptäcka säkerhetsbrister (SQL-injektioner och andra skadliga angrepp)
-- Börja profilera och mäta prestanda. Det här arbetet behöver fortfarande mer omsorg och finansiering för att slutföras
+- Börja profilera och mäta prestanda. Det här arbetet behöver fortfarande ytterligare arbete och finansiering för att slutföras
 
 En presentation hölls på FOSS4G-EU i juli
 
@@ -1124,7 +1124,7 @@ Funktionen utvecklades av Matthias Kuhn
 ### Funktion: GDALTools har flyttats till bearbetningsverktygen
 Insticksmodulen GDALTools har tagits bort.
 
-Alla funktioner som tidigare fanns i insticksmodulen GDALTools har flyttats till QGIS bearbetningsramverk. Verktygen kan nu användas i skript och modeller och köras i batcher. Algoritmerna har också uppdaterats med nya parametrar från de senaste GDAL-versionerna. Gränssnittet har förbättrats genom att fler avancerade parametrar, som skapandealternativ och inställningar för NODATA-värden, har gjorts tillgängliga.
+Alla funktioner som tidigare fanns i insticksmodulen GDALTools har flyttats till bearbetningsramverket i QGIS. Verktygen kan nu användas i skript och modeller och batchbearbetas. Algoritmerna har också uppdaterats med nya parametrar från de senaste GDAL-versionerna. Gränssnittet har förbättrats genom att fler avancerade parametrar, som skapandealternativ och inställningar för NODATA-värden, har gjorts tillgängliga.
 
 ![bild118](images/entries/ee1c51737225b6dac80a044f272319534fee2832.png.400x300_q85_crop.webp)
 
@@ -1168,7 +1168,7 @@ Funktionen utvecklades av Matthias, Nyall och andra
 ### Funktion: Uppgiftshanterare
 Inför ett ramverk för att skapa bakgrundsuppgifter som hanteras av en central hanterare
 
-Nya klasser: QgsTask är ett gränssnitt för långvariga bakgrundsuppgifter. QgsTaskManager hanterar grupper av uppgifter och finns också som en medlem i QgsApplication för att följa uppgifter i hela programmet
+Nya klasser: QgsTask är ett gränssnitt för långvariga bakgrundsuppgifter. QgsTaskManager hanterar grupper av uppgifter och finns också som en medlem av QgsApplication för att följa uppgifter i hela programmet
 
 Lägg till den enkla Python-metoden QgsTask.fromFunction för att skapa uppgifter från en funktion utan att behöva skapa en QgsTask-underklass
 
@@ -1192,11 +1192,11 @@ Underuppgifter kan själva ha underuppgifter.
 
 Ändringen är avsedd att göra det möjligt att översätta bearbetningsalgoritmer och modellalgoritmer direkt till uppgiftshanterarens arkitektur.
 
-Funktionen finansierades av QGIS bidragsprogram
+Funktionen finansierades av bidragsprogrammet för QGIS
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: API för att dra och släppa egna bläddrarobjekt
-Implementeringar av QgsDataItem kan tillhandahålla hasDragEnabled(), mimeUri() och en implementering av QgsCustomDropHandler för att hantera släpp av egna objekt.
+Implementeringar av QgsDataItem kan tillhandahålla hasDragEnabled(), mimeUri() och en implementering av QgsCustomDropHandler för att hantera när egna objekt släpps.
 
 Funktionen utvecklades av Martin Dobias
 

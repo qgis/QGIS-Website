@@ -18,7 +18,7 @@ Utgivningsdatum: 2013-09-09
 För snabb åtkomst till verktygen för geobearbetning startar du Processing Commander (Ctrl + Alt + M) och börjar skriva namnet på verktyget du söker. Commander visar tillgängliga alternativ och startar det du väljer. Du slipper leta efter verktyg i menyerna och får dem direkt till hands.
 
 ![bild1](images/processing_commander_2.png)
-### Funktion: Förbättringar av värmekartans insticksmoduler
+### Funktion: Förbättringar av insticksmodulen för värmekartor
 Insticksmodulen för värmekartor har fått många förbättringar och optimeringar som gör att värmekartorna skapas mycket snabbare. Dessutom kan du nu välja vilken kärnfunktion som används för att skapa värmekartan.
 
 ![bild2](images/Selection_027.png)
@@ -26,8 +26,8 @@ Insticksmodulen för värmekartor har fått många förbättringar och optimerin
 Projektet SEXTANTE har porterats till QGIS och införlivats som en kärnfunktion. SEXTANTE har bytt namn till ”Processing” och har fått en ny meny i QGIS med tillgång till en omfattande verktygslåda för rumslig analys. Verktygslådan har ett mycket omfattande funktionsutbud med ett programmeringsgränssnitt i Python som gör det enkelt att lägga till verktyg och anslutningar till analysfunktioner i populära verktyg med öppen källkod som GRASS, OTB och SAGA.
 
 ![bild3](images/Selection_028.png)
-### Funktion: Bearbetningsmodellör
-En av de stora fördelarna med det nya bearbetningsramverket är att verktygen kan kombineras grafiskt. Med **Processing Modeller** kan du bygga upp komplexa analyser av en serie små moduler med var sin uppgift. Du kan spara modellerna och använda dem som byggstenar i ännu mer komplexa modeller. Mycket kraft har byggts in direkt och det är enkelt att använda!
+### Funktion: Grafisk modellerare för bearbetning
+En av de stora fördelarna med det nya bearbetningsramverket är att verktygen kan kombineras grafiskt. Med **den grafiska modelleraren för bearbetning** kan du bygga upp komplexa analyser av en serie små moduler med var sin uppgift. Du kan spara modellerna och använda dem som byggstenar i ännu mer komplexa modeller. Mycket kraft har byggts in direkt och det är enkelt att använda!
 
 ![bild4](images/Processing_modeler_029.png)
 ## Program- och projektalternativ
@@ -52,7 +52,7 @@ Du kan nu konfigurera en lista med skalor för programmet och vid behov åsidos�
 - Välj att `lägga till en katalog` direkt i `Favoriter` via filbläddraren
 - Ny katalog `/Volumes` på Mac (dold katalog för åtkomst till externa enheter)
 - Ny grupp `OWS` (samling av tillgängliga kartserveranslutningar)
-- Öppna en andra webbläsare (`Visa -> Paneler -> Webbläsare (2)`) för att dra och släppa mellan webbläsarpanelerna
+- Öppna en andra webbläsarpanel (`Visa -> Paneler -> Webbläsare (2)`) för att dra och släppa mellan webbläsarpanelerna
 - Ikonerna sorteras nu efter typ av objektgrupp (filsystem, databaser, kartservrar)
 - Lagrets `Egenskaper` har nu en tydligare visuell layout
 
@@ -66,9 +66,9 @@ Systemet för rasterdataleverantörer har gjorts om helt. En av de bästa nya fu
 QGIS 2.0 har nu stöd för Oracle Spatial.
 
 ![bild10](images/oracle.png)
-### Funktion: Ny leverantör för Web Coverage Service
+### Funktion: Datakälla för Web Coverage Service
 QGIS har nu inbyggt stöd för lager från Web Coverage Service. Du lägger till WCS på ungefär samma sätt som ett WMS- eller WFS-lager.
-### Funktion: Raster använder som standard kumulativ beskärning vid 2 procent
+### Funktion: Raster använder som standard kumulativ klippning vid 2 procent
 Många rasterbilder har ett stort antal avvikande värden som får bilderna att se urblekta ut. QGIS 2.0 ger mycket finare kontroll över hur raster renderas, bland annat genom att som standard använda kumulativ beskärning vid 2 och 98 procent när bildens färgrymd bestäms. Bilden visar QGIS 1.8 (vänster) och QGIS 2.0 (höger) när samma bild renderas med standardinställningarna.
 
 ![bild11](images/Selection_023.png)
@@ -100,8 +100,8 @@ Exempel på egenskaper som kan kopplas till uttryck:
 - Buffertstorlek
 
 ![bild16](images/2013-09-05_09_44_59-qgis-dev-bin.png)
-### Funktion: Äldre etikettmotor utfasad
-Den äldre etiketteringsmotorn som fanns i QGIS 1.8 och tidigare avråds nu från att användas och är utfasad, men har inte tagits bort. Det gör att användare kan flytta befintliga projekt från den gamla till den nya etiketteringsmotorn.
+### Funktion: Den äldre etikettmotorn utfasad
+Den äldre etikettmotorn i QGIS 1.8 och tidigare är nu utfasad och bör inte användas, men har inte tagits bort. Det gör att användare kan flytta befintliga projekt från den gamla till den nya etiketteringsmotorn.
 
 Följande riktlinjer gäller när den äldre etikettmotorn används i QGIS 2.0:
 - Fliken för den utfasade etikettmotorn tas bort från vektorlagrets egenskapsdialogruta för nya projekt och för äldre öppnade projekt som inte använder den motorn.
@@ -113,14 +113,14 @@ Fliken för den utfasade etikettmotorn kan aktiveras och inaktiveras för det ak
     # or
     >>> QgsProject.instance().removeEntry('DeprecatedLabels', '/')
     
-**OBS** Det är *mycket sannolikt* att den utfasade etiketteringsmotorn tas bort helt före nästa stabila version av QGIS. Flytta äldre projekt till den nya motorn.
+**OBS** Det är *mycket sannolikt* att den utfasade etikettmotorn tas bort helt före nästa stabila version av QGIS. Flytta äldre projekt till den nya motorn.
 
 ![bild17](images/changelog-2.0_labels-deprecated.png)
 ## Lagerpanelen
 ### Funktion: Visuell återkoppling och alternativ i teckenförklaringen
 - Totalt antal objekt i lagret och antal per symbol
 - Vektorlager i redigeringsläge har nu en röd penna som visar att det finns ändringar som ännu inte sparats
-- Det aktiva lagret är nu understruket så att det syns vid flerlagerurval eller när inget lager är markerat
+- Det aktiva lagret är nu understruket så att det syns vid markering av flera lager eller när inget lager är markerat
 - Om du klickar på ett tomt område utanför listposterna avmarkeras valet
 - `Högerklick` behandlas nu som `vänsterklick` innan snabbmenyn visas, så att det räcker med ett klick i stället för två
 - Grupper och lager kan visas med fetstil
@@ -141,7 +141,7 @@ Du kan nu placera HTML-element på kartan.
 
 ![bild21](images/Composer_1_006.png)
 ### Funktion: Stöd för flera sidor
-Ett enda utskriftslayoutfönster kan nu innehålla flera sidor.
+Ett utskriftslayoutfönster kan nu innehålla flera sidor.
 
 ![bild22](images/2013-09-08_22_31_33-Composer_1.png)
 ### Funktion: Uttryck i layoutetiketter
@@ -201,7 +201,7 @@ Följande förbättringar har gjorts i hanteringen av utskriftslayouter:
 ![bild31](images/changelog-2.0_composer-mngmnt.png)
 ## Insticksmoduler
 ### Funktion: Ombyggd hantering av insticksmoduler
-I QGIS 1.x var hanteringen av insticksmoduler något förvirrande med två gränssnitt, ett för redan installerade program och ett för att hämta Python-insticksmoduler från ett externt förråd. I QGIS 2.0 inför vi **en ny, gemensam hanterare för insticksmoduler** där du kan hämta, aktivera, inaktivera och allmänt hantera dina insticksmoduler på ett ställe. Dessutom har gränssnittet fått fina sidoflikar och lättigenkännliga ikoner!
+I QGIS 1.x var hanteringen av insticksmoduler något förvirrande med två gränssnitt, ett för redan installerade insticksmoduler och ett för att hämta Python-insticksmoduler från ett externt förråd. I QGIS 2.0 inför vi **en ny, gemensam hanterare för insticksmoduler** där du kan hämta, aktivera, inaktivera och allmänt hantera dina insticksmoduler på ett ställe. Dessutom har gränssnittet fått fina sidoflikar och lättigenkännliga ikoner!
 
 ![bild32](images/Plugin_Manager_024.png)
 ## Programmerbarhet
@@ -289,7 +289,7 @@ Vi har standardiserat flikarnas layout och infört hopfällbara grupprutor i må
 Ofta vill vi informera dig om något utan att avbryta ditt arbete eller vara i vägen. Med det nya aviseringssystemet kan QGIS visa viktig information i ett gult meddelandefält överst på kartduken. Du behöver inte hantera meddelandet direkt om du är upptagen med något annat. Programmerare kan också skapa sådana aviseringar, till exempel från en insticksmodul, med vårt Python-API.
 
 ![bild49](images/Selection_030.png)
-### Funktion: Eget programtypsnitt och Qt-stilmall
+### Funktion: Eget teckensnitt för programmet och Qt-stilmall
 Du kan nu ange systemteckensnittet som används i programmets gränssnitt. En insticksmodul i C++ eller Python som är underordnad QGIS grafiska program eller har kopierat eller tillämpat programmets grafiska stilmall kan ärva dess stil. Det är användbart för att rätta gränssnittsproblem på olika plattformar och när du använder egna Qt-komponenter för QGIS, som `QgsCollapsibleGroupBox`.
 
 Den genererade stilmallen för QGIS grafiska program på den aktuella plattformen kan nås efter start med följande kommando i PyQGIS:
@@ -305,7 +305,7 @@ Alla färgväljarknappar i gränssnittet har uppdaterats så att de visuellt vis
 I QGIS 2.0 kan du lägga till SVG-annoteringar på kartan, antingen förankrade på en viss plats eller relativt placerade över kartduken.
 
 ![bild52](images/Screen_Shot_2013-09-14_at_9.39.11_AM.png)
-### Funktion: Formulärbyggare med dra och släpp
+### Funktion: Skapa formulär genom att dra och släppa
 QGIS 2.0 har ett nytt system för att skapa formulär för datainmatning. Med formulärredigeraren kan du dra och släppa fält och skapa tydliga formulär med flikar som samlar relaterade fält. Nu är det mycket enklare att styra hur användarna matar in data.
 
 ![bild53](images/Screen_Shot_2013-09-14_at_2.17.27_PM.png)

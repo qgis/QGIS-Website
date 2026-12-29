@@ -51,7 +51,7 @@ As all GRASS commands can be run from the command line, all the commands that we
 Overall QGIS, together with the GRASS plugin, provided a great experience and a great final outcome for the council doing their own bushfire hazard mapping. The GRASS plugin provides a very easy to use interface to GRASS through QGIS. As QGIS is able to open the GRASS raster format natively, integration is very seamless and maps can be made with ease.
 
 The project won an encouragement award at the Queensland Planning Institute of Australia state planning awards in 2010 \[2\]
-## References
+## Αναφορές
 - \[1\] <http://www.emergency.qld.gov.au/publications/spp/>
 - \[2\] <http://digital.crowtherblayne.com.au/default.aspx?xml=crowther_pia.xml>
 
