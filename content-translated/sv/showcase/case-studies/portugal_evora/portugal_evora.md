@@ -13,7 +13,7 @@ Jag började använda båda programmen direkt efter kursen. Jag gjorde allt nytt
 
 ![Miljöns lämplighet för spansk desman (Galemys pyrenaicus) tillsammans med punkter för förekomst, frånvaro och slumpmässigt valda platser i norra Katalonien (Spanien).](./images/portugal_evora2.png)
 ## Slutsats
-Bytet till QGIS och GRASS gav mig sammanfattningsvis bara fördelar. Nu kan jag arbeta fritt på jobbet, hemma och på min bärbara dator när jag är på resande fot, utan att bekymra mig om programlicenser eller byten av institution. Program med öppen källkod täcker alla mina forskningsbehov och ger mig den frihet jag längtade efter.
+Sammantaget har bytet till QGIS och GRASS bara gett fördelar. Nu kan jag arbeta fritt på jobbet, hemma och på den bärbara datorn på resande fot utan att oroa mig för licenser eller institutionsbyten. Program med öppen källkod täcker alla mina forskningsbehov och ger mig den frihet jag längtat efter.
 ## Referenser
 - \[1\] Barbosa A.M., Fontaneto D., Marini L. & Pautasso M. (2010) Is the human population a large-scale indicator of the species richness of ground beetles? Animal Conservation, early view. doi: 10.1111/j.1469-1795.2010.00363.x.
 - \[2\] Fontaneto D., Barbosa A.M., Pautasso M. & Segers H. (submitted) The \'rotiferologist\' effect and the drivers of species richness in rotifers.
@@ -23,7 +23,7 @@ Bytet till QGIS och GRASS gav mig sammanfattningsvis bara fördelar. Nu kan jag 
 - \[6\] Real R., A. M. Barbosa, A. Rodríguez, F. J. García, J. M. Vargas, L. J. Palomo & M. Delibes, 2008. Conservation biogeography of ecologically-interacting species: the case of the Iberian lynx and the European rabbit. Diversity and Distributions, 15: 390--400. doi: 10.1111/j.1472-4642.2008.00546.x.
 - \[7\] Barbosa, A.M. & Real, R. (in press) Favourable areas for expansion and reintroduction of Iberian lynx accounting for distribution trends and genetic diversity of the European rabbit. Wildlife Biology in Practice.\"
 
-## Skapare
+## Författare
 ![A Márcia Barbosa](./images/portugal_evoraaut.png){.align-left height="200px"}
 
 Artikeln skrevs i juli 2010 av A. Márcia Barbosa. Hon är postdoktoral forskare vid Imperial College London i Storbritannien och University of Évora i Portugal.

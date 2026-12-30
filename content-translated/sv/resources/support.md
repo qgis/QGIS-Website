@@ -55,7 +55,7 @@ För att använda IRC installerar du en IRC-klient och ansluter till irc://irc.l
 ### Facebook
 För Facebook-användare finns en engelskspråkig global grupp för QGIS-användare på https://www.facebook.com/groups/qgiscommunityofficialvirtualgroup
 ## Användargrupper
-Lokala QGIS-användargrupper är bra ställen att träffa andra användare.
+Lokala QGIS-användargrupper är ett utmärkt sätt att träffa andra användare.
 
 Läs mer om lokala användargrupper på sidan [Användargrupper]({{< ref "community/groups" >}}).
 ## Rapportering av säkerhetsbrister

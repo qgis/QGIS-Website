@@ -16,11 +16,11 @@ Utgivningsdatum: 2014-02-22
 
 När nya funktioner läggs till i programvara kan också nya fel uppstå. Om du stöter på problem med denna utgåva kan du registrera dem [i QGIS felrapporteringssystem](http://hub.qgis.org).
 
-Vi vill tacka utvecklare, dokumentationsskribenter, testare och alla andra som frivilligt lägger ned tid och arbete eller finansierar sådana insatser.
+Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla andra som frivilligt lägger ned tid och arbete, eller finansierar andras arbete.
 
 Vi i QGIS-gemenskapen hoppas att du uppskattar utgåvan! Om du vill bidra med tid, pengar eller på annat sätt hjälpa till att göra QGIS ännu bättre, besök gärna [qgis.org](https://qgis.org) och hjälp till!
 
-Slutligen vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
+Till sist vill vi tacka våra officiella sponsorer för det ovärderliga ekonomiska stöd de ger projektet:
 - GULDsponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
 - SILVERsponsor: [G.A.I.A. mbH, Tyskland](http://www.gaia-mbh.de/)
 - Silversponsor: [Förbundslandet Vorarlberg, Österrike](http://www.vorarlberg.at/)
@@ -42,7 +42,7 @@ För alla sjöfarare går det nu att mäta avstånd i nautiska mil. Aktivera det
 I denna utgåva går det att definiera 1:n-relationer. Relationerna definieras i dialogrutan för projektegenskaper. När det finns relationer för ett lager visas de relaterade entiteterna i en ny gränssnittskomponent i formulärvyn, till exempel när du identifierar ett objekt och öppnar dess formulär. Det är ett kraftfullt sätt att exempelvis visa inspektionshistoriken för en ledningssträcka eller ett vägavsnitt. Läs mer om relationsstödet [här](http://blog.vitu.ch/10112013-1201/qgis-relations).
 
 ![bild2](images/entries/0e5e0d1b9dfafe9d64dd5b79866877980f03d099.webp)
-### Funktion: Verktyg för DXF-export
+### Funktion: DXF-exportverktyg
 Ett nytt verktyg för att exportera DXF-filer har lagts till på menyn `Projekt`
 
 ![bild3](images/entries/452e7692b5b8d2704b4d31067265eb71986d969f.webp)
@@ -50,34 +50,34 @@ Ett nytt verktyg för att exportera DXF-filer har lagts till på menyn `Projekt`
 Det är vanligt i GIS att göra ett delurval och sedan skapa ett nytt lager från urvalet. I QGIS kan du redan använda `spara urval som` för att spara ett lager från ditt urval. Nu kan du även skapa en ny fil eller ett minneslager från innehållet i urklipp. Markera några objekt, kopiera dem till urklipp och välj sedan `Redigera -> Klistra in objekt som` och antingen `Nytt vektorlager` eller `Nytt minneslager` i undermenyn. Det fina med den nya funktionen är att du också kan klistra in objekt i Well Known Text-format (WKT) från en annan app som ett nytt lager i QGIS.
 
 ![bild4](images/entries/636db14446809f9e284013113a7b881868591ed3.webp)
-### Funktion: WMS-teckenförklaring i innehållsförteckningen och utskriftslayouten
+### Funktion: WMS-teckenförklaring i lagerlistan och kartkomponeringen
 Före QGIS 2.2 kunde WMS-datakällan inte visa någon teckenförklaring i lagerlistan. Inte heller i kartutläggaren kunde någon teckenförklaring visas. QGIS 2.2 löser båda problemen.
 
 Om du klickar på lagrets teckenförklaring öppnas en ram med teckenförklaringen i full upplösning. Den visar sammanhangsberoende information utifrån aktuell skala. WMS-teckenförklaringen visas bara om WMS-servern stöder GetLegendGraphic. Upplösningen kan ändras i alternativen för kartvy och teckenförklaring.
 
 ![bild5](images/entries/6e7cd4849824a802558c0e029f605145d5c885aa.webp)
 ## Digitalisering
-### Funktion: Digitaliseringsverktyg för att fylla ringar
+### Funktion: Verktyg för att fylla ringar vid digitalisering
 Det nya verktyget skär ut hål i polygoner och fyller dem automatiskt med nya objekt. Om du håller ned `Ctrl` när du slutför objektet hämtas attributen från det överordnade objektet.
 
 ![bild6](images/entries/a8c671765578b660cb5d33cca51efa66ecdb17a4.webp)
 ## Allmänt
-### Funktion: Spara senaste uttrycken
-Uttrycksbyggaren minns nu de 20 senast använda uttrycken.
+### Funktion: Senaste uttrycken sparas
+Uttrycksbyggaren kommer nu ihåg de 20 senast använda uttrycken.
 
 ![bild7](images/entries/90a6b4d181fb2dc7699402d17c1f31522c4f3409.webp)
 ### Funktion: Klistra in WKT från urklipp
 QGIS kan nu klistra in och skapa ett nytt objekt utifrån WKT i urklipp. Kopiera helt enkelt WKT och klistra in det i ett redigerbart lager. Du kan också skapa ett nytt lager genom att välja `Redigera -> Klistra in som -> Nytt minneslager`
-## Kartlayout
-### Funktion: Förbättrad zebrarand runt kartan
+## Kartkomposition
+### Funktion: Förbättrade zebraramar för kartor
 Du kan nu ange färgerna för kartobjektets `Zebra`-ram i utskriftslayouten.
 
 ![bild8](images/entries/682c36e3ac96b491e2e0a99a7ff9d94b9e0dc4e5.webp)
 ### Funktion: Stöd för rotation av element
-Alla typer av element i kartutläggaren kan nu roteras, däribland skalstockar, tabeller och teckenförklaringar. Du kan till exempel rotera en etikett i layouten så att den passar bättre i sidlayouten, som i bilden. Storleksändring av roterade element har också förbättrats.
+Alla typer av element i kartkomponeringen kan nu roteras, inklusive skalstockar, tabeller och teckenförklaringar. Du kan exempelvis rotera en etikett i kompositionen så att den passar bättre i sidlayouten, som på bilden. Även storleksändring av roterade element har förbättrats.
 
 ![bild9](images/entries/700e0999552bc2e2bb2cef86ed14240b05f1da4e.webp)
-### Funktion: Skala i utskriftslayouten och förbättrade linjaler
+### Funktion: Skala för kartkomponeringen och förbättrade linjaler
 Linjalerna har fått ett förbättrat utseende med justerad skalningslogik för skalor, finare gradering och roterad text på de lodräta linjalerna. Det finns också en ny åtgärd i kartutläggaren för att dölja och visa linjalerna. Med det nya verktyget `Zooma till 100%` i verktygsfältet kan du snabbt visa sidan i skala 1:1. Du kan nu också snabbt ändra sidskalan med en ny kombinationsruta i statusfältet. En ny indikator visar markörens exakta pixelposition. Knapparna `Stäng` och `Hjälp` har tagits bort från nederkanten av kartutläggarens fönster för att ge layoutarbetet så mycket skärmutrymme som möjligt.
 
 ![bild10](images/entries/8b148acf4ef24204b42f14ee7cec43d57c87911a.webp)
@@ -151,14 +151,14 @@ Ett exempel kan vara:
 
 ![bild22](images/entries/4c38bdd63e64274d22e6a57a6541920ed47bc4be.webp)
 ### Funktion: Stöd för inre polygonkonturer
-Det finns nu stöd för att begränsa polygonsträck till polygonens insida så att de inte går över i en angränsande polygon.
+Det finns nu stöd för att begränsa polygonernas konturer till insidan så att de inte går över i en angränsande polygon.
 
 Mer information om funktionen finns i [den andra delen av artikeln](http://nyalldawson.net/2014/01/qgis-two-neat-features-in-2-2/).
 
 ![bild23](images/entries/81597f0bc2b848fe39e078a2684c57d44fbda79d.webp)
 ## Användargränssnitt
-### Funktion: Förbättrade egenskapsdialoger
-Huvudmenyerna i alla våra egenskapsdialogrutor har fått ett modernare utseende med en inverterad färg på sidofältet. Ändringen är rent visuell men bör göra det lättare att se var i dialogrutan du befinner dig.
+### Funktion: Förbättrade dialogrutor för egenskaper
+Huvudmenyerna i alla egenskapsdialoger har uppdaterats med ett omvänt färgsatt sidofält. Ändringen är rent visuell men bör göra det lättare att se var i dialogrutan du befinner dig.
 
 ![bild24](images/entries/9d817847f89a3ea7836f86ddff3317040543a78f.webp)
 ### Funktion: Förbättrad uttrycksdialog

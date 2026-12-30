@@ -115,7 +115,7 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 
 {{<rich-content-start themeClass="coloring-1" >}}
 #### Underhåll av den centrala infrastrukturen
-* Den officiella webbplatsen QGIS.org, ett centralt nav för allt som rör QGIS.
+* Den officiella webbplatsen QGIS.org, en central plats för allt som rör QGIS.
 * Vårt system för problemspårning för effektiv rapportering av fel och funktionsförslag.
 * Systemet för kontinuerlig integration säkerställer kodens kvalitet och stabilitet genom automatiserade tester.
 
@@ -127,7 +127,7 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 
 {{<rich-content-start themeClass="coloring-1" >}}
 #### Programvaruutveckling och kvalitetssäkring
-* Kontinuerligt förbättra och paketera QGIS för olika operativsystem, så att det blir tillgängligt för fler användare över hela världen.
+* Förbättra och paketera kontinuerligt QGIS för olika operativsystem så att fler användare världen över får tillgång till det.
 * Åtgärda buggar och andra problem snabbt, vilket förbättrar användarupplevelsen.
 * Hantera pull requests och genomför noggranna kodgranskningar för att säkerställa högsta standard i programutvecklingen.
 
@@ -151,8 +151,8 @@ Vi skulle vilja utöka våra aktiviteter och förbättra kvaliteten på QGIS. Di
 
 {{<rich-content-start themeClass="coloring-1" >}}
 #### Stärka våra volontärer
-* Mentorskap för nya bidragsgivare, främjande av en välkomnande och produktiv gemenskap.
-* Översättning av QGIS till flera språk, vilket gör programvaran verkligt global.
+* Ge nya medverkande mentorskap och främja en välkomnande och produktiv gemenskap.
+* Översätt QGIS till flera språk och gör programvaran tillgänglig världen över.
 * Driva QGIS bidragssystem, som möjliggör koncentrerat arbete med större förbättringar och innovationer som ofta är svåra för frivilliga att genomföra på egen hand.
 
 {{<rich-content-end >}}

@@ -64,7 +64,7 @@ När teamet hade slutfört den första inventeringen överlämnade de projektet 
 </figure>
 
 
-## Skapare
+## Författare
 Giovanni Manghi, fil.kand. i biologi, är delägare och teknikchef på NaturalGIS i Évora, Portugal.
 
 {{<content-end >}}

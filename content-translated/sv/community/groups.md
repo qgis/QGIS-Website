@@ -53,8 +53,8 @@ Varje markerat land har en lokal grupp. Välj en logotyp för att läsa om grupp
 * Sprida information om QGIS genom möten, artiklar i GIS-tidskrifter, sociala medier, GIS-diskussionsforum med mera
 * Samla fallstudier om lokal användning av QGIS
 * Sponsring. Lokala användargrupper uppmuntras att ta ut rimliga årsavgifter utifrån förhållandena i landet. Pengarna kan användas för att utveckla relevanta funktioner, rätta fel eller ge ett bidrag till det internationella QGIS-projektet.
-* Bildande av intressegrupper, till exempel för mätning, stadsplanering eller server- och webbklienter.
-* Start och samordning av programmoduler, till exempel för mätning, stadsplanering eller server- och webbklienter.
+* Bildande av intressegrupper, t.ex. för lantmäteri, stadsplanering eller server- och webbklienter.
+* Initiering och samordning av tillämpningsmoduler, t.ex. för lantmäteri, stadsplanering eller server- och webbklienter.
 * Välja en företrädare som ska vara [röstberättigad QGIS-medlem]({{< ref "/community/organisation#voting-members" >}})
 
 ## Allmänna antaganden och rekommendationer
@@ -64,7 +64,7 @@ Varje markerat land har en lokal grupp. Välj en logotyp för att läsa om grupp
 * Informera det internationella projektet om den lokala verksamheten då och då.
 
 ## Organisation
-Beroende på land kan en mindre juridisk person bildas, till exempel en förening eller en ideell organisation. Beroende på lokal lagstiftning kan det innebära att ni måste hålla föreningsstämma minst en gång om året, publicera en årsberättelse och göra den ekonomiska rapporten tillgänglig för medlemmarna. Ofta behöver ni också ta fram stadgar.
+Beroende på land kan ni bilda en mindre juridisk person, till exempel en förening eller en ideell organisation.
 
 Stadgar för den schweiziska QGIS-användargruppen som exempel:
 * Tyska (original): [https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf](https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf)
@@ -85,7 +85,7 @@ Lycka till med att organisera den lokala användargruppen! Informera det interna
 ### Värdtjänst för underdomän på QGIS.org
 Användargrupper uppmuntras att använda QGIS.org:s officiella grafiska profil och lägga webbplatsen på en underdomän till QGIS.org, till exempel `sweden.qgis.org`. Ni kan använda mallarkivet på [https://github.com/qgis/QGIS-User-Group-Website](https://github.com/qgis/QGIS-User-Group-Website). Då får webbplatsen samma utformning som QGIS huvudsida. Läs noga och följ installationsanvisningarna i arkivet.
 ### Åtkomst för att skicka in nyheter till QGIS News Feed
-Lokala användargrupper kan begära åtkomst till [QGIS nyhetsflöde](https://feed.qgis.org) för att skicka in nyheter, till exempel om evenemang, gräsrotsfinansiering, träffar eller tillkännagivanden. De visas i QGIS nyhetsavsnitt när moderatorerna har godkänt dem. Det är ett bra sätt att dela gruppens aktiviteter med den globala QGIS-gemenskapen.
+Lokala användargrupper kan begära åtkomst till [QGIS nyhetsflöde](https://feed.qgis.org) för att skicka in nyheter.
 ### Mall för lokal landsdomän qgis.xx
 Om ni inte vill använda QGIS.org:s underdomäner kan ni utforma webbplatsen med mallen på [https://github.com/qgis/qgis-template.github.io](https://github.com/qgis/qgis-template.github.io) eller skapa en egen från grunden.
 

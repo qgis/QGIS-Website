@@ -46,25 +46,25 @@ Lär dig att behärska plattformen Mergin Maps för att samla in, dela och hante
 - Datum: september 2024
 
 ### Discover QGIS 3.x - Second Edition
-En arbetsbok för undervisning eller självstudier, uppdaterad till QGIS 3.24+
+En övningsbok för undervisning eller självstudier, uppdaterad till QGIS 3.24+
 - [https://locatepress.com/book/dq32](https://locatepress.com/book/dq32)
 - Författare: Kurt Menke
 - Datum: augusti 2022
 
 ### QGIS for Hydrological Applications - Second Edition
-Recept för avrinningsområdens hydrologi och vattenförvaltning, uppdaterade till QGIS 3.22+
+Recept för avrinningsområdens hydrologi och vattenförvaltning, uppdaterad till QGIS 3.22+
 - [https://locatepress.com/book/hyd2](https://locatepress.com/book/hyd2)
 - Författare: Hans van der Kwast, Kurt Menke
 - Datum: maj 2022
 
 ### Land Use Cover Datasets and Validation Tools. Validation Practices with QGIS
-Introduktion till kartläggning av markanvändning och marktäcke, modellering av förändringar i dem och validering av tillhörande dataset. Boken innehåller praktiska övningar i att validera dataset med QGIS samt en omfattande genomgång av de dataset som finns tillgängliga globalt och på kontinentskala.
+Introduktion till kartläggning av markanvändning och marktäcke, modellering av förändringar i markanvändning och marktäcke samt validering av datamängder för dessa. Boken innehåller praktiska övningar i validering med QGIS och en omfattande genomgång av de datamängder som för närvarande finns globalt och kontinentalt.
 - [https://link.springer.com/book/10.1007/978-3-030-90998-7](https://link.springer.com/book/10.1007/978-3-030-90998-7)
 - Författare: David García-Álvarez, María Teresa Camacho Olmedo, Martin Paegelow, Jean François Mas
 - Datum: juni 2022
 
 ### Introduction to QGIS
-Kom igång med QGIS med denna introduktion som innehåller allt du behöver för att börja.
+Kom igång med QGIS med den här introduktionen som täcker allt du behöver för att börja använda programmet.
 - [https://locatepress.com/book/itq](https://locatepress.com/book/itq)
 - Författare: professor Scott Madry
 - Datum: april 2021
@@ -76,19 +76,19 @@ Recept för avrinningsområdens hydrologi och vattenförvaltning
 - Datum: september 2019
 
 ### Discover QGIS 3.x
-En arbetsbok för undervisning eller självstudier
+En övningsbok för undervisning eller självstudier
 - [https://locatepress.com/dq3](https://locatepress.com/dq3)
 - Författare: Kurt Menke
 - Datum: maj 2019
 
 ### Hands-On Geospatial Analysis with R and QGIS
-Praktiska exempel med verkliga projekt inom GIS, fjärranalys, hantering av geografiska data och analys med programmeringsspråket R
+Praktiska exempel med verkliga projekt inom GIS, fjärranalys, hantering av geospatiala data och analys med programspråket R
 - [https://www.packtpub.com/en-de/product/hands-on-geospatial-analysis-with-r-and-qgis-9781788991674](https://www.packtpub.com/en-de/product/hands-on-geospatial-analysis-with-r-and-qgis-9781788991674)
 - Författare: Shammunul Islam
 - Datum: november 2018
 
 ### Learn QGIS - Fourth Edition
-Lär dig att visa, redigera och analysera geografiska data med QGIS och Python 3
+Lär dig att visa, redigera och analysera geospatiala data med QGIS och Python 3
 - [https://www.packtpub.com/en-de/product/learn-qgis-9781788998864](https://www.packtpub.com/en-de/product/learn-qgis-9781788998864)
 - Författare: Andrew Cutts, Anita Graser
 - Datum: november 2018
@@ -99,67 +99,67 @@ Lär dig att visa, redigera och analysera geografiska data med QGIS och Python 3
 - Datum: februari 2018
 
 ### Open the Door to GIS - Student and Teacher’s Edition
-Open the Door to GIS ger lärare möjlighet att använda QGIS, ett kraftfullt GIS med öppen källkod som kan laddas ned gratis, i undervisningen utan att själva vara experter. Boken rekommenderas för elever mellan 10 och 15 år och finns i både lärar- och elevversion.
+Open the Door to GIS ger lärare möjlighet att använda detta kraftfulla program i undervisningen utan att själva behöva bli experter, med QGIS, ett GIS med öppen källkod som kan hämtas kostnadsfritt. Open the Door to GIS rekommenderas för elever mellan 10 och 15 år och finns i både lärar- och elevutgåva.
 - [https://locatepress.com/odg](https://locatepress.com/odg)
 - Författare: Toni Fisher
 - Datum: maj 2017
 
 ### QGIS Python Programming Cookbook - Second Edition
-Med QGIS 2.18 som utgångspunkt lär boken dig att skriva Python-kod som arbetar med geografiska data för att automatisera geobearbetning i QGIS.
+Med utgångspunkt i QGIS 2.18 lär du dig i den här boken att skriva Python-kod som arbetar med rumsliga data för att automatisera geobearbetningsuppgifter i QGIS.
 - [https://www.packtpub.com/en-de/product/qgis-python-programming-cookbook-second-edition-9781787121102](https://www.packtpub.com/en-de/product/qgis-python-programming-cookbook-second-edition-9781787121102)
 - Författare: Joel Lawhead
 - Datum: mars 2017
 
 ### QGIS:Becoming a GIS Power User
-Lär dig att behärska tekniker för datahantering, visualisering och rumsanalys i QGIS och bli en avancerad GIS-användare
+Behärska tekniker för datahantering, visualisering och rumslig analys i QGIS och bli en avancerad GIS-användare
 - [https://www.packtpub.com/en-de/product/qgisbecoming-a-gis-power-user-9781788299725](https://www.packtpub.com/en-de/product/qgisbecoming-a-gis-power-user-9781788299725)
 - Anita Graser, Ben Mearns, Alex Mandel, Victor Olaya Ferrero, Alexander Bruy
 - Datum: februari 2017
 
 ### Mastering QGIS - Second Edition
-Gå bortom grunderna och utnyttja hela kraften i QGIS med praktiska stegvisa exempel
+Go beyond the basics and unleash the full power of QGIS with practical, step-by-step examples
 - [https://www.packtpub.com/en-de/product/mastering-qgis-9781786463623](https://www.packtpub.com/en-de/product/mastering-qgis-9781786463623)
-- Kurt Menke, GISP med flera
+- Kurt Menke, GISP et al.
 - Datum: september 2016
 
 ### Discover QGIS
-Arbetsboken för GeoAcademys läroplan
+Övningsboken för GeoAcademys läroplan
 - [https://locatepress.com/dqw](https://locatepress.com/dqw)
 - Författare: Kurt Menke
 - Datum: juli 2016
 
 ### QGIS 2 Cookbook
-Bli en avancerad QGIS-användare och lär dig tekniker för datahantering, visualisering och rumsanalys i QGIS
+Bli en avancerad QGIS-användare och behärska tekniker för datahantering, visualisering och rumslig analys i QGIS
 - [https://www.packtpub.com/en-de/product/qgis-2-cookbook-9781783984978](hhttps://www.packtpub.com/en-de/product/qgis-2-cookbook-9781783984978)
 - Författare: Alex Mandel, Anita Graser, Victor Olaya Ferrero, Alexander Bruy
 - Datum: april 2016
 
 ### Learning QGIS - Third Edition
-Använd QGIS för att skapa fina kartor och utföra all geobearbetning du behöver.
+Använd QGIS för att skapa fina kartor och utföra alla geobearbetningsuppgifter du behöver.
 - [https://www.packtpub.com/en-de/product/learning-qgis-third-edition-9781785888151](https://www.packtpub.com/en-de/product/learning-qgis-third-edition-9781785888151)
 - Författare: Anita Graser
 - Datum: mars 2016
 
 ### QGIS Map Design
-Lär dig att använda QGIS för att lyfta dina kartografiska produkter till högsta nivå.
+Lär dig att använda QGIS för att lyfta dina kartografiska produkter till en högre nivå.
 - [http://locatepress.com/qmd](http://locatepress.com/qmd)
 - Författare: Anita Graser och Gretchen N. Peterson
 - Datum: mars 2016
 
 ### QGIS Blueprints
-Utveckla analytiska, platsbaserade webbapplikationer med QGIS
+Utveckla analytiska, platsbaserade webbprogram med QGIS
 - [https://www.packtpub.com/en-de/product/qgis-blueprints-9781785284090](https://www.packtpub.com/en-de/product/qgis-blueprints-9781785284090)
 - Författare: Ben Mearn
 - Datum: september 2015
 
 ### QGIS By Example
-Utnyttja QGIS i verkliga tillämpningar för att bli skicklig på kartografi och GIS-analys
+Utnyttja QGIS i verkliga tillämpningar för att bli en avancerad användare inom kartografi och GIS-analys
 - [https://www.packtpub.com/en-de/product/qgis-by-example-9781782175131](https://www.packtpub.com/en-de/product/qgis-by-example-9781782175131)
 - Författare: Alexander Bruy, Daria Svidzinsk
 - Datum: juni 2015
 
 ### The PyQGIS Programmer’s Guide - Extending QGIS with Python
-Välkommen till PyQGIS, kombinationen av Quantum GIS och Python som utökar och förbättrar dina GIS-verktyg med öppen källkod. Med PyQGIS kan du skriva skript och insticksmoduler för att införa nya funktioner och automatisera uppgifter.
+Välkommen till PyQGIS, en kombination av Quantum GIS och Python som utökar och förbättrar din GIS-verktygslåda med öppen källkod. Med PyQGIS kan du skriva skript och insticksmoduler för att införa nya funktioner och utföra automatiserade uppgifter.
 - [http://locatepress.com/ppg](http://locatepress.com/ppg)
 - Författare: Gary Sherman
 - Datum: april 2014
@@ -172,9 +172,9 @@ Avsedd för QGIS 1.8
 - Författare: Rüdiger Thiede, Tim Sutton, Horst Düster och Marcelle Sutton
 - Datum: maj 2013
 
-## Kinesiska
+## Chinese
 ### QGIS软件与应用教程
-En handledning i QGIS och dess tillämpningar.
+En handledning i QGIS-programvaran och dess användning.
 - [https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=57814](https://www.phei.com.cn/module/goods/wssd_content.jsp?bookid=57814)
 - Författare: Yu Dong, Yunfeng Hu, Na Wang
 - Datum: mars 2021
@@ -196,19 +196,19 @@ En handledning i QGIS och dess tillämpningar.
 - Författare: Yves Auda
 - Datum: september 2025
 
-### Lär dig QGIS med exempel på franska
-Boken behandlar grundläggande arbetsflöden i GIS, från att skapa data till att återge dem kartografiskt, samt grunderna i rumsanalys.
+### Learning QGIS by example in french
+Boken behandlar grundläggande arbetsflöden i GIS, från att skapa data till att återge dem kartografiskt, samt grunderna i rumslig analys.
 - [https://www.amazon.fr/Apprendre-QGIS-par-lexemple-dInformation/dp/1517565766](https://www.amazon.fr/Apprendre-QGIS-par-lexemple-dInformation/dp/1517565766)
 - Författare: Gerard Allali
 - Datum: september 2015
 
 ## Grekiska
-### Introduktion till rasteranalys (Learning QGIS, bok 2)
+### Introduction to Raster Analysis (Learning QGIS Book 2)
 - [https://www.kobo.com/cy/en/ebook/V7poK2Or2za3IqGN-__5ZA](https://www.kobo.com/cy/en/ebook/V7poK2Or2za3IqGN-__5ZA)
 - Författare: Anthony Antoniou
 - Datum: december 2016
 
-### Basic Workbook är en introduktion till QGIS (2.8)
+### Basic Workbook är en introduktion till att lära sig QGIS (2.8).
 - [https://www.kobo.com/cy/en/ebook/ZmcAySXVLjKxvYmZk3eKVQ](https://www.kobo.com/cy/en/ebook/ZmcAySXVLjKxvYmZk3eKVQ)
 - Författare: Anthony Antoniou
 - Datum: mars 2015
@@ -227,14 +227,14 @@ En praktisk vägledning till bearbetning, analys och automatisering av geografis
 
 ## Japanska
 ### Pythonではじめるマップアプリケーションプラグイン
-Insticksmodul för kartapplikationer med Python som utgångspunkt (PDF och tryckt upplaga)
+Map Application Plug-in, Starting With Python (pdf and print)
 - [https://day-journal.com/memo/book-002](https://day-journal.com/memo/book-002)
 - Författare: Yasunori Kirimoto
 - Datum: september 2019
 
 ### 【改訂新版】［オープンデータ＋QGIS］統計・防災・環境情報がひと目でわかる地図の作り方
 - [https://gihyo.jp/book/2019/978-4-297-10317-0](https://gihyo.jp/book/2019/978-4-297-10317-0)
-- Författare: Kosuke ASAHI, Shoichi OTOMO, Takayuki MIZUTANI, Norihiro YAMATE
+- Authors: Kosuke ASAHI, Shoichi OTOMO, Takayuki MIZUTANI, Norihiro YAMATE
 - Datum: december 2018
 
 ### 業務で使う林業QGIS 徹底使いこなしガイド
@@ -273,7 +273,7 @@ Boken består av två huvuddelar. I den första förklaras geografiska informati
 - Författare: Can Ayday, Levent Sabah, Nefise Yaman, Kübra Keser
 - Datum: januari 2016
 
-## Ukrainsk
+## Ukrainska
 ### ARBETSHÄFTE ”ANALYS AV RYMDBILDER I GEOINFORMATIONSSYSTEM” Del 2:
 - [https://api.man.gov.ua/api/assets/man/a0746113-31c9-44d7-b6a1-d819e2e535dd/](https://api.man.gov.ua/api/assets/man/a0746113-31c9-44d7-b6a1-d819e2e535dd/)
 - Författare: С. М. Бабійчук, Т. Л. Кучма, Л. Я. Юрків, О. В. Томченко

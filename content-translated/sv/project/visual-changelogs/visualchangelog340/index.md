@@ -34,7 +34,7 @@ QGIS stöds av givare och stödmedlemmar. En aktuell lista över givare som har 
 
 [Klicka här för att se alla våra stödmedlemmar]({{< ref "/funding/membership/members.md" >}})
 
-QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
+QGIS är fri programvara och du behöver inte betala för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande ger människor möjlighet att skapa ett bättre samhälle för hela mänskligheten.
 ## Kartverktyg
 ### Funktion: Beakta lagrets och projektets höjdsystem i identifieringsresultaten
 Om både vektorlagret och projektet har höjdsystem och dessa skiljer sig åt visas även det transformerade Z-värdet för de identifierade objekten i projektets höjdsystem.
@@ -157,7 +157,7 @@ Användbart för fotografier eller komprimerade raster där ett intervall av fä
 Funktionen finansierades av [Middle Third Geological](https://www.linkedin.com/in/deryk-forster-44a415104/?original_referer=https%3A%2F%2Fwww%2Egoogle%2Ecom%2F&originalSubdomain=au)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
-## Annoteringar
+## Annotationer
 ### Funktion: Uppgradera automatiskt SVG- och textanteckningar till anteckningslagerobjekt när projektet läses in
 Vi har förbättrat arbetsflödet för projekt med äldre anteckningsobjekt. I tidigare QGIS-versioner hade äldre anteckningsobjekt (text, HTML, SVG och formulär) inte flyttats över till det nya ramverket, vilket påverkade arbetsflödena. I 3.40 har vi prioriterat text och SVG, uppdaterat ramverket och lagt till de funktioner som saknades. När äldre projekt läses in konverteras gamla SVG- och textanteckningar nu automatiskt och utan meddelande till de nya objekttyperna bild och rektangulär text.
 - Flera fel har rättats under arbetet och följande funktioner har lagts till:
@@ -428,7 +428,7 @@ Kräver GDAL 3.5 eller senare
 ![](images/entries/e824e2a5aef50de87656d6beced8ea0ae0f60e41.webp)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-## Formulär och komponenter
+## Formulär och widgetar
 ### Funktion: Ändra fältordningen när ett nytt vektorlager skapas
 När ett nytt vektorlager skapas, även ett tillfälligt lager eller ett shp-, gpkg- eller SpatiaLite-lager, går det nu att ändra ordningen på fältdefinitionerna.
 
@@ -533,7 +533,7 @@ När en ICC-profil läses in ser QGIS till att färgmodellen och färgrymden st�
 Funktionen finansierades av Bordeaux Métropole
 
 Funktionen utvecklades av [Julien Cabieces](https://github.com/troopa81)
-## Profildiagram
+## Profilplottar
 ### Funktion: Ändra höjdprofilens namn
 På undermenyn Alternativ i panelen Höjdprofil finns nu alternativet ”Ändra profilnamn”, som gör det möjligt att ändra namnet på profilfönstret.
 
@@ -544,7 +544,7 @@ Funktionen utvecklades av [Simon](https://github.com/Simon-Lopez)
 Om kartan eller lagret har ett konfigurerat vertikalt referenssystem (3D-referenssystem) beaktas det i profildiagrammen.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-## Bläddraren
+## Bläddrare
 ### Funktion: Läs in MVT-lager enbart från stilens webbadress
 Om ett vektorplattelager skapas med en webbadress till en stil men utan datakälla hämtas stilen och datakällorna tas ut ur den.
 
@@ -622,9 +622,9 @@ Funktionen utvecklades av [Till Frankenbach](https://github.com/merydian)
 Som en del av [QEP 227](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/227) har objekten `QgsGeometry` i PyQGIS fått metoderna `as_numpy` och `as_shapely`. De gör det enkelt att konvertera en geometri till en eller flera NumPy-arrayer eller Shapely-objekt för bättre integrering. Observera att biblioteken är valfria beroenden som inte levereras med QGIS.
 
 Funktionen utvecklades av [Till Frankenbach](https://github.com/merydian)
-## Viktiga rättelser
+## Viktiga rättningar
 ### Funktion: Felrättningar av Even Rouault (Spatialys)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Export av GeoPackage till File Geodatabase ger fältet fid typen real, vilket gör att efterföljande vektorkonverteringar misslyckas | [#58690](https://github.com/qgis/QGIS/issues/58690) | [PR #58705](https://github.com/qgis/QGIS/pull/58705) | Ej tillämpligt |
 | I QGIS 3.38.2 tas även alla fält i de återstående attributen bort när ett attribut tas bort från en GDB-fil | [#58669](https://github.com/qgis/QGIS/issues/58669) | [PR #58733](https://github.com/qgis/QGIS/pull/58733) | [PR #58769](https://github.com/qgis/QGIS/pull/58769) |
@@ -640,13 +640,13 @@ Funktionen utvecklades av [Till Frankenbach](https://github.com/merydian)
 | QGIS känner inte igen referenssystemet ”EPSG:3301 - Estonian Coordinate System of 1997” i MapInfo-formaten MID/MIF och TAB | [#58283](https://github.com/qgis/QGIS/issues/58283) | [GDAL PR 10920](https://github.com/OSGeo/gdal/pull/10920) | Ej tillämpligt |
 | Använd inte ordet som inte får användas | Inte rapporterat (annat än via fientliga kanaler) | [PR #59017](https://github.com/qgis/QGIS/pull/59017) | Ej tillämpligt |
 | I QGIS 3.34.4 och 3.38.3 går det inte att ta bort polygonobjekt från ett vektorlager som sparats som KML | [#58780](https://github.com/qgis/QGIS/issues/58780) | [GDAL PR 10991](https://github.com/OSGeo/gdal/pull/10991) | Ej tillämpligt |
-| [BUGFIX] [PostgreSQL] Hantera typen 'name' korrekt | Ej rapporterat | [PR #59147](https://github.com/qgis/QGIS/pull/59147) | Återstår |
+| [BUGFIX] [PostgreSQL] Hantera typen 'name' korrekt | Ej rapporterat | [PR #59147](https://github.com/qgis/QGIS/pull/59147) | Att göra |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Alessandro Pasotti (itOpen / qcooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | QGIS Servers filter fungerar inte som väntat för skärningsfilter | [#58220](https://github.com/qgis/QGIS/issues/58220) | Kan inte återskapa felet |  |
 | [Layout] Atlaslagrets attribut saknas i gruppen ”Fält och värden” i uttrycksbyggaren för fasta tabellobjekt | [#58774](https://github.com/qgis/QGIS/issues/58774) | [PR #58778](https://github.com/qgis/QGIS/pull/58778) | Nej |
@@ -654,23 +654,23 @@ Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 | PostgreSQL-autentiseringen återgår till grundläggande autentisering om ett lager öppnas med ”Kör SQL” från QGIS datapanel | [#58784](https://github.com/qgis/QGIS/issues/58784) | Kan inte återskapa felet |  |
 | QGIS Server: fast bredd på 200 px för teckenförklaringar till kaskadkopplade WMS-lager | [#57422](https://github.com/qgis/QGIS/issues/57422) | [PR #58790](https://github.com/qgis/QGIS/pull/58790) | Nej |
 | Slumpmässiga punkter i polygoner fungerar oväntat | [#58737](https://github.com/qgis/QGIS/issues/58737) | [PR #58815](https://github.com/qgis/QGIS/pull/58815) | Nej |
-| När ett beräknat eller virtuellt fält refererar till likadant namngivna fält i andra lager returneras fel värde | [#49469](https://github.com/qgis/QGIS/issues/49469) | [PR #58819](https://github.com/qgis/QGIS/pull/58819) | Återstår |
+| När ett beräknat eller virtuellt fält refererar till likadant namngivna fält i andra lager returneras fel värde | [#49469](https://github.com/qgis/QGIS/issues/49469) | [PR #58819](https://github.com/qgis/QGIS/pull/58819) | Att göra |
 | QGIS kan inte söka efter PostGIS utanför schemat public | [#58577](https://github.com/qgis/QGIS/issues/58577) | Inget fel (stängt av rapportören) |  |
-| Avancerad digitalisering använder meter i stället för fot när fot är inställt som standardenhet | [#58620](https://github.com/qgis/QGIS/issues/58620) | [PR #58844](https://github.com/qgis/QGIS/pull/58844) | I kö |
+| Avancerad digitalisering använder meter i stället för fot när fot är inställt som standardenhet | [#58620](https://github.com/qgis/QGIS/issues/58620) | [PR #58844](https://github.com/qgis/QGIS/pull/58844) | i kö |
 | Funktionen ”lower” fungerar inte med diakritiska tecken i lagerfiltret | [#58893](https://github.com/qgis/QGIS/issues/58893) | Kan inte återskapa felet |  |
 | Om man tar bort uttrycket i Standardvärde och klickar på ett annat fält i formulärhanteraren kraschar programmet | [#58887](https://github.com/qgis/QGIS/issues/58887) | [PR #58911](https://github.com/qgis/QGIS/pull/58911) | Ej tillämpligt |
-| Om ”Alla övriga värden” tas bort fungerar inte längre den kategoriserade symboliken | [#58875](https://github.com/qgis/QGIS/issues/58875) | [PR #58916](https://github.com/qgis/QGIS/pull/58916) | I kö |
-| SLD, Server – Service=WMS&Request=GetStyles: LabelPlacement/Displacement fungerar inte | [#58862](https://github.com/qgis/QGIS/issues/58862) | [PR #58945](https://github.com/qgis/QGIS/pull/58945) | I kö |
-| När en tabell skapas i MSSQL sätts längden på varchar- och nvarchar-kolumner till 1 oavsett vad som anges i gränssnittet | [#58809](https://github.com/qgis/QGIS/issues/58809) | [PR #58955](https://github.com/qgis/QGIS/pull/58955) | I kö |
+| Om ”Alla övriga värden” tas bort fungerar inte längre den kategoriserade symboliken | [#58875](https://github.com/qgis/QGIS/issues/58875) | [PR #58916](https://github.com/qgis/QGIS/pull/58916) | i kö |
+| SLD, Server – Service=WMS&Request=GetStyles: LabelPlacement/Displacement fungerar inte | [#58862](https://github.com/qgis/QGIS/issues/58862) | [PR #58945](https://github.com/qgis/QGIS/pull/58945) | i kö |
+| När en tabell skapas i MSSQL sätts längden på varchar- och nvarchar-kolumner till 1 oavsett vad som anges i gränssnittet | [#58809](https://github.com/qgis/QGIS/issues/58809) | [PR #58955](https://github.com/qgis/QGIS/pull/58955) | i kö |
 | Ett oönskat unikhetsvillkor läggs till vid export till GeoPackage om standardstilen anger ett villkor om att null inte tillåts | [#58431](https://github.com/qgis/QGIS/issues/58431) | [PR #58986](https://github.com/qgis/QGIS/pull/58986) | Riskabelt? |
-| Georefereraren använder inte de lokala formateringsinställningarna i GCP-tabellen | [#58765](https://github.com/qgis/QGIS/issues/58765) | [PR #59025](https://github.com/qgis/QGIS/pull/59025) | I kö |
-| Grundläggande redigering med ”Automatiska transaktionsgrupper” ger ett kritiskt fel | [#58845](https://github.com/qgis/QGIS/issues/58845) | [PR #59076](https://github.com/qgis/QGIS/pull/59076) | I kö |
+| Georefereraren använder inte de lokala formateringsinställningarna i GCP-tabellen | [#58765](https://github.com/qgis/QGIS/issues/58765) | [PR #59025](https://github.com/qgis/QGIS/pull/59025) | i kö |
+| Grundläggande redigering med ”Automatiska transaktionsgrupper” ger ett kritiskt fel | [#58845](https://github.com/qgis/QGIS/issues/58845) | [PR #59076](https://github.com/qgis/QGIS/pull/59076) | i kö |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Alessandro Pasotti (itOpen / qcooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Julien Cabieces (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Upprepade krascher vid användning av verktyget Omforma objekt | [#57225](https://github.com/qgis/QGIS/issues/57225) | [PR #58779](https://github.com/qgis/QGIS/pull/58779) | [PR #58792](https://github.com/qgis/QGIS/pull/58792) |
 | pyqt5_to_pyqt6.py misslyckas vid oändlig rekursion | [#58659](https://github.com/qgis/QGIS/issues/58659) | [PR #58785](https://github.com/qgis/QGIS/pull/58785) | Nej |
@@ -682,7 +682,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Nyall Dawson (North Road)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Rätta återgivningen av riktningssymboler för linjer i etiketter och städa upp koden för etikettåtergivning | [#59107](https://github.com/qgis/QGIS/issues/59107) | [PR #59114](https://github.com/qgis/QGIS/pull/59114) | Ej tillämpligt |
 | [gps] Tillåt avsändar-ID:n som inte börjar med 'G' | Rapporterat privat | [PR #59124](https://github.com/qgis/QGIS/pull/59124) | Ej tillämpligt |
@@ -721,7 +721,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 ### Funktion: Felrättningar av Loïc Bartoletti (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Problem med koordinatprecision för skärningspunkter mellan två cirklar | [#59039](https://github.com/qgis/QGIS/issues/59039) | [PR #59155](https://github.com/qgis/QGIS/pull/59155) | Ej tillämpligt |
 | Verktyget Dela i avancerad digitalisering nollställer M-värden i en PolyLineZ-shapefil | [#49971](https://github.com/qgis/QGIS/issues/49971) | Åtgärdas inte (GEOS-problem med M) |  |
@@ -732,20 +732,20 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Loïc Bartoletti (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Stefanos Natsis (LutraConsulting)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Ändrad lagerordning uppdaterar inte 3D-vyn | [#51291](https://github.com/qgis/QGIS/issues/51291) | [PR #59026](https://github.com/qgis/QGIS/pull/59026) | [PR #59187](https://github.com/qgis/QGIS/pull/59187) |
-| Oönskade brytpunkter vid spårning | [#52935](https://github.com/qgis/QGIS/issues/52935) | [PR #59055](https://github.com/qgis/QGIS/pull/59055) | Ej tillämpligt |
+| Oönskade hörnpunkter vid spårning | [#52935](https://github.com/qgis/QGIS/issues/52935) | [PR #59055](https://github.com/qgis/QGIS/pull/59055) | Ej tillämpligt |
 | Extra noder skapas i alla lager vid spårning | [#59041](https://github.com/qgis/QGIS/issues/59041) | [PR #59055](https://github.com/qgis/QGIS/pull/59055) | Ej tillämpligt |
 | QGIS tappar extra bytefält från LAZ (char och unsigned char) | [#56945](https://github.com/qgis/QGIS/issues/56945) | [PR #59160](https://github.com/qgis/QGIS/pull/59160) | Ej tillämpligt |
-| 3D-vy – helt plana MultiPolygonZ-geometrier visar inte färg korrekt | [#52832](https://github.com/qgis/QGIS/issues/52832) | väntar |  |
+| 3D-vy – helt plana MultiPolygonZ-geometrier visar inte färg korrekt | [#52832](https://github.com/qgis/QGIS/issues/52832) | Väntar |  |
 | Verktyget Bygg virtuellt punktmoln (VPC) misslyckas när fler än 250 filer eller en mapp med många filer läggs till | [#58894](https://github.com/qgis/QGIS/issues/58894) | [PR #59200](https://github.com/qgis/QGIS/pull/59200) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Stefanos Natsis (LutraConsulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Felrättningar av Jacky Volpes (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Rätta användning av QgsReferencedGeometry i uttryck | Ej rapporterat | [PR #59180](https://github.com/qgis/QGIS/pull/59180) |  |
 
@@ -753,7 +753,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Mathieu Pellerin (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Avkortning av långa WKT-strängar för geometriparametrar vid användning av geometrikomponenten | Ej rapporterat | [PR #59209](https://github.com/qgis/QGIS/pull/59209) | Ej tillämpligt |
 | Installationen av teckensnittet Open Sans misslyckades | [#58988](https://github.com/qgis/QGIS/issues/58988) | [PR #59142](https://github.com/qgis/QGIS/pull/59142) | [PR #59152](https://github.com/qgis/QGIS/pull/59152) |
@@ -777,16 +777,16 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Mathieu Pellerin (OPENGIS)](https://www.opengis.ch/)
 ### Funktion: Felrättningar av Jean Felder (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Gummibandslinjer och diagramdata finns kvar när profilverktyget rensas | [#50766](https://github.com/qgis/QGIS/issues/50766) | [PR #59181](https://github.com/qgis/QGIS/pull/59181) | Ej tillämpligt |
-| Rätta problemet med att lodräta linjer inte syns i höjdprofilverktyget | Ej rapporterat | [PR #58959](https://github.com/qgis/QGIS/pull/58959) | Ej tillämpligt |
+| Rätta problemet med att lodräta linjer inte syns i höjdprofilverktyget | inte rapporterat | [PR #58959](https://github.com/qgis/QGIS/pull/58959) | Ej tillämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Germán Carrillo (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | Inkonsistent skalberoende synlighet vid skalintervallens gränser (symbolik, etikettering, diagram) | [#58150](https://github.com/qgis/QGIS/issues/58150) <br> [#42443](https://github.com/qgis/QGIS/issues/42443) | [PR #58968](https://github.com/qgis/QGIS/pull/58968) <br> [PR #59022](https://github.com/qgis/QGIS/pull/59022) | Ej tillämpligt |
 

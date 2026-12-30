@@ -9,13 +9,13 @@ type: page
 {{<content-start >}}
 # Krav på bidragsgivare
 ## Krav på nya bidragsgivare
-Vi välkomnar nya bidragsgivare till gemenskapen och vill att ni använder QGIS som plattform för ert arbete. Vi anser att QGIS är en utmärkt plattform för det. För att bidra med kod, korrigeringar eller dokumentation till QGIS-projektet måste alla utvecklare och teammedlemmar
+Vi välkomnar nya bidragsgivare till gemenskapen och vill att du använder QGIS som plattform för ditt arbete. För att bidra med kod, ändringar eller dokumentation till QGIS-projektet måste alla utvecklare och teammedlemmar:
 - Följa [det sociala kontraktet](#social-contract).
 - Känna till utvecklingsprocessen och referensmaterialet i [QGIS utvecklarhandbok](https://docs.qgis.org/testing/en/docs/developers_guide/index.html) samt [kodningsdokumentet](https://github.com/qgis/QGIS/blob/master/CONTRIBUTING.md) i QGIS-källkodens rotkatalog.
 - Se till att all kod som checkas in i arkivet är fri från inskränkningar och förenlig med [QGIS licens]({{< relref "license" >}}), GNU Public License (GPL) version 2 eller senare.
 - Inte använda eller inkludera kod som medför intrång i varumärken eller patent. Fråga vid osäkerhet på [utvecklarnas e-postlista]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) eller kontakta en medlem i [projektets styrgrupp]({{< relref "community/organisation/#project-steering-committee" >}}).
 - Gå med i [qgis-developers e-postlista]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) och delta i diskussionerna
-- Kraven gäller både utvecklare som vill ha incheckningsrättigheter och dem som skickar korrigeringar.
+- Kraven gäller både utvecklare som vill ha incheckningsbehörighet och dem som skickar ändringar.
 - Läsa och godkänna [uppförandekoden]({{< relref "conduct" >}}).
 - Läsa och godkänna [kodningsstandarderna](https://docs.qgis.org/testing/en/docs/developers_guide/codingstandards.html).
 - Läsa och godkänna [mångfaldsdeklarationen]({{< relref "diversity" >}}).

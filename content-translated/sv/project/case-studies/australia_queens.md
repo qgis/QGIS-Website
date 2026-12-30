@@ -7,12 +7,12 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/australia_queens1.jpg
-title: QGIS och GRASS för riskkartläggning av skogsbränder i kommuner
+title: QGIS och GRASS för kartläggning av skogsbrandsrisker i kommuner
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS och GRASS för riskkartläggning av skogsbränder i kommuner
+# QGIS och GRASS för kartläggning av skogsbrandsrisker i kommuner
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -30,11 +30,11 @@ Projektet ska öka fullmäktiges och invånarnas medvetenhet om riskerna och ge 
 Eftersom skogsbränder är ett problem i hela Queensland, inklusive SDRC, kräver delstatsregeringen att varje kommun identifierar skogsbrandsrisken i sitt område enligt State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. Sådant arbete utförs normalt av konsulter, men här gjorde kommunen det själv med QGIS och GRASS.
 
 GIS-delen av projektet delades upp i sex steg
-- Kartläggning och bedömning av lutningar
-- Kartläggning och bedömning av sluttningsriktning
+- Bedömning och kartläggning av lutning
+- Bedömning och kartläggning av sluttningsriktning
 - Kartläggning och bedömning av vegetation
 - Kombinera riskpoäng för att bedöma skogsbrandsrisken
-- Fältverifiering och kvalitativ bedömning
+- Verifiering i fält och kvalitativ bedömning
 - Slutliga kartor
 
 ## Användningen av QGIS och GRASS
@@ -55,7 +55,7 @@ Projektet fick ett uppmuntringspris vid Queensland Planning Institute of Austral
 - \[1\] <http://www.emergency.qld.gov.au/publications/spp/>
 - \[2\] <http://digital.crowtherblayne.com.au/default.aspx?xml=crowther_pia.xml>
 
-## Skapare
+## Författare
 <figure>
 <img src="../images/australia_queensaut.jpg" class="align-left" height="200" alt="australia_queensaut.jpg" />
 <figcaption>Nathan Woodrow</figcaption>

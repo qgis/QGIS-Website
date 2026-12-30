@@ -29,23 +29,23 @@ Den iberiska vargen är en underart av gråvargen som bara finns i norra Portuga
 </figure>
 
 
-Ribeira de Pena är en kommun i distriktet Vila Real i norra Portugal. Det är en landsbygdskommun med jordbruk, betesdjur, skogar, berg, dalar och varierad fauna. Den låga befolkningstätheten och landskapet ger vargarna skydd och föda. Kommunen ligger i övergångszonen mellan det karga och bergiga Trás-os-Montes och det grönskande Minho. Den kan fungera som en ekologisk korridor mellan områden med fler vargar i norr och färre i söder.
+Ribeira de Pena är en kommun i distriktet Vila Real i norra Portugal. Det är en landsbygdskommun med jordbruk, betesdjur, skogar, berg, dalar och varierad fauna. Den låga befolkningstätheten ger vargarna skydd och föda. Kommunen ligger mellan det karga, bergiga Trás-os-Montes och det grönskande Minho och kan fungera som ekologisk korridor mellan områden med fler vargar i norr och färre i söder.
 
-Jag började använda GIS-program under min biologiutbildning och använde dem oftare under mitt masterarbete. Då använde jag främst proprietära program. När jag avslutat masterutbildningen förlorade jag tillgången till dem.
+Jag började använda GIS under biologutbildningen och oftare under mitt examensarbete på masternivå. Då använde jag främst proprietär programvara. När jag avslutat masterexamen förlorade jag tillgången till den.
 
-Under tiden hade jag börjat använda Linux. Jag blev sedan kontaktad av forskare som behövde hjälp att modellera ekologiska korridorer för vargar i Ribeira de Pena med GIS, eftersom de aldrig hade arbetat med sådana program. Jag använde redan Linux i stället för Windows och behövde först välja program. Jag hörde talas om QGIS och bestämde mig för att prova, trots att det först verkade enkelt och ofullständigt jämfört med vad jag kände till. Jag insåg snart hur fel jag hade och blev entusiastisk över QGIS analysmöjligheter, särskilt integrationen med GRASS.
+Under tiden upptäckte jag Linux. Därefter kontaktades jag av forskare som behövde hjälp att modellera ekologiska korridorer för vargar i Ribeira de Pena, eftersom de aldrig arbetat med GIS. Eftersom jag redan använde Linux i stället för Windows behövde jag först välja program. Jag hörde talas om QGIS och provade det, trots att det verkade enkelt och ofullständigt jämfört med vad jag kände till. Jag insåg snart mitt misstag och blev mycket entusiastisk över QGIS analysmöjligheter, särskilt genom integreringen med GRASS.
 
-För att modellera de ekologiska korridorerna använde vi QGIS tillsammans med GRASS-insticksmodulen. Vi kombinerade geografisk information med uppgifter om artens förekomst. Här är några av funktionerna i QGIS och GRASS som vi använde:
-- Insticksmodulen Interpolation i QGIS: skapar en digital höjdmodell
-- r.watershed i GRASS: skapar vattendrag från en höjdmodell
-- r.grow.distance i GRASS: skapar ett rasterlager med avstånd till objekten i indatalagret
-- r.reclass i GRASS: omklassificerar kartlager
-- r.slope.aspect.slope i GRASS: beräknar lutningen från höjdmodellen
-- r.mapcalculator i GRASS: utför enkel kartalgebra
-- r.cost.coord i GRASS för att skapa ett raster över den sammanlagda kostnaden för att förflytta sig mellan geografiska platser i ett inraster vars cellvärden anger kostnaden.
+Vi använde QGIS tillsammans med GRASS-insticksmodulen för att modellera de ekologiska korridorerna. Vi kombinerade geografisk information med uppgifter om artens förekomst. Här är några av funktionerna i QGIS och GRASS som vi använde:
+- Insticksmodulen Interpolering i QGIS för att skapa en digital höjdmodell
+- r.watershed i GRASS för att skapa vattendrag från en höjdmodell
+- r.grow.distance i GRASS skapar ett rasterlager med avstånd till objekt i indatalagret
+- r.reclass i GRASS för att omklassificera kartlager
+- r.slope.aspect.slope i GRASS för att beräkna lutningen från höjdmodellen
+- r.mapcalculator i GRASS för enkel kartalgebra
+- r.cost.coord i GRASS skapar en rasterkarta över den sammanlagda kostnaden för förflyttning mellan olika geografiska lägen i ett indataraster där cellvärdena anger kostnaden
 - r.drain i GRASS: följer ett flöde genom en höjdmodell på ett raster som används för att skapa korridorerna
 
-Arbetet gav en karta över möjliga ekologiska korridorer för varg i kommunen Ribeira de Pena. Kommunens handläggare bör ta hänsyn till dessa områden när de planerar bevarandeåtgärder. Korridorerna är mycket viktiga eftersom de kan förena de sårbara vargflockarna i Vila Real i söder med flockarna längre norrut, som hänger samman med de betydligt stabilare bestånden i Peneda-Gerês och Spanien. Särskilt viktiga är korridorer som korsar bebyggelse, små byar, städer och vägar. Dessa områden måste betraktas som kritiska för vargens bevarande och lämpliga åtgärder vidtas.
+Arbetet gav en karta över möjliga ekologiska korridorer för varg i kommunen Ribeira de Pena. Kommunens tekniker bör beakta dessa områden när de planerar bevarandeåtgärder. Korridorerna är mycket viktiga eftersom de kan förbinda de utsatta vargflockarna i Vila Real i söder med flockarna i norr, som har kontakt med de stabilare stammarna i Peneda-Gerês och Spanien. Särskilt viktiga är korridorer som korsar samhällen och vägar. Dessa områden måste betraktas som kritiska för vargens bevarande och åtgärder vidtas för att minska människans påverkan.
 
 <figure>
 <img src="../images/portugal_ribeira2.png" class="align-right" style="width:100.0%" alt="portugal_ribeira2.png" />
@@ -57,12 +57,12 @@ Arbetet gav en karta över möjliga ekologiska korridorer för varg i kommunen R
 Både QGIS och GRASS-insticksmodulen är intuitiva och har användarvänliga gränssnitt med alla viktiga funktioner för de flesta analyser. Såvitt jag kunde se fungerade QGIS och GRASS lika bra som de proprietära program jag kände bäst från studietiden. De fria programmen med öppen källkod kan dessutom användas på alla datorer utan licenser, uppdateras ständigt och ger möjlighet att bidra till förbättringar eller tipsa utvecklarna om viktiga funktioner.
 
 Bytet till Linux och sedan till QGIS och GRASS var ett av mina bästa beslut. Även om vissa funktioner kan saknas går det att lösa tillsammans med utvecklarna framöver. Jag ångrar mig inte och rekommenderar alla att använda programmen.
-## Skapare
+## Författare
 <figure>
 <img src="../images/portugal_ribeiraaut.png" class="align-left" height="200" alt="portugal_ribeiraaut.png" />
 <figcaption>Monica Almeida</figcaption>
 </figure>
 
-Artikeln skrevs i juli 2012 av Monica Almeida. Hon är naturvårdsbiolog och arbetar i en icke-statlig organisation med att bevara vargen i Portugal.
+Artikeln skrevs i juli 2012 av Monica Almeida. Hon är naturvårdsbiolog vid en ideell organisation som arbetar för att bevara vargar i Portugal.
 
 {{<content-end >}}

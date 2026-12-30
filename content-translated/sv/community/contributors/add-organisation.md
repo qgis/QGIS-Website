@@ -8,7 +8,7 @@ type: page
 ---
 {{<content-start >}}
 # Lägg till din organisation bland QGIS-bidragsgivarna
-Välkommen! Om din organisation bidrar till QGIS kan den visas på vår [sida för bidragsgivare](/community/contributors/). Följ dessa enkla steg:
+Välkommen! Om din organisation bidrar till QGIS kan den visas på vår [sida för bidragsgivare](/community/)
 ____
 ## Steg 1: Förbered uppgifter om organisationen
 ### Det här behöver du:

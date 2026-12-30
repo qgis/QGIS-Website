@@ -18,7 +18,7 @@ QGIS Server 3.28 är för närvarande certifierad för WMS 1.3.0 (se [OGC:s refe
 
 För att upptäcka regressioner körs OGC-tester dagligen på grenen **master**. Rapporter skapas för flera OGC-testsviter:
 - WMS 1.3.0: http://test.qgis.org/ogc_cite/wms_130/
-- OGC API Features (även kallat WFS 3): http://test.qgis.org/ogc_cite/ogcapif/
+- OGC API Features (även WFS 3): http://test.qgis.org/ogc_cite/ogcapif/
 - WFS 1.1.0: http://test.qgis.org/ogc_cite/wfs_110/
 
 De senaste rapporterna är [WMS 1.3.0](http://test.qgis.org/ogc_cite/wms_130/latest/report.html) och [WFS 1.1.0](http://test.qgis.org/ogc_cite/wfs_110/latest/report.html).

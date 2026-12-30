@@ -7,12 +7,12 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_torres1.jpg
-title: QGIS och GRASS för paleontologisk inventering i västra Portugal
+title: QGIS och GRASS vid paleontologisk kartläggning i västra Portugal
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS och GRASS för paleontologisk inventering i västra Portugal
+# QGIS och GRASS vid paleontologisk kartläggning i västra Portugal
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -25,9 +25,9 @@ Associação Leonel Trindade – Sociedade de História Natural (ALT-SHN) är en
 ![](../images/portugal_torres1.jpg)
 
 År 2008 fick vi idén att undersöka hur GIS-teknik kunde stödja forskningen och ge ett helhetsperspektiv på vårt paleontologiska arv. Idén gav upphov till SIGAP-projektet (GIS inom paleontologi) \[2\]. Projektet fick stöd från offentliga och privata aktörer, främst kommunen, Digiterra.hu och arméns geografiska institut (IGeoE), och hade tre mål:
-- Fältinventering med differentiell GPS för att samla in platsernas koordinater;
-- Skapa en riskmodell för att identifiera hot mot det paleontologiska arvet och förebygga dem genom regelbundna fältinventeringar;
-- Skapa en geografisk databas för all information och påbörja inventeringen.
+- Fältmätning med differentiell GPS för att samla in platsernas koordinater
+- Skapa en riskmodell för att identifiera hot mot det paleontologiska arvet och förebygga dem genom regelbundna fältundersökningar.
+- Skapa en geografisk databas för all information och påbörja inventeringen av samlingen.
 
 ## Programvara vi använde
 QGIS var projektets huvudsakliga program. Data importerades direkt till QGIS och redigerades och bearbetades för att ge önskade resultat. GRASS-insticksmodulen i QGIS gjorde det möjligt att utföra komplexa rumsliga rasteranalyser för den riskmodell som behövdes vid planering av fältarbete och framtida prospektering. Vi kunde också importera PostGIS-lager och visa dem i QGIS.
@@ -53,7 +53,7 @@ Vår samlade erfarenhet av QGIS är mycket god och vi rekommenderar det varmt. D
 - \[2\] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.
 - \[3\] Mano, André. (2010) -- Projecto SIGAP, Trabalho de Projecto apresentado como requisito parcial para a obtenção do grau de Mestre em Ciência e Sistemas de Informação Geográfica. ISEGI -- UNL, Lisboa, 2010
 
-## Skapare
+## Författare
 <figure>
 <img src="../images/portugal_torresaut.png" class="align-left" height="200" alt="portugal_torresaut.png" />
 <figcaption>André Mano</figcaption>

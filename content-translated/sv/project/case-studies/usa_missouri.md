@@ -7,12 +7,12 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/usa_missouri1.png
-title: QGIS kartlägger historiska grod- och kräldjursfynd i Missouri, USA
+title: QGIS kartlägger historiska fynd av grod- och kräldjur i Missouri, USA
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS kartlägger historiska grod- och kräldjursfynd i Missouri, USA
+# QGIS kartlägger historiska fynd av grod- och kräldjur i Missouri, USA
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -26,7 +26,7 @@ MOHAP har en webbplats på <http://atlas.moherp.org/> som beskriver projektet i 
 
 I februari 2013 innehöll MOHAP-databasen 31 495 poster om exemplar i 34 museisamlingar och i 32 historiska litteraturkällor, 5 118 dokumenterade fynd på countynivå, 6 884 unika fyndlokaler och 12 866 unika kombinationer av art och lokal. Delstatens grod- och kräldjursfauna omfattar 113 arter.
 ## Skapa och exportera statiska kartor
-Arbetet med att skapa kartor i QGIS börjar med data som lagras i flera PostgreSQL-tabeller med rumsligt stöd från PostGIS. Eftersom kartorna är statiska och ska publiceras på webben eller i en tryckt atlas skapas de automatiskt för varje art med ett särskilt insticksmoduler i Python för QGIS (figur 1 och 2).
+Arbetet med kartor i QGIS börjar med data i flera PostgreSQL-tabeller med rumsligt stöd från PostGIS. Eftersom kartorna är statiska och ska publiceras på webben eller i en tryckt atlas skapas de automatiskt för varje art med en särskild QGIS-insticksmodul i Python (figurerna 1 och 2).
 
 <figure>
 <img src="../images/usa_missouri1.png" class="align-right" alt="usa_missouri1.png" />
@@ -49,12 +49,12 @@ De färdiga artkartorna har ett rent och professionellt utseende (figur 3). För
 
 
 ## Slutsatser
-När MOHAP-projektet inleddes användes flera kommersiella och proprietära verktyg för att lagra och bearbeta data och skapa kartor för publicering. Från 2007 började vi övergå till program med öppen källkod i alla delar av projektet. QGIS utgör tillsammans med PHP, PostgreSQL, PostGIS, Python och ReportLab grunden för MOHAP:s öppna lösning, vilket gör att projektet och alla data kan hanteras utan beroenden till proprietär programvara.
+I början av MOHAP användes flera kommersiella och proprietära verktyg för att lagra och bearbeta data och skapa kartor för publicering. Från 2007 började vi flytta alla delar av projektet till program med öppen källkod. QGIS utgör tillsammans med PHP, PostgreSQL, PostGIS, Python och ReportLab kärnan i MOHAP:s öppna lösning, så att projektet och alla data kan hanteras utan beroenden till proprietära program.
 
-QGIS har inbyggt stöd för PostGIS och en arkitektur för insticksmoduler i Python. Båda var avgörande för att automatisera skapandet och exporten av kartor. Den omfattande API-dokumentationen och handboken för utveckling av insticksmoduler användes för att skapa precis det vi behövde för automatiseringen. Stödet från gemenskapen är också mycket bra och omfattar ett stort utbud av färdiga, delade insticksmoduler.
+QGIS har inbyggt stöd för PostGIS och en arkitektur för Python-insticksmoduler, vilket var avgörande för den automatiska kartframställningen och exporten. Vi använde den omfattande API-dokumentationen och handboken för utvecklare av insticksmoduler för att skapa precis det vi behövde. Stödet från gemenskapen är också mycket bra och omfattar ett stort antal delade, färdiga insticksmoduler.
 
-Även om vi använder QGIS på ett begränsat och specifikt sätt räcker dess funktioner och möjligheter att utöka dem med Python mer än väl för större och mer komplexa projekt.
-## Skapare
+Även om vi använder QGIS på ett begränsat och specifikt sätt räcker dess funktioner och möjligheter till utbyggnad med Python mer än väl för större och mer komplexa projekt.
+## Författare
 <figure>
 <img src="../images/usa_missouriaut.jpg" class="align-left" height="200" alt="usa_missouriaut.jpg" />
 <figcaption>Brian Edmond</figcaption>

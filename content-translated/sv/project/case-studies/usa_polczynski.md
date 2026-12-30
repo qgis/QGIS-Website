@@ -7,12 +7,12 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/usa_polczynski_table1.png
-title: Historisk ortnamnsförteckning över Krim
+title: Historisk ortnamnsgazetteer över Krim
 type: case-study
 
 ---
 {{<content-start >}}
-# Historisk ortnamnsförteckning över Krim
+# Historisk ortnamnsgazetteer över Krim
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -50,7 +50,7 @@ Tabell 2 visar fälten i HGC-databasen. Lägg märke till hur varje plats i data
 </figure>
 
 
-ID:t kan öppnas i en webbläsare och visar då automatiskt en GeoNames-karta med platsen i centrum, som i figur 2.
+Identifieraren kan öppnas i en webbläsare, vilket automatiskt visar en GeoNames-karta med den befolkade platsen i centrum, som i figur 2.
 
 <figure>
 <img src="../images/usa_polczynski_figure2.png" class="align-right" alt="usa_polczynski_figure2.png" />

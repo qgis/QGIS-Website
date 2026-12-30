@@ -10,7 +10,7 @@ type: page
 ---
 {{<content-start >}}
 # Tack för att du valde QGIS!
-## Din nya kopia av QGIS hämtas.
+## Din nyhämtade kopia av QGIS laddas ned.
 {{<progress-bar autoHideAfter="60000" >}}
 
 {{<rich-box-start icon="⬇️" layoutClass="tips" >}}
@@ -31,7 +31,7 @@ Om hämtningen inte startade kan du hämta QGIS manuellt från [QGIS.orgs nedlad
 ## Ditt stöd är avgörande för att QGIS ska fortsätta att förbättras
 Vår programvara är, och kommer alltid att vara, tillgänglig kostnadsfritt om den laddas ner från QGIS.org.
 
-Projektet är resultatet av stora gemensamma insatser från många medlemmar som frivilligt bidrar med sin tid och expertis. Dessutom har många företag, myndigheter och kommersiella verksamheter bidragit till utvecklingen av QGIS.
+Projektet är resultatet av stora insatser från många medlemmar i gemenskapen som frivilligt bidrar med sin tid och expertis. Många företag, myndigheter och kommersiella verksamheter har också bidragit till utvecklingen av QGIS. De gör det antingen för att säkerställa att QGIS möter deras särskilda behov eller för att bidra till och påskynda den stora samhällsnytta som ett fritt tillgängligt verktyg som QGIS ger. Vårt mål är att förbättra samhället genom välgrundade rumsliga beslut. Om du har möjlighet ber vi dig att stödja vårt arbete.
 
 Oavsett om du väljer att donera eller inte hoppas vi att du har glädje av att använda det vi har skapat. Vi uppmuntrar dig att dela din nedladdade kopia så att fler kan få nytta av den.
 

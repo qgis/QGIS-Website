@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# Ett fritt GIS på Jaime Moniz gymnasieskola: QGIS
+# Fri GIS-programvara vid Jaime Moniz Secondary School: QGIS
 Undervisningen i våra skolor och utbildningsgemenskaper blir demokratisk när vi använder program med öppen källkod på bred front. Det kräver ändrade tankesätt, ibland formade av reklam, och hållbar kostnadshantering. Det bidrar också indirekt till att motverka programvarupirater. Dessa fördelar med öppen källkod ger en förebild för en utbildning av hög kvalitet utan gränser eller beroenden. Med detta synsätt använder klass 35 i årskurs 12 på den tekniska utbildningen inom territorium och miljö vid Jaime Moniz Secondary School QGIS för att genomföra föreslagna aktiviteter.
 ## Projektet – förväntningar
 Förväntan var den dominerande känslan under de första lektionerna! Studentgruppen hade bara vaga teoretiska kunskaper om GIS. Därför behövde teorin kopplas till praktiska aktiviteter, först genom att samla in geografisk information med en underlagskarta inom skolområdet och sedan med GPS i området runt skolan. Figurerna 1 och 2 visar några av aktiviteterna från undervisningen.
@@ -19,13 +19,13 @@ Att skapa en webbplats, <http://www.sig-na-jaime-moniz.webnode.pt>, hade två hu
 
 ![Förslag på placering av återvinningsbehållare i Santo António](./images/portugal_funchal3.jpg){.align-right}
 ## Slutsats
-När jag ser tillbaka på processen tycker jag att det var ett utmärkt val att använda QGIS för undervisningen. Till en början var förväntningarna stora. Jag hade aldrig använt GIS och lärde mig därför samtidigt som jag undervisade. Det var till stor hjälp att programmet visade sig vara så användarvänligt och att det fanns information på nätet. Skolan behövde inte heller betala för ytterligare en programlicens eller vara beroende av licensförnyelser. Det förbättrade undervisningens kvalitet avsevärt utan extra kostnader. Nu använder studenterna QGIS nästan helt på egen hand för att genomföra sina olika …
+När jag ser tillbaka på hela processen tycker jag att QGIS var ett utmärkt val för undervisningen. Till en början var förväntningarna stora. Jag hade aldrig använt GIS och fick därför lära mig samtidigt som jag undervisade. Det var till stor hjälp att GIS-programmet var så användarvänligt och att information fanns på nätet. Skolan behövde dessutom varken betala för en ny programlicens eller vara beroende av licensförnyelser. Det förbättrade undervisningens kvalitet avsevärt utan extra kostnader. Nu använder eleverna QGIS nästan helt på egen hand för sina arbetsplaner. Jag hoppas att slutresultatet visar hur mycket arbete som lagts ned på lärandet.
 ## Referenser
 - <http://sitio.dgidc.min-edu.pt>
 - <http://www.sres.pt/?page=drgc_loc_atend&separador=6&buttons=1>
 - <http://www.sig-na-jaime-moniz.webnode.pt>
 
-## Skapare
+## Författare
 ![Fátima Vale](./images/portugal_funchalaut.png){.align-left height="200px"}
 
-Artikeln skrevs i mars 2011 av Fátima Vale med stöd av Luís Antunes, handledare för studenterna vid DRIGOT. Hon är lärare vid Jaime Moniz Secondary School och handledare under studenternas praktik vid olika institutioner.
+Artikeln skrevs i mars 2011 av Fátima Vale med stöd av Luís Antunes, handledare för studenterna vid DRIGOT. Hon undervisade då vid Jaime Moniz Secondary School och handledde elever under deras praktik vid olika institutioner.

@@ -7,12 +7,12 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/portugal_funchal1.jpg
-title: 'Ett fritt GIS på Jaime Moniz gymnasieskola: QGIS'
+title: 'Fri GIS-programvara vid Jaime Moniz Secondary School: QGIS'
 type: case-study
 
 ---
 {{<content-start >}}
-# Ett fritt GIS på Jaime Moniz gymnasieskola: QGIS
+# Fri GIS-programvara vid Jaime Moniz Secondary School: QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -50,18 +50,18 @@ Att skapa en webbplats, <http://www.sig-na-jaime-moniz.webnode.pt>, hade två hu
 
 
 ## Slutsats
-När jag ser tillbaka på processen tycker jag att det var ett utmärkt val att använda QGIS för undervisningen. Till en början var förväntningarna stora. Jag hade aldrig använt GIS och lärde mig därför samtidigt som jag undervisade. Det var till stor hjälp att programmet visade sig vara så användarvänligt och att det fanns information på nätet. Skolan behövde inte heller betala för ytterligare en programlicens eller vara beroende av licensförnyelser. Det förbättrade undervisningens kvalitet avsevärt utan extra kostnader. Nu använder studenterna QGIS nästan helt på egen hand för att genomföra sina olika …
+När jag ser tillbaka på hela processen tycker jag att QGIS var ett utmärkt val för undervisningen. Till en början var förväntningarna stora. Jag hade aldrig använt GIS och fick därför lära mig samtidigt som jag undervisade. Det var till stor hjälp att GIS-programmet var så användarvänligt och att information fanns på nätet. Skolan behövde dessutom varken betala för en ny programlicens eller vara beroende av licensförnyelser. Det förbättrade undervisningens kvalitet avsevärt utan extra kostnader. Nu använder eleverna QGIS nästan helt på egen hand för sina arbetsplaner. Jag hoppas att slutresultatet visar hur mycket arbete som lagts ned på lärandet.
 ## Referenser
 - <http://sitio.dgidc.min-edu.pt>
 - <http://www.sres.pt/?page=drgc_loc_atend&separador=6&buttons=1>
 - <http://www.sig-na-jaime-moniz.webnode.pt>
 
-## Skapare
+## Författare
 <figure>
 <img src="../images/portugal_funchalaut.png" class="align-left" height="200" alt="portugal_funchalaut.png" />
 <figcaption>Fátima Vale</figcaption>
 </figure>
 
-Artikeln skrevs i mars 2011 av Fátima Vale med stöd av Luís Antunes, handledare för studenterna vid DRIGOT. Hon är lärare vid Jaime Moniz Secondary School och handledare under studenternas praktik vid olika institutioner.
+Artikeln skrevs i mars 2011 av Fátima Vale med stöd av Luís Antunes, handledare för studenterna vid DRIGOT. Hon undervisade då vid Jaime Moniz Secondary School och handledde elever under deras praktik vid olika institutioner.
 
 {{<content-end >}}

@@ -7,7 +7,7 @@ type: page
 ---
 {{<content-start >}}
 # Infrastruktur
-Sidan bör visa all infrastruktur och alla tjänster som QGIS använder, samt aktuella kontakter och ägare.
+Den här sidan bör visa all infrastruktur och alla tjänster som QGIS använder samt aktuella kontaktpersoner eller ägare.
 
 <!--
 
@@ -15,17 +15,16 @@ Sidan bör visa all infrastruktur och alla tjänster som QGIS använder, samt ak
 
 {{< rich-content-start themeClass="coloring-1" >}}
 
-##### Jag tror 
-Det är nog inte lämpligt att ange kontonamn här, men säg till om det är bättre. Vi kan också använda smeknamn.
+##### Jag tycker
+Det är inte så lämpligt att ange kontonamn här, men säg gärna till om du tycker att det är bättre. Vi kan också använda smeknamn.
 
 {{< rich-content-end >}}
 
 {{< rich-box-end >}}
 
-Lägg gärna till dig själv eller gör ändringar
+Lägg gärna till dig själv eller ändra
 
 -->
-
 Några källor: [http://app.wisemapping.com/c/maps/81444/edit](http://app.wisemapping.com/c/maps/81444/edit) och [http://docs.qgis.org/2.0/html/en/docs/qgis\_governance/](http://docs.qgis.org/2.0/html/en/docs/qgis_governance/)
 ## Domäner
 **Huvudkontakt:** Gary
@@ -34,11 +33,11 @@ Några källor: [http://app.wisemapping.com/c/maps/81444/edit](http://app.wisema
 
 **Åtkomst:** Alessandro P, Werner M, Richard D, Frank W, Martin, Otto D, Gary S, Jurgen F, Tim S, Pirmin K
 
-**Rotanvändare:** Jurgen F
+**Administratör (root):** Jurgen F
 
 **Sudo:** Richard D
 
-Dokumentation och hemsida
+Dokumentation och webbplats
 -
 {{<rich-list listLink="http://docs.qgis.org" layoutClass="half" listTitle="Dokumentation" listSubtitle="http://docs.qgis.org" >}}
 
@@ -50,7 +49,7 @@ GitHub-administration
 -
 {{<rich-list listLink="https://github.com/qgis" layoutClass="half" listTitle="GitHub-förråd" listSubtitle="https://github.com/qgis" >}}
 
-**Rättigheter beror på delprojektet, kontakta** Marco B, Alessandro P, Tim S, Richard D
+**Rättigheterna beror på delprojektet. Kontakta** Marco B, Alessandro P, Tim S, Richard D
 
 Flickr-grupper
 -
@@ -84,7 +83,7 @@ Planet-flöden
 -
 **Ansvariga:** Tim S, Marco B
 
-Tidigare wiki och Redmine
+Äldre wiki och Redmine
 -
 {{<rich-list listLink="https://issues.qgis.org/projects/qgis/issues" layoutClass="half" listTitle="Redmine" listSubtitle="https://issues.qgis.org/projects/qgis/issues" >}}
 

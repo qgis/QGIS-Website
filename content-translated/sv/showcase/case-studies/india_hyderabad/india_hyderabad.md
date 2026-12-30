@@ -6,7 +6,7 @@ draft: 'true'
 ![](./images/india_hyderabad1.png){.align-left}
 
 National Institute of Rural Development (NIRD) är ett centralt institut under Indiens ministerium för landsbygdsutveckling. Huvudkontoret ligger i Hyderabad och tre undercentrum finns i Guwahati, Jaipur och Patna. Jaipur är huvudstad i Rajasthan i nordvästra Indien. NIRD:s centrum i Jaipur ordnar korta GIS-internatkurser för tjänstemän på mellannivå från de nordindiska delstaterna. Kurserna varar oftast fem dagar, inklusive en dag med handhållen GPS och ett lokalt studiebesök. Även etablerade ideella organisationer och forskare deltar om de är intresserade. NIRD bekostar kurserna helt och deltagarna betalar bara resorna. Jag arbetar som biträdande professor vid centret i Jaipur och samordnar utbildningar om GIS och avrinningsområden. När jag först tjänstgjorde vid NIRD:s huvudkontor i Hyderabad höll jag GIS-utbildningar med kommersiella program som ArcGIS och ERDAS. Efter en tvådagarskurs i QuantumGIS vid IIT Madras 2009 insåg vi att GIS med öppen källkod kunde tillgodose landsbygdsutvecklingens behov i Indien. Versionen på kursen var QGIS 1.0.2. Jag rapporterade erfarenheterna till mina chefer och rekommenderade att QGIS skulle användas i kommande utbildningar, men det fanns tvekan inför att införa programmet. Under ett år använde jag det därför privat och granskade nya funktioner i kommande versioner. När jag samordnade kurser använde jag QGIS för introduktion och återkoppling.
-## QGIS används i alla GIS-utbildningar
+## QGIS används för alla GIS-utbildningar
 ![QGIS-utbildning vid NIRD:s Jaipurcentrum](./images/india_hyderabad2.jpg){.align-right}
 
 Sedan NIRD:s centrum i Jaipur grundades används enbart QuantumGIS i centrets GIS-utbildningar. På kurserna rekommenderar vi att distrikten och lägre administrativa nivåer i Indien avstår från att köpa kommersiell GIS-programvara om det saknas ett verkligt behov. Pengarna kan då i stället användas till GPS-enheter och datorer.
@@ -22,7 +22,7 @@ Kurserna omfattar en grundläggande introduktion till GIS och QGIS, de viktigast
 Antalet QGIS-utbildningar som författaren genomfört, med uppgifter om deltagarna, visas i tabellen:
 ## Resultat
 Varje månad hålls utbildningar med 20–30 deltagare och antalet fortsätter att öka. Återkopplingen är mycket positiv och uppmuntrande. Efter kursen får deltagarna intyg. Nu får de utdelat material på papper och handledningar, programvara och övningsdata i digital form. Vi planerar att skapa dvd-skivor med skärminspelade föreläsningar och demonstrationer på hindi och engelska. I framtiden kan även utbildningar med certifikat och diplom bli aktuella.
-## Skapare
+## Författare
 ![H K Solanki](./images/india_hyderabadaut.png){.align-left}
 
 Artikeln skrevs i juli 2012 av H K Solanki, biträdande professor vid NIRD:s centrum i Jaipur. Webbplats: <http://www.nird.org.in>

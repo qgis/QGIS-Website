@@ -7,34 +7,34 @@ featured: true
 section: progetto
 sidebar: true
 thumbnail: images/portugal_trees_inventory3.webp
-title: Using QGIS and Mergin Maps for creating urban tree inventories in Portugal
+title: Usare QGIS e Mergin Maps per creare inventari degli alberi urbani in Portogallo
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS and Mergin Maps for creating urban tree inventories in Portugal
+# Usare QGIS e Mergin Maps per creare inventari degli alberi urbani in Portogallo
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>June 08, 2025</span>
+  <span>8 giugno 2025</span>
 </p>
 
-NaturalGIS \[<https://www.naturalgis.pt>\] is a Portuguese company specializing in Geographic Information Systems (GIS), with a particular focus on QGIS and PostGIS technologies. Their core business encompasses providing technical support, training and development of custom GIS solutions including WebGIS platforms and QGIS plugins.
+NaturalGIS \[<https://www.naturalgis.pt>\] è un'azienda portoghese specializzata in Sistemi Informativi Geografici (GIS), con particolare attenzione alle tecnologie QGIS e PostGIS. La sua attività principale comprende il supporto tecnico, la formazione e lo sviluppo di soluzioni GIS personalizzate, tra cui piattaforme WebGIS e plugin di QGIS.
 
-Mergin Maps \[<https://merginmaps.com>\] is a geospatial data platform that enables field data collection and synchronization using QGIS. Its core business is providing tools for offline mobile mapping and collaborative GIS workflows. The service is widely used in environmental monitoring, telecommunications, agriculture or asset management.
+Mergin Maps \[<https://merginmaps.com>\] è una piattaforma di dati geospaziali che permette la raccolta e la sincronizzazione dei dati sul campo con QGIS. La sua attività principale è fornire strumenti per la cartografia mobile offline e per flussi di lavoro GIS collaborativi. Il servizio è molto usato nel monitoraggio ambientale, nelle telecomunicazioni, in agricoltura e nella gestione delle infrastrutture.
 
-In 2021, the Portuguese government passed a law governing the management of trees in urban areas that requires municipalities to publish an inventory of all trees on urban public land. NaturalGIS is using QGIS Mergin Maps to conduct surveys to create urban tree inventories in several Portuguese municipalities (i.e. Mação, Palmela, Lourinhã and Soure). The combination of QGIS and Mergin Maps allows the creation of a custom data structure to match the requirements of the regulations while providing a simplified mobile interface for non-technical users to collect accurate survey data.
+Nel 2021 il governo portoghese ha approvato una legge sulla gestione degli alberi nelle aree urbane, che richiede ai comuni di pubblicare un inventario di tutti gli alberi presenti sul suolo pubblico urbano. NaturalGIS usa QGIS e Mergin Maps per svolgere i rilievi e creare gli inventari degli alberi urbani in diversi comuni portoghesi (Mação, Palmela, Lourinhã e Soure). La combinazione di QGIS e Mergin Maps permette di creare una struttura dati personalizzata, conforme ai requisiti della normativa, e offre un'interfaccia mobile semplificata con cui anche gli utenti non tecnici possono raccogliere dati di rilievo accurati.
 
 <figure>
   <img src="../images/portugal_trees_inventory1.webp" class="align-right" alt="Simple user interface makes Mergin Maps easy to use for non-technical users" />
-  <figcaption>Simple user interface makes Mergin Maps easy to use for non-technical users</figcaption>
+  <figcaption>L'interfaccia utente semplice rende Mergin Maps facile da usare per gli utenti non tecnici</figcaption>
 </figure>
 
-## Designing a Regulatory-Compliant Tree Survey with QGIS
-The regulation dictates that the following information must be collected for each tree that is on municipal owned land:
-- Species or other special class
-- Dimensions (total height, diameter, etc.)
+## Progettare con QGIS un rilievo degli alberi conforme alla normativa
+La normativa stabilisce che per ogni albero che si trova su un terreno di proprietà comunale devono essere raccolte le seguenti informazioni:
+- Specie o altra classe speciale
+- Dimensioni (altezza totale, diametro, ecc.)
 - Approximate age
 - Health status
 - Geolocation

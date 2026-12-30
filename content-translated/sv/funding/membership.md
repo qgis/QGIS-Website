@@ -19,10 +19,10 @@ QGIS är ett projekt med öppen källkod. Utvecklingen av QGIS, dess dokumentati
 Vi ger fri tillgång till QGIS källkod och binärfiler på vår webbplats. Trots de enorma framsteg som gjorts genom detta ideella arbete behövs ytterligare finansiering för att stödja vårt arbete.
 ## Hur medlen används
 Vi använder bland annat medlen till:
-* betala utvecklare för att åtgärda buggar
+* betala utvecklare för att åtgärda fel
 * vårt årliga bidragsprogram som finansierar betydande förbättringar av QGIS-projektet
 * avgifter för värdtjänster för vår serverinfrastruktur
-* förbättringar av uppströmsbibliotek som QGIS är beroende av,
+* förbättringar av externa bibliotek som QGIS är beroende av,
 * en person som på heltid underhåller webbinfrastrukturen
 * en person som skriver dokumentation på heltid
 
@@ -36,7 +36,7 @@ I framtiden hoppas vi kunna utöka dessa aktiviteter i takt med att finansiering
 
 {{<rich-content-start themeClass="coloring-2" >}}
 ### € 27,000+
-Flaggskeppsmedlem (t.ex. företag med fler än 100 anställda eller statliga myndigheter)
+Flaggskeppsmedlem (exempelvis företag med fler än 100 anställda och statliga organisationer)
 
 {{<rich-content-end >}}
 
@@ -50,7 +50,7 @@ Flaggskeppsmedlem (t.ex. företag med fler än 100 anställda eller statliga myn
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 9,000+
-Stor medlem (t.ex. större städer, regioner eller företag med upp till 100 anställda)
+Stor medlem (exempelvis större städer, provinser eller företag med upp till 100 anställda)
 
 {{<rich-content-end >}}
 
@@ -64,7 +64,7 @@ Stor medlem (t.ex. större städer, regioner eller företag med upp till 100 ans
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 3,000+
-Medelstor medlem (t.ex. universitet, medelstora städer eller företag med upp till 50 anställda)
+Medelstor medlem (exempelvis universitet, medelstora städer eller företag med upp till 50 anställda)
 
 {{<rich-content-end >}}
 
@@ -78,7 +78,7 @@ Medelstor medlem (t.ex. universitet, medelstora städer eller företag med upp t
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 500+
-Liten medlem (t.ex. mindre städer eller företag med upp till 10 anställda)
+Liten medlem (exempelvis mindre städer eller företag med upp till 10 anställda)
 
 {{<rich-content-end >}}
 
@@ -94,9 +94,9 @@ Medlemsavgifterna godkänns eller ändras av QGIS generalförsamling. De definie
 
 Eftersom QGIS.ORG är ett globalt projekt och företag, ideella organisationer och myndigheter har olika ekonomiska förutsättningar finns inga obligatoriska medlemsnivåer. Stödmedlemmar väljer själva den nivå de har råd med.
 
-Styrelsen beslutar om godkännande av stödmedlemmar och förbehåller sig rätten att efter egen bedömning godkänna eller avslå ansökningar om stödmedlemskap och fortsatt stödmedlemskap.
+Antagning av stödmedlemmar sker efter styrelsens bedömning och godkännande. Styrelsen förbehåller sig rätten att godkänna eller avslå ansökningar om stödmedlemskap och fortsatt medlemskap efter eget bedömande.
 ## Förmåner för stödjande medlemskap
-Att stödja QGIS-projektet som en stödjande medlem ger följande fördelar:
+Som stödmedlem i QGIS-projektet får du följande fördelar:
 
 {{<columns-start >}}
 
@@ -233,7 +233,7 @@ Kassören samlar in nödvändiga uppgifter (t.ex. kontaktuppgifter, adress och t
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-quarter" >}}
-#### Verifiering av betalning
+#### Kontroll av betalning
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-align-items-flex-start is-three-quarters " >}}
@@ -316,7 +316,7 @@ Vi beklagar att vi inte tar emot öronmärkt finansiering eftersom det medför m
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ##### Varning
-Ansökningar om stödjande medlemskap bedöms av QGIS PSC. Vi förbehåller oss rätten att tacka nej om medlemsorganisationen eller parten verkar strida mot projektets värderingar. Det kan till exempel gälla erbjudanden från marknadsföringsföretag utan anknytning till GIS eller geografiska tjänster, eller erbjudanden där vi har skäl att tro att medlemslogotypen och marknadsföringsmaterialet på vår webbplats och i annat material skulle försämra användarnas upplevelse.
+QGIS PSC avgör vilka ansökningar om stödmedlemskap som godtas. Vi förbehåller oss rätten att avböja erbjudanden från organisationer eller parter som verkar strida mot projektets värderingar. Det kan exempelvis gälla marknadsföringsföretag utan anknytning till GIS eller rumsliga tjänster, eller fall där logotypen och marknadsföringsmaterialet på vår webbplats och i annat material bedöms försämra användarnas upplevelse.
 
 {{<rich-content-end >}}
 

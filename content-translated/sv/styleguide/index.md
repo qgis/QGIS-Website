@@ -8,14 +8,14 @@ type: page
 {{<content-start classes="content narrow" >}}
 # Visuell stilguide
 ## Version 1.0
-Detta är QGIS visuella stilguide. Dokumentet anger standarder för hur vår visuella identitet används. Det föreslår en modernisering av QGIS-varumärket för att göra det starkare, mer synligt och mer anpassningsbart till många olika användningsområden.
+Detta är QGIS visuella stilguide. Dokumentet definierar standarder för användningen av vår visuella identitet. Det föreslår en modernisering av QGIS varumärke för att göra det starkare, mer synligt och mer anpassningsbart till olika användningsområden.
 
 Den visuella stilguiden är ett levande dokument som togs fram för att utveckla ett enhetligt budskap och uttryck för QGIS. Det är ”levande” eftersom vi räknar med att det växer när vi täcker fler användningsområden där visuell enhetlighet är viktig och kan beskrivas med enkla regler. Standarderna och de enkla riktlinjerna här ska hålla presentationen enhetlig, vilket behövs för att framgångsrikt främja och marknadsföra QGIS-projektet.
 
 Vår visuella identitet symboliserar QGIS styrka, kvalitetslöfte och kompetens. Genom att använda logotypen, typsnitten och färgerna korrekt ser vi till att QGIS känns igen och sticker ut i kommunikationsbruset. De grafiska riktlinjerna är ett visuellt uttryck för QGIS och bör ligga till grund för vår övergripande kommunikationsstrategi.
 
-Den första versionen av den grafiska stilguiden beskriver kärnelementen i QGIS nya logotyp. Framtida versioner kommer att fokusera på varumärkesmaterial och hur QGIS-varumärket används på webben, mobila enheter och i tryck.
-## Logotyp
+Den första versionen av den grafiska stilguiden beskriver kärnelementen i QGIS nya logotyp. Framtida versioner kommer att fokusera på varumärkesmaterial och hur QGIS-varumärket sprids via webben, mobila enheter och trycksaker.
+## Ordmärke
 ### Original
 ![Huvudlogotyp](visual/main_logo.png) ![Huvudlogotyp i en färg](visual/main_logo_monochrome.png)
 
@@ -29,14 +29,14 @@ Den första versionen av den grafiska stilguiden beskriver kärnelementen i QGIS
 
 [`PNG-logotyp i en färg`](visual/qgis-logo-monochrome.png)
 
-Här visas QGIS nya logotyp. Kärnelementen i den ursprungliga logotypen, bokstaven Q med en pil genom sig, finns kvar. Den nya versionen ska vara skarp och skalbar och använder enklare och kraftigare former.
+Här visas QGIS nya logotyp. De viktigaste delarna av den ursprungliga logotypen (bokstaven Q med en pil genom) finns kvar. Den nya versionen har enklare och kraftigare former för att vara skarp och skalbar.
 
-De föreslagna ändringarna listas nedan.
-- Den ursprungliga känslan finns kvar, men logotypen är kraftigare
+De föreslagna ändringarna anges nedan.
+- Det ursprungliga uttrycket finns kvar men logotypen är kraftigare
 - Skuggorna har tagits bort
-- Q har ett linjärt typsnitt
+- Q är utan seriffer
 - Pilen blir en del av bokstaven Q
-- Texten i QGIS-logotypen bygger på det fria och öppet licensierade typsnittet Trueno Bold.
+- Texten i QGIS-logotypen bygger på det fria och öppna typsnittet Trueno Bold.
 
 ### Minimal
 ![Minimal](visual/minimal.png)
@@ -71,7 +71,7 @@ De föreslagna ändringarna listas nedan.
 
 [`PNG vit 128 px`](visual/qgis-icon-white128.png) [`PNG vit 64 px`](visual/qgis-icon-white64.png) [`PNG vit 32 px`](visual/qgis-icon-white32.png)
 ## Typografi
-### Typsnitten Trueno
+### Trueno-typsnitt
 Trueno är ett fritt seriftypsnitt från Font Library. För att bädda in det, använd
 ```
 <link rel="stylesheet" media="screen" href="https://fontlibrary.org/face/trueno" type="text/css"/>
@@ -103,7 +103,7 @@ HEX: #589632<br />RGB: 88, 150, 50<br />CMYK: 70.53, 18.84, 100, 3.7
 
 {{<columns-end >}}
 
-QGIS mörkgröna färg används för alla logotypelement i enfärgsversionen. Den kan också användas som bakgrundsfärg eller som färg för huvudrubriker och text.
+QGIS mörkgröna färg används för alla logotypelement i den monokroma versionen. Den kan även användas som bakgrunds-, rubrik- eller textfärg.
 
 **Ljusgrön**
 
@@ -123,13 +123,13 @@ HEX: #93b023<br />RGB: 147, 176, 35<br />CMYK: 50.62, 12.6, 100, 0.86
 
 {{<columns-end >}}
 
-QGIS ljusgröna färg används för innehåll av mindre vikt. Den kan användas som sekundär bakgrundsfärg eller som färg för text och länkar.
+QGIS ljusgröna färg används för innehåll av mindre vikt. Den kan användas som sekundär bakgrundsfärg eller som text- eller länkfärg.
 
 **Färgtoningen**
 
 ![Färgtoning](visual/gradient.png)
 
-De två primärfärgerna används i en lodrät linjär färgtoning i logotypen. Toningen kan också användas som bakgrund på webbplatser och i trycksaker
+De två primärfärgerna används som en vertikal linjär färgtoning i logotypen. Toningen kan även användas som bakgrund på webbplatsen och i trycksaker
 
 **Färgpalett**
 
@@ -171,7 +171,7 @@ HEX: #ee7913<br />RGB: 238, 121, 19<br />CMYK: 0, 62, 96, 0
 
 {{<columns-end >}}
 
-QGIS färger citrongul och orange används för accenter och uppmaningar till handling
+QGIS citrongula och orange färger används för accenter och uppmaningar till handling
 
 **Färgpalett**
 

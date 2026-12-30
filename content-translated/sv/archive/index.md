@@ -10,9 +10,9 @@ type: page
 ---
 {{<content-start >}}
 # Arkiv
-Tidigare versioner av QGIS finns tillgängliga på följande platser:
+Tidigare versioner av QGIS finns på följande platser:
 * [Nedladdningar från QGIS.org](/downloads)
-* [Äldre utgåvor för macOS / OS X](/downloads/macOS/)
+* [Äldre versioner för macOS / OS X](/downloads/macOS/)
 * [Nedladdningar från OSGeo](https://download.osgeo.org/qgis/)
 * [Äldre macOS/OS X-paket från Kyngchaos](https://www.kyngchaos.com/software/archive/).
 

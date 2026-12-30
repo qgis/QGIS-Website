@@ -1,19 +1,19 @@
 ---
 draft: false
 subtitle: ''
-title: Uttalande om mångfald
+title: Mångfaldsdeklaration
 type: page
 
 ---
 {{<content-start classes="content narrow" >}}
-# Uttalande om mångfald
-QGIS-projektet välkomnar och uppmuntrar alla att delta.
+# Mångfaldsdeklaration
+QGIS-projektet välkomnar och uppmuntrar allas deltagande.
 
 Oavsett hur du identifierar dig själv eller hur andra uppfattar dig så välkomnar vi dig. Vi välkomnar bidrag från alla så länge de bidrar konstruktivt till vår gemenskap.
 
-Även om mycket av arbetet med projektet är tekniskt värdesätter och uppmuntrar vi bidrag från personer med expertis inom andra områden och välkomnar dem till vår gemenskap.
+Mycket av arbetet i projektet är tekniskt, men vi uppskattar och uppmuntrar även bidrag från personer med expertis inom andra områden och välkomnar dem i vår gemenskap.
 
-Användbara kontakter:
+Kontaktuppgifter:
 
 QGIS PSC (projektstyrkommittén: [psc@qgis.org](mailto:psc@qgis.org))
 

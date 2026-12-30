@@ -99,7 +99,7 @@ Funktionen utvecklades av [Celia Buira](https://github.com/CeliaBuira)
 {{<changelog-category-end >}}
 
 {{<changelog-category-start id="category-annotations" >}}
-## Annoteringar
+## Annotationer
 {{<rich-box-start layoutClass="rounded" id="annotations-1" githubLink="https://github.com/qgis/QGIS/pull/67101" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
@@ -118,7 +118,7 @@ Funktionen utvecklades av [Denis Rouzaud](https://github.com/3nids)
 ### Stöd för textjustering för anteckningsobjekt av typen text längs linje
 Gör det möjligt att placera texten i slutet eller mitten av linjen för anteckningsobjekt av typen ”text längs linje”.
 
-Funktionen finansierades av North Road med tack till SLYR
+Funktionen finansierades av North Road med stöd från SLYR
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
@@ -148,7 +148,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Stöd för rotation av horisontella linjeetiketter
 Gör det möjligt att ange rotationsvinkeln för etiketter när linjeplaceringsläget ”horisontellt” används.
 
-Funktionen finansierades av North Road med tack till SLYR
+Funktionen finansierades av North Road med stöd från SLYR
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
@@ -310,7 +310,7 @@ När vinklar anges avlänkas förlängningarna i början eller slutet med den an
 
 <img src="images/entries/d23f87740e4c95b474779dac087339923c98e7fe.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av North Road med tack till SLYR
+Funktionen finansierades av North Road med stöd från SLYR
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
@@ -408,7 +408,7 @@ Funktionen utvecklades av [Dominik Cindric (Lutra Consulting)](https://github.co
 {{<changelog-category-end >}}
 
 {{<changelog-category-start id="category-forms-and-widgets" >}}
-## Formulär och komponenter
+## Formulär och widgetar
 {{<rich-box-start layoutClass="rounded" id="forms-and-widgets-1" githubLink="https://github.com/qgis/QGIS/pull/67963" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
@@ -607,7 +607,7 @@ Funktionen utvecklades av [Jacky Volpes](https://github.com/Djedouas)
 {{<changelog-category-end >}}
 
 {{<changelog-category-start id="category-profile-plots" >}}
-## Profildiagram
+## Profilplottar
 {{<rich-box-start layoutClass="rounded" id="profile-plots-1" githubLink="https://github.com/qgis/QGIS/pull/67484" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
@@ -692,19 +692,19 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 {{<changelog-category-end >}}
 
 {{<changelog-category-start id="category-notable-fixes" >}}
-## Viktiga rättelser
+## Viktiga rättningar
 ### Felrättningar av Alessandro Pasotti (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Ikonen för ett tillfälligt lager kan saknas i lagerträdet på Windows | [\#67531](https://github.com/qgis/QGIS/issues/67531) | [PR \#67532](https://github.com/qgis/QGIS/pull/67532) | [PR \#67556](https://github.com/qgis/QGIS/pull/67556) |
 | Ett fel uppstår när man försöker välja ”Ange kommentar ...” för en Postgres-vy i webbläsaren | [\#67358](https://github.com/qgis/QGIS/issues/67358) | [PR \#67528](https://github.com/qgis/QGIS/pull/67528) | Nej |
 | Transaktionsgrupper: efter ”Spara lagerändringar” går det inte längre att lämna redigeringsläget genom återställning (”no such savepoint”) | [\#67523](https://github.com/qgis/QGIS/issues/67523) | Uppströmsärende i GDAL [\#15294](https://github.com/OSGeo/gdal/issues/15294) | Ej tillämpligt |
 | \[sqlite\]\[gpkg\] Sparpunkter tas inte bort efter COMMIT | [\#15294](https://github.com/OSGeo/gdal/issues/15294) |  | Ej tillämpligt |
 | \[REGRESSION\] Inläsning av PostgreSQL-databaser i webbläsaren är betydligt långsammare i QGIS 4.2 än i 3.44 | [\#67454](https://github.com/qgis/QGIS/issues/67454) | [PR \#67585](https://github.com/qgis/QGIS/pull/67585) | Ej tillämpligt |
-| Postgres-dialogrutorna ”Ange kommentar” för tabeller och projekt bör radbryta texten i stället för att rulla horisontellt | [\#67357](https://github.com/qgis/QGIS/issues/67357) | [PR \#67594](https://github.com/qgis/QGIS/pull/67594) | Inte värt det |
+| Postgres-dialogrutorna ”Ange kommentar” för tabeller och projekt bör radbryta texten i stället för att rulla horisontellt | [\#67357](https://github.com/qgis/QGIS/issues/67357) | [PR \#67594](https://github.com/qgis/QGIS/pull/67594) | Inte värt besväret |
 | PostgreSQL: alla länkade stilar läses inte in med lagret | [\#67181](https://github.com/qgis/QGIS/issues/67181) | [PR \#67619](https://github.com/qgis/QGIS/pull/67619) | Ej tillämpligt |
 | Radbrytningstecknet för etiketter beaktas efter ändring av skiftläge | [\#67501](https://github.com/qgis/QGIS/issues/67501) | [PR \#67767](https://github.com/qgis/QGIS/pull/67767/) | Pågår |
-| Ett objekt som databasen avvisar betraktas som sparat och går förlorat när redigeringsläget växlas | [\#67474](https://github.com/qgis/QGIS/issues/67474) | [PR \#67792](https://github.com/qgis/QGIS/pull/67792) | Återstår |
+| Ett objekt som databasen avvisar betraktas som sparat och går förlorat när redigeringsläget växlas | [\#67474](https://github.com/qgis/QGIS/issues/67474) | [PR \#67792](https://github.com/qgis/QGIS/pull/67792) | Att göra |
 | GDAL-leverantören: raster i ett GeoPackage med både raster och vektorer får vektorlagrens referenssystem (eller inget) med GDAL \>= 3.12 | [\#67777](https://github.com/qgis/QGIS/issues/67777) | [PR \#67783](https://github.com/qgis/QGIS/pull/67783) | Ej tillämpligt |
 | En WMS GetMap-begäran till QGIS Server låser sig vid visning av ett inverterat polygonlager med formtoningsfyllning inklusive oskärpans styrka | [\#67142](https://github.com/qgis/QGIS/issues/67142) | Kan inte återskapa felet, stängt |  |
 | Ett objekt som databasen avvisar betraktas som sparat och går förlorat när redigeringsläget växlas | [\#67474](https://github.com/qgis/QGIS/issues/67474) | [PR \#67792](https://github.com/qgis/QGIS/pull/67792) |  |
@@ -718,7 +718,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alessandro Pasotti (QCooperative)](https://www.qcooperative.net/)
 ### Felrättningar av Julien Cabieces (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Anpassning i QGIS 4 fungerar inte | [\#67530](https://github.com/qgis/QGIS/issues/67530) | [PR \#67544](https://github.com/qgis/QGIS/pull/67544) | Ej tillämpligt |
 | Rasterkalkylatorn i 3.44 LTR ger felaktiga resultat | [\#67457](https://github.com/qgis/QGIS/issues/67457) | [PR \#67545](https://github.com/qgis/QGIS/pull/67545) | [PR \#67562](https://github.com/qgis/QGIS/pull/67562) |
@@ -727,7 +727,7 @@ Funktionen utvecklades av [Alessandro Pasotti (QCooperative)](https://www.qcoope
 | Användarens bokmärken migreras inte till QGIS 4 | [\#67583](https://github.com/qgis/QGIS/issues/67583) | [PR \#67667](https://github.com/qgis/QGIS/pull/67667) | Ej tillämpligt |
 | Migrering från QGIS 3 -\> QGIS 4: vid första starten visas gränssnittet på systemets språk i stället för det valda språket | [\#65237](https://github.com/qgis/QGIS/issues/65237) | [PR \#67667](https://github.com/qgis/QGIS/pull/67667) | Ej tillämpligt |
 | Migrering från QGIS 3 -\> QGIS 4: sökvägarna i QGIS3.ini hanteras fel när de överförs till QGIS4.ini | [\#65238](https://github.com/qgis/QGIS/issues/65238) | [PR \#67776](https://github.com/qgis/QGIS/pull/67776) | Ej tillämpligt |
-| Migrering från QGIS 3 -\> QGIS 4: om QGIS startas med --profiles-path och --profile kopieras inte QGIS3.ini till QGIS4.ini, utan en ny QGIS4.ini skapas | [\#65239](https://github.com/qgis/QGIS/issues/65239) | Åtgärdas inte |  |
+| Migrering från QGIS 3 -\> QGIS 4: om QGIS startas med --profiles-path och --profile kopieras inte QGIS3.ini till QGIS4.ini, utan en ny QGIS4.ini skapas | [\#65239](https://github.com/qgis/QGIS/issues/65239) | Kommer inte att rättas |  |
 | Rätta dra och släpp i anpassningsdialogrutan | [\#67968](https://github.com/qgis/QGIS/issues/67968) | [PR \#67709](https://github.com/qgis/QGIS/pull/67709) | Ej tillämpligt |
 | pluginManagerInterface().pluginMetadata() returnerar tomt värde eller fel om insticksmodulhanteraren aldrig har öppnats | [\#67291](https://github.com/qgis/QGIS/issues/67291) | [PR \#67785](https://github.com/qgis/QGIS/pull/67785) | [PR \#67985](https://github.com/qgis/QGIS/pull/67985) |
 | När en layoutvariabel läggs till markeras inte projektet som ändrat | [\#67261](https://github.com/qgis/QGIS/issues/67261) | [PR \#67789](https://github.com/qgis/QGIS/pull/67789) | [PR \#68004](https://github.com/qgis/QGIS/pull/68004) |
@@ -737,14 +737,14 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
 ### Felrättningar av Jean Felder (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Filtrering av objekt från ett WFS-lager ger ett fel i QGIS 4.2 | [\#67715](https://github.com/qgis/QGIS/issues/67715) | [PR \#67813](https://github.com/qgis/QGIS/pull/67813) | Ej tillämpligt |
 | Problem med TIN-interpolation och bryt- eller strukturlinjer | [\#66429](https://github.com/qgis/QGIS/issues/66429) | [PR \#67815](https://github.com/qgis/QGIS/pull/67815) | Ej tillämpligt |
 | Fel i teckensnittsmarkören i höjdprofilfönstret | [\#65865](https://github.com/qgis/QGIS/issues/65865) | [PR \#67818](https://github.com/qgis/QGIS/pull/67818) | Ej tillämpligt |
 | DXF-exportören skriver MTEXT kodat i UTF-8 men anger ANSI_949 när CP949 väljs | [\#67573](https://github.com/qgis/QGIS/issues/67573) | [PR \#67827](https://github.com/qgis/QGIS/pull/67827) | Ej tillämpligt |
 | Felaktig NaN-kontroll i QgsBox3D::isNull | Ej rapporterat | [PR \#67852](https://github.com/qgis/QGIS/pull/67852) | [PR \#67876](https://github.com/qgis/QGIS/pull/67876) |
-| Höjdprofilen känner inte igen regelbaserade symboler | [\#56035](https://github.com/qgis/QGIS/issues/56035) | [PR \#67855](https://github.com/qgis/QGIS/pull/67855) | Återstår |
+| Höjdprofilen känner inte igen regelbaserade symboler | [\#56035](https://github.com/qgis/QGIS/issues/56035) | [PR \#67855](https://github.com/qgis/QGIS/pull/67855) | Att göra |
 | Höjdprofil med rasterbaserad höjdmodell verkar förskjuten | [\#58236](https://github.com/qgis/QGIS/issues/58236) | [PR \#67859](https://github.com/qgis/QGIS/pull/67859) | [PR \#67883](https://github.com/qgis/QGIS/pull/67883) |
 | Höjdprofil: utseendeinställningen Kontinuerlig yta fungerar inte längre med vektordata | [\#64302](https://github.com/qgis/QGIS/issues/64302) | [PR \#67864](https://github.com/qgis/QGIS/pull/67864) | Ej tillämpligt |
 | Alternativet Kontinuerlig yta fungerar inte längre i QGIS 3.38.1 | [\#58393](https://github.com/qgis/QGIS/issues/58393) | Kan inte återskapa felet, stängt |  |
@@ -753,7 +753,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/en/)
 ### Felrättningar av Loïc Bartoletti (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Rätta bygget med LazPerf och Spatialindex | Inte rapporterat på GitHub, korrigeringar från FreeBSD | [PR \#67780](https://github.com/qgis/QGIS/pull/67780) | Ej tillämpligt |
 | Rätta fasning/avrundning | [\#67344](https://github.com/qgis/QGIS/issues/67344) | [PR \#67882](https://github.com/qgis/QGIS/pull/67882) | Ej tillämpligt |
@@ -762,7 +762,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Loïc Bartoletti (Oslandia)](https://oslandia.com/en/)
 ### Felrättningar av Germán Carrillo (OPENGIS.ch)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Anpassa test_core_expression till GEOS 3.15 | Ej rapporterat | [PR \#67592](https://github.com/qgis/QGIS/pull/67592) | Ej tillämpligt |
 | GEOS 3.15: delning av samlingar delar upp samlingen i enskilda delar | [\#67478](https://github.com/qgis/QGIS/issues/67478) | [PR \#67650](https://github.com/qgis/QGIS/pull/67650) | Ej tillämpligt |
@@ -770,24 +770,24 @@ Funktionen utvecklades av [Loïc Bartoletti (Oslandia)](https://oslandia.com/en/
 | M-värden försvinner när objekt delas | [\#40796](https://github.com/qgis/QGIS/issues/40796) | [PR \#67798](https://github.com/qgis/QGIS/pull/67798) | Ej tillämpligt |
 | Bygget av master misslyckas med utvecklingsversionen av GEOS | [\#67886](https://github.com/qgis/QGIS/issues/67886) | [PR \#67926](https://github.com/qgis/QGIS/pull/67926) | Ej tillämpligt |
 | Cirkeldiagram fungerar inte i version 3.34.9-Prizren | [\#62904](https://github.com/qgis/QGIS/issues/62904) | Inget fel | Ej tillämpligt |
-| Lägg till stöd för Z/M-geometrier i WFS-klienten | [\#57692](https://github.com/qgis/QGIS/issues/57692) | Redan åtgärdat | Ej tillämpligt |
-| Olika standardvärden för M beroende på funktion | [\#27792](https://github.com/qgis/QGIS/issues/27792) | Redan åtgärdat | Ej tillämpligt |
+| Lägg till stöd för Z/M-geometrier i WFS-klienten | [\#57692](https://github.com/qgis/QGIS/issues/57692) | Redan rättat | Ej tillämpligt |
+| Olika standardvärden för M beroende på funktion | [\#27792](https://github.com/qgis/QGIS/issues/27792) | Redan rättat | Ej tillämpligt |
 | Höjdprofil / QGIS 4: QgsPluginLayer visas inte om andra lager är synliga | [\#66965](https://github.com/qgis/QGIS/issues/66965) | [PR \#67967](https://github.com/qgis/QGIS/pull/67967) | Ej tillämpligt |
-| Räkna antalet objekt som passerar genom modellen | [\#15085](https://github.com/qgis/QGIS/issues/15085) | Redan åtgärdat | Ej tillämpligt |
+| Räkna antalet objekt som passerar genom modellen | [\#15085](https://github.com/qgis/QGIS/issues/15085) | Redan rättat | Ej tillämpligt |
 | Krasch när en CurvePolygon delas i QGIS master | [\#68203](https://github.com/qgis/QGIS/issues/68203) | [PR \#68220](https://github.com/qgis/QGIS/pull/68220) | Ej tillämpligt |
-| Sammanslagning av CurvedPolygon omvandlar äkta bågar till segment i QGIS | [\#60961](https://github.com/qgis/QGIS/issues/60961) | Redan åtgärdat | Ej tillämpligt |
+| Sammanslagning av CurvedPolygon omvandlar äkta bågar till segment i QGIS | [\#60961](https://github.com/qgis/QGIS/issues/60961) | Redan rättat | Ej tillämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Den här funktionen utvecklades av [Germán Carrillo (OPENGIS.ch)](https://opengis.ch/)
 ### Felrättningar av Alexander Bruy (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
-| Export till GeoParquet skriver utan varning 0 objekt. Dialogrutan Spara som begränsar standardvärdet för COMPRESSION_LEVEL (-1) till 0, vilket är ogiltigt för standardkomprimeringen. | [\#66822](https://github.com/qgis/QGIS/issues/66822) | Redan åtgärdat |  |
-| Fel och längsta körtid för qgis:tilesxyzdirectory i QGIS 3.34.15-Prizren ”Prizren” (386f2583a69) | [\#60526](https://github.com/qgis/QGIS/issues/60526) | Redan åtgärdat |  |
+| Export till GeoParquet skriver utan varning 0 objekt. Dialogrutan Spara som begränsar standardvärdet för COMPRESSION_LEVEL (-1) till 0, vilket är ogiltigt för standardkomprimeringen. | [\#66822](https://github.com/qgis/QGIS/issues/66822) | Redan rättat |  |
+| Fel och längsta körtid för qgis:tilesxyzdirectory i QGIS 3.34.15-Prizren ”Prizren” (386f2583a69) | [\#60526](https://github.com/qgis/QGIS/issues/60526) | Redan rättat |  |
 | Fel i rasterhistogrammet | [\#38298](https://github.com/qgis/QGIS/issues/38298) | Kan inte återskapa felet, stängt |  |
 | \[Processing\] ”Avstånd till närmaste nav” (native:distancetonearesthub) misslyckas om inte båda utdata anges, trots att båda är valfria | [\#67548](https://github.com/qgis/QGIS/issues/67548) | [PR \#67549](https://github.com/qgis/QGIS/pull/67549) | [PR \#67551](https://github.com/qgis/QGIS/pull/67551) |
-| Algoritmen för konkavt hölje ger felaktiga utdata | [\#54561](https://github.com/qgis/QGIS/issues/54561) | Redan åtgärdat |  |
+| Algoritmen för konkavt hölje ger felaktiga utdata | [\#54561](https://github.com/qgis/QGIS/issues/54561) | Redan rättat |  |
 | Tidszonen ignoreras när stilar sparade i GeoPackage listas | Ej rapporterat | [PR \#67554](https://github.com/qgis/QGIS/pull/67554) | [PR \#67579](https://github.com/qgis/QGIS/pull/67579) |
 | Dubbla stilar returneras när stilar i GeoPackage listas | Ej rapporterat | [PR \#67577](https://github.com/qgis/QGIS/pull/67577) | [PR \#67604](https://github.com/qgis/QGIS/pull/67604) |
 | Hjälpsidan visas fel i inställningen för GDAL:s skapandealternativ | [\#47433](https://github.com/qgis/QGIS/issues/47433) | [PR \#67588](https://github.com/qgis/QGIS/pull/67588) | Ej tillämpligt |
@@ -812,7 +812,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alexander Bruy (QCooperative)](https://www.qcooperative.net/)
 ### Felrättningar av Celia Buira (OPENGIS.ch)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Förhindra att flera fönster i modelldesignern skriver över modelländringar | Ej rapporterat | [PR \#68000](https://github.com/qgis/QGIS/pull/68000) |  |
 | Funktionen Visa utdatalager i modelldesignern fungerar inte om ett rumsligt index används för vektorlagret | [\#67743](https://github.com/qgis/QGIS/issues/67743) | [PR \#68076](https://github.com/qgis/QGIS/pull/68076) |  |
@@ -821,7 +821,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Den här funktionen utvecklades av [Celia Buira (OPENGIS.ch)](http://opengis.ch/)
 ### Felrättningar av Stefanos Natsis (Lutra Consulting)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Förhindra skrivning utanför gränserna i array_insert | Ej rapporterat | [PR \#67888](https://github.com/qgis/QGIS/pull/67888) | Ej tillämpligt |
 | Rätta identifiering och markering av punktmolnspunkter i 3D-vyer med olika referenssystem | Ej rapporterat | [PR \#67990](https://github.com/qgis/QGIS/pull/67990) | Nej |
@@ -848,7 +848,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Stefanos Natsis (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ### Felrättningar av Jan Caha (Lutra Consulting)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Hantera QgsInterval i uttryck för PG-drivrutinen | [\#62577](https://github.com/qgis/QGIS/issues/62577) | [PR \#68066](https://github.com/qgis/QGIS/pull/68066) |  |
 | Uppskatta inte utbredningen för TopoGeometry | [\#60593](https://github.com/qgis/QGIS/issues/60593) | [PR \#68057](https://github.com/qgis/QGIS/pull/68057) |  |
@@ -863,7 +863,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Den här funktionen utvecklades av [Jan Caha (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ### Felrättningar av Nyall Dawson (North Road)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad incheckning för 3.44 (GitHub) |
 | --- | --- | --- | --- |
 | Rätta en krasch vid etikettering | [\#68210](https://github.com/qgis/QGIS/issues/68210) | [PR \#68234](https://github.com/qgis/QGIS/pull/68234) | [PR \#68247](https://github.com/qgis/QGIS/pull/68247) |
 | Rättar en krasch när ett fält läggs till i en tom tabell via attributtabellen |  | [PR \#68146](https://github.com/qgis/QGIS/pull/68146) |  |

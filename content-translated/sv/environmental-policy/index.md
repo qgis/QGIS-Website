@@ -9,24 +9,24 @@ type: page
 # Miljöpolicy
 Motivering[](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/environmentalpolicy.html#rationale "Länk till denna rubrik")
 -
-Miljöfrågor, som klimatkrisen, den snabba minskningen av biologisk mångfald och föroreningar, är angelägna frågor för alla inom och utanför geovetenskapssamhället. Många QGIS-användare och bidragsgivare är geovetare eller geoinformatikspecialister. Som sådana måste vi agera ansvarsfullt och fungera som förebilder. Om vi agerar finns det en chans att de delar av allmänheten som är mindre informerade om dessa frågor också känner att det är bråttom att agera och hjälpa till att minska den mänskliga aktivitetens påverkan på vår planet.
+Miljöproblem som klimatkrisen, den snabba minskningen av biologisk mångfald och föroreningar är angelägna för alla inom geovetenskapen och för samhället i övrigt. Många QGIS-användare och bidragsgivare är geovetare eller geoinformatiker. Vi behöver därför agera ansvarsfullt och vara förebilder. Om vi agerar kan även människor som är mindre insatta i frågorna känna att det är bråttom och bidra till att minska människans påverkan på planeten.
 
 Policy[](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/environmentalpolicy.html#policy "Länk till denna rubrik")
 -
-QGIS.ORG och QGIS-gemenskapen har åtagit sig att agera ansvarsfullt när verksamheten påverkar miljön. Det gäller främst vår serverinfrastruktur och våra fysiska möten för bidragsgivare.
+QGIS.ORG och QGIS-gemenskapen förbinder sig att agera ansvarsfullt i verksamhet som har relevant miljöpåverkan. Det gäller främst vår serverinfrastruktur och fysiska möten för bidragsgivare.
 
 Serverinfrastruktur[](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/environmentalpolicy.html#server-infrastructure "Länk till denna rubrik")
 -
-Infrastrukturleverantören ska driva QGIS.ORG:s infrastruktur med förnybar energi. Hyrda server- eller molnresurser bör dimensioneras enligt deras förväntade belastning. Överdimensionering av infrastrukturresurser bör undvikas.
+Infrastrukturleverantören bör driva QGIS.ORG:s infrastruktur med förnybar energi. Hyrda server- och molnresurser bör dimensioneras efter den förväntade belastningen. Undvik att överdimensionera resurserna.
 
 Fysiska möten för bidragsgivare[](https://www.qgis.org/en/site/getinvolved/governance/codeofconduct/environmentalpolicy.html#physical-contributor-meetings "Länk till denna rubrik")
 -
 *Val av plats:* När platsen för ett möte med bidragsgivare väljs bör man ta hänsyn till hur avlägsen den är. Undvik mycket avlägsna platser dit de flesta deltagare måste flyga.
 
 *Resa till mötet:* Uppmuntra om möjligt deltagarna att välja mer miljövänliga färdsätt, helst tåg eller buss i stället för flyg. Uppmuntra samåkning när deltagarna reser med bil. QGIS.ORG har ett program där deltagare i möten för bidragsgivare kan begära ersättning för resekostnader. Vid beslut om resebidrag beaktas insatser för att resa med låg miljöpåverkan. Villkor för ersättning för flygbiljetter:
-> - ingen ersättning om det finns alternativa tågresor med en restid på <= 10 timmar (12 timmar om man inkluderar en anslutning med nattåg), även om tågbiljetten kostar mer än flygbiljetten.
-> - När flygresan måste väljas och resenären begär ersättning för resekostnaden, bör resenären betala extra för en klimatkompensation genom ett ackrediterat klimatkompensationsföretag. QGIS.ORG ersätter även denna extra kostnad.
-> - Exempel på organisationer som erbjuder koldioxidkompensation: MyClimate, Atmosfair eller andra jämförbara organisationer.
+> - Ingen ersättning ges om det finns alternativa tågresor på högst 10 timmar, eller 12 timmar med nattåg, även om tågbiljetten kostar mer än flyget.
+> - Om flyg måste väljas och resenären begär reseersättning bör personen betala extra för klimatkompensation genom ett ackrediterat företag. QGIS.ORG ersätter också denna extra kostnad.
+> - Exempel på organisationer som erbjuder klimatkompensation är MyClimate, Atmosfair och andra jämförbara organisationer.
 
 *Deltagande på distans:* För deltagare som inte kan närvara personligen uppmuntrar QGIS.org mötesarrangörerna att möjliggöra deltagande på distans genom schemalagda diskussioner och videokonferenser.
 

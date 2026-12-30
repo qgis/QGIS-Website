@@ -88,8 +88,8 @@ Modellen ger en vektorpolygon som visar den snötäckta ytan inom Snowys avrinni
 
 
 ## Resultat/Slutsats
-QGIS bearbetningsverktygslåda är ett kraftfullt sätt att automatisera arbetsflöden som denna snöklassificering. Modellen ovan automatiserar klassificeringen och levererar ett GIS-dataset som kan användas för visualisering och som indata till ytterligare statistiska tillämpningar. Den undanröjer subjektiva användarfel som förekom med SHL:s tidigare metoder och ger ett konsekvent, upprepningsbart klassificeringsverktyg. Några säsongsresultat visas här.
-### Skapare
-Andrew Jeffrey är GIS-analytiker vid Snowy Hydro Limited i Cooma i New South Wales, Australien. Han tog en kandidatexamen i naturvetenskap med inriktning mot rumsliga informationssystem vid Charles Sturt University i Wagga Wagga 2004. På Snowy Hydro Limited har han bidragit med geografiska analyser till bland annat ett försök med molnsådd och till den dagliga verksamheten.
+QGIS bearbetningsverktygslåda är ett kraftfullt sätt att automatisera ett arbetsflöde som denna snöklassificering. Modellen ovan automatiserar klassificeringen och ger ett GIS-dataset som kan användas för visualisering och som underlag för vidare statistiska analyser. Den eliminerar de subjektiva användarfel som var förknippade med SHL:s tidigare metoder och ger ett konsekvent, upprepningsbart klassificeringsverktyg. Några säsongsresultat visas här.
+### Författare
+Andrew Jeffrey är GIS-analytiker vid Snowy Hydro Limited i Cooma, New South Wales, Australien. Han tog en naturvetenskaplig kandidatexamen med inriktning mot geografiska informationssystem vid Charles Sturt University i Wagga Wagga 2004. På Snowy Hydro Limited har han kunnat ge geografiskt stöd till projekt som försöket med molnsådd och till den dagliga verksamheten.
 
 {{<content-end >}}

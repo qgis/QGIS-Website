@@ -17,33 +17,33 @@ type: case-study
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2011</span>
+  <span>1 marzo 2011</span>
 </p>
 
-There will be democratic teaching in our schools or education communities when we generalize the use of Open Source software. This demands not only a change in people\'s way of thinking (sometimes molded by advertising), but also a sustainable management of expenses and, indirectly, fighting against software piracy. These advantages which are inherent to the philosophy of the Open Source software will be the model to follow if we want a quality education without boundaries or dependencies of any kind. From this perspective, class 35 of the 12th grade belonging to the technological course of territory and environment at Jaime Moniz Secondary School, uses QGIS to develop activities proposed in Geographical Information Systems, Applied Information Systems and during their training period. Within the range of options of free GIS, there were three underlying reasons for the choice of Open Source selection: the user friendly and intuitive approach, supported by online information provided by forums; the several software plug-ins and the quality of the product in its final stage. (One should bear in mind that these academic works were done by students who belong to a very young age group.)
-## The Project —— Expectation
-Expectation was the most dominating feeling in the firth lessons! The group of students had only a theoretical and somewhat vague knowledge about the issue of GIS. It was, therefore, necessary to link practical activities to that theoretical knowledge - at first, through the gathering of geographical information by using a support map, within the school\'s perimeter, and later, by using a GPS, concerning the area surrounding the school. In figures 1 and 2 it is possible to view some of the activities developed in class.
+Ci sarà un insegnamento democratico nelle nostre scuole o comunità educative quando l'uso del software Open Source sarà generalizzato. Questo richiede non solo un cambiamento nel modo di pensare delle persone (a volte plasmato dalla pubblicità), ma anche una gestione sostenibile delle spese e, indirettamente, la lotta alla pirateria informatica. Questi vantaggi, propri della filosofia del software Open Source, saranno il modello da seguire se vogliamo un'istruzione di qualità, senza confini né dipendenze di alcun tipo. In quest'ottica, la classe 35 del 12º anno del corso tecnologico di territorio e ambiente della scuola secondaria Jaime Moniz usa QGIS per sviluppare le attività proposte in Sistemi Informativi Geografici, in Sistemi Informativi Applicati e durante il tirocinio. Tra le opzioni di GIS libero, i motivi alla base della scelta Open Source sono stati tre: l'approccio intuitivo e facile da usare, supportato dalle informazioni online dei forum; i numerosi plugin del software; la qualità del prodotto finale. (Va ricordato che questi lavori scolastici sono stati realizzati da studenti molto giovani.)
+## Il progetto: le aspettative
+Nelle prime lezioni il sentimento dominante era l'aspettativa! Il gruppo di studenti aveva solo una conoscenza teorica e piuttosto vaga del GIS. È stato quindi necessario collegare le attività pratiche a quella conoscenza teorica: prima raccogliendo informazioni geografiche con una mappa di supporto, all'interno del perimetro della scuola, e poi usando un GPS nell'area intorno alla scuola. Nelle figure 1 e 2 si possono vedere alcune delle attività svolte in classe.
 
 <figure>
 <img src="../images/portugal_funchal1.jpg" class="align-right" alt="portugal_funchal1.jpg" />
-<figcaption>Distribution of dustbins (green) and garden benches (yellow) at Jaime Moniz Secondary School</figcaption>
+<figcaption>Distribuzione dei cestini (verde) e delle panchine (giallo) nella scuola secondaria Jaime Moniz</figcaption>
 </figure>
 
-At present, some students are still using the QGIS to make different work plans during their training period. In figure 3, a student\'s work stands out: it is related to the distribution regarding the number of the inhabitants of Santo António, including a placement proposal for recycle containers, in a parish of Funchal.
+Attualmente alcuni studenti usano ancora QGIS per realizzare diversi piani di lavoro durante il tirocinio. Nella figura 3 spicca il lavoro di uno studente: riguarda la distribuzione del numero di abitanti di Santo António, una parrocchia di Funchal, e include una proposta di posizionamento dei contenitori per il riciclo.
 
 <figure>
 <img src="../images/portugal_funchal2.jpg" class="align-right" alt="portugal_funchal2.jpg" />
-<figcaption>Functional map of an area in the old part of the town of Funchal, surrounding Jaime Moniz Secondary School</figcaption>
+<figcaption>Mappa funzionale di un'area nella parte vecchia della città di Funchal, intorno alla scuola secondaria Jaime Moniz</figcaption>
 </figure>
 
 ## La scelta di QGIS
-Generally speaking, QGIS allured the students: "to accomplish basic functions of GIS through exercise associations of graphic and non-graphic elements"; "to upload alphanumeric data"; "use functions of spacial analysis"; "to make thematic maps"; "to make a Digital Elevation Model" and, last but not least, "to recognize the relevance of a free GIS for the analysis of geographical information, as well for the sustainable management of the territory". These theoretical and practical purposes are achieved together along with other goals, extremely important in the education context, such as: "creating a diversified educational experience"; "being in contact with local reality" and "developing a constructive, positive and critical mind".
+In generale, QGIS ha conquistato gli studenti: "svolgere le funzioni di base del GIS con esercizi che associano elementi grafici e non grafici"; "caricare dati alfanumerici"; "usare funzioni di analisi spaziale"; "creare mappe tematiche"; "creare un modello di elevazione digitale" e, non ultimo, "riconoscere l'importanza di un GIS libero per l'analisi delle informazioni geografiche e per la gestione sostenibile del territorio". Questi scopi teorici e pratici si raggiungono insieme ad altri obiettivi, estremamente importanti nel contesto educativo, come: "creare un'esperienza educativa diversificata"; "essere a contatto con la realtà locale" e "sviluppare uno spirito costruttivo, positivo e critico".
 ## Dalla classe al il mondo dell'istruzione
-The idea of creating a website: <http://www.sig-na-jaime-moniz.webnode.pt> implied two main purposes: "spreading the word about project works done by the students" and, simultaneously, "show the importance of Open Source QGIS for the accomplishment of these school works". At present, the website is a motivation source for the follow up of the whole teaching process.
+L'idea di creare un sito web, <http://www.sig-na-jaime-moniz.webnode.pt>, aveva due scopi principali: "far conoscere i progetti realizzati dagli studenti" e, allo stesso tempo, "mostrare l'importanza di QGIS, Open Source, per la realizzazione di questi lavori scolastici". Attualmente il sito web è una fonte di motivazione per seguire l'intero processo di insegnamento.
 
 <figure>
 <img src="../images/portugal_funchal3.jpg" class="align-right" alt="portugal_funchal3.jpg" />
-<figcaption>Placement proposal for recycle containers in the parish of Santo António</figcaption>
+<figcaption>Proposta di posizionamento dei contenitori per il riciclo nella parrocchia di Santo António</figcaption>
 </figure>
 
 ## Conclusione

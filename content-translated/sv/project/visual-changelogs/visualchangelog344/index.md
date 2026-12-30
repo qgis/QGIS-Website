@@ -32,7 +32,7 @@ QGIS stöds av givare och stödmedlemmar. En aktuell lista över givare som har 
 
 [Klicka här för att se alla våra stödmedlemmar]({{< ref "/funding/membership/members.md" >}})
 
-QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
+QGIS är fri programvara och du behöver inte betala för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande ger människor möjlighet att skapa ett bättre samhälle för hela mänskligheten.
 ## Tid
 ### Funktion: Låt gruppnoder för WMS-T exponera tidsdimensionen
 Ett nytt alternativ för WMS-T-lager gör det möjligt att exponera tidsdimensionen för gruppnoden i lagerträdet.
@@ -45,7 +45,7 @@ Ett datumintervall för tidsdimensionen har också lagts till i enlighet med sta
 
 <img src="images/entries/4916ef1bc94c95cbcb5b66d83e4c4093fe411693" class="img-responsive img-rounded" />
 
-Funktionen finansierades av Ifremer
+Den här funktionen finansierades av Ifremer
 
 Funktionen utvecklades av [Julien Cabieces](https://github.com/troopa81)
 ### Funktion: Fast datum och tid i rasterlagrens tidsläge
@@ -53,7 +53,7 @@ I ett rasterlagers tidsegenskaper kan användaren välja ett fast datum och kloc
 
 <img src="images/entries/d61699232fef2797a38e3fcbe18c65d889896308" class="img-responsive img-rounded" />
 
-Funktionen finansierades av Ifremer
+Den här funktionen finansierades av Ifremer
 
 Funktionen utvecklades av [Julien Cabieces](https://github.com/troopa81)
 ## Användargränssnitt
@@ -191,7 +191,7 @@ Det kan förhindra att automatiskt skapade teckenförklaringar blir för breda.
 
 <img src="images/entries/ec81517776eea3e38142ca38436789fbdb9e7f9a.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av North Road med tack till SLYR
+Funktionen finansierades av North Road med stöd från SLYR
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Uttryck
@@ -303,7 +303,7 @@ När lagerobjekt importeras till en databastabell kan användaren nu begränsa i
 Den här funktionen finansierades av Ocean Winds
 
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
-## Formulär och komponenter
+## Formulär och widgetar
 ### Funktion: Växla mellan fältnamn och fältalias i formulär
 I enlighet med [QEP 401](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-401-overview-widget-types.md) har egenskaperna för vektorlagret övergått till modellbaserade trädvyer.
 
@@ -411,7 +411,7 @@ En ny valfri inställning för Nominatim-sökaren gör det möjligt att begräns
 Den här funktionen finansierades av [level2](https://level2.si/)
 
 Den här funktionen utvecklades av [Uroš Preložnik](https://github.com/uprel)
-## Profildiagram
+## Profilplottar
 ### Funktion: Lägg till stöd för delavsnittsindikatorer
 Profildiagram stöder nu visning av delavsnittsindikatorer som återges som lodräta linjer i profilverktyget. Detta bygger på resultaten från [QEP#260](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/260) och stöder anpassad indikatorsymbolik samt indikatorer i både höjdprofilvyn och utskriftslayoutens element.
 
@@ -420,7 +420,7 @@ Profildiagram stöder nu visning av delavsnittsindikatorer som återges som lodr
 Den här funktionen finansierades av BRGM
 
 Funktionen utvecklades av [Jean Felder](https://github.com/ptitjano)
-## Bläddraren
+## Bläddrare
 ### Funktion: Flytta historiken för SQL-frågor till webbläsaren
 Panelen med historik för databasfrågor visas nu i dialogrutan Kör SQL i datapanelen, i enlighet med [QEP#332](https://github.com/qgis/QGIS-Enhancement-Proposals/blob/master/qep-332-sql-query-history.md).
 
@@ -528,7 +528,7 @@ Användaren kan nu redigera ytterligare serveregenskaper för en grupp i lagertr
 
 <img src="images/entries/41632eca99d103daf60c2d90b21ce9a543dfc53f.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av Ifremer
+Den här funktionen finansierades av Ifremer
 
 Funktionen utvecklades av [Julien Cabieces](https://github.com/troopa81)
 ## Programmerbarhet
@@ -546,9 +546,9 @@ Det ger också tillgång till fler funktioner, till exempel att ange GPS-spåret
 Den här funktionen finansierades av [the Danish Nature Agency, Naturstyrelsen](https://naturstyrelsen.dk/)
 
 Den här funktionen utvecklades av [Germán Carrillo](https://github.com/gacarrillor)
-## Viktiga rättelser
+## Viktiga rättningar
 ### Funktion: Felrättningar av Even Rouault (Spatialys)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Import av CSV till GeoPackage (x/y-data) bortser från fler än 5 miljoner rader | [\#60966](https://github.com/qgis/QGIS/issues/60966) | Kan inte återskapas |  |
 | OGC API: Begäran om att skapa ett objekt misslyckas när Location-huvudet är skrivet med små bokstäver | [\#61729](https://github.com/qgis/QGIS/issues/61729) | [PR \#61814](https://github.com/qgis/QGIS/pull/61814) | [PR \#61835](https://github.com/qgis/QGIS/pull/61835) |
@@ -570,7 +570,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Alessandro Pasotti (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | QGIS Server – etikettbakgrunden blir genomskinlig beroende på lagrets transparens | [\#61801](https://github.com/qgis/QGIS/issues/61801) | Åtgärdas inte (inget fel) |  |
 | Inkonsekvent innehåll i OpenAPI-specifikationen för OGC API | [\#61848](https://github.com/qgis/QGIS/issues/61848) | [PR \#61903](https://github.com/qgis/QGIS/pull/61903) | [PR \#61922](https://github.com/qgis/QGIS/pull/61922) |
@@ -600,7 +600,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alessandro Pasotti (QCooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Jacky Volpes (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | QgsOptions: Värdet för språkinställningen sparas bara om det inte är tomt | [\#52359](https://github.com/qgis/QGIS/issues/52359) | [PR \#62137](https://github.com/qgis/QGIS/pull/62137) | [PR \#62171](https://github.com/qgis/QGIS/pull/62171) |
 | Utbredningen uppdateras inte efter digitalisering av objekt i ett minneslager | [\#60830](https://github.com/qgis/QGIS/issues/60830) | [PR \#62159](https://github.com/qgis/QGIS/pull/62159) | [PR \#62189](https://github.com/qgis/QGIS/pull/62189) |
@@ -611,7 +611,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Felrättningar av Jean Felder (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | QgsOptions: Värdet för språkinställningen sparas bara om det inte är tomt | [\#52359](https://github.com/qgis/QGIS/issues/52359) | [PR \#62137](https://github.com/qgis/QGIS/pull/62137) | [PR \#62171](https://github.com/qgis/QGIS/pull/62171) |
 | Utbredningen uppdateras inte efter digitalisering av objekt i ett minneslager | [\#60830](https://github.com/qgis/QGIS/issues/60830) | [PR \#62159](https://github.com/qgis/QGIS/pull/62159) | [PR \#62189](https://github.com/qgis/QGIS/pull/62189) |
@@ -622,7 +622,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Felrättningar av Alexander Bruy (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Bättre stöd för SQL-lager och virtuella lager som indata vid bearbetning | [\#39138](https://github.com/qgis/QGIS/issues/39138) | [PR \#61880](https://github.com/qgis/QGIS/pull/61880) | [PR \#61902](https://github.com/qgis/QGIS/pull/61902) |
 | Ett virtuellt lager ger fel i GDAL:s bearbetningsalgoritmer | [\#59364](https://github.com/qgis/QGIS/issues/59364) | [PR \#61880](https://github.com/qgis/QGIS/pull/61880) | [PR \#61902](https://github.com/qgis/QGIS/pull/61902) |
@@ -641,7 +641,7 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/en/)
 | Inkonsistenser i leverantörernas anslutningsdialogrutor | [\#43951](https://github.com/qgis/QGIS/issues/43951) | [PR \#61948](https://github.com/qgis/QGIS/pull/61948) | Ej tillämpligt |
 | Källhanteraren och konfigurationsdialogrutan för WMS är för höga | [\#60477](https://github.com/qgis/QGIS/issues/60477) | [PR \#61948](https://github.com/qgis/QGIS/pull/61948) | Ej tillämpligt |
 | Den nya dialogrutan för HTTP-anslutningar (WMS med flera) är för hög | [\#61867](https://github.com/qgis/QGIS/issues/61867) | [PR \#61948](https://github.com/qgis/QGIS/pull/61948) | Ej tillämpligt |
-| Duplicerat objectName i Oracle-dialogrutan | Ej rapporterat | [PR \#61944](https://github.com/qgis/QGIS/pull/61944) | Ej tillämpligt |
+| Duplicerat objectName i Oracle-dialogrutan | inte rapporterat | [PR \#61944](https://github.com/qgis/QGIS/pull/61944) | Ej tillämpligt |
 | ”Spara som” fungerar inte... | [\#30130](https://github.com/qgis/QGIS/issues/30130) | [PR \#61960](https://github.com/qgis/QGIS/pull/61960) | Ej tillämpligt |
 | Ändring av projektets referenssystem uppdaterar inte visningen av koordinaternas referenssystem | [\#61684](https://github.com/qgis/QGIS/issues/61684) | [PR \#61995](https://github.com/qgis/QGIS/pull/61995) | Ej tillämpligt |
 | Widgeten för val av referenssystem uppdateras inte när projektets referenssystem ändras | [\#56454](https://github.com/qgis/QGIS/issues/56454) | [PR \#61989](https://github.com/qgis/QGIS/pull/61989) | [PR \#62022](https://github.com/qgis/QGIS/pull/62022) |
@@ -661,44 +661,44 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alexander Bruy (QCooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Stefanos Natsis (LutraConsulting)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Anslutningen till STAC-klienten misslyckas | [\#62232](https://github.com/qgis/QGIS/issues/62232) | [PR \#62258](https://github.com/qgis/QGIS/pull/62258) | Ej tillämpligt |
 | \[webbläsare\] Olämpliga menyer i snabbmenyn för Postgres-anslutningar | [\#62183](https://github.com/qgis/QGIS/issues/62183) | [PR \#62270](https://github.com/qgis/QGIS/pull/62270#discussion_r2149355232) | Ej tillämpligt |
 | QGIS master kraschar vid användning av verktyget för omformning av objekt | [\#55859](https://github.com/qgis/QGIS/issues/55859) | [PR \#62295](https://github.com/qgis/QGIS/pull/62295) | [PR \#62326](https://github.com/qgis/QGIS/pull/62326) |
 | Omforma objekt kan inte hantera exklaver som uppstår | [\#24884](https://github.com/qgis/QGIS/issues/24884) | [PR \#62312](https://github.com/qgis/QGIS/pull/62312) |  |
 | Omformningsverktyget följer inte ”Undvik överlappningar” när ett objekt är valt. | [\#61720](https://github.com/qgis/QGIS/issues/61720) | [PR \#62312](https://github.com/qgis/QGIS/pull/62312) |  |
-| Åtgärda omformning vid fästning mot ett segment | Ej rapporterat | [PR \#62315](https://github.com/qgis/QGIS/pull/62315) |  |
-| Ohanterat GEOS-undantag vid omformning | Ej rapporterat | [PR \#62322](https://github.com/qgis/QGIS/pull/62322) |  |
-| Omformning returnerar Success i stället för NothingHappened | Ej rapporterat | [PR \#62323](https://github.com/qgis/QGIS/pull/62323) | [PR \#62336](https://github.com/qgis/QGIS/pull/62336) |
-| Omformningsverktyget försöker köras med en enda digitaliserad punkt | Ej rapporterat | [PR \#62324](https://github.com/qgis/QGIS/pull/62324) |  |
-| Åtgärda krasch när den första digitaliserade punkten ångras i formverktygen | Ej rapporterat | [PR \#62335](https://github.com/qgis/QGIS/pull/62335) |  |
-| Åtgärda krascher i formverktygen när för få punkter har digitaliserats | Ej rapporterat | [PR \#62338](https://github.com/qgis/QGIS/pull/62338) |  |
+| Åtgärda omformning vid fästning mot ett segment | inte rapporterat | [PR \#62315](https://github.com/qgis/QGIS/pull/62315) |  |
+| Ohanterat GEOS-undantag vid omformning | inte rapporterat | [PR \#62322](https://github.com/qgis/QGIS/pull/62322) |  |
+| Omformning returnerar Success i stället för NothingHappened | inte rapporterat | [PR \#62323](https://github.com/qgis/QGIS/pull/62323) | [PR \#62336](https://github.com/qgis/QGIS/pull/62336) |
+| Omformningsverktyget försöker köras med en enda digitaliserad punkt | inte rapporterat | [PR \#62324](https://github.com/qgis/QGIS/pull/62324) |  |
+| Åtgärda krasch när den första digitaliserade punkten ångras i formverktygen | inte rapporterat | [PR \#62335](https://github.com/qgis/QGIS/pull/62335) |  |
+| Åtgärda krascher i formverktygen när för få punkter har digitaliserats | inte rapporterat | [PR \#62338](https://github.com/qgis/QGIS/pull/62338) |  |
 | Krasch varje gång jag försöker ändra en polygon med ”Aktivera spårning” markerat. | [\#60856](https://github.com/qgis/QGIS/issues/60856) | [PR \#62345](https://github.com/qgis/QGIS/pull/62345) |  |
 | Spårningsfunktionen i verktygen för fästning får QGIS att stängas när den startas | [\#60978](https://github.com/qgis/QGIS/issues/60978) | [PR \#62345](https://github.com/qgis/QGIS/pull/62345) |  |
 | Krasch vid digitalisering av vektorer med spårningsverktyget | [\#62163](https://github.com/qgis/QGIS/issues/62163) | [PR \#62345](https://github.com/qgis/QGIS/pull/62345) |  |
 | QGIS 3.40.7 Bratislava kraschar varje gång jag försöker skapa polygoner med spårningsverktyget | [\#62342](https://github.com/qgis/QGIS/issues/62342) | [PR \#62345](https://github.com/qgis/QGIS/pull/62345) |  |
-| Avancerade topologiinställningar fungerar felaktigt på oberoende lager | Inget fel |  |  |
+| Avancerade topologiinställningar fungerar felaktigt på oberoende lager | Inte ett fel |  |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Stefanos Natsis (LutraConsulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Felrättningar av Germán Carrillo (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Gamla relationer i formuläret går inte att ta bort efter att lagret exporterats till en ny fil och den gamla stilen tillämpats | [\#44683](https://github.com/qgis/QGIS/issues/44683) | Kan inte återskapa felet |  |
 | \[Processing-verktygslådan\] Sökrutans resultat uppdateras inte när listan över leverantörer ändras | [\#26435](https://github.com/qgis/QGIS/issues/26435) | [PR \#62162](https://github.com/qgis/QGIS/pull/62162) | Nej |
 | Tvetydiga JSON-fel | [\#42832](https://github.com/qgis/QGIS/issues/42832) | [PR \#62247](https://github.com/qgis/QGIS/pull/62247) | [PR \#62262](https://github.com/qgis/QGIS/pull/62262) |
 | Tillåt inte punktlager som indata till Oriented Minimum Bounding Box | [\#62126](https://github.com/qgis/QGIS/issues/62126) | [PR \#62300](https://github.com/qgis/QGIS/pull/62300) | [PR \#62330](https://github.com/qgis/QGIS/pull/62330) |
-| Se till att fel rapporteras till anroparen när SLD sparas i databasen, exempelvis till algoritmen för paketering av lager | Ej rapporterat | [PR \#62332](https://github.com/qgis/QGIS/pull/62332) |  |
+| Se till att fel rapporteras till anroparen när SLD sparas i databasen, exempelvis till algoritmen för paketering av lager | inte rapporterat | [PR \#62332](https://github.com/qgis/QGIS/pull/62332) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Mathieu Pellerin (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| QGIS kan inte importera sprites från OpenStreetMaps vektorplattstilar | Ej rapporterat | [PR \#62175](https://github.com/qgis/QGIS/pull/62175) |  |
+| QGIS kan inte importera sprites från OpenStreetMaps vektorplattstilar | inte rapporterat | [PR \#62175](https://github.com/qgis/QGIS/pull/62175) |  |
 | Menyraden följer inte den angivna teckenstorleken i Qt 6-bygget | [\#62007](https://github.com/qgis/QGIS/issues/62007) | [PR \#62086](https://github.com/qgis/QGIS/pull/62086) |  |
 | I QGIS med Qt 6 syns gränssnittet för profilval dåligt | [\#61557](https://github.com/qgis/QGIS/issues/61557) | [PR \#62083](https://github.com/qgis/QGIS/pull/62083) |  |
 | Klipp ut efter utbredning skriver ut ett fel i konsolen | [\#61365](https://github.com/qgis/QGIS/issues/61365) | [PR \#62075](https://github.com/qgis/QGIS/pull/62075) | [PR \#62094](https://github.com/qgis/QGIS/pull/62094) |
@@ -708,17 +708,17 @@ Funktionen utvecklades av [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 | När ”Inkludera Z-dimension” avmarkeras inkluderas ändå Z om geometritypen är automatisk | [\#61554](https://github.com/qgis/QGIS/issues/61554) | [PR \#62068](https://github.com/qgis/QGIS/pull/62068) | [PR \#62092](https://github.com/qgis/QGIS/pull/62092) |
 | Etiketternas teckenstil återgår till Normal i gränssnitt som inte är på engelska (vänster till höger, Qt 5) | [\#61660](https://github.com/qgis/QGIS/issues/61660) | [PR \#62067](https://github.com/qgis/QGIS/pull/62067) | [PR \#62080](https://github.com/qgis/QGIS/pull/62080) |
 | Anpassade kortkommandon ersätter inte standardkommandona vid import från XML | [\#61717](https://github.com/qgis/QGIS/issues/61717) | [PR \#62063](https://github.com/qgis/QGIS/pull/62063) |  |
-| QGIS kan inte hantera en källa som innehåller en relativ sökväg till roten på servern som tillhandahåller stilens JSON-fil | Ej rapporterat | [PR \#62062](https://github.com/qgis/QGIS/pull/62062) | [PR \#62084](https://github.com/qgis/QGIS/pull/62084) |
+| QGIS kan inte hantera en källa som innehåller en relativ sökväg till roten på servern som tillhandahåller stilens JSON-fil | inte rapporterat | [PR \#62062](https://github.com/qgis/QGIS/pull/62062) | [PR \#62084](https://github.com/qgis/QGIS/pull/62084) |
 | Det går inte att spara lager som gpkg.zip | [\#61773](https://github.com/qgis/QGIS/issues/61773) | [PR \#62049](https://github.com/qgis/QGIS/pull/62049) | [PR \#62185](https://github.com/qgis/QGIS/pull/62185) |
 | Rutorna för indataattribut under Utseende visas inte som markerade | [\#61994](https://github.com/qgis/QGIS/issues/61994) | [PR \#62047](https://github.com/qgis/QGIS/pull/62047) | [PR \#62056](https://github.com/qgis/QGIS/pull/62056) |
 | QGIS-sökaren: Beteendet har ändrats mellan 3.22 och 3.4x | [\#62013](https://github.com/qgis/QGIS/issues/62013) | [PR \#62043](https://github.com/qgis/QGIS/pull/62043) | [PR \#62058](https://github.com/qgis/QGIS/pull/62058) |
-| Olika problem med avstånd och storlek i den nya anslutningsdialogrutan | Ej rapporterat | [PR \#62041](https://github.com/qgis/QGIS/pull/62041) |  |
+| Olika problem med avstånd och storlek i den nya anslutningsdialogrutan | inte rapporterat | [PR \#62041](https://github.com/qgis/QGIS/pull/62041) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Mathieu Pellerin (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Julien Cabieces (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Färgerna i PDF-utdata ser urblekta ut och återges inte korrekt | [\#61674](https://github.com/qgis/QGIS/issues/61674) | [PR \#62091](https://github.com/qgis/QGIS/pull/62091) | [PR \#62107](https://github.com/qgis/QGIS/pull/62107) |
 | \[Oracle\] Åtgärda testet PyQgsProviderRegistry | Test i Qt 6 misslyckas | [PR \#62109](https://github.com/qgis/QGIS/pull/62109) | Nej |
@@ -728,7 +728,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Felrättningar av Nyall Dawson (North Road)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Åtgärda hanteringen av tangenten för gångläge | Ej rapporterat | [PR \#62331](https://github.com/qgis/QGIS/pull/62331) | Ej tillämpligt |
 | Höj QImageReaders allokeringsgräns för byggen med Qt 6 | Ej rapporterat | [PR \#62320](https://github.com/qgis/QGIS/pull/62320) | Ej tillämpligt |

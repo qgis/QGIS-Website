@@ -14,7 +14,7 @@ type: visual-changelog
 
 Utgivningsdatum: 2016-10-21
 
-Detta är den sista utgåvan i 2.x-serien. Den aktuella långtidsutgåvan (LTR) är fortfarande version 2.14.x. Den här utgåvan innehåller stegvisa förbättringar jämfört med föregående utgåva. Merparten av arbetet är nu inriktat på utvecklingen av QGIS 3.0, vår nästa generations utgåva som planeras till slutet av första kvartalet 2017.
+Detta är den sista utgåvan i 2.x-serien. Den aktuella långtidsutgåvan (LTR) är fortfarande version 2.14.x. Utgåvan innehåller stegvisa förbättringar jämfört med den föregående. Merparten av arbetet är nu inriktat på QGIS 3.0, vår nästa generations utgåva som planeras till slutet av första kvartalet 2017.
 
 **Tack**
 
@@ -22,11 +22,11 @@ Vi vill tacka utvecklarna, dokumentationsförfattarna, testarna och alla de mån
 
 QGIS får stöd av givare och sponsorer. En aktuell förteckning över givare som lämnat stora och små ekonomiska bidrag finns i vår [givarlista](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Om du vill bli officiell projektsponsor kan du besöka vår [sponsringssida](https://qgis.org/en/site/about/sponsorship.html#sponsorship). Sponsringen hjälper oss att finansiera våra halvårliga utvecklarmöten, underhålla projektets infrastruktur och bekosta felrättning. Nedan finns en fullständig lista över aktuella sponsorer. Ett varmt tack till alla våra sponsorer!
 
-QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
+QGIS är fri programvara och du är inte skyldig att betala något för att använda den. Vi vill uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att ett samhälle blir bättre när människor får verktyg för att fatta geografiskt grundade beslut.
 
 {{<table-of-contents >}}
 ## Sponsorer för QGIS version 2.18.0
-Varje år får vi också stöd från organisationer som uppskattar vårt arbete och vill underlätta projektets fortsatta utveckling. Nedan listar vi dessa sponsorer och tackar dem för deras stöd!
+Varje år får vi också stöd från organisationer som uppskattar vårt arbete och vill främja den fortlöpande utvecklingen av projektet. Vi listar sponsorerna nedan och tackar dem för deras stöd!
 
 {{<fund type="changelog" relativeImgPath=true >}}
 ## Allmänt
@@ -36,8 +36,8 @@ Alla `http`- och `mailto`-länkar i attributvärden omvandlas nu automatiskt til
 ![bild58](images/entries/eab95eb0acb92a68edeee71a13ea23d77b88d307.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Sandro Mani (Sourcepole)](https://sourcepole.ch/)
-### Funktion: Använd mushjulet över färgdialogens reglage
-I QGIS 2.18 kan du nu använda mushjulet över valfritt reglage i dialogrutan för färgval för att öka eller minska värdet i små steg. Det är ett smidigt kortkommando för mindre justeringar av färgkomponenterna.
+### Funktion: Mushjul över skjutreglage i färgdialogrutan
+I QGIS 2.18 kan du rulla mushjulet över valfritt skjutreglage i färgväljaren för att ändra värdet i små steg. Det är en praktisk genväg för finjustering.
 
 ![bild59](images/entries/ab472e2c8270ba64bee64bbbf8c9f5104edc79de.gif)
 
@@ -53,8 +53,8 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Symbolik
-### Funktion: Färgväljaren finns nu i panelen för lagerstilar
-När du klickar på en färgknapp i panelen för lagerstil i QGIS 2.18 öppnas färgväljaren i själva panelen. Det gör att du kan ändra färger interaktivt och direkt förhandsvisa resultatet.
+### Funktion: Färgväljaren är nu inbäddad i lagrets stilpanel
+I QGIS 2.18 öppnas färgväljaren inuti stilpanelen när du klickar på en färgknapp i lagrets stilpanel, i stället för i en separat dialogruta. Det gör att du kan ändra färger interaktivt och direkt se resultatet.
 
 ![bild42](images/entries/3af7533f5148810d0c26a221d7acdccaf1d7a835.png.400x300_q85_crop.webp)
 
@@ -62,10 +62,10 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Etikettering
-### Funktion: Stöd för ersättningslistor för etiketter
+### Funktion: Stöd för ersättningslistor vid etikettering
 Gör det möjligt att ange en lista med textersättningar för etiketterna, till exempel för att förkorta gatuslag.
 
-Du kan exportera och importera listor med ersättningar för att lättare återanvända och dela dem.
+Du kan exportera och importera ersättningslistor för att enklare återanvända och dela dem.
 
 ![bild43](images/entries/a73aec5fad4c5e39800e462bbac6dd2597f98cba.png.400x300_q85_crop.webp)
 
@@ -73,15 +73,15 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Förbättrad algoritm för placering av linjeetiketter
-Läget för parallell etikettering av linjelager har förbättrats avsevärt med en ny algoritm som undviker att placera etiketter över taggiga delar av objektens geometrier.
+Det parallella etiketteringsläget för linjelager har förbättrats avsevärt med en ny algoritm som undviker att placera etiketter över ojämna delar av objektens geometrier.
 
 ![bild44](images/entries/5b77d12263e0dabfb0649f27d92188613796f409.png.400x300_q85_crop.webp)
 
-Funktionen finansierades av Andreas Neumann
+Den här funktionen finansierades av Andreas Neumann
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Etikettera polygoner med böjda etiketter längs omkretsen
-Det här lägger till ett nytt sätt att etiketterera polygoner med böjda etiketter längs polygonens omkrets.
+Det här lägger till ett nytt läge för polygonetikettering där polygonens omkrets får en böjd etikett.
 
 ![bild45](images/entries/c7a28cf09a0f1646210faaae85a56c2209ee15e9.PNG.400x300_q85_crop.webp)
 
@@ -89,8 +89,8 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Rendering
-### Funktion: Förhandsvisning av rasterrutor (WMTS- och XYZ-lager)
-I tidigare versioner av QGIS behövde användarna vänta tills alla kartplattor för ett lager hade hämtats innan kartan kunde visas. Nu visas plattorna i kartvyn så snart de hämtas, vilket förkortar väntetiden innan något visas. Tidigare hämtade plattor med lägre eller högre upplösning kan dessutom användas för förhandsvisning i områden där plattorna med rätt upplösning ännu inte har hämtats.
+### Funktion: Förhandsvisning av rasterplattor (WMTS- och XYZ-lager)
+I tidigare QGIS-versioner behövde användarna vänta tills alla plattor i ett lager hade hämtats för att se kartan. Nu visas plattorna på kartytan direkt när de hämtas, vilket förkortar väntetiden avsevärt. Tidigare hämtade plattor med lägre eller högre upplösning kan dessutom användas i förhandsvisningen där plattor med rätt upplösning ännu inte har hämtats.
 
 ![bild46](images/entries/007bf6d09a1f67e0c0c4ee71d48081185c0c5c84.gif)
 
@@ -98,22 +98,22 @@ Funktionen finansierades av [Land Information New Zealand](http://www.linz.govt.
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ### Funktion: Avbrytbar rendering av raster (WMS-, WMTS-, WCS- och XYZ-lager)
-Den här förbättringen gör det enklare att arbeta med rasterlager från fjärrservrar. Tidigare behövde man vänta tills hämtningen var klar innan man kunde zooma eller flytta kartan igen, eftersom gränssnittet var låst under tiden. Nu kan renderingen av rasterlager avbrytas när som helst.
+Det här förbättrar användarupplevelsen vid arbete med rasterlager från fjärrservrar. Tidigare behövde du vänta tills hämtningen var klar innan du kunde zooma eller panorera kartan, eftersom gränssnittet var låst under tiden. Nu kan du när som helst avbryta renderingen av rasterlager.
 
 Funktionen finansierades av [Land Information New Zealand](http://www.linz.govt.nz/)
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ## Datahantering
-### Funktion: Lägg till en flagga för att bara kopiera markerade objekt
-Insticksmodulen för offlineredigering följer med QGIS och låter dig hämta en fjärrdatamängd för offlinearbete, till exempel från en databas, redigera den i fält och sedan synkronisera den när du är tillbaka på kontoret. Nu går det även att arbeta offline med bara en delmängd av stora lager.
+### Funktion: Lägg till flagga för att bara kopiera markerade objekt
+Insticksmodulen för offline-redigering medföljer QGIS och låter dig koppla från en fjärrdatamängd, t.ex. från en databas, redigera den i fält och synkronisera den igen på kontoret. Nu kan du även arbeta med en delmängd av stora lager.
 
 ![bild47](images/entries/ec977674f356d5376d19be49534818a4cc830c64.png.400x300_q85_crop.webp)
 
 Funktionen finansierades av DB Fahrwegdienste GmbH
 
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-## Formulär och komponenter
-### Funktion: Styr etiketter för enskilda redigeringswidgetar
+## Formulär och widgetar
+### Funktion: Styr etiketter för enskilda redigeringskontroller
 Det går att styra etiketterna för enskilda redigeringskomponenter i ett formulär. I redigeraren för dra och släpp kan du dubbelklicka på ett objekt för att ange om dess etikett ska visas.
 
 Du kan dessutom ställa in om knapparna för att länka och avlänka ska visas i komponenten för relationsreferenser. Det är användbart att dölja dem i 1:n-relationer där ett underordnat objekt inte kan finnas utan sitt överordnade objekt.
@@ -123,17 +123,17 @@ Du kan dessutom ställa in om knapparna för att länka och avlänka ska visas i
 Funktionen finansierades av [Kanton Zug, GIS-Fachstelle](http://geo.zg.ch/)
 
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Funktion: Villkorsstyrd visning av flikar och grupprutor
-Ett nytt konfigurationsalternativ gör att flikar och grupprutor i dra-och-släpp-formulär kan visas eller döljas beroende på villkor.
+### Funktion: Villkorsstyrd synlighet för flikar och grupprutor
+Det här lägger till ett konfigurationsalternativ för att visa eller dölja flikar och grupprutor i dra och släpp-formulär beroende på villkor.
 
-Dubbelklicka i redigerarens träd i fältkonfigurationen för att göra inställningen.
+Du konfigurerar det genom att dubbelklicka i redigerarens träd i fältkonfigurationsgränssnittet.
 
-Du kan ange ett uttryck som styr synligheten. Uttrycket utvärderas på nytt varje gång värden i formuläret ändras och fliken eller grupprutan visas eller döljs därefter.
+Du kan ange ett uttryck som styr synligheten. Det utvärderas på nytt varje gång värden i formuläret ändras och fliken eller grupprutan visas eller döljs därefter.
 
 ![bild49](images/entries/8adda1d639ba9b46b15f8a70b38c6cfd407d2515.png.400x300_q85_crop.webp)
 
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Funktion: Standardvärden för fält på klientsidan
+### Funktion: Klientsidiga standardvärden för fält
 För ett fält i ett vektorlager kan du ange ett uttryck som beräknar fältets standardvärde. Uttrycken kan använda de egenskaper hos objektet som finns när uttrycket anropas, till exempel digitaliserade geometrier. Du kan också använda uttrycksvariabler i standardvärdesuttrycken, vilket gör det enkelt att till exempel infoga användarens namn, aktuellt datum och klockslag eller projektets sökväg.
 
 ![bild50](images/entries/49a9d8a5c38f04d96cf37ad190a97dd4dc4b5025.png.400x300_q85_crop.webp)
@@ -141,7 +141,7 @@ För ett fält i ett vektorlager kan du ange ett uttryck som beräknar fältets 
 Funktionen finansierades av DB Fahrwegdienste GmbH
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-## Kartlayout
+## Kartkomposition
 ### Funktion: Pilar som visar geografisk nord
 QGIS 2.18 har stöd för att rikta norrpilar i kartutläggaren mot geografisk nord. Tidigare riktades alla pilar mot kartnorr, vilket är olämpligt för polarområden och projektioner där norr inte ligger uppåt, som vissa sydafrikanska projektionssystem. Nu kan du välja kartnorr eller geografisk nord. Du kan också ange en valfri avvikelsevinkel för meridiankonvergens så att pilarna pekar mot magnetisk nord!
 
@@ -151,7 +151,7 @@ Funktionen finansierades av [Norska polarinstitutets projekt Quantarctica](http:
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Bearbetning
-### Funktion: Algoritm för punkt på yta
+### Funktion: Algoritmen Punkt på yta
 Den nya algoritmen liknar algoritmen för centroider, men en centroid kan hamna utanför sitt objekt. Algoritmen \"Punkt på yta\" garanterar att punkten hamnar inuti motsvarande polygonobjekt eller på motsvarande linjeobjekt för linjelager.
 
 ![bild52](images/entries/133a854441e2ade7bec91a48e9a1f1d4b1d012ac.png.400x300_q85_crop.webp)
@@ -159,22 +159,22 @@ Den nya algoritmen liknar algoritmen för centroider, men en centroid kan hamna 
 Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Upplösningsalgoritmen stöder flera fält
-Algoritmen Lös upp kan nu lösa upp objekt utifrån värden i flera fält. I tidigare QGIS-versioner kunde den bara gruppera objekt efter värdet i ett enda fält.
+### Funktion: Bearbetningsalgoritmen Dissolve accepterar flera fält
+Dissolve-algoritmen kan nu lösa upp objekt utifrån mer än ett fältvärde. I tidigare QGIS-versioner kunde den bara gruppera objekt efter ett enda fältvärde.
 
 ![bild53](images/entries/a75b372f431c98592bdaccbc0bf4e90654969fa2.PNG.400x300_q85_crop.webp)
 
 Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Optimerad klippningsalgoritm
+### Funktion: Optimerad Clip-algoritm i bearbetningen
 Bearbetningsalgoritmen för klippning har optimerats för vanliga användningsfall, vilket ger avsevärt snabbare klippning. Till exempel:
 
-**Klippning av ett väglager med en miljon linjer mot 2 polygoner**
+**Klippning av ett väglager med en miljon linjer mot två polygoner**
 
 | **Tidigare versioner:** 5 min 30 sek | **QGIS 2.18:** 10 sek
 
-**Klippning av ett adresslager med 5 miljoner punkter mot 2 polygoner**
+**Klippning av ett adresslager med fem miljoner punkter mot två polygoner**
 
 | **Tidigare versioner:** 50 minuter | **QGIS 2.18:** 30 sekunder
 
@@ -183,8 +183,8 @@ Bearbetningsalgoritmen för klippning har optimerats för vanliga användningsfa
 Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Algoritm för begränsningsrutor
-Den nya algoritmen beräknar begränsningsrutan (höljet) för varje objekt i indatalagret.
+### Funktion: Omskrivande rektanglar
+Den nya algoritmen beräknar den omskrivande rektangeln för varje objekt i indatalagret.
 
 ![bild55](images/entries/398557f0cfe897a227fea70ceef700f9ab048e2d.png.400x300_q85_crop.webp)
 
@@ -192,15 +192,15 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Algoritm för att sammanfoga sammanhängande linjer
-Algoritmen sammanfogar alla sammanhängande delar av MultiLineString-geometrier till enskilda LineString-geometrier. Om några delar av indatans MultiLineString-geometrier inte hänger samman blir resultatet en MultiLineString som innehåller både de linjer som kunde sammanfogas och de delar som inte hänger samman.
+Algoritmen sammanfogar alla sammanhängande delar av MultiLineString-geometrier till enskilda LineString-geometrier. Om några delar av de inmatade MultiLineString-geometrierna inte hänger samman blir resultatet en MultiLineString som innehåller de linjer som kunde sammanfogas och de delar som inte hänger samman.
 
 ![bild56](images/entries/7ebf10a71a1c3f28d48a2c19f7ad1f08ca75bf80.PNG.400x300_q85_crop.webp)
 
 Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
-### Funktion: Algoritm för geometrigränser
-Den nya algoritmen returnerar slutningen av indatageometrierna i kombinatorisk mening, det vill säga geometrins topologiska gräns. En polygons gräns består till exempel av linjerna för varje ring i polygonen, medan en linjes gräns består av dess start- och slutpunkter. Algoritmen fungerar bara för polygon- och linjelager.
+### Funktion: Algoritm för geometriavgränsning
+Den nya algoritmen returnerar slutningen av de inmatade geometrier­nas kombinatoriska rand (det vill säga geometrins topologiska rand). För en polygon består randen exempelvis av linjesträngarna för varje ring i polygonen. För en linje består den av linjens start- och slutpunkter. Algoritmen fungerar endast för polygon- eller linjelager.
 
 ![bild57](images/entries/907b7b5c36af36547f10f33f65e9655a5cbe5a67.png.400x300_q85_crop.webp)
 
@@ -208,8 +208,8 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ## Dataleverantörer
-### Funktion: Inbyggt stöd för XYZ-rutlager
-Rasterplattor i XYZ-format stöds nu direkt av WMS-datakällorna. Det gör att användare kan visa baskartor från andra källor utan tredjepartsinsticksmoduler som QuickMapServices eller OpenLayers.
+### Funktion: Inbyggt stöd för XYZ-plattlager
+Rasterplattor i XYZ-format stöds nu direkt av WMS-dataleverantörerna, så att du kan visa bakgrundskartor från andra källor utan externa insticksmoduler.
 
 För att lägga till anslutningar till XYZ-lager öppnar du panelen Bläddrare, letar upp posten \"Kartplatteserver (XYZ)\" och högerklickar på den för att välja \"Ny anslutning\". Du får ange en URL där `{x}`, `{y}` och `{z}` ersätts med kartplattornas faktiska nummer utifrån den aktuella kartvyn. För att lägga till OpenStreetMaps baskarta kan du till exempel använda denna URL: `http://c.tile.openstreetmap.org/{z}/{x}/{y}.png`
 
@@ -221,25 +221,25 @@ Funktionen finansierades av [Lutra Consulting](http://www.lutraconsulting.co.uk/
 
 Funktionen utvecklades av [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ## QGIS Server
-### Funktion: Segmentera geometri i objektsvar på servern
+### Funktion: Möjlighet att segmentera geometrin i serverns objektinformation
 Det behövs för geometrier som innehåller kurvor (CircularArc, CompoundCurve, CurvePolygon), eftersom webbklienten, till exempel QGIS Web Client, inte kan visa dessa geometrityper.
 
 Funktionen kan aktiveras på fliken ”OWS-server” i dialogrutan ”Projektegenskaper”.
 
 ![bild62](images/entries/f4b9cf3ba10669b933eb3f3a5c401f675ad76533.png.400x300_q85_crop.webp)
 
-Funktionen finansierades av Andreas Neumann
+Den här funktionen finansierades av Andreas Neumann
 
 Funktionen utvecklades av [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
 ## Insticksmoduler
-### Funktion: DB Manager: uppdatera SQL-lager
+### Funktion: DB Manager: Uppdatera SQL-lager
 Med den här funktionen kan användaren uppdatera lagrets datakälla om den bygger på en SQL-fråga.
 
 Funktionen finansierades av [Ifremer](http://wwz.ifremer.fr)
 
 Funktionen utvecklades av [3Liz](http://3liz.com)
 ## Programmerbarhet
-### Funktion: Gör GEOS linjära referensfunktion tillgänglig i QgsGeometry
+### Funktion: Gör GEOS-funktionen för linjär referering tillgänglig i QgsGeometry
 En ny funktion, `QgsGeometry::lineLocatePoint()`, har lagts till för att hämta avståndet längs en linje till den punkt på linjen som ligger närmast en angiven punkt.
 
 Funktionen finansierades av [North Road](http://north-road.com)
@@ -251,7 +251,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 - [QgsFeedback](https://qgis.org/api/classQgsFeedback.html) – en basklass för återkopplingsobjekt som används för att avbryta arbete i en arbetstråd
 - [QgsOptionalExpression](https://qgis.org/api/classQgsOptionalExpression.html) – ett uttryck med en extra aktiveringsflagga
 
-### Nya gränssnittsklasser, återanvändbara widgetar
+### Nya gränssnittsklasser, återanvändbara komponenter
 - [QgsExpressionLineEdit](https://qgis.org/api/classQgsExpressionLineEdit.html) – innehåller ett textfält för uttryck och en knapp för att öppna dialogrutan där uttryck skapas. Komponenten är avsedd för sammanhang där lagerfält saknas och utrymmet är begränsat.
 - [QgsTabWidget](https://qgis.org/api/classQgsTabWidget.html) – liknar QTabWidget men har ytterligare metoder för att tillfälligt dölja och visa flikar
 
@@ -265,7 +265,7 @@ QGIS 2.18 lägger till flera nya uttrycksfunktioner, bland annat för interpoler
 - `line_interpolate_point`: returnerar en punkt på linjen vid angivet avstånd
 - `line_locate_point`: returnerar avståndet längs linjen till den punkt på linjen som ligger närmast den angivna punkten
 
-Funktionen finansierades av Andreas Neumann
+Den här funktionen finansierades av Andreas Neumann
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 

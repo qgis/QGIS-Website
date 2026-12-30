@@ -8,12 +8,12 @@ Nameri Tiger Reserve (NTR) är ett av Assams tre tigerreservat och ligger i norr
 ![](./images/india_assam1.png){.align-right}
 
 Bland de arter som är viktiga för naturvården i landskapet finns bengalisk tiger, asiatisk elefant, gaur, leopard, trädleopard, dhole, sambarhjort, muntjaker, svinhjort och vildsvin samt flera andra arter. Fler än 370 fågelarter har hittills identifierats i NTR. Reservatet förvaltas av Assams skogsmyndighet.
-## Användning av QGIS för att utforma en studie med kamerafällor
-Från 2011 har Indiens National Tiger Conservation Authority (NTCA) krävt att alla landets tigerreservat övervakar tigrar med kamerafällor. Enligt det nya protokollet ska 25 kamerapar installeras per 100 kvadratkilometer reservat och provtagningsperioden är 40–60 dagar. Det nya protokollet bygger i hög grad på GIS.
+## QGIS för utformning av en studie med kamerafällor
+Från och med 2011 kräver Indiens National Tiger Conservation Authority (NTCA) att alla landets tigerreservat övervakar tigrar med kamerafällor. Enligt det nya protokollet installeras 25 kamerapar per 100 km² tigerreservat och provtagningsperioden är 40–60 dagar. Det nya övervakningsprotokollet bygger i hög grad på GIS.
 
 ![Bild av en hane av tiger som fångats på bild av en kamerafälla](./images/india_assam2.png){.align-right}
 
-Under 2012–2013 införde vi det nya övervakningsprotokollet i NTR med hjälp av QGIS. Först digitaliserade vi reservatets gräns i QGIS och sparade den som en polygon. Polygonen fördes över till GPS för navigering under fältarbetet. Vi undersökte noggrant reservatet efter spår av tigrar, som tassavtryck, rivmärken och spillning. Vi registrerade GPS-koordinater för spåren och lämpliga platser för kamerafällor. Efter inventeringen överfördes uppgifterna till QGIS med GPS-verktygen för vidare bearbetning och slutligt val av kameraplatser. Vi skapade en shape-fil med spåren och de tänkbara platserna.
+Under 2012–2013 införde vi det nya övervakningsprotokollet i NTR med hjälp av QGIS. Först digitaliserade vi reservatets gräns i QGIS och sparade den som en polygon. Gränspolygonen exporterades till GPS för navigering under fältundersökningarna. Vi gjorde en omfattande inventering av tecken på tigerförekomst, såsom tassavtryck, rivmärken och spillning. GPS-koordinater för tecknen och lämpliga platser för kamerafällor registrerades. Efter undersökningen överfördes uppgifterna till QGIS med GPS-verktygen för vidare bearbetning och slutligt val av platser för kamerafällorna. En shapefil med tecken på tigerförekomst och möjliga kameraplatser skapades.
 
 ![Fördelning av kamerafällor per block och tilldelning till olika skogsläger med hjälp av Voronoi-polygoner och avstånd till nav.](./images/india_assam3.png)
 
@@ -22,7 +22,7 @@ Därefter skapade vi ett rutnätslager med rutor på 4 kvadratkilometer med mmqg
 ![Undersökningsrutor med förekomst av tiger](./images/india_assam4.png){.align-right}
 ## Slutsats
 För första gången i detta lilla tigerreservats historia i nordöstra Indien kunde tigrar övervakas med kamerafällor, främst tack vare QGIS. Resultaten tyder på att 8–15 tigrar finns i landskapet. Flera svårupptäckta arter dokumenterades också på bild. Utöver tigerövervakningen använder vi QGIS för att planera skötsel av livsmiljöer, se över patrullscheman och skapa besökskartor. Det lättanvända gränssnittet, de många funktionerna, den utförliga dokumentationen, stödet på nätet och principen om fri programvara och öppen källkod gjorde att vi valde QGIS framför annan proprietär programvara. Vi tror att QGIS kan ge personer och institutioner som bevarar hotade djur i utvecklingsländer tillgång till GIS-teknik till mycket låg eller ingen kostnad.
-## Skapare
+## Författare
 ![Rajendra Garawad](./images/india_assamaut.png){.align-left height="200px"}
 
-Artikeln skrevs i mars 2013 av Rajendra G. Garawad, fältdirektör för Nameri Tiger Reserve i Assam i Indien. Han har masterexamina i skogsvetenskap samt naturvård och markförvaltning.
+Artikeln skrevs av Rajendra G. Garawad i mars 2013. Han är fältdirektör för Nameri Tiger Reserve i Assam, Indien. Han har masterexamina i skogsvetenskap samt naturvård och markförvaltning.

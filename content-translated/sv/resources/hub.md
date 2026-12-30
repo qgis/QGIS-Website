@@ -61,9 +61,9 @@ Du hittar dokumentation för varje QGIS Long Term Release (LTR) på respektive d
 
 **För nedladdning (QGIS {{< param "ltrversion" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/pdf" layoutClass="inline-block" listTitle="Manualerna i PDF-format" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/pdf" layoutClass="inline-block" listTitle="Handböckerna som PDF" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/zip" layoutClass="inline-block" listTitle="Manualerna som ZIP-fil med HTML" >}}
+{{<rich-list listLink="https://docs.qgis.org/|ltrversion|/zip" layoutClass="inline-block" listTitle="Handböckerna som HTML i zip-format" >}}
 
 {{<tab-content-end >}}
 
@@ -95,9 +95,9 @@ Du hittar dokumentation för varje QGIS Long Term Release (LTR) på respektive d
 
 **För nedladdning (QGIS {{< param "version" >}}):**
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/pdf" layoutClass="inline-block" listTitle="Manualerna i PDF-format" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/pdf" layoutClass="inline-block" listTitle="Handböckerna som PDF" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/|version|/zip" layoutClass="inline-block" listTitle="Manualerna som ZIP-fil med HTML" >}}
+{{<rich-list listLink="https://docs.qgis.org/|version|/zip" layoutClass="inline-block" listTitle="Handböckerna som HTML i zip-format" >}}
 
 {{<tab-content-end >}}
 
@@ -109,7 +109,7 @@ Vi håller fortfarande på att uppdatera dokumentationen för versioner nyare ä
 
 {{<rich-list listLink="https://docs.qgis.org/testing/en/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Användarhandbok för skrivbordsversionen" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/testing/en/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS utbildningsmanual" >}}
+{{<rich-list listLink="https://docs.qgis.org/testing/en/docs/training_manual" layoutClass="inline-block link-with-language" listTitle="QGIS utbildningshandbok" >}}
 
 {{<rich-list listLink="https://docs.qgis.org/testing/en/docs/gentle_gis_introduction" layoutClass="inline-block link-with-language" listTitle="En introduktion till GIS för nybörjare" >}}
 
@@ -131,9 +131,9 @@ Vi håller fortfarande på att uppdatera dokumentationen för versioner nyare ä
 
 **För nedladdning (QGIS testing):**
 
-{{<rich-list listLink="https://docs.qgis.org/testing/pdf" layoutClass="inline-block" listTitle="Manualerna i PDF-format" >}}
+{{<rich-list listLink="https://docs.qgis.org/testing/pdf" layoutClass="inline-block" listTitle="Handböckerna som PDF" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/testing/zip" layoutClass="inline-block" listTitle="Manualerna som ZIP-fil med HTML" >}}
+{{<rich-list listLink="https://docs.qgis.org/testing/zip" layoutClass="inline-block" listTitle="Handböckerna som HTML i zip-format" >}}
 
 {{<tab-content-end >}}
 
@@ -161,7 +161,7 @@ Vi håller fortfarande på att uppdatera dokumentationen för versioner nyare ä
 
 I enlighet med GDPR och tillhörande dataskyddsbestämmelser tillhandahåller vi följande dokumentation:
 
-{{<rich-list listLink="https://docs.qgis.org/latest/en/docs/user_manual/appendices/qgis_desktop_network_connections.html" layoutClass="inline-block" listTitle="QGIS-programmets nätverksanslutningar" >}}
+{{<rich-list listLink="https://docs.qgis.org/latest/en/docs/user_manual/appendices/qgis_desktop_network_connections.html" layoutClass="inline-block" listTitle="QGIS programanslutningar till nätverket" >}}
 
 {{<tab-content-end >}}
 

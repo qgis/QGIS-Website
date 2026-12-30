@@ -2,15 +2,15 @@
 draft: 'true'
 
 ---
-# Användning av QGIS i Financial Times grafikteam
-## Intervju med Steven Bernard (redaktör för interaktiv design)
+# Användning av QGIS vid Financial Times grafikredaktion
+## Intervju med Steven Bernard (Interactive Design Editor)
 Steven är redaktör för interaktiv design på Financial Times. Du hittar honom på [Twitter](https://twitter.com/sdbernard). Han publicerar också användbara [instruktionsvideor på YouTube](https://t.co/6aTE6G8h0T) om vissa kartografiska uppgifter i QGIS.
 
-**QGIS**: Steven, vad heter teamet du arbetar i på FT? Kan du berätta lite om vad ert team gör?
+**QGIS**: Steven, vad heter teamet du arbetar i på FT? Kan du berätta lite om det?
 
-**Steve**: Vårt team är mitt i en omställning. Vi har en ny redaktör för datavisualisering, Alan Smith OBE, tidigare vid ONS, som förändrar arbetssättet och skapar ett gemensamt grafikteam. Traditionellt hade vi ett team för webbgrafik och ett för tryckt grafik. Tryckteamet ansvarade för tidningens grafik och för att göra webbversioner av den. Mitt team ansvarade för innehåll enbart för webben och arbetade nära de interaktiva producenterna och utvecklarna med att utforma interaktiv grafik.
+**Steve**: Vårt team befinner sig i en övergångsfas. Vi har en ny redaktör för datavisualisering, Alan Smith OBE, tidigare vid ONS, som förändrar arbetssättet och skapar en gemensam grafikredaktion. Tidigare hade vi en grupp för webbgrafik och en för tryckt grafik. Den senare ansvarade för tidningens grafik och gjorde även webbanpassade versioner. Mitt team ansvarade för innehåll enbart för webben och arbetade nära de interaktiva producenterna och utvecklarna med att utforma interaktiv grafik.
 
-Det nya teamet ger mycket större möjligheter att dela kompetens mellan de olika medierna.
+Det nybildade teamet gör det möjligt att i mycket högre grad dela kunskaper mellan olika medier.
 
 Alan har infört ett gemensamt digitalt arbetsflöde för teamet, bland annat genom att använda D3.js för att bredda möjligheterna att skapa grafik och minska tiden det tar.
 
@@ -18,9 +18,9 @@ Alan har infört ett gemensamt digitalt arbetsflöde för teamet, bland annat ge
 
 *Exempel: Migrationsströmmar. Rutten genom västra Balkan.*
 
-**QGIS**: Hur många kollegor har du i teamet?
+**QGIS**: Hur många kollegor finns i ditt team?
 
-**Steven**: Med alla formgivare, utvecklare, producenter och statistiker är vi 24 personer i teamet.
+**Steven**: Med alla formgivare, utvecklare, producenter och statistiker är vi 24 i teamet
 
 **QGIS**: Vilken är din roll i teamet?
 
@@ -34,7 +34,7 @@ Alan har infört ett gemensamt digitalt arbetsflöde för teamet, bland annat ge
 
 ![](./images/ft_gotthard-tunnel.png){.align-left width="60.0%"}
 
-*Exempel: Järnvägs- och vägtunneln genom Sankt Gotthard i de schweiziska Alperna.*
+*Exempel: Gotthards järnvägs- och vägtunnel i de schweiziska Alperna.*
 
 **Steven**: Jag har en traditionell utbildning till vetenskaplig illustratör. Vad är det, undrar du kanske? Det handlar om att göra illustrationer för medicinska tidskrifter, naturhistoriska publikationer och allt där man försöker förmedla information visuellt när ett fotografi inte räcker till. Det kan vara diagram över människans blodomlopp eller illustrationer av hur man behandlar ett benbrott. Tyvärr fanns det inte så stor efterfrågan på sådant arbete när jag lämnade universitetet, och jag hamnade mer eller mindre av en slump på FT. Jag har alltid varit bra på matematik, vilket jag tror är viktigt när man arbetar med datavisualiseringar. Det har också hjälpt mig mycket med programmeringen.
 
@@ -50,42 +50,42 @@ Vi använde det för att georeferera kartor som en professor vid Columbia Univer
 
 ![](./images/ft_blm-federal-land-map.png){.align-left width="100.0%"}
 
-*Exempel: Offentligt ägd mark i USA.*
+*Exempel: Offentlig mark i USA.*
 
-**QGIS**: Vilka andra verktyg använder du utöver QGIS och hur kombinerar du dem?
+**QGIS**: Vilka andra verktyg använder du och hur kombinerar du dem?
 
-**Steven**: Om det bara är en enkel lägeskarta görs 95 procent av arbetet i QGIS och den sista finputsningen i Adobe Illustrator.
+Om det är en enkel översiktskarta görs 95 % av arbetet i QGIS och den sista finputsningen i Adobe Illustrator.
 
-Om jag gör en reliefkarta är processen mycket mer komplicerad. Jag hämtar höjdmodellfiler (DEM) från NASA Earth Explorer och öppnar dem i QGIS för att beskära dem till rätt storlek. Sedan tar jag in den beskurna höjdmodellen i Blender för att skapa en 3D-rendering. Om jag använder ett satellitbildslager ovanpå terrängskuggningen laddar jag också ned en Blue Marble-bild från NASA och tar in den i Blender. Den exporterade renderingen från Blender förs sedan tillbaka till QGIS för att användas som bakgrundslager. Vid behov kan jag justera den i Photoshop först.
+För en reliefkarta är processen mycket mer komplicerad. Jag hämtar höjdmodeller från NASA Earth Explorer och beskär dem till rätt storlek i QGIS. Sedan tar jag den beskurna modellen till Blender för att skapa en 3D-rendering. Om jag använder en satellitbild över terrängskuggningen hämtar jag en Blue Marble-bild från NASA och tar även den till Blender. Den exporterade renderingen förs sedan tillbaka till QGIS som bakgrundslager. Vid behov bearbetar jag den först i Photoshop.
 
 För responsiva kartor som i [artikeln om IS och oljan](http://ig.ft.com/sites/2015/isis-oil/) använde jag alla verktygen ovan, men i det sista steget använder jag ett skript med öppen källkod för Adobe Illustrator som utvecklats av Archie Tse på New York Times. Det gör att jag kan skapa responsiva versioner av kartorna som fungerar på alla enheter.
 
-Ett annat användbart verktyg är Google My Maps, där reportrar världen över kan markera platser på en karta. Sedan kan vi ladda ned markeringarna som en KMZ-fil och importera dem direkt till QGIS.
+Ett annat användbart verktyg är Google My Maps, där reportrar världen över kan markera platser på en karta. Sedan kan vi hämta dem som en KMZ-fil och importera dem direkt till QGIS.
 
-Det sista verktyget jag använder är Adobe After Effects. På senare tid har jag börjat animera kartorna för att ta med användaren på en resa, som i den senaste serien Land Rush.
+Det sista verktyget jag använder är Adobe After Effects. På senare tid har jag börjat animera kartorna för att ta med användaren på en resa, exempelvis i den senaste serien Land Rush:
 - [Land Rush Etiopien](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
 - [Land Rush Myanmar](https://ig.ft.com/sites/land-rush-investment/myanmar/)
 - [Land Rush Indonesien](https://ig.ft.com/sites/land-rush-investment/indonesia/)
 
-**QGIS**: Använder du andra spatiala verktyg eller GIS-program utöver QGIS, och i så fall vilka?
+**QGIS**: Använder du andra rumsliga verktyg eller GIS utöver QGIS, och i så fall vilka?
 
-**Steven**: För mig är det QGIS som gäller, men som jag nämnde använder några av mina kollegor också Map Publisher.
+**Steven**: Jag använder bara QGIS, men som sagt använder några kollegor även Map Publisher.
 
 ![](./images/ft_isis-air-strikes_febupdate.png){.align-left width="100.0%"}
 
 *Exempel: Anfall mot Syrien i februari 2016.*
 
-**QGIS**: Kan du beskriva styrkorna och svagheterna med QGIS för de uppgifter du behöver utföra?
+**QGIS**: Kan du beskriva QGIS styrkor och svagheter i förhållande till dina arbetsuppgifter?
 
 **Steven**: När jag först använde QGIS såg jag det som ett specialverktyg, lämpat enbart för vissa uppgifter. Jag såg det verkligen inte som ett produktionsverktyg. I slutet av 2014 gick två av mina kollegor en QGIS-kurs som hölls av Alasdair Rae vid universitetet i Sheffield. Båda var mycket entusiastiska över hur bra QGIS var, så jag bestämde mig för att utvärdera det som ett verktyg för att producera alla våra kartor.
 
-Inom ungefär två veckor var jag övertygad om att det skulle fungera. Det främsta säljargumentet var möjligheten att skapa stilguider för allt, även för hur kartor på gatunivå skulle se ut vid olika zoomnivåer.
+Efter ungefär två veckor var jag övertygad om att det skulle fungera. Det främsta säljargumentet var möjligheten att skapa stilguider för allt, inklusive stil för olika zoomnivåer på gatukartor.
 
-Jag har ett system med uppsättningar av Google-kalkylark med kolumner för namn, latitud, longitud, markörikon, teckenvikt, teckenstorlek och om markören ska visas eller inte.
+Jag har skapat ett system med uppsättningar av Google-kalkylblad med kolumner för namn, latitud, longitud, markörikon, teckensnittsvikt, teckenstorlek och om markören ska synas.
 
-Markörikonen väljs i en rullgardinslista som är kopplad till en VLOOKUP-tabell som fyller i alla uppgifter för markören.
+Markörikonen är en listruta kopplad till en vLookUp-tabell som fyller i alla uppgifter för markören.
 
-Allt jag behöver göra är alltså att ladda ned CSV-filen, importera den till QGIS och tillämpa en stil, så är kartan till 95 procent klar.
+Jag behöver alltså bara hämta CSV-filen, importera den i QGIS och tillämpa en stil för att ha en karta som är 95 % klar.
 
 Om jag ska vara helt ärlig kan jag inte komma på några svagheter. Det finns ett par saker jag skulle vilja se eller kunna göra, men jag ser det bara som funktioner som saknas.
 
@@ -93,7 +93,7 @@ Om jag ska vara helt ärlig kan jag inte komma på några svagheter. Det finns e
 
 *Exempel: Städernas dragningskraft och migration inom Kina.*
 
-**QGIS**: Vilka principer eller funktioner tycker du bäst om i QGIS?
+**QGIS**: Vilka begrepp eller funktioner tycker du bäst om i QGIS?
 
 **Steven**: Det finns många funktioner som jag skulle kalla räddare i nöden! Framför allt har QuickOSM och Georeferencer sparat mig så mycket tid. Det är helt avgörande när tidsfristerna är knappa, vilket de brukar vara 90 procent av tiden när man arbetar på en nyhetsredaktion.
 
@@ -101,14 +101,14 @@ Om jag ska vara helt ärlig kan jag inte komma på några svagheter. Det finns e
 
 *Exempel: Städernas dragningskraft och migration inom Kina. Detaljvyer.*
 
-**QGIS**: Vilka funktioner i QGIS saknar du mest? Har du en lista över funktioner som skulle vara till stor hjälp om de infördes?
+**QGIS**: Vilka funktioner saknar du mest i QGIS? Har du en lista över det som saknas?
 
 **Steven**: Ett par saker jag skulle vilja se i framtida versioner är
 ...
 
 Stöd för Bézierkurvor. Det skulle vara särskilt användbart tillsammans med Georeferencer. Jag vet att det finns en insticksmodul för splines, men det ger inte samma fullständiga kontroll som en Bézierkurva.
 
-Möjligheten att spara som bild i större format. För närvarande är det enda sättet för mig att skapa ett georefererat utsnitt av en DEM-fil som jag kan ta in i Blender. Storleken är dock begränsad till skärmens storlek. Om jag hade en höjdmodell på 8 000 pixlar inläst i QGIS skulle jag vilja kunna exportera utsnittet i ett större format än min skärm, till exempel för användning i HD-video.
+Jag skulle vilja kunna spara bilder i större filstorlekar. Just nu är det här enda sättet att skapa ett georefererat utsnitt av en höjdmodell för användning i Blender, men utsnittet begränsas av skärmens storlek. Om jag hade en höjdmodell på 8 000 pixlar inläst i QGIS skulle jag vilja exportera utsnittet i större storlek än skärmen, exempelvis för HD-video.
 
 **QGIS**: Om du saknar vissa funktioner i QGIS som skulle hjälpa dig, skulle du överväga att själv förbättra QGIS genom att skriva kod i QGIS-kärnan eller i insticksmoduler i Python? Skulle du överväga att anlita en QGIS-utvecklare för att införa den saknade funktionen? Eller skulle du söka andra verktyg för att fylla behovet?
 
@@ -116,17 +116,17 @@ Möjligheten att spara som bild i större format. För närvarande är det enda 
 
 ![](./images/ft_us_broadband_internet_subscription.png){.align-left width="100.0%"}
 
-*Exempel: Andelen hushåll med bredbandsabonnemang i USA.*
+*Exempel: Andel hushåll med bredbandsabonnemang i USA.*
 
 **QGIS**: Låt oss prata om användarupplevelsen. QGIS-teamet är medvetet om att flera delar av gränssnittet, såsom dialogrutor och paneler, skulle kunna förbättras avsevärt. Var i gränssnittet ser du störst potential för en omarbetning?
 
 **Steven**: Jag tycker att de viktigaste verktygen fungerar bra som de är. När man väl känner till dem är de ganska självklara. En sak som jag däremot tycker är lite frustrerande är att försöka hitta en insticksmodul när det har installerats. De skapar antingen en egen meny (MMQGIS), hamnar under någon av menyerna (Georeferencer) eller skapar en egen ikon (threejs). Det vore praktiskt med ett fönster som visar alla installerade insticksmoduler. Det är heller inget avgörande problem, men det skulle vara enklare än att leta på flera olika ställen.
 
-**QGIS**: Tack för att du tog dig tid och för ditt arbete med att främja och dokumentera arbetsflöden i QGIS!
+**QGIS**: Tack för din tid och för arbetet med att främja och dokumentera arbetsflöden i QGIS.
 
 ![](./images/ft_potrait_steve_bernard.jpg){.align-left width="50.0%"}
 
-*Porträtt av Steve Bernard, redaktör för interaktiv design på Financial Times.*
+*Porträtt av Steve Bernard, interaktiv designredaktör på Financial Times.*
 
 **Steven**: Det var så lite! Jag talar mig nästan varm för QGIS! Därav de [31 videohandledningarna](https://t.co/6aTE6G8h0T). Jag berättar alltid gärna om programmet.
 

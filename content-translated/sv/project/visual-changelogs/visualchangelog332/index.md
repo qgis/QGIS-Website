@@ -14,13 +14,13 @@ type: visual-changelog
 
 Utgivningsdatum: 2023-06-26
 
-QGIS 3.32 är en större utgåva av QGIS-projektet som innebär ett betydande framsteg för geospatial teknik inom öppen källkod. Utvecklargemenskapen har infört flera nya funktioner och förbättringar för att ta till vara geospatiala datas möjligheter.
+QGIS 3.32 är en stor utgåva av QGIS-projektet som innebär ett betydande framsteg för geospatial teknik inom öppen källkod. Utvecklargemenskapen har infört flera nya funktioner och förbättringar för att utnyttja potentialen i geospatiala data.
 
-Bland många användbarhetsförbättringar i befintliga funktioner erbjuder version 3.32 det efterlängtade inbyggda stödet för bearbetning av punktmoln i QGIS. Det gör QGIS Desktop till ett kraftfullt verktyg för bearbetning av LiDAR-data.
+Bland många användbarhetsförbättringar har version 3.32 det efterlängtade inbyggda stödet för bearbetning av punktmoln i QGIS. Det gör QGIS Desktop till ett kraftfullt verktyg för bearbetning av LiDAR-data.
 
 Denna milstolpe har till stor del blivit möjlig tack vare gemenskapens bidrag till den framgångsrika [insamlingen](https://www.lutraconsulting.co.uk/crowdfunding/pointcloud-processing-qgis/) som finansierade utvecklingen, QGIS-gemenskapen och de [förbättringsförslag](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/263) som användes för att förvalta bidragen. Därtill kommer utvecklingsföretagens samarbete och de enskilda utvecklarnas enastående insatser för att bygga dessa verktyg till allas nytta.
 
-Utgåvan innehåller också många förbättringar för utvecklare, utökningar av bland annat profildiagram och bearbetningsramverk samt ett nytt ramverk för sensordata. Det knyter QGIS närmare utrustningen för datainsamling och underlättar utvecklingen av nästa generations intelligenta lösningar.
+Utgåvan innehåller också många förbättringar för utvecklare, utökningar av nya funktioner som profilplottar och bearbetningsramverket samt ett nytt ramverk för sensordata som integrerar QGIS närmare med datainsamlingsutrustning och underlättar skapandet av nästa generations intelligenta lösningar.
 
 För en snabb överblick över alla nya funktioner kan du se videon med höjdpunkterna på YouTube: <https://www.youtube.com/watch?v=ZtE1Az-zpf0>
 
@@ -32,20 +32,20 @@ QGIS får stöd av givare och stödmedlemmar. En aktuell förteckning över giva
 
 {{<fund type="active" >}}
 
-QGIS är fri programvara och du behöver inte betala något för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande i människors händer leder till ett bättre samhälle för hela mänskligheten.
+QGIS är fri programvara och du behöver inte betala för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande ger människor möjlighet att skapa ett bättre samhälle för hela mänskligheten.
 
 {{<table-of-contents >}}
 ## Kartverktyg
-### Funktion: Förhandsvisning av karttips
-En förhandsvisningsruta för karttips har lagts till i egenskapsdialogrutan för raster- och vektorlager för att underlätta utformningen av karttips.
+### Funktion: Förhandsgranska karttips
+Ett fönster för förhandsgranskning av karttips har lagts till i dialogrutorna för raster- och vektorlagers egenskaper för att underlätta utformningen av karttips.
 
 ![bild3](images/entries/9e24454517900953b1b667e670c553ac29f10d58.gif)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-### Funktion: Kopiera koordinater i mätverktyget
+### Funktion: Mätverktyget kan kopiera koordinater
 Mätdialogrutan har utökats med följande funktioner:
 - Kolumnerna X och Y med X- och Y-koordinater
-- Tabellens första rad innehåller endast koordinaterna (inget avstånd)
+- Den första raden i tabellen innehåller bara koordinaterna (inget avstånd)
 - Ett meddelande visas när kopieringen har lyckats
 - Åtgärden `Kopiera alla` finns i tabellens snabbmeny
 - Förhindrar fel när inställningar ändras under mätning
@@ -64,7 +64,7 @@ I QGIS API har egenskapen `mapTipsEnabled` av typen Q_PROPERTY lagts till i klas
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ## Användargränssnitt
-### Funktion: Visa värderelationens beskrivning när pekaren hålls över listrutan
+### Funktion: Visa värderelationens beskrivning när pekaren hålls över kombinationsrutan
 Ett verktygstips med en beskrivning visas nu när pekaren hålls över värdet i relationsredigerarens listruta.
 
 Verktygstipset visar beskrivningen av det aktuella objektet enligt inställningen för \"description column\" i konfigurationspanelen för värderelationer.
@@ -72,8 +72,8 @@ Verktygstipset visar beskrivningen av det aktuella objektet enligt inställninge
 ![bild6](images/entries/369ecca5320fe09a8f2657463df647c5526a496c.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-### Funktion: Åtgärder för dockning av 2D-kartvyer
-Åtgärden för att docka och frigöra 2D-kartvyer har lagts till för att motsvara beteendet för 3D-kartvyer.
+### Funktion: Dockningsåtgärder för 2D-kartvyer
+Åtgärden för att docka och frigöra 2D-kartvyer har lagts till för att motsvara beteendet i 3D-kartvyer.
 
 ![bild7](images/entries/d6aaec94112b3787b59d1d820b0335b9ab9b2385.webp)
 
@@ -88,10 +88,10 @@ Det går nu att ta bort information om \"senast använda\" KRS på flera sätt, 
 ![bild8](images/entries/564478bebbaeda3394d77001b46cb051a795c73f.gif)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-### Funktion: Omvänd zoomning med mushjulet
-En inställning finns nu för att vända zoomriktningen med mushjulet så att rullning framåt zoomar ut
+### Funktion: Vänd zoomriktningen för mushjulet
+Det finns nu en inställning för att vända mushjulets zoomriktning (rullning framåt zoomar ut)
 
-Inställningen påverkar zoomning med mushjulet i flera sammanhang, bland annat:
+Inställningen påverkar zoomning med mushjulet i flera sammanhang, inklusive:
 - i kartytan (`QgsMapCanvas`)
 - i kartöversikten (`QgsMapOverviewCanvas`)
 - i layoutvyn (`QgsLayoutView`)
@@ -102,13 +102,13 @@ Inställningen påverkar zoomning med mushjulet i flera sammanhang, bland annat:
 ![bild9](images/entries/b242e0115f29586846d88d6d0cfb1d5f6f9760f0.webp)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-### Funktion: Rotation för spatiala bokmärken
-Kartrotation kan nu sparas och tillämpas i spatiala bokmärken. En ny snabbmeny finns också i panelen för hantering av spatiala bokmärken.
+### Funktion: Rotation för geografiska bokmärken
+Kartrotation kan nu sparas och tillämpas i geografiska bokmärken. Funktionen omfattar en ny snabbmeny i panelen för hantering av geografiska bokmärken.
 
 ![bild10](images/entries/ea7e07b0c6a753ab205dd31d20454a4006c17bba.gif)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-## Annoteringar
+## Annotationer
 ### Funktion: Förbättrade anteckningsverktyg
 Anteckningsverktygens beteende har förbättrats på flera sätt, bland annat genom att:
 - Förhindra att en anteckning ändrar storlek när pekaren inte befinner sig över ramen
@@ -119,7 +119,7 @@ Anteckningsverktygens beteende har förbättrats på flera sätt, bland annat ge
 ![bild11](images/entries/fe30ec582f3b10338c05db078429751c06c890af.gif)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-### Funktion: Förhandsvisning av annoteringar i realtid
+### Funktion: Förhandsgranska annoteringar direkt
 En kryssruta för \"live update\" i anteckningsredigerarna gör det möjligt att direkt granska det återgivna innehållet.
 
 ![bild12](images/entries/a969c1ce6990854c84031bc4b7085b799c03f32f.gif)
@@ -127,13 +127,13 @@ En kryssruta för \"live update\" i anteckningsredigerarna gör det möjligt att
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ## 3D-funktioner
 ### Funktion: Förbättrat mätverktyg i 3D
-Mätverktyget i 3D-scener har följande förbättringar:
-- Gör det möjligt att mäta på punkter i punktmoln
+Mätverktyget i 3D-scener har förbättrats på följande sätt:
+- Det går att mäta på punkter i punktmoln
 - Visar cirkelformade markörer i hörnen på 3D-mätlinjen
 - När användaren flyttar musen följer mätlinjens sista hörn med, men mätresultatet uppdateras först vid klick
-- Mätningarna finns kvar när kameran flyttas
-- Det går att ångra med Backsteg och Del för att ta bort den senaste mätningen
-- Esc rensar mätningarna, precis som i motsvarande 2D-verktyg
+- Mätningar tas inte längre bort när kameran flyttas
+- Det går att ångra genom att trycka på Backsteg eller Delete för att ta bort den senaste mätningen
+- Det går att rensa mätningar med Esc, precis som i motsvarande 2D-verktyg
 - 3D-mätlinjer återges ovanpå andra 3D-objekt så att de inte skyms
 
 Logiken för objektmarkering har också omarbetats för bättre kontroll. Identifieringsverktyget i 3D har förbättrats för att undvika störningar vid kameranavigering och ett fel som gav felaktiga objekt-ID:n i vissa fall har rättats.
@@ -148,20 +148,20 @@ Funktionen utvecklades av [Stefanos Natsis](https://github.com/uclaros)
 En ny inbyggd bearbetningsleverantör för punktmolnsalgoritmer har tillkommit i enlighet med [QEP 263](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/263).
 
 Leverantören använder kommandoradsverktyget [pdal_wrench](https://github.com/PDAL/wrench) och stöder för närvarande följande algoritmer:
-- Information: ger grundläggande metadata om punktmolnet, exempelvis antal punkter, utbredning och KRS
-- Konvertera format: konverterar punktmolnet till ett annat format, exempelvis från LAS till LAZ
-- Reprojicera: reprojicerar punktmolnet till ett annat KRS
-- Åtgärda projektion: rättar eller tilldelar KRS för en punktmolnsfil
-- Klipp: klipper punktmolnet med en eller flera polygoner
-- Sammanfoga: sammanfogar flera punktmoln i en enda fil
-- Skapa kakel: skapar kakel från indata
-- Gallra: skapar en glesare version av punktmolnet
-- Gräns: exporterar ett vektorlager med punktmolnets gränser
+- Information: Ger grundläggande metadata om punktmolnet, till exempel antal punkter, utbredning och CRS
+- Konvertera format: Konverterar punktmolnet till ett annat format, till exempel LAS till LAZ
+- Projicera om: Projicerar om punktmolnet till ett annat CRS
+- Rätta projektion: Rättar eller tilldelar CRS för en punktmolnsfil
+- Klipp: Klipper punktmolnet med en eller flera polygoner
+- Sammanfoga: Sammanfogar flera punktmoln i en enda fil
+- Kakla: Skapar kakel från indata
+- Glesa ut: Skapar en glesare version av punktmolnet
+- Gräns: Exporterar ett vektorlager med punktmolnets gränser
 - Täthet: exporterar en rasterfil där varje cell innehåller antalet punkter inom cellens yta
-- Exportera till raster: exporterar punktmolnsdata till ett 2D-raster
-- Exportera till vektor: exporterar punktmolnsdata till ett vektorlager med 3D-punkter
-- Exportera till raster (TIN): exporterar punktmolnsdata till ett 2D-raster med hjälp av triangulering av punkterna
-- Filtrera: extraherar en delmängd av punktmolnet med PDAL-uttryck
+- Exportera till raster: Exporterar punktmolnsdata till ett tvådimensionellt raster
+- Exportera till vektor: Exporterar punktmolnsdata till ett vektorlager med 3D-punkter
+- Exportera till raster (TIN): Exporterar punktmolnsdata till ett tvådimensionellt raster genom triangulering av punkterna
+- Filtrera: Extraherar en delmängd av punktmolnet med PDAL-uttryck
 
 Eftersom pdal_wrench kräver PDAL \>= 2.5.0 är den nya bearbetningsleverantören bara tillgänglig när versionskravet för PDAL är uppfyllt.
 
@@ -171,38 +171,38 @@ Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning o
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 ### Funktion: Uttrycksbyggare för punktmoln i bearbetningsramverket
-En ny uttrycksbyggare för punktmoln finns i gränssnittet för att skapa filter på ett användarvänligt sätt, i likhet med QGIS befintliga uttrycksbyggare.
+En ny widget för att bygga punktmolnsuttryck finns i det grafiska gränssnittet. Den gör det enkelt att skapa punktmolnsfilter på samma sätt som i QGIS befintliga uttrycksbyggare.
 
 I QGIS API har parametern `QgsProcessingParameterExpression` utökats med typerna `Qgis` och `PointCloud`. Om parametern har typen `PointCloud` används uttrycksbyggaren för punktmoln. För bakåtkompatibilitet använder en uttrycksparameter typen `Qgis` som standard.
 
 Klassen `QgsPointCloudExpression` har också fått en ny metod för att konvertera QGIS uttryck för punktmoln till [PDAL-uttryck](https://pdal.io/en/latest/stages/expression.html).
 
-Befintliga PDAL-algoritmer som använder uttrycksfilter har uppdaterats så att de använder uttrycksparametrar i stället för strängar.
+Befintliga PDAL-algoritmer som använder uttrycksfilter har uppdaterats för att använda uttrycksparametrar i stället för strängar.
 
 ![bild15](images/entries/f69a04fbddde3eee72333fab2c1af0c58582aaae.webp)
 
 Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning och förbättringar av 3D-data](https://www.lutraconsulting.co.uk/crowdfunding/pointcloud-processing-qgis/)
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
-### Funktion: Lägg till filtrering efter rektangel och uttryck i PDAL-algoritmer
-Ett alternativ för att filtrera punktmolnens indata efter rektangel (utbredning) och uttryck har lagts till i följande PDAL-algoritmer:
+### Funktion: Filtrering efter rektangel och uttryck i PDAL-algoritmer
+Möjligheten att filtrera punktmoln från indata efter rektangel (utbredning) och uttryck har lagts till i följande PDAL-algoritmer:
 - gräns
 - klipp
 - täthet
-- exportera till raster (vanlig och TIN-variant)
+- exportera till raster (normal variant och TIN)
 - exportera till vektor
 - sammanfoga
-- gallra
+- glesa ut
 
-Det gör det möjligt att bearbeta endast en delmängd av punkterna i indatafilerna utan ett mellanliggande filtreringssteg eller tillfälliga filer.
+Det gör det möjligt att bearbeta enbart en delmängd av punkterna i indatafilerna utan att behöva ett mellanliggande filtreringssteg eller tillfälliga filer.
 
-För den som bara behöver filtrera finns också en separat algoritm, Filter, som kan filtrera efter utbredning, uttryck eller en kombination av båda.
+För den som bara behöver filtrera finns också en separat algoritm, Filtrera, som kan filtrera efter utbredning, uttryck eller en kombination av dem.
 
 Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning och förbättringar av 3D-data](https://www.lutraconsulting.co.uk/crowdfunding/pointcloud-processing-qgis/)
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 ### Funktion: Ny parametertyp för punktmolnsattribut
-Användbart för punktmolnsalgoritmer som arbetar med attribut, exempelvis när vissa attributvärden exporteras som raster eller punktmoln filtreras.
+Användbar för punktmolnsalgoritmer som hanterar attribut, till exempel vid export av specifika attributvärden till raster eller vid filtrering av punktmoln.
 
 Detta gör också API-anropet `parameterAsFields` föråldrat. Använd i stället `parameterAsStrings` för både fält och punktmolnsattribut.
 
@@ -210,7 +210,7 @@ Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning o
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 ### Funktion: Visa virtuella punktmoln (VPC) i 3D-vyer
-Virtuella punktmoln kan återges i 3D-vyer. För prestandans skull anges ett tröskelvärde för delindex. När det är lämpligt återger vyn punktmolnets delar och när tröskelvillkoren inte uppfylls återges i stället delindexets begränsningsområde.
+Virtuella punktmoln kan renderas i 3D-vyer. För att styra prestandan anges ett tröskelvärde för delindex. Vyn renderar punktmolnets delar bara när det är lämpligt och visar annars begränsningsområdet för respektive delindex.
 
 ![bild16](images/entries/ec9947c41a6b8caedcf2a72bf7b61ff4f2b8b04e.gif)
 
@@ -230,14 +230,14 @@ Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning o
 
 Funktionen utvecklades av [Stefanos Natsis](https://github.com/uclaros)
 ## Utskriftslayouter
-### Funktion: Stöd för hyperlänkar vid export av HTML-etiketter
-QGIS-etiketter med HTML-innehåll stöder nu fungerande inbäddade hyperlänkar vid export av layouter, exempelvis till PDF.
+### Funktion: Stöd för hyperlänkar vid export av HTML-formaterade etiketter
+QGIS-etiketter med HTML-innehåll stöder nu inbäddade fungerande hyperlänkar vid export av layouter till exempelvis PDF.
 
-Funktionen finansierades av kantonen Schaffhausen
+Funktionen finansierades av Kanton Schaffhausen
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-### Funktion: Filtrera layoutens teckenförklaringar efter flera länkade kartobjekt
-Layoutens teckenförklaringar kan nu filtreras efter flera länkade kartor. Det är användbart när en layout har flera kartor med olika skalor och utbredningar och en gemensam teckenförklaring ska visa alla symboler som syns på någon av kartorna.
+### Funktion: Filtrera layoutens teckenförklaring efter flera länkade kartobjekt
+I stället för att begränsa filtreringen av layoutens teckenförklaring till en enda länkad karta går det nu att filtrera efter flera kartor. Det är användbart när en layout har flera kartor med olika skalor och utbredningar och en gemensam teckenförklaring ska visa alla symboler som syns på kartorna.
 
 Arbetssättet är oförändrat genom att teckenförklaringar fortfarande länkas till ett enda huvudsakligt kartobjekt. Kartan används för att avgöra vid vilken skala och med vilka andra kartberoende egenskaper symbolerna ska återges. Alternativet \"Only show items inside linked maps\" filtrerar fortfarande teckenförklaringen automatiskt efter innehållet i de huvudsakliga länkade kartorna. En ny alternativknapp, \"...\", bredvid kryssrutan låter dock användaren välja fler kartor i layouten som ska beaktas när synliga objekt fastställs:
 
@@ -247,21 +247,21 @@ Funktionen finansierades av City of Canning
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Uttryck
-### Funktion: Lägg till funktionerna ltrim och rtrim
+### Funktion: Lägg till funktionerna ltrim/rtrim
 Gör det möjligt att ta bort blanksteg eller andra tecken enbart i början eller slutet av strängar
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Digitalisering
-### Funktion: Lista över fältvärden i dialogrutan för objektsammanslagning
-När objekt slås samman kan användaren nu välja bland de värden som finns i de markerade objekten.
+### Funktion: Lista över fältvärden i dialogrutan för sammanslagning av objekt
+När objekt slås samman kan användaren nu välja bland värdena i de markerade objekten i stället för att skriva in ett fältvärde manuellt.
 
 ![bild19](images/entries/01bce8523b3c79ad48ae040c8a5d446c4aa338ae.webp)
 
 Funktionen utvecklades av [Denis Rouzaud](https://github.com/3nids)
 ### Funktion: Fler alternativ för vanliga vinklar vid avancerad digitalisering
-Alternativen för vanliga vinklar vid avancerad digitalisering har utökats med följande funktioner:
+Alternativen för vanliga vinklar vid avancerad digitalisering har utökats med följande:
 - Nya vanliga vinklar på 0,1°, 0,5° och 1,0°
-- Ett nytt alternativ visar den aktuella vanliga vinkeln i den sammanhangsberoende flytande widgeten
+- Ett nytt alternativ visar aktuell vanlig vinkel i den flytande kontextwidgeten
 - Nya snabbtangenter, N och Skift+N, växlar mellan alternativen för vanliga vinklar
 
 ![bild20](images/entries/7e402e89c5fb13d41c7e1e99d9fa13b51499c571.webp)
@@ -279,39 +279,39 @@ Funktionen finansierades av ChartWorld International
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Attributtabell
 ### Funktion: Kortare inläsningstid för attributtabeller med dolda fält
-Förkorta inläsningstiden för attributtabeller med dolda virtuella fält och, i mer begränsad omfattning, dolda icke-virtuella fält.
+Förbättra attributtabellernas inläsningstid när de innehåller dolda virtuella fält och, i mer begränsad omfattning, dolda icke-virtuella fält.
 
 Funktionen finansierades av QTIBIA Engineering och QCooperative.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Datahantering
-### Funktion: Kopiera ett cellområde från SQL-resultatfönstret
-Ett markerat cellområde kan kopieras till urklipp. Resultaten kopieras både som oformaterad text och HTML och kan enkelt klistras in som tabeller i exempelvis kalkylprogram
+### Funktion: Kopiera ett cellintervall från fönstret med SQL-resultat
+Det går att markera ett intervall av celler och kopiera dem till urklipp. Resultaten kopieras både som oformaterad text och HTML och kan därför enkelt klistras in som tabeller i kalkylprogram med mera.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Ändrat beteende i dialogrutan Nytt fält och stöd för alias
 När nya fält skapas visas alternativet \"Comment\" nu bara för datakällor som stöder redigering av kommentarer. Då riskerar QGIS inte att tyst kasta bort informationen.
 
-Dialogrutan för nya fält stöder nu också fältalias. Stödet för fältkommentarer och alias har utökats för de OGR-format som stöds.
+Detta ger också stöd för fältalias i dialogrutan för nya fält och utökar stödet för fältkommentarer och alias för OGR-format som stöds.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Lägg till värde i DistanceUnit för tum
+### Funktion: Lägg till tum som DistanceUnit-värde
 Tum ingår nu bland giltiga kartenheter i QGIS.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Välj delningsprincip för poster i formulärdialogrutan
+### Funktion: Välj regel för fältdelning i formulärdialogrutan
 I formulärdialogrutan för lageregenskaper finns nu alternativet \"field split policy\". Det visar vilken princip som används när ett fält delas och låter användaren ändra den vid behov.
 
-Följande principer finns:
+Följande regler finns:
 - duplicera värden
 - ta bort värden
-- använd standardvärdet
+- använd standardvärde
 - använd förhållandet mellan geometrierna
 
 ![bild22](images/entries/f53e5c49ba0c25415b7a5bd163cb94a1ab72ebcd.webp)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-## Formulär och komponenter
+## Formulär och widgetar
 ### Funktion: Styr horisontell och vertikal sträckning av attributformulärets komponenter
 Funktionen ger två nya storleksalternativ för redigeringsformulärets komponenter. Med horisontell och vertikal sträckningsfaktor kan användaren styra hur mycket komponenterna växer i förhållande till varandra när ett attributformulär ändrar storlek.
 
@@ -401,15 +401,15 @@ Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning o
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 ### Funktion: Trådhantering i algoritminställningarna
-En ny miljöinställning gör det enkelt att ange hur många trådar en algoritm ska använda när den stöder flera kärnor, till exempel TauDEM eller PDAL.
+En ny miljöinställning gör det enkelt att ange hur många trådar en algoritm ska använda när den kan arbeta med flera kärnor, till exempel TauDEM eller PDAL.
 
 Funktionen har tillämpats på algoritmerna PDAL och TileXYZ.
 
 ![bild25](images/entries/d5a70cd3ed4a01b2e51381907b92b05256e13cc2.webp)
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
-### Funktion: Ändra den tillfälliga mappen via algoritmens inställningspanel
-Enskilda bearbetningsalgoritmer kan nu ha en miljöinställning för en egen tillfällig mapp som åsidosätter den konfigurerade sökvägen. Det är användbart när ett verktyg behöver mycket tillfälligt diskutrymme och en särskild plats eller arbetsdisk krävs, eller när en viss disk eller sökväg ger bättre prestanda för en viss åtgärd.
+### Funktion: Ändra den tillfälliga mappen via panelen för algoritminställningar
+Enskilda bearbetningsalgoritmer kan nu ha en miljöinställning för att ange en egen tillfällig mapp som åsidosätter den konfigurerade sökvägen för tillfälliga filer. Det är användbart när ett visst verktyg kan behöva mycket diskutrymme och en särskild plats eller arbetsdisk krävs, eller när en viss disk eller sökväg ger bättre prestanda för en viss åtgärd.
 
 ![bild26](images/entries/e36dd209990541e93fdf7a3170596fe0f81ec920.webp)
 
@@ -418,13 +418,13 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 En ny åtgärd, \"Algorithm Settings\", finns under knappen Avancerat i bearbetningsalgoritmernas gränssnitt. Den visar en panel där användaren kan styra allmänna bearbetningsinställningar för en **enskild körning** av algoritmen. Där kan användaren tillfälligt åsidosätta globala inställningar utan att ändra sina vanliga standardinställningar.
 
 Innehåller inställningar för:
-- hantering av ogiltiga geometrier (till skillnad från den befintliga inställningen per parameter gäller denna hanteringsmetod för ALLA algoritmens indata)
+- hantering av ogiltiga geometrier (Till skillnad från det befintliga åsidosättandet per parameter gäller metoden här för ALLA indata till algoritmen)
 - avstånds- och areaenheter för avstånds- och areamätningar
 
 ![bild27](images/entries/2039528616fa5e39d98dd01dc43899db654d3a45.gif)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Ytterligare parametrar för gdal2xyz-algoritmen
+### Funktion: Ytterligare parametrar för algoritmen gdal2xyz
 Bearbetningsalgoritmen gdal2xyz från GDAL-leverantören har nu parametrarna `skipnodata`, `src` och `dstnodata`.
 
 Funktionen utvecklades av [Luke Pinner](https://github.com/lpinner)
@@ -437,7 +437,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Tillåt filteruttryck för vektorkällor
 Ändringen lägger till alternativet \"feature filter\" tillsammans med de befintliga alternativen för objektgräns och hantering av ogiltiga geometrier för alla vektorindata till bearbetningslager.
 
-Användaren kan ange ett uttryck som väljer en del av lagret dynamiskt när verktyget körs, så att separata steg för att ställa in lagerfilter eller skapa dellager inte behövs.
+Användaren kan ange ett uttryck för att dynamiskt välja en delmängd av lagret när verktyget körs, utan separata steg för att ställa in lagerfilter eller skapa delmängder av lagret.
 
 ![bild28](images/entries/032c4a9555a7debad18a2fd8fb4b84a09e94eb3b.webp)
 
@@ -449,50 +449,50 @@ Algoritmen Import Photos kan nu importera `*.heic`-bilder med GDAL:s stöd för 
 
 Funktionen utvecklades av [Chris Shucksmith](https://github.com/shuckc)
 ## Program- och projektalternativ
-### Funktion: Uppdateringar av inställningsredigeraren
-Gränssnittet för inställningsredigerare har gjorts om. Gränssnittet för avancerade inställningar har följande ändringar:
+### Funktion: Uppdaterad inställningsredigerare
+Gränssnittet för inställningsredigerare har gjorts om grundligt. Gränssnittet för avancerade inställningar har följande ändringar för användaren:
 - Det går att välja mellan den gamla och nya inställningspanelen, och valet sparas
 - En \"hidden\"-inställning gör det möjligt att hoppa över varningen innan inställningsträdet visas
-- Inställningarna har särskilda redigerare (snurruta, kryssruta, färgknapp med mera)
-- Ändringar av inställningar genomförs nu först när användaren trycker på Tillämpa
-- Aktuella inställningar visas kursivt, medan inställningar som ska ändras visas i rött
+- Inställningarna har särskilda redigerare, till exempel stegrutor, kryssrutor och färgknappar
+- Ändringar av inställningar genomförs nu först när Använd trycks in
+- Aktuella inställningar visas kursivt medan inställningar som ska ändras visas i rött
 
-Dessutom har API:et för inställningar ändrats väsentligt, bland annat genom:
-- Klassen QgsSettingsEntryByValue har tagits bort och endast referensbaserad åtkomst används
-- Den gamla QgsSettingsTreeWidget har bytt namn till QgsSettingsTreeWidgetOld (i appen)
+Dessutom har inställnings-API:et ändrats väsentligt, bland annat genom följande:
+- Klassen QgsSettingsEntryByValue har tagits bort. Endast referensbaserad åtkomst används nu.
+- Den gamla QgsSettingsTreeWidget har bytt namn till QgsSettingsTreeWidgetOld (i app)
 
-Nya API-klasser omfattar:
+Följande nya API-klasser har införts:
 - QgsSettingsTreeWidget och QgsSettingsTreeModel: trädkomponent och modell för att visa och redigera inställningarna
 - QgsSettingsEditorWidgetWrapper (abstrakt): en basklass för att skapa och hantera en komponent för inställningsredigering
 - QgsSettingsEditorWidgetWrapperTemplate (abstrakt): basklass för basklassen till inställningar som deklarerats i C++-API:et med typade metoder
-- Klasser för inställningsredigerare: QgsSettingsStringEditorWidgetWrapper med flera.
+- Klasser för inställningsredigerare: QgsSettingsStringEditorWidgetWrapper med flera
 - QgsSettingsEditorWidgetRegistry: ett register över omslagsklasserna för inställningsredigerare
 
 ![bild29](images/entries/36a2db1e6a9448a1bdd4699bbeaa79057e912535.webp)
 
 Funktionen utvecklades av [Denis Rouzaud](https://github.com/3nids)
 ### Funktion: Välj användarprofil
-I tidigare QGIS-versioner sparades den aktuella profilen i konfigurationsfilen profiles.ini när QGIS Desktop stängdes. Standardprofilen blev därför den som användes i den senast stängda QGIS-instansen.
+I tidigare QGIS-versioner sparades den aktuella profilen i konfigurationsfilen profiles.ini när QGIS Desktop stängdes. Standardprofilen var alltså den som användes i den senast stängda QGIS-instansen.
 
-Den nya funktionen för profilval låter användaren bestämma hur standardprofilen ska väljas med något av följande tre alternativ:
-- Senaste profilen: Det äldre läget följer tidigare versioners beteende. Den senast stängda profilen används när en ny QGIS-instans öppnas.
-- Standardprofil: Ange manuellt en av de befintliga profilerna som standard. Den används alltid om ingen kommandoradsflagga eller profil vald i QGIS-gränssnittet anger något annat
+En ny policy för profilval låter användaren välja hur standardprofiler bestäms med följande tre alternativ:
+- Senaste profil: Det äldre läget som följer tidigare versioners beteende. Den senast stängda profilen används när en ny QGIS-instans öppnas.
+- Standardprofil: Ange manuellt en standardprofil bland de befintliga profilerna som alltid används som standard utan kommandoradsflagga eller val i QGIS-gränssnittet
 - Låt användaren välja vid start
 
 När \"Let user choose\" är valt och det finns minst två profiler visas en dialogruta före startbilden. Där kan användaren välja profil eller skapa en ny som läses in automatiskt.
 
-Oavsett vald princip används den enda profilen om det bara finns en. Om ingen profil finns skapas och används standardprofilen.
+Oavsett vald policy används den enda profilen om det bara finns en. Om ingen profil finns skapas och används standardprofilen.
 
-Det finns också ikoner för användarprofiler så att användaren visuellt kan skilja sina aktiva profiler åt.
+Användarprofiler har också ikoner så att användaren visuellt kan skilja sina aktiva profiler åt.
 
 ![bild30](images/entries/ac274c8186837f23d80df6142030a416efcdcb1e.webp)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-## Profildiagram
+## Profilplottar
 ### Funktion: Välj avståndsenhet för höjdprofiler
 Användare kan nu välja en avståndsenhet som åsidosätter standarden, kartenheterna i kartans CRS, för både interaktiva höjdprofiler och höjdprofiler i layouter. För interaktiva profiler görs valet via inställningsknappen i verktygsfältet.
 
-För profiler i layouter finns ett ytterligare alternativ som styr var avståndsenhetens suffix visas:
+För layoutprofiler finns ett ytterligare alternativ som styr var avståndsenhetens suffix placeras. Följande alternativ styr visningen av enhetssuffix:
 - dölj suffixen
 - visa för alla värden
 - visa för det första värdet
@@ -505,14 +505,14 @@ Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning o
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Exportera höjdprofiler
-Ett nytt alternativ i höjdprofilens verktygsfält innehåller olika möjligheter att exportera höjdprofiler.
+Ett nytt alternativ med flera möjligheter att exportera höjdprofiler har lagts till i höjdprofilens verktygsfält.
 
-Profildiagram kan nu exporteras som:
-- 3D-objekt: exporterar profillinjen som 3D-tvärsnitt med z-värden från höjdskivorna
+Profilplottar kan nu exporteras som:
+- 3D-objekt: Exporterar profillinjen som 3D-tvärsnitt med z-värden från höjdskivorna
 - 2D-profil: exporterar profilen som ett diagram över avstånd och höjd, som det som visas i höjdprofilpanelen
-- Avstånds-/höjdtabell: exporterar provtagna avstånds- och höjdvärden som en tabell
+- Avstånds-/höjdtabell: Exporterar de samplade avstånds- och höjdvärdena som en tabell
 
-Resultaten kan sparas som DXF- eller CSV-filer eller i något av de vanliga skrivbara vektorformaten, exempelvis Shapefile och GeoPackage.
+Resultaten kan sparas som DXF- eller CSV-filer eller i något av de vanliga spatiala vektorformat som stöder skrivning, till exempel Shapefile och GeoPackage.
 
 Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning och förbättringar av 3D-data](https://www.lutraconsulting.co.uk/crowdfunding/pointcloud-processing-qgis/)
 
@@ -528,20 +528,20 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 Det nya läget för fyllning ovanför profilen har också alternativ för att begränsa höjdintervallen för fyllning ovanför och nedanför ett lager.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Lås horisontell och vertikal skala till samma värde
-När alternativet är aktiverat hålls den horisontella och vertikala skalan alltid lika. En lutning på 45 grader visas då som 45 grader i profilen.
+### Funktion: Lägg till ett alternativ för att låsa horisontell och vertikal skala till samma värde
+När alternativet är aktiverat hålls den horisontella och vertikala skalan alltid lika. En lutning på 45 grader visas då alltid som 45 grader i profilen.
 
 Funktionen finansierades genom [gräsrotsfinansiering av punktmolnsbearbetning och förbättringar av 3D-data](https://www.lutraconsulting.co.uk/crowdfunding/pointcloud-processing-qgis/)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Sensorer
 ### Funktion: Grundläggande ramverk för sensorer
-Ett grundläggande sensorramverk ger ett register över sensortyper, en sensorhanterare och tre enkla sensortyper baserade på QIODevice:
+Ett grundläggande sensorramverk tillhandahåller ett register över sensortyper, en sensorhanterare och tre enkla QIODevice-baserade sensortyper:
 - TCP-socket
 - UDP-socket
 - Seriell port
 
-En sensorhanterare är knuten till varje projekt och låter användaren registrera sensorer i projektfilerna. Sensorer betraktas som mer projektspecifika datakällor än andra indata, exempelvis en positioneringsenhet. Projektbaserade sensorer blir därmed enklare att flytta och dela mellan användare.
+En sensorhanterare är knuten till varje projektinstans och gör det möjligt att registrera sensorer i projektfilerna. Till skillnad från andra indata, till exempel en positioneringsenhet, betraktas sensorer som mer projektspecifika datakällor. Den stora fördelen med projektbaserade sensorer är att de blir lättare att flytta och dela mellan användare.
 
 Den nya funktionen `sensor_data()` finns i projektets uttryckskontext och returnerar de senast insamlade sensorvärdena för ett visst sensornamn. En valfri giltighetstid i millisekunder gör att uttrycket kan förkasta värden som är äldre än den angivna tiden.
 
@@ -553,55 +553,55 @@ Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ### Funktion: Register och konfigurationskomponenter för sensorernas gränssnitt
 Konfigurationswidgetar finns för sensortyperna TCP, UDP och seriell port. Med dem kan användaren konfigurera, lägga till och ta bort sensorer i sensorpanelen i dialogrutan för projektegenskaper.
 
-Implementeringen innehåller ett register för sensorernas gränssnitt som gör det enkelt att skapa ytterligare sensorer i Python och distribuera dem som insticksmoduler.
+Implementeringen innehåller ett register för sensorernas grafiska gränssnitt som gör det enkelt att skapa ytterligare Python-sensorer och distribuera dem som insticksmoduler.
 
 ![bild32](images/entries/59e82c99ec67a2bd1778543c7fa649a02e5fcf70.webp)
 
 Funktionen finansierades av [Sevenson Environmental Services](https://sevenson.com/)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-### Funktion: Panel med sensorinställningar i dialogrutan för projektegenskaper
-En sensorwidget visar registrerade sensorer i projektet och har åtgärder för att ansluta till och koppla från dem. Tabellen nås via en ny sensorpanel i dialogrutan för projektegenskaper.
+### Funktion: Panel för sensoralternativ i dialogrutan för projektegenskaper
+En sensorwidget visar registrerade sensorer i projektet i en tabell och har åtgärder för att ansluta och koppla från sensorer. Tabellen nås via en ny sensorpanel i dialogrutan för projektegenskaper.
 
 ![bild33](images/entries/e797ad206e4fbb63387d98411d8e08c6a6fe0f47.webp)
 
 Funktionen finansierades av [Sevenson Environmental Services](https://sevenson.com/)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-## Bläddraren
-### Funktion: Ange fältkommentarer i webbläsaren
+## Bläddrare
+### Funktion: Ange fältkommentarer i bläddraren
 När leverantören stöder det kan användaren via en ny åtgärd i webbläsarens snabbmeny ange eller ändra fältets kommentar i datakällan.
 
-Stöds för närvarande av OGR-format med stöd för fältkommentarer, exempelvis GPKG, ESRI File Geodatabase, NetCDF och GeoParquet, samt av PostgreSQL-datakällor.
+Det stöds för närvarande av OGR-format med stöd för fältkommentarer, till exempel GPKG, ESRI File Geodatabase, NetCDF och GeoParquet, samt av PostgreSQL-datakällor.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Ange fältalias i webbläsaren
+### Funktion: Ange fältalias i bläddraren
 När leverantören stöder det kan användaren via en ny åtgärd i webbläsarens snabbmeny ange eller ändra fältets alias i datakällan.
 
-Stöds för närvarande av OGR-format med stöd för fältkommentarer, exempelvis GPKG, ESRI File Geodatabase, NetCDF och GeoParquet.
+Det stöds för närvarande av OGR-format med stöd för fältkommentarer, till exempel GPKG, ESRI File Geodatabase, NetCDF och GeoParquet, samt av PostgreSQL-datakällor.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Dataleverantörer
 ### Funktion: Läs in lager parallellt när ett projekt öppnas
-QGIS läser nu in lager som stöds parallellt när ett projekt öppnas. Det kan förkorta inläsningstiden avsevärt, till exempel för projekt med många fjärrlager.
+QGIS läser nu in lager som stöds parallellt när ett projekt öppnas. Det förkortar inläsningstiden betydligt i vissa fall, till exempel när projektet innehåller många fjärrlager.
 
-För att ett lager ska kunna läsas in i en parallell arbetstråd måste lagrets dataleverantör stödja parallell inläsning. Det gör för närvarande GDAL och PostgreSQL.
+För att ett lager ska kunna läsas in parallellt i en arbetstråd måste lagrets dataleverantör stödja parallell inläsning. Det gör för närvarande GDAL- och PostgreSQL-leverantörerna.
 
-En ny avancerad inställning gör det möjligt att avaktivera beteendet vid behov.
+En ny avancerad inställning gör det möjligt att vid behov inaktivera detta beteende.
 
 ![bild34](images/entries/809438ef5d3fd9f3574891be96131f9d113562d9.webp)
 
 Funktionen finansierades av [KoBold Metals](https://www.koboldmetals.com/)
 
 Funktionen utvecklades av [Vincent Cloarec](https://github.com/vcloarec)
-### Funktion: Serverbaserad filtrering med del 1 eller del 3
-Dataleverantören för WFS/OGC API for Features (OAPIF) har utökats med förbättrade filtreringskriterier enligt öppna standarder.
+### Funktion: Implementera serverbaserad filtrering enligt del 1 eller del 3
+Dataleverantören för WFS/OGC API for Features (OAPIF) har utökats med stöd för fler filterkriterier enligt öppna standarder.
 
-De nya funktionerna omfattar:
-- Stöd för filtrering efter objektegenskaper (OGC API Features del 1 – /rec/core/fc-filters). Detta använder slutpunkten /api för att hämta listan över sökbara objekt.
+Nya funktioner omfattar:
+- Stöd för filtrering efter objektegenskaper (OGC API Features del 1 – /rec/core/fc-filters). Listan över sökbara objekt hämtas från slutpunkten /api.
 - Stöd för filtrering enligt OGC API Features del 3 – CQL2-text
-- Skicka valt KRS till frågebyggarens gränssnitt
-- Implementera en uttrycksöversättning för getFeature()
+- Skicka valt CRS till frågebyggarens gränssnitt
+- Implementera översättning av getFeature()-uttryck
 
 För kompatibilitet med CQL2-text måste serverns `/conformance` ange minst följande uppgifter:
 - <http://www.opengis.net/spec/ogcapi-features-3/1.0/conf/filter>
@@ -611,13 +611,13 @@ För kompatibilitet med CQL2-text måste serverns `/conformance` ange minst föl
 
 Slutpunkten `/collections/{collid}/queryables` anropas för att hämta de sökbara egenskaperna.
 
-Ytterligare överensstämmelseklasser för avancerad filtrering omfattar följande:
+Ytterligare konformitetsklasser för avancerad filtrering omfattar följande:
 - <http://www.opengis.net/spec/cql2/1.0/conf/advanced-comparison-operators>: för IN, BETWEEN, LIKE
 - <http://www.opengis.net/spec/cql2/1.0/conf/case-insensitive-comparison>: för ILIKE
 - <http://www.opengis.net/spec/cql2/1.0/conf/basic-spatial-operators>: för `intersects(geomcolumn, geomFromWkt('POINT(x y)'))` och `bbox_intersects(geomcolumn, geomFromWkt('WKT LITERAL'))`
 
 Funktionen utvecklades av [Even Rouault](https://github.com/rouault)
-### Funktion: Möjliggör inläsning av vektorkakelkällor från filer i datakällhanteraren
+### Funktion: Visa alternativet att läsa in vektorkakelkällor från filer i datakällhanteraren
 Fliken Vektorkakel har nu alternativ för att välja \"Service\" (det befintliga anslutningsbaserade sättet att lägga till vektorkakel från nätkällor) eller \"File\" (ett nytt alternativ för att lägga till en datakälla direkt från VTPK- eller MBTiles-filer).
 
 ![bild35](images/entries/d882e2a88732692f8701f27c17fa60c6f376a29e.gif)
@@ -630,11 +630,11 @@ Datakällor med vektorkakel stöder nu användarstyrd lageropacitet och blandnin
 
 Dialogrutan för vektorkakellagrets egenskaper har också fått standardflikarna \"Source\" och \"Rendering\". Fliken Rendering innehåller lagrets skalberoende synlighet, precis som för andra lagertyper. Källfliken innehåller lagernamnet, åsidosättning av KRS och leverantörsspecifika källinställningar.
 
-Det finns också källwidgetar för VTPK- och MBTiles-leverantörerna för vektorkakel, så att sökvägen till källfilen vtpk/mbtiles kan styras.
+Det finns också källwidgetar för vektorkakelleverantörerna VTPK och MBTiles, så att sökvägen till källfilen kan styras.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Rätta hanteringen av trasiga VTPK/MBTiles-vektorkakellager och visa VTPK-filer i webbläsaren
-Vektorkakellager tillhandahåller nu de API-delar som krävs för att hantera och upptäcka trasiga lager, vilket ger ett beteende som överensstämmer med andra lagertyper. Genom att implementera moderna API:er för leverantörsmetadata för VTPK-leverantören visas VTPK-filer också i webbläsarpanelen.
+### Funktion: Rätta stöd för brutna VTPK-/MBTiles-vektorkakellager och visa VTPK-filer i bläddraren
+Vektorkakellager tillhandahåller nu alla nödvändiga API-delar för att hantera och hitta brutna lager, så att de fungerar som andra lagertyper. Genom att implementera moderna API:er för leverantörsmetadata för VTPK-leverantören visas dessutom VTPK-filer i bläddrarpanelen och blir lätta att hitta.
 
 Funktionen finansierades av Landesamt für Vermessung und Geoinformation, Feldkirch, Österrike
 
@@ -644,23 +644,23 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 Parametern `FORMAT_OPTIONS` i QGIS Server kan nu också användas för att skicka formatalternativ för PDF till WMS GetPrint. Det ger bättre kontroll över GetPrint-begäranden som skapar GeoPDF, exempelvis inställningar för georeferering och geometriförenkling.
 
 Funktionen utvecklades av [mhugent](https://github.com/mhugent)
-### Funktion: Konfigurerbar cachestorlek för kapabiliteter
+### Funktion: Konfigurerbar storlek på kapacitetscachen
 Cachestorleken för QGIS Servers GetCapabilities-begäranden kan nu anges med `QGIS_SERVER_CAPABILITIES_CACHE_SIZE`, ett heltal som anger antalet begäranden som ska cachas. När alla platser är upptagna och ett cachat dokument tas bort loggas meddelandet \"Removed cached WMS capabilities document\".
 
 Funktionen utvecklades av [Jürgen Fischer](https://github.com/jef-n)
-### Funktion: Lägg till visningsnamn i GetFeatureInfo-svar
+### Funktion: Lägg till visningsnamn i GetFeatureInfo-svaret
 En ny parameter, `WITH_DISPLAY_NAME`, lägger vid behov till visningsnamnet i svaret från `GetFeatureInfo`, på samma sätt som den befintliga parametern `WITH_MAPTIP`.
 
 Funktionen finansierades av [3liz.com](https://3liz.com)
 
 Funktionen utvecklades av [Étienne Trimaille](https://github.com/Gustry)
-### Funktion: OGC API Features – fullständig sidindelning för samlingens objektsida i HTML
-För att göra objekten lättare att bläddra bland och ge mer information har HTML-mallen fått följande:
-- fullständig sidindelning som alltid visar det totala antalet sidor
-- sidstorlek som kan väljas i en listruta
+### Funktion: OGC API – Features: Lägg till fullständig sidnavigering på HTML-sidan för samlingsobjekt
+För att göra det enklare att bläddra bland objekten och ge mer information har HTML-mallen fått följande:
+- fullständig sidnavigering som alltid visar det totala antalet sidor
+- valbar sidstorlek via en rullgardinslista
 - antal matchande objekt
 - antal returnerade objekt
-- reglage för sidstorlek och sidindelning även längst ned på sidan
+- kontroller för sidstorlek och sidnavigering även längst ned på sidan
 
 ![bild36](images/entries/2fc23a3a7f310ae6cc53ae4ff676c5a96eb8c34a.webp)
 
@@ -674,10 +674,10 @@ Hjälpfunktionerna `_pyqgis` och `_api` tar en instans eller klass som parameter
 ![bild37](images/entries/5eae659a4df942e04095e38fa5256e7c1436ae39.gif)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-### Funktion: Kör skalets kommandon från Pythonkonsolen
-QGIS Pythonkonsol efterliknar IPythons sätt att köra systemkommandon.
+### Funktion: Kör skalkommandon från Pythonkonsolen
+QGIS Pythonkonsol efterliknar IPythons beteende för att köra systemkommandon.
 - Kör valfritt kommandoradskommando med syntaxen `!<cmd>`. Konsolen startar en underprocess och skickar dess utdata till Pythonkonsolens utdatafönster.
-- Medan underprocessen körs växlar Pythonkonsolens inmatning till STDIN-läge och skickar inmatade tecken till underprocessen. Det går då att bekräfta frågor från programmet.
+- När underprocessen körs växlar Pythonkonsolens inmatning till STDIN-läge och skickar inmatade tecken till underprocessen. Det gör det möjligt att svara när underprocessen begär bekräftelse.
 - Det ger enkel åtkomst till kommandon som pip för att installera och ta bort beroenden direkt i QGIS-projektets sammanhang
 - När konsolen är i STDIN-läge avslutar Ctrl+C underprocessen.
 - Tilldela resultatet från ett kommando till en variabel med syntaxen `var = !cmd`
@@ -688,69 +688,69 @@ Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQ
 ### Funktion: Åtgärd för att formatera om kod i kodredigerare
 En åtgärd, \"Formatera kod\", har lagts till i Pythonkonsolens redigerare för automatisk kodkontroll och formatering i likhet med moderna kodredigerare.
 
-Ytterligare inställningar för åtgärden omfattar:
-- Formatera vid sparande: om alternativet är aktiverat formateras koden precis innan skriptet sparas
-- Sortera importer: sortera importsatser med isort
-- Maximal radlängd: styr hur formateraren radbryter och hur redigerarens linjal visas
+Ytterligare konfigurationsinställningar för åtgärden omfattar:
+- Formatera vid sparande: Om alternativet är aktiverat formateras skriptet precis innan det sparas
+- Sortera importer: Sortera importsatser med isort
+- Maximal radlängd: Styr hur formateraren radbryter och var redigerarens linjal visas
 
-Med alternativet Formatterare går det att välja kodkontrollverktyget autopep8 eller black och ange följande ytterligare alternativ:
+I alternativen för formateraren går det att välja mellan kodkontrollverktygen autopep8 och black. Följande ytterligare alternativ finns:
 - Nivå (endast autopep8). Se [Autopep8 aggressiveness level](https://pypi.org/project/autopep8/#more-advanced-usage)
-- Normalisera citattecken (endast black): ersätt om möjligt alla enkla citattecken med dubbla
+- Normalisera citattecken (endast black): Ersätt om möjligt alla enkla citattecken med dubbla
 
-Sortering görs med isort, som kan sortera importsatser i tre grupper:
+Sorteringen görs med isort och ordnar importsatser i tre grupper:
 - standardbibliotekets importer (re, os, sys, json, ...)
 - tredjepartsmoduler (PyQt5, pandas, dateutil, ...)
 - förstapartsmoduler (qgis, processing, ...)
 
-Åtgärderna underlättar konsekvent utveckling enligt branschpraxis och förbättrar kodens kvalitet, enhetlighet och läsbarhet samt arbetseffektiviteten, särskilt tillsammans med versionshantering.
+Åtgärderna underlättar enhetlig utveckling enligt branschpraxis och förbättrar kodens kvalitet, konsekvens, läsbarhet och effektivitet, särskilt tillsammans med versionshantering.
 
 ![bild39](images/entries/4d955fb378b92e625bbfbd84e720d680fecbd063.gif)
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
 ### Funktion: Växla Pythonkonsolen till ett helt huvudfönster
-Samma växlingsknapp som i 3D-kartytor och attributtabeller gör det enkelt att växla Pythonkonsolen mellan ett eget huvudfönster och en dockad widget.
+Samma växlingsknapp som i 3D-kartvyer och attributtabeller gör det enkelt att växla Pythonkonsolen mellan ett eget huvudfönster och en dockad widget.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Formatera om HTML-kod i kodredigerare
 Redigerare som använder klassen `QgsCodeEditorHTML` kan formatera om HTML-kod för bättre läsbarhet i QGIS. För att tolka XML- och HTML-data måste biblioteken BeautifulSoup4 eller lxml vara installerade i Python-miljön.
 
 Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQDQ)
-## Viktiga rättelser
+## Viktiga rättningar
 ### Funktion: Felrättningar av Even Rouault (Spatialys)
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| GeoJSON-ID:n stöds endast i begränsad omfattning (bara läsning av sträng-ID:n stöds) | [#53214](https://github.com/qgis/QGIS/issues/53214) | Endast analys – rättning utanför omfattningen | Orapporterat – \[Städning\] QgsOgrFeatureIterator(): ta bort (förhoppningsvis!) onödig kod för delmängdssträngar |
+| GeoJSON-ID:n har begränsat stöd (endast inläsning av sträng-ID:n stöds) | [#53214](https://github.com/qgis/QGIS/issues/53214) | Endast analys – rättning utanför omfattningen | Orapporterat – \[Städning\] QgsOgrFeatureIterator(): ta bort (förhoppningsvis!) onödig kod för delmängdssträngar |
 | Minnesläcka vid \"Order by\" | [#53198](https://github.com/qgis/QGIS/issues/53198) | [PR #53266](https://github.com/qgis/QGIS/pull/53266) | Ej tillämpligt |
 | QGIS webbläsarpanel är mycket långsam när en katalog med flera GDB öppnas | [#53265](https://github.com/qgis/QGIS/issues/53265) | [PR #53267](https://github.com/qgis/QGIS/pull/53267) | Bygget fungerar inte med armv7 på openSUSE Tumbleweed |
-| Lägg till .pgwx som möjlig filtyp för världsfil till georefererade PNG-filer | [#53125](https://github.com/qgis/QGIS/issues/53125) | [GDAL PR 7864](https://github.com/OSGeo/gdal/pull/7864) | Ej tillämpligt – rättning i GDAL |
-| Kontrollvillkor misslyckades vid filtrering av ett GeoParquet-lager | [#53301](https://github.com/qgis/QGIS/issues/53301) | [GDAL PR 7882](https://github.com/OSGeo/gdal/pull/7882) | Ej tillämpligt – rättning i GDAL |
-| Angivna URL-parametrar sparas inte för WFS/OGC API Features-anslutningar | [#49154](https://github.com/qgis/QGIS/issues/49154) | Försök att återskapa felet – för komplicerat | Fältdomänen skapades felaktigt |
+| Lägg till .pgwx som möjlig typ av världsfil för georefererade PNG-bilder | [#53125](https://github.com/qgis/QGIS/issues/53125) | [GDAL PR 7864](https://github.com/OSGeo/gdal/pull/7864) | Ej tillämpligt – GDAL-rättning |
+| Kontrollvillkoret misslyckas vid filtrering av ett GeoParquet-lager | [#53301](https://github.com/qgis/QGIS/issues/53301) | [GDAL PR 7882](https://github.com/OSGeo/gdal/pull/7882) | Ej tillämpligt – GDAL-rättning |
+| Angivna URL-parametrar sparas inte för en WFS/OGC API – Features-anslutning | [#49154](https://github.com/qgis/QGIS/issues/49154) | Försökte återskapa felet – för komplicerat | Fältdomänen skapades felaktigt |
 | Fältdomänen skapades felaktigt | [#52318](https://github.com/qgis/QGIS/issues/52318) | [PR #53314](https://github.com/qgis/QGIS/pull/53314) | [PR #53349](https://github.com/qgis/QGIS/pull/53349) |
-| GPKG-filer tar längre tid att öppna i nyare versioner | [#53525](https://github.com/qgis/QGIS/issues/53525) | [PR #53566](https://github.com/qgis/QGIS/pull/53566) | Återstår |
+| GPKG-filer tar längre tid att öppna i nyare versioner | [#53525](https://github.com/qgis/QGIS/issues/53525) | [PR #53566](https://github.com/qgis/QGIS/pull/53566) | Att göra |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Sandro Santilli (strk)
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| QGIS parallellförskjutna linje visar vinkelräta markeringar | [#53165](https://github.com/qgis/QGIS/issues/53165) | [PR #53234](https://github.com/qgis/QGIS/pull/53234) | [PR #53308](https://github.com/qgis/QGIS/pull/53308) |
-| Oväntat beteende hos algoritmen för ensidig buffert | [#52795](https://github.com/qgis/QGIS/issues/52795) | [GEOS PR 912](https://github.com/libgeos/geos/pull/912) | Ej tillämpligt – rättning i GEOS |
+| QGIS parallellförskjutna linje visar problem med vinkelräta markeringar | [#53165](https://github.com/qgis/QGIS/issues/53165) | [PR #53234](https://github.com/qgis/QGIS/pull/53234) | [PR #53308](https://github.com/qgis/QGIS/pull/53308) |
+| Märkligt beteende hos algoritmen för ensidig buffert | [#52795](https://github.com/qgis/QGIS/issues/52795) | [GEOS PR 912](https://github.com/libgeos/geos/pull/912) | Ej tillämpligt – GEOS-rättning |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Sandro Santilli (strk)](http://strk.kbt.io/)
 ### Funktion: Felrättningar av Alessandro Pasotti (itOpen / qcooperative)
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| Uttrycket för filtrering av teckenförklaringen har ofullständig kontext | [#53229](https://github.com/qgis/QGIS/issues/53229) | [PR #53296](https://github.com/qgis/QGIS/pull/53296) | I kö |
-| LineString visas förskjuten i CRS 3857 med brytpunktsverktyget när \"Clip Features to Canvas Extent\" är aktiverat | [#45200](https://github.com/qgis/QGIS/issues/45200) | [PR #53384](https://github.com/qgis/QGIS/pull/53384) | I kö |
+| Uttrycket för filtrering av teckenförklaringen har ofullständig kontext | [#53229](https://github.com/qgis/QGIS/issues/53229) | [PR #53296](https://github.com/qgis/QGIS/pull/53296) | i kö |
+| LineString visas förskjuten i CRS 3857 med brytpunktsverktyget när \"Clip Features to Canvas Extent\" är aktiverat | [#45200](https://github.com/qgis/QGIS/issues/45200) | [PR #53384](https://github.com/qgis/QGIS/pull/53384) | i kö |
 | QGIS Server WMTS returnerar fel WGS84BoundingBox för lagret | [#53213](https://github.com/qgis/QGIS/issues/53213) | Kan inte återskapa felet | Formuläret visar slumpmässigt inte värden utom när \"Editing Mode\" aktiveras |
-| OGC API Features ignorerar rubriken \"X-Qgis-Service-Url\" | [#53367](https://github.com/qgis/QGIS/issues/53367) | Åtgärdas inte | Den fasta storleken på teckenförklaringen respekteras inte när en layout exporteras |
-| Fäster vid slumpmässiga brytpunkter efter delning av objekt | [#53040](https://github.com/qgis/QGIS/issues/53040) | Kan inte återskapa felet | Kartografisk etikettplacering med \"Distance Offset: From Symbol Bounds\" visar förskjutning för MultiPoint-objekt |
-| Lager som återges som grupp verkar kringgå alternativet \"Lock Layers\" i utskriftslayouten. | [#53379](https://github.com/qgis/QGIS/issues/53379) | [PR #53428](https://github.com/qgis/QGIS/pull/53428) | Köad men PR har ännu inte granskats |
-| Kartlayout: Uttrycket för teckenförklaringsobjektet visas felaktigt | [#53244](https://github.com/qgis/QGIS/issues/53244) | [PR #53434](https://github.com/qgis/QGIS/pull/53434) | Inte värt besväret, inte kritiskt |
-| Parametern opacities tillämpas inte på etiketter i GetMap-begäranden | [#48020](https://github.com/qgis/QGIS/issues/48020) | [PR #53438](https://github.com/qgis/QGIS/pull/53438) | Köad men PR har ännu inte granskats |
+| OGC API Features ignorerar rubriken \"X-Qgis-Service-Url\" | [#53367](https://github.com/qgis/QGIS/issues/53367) | Åtgärdas inte | Fast storlek för teckenförklaringen respekteras inte när en layout exporteras |
+| Fästning mot slumpmässiga hörnpunkter efter delning av objekt | [#53040](https://github.com/qgis/QGIS/issues/53040) | Kan inte återskapa felet | Kartografisk etikettplacering med \"Distance Offset: From Symbol Bounds\" visar förskjutning för MultiPoint-objekt |
+| Lager som återges som grupp verkar kringgå alternativet \"Lock Layers\" i utskriftslayouten. | [#53379](https://github.com/qgis/QGIS/issues/53379) | [PR #53428](https://github.com/qgis/QGIS/pull/53428) | I kö men PR:en har ännu inte granskats |
+| Kartlayoutens kompositör – uttrycket för teckenförklaringsobjektet visas fel | [#53244](https://github.com/qgis/QGIS/issues/53244) | [PR #53434](https://github.com/qgis/QGIS/pull/53434) | Inte värt besväret, inte kritiskt |
+| Parametern opacities tillämpas inte på etiketter i GetMap-begäranden | [#48020](https://github.com/qgis/QGIS/issues/48020) | [PR #53438](https://github.com/qgis/QGIS/pull/53438) | I kö men PR:en har ännu inte granskats |
 | Listan i \"Link to existing child features\" hjälper inte användaren att välja rätt underordnade objekt | [#53410](https://github.com/qgis/QGIS/issues/53410) | Åtgärdas inte | Objektfästning på linjer fungerar inte för bågelement |
 | Attributformulärets komponenter inaktiveras inte när tillståndet \"Editable\" är datadefinierat och lagret inte är i redigeringsläge | [#53031](https://github.com/qgis/QGIS/issues/53031) | [PR #53506](https://github.com/qgis/QGIS/pull/53506) | Ej tillämpligt |
 
@@ -758,71 +758,71 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alessandro Pasotti (itOpen / qcooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Alex Bruy (LutraConsulting)
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | \[Uttryck\]: Hjälp för operatorn \"//\" saknas | [#52094](https://github.com/qgis/QGIS/issues/52094) | [PR #53355](https://github.com/qgis/QGIS/pull/53355) | [PR #53396](https://github.com/qgis/QGIS/pull/53396) |
-| Omsampling eller omskalning av en rasterbild finns varken som menykommando eller i bearbetningsverktygslådan | [#49208](https://github.com/qgis/QGIS/issues/49208) | [PR #53356](https://github.com/qgis/QGIS/pull/53356) | Fel när algoritmdialogrutor stängs: RuntimeError: wrapped C/C++ object of type QgsMapToolCapture has been deleted |
+| Omsampling eller omskalning av en rasterbild finns inte i någon meny eller i bearbetningsverktygslådan | [#49208](https://github.com/qgis/QGIS/issues/49208) | [PR #53356](https://github.com/qgis/QGIS/pull/53356) | Fel när algoritmdialogrutor stängs: RuntimeError: det omslutna C/C++-objektet av typen QgsMapToolCapture har tagits bort |
 | Modellbyggarens export eller körning som Python hanterade inte radbrytningar i algoritmkommentarer | [#50715](https://github.com/qgis/QGIS/issues/50715) | [PR #53358](https://github.com/qgis/QGIS/pull/53358) | [PR #53397](https://github.com/qgis/QGIS/pull/53397) |
 | Knappen Add för att lägga till XYZ-lager via datakällhanteraren förblir inaktiverad | [#52622](https://github.com/qgis/QGIS/issues/52622) | [PR #53359](https://github.com/qgis/QGIS/pull/53359) | [PR #53404](https://github.com/qgis/QGIS/pull/53404) |
-| Utdata från algoritmen hoppar till övre vänstra hörnet när de flyttas | [#51757](https://github.com/qgis/QGIS/issues/51757) | [PR #53363](https://github.com/qgis/QGIS/pull/53363) | [PR #53402](https://github.com/qgis/QGIS/pull/53402) |
-| Kolumnen Namn visar alltid alias i stället för fältnamn i algoritmen för omstrukturering av fält | [#53028](https://github.com/qgis/QGIS/issues/53028) | [PR #53365](https://github.com/qgis/QGIS/pull/53365) | [PR #53407](https://github.com/qgis/QGIS/pull/53407) |
-| Sentinel 1-dataset fungerar inte korrekt | [#52694](https://github.com/qgis/QGIS/issues/52694) | Inget fel, fel dataformat har valts för stora och komplexa geometrier | Generera XYZ-rutor (MBTiles) – fel vid körning |
+| Algoritmens utdata hoppar till övre vänstra hörnet när de flyttas | [#51757](https://github.com/qgis/QGIS/issues/51757) | [PR #53363](https://github.com/qgis/QGIS/pull/53363) | [PR #53402](https://github.com/qgis/QGIS/pull/53402) |
+| Kolumnen Namn visar alltid alias i stället för fältnamn i algoritmen Omarbeta fält | [#53028](https://github.com/qgis/QGIS/issues/53028) | [PR #53365](https://github.com/qgis/QGIS/pull/53365) | [PR #53407](https://github.com/qgis/QGIS/pull/53407) |
+| Sentinel 1-datamängden fungerar inte korrekt | [#52694](https://github.com/qgis/QGIS/issues/52694) | Inget fel, fel dataformat valdes för mycket stora och komplexa geometrier | Generera XYZ-rutor (MBTiles) – fel vid körning |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Alex Bruy (LutraConsulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Felrättningar av Julien Cabieces
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | QgsRasterIterator.readNextRasterPart() har en minnesläcka | [#53412](https://github.com/qgis/QGIS/issues/53412) | [PR #53444](https://github.com/qgis/QGIS/pull/53444) | [PR #53445](https://github.com/qgis/QGIS/pull/53445) |
-| Alternativ för vissa värden i bearbetningen sparas inte när fönstret stängs | [#53204](https://github.com/qgis/QGIS/issues/53204) | [PR #53458](https://github.com/qgis/QGIS/pull/53458) | Nej |
-| Det går inte att importera lager från en PostGIS-vy eller materialiserad vy utan primärnyckel | [#52943](https://github.com/qgis/QGIS/issues/52943) | Inget fel |  |
-| Oönskade brytpunkter vid spårning | [#52935](https://github.com/qgis/QGIS/issues/52935) |  |  |
-| Topologikontrollen markerar inte alla överlappningsfel på kartytan | [#52903](https://github.com/qgis/QGIS/issues/52903) | [PR #53470](https://github.com/qgis/QGIS/pull/53470) |  |
-| Det går inte att ange intervallstorleken för fast intervall i graderad återgivning | [#52356](https://github.com/qgis/QGIS/issues/52356) | [PR #53479](https://github.com/qgis/QGIS/pull/53479) | [PR #53508](https://github.com/qgis/QGIS/pull/53508) |
-| Vektorkakellager klipps inte till layoutens kartram när masken är aktiverad | [#52347](https://github.com/qgis/QGIS/issues/52347) | Fel i Qt |  |
+| Vissa värdeinställningar i Bearbetning sparas inte när fönstret stängs | [#53204](https://github.com/qgis/QGIS/issues/53204) | [PR #53458](https://github.com/qgis/QGIS/pull/53458) | Nej |
+| Det går inte att importera lager från en PostGIS-vy eller materialiserad vy om den saknar primärnyckel | [#52943](https://github.com/qgis/QGIS/issues/52943) | Inget fel |  |
+| Oönskade hörnpunkter vid spårning | [#52935](https://github.com/qgis/QGIS/issues/52935) |  |  |
+| Topologikontrollen markerar inte alla överlappningsfel på kartyta | [#52903](https://github.com/qgis/QGIS/issues/52903) | [PR #53470](https://github.com/qgis/QGIS/pull/53470) |  |
+| Det går inte att ange intervallstorlek för fast intervall i den graderade renderaren | [#52356](https://github.com/qgis/QGIS/issues/52356) | [PR #53479](https://github.com/qgis/QGIS/pull/53479) | [PR #53508](https://github.com/qgis/QGIS/pull/53508) |
+| Vektorkakellager beskärs inte till layoutens kartram när masken är aktiverad | [#52347](https://github.com/qgis/QGIS/issues/52347) | Problem i Qt:s uppströmsprojekt |  |
 | Funktionen Splitfeatures | [#52145](https://github.com/qgis/QGIS/issues/52145) | [PR #53526](https://github.com/qgis/QGIS/pull/53526) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Jean Felder (Oslandia)
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| Ett rensat profildiagram ritas om när ett lager slås på eller av | [#48117](https://github.com/qgis/QGIS/issues/48117) | [PR #53468](https://github.com/qgis/QGIS/pull/53468) |  |
+| En raderad profilplott ritas om när ett lager slås på eller av | [#48117](https://github.com/qgis/QGIS/issues/48117) | [PR #53468](https://github.com/qgis/QGIS/pull/53468) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Jacky Volpes (Oslandia)
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| Teckenförklaringen uppdateras inte dynamiskt när en atlas används | [#53442](https://github.com/qgis/QGIS/issues/53442) | Arbete pågår |  |
+| Teckenförklaringen uppdateras inte dynamiskt vid användning av en atlas | [#53442](https://github.com/qgis/QGIS/issues/53442) | Arbete pågår |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Nyall Dawson (North Road)
-| Felrubrik | URL-problem (GitHub, om rapporterade) | URL till incheckning (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
+| Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| Många regressioner på högupplösta skärmar har rättats efter de förbättringar som infördes i 3.32 | Flera | [PR #53556](https://github.com/qgis/QGIS/pull/53556), [PR #53533](https://github.com/qgis/QGIS/pull/53533), [PR #53531](https://github.com/qgis/QGIS/pull/53531) | [PR #53517](https://github.com/qgis/QGIS/pull/53517) |
-| Inför fullständigt stöd för de nya VSI-arkivformaten i GDAL 3.7 | [PR #53515](https://github.com/qgis/QGIS/pull/53515) | Ej tillämpligt |  |
-| Spara uppdaterade PostgreSQL-inloggningsuppgifter i lagrets källa | [#37632](https://github.com/qgis/QGIS/issues/37632) | [PR #53465](https://github.com/qgis/QGIS/pull/53465) | Ej tillämpligt |
-| Rensa anslutningar till iface-signaler när bearbetningsinsticksmodulen avlastas | [#53455](https://github.com/qgis/QGIS/issues/53455) | [PR #53461](https://github.com/qgis/QGIS/pull/53461) | För stor risk i förhållande till nyttan |
+| Många rättningar av regressioner på skärmar med hög DPI efter förbättringarna i 3.32 | Flera | [PR #53556](https://github.com/qgis/QGIS/pull/53556), [PR #53533](https://github.com/qgis/QGIS/pull/53533), [PR #53531](https://github.com/qgis/QGIS/pull/53531) | [PR #53517](https://github.com/qgis/QGIS/pull/53517) |
+| Implementera korrekt stöd för nya VSI-arkivformat som infördes i GDAL 3.7 | [PR #53515](https://github.com/qgis/QGIS/pull/53515) | Ej tillämpligt |  |
+| Lagra uppdaterade PostgreSQL-inloggningsuppgifter i lagrets källa | [#37632](https://github.com/qgis/QGIS/issues/37632) | [PR #53465](https://github.com/qgis/QGIS/pull/53465) | Ej tillämpligt |
+| Rensa gränssnittets signalanslutningar när bearbetningsinsticksmodulen avlastas | [#53455](https://github.com/qgis/QGIS/issues/53455) | [PR #53461](https://github.com/qgis/QGIS/pull/53461) | För riskabelt / liten nytta |
 | Undvik att gränssnittet låser sig när fönstret Kör SQL stängs | Ej rapporterat | [PR #53448](https://github.com/qgis/QGIS/pull/53448) | För riskabelt |
-| Rensa tomma Python-loggfiler från faulthandler på ett säkert sätt | [#50609](https://github.com/qgis/QGIS/issues/50609) | [PR #53417](https://github.com/qgis/QGIS/pull/53417) | För riskabelt |
+| Rensa tomma Python-faulthandler-loggfiler utan fel | [#50609](https://github.com/qgis/QGIS/issues/50609) | [PR #53417](https://github.com/qgis/QGIS/pull/53417) | För riskabelt |
 | Rätta en krasch när QGIS stängs | Ej rapporterat | [PR #53414](https://github.com/qgis/QGIS/pull/53414) | [PR #53418](https://github.com/qgis/QGIS/pull/53418) |
 | Rensa projektarkivets filer korrekt innan arkivet töms eller ersätts | [#53034](https://github.com/qgis/QGIS/issues/53034) | [PR #53400](https://github.com/qgis/QGIS/pull/53400) | För riskabelt |
 | Öppna inte dataset när katalogerna i QGIS webbläsarpanel fylls för att avgöra om lager kan släppas där | [#53265](https://github.com/qgis/QGIS/issues/53265) | [PR #53398](https://github.com/qgis/QGIS/pull/53398) | Uppskjutet |
-| Rätta en krasch när en post skrivs till bearbetningshistoriken | Ej rapporterat | [PR #53394](https://github.com/qgis/QGIS/pull/53394) | Ej tillämpligt |
-| Rätta problemet som gör att valt CRS ignoreras | [#53309](https://github.com/qgis/QGIS/issues/53309) | [PR #53393](https://github.com/qgis/QGIS/pull/53393) | Rätta suddiga stilikoner i dialogrutan för projektegenskaper på högupplösta skärmar |
-| Rätta att GRASS-leverantören hänvisar till föråldrad hjälpdokumentation | [#53105](https://github.com/qgis/QGIS/issues/53105) | [PR #53372](https://github.com/qgis/QGIS/pull/53372) | [PR #53375](https://github.com/qgis/QGIS/pull/53375) |
+| Rätta en krasch när bearbetningshistoriken skrivs | Ej rapporterat | [PR #53394](https://github.com/qgis/QGIS/pull/53394) | Ej tillämpligt |
+| Rätta problemet som gör att valt CRS ignoreras | [#53309](https://github.com/qgis/QGIS/issues/53309) | [PR #53393](https://github.com/qgis/QGIS/pull/53393) | Rätta suddiga stilikoner i dialogrutan för projektegenskaper på skärmar med hög DPI |
+| Rätta att GRASS-leverantören hänvisar till föråldrad hjälp | [#53105](https://github.com/qgis/QGIS/issues/53105) | [PR #53372](https://github.com/qgis/QGIS/pull/53372) | [PR #53375](https://github.com/qgis/QGIS/pull/53375) |
 | Rätta rotation och justering av punkttextanteckningar | Ej rapporterat | [PR #53337](https://github.com/qgis/QGIS/pull/53337) | Ej tillämpligt |
 | Utöka intervallet för z-index i snurrutan för anteckningar | Ej rapporterat | [PR #53319](https://github.com/qgis/QGIS/pull/53319) | [PR #53326](https://github.com/qgis/QGIS/pull/53326) |
-| Rätta felaktig skalning av textens bakgrundsmarkörer i anteckningar | Ej rapporterat | [PR #53318](https://github.com/qgis/QGIS/pull/53318) | Rätta krasch vid ogiltiga GRASS-lagersökvägar |
-| Markera OneDrives fjärrmappar som fjärrmappar eftersom sökvägarna är långsamma att öppna i Windows. | [#51710](https://github.com/qgis/QGIS/issues/51710) | [PR #53315](https://github.com/qgis/QGIS/pull/53315) | För riskabelt |
+| Rätta felaktig skalning av textens bakgrundsmarkörer i anteckningar | Ej rapporterat | [PR #53318](https://github.com/qgis/QGIS/pull/53318) | Rätta en krasch vid ogiltiga sökvägar till GRASS-lager |
+| Markera fjärrmappar i OneDrive som fjärrresurser för att undvika långsam öppning av sökvägar på Windows | [#51710](https://github.com/qgis/QGIS/issues/51710) | [PR #53315](https://github.com/qgis/QGIS/pull/53315) | För riskabelt |
 | Rätta krasch när nya GRASS-kartområden skapas genom att trycka på \"Set\" utan att välja en region | Ej rapporterat | [PR #53293](https://github.com/qgis/QGIS/pull/53293) | [PR #53311](https://github.com/qgis/QGIS/pull/53311) |
-| Rätta testresultat för anpassade koordinattransformationer | [#52184](https://github.com/qgis/QGIS/issues/52184) | [PR #53292](https://github.com/qgis/QGIS/pull/53292) | [PR #53353](https://github.com/qgis/QGIS/pull/53353) |
+| Rätta testresultat för anpassad koordinattransformation | [#52184](https://github.com/qgis/QGIS/issues/52184) | [PR #53292](https://github.com/qgis/QGIS/pull/53292) | [PR #53353](https://github.com/qgis/QGIS/pull/53353) |
 | Skapa inte alfaband för ovridna raster med söder uppåt | [#50879](https://github.com/qgis/QGIS/issues/50879) | [PR #53290](https://github.com/qgis/QGIS/pull/53290) | [PR #53310](https://github.com/qgis/QGIS/pull/53310) |
 | Gör QGIS webbläsarpanel betydligt snabbare när många filer visas | [#53265](https://github.com/qgis/QGIS/issues/53265) | [PR #53268](https://github.com/qgis/QGIS/pull/53268) | [PR #53299](https://github.com/qgis/QGIS/pull/53299) |
 | För vidare återgivarens användningsläge från algoritmen för hämtning av vektorrutor | [#53183](https://github.com/qgis/QGIS/issues/53183) | [PR #53258](https://github.com/qgis/QGIS/pull/53258) | Ej tillämpligt |

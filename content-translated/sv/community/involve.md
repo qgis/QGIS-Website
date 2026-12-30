@@ -20,7 +20,7 @@ type: page
 ### Delta i supportkanalerna
 {{<button class="is-primary1 is-small is-rounded" link="community/groups" text="Användargrupper 🇩🇪 🇫🇷 🇪🇸" >}}
 
-{{<button class="is-primary1 is-small is-rounded" link="community/organisation/mailinglists" text="QGIS e-postlistor" >}}
+{{<button class="is-primary1 is-small is-rounded" link="community/organisation/mailinglists" text="e-postlistor för QGIS" >}}
 
 {{<button class="is-primary1 is-small is-rounded" link="resources/support/#communication-channels" text="Chattrum" >}}
 
@@ -80,7 +80,7 @@ Att skriva dokumentation är ett bra sätt att göra ditt första bidrag till pr
 
 {{<rich-content-start themeClass="coloring-4" >}}
 ### Översätt QGIS
-Om du vill bidra till dokumentationen genom att till exempel översätta den engelska handboken till ett annat språk kan du läsa hur du kommer igång här:
+Om du vill bidra till dokumentationen genom att till exempel översätta den engelska handboken till ett annat språk kan du läsa anvisningarna nedan.
 
 [Så översätter du QGIS](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html )
 
@@ -116,11 +116,11 @@ Vill du skapa en egen? Läs hur du kommer igång!
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### Utveckla QGIS Core
-QGIS Core består av bibliotek för att bygga anpassade applikationer via ett robust API. Det innehåller även skrivbords- och serverapplikationer som visar upp bibliotekets funktioner och ger ett användarvänligt gränssnitt
+QGIS Core består av bibliotek för att bygga anpassade program via ett robust API. Det innehåller även skrivbordsprogrammet.
 
 [Krav på bidragsgivare]({{< ref "resources/support/contributors-requirements" >}})
 
-[Gör dig redo för utveckling av QGIS Core](https://docs.qgis.org/latest/en/docs/developers_guide/index.html )
+[Kom igång med utveckling av QGIS Core](https://docs.qgis.org/latest/en/docs/developers_guide/index.html )
 
 [QGIS utvecklingsplan]({{< ref "resources/roadmap" >}})
 

@@ -21,7 +21,7 @@ type: showcase/case-studies
 ---
 {{<content-start classes="notification is-light" >}}
 ## Introduktion
-I vår region, argentinska Patagonien, finns få exempel på hur GIS används på gymnasiet för att bygga geografisk kunskap och hantera territoriella och miljörelaterade frågor. Analysen av grönområdena i kuststaden Rada Tilly med QGIS visar hur en akademisk övning kan utvecklas till ett viktigt inslag i arbetet med att forma det geografiska tänkandet hos elever i årskurs 12 på Abraham Lincoln School.
+I vår region, argentinska Patagonien, finns mycket få referenser till hur GIS används i gymnasiet för att bygga geografisk kunskap som hjälp att hantera territoriella frågor och miljöfrågor. Analysen av grönområdena i kuststaden Rada Tilly med QGIS syftar till att visa en metod för en skolövning som kan få stor betydelse för utvecklingen av det geografiska resonemanget hos elever i årskurs 12 på Abraham Lincoln School.
 
 Vi började med att inventera och digitalisera fastighetskvarteren och grönområdena (trädens kronor) med hjälp av satellitbilder från Google Earth. Som begreppslig ram gick vi igenom kartografisk utformning samt läsning och tolkning av satellitbilder. Vi betonade särskilt lägesanalys för att jämföra grönområdenas yta per invånare (i m^2^) i kuststaden Rada Villa med Världshälsoorganisationens (WHO) riktvärde på minst 9 m^2^ grönyta per invånare i städer.
 ## Om projektet
@@ -34,24 +34,24 @@ Huvudsyftet med projektet var att undervisa eleverna i årskurs 12 om hur GIS ka
 
 **Metodik:**
 
-För att genomföra projektet följer vi denna metod:
+Vi använde följande metod för att genomföra projektet:
 - Praktiska och teoretiska lektioner, främst om användningen av QGIS och nyttan med urbana grönområden samt deras geografiska betydelse.
 - Kartografisk modellering, definition av vektorlager och utveckling av GIS-databaser.
 - Fältarbete med registrering av träddata och GPS-positioner.
-- Vi vektoriserade urbana fastighetskvarter och trädkronor med hjälp av en bild från Google Earth (GeoEye). För att uppskatta antalet invånare per fastighetskvarter använde vi ett genomsnitt på 4 invånare per fastighet.
+- Digitalisering av stadens fastighetskvarter och trädkronor i vektorformat med hjälp av en bild från Google Earth (GeoEye).
 - Presentation av resultaten med tematisk kartografi.
 
 ![Attributtabell för vektorlagret ”kvarter”](argentinia_chubut1.png)
 ## Slutsats
-Med ett genomsnitt på 4 invånare per fastighet uppskattade vi att Rada Tillys stadsbefolkning 2010 var omkring 9 600 invånare. De bodde i 209 kvarter som omfattade 157,6 hektar. Den genomsnittliga befolkningstätheten beräknades till 61 invånare per hektar.
+Med ett beräknat genomsnitt på 4 invånare per fastighetslott uppskattade vi att tätortsbefolkningen i Rada Tilly år 2010 skulle uppgå till omkring 9 600 invånare. De bor i 209 kvarter som omfattar 157,6 hektar. Den genomsnittliga befolkningstätheten blir då 61 invånare per hektar.
 
 De inventerade grönområdena omfattar sammanlagt 150 736 m^2^ (15 hektar). Det motsvarar 15,7 m^2^ grönyta per invånare i undersökningsområdet. WHO:s föreslagna värde är 9 m^2^ per invånare. Värdet visar att situationen är mycket gynnsam när det gäller de miljöfördelar som träden ger invånarna i kuststaden.
 
 ![Fördelning av urbana grönområden (grönt) och befolkningstäthet per kvarter (vitt till brunt) i kuststaden Rada Tilly, provinsen Chubut, Argentina.](./images/argentinia_chubut2.png){.align-right}
 
-Även om projektet var en skolövning på gymnasienivå värdesätter vi resultaten av inventeringen i QGIS högt. Eleverna arbetade med akademisk noggrannhet och stort allvar och visade att de hade tillägnat sig både ämnet (urbana grönområden) och verktyget (QGIS). Det var en mycket givande erfarenhet för både dem och den berörda skolpersonalen.
+Även om projektet var en skolövning på gymnasienivå värdesätter vi inventeringens resultat i QGIS högt. Eleverna arbetade med vetenskaplig noggrannhet och stort allvar och visade att de behärskade både ämnet (urbana grönområden) och verktyget (QGIS). Det var en mycket givande erfarenhet för både eleverna och den berörda undervisningspersonalen.
 
-Erfarenheterna från projektet visar att fria QGIS är ett mycket bra alternativ för snabb och effektiv insamling, bearbetning, lagring, analys, hämtning och uppdatering av geografiska data. Vi har ett så positivt intryck av programmet att vi kommer att börja använda QGIS på våra universitetskurser och ersätta den proprietära GIS-programvara som vi hittills har använt.
+Efter erfarenheterna från projektet kan vi varmt rekommendera QGIS som fri programvara med öppen källkod för snabb och effektiv insamling, bearbetning, lagring, analys, återhämtning och uppdatering av rumsliga data. Vi har ett så positivt intryck av programmet att vi kommer att börja använda QGIS i våra universitetskurser och ersätta den proprietära GIS-programvara vi tidigare använt.
 ## Författare
 Denna artikel skrevs i september 2011 av Mauro Novara och Alberto Vázquez från Argentina.
 

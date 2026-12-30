@@ -9,7 +9,7 @@ L'obiettivo principale di questa piattaforma è quello di fornire l'accesso grat
 
 ![](./images/portugal_lisbon1.jpg){.align-right}
 
-Since the main goal of this tool is to promote free and easy access to information on biodiversity and ecosystem services we decided to use only free and open source software, that any person or entity can use regardless of their location or financial constraints. The website where HABEaS WebGIS is hosted on a server that runs Debian Linux and was developed with Drupal CMS. PostgreSQL/PostGIS was used to store the data and QGIS was used to process and analyze the GIS that we obtained from several entities. We used both QGIS\'s native tools but also GRASS GIS and SAGA GIS tools through the GRASS plugin and SEXTANTE Toolbox.
+Poiché l'obiettivo principale di questo strumento è promuovere un accesso libero e facile alle informazioni sulla biodiversità e sui servizi ecosistemici, abbiamo deciso di usare solo software libero e open source, che qualsiasi persona o ente può usare indipendentemente dal luogo in cui si trova o dai limiti economici. Il sito web che ospita il WebGIS HABEaS si trova su un server con Debian Linux ed è stato sviluppato con il CMS Drupal. PostgreSQL/PostGIS è stato usato per memorizzare i dati e QGIS per elaborare e analizzare i dati GIS ottenuti da diversi enti. Abbiamo usato sia gli strumenti nativi di QGIS sia quelli di GRASS GIS e SAGA GIS, tramite il plugin GRASS e gli strumenti di SEXTANTE.
 
 ![](./images/portugal_lisbon2.jpg){.align-right}
 
@@ -23,7 +23,7 @@ Per determinare i valori di conservazione per ogni proprietà, abbiamo usato SEX
 ## Conclusioni
 QGIS è facile da usare e ha molte funzionalità di geoprocessing potenti. L'integrazione di GRASS GIS e SAGA GIS strumenti attraverso i SEXTANTE Toolbox ci ha permesso di effettuare una serie di analisi spaziali complesse utilizzando SEXTANTE Modeler. È stato anche molto semplice produrre mappe di alta qualità con il nuovo Compositore di stampa e esportarli in formato SVG per un ulteriore editing con Inkscape che è un potente editor di grafica vettoriale open source.
 
-In general, our experience with QGIS has been very positive, the software runs smoothly and the community is very active and supportive. Reported bugs are usually resolved shortly after being reported by users and QGIS developers are always willing to listen to "end user\'s" needs and suggestions.
+In generale, la nostra esperienza con QGIS è stata molto positiva: il software funziona senza problemi e la comunità è molto attiva e disponibile. I bachi segnalati dagli utenti vengono di solito risolti poco dopo la segnalazione e gli sviluppatori di QGIS sono sempre pronti ad ascoltare le esigenze e i suggerimenti degli "utenti finali".
 ## Autore
 ![Filipe Dias](./images/portugal_lisbonaut.jpg){.align-left height="200px"}
 

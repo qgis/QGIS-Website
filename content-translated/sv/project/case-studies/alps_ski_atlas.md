@@ -22,11 +22,11 @@ Jag laddade ned uppgifterna och började undersöka dem. Jag kom fram till att j
 De viktigaste uppgifterna i mitt arbete var:
 - Söka efter programvara, data och verktyg
 - Bearbeta geografiska data med QGIS
-- Hantera beskrivande data för att skapa statistik
+- Hantera beskrivande data för att ta fram statistik
 - Utforma presentationen av kartorna och uppgifterna
 - Automatisera skapandet av flera kartor med statistiska data
 - Skapa en enda kartatlasfil med text och instruktioner
-- Sammanföra allt i en publikationsfil
+- Sammanfoga allt till en publikationsfil
 
 ![alps_ski_atlas_1](../images/alps_ski_atlas_1.webp)
 ### Arbetsmiljö i QGIS

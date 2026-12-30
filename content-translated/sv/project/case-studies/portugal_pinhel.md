@@ -20,13 +20,13 @@ type: case-study
   <span>1 januari 2015</span>
 </p>
 
-Portugal har drabbats av stora skogsbränder som orsakat omfattande miljömässiga, ekonomiska och sociala förluster. För att hantera risken beslöt den portugisiska regeringen för några år sedan, genom den nationella skogsmyndigheten (AFN), att inrätta tekniska kontor hos de lokala myndigheterna. Deras uppgifter omfattar att ta fram kommunala planer för skogsbrandskydd och operativa insatser.
+Portugal har drabbats av stora skogsbränder som orsakat omfattande miljömässiga, ekonomiska och sociala förluster. För att hantera risken beslöt den portugisiska regeringen genom den nationella skogsmyndigheten (AFN) att inrätta tekniska kontor hos lokala myndigheter. De ska bland annat utarbeta kommunala planer för skogsbrandskydd och operativ insats.
 
 Som stöd för arbetet tog AFN fram tekniska handböcker med en metod för att beräkna och kartlägga skogsbrandfara och skogsbrandsrisk. Det fanns även handledningar för metoden med proprietär programvara. Inköps- och licenskostnaderna var dock för höga för de flesta mindre lokala myndigheter. Därför beslöt man att ta fram och tillhandahålla en handbok för kartläggning av fara och risk med enbart fri programvara och öppen källkod \[<http://goo.gl/TSv2E>\].
 
-Förslaget var att använda QGIS, GRASS GIS, gvSIG och biblioteken GDAL/OGR. Handboken beskriver alla geobearbetningsuppgifter som behövs för planerna för skogsbrandskydd och operativa insatser enligt AFN:s metod. En stor del utfördes i QGIS och rumslig rasteranalys i GRASS. gvSIG användes för nätverksanalys med tillägget Network Analysis och GDAL/OGR för omvandlingar mellan koordinatreferenssystem.
+De föreslagna programmen var QGIS, GRASS GIS, gvSIG och biblioteken GDAL/OGR. Guiden beskriver den geobearbetning som krävs för planerna enligt AFN:s metod. En stor del av arbetet gjordes i QGIS, rumslig rasteranalys i GRASS och nätverksanalys i gvSIG med tillägget Network Analysis. GDAL/OGR användes för transformationer mellan koordinatreferenssystem.
 
-Efter omfattande tester av metoden och tre års praktisk användning vid utarbetandet av den operativa planen för kommunen Pinhel kan vi konstatera att alternativen med många fördelar kan ersätta den proprietära programvara som vanligen används för uppgiften. Valideringen visar att modellens prognosförmåga är god trots dess relativa enkelhet och att genomförandet med öppen källkod inte försämrar resultaten.
+Efter omfattande metodtester och tre års praktisk användning vid utarbetandet av den operativa planen för Pinhel kan vi konstatera att alternativen med många fördelar kan ersätta den proprietära programvara som brukar användas. Valideringen visar att den relativt enkla modellen har god prognosförmåga och att genomförandet med öppen källkod snarast förbättrar resultaten.
 > ![](../images/portugal_pinhel1.jpg)
 
 <figure>
@@ -35,7 +35,7 @@ Efter omfattande tester av metoden och tre års praktisk användning vid utarbet
 </figure>
 
 
-I en andra fas försökte vi påskynda processen genom att använda modeller för ett arbetsflöde som utför många uppgifter nästan utan mänsklig medverkan. Steget innebar i huvudsak att automatisera hela förfarandet i den praktiska handboken från första fasen. Därmed kan flera timmars intensivt arbete för en tekniker som årligen tar fram skogsskyddsplaner reduceras till några minuter. Teknikern behöver bara välja indata och ange var resultaten ska sparas.
+I en andra fas försökte vi påskynda processen med modeller som skapar ett arbetsflöde för många uppgifter nästan utan mänsklig medverkan. I huvudsak automatiserades hela förfarandet i den praktiska guiden från den första fasen. Därmed kan flera timmars intensivt arbete för den tekniker som årligen tar fram skogsbrandskyddsplaner reduceras till några minuter. Teknikern behöver bara välja indata och ange var resultaten ska sparas.
 
 <figure>
 <img src="../images/portugal_pinhel3.png" class="align-right" alt="portugal_pinhel3.png" />
@@ -53,10 +53,10 @@ I den andra fasen använde vi Pythonversionen av SEXTANTE. Den fungerar integrer
 
 Resultaten hittills är mycket lovande. Kartor över fara och risk kan redan skapas automatiskt \[2\]. Python-versionen av SEXTANTE är ännu ny och under intensiv utveckling, så vissa problem behöver rättas innan modellerna kan färdigställas. Med den fart projektet har lär det ske snart. I framtiden vill vi också automatiskt tillämpa symboler på resultaten och skapa de slutliga layouterna i QGIS utskriftskompositör, färdiga för export eller utskrift.
 ## Slutsatser
-De undersökta alternativen visade sig hålla mycket hög kvalitet. De gör det möjligt att utföra alla moment i skogsmyndighetens tekniska handböcker och på många sätt effektivare än med proprietära program. Programmen är inte svårare att använda, men de kräver mer teknisk kunskap om modellerna och algoritmerna. Det ger större frihet att undersöka och finjustera modellerna för varje situation. Kartorna över skogsbrandfara och skogsbrandsrisk kan tas fram helt med program med öppen källkod.
+De undersökta alternativen visade sig hålla mycket hög kvalitet och gjorde det möjligt att utföra alla operationer i skogsmyndighetens tekniska guider, ofta effektivare än med proprietära program. De är inte svårare att använda, men kräver mer teknisk kunskap om modellerna och algoritmerna. Det ger samtidigt större frihet att undersöka och finjustera dem för varje situation. Framställning av kartor över skogsbrandsfara och risk med enbart öppen källkod är nu väl etablerad efter flera års tester och användning i Pinhel.
 
-Program med öppen källkod bygger på standarder och stöder de flesta öppna dataformat. Det möjliggör interoperabilitet mellan programmen och låter användaren välja det som passar bäst vid varje tillfälle. Vi föreslår en viss uppsättning program men de kan ersättas med andra fria geoprogram med öppen källkod. QGIS framstår dock alltmer som en komplett, stabil och lättanvänd FOSS4G-lösning. Projektet utvecklas snabbt, fel rättas fort och nya insticksmoduler tillkommer nästan dagligen.
-## Skapare
+Eftersom program med öppen källkod bygger på standarder och stöder de flesta öppna dataformat kan de samverka fullt ut. Användaren kan välja det program som passar bäst vid varje tillfälle. Vi föreslår en viss uppsättning program, men den kan ersättas med andra bland de många fria geoprogrammen med öppen källkod. QGIS framstår dock alltmer som den mest kompletta, stabila och lättanvända FOSS4G-lösningen. Projektet utvecklas snabbt, fel rättas fort och nya insticksmoduler med särskilda funktioner för många områden tillkommer nästan dagligen.
+## Författare
 <figure>
 <img src="../images/portugal_pinhelaut.png" class="align-left" height="200" alt="portugal_pinhelaut.png" />
 <figcaption>Pedro Venâncio</figcaption>

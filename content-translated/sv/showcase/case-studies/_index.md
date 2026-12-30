@@ -10,7 +10,7 @@ tags:
 - fallstudie
 - exempel
 thumbnail: ''
-title: Fallstudier med QGIS
+title: Fallstudier om QGIS
 type: showcase
 
 ---

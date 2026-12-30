@@ -61,7 +61,7 @@ Följande öppna datakällor användes:
 Ett REST-API ([REST API](https://www.openko.de/rest-api-kostra-dwd-2020/)) har nyligen utvecklats för åtkomst till KOSTRA-data. Det finns nu i en betaversion och fungerar tillförlitligt.
 
 Den officiella lanseringen planeras till juli 2026, samtidigt som openko.de firar fyra år. Den blir en del av en fullständig omarbetning av webbplatsen som också ska **införa fler dataformat** utöver nuvarande PDF-filer.
-## Skapare
+## Författare
 ![Alexander Altnöder](../images/alexander_altnoeder.webp)
 
 Alexander Altnöder är ingenjörsgeolog i Ruhrområdet i Tyskland. Han arbetar mycket med GIS och programmering både yrkesmässigt och privat.

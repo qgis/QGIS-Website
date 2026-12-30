@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# Historisk ortnamnsförteckning över Krim
+# Historisk ortnamnsgazetteer över Krim
 Varje dag tar osmanister världen över fram värdefullt material i sin forskning, men materialet är inte alltid tillgängligt för forskare med liknande intressen. Syftet med OpenOttoman (Amy Singer, OpenOttoman: A Collaborative Platform for Digital Scholarship, <https://networks.hnet.org/node/11419/discussions/166360/openottoman-collaborative-platform-digital-scholarship>, 2017) är att stimulera framtagningen av sådant material och ge öppen och enkel tillgång till det. OpenOttoman-portalen
 
 Den främsta källan till uppgifterna i HGC-databaserna är Jankowskis ordbok över ortnamn på Krim före den ryska tiden (Henryk Jankowski, Historical-Etymological Dictionary of Pre-Russian Habitation Names of the Crimea, Brill, Leiden, 2006). Källan innehåller en karta som visar 137 befolkade platser. Av dessa har 99 kopplats till befintliga platser i GeoNames-databasen. Det är dessa som utgör posterna för befolkade platser i HGC, med latitud och longitud hämtade från GeoNames.
@@ -21,7 +21,7 @@ Tabell 2 visar fälten i HGC-databasen. Lägg märke till hur varje plats i data
 
 ![Tabell 2: fält i HGC-databasen.](./images/usa_polczynski_table2.png){.align-right}
 
-ID:t kan öppnas i en webbläsare och visar då automatiskt en GeoNames-karta med platsen i centrum, som i figur 2.
+Identifieraren kan öppnas i en webbläsare, vilket automatiskt visar en GeoNames-karta med den befolkade platsen i centrum, som i figur 2.
 
 ![Figur 2: URL-ID:t för Qarağy öppnas i en webbläsare.](./images/usa_polczynski_figure2.png){.align-right}
 

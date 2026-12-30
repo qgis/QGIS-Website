@@ -3,7 +3,7 @@ draft: 'true'
 
 ---
 # Turins forskningsinstitut för geohydrologiskt skydd – hantering av flygbildsarkiv
-Institutet för geohydrologiskt skydd i Turin (IRPI), som tillhör Italiens nationella forskningsråd (CNR), inledde sin verksamhet 1970. Sedan grundandet har institutet byggt upp kunskap inom flera områden, bland annat geologiska och hydrogeologiska förhållanden i Alpes–Pos avrinningssystem i norra Italien samt övervakning, prognoser och förebyggande av naturkatastrofer. Arbetet bedrivs tvärvetenskapligt med geovetenskap, teknik och geomatik.
+Turins forskningsinstitut för geohydrologiskt skydd (IRPI), som ingår i Italiens nationella forskningsråd (CNR), inledde sin verksamhet 1970. Sedan grundandet har institutet samlat kompetens inom flera områden, exempelvis studier av geologiska och hydrogeologiska egenskaper hos Pos flodsystem i norra Italien samt övervakning, prognoser och förebyggande av naturkatastrofer. Uppgifterna utförs tvärvetenskapligt med geovetenskap, teknik och geomatik.
 
 För att genomföra grundliga undersökningar och studier används flygbilder tillsammans med fältmätningar, modellering och analys av historiska dokument. Användningen sträcker sig från enkla visuella analyser till komplex bearbetning som stereokartering och bildsegmentering.
 
@@ -38,4 +38,4 @@ Danilo Godone har ett postdoktoralt stipendium vid universitetet i Turin och stu
 
 ![Franco Godone](./images/italy_turinaut2.jpg){.align-left width="120px"}
 
-Franco Godone är specialiserad tekniker vid Institutet för geohydrologiskt skydd i Turin (IRPI-CNR) sedan 1972. Han arbetar med topografiska och flygfotogrammetriska mätningar och dataanalys i alpregionerna.
+Franco Godone är sedan 1972 specialiserad tekniker vid forskningsinstitutet för geohydrologiskt skydd i Turin (IRPI-CNR). Han arbetar med topografiska och flygfotogrammetriska mätningar och dataanalys i alpregionerna.

@@ -6,7 +6,7 @@ type: page
 
 ---
 {{<content-start classes="content narrow" >}}
-# GNU ALLMÄN OFFENTLIG LICENS
+# GNU GENERAL PUBLIC LICENSE
 ## Version 2, juni 1991
 Copyright (C) 1989, 1991 Free Software Foundation, Inc. 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA Alla får kopiera och distribuera ordagranna kopior av detta licensdokument, men det är inte tillåtet att ändra det.
 ### Ingress
@@ -102,7 +102,7 @@ Detta gör du genom att bifoga följande meddelanden till programmet. Det är s�
     with this program; if not, write to the Free Software Foundation, Inc.,
     51 Franklin Street, Fifth Floor, Boston, MA 02110-1301 USA.
     
-Lägg också till information om hur du kan kontaktas via elektronisk post och papperspost.
+Lägg också till information om hur du kan kontaktas via e-post och vanlig post.
 
 Om programmet är interaktivt kan du låta det skicka ut ett kort meddelande som detta när det startar i ett interaktivt läge:
 

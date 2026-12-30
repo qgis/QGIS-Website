@@ -21,9 +21,9 @@ type: case-study
 </p>
 
 ## Introduktion
-Udzungwa Elephant Project (UEP) arbetar i södra Tanzania och använder QGIS i sin utbildning inom forskning om och bevarande av vilda djur. I februari 2012 anordnade projektet en tvådagars workshop för personalen vid avdelningen för ekologi och skydd (bekämpning av tjuvjakt) i nationalparken Udzungwabergen samt för medlemmar i Udzungwa Ecological Monitoring Centre.
+Udzungwa Elephant Project (UEP) i södra Tanzania använder QGIS i utbildning om forskning och naturvård för vilda djur. I februari 2012 höll projektet en tvådagars workshop för personalen inom ekologi och skydd mot tjuvjakt vid Udzungwa Mountains National Park samt medlemmar i Udzungwa Ecological Monitoring Centre.
 ## Om utbildningen
-Deltagarna använde sina egna bärbara datorer och fick installationsprogrammet för QGIS 1.7.3 samt viktiga datalager för nationalparken, däribland skyddsområdets gränser, skannade topografiska kartor, en digital höjdmodell, vägar, rangerstationer och naturtyper.
+Deltagarna använde egna bärbara datorer och fick installationsprogrammet för QGIS 1.7.3 samt viktiga datalager över nationalparken, gränser för skyddade områden, skannade topografiska kartor, en höjdmodell, vägar, vaktposteringar och livsmiljötyper.
 
 <figure>
 <img src="../images/tanzania_udzungwa1.jpg" class="align-right" alt="tanzania_udzungwa1.jpg" />
@@ -33,7 +33,7 @@ Deltagarna använde sina egna bärbara datorer och fick installationsprogrammet 
 
 Efter två dagar kunde alla lägga till data från GPS-enheter, skapa och redigera nya lager, spara kartprojekt, utforma utskriftslayouter och spara grafikfiler för rapporter och presentationer. Den sista möjligheten är särskilt användbar när GIS ska stödja det dagliga arbetet. Redan under kursen använde nationalparkens personal GIS för att visa GPS-positionerna för nyligen rapporterade elefantkadaver efter tjuvjakt och börja planera insatser.
 
-QGIS hade flera fördelar för oss. Det är helt kostnadsfritt och eftersom källkoden är öppen kan programmet anpassas till särskilda utvecklingsbehov. Det fungerar bra på äldre datorer och har ett förhållandevis litet installationspaket. Överlag har vi också upplevt att det är lättanvänt för personer som är nya inom GIS.
+QGIS hade flera fördelar för oss. Det är helt gratis och den öppna källkoden gör att programmet kan anpassas till särskilda utvecklingsbehov. Det fungerar bra på äldre datorer och installationsprogrammet är relativt litet. Vi har också funnit det lättanvänt för nya GIS-användare.
 
 Udzungwa Elephant Project har sin bas intill nationalparken Udzungwabergen i Tanzania, en bergskedja med städsegrön skog som når över 2 500 meter. Projektet studerar elefanternas ekologi i och omkring bergen för att förstå hur de förflyttar sig mellan olika parker och reservat i Tanzania och hur sådana korridorer kan bevaras samtidigt som skador på grödor minskas. I ett vidare perspektiv är elefanterna en ”symbolart” för bevarandet av södra Tanzanias enastående djurliv och landskap.
 
@@ -43,13 +43,13 @@ Udzungwa Elephant Project har sin bas intill nationalparken Udzungwabergen i Tan
 </figure>
 
 
-Särskilt tack till US Fish and Wildlife Service African Elephant Fund för stödet till utbildningen.
+Särskilt tack till US Fish and Wildlife Services African Elephant Fund för stödet till utbildningen.
 ## Länkar
 - <http://www.facebook.com/pages/Udzungwa-Elephant-Project/157164174392263>
 - <http://udzungwa.wildlifedirect.org/2012/02/10/qgis-training-for-park-staff/>
 - <http://www.udzungwacentre.org/>
 
-## Skapare
+## Författare
 <figure>
 <img src="../images/tanzania_udzungwaaut.jpg" class="align-left" height="200" alt="tanzania_udzungwaaut.jpg" />
 <figcaption>Nick McWilliam</figcaption>

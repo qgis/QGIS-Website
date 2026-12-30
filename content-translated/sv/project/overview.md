@@ -1,11 +1,11 @@
 ---
 ButtonLink: download/
-ButtonText: Ladda ner
+ButtonText: Hämta
 HasBanner: true
-LabelText: Fritt och med öppen källkod
+LabelText: Fri programvara med öppen källkod
 Reviewed: 1 June 2024
 Reviewer: Tim Sutton
-SupportedOS: Tillgänglig på Windows, Mac, Linux
+SupportedOS: Tillgängligt för Windows, Mac och Linux
 draft: false
 heroImage: img/project.jpg
 og_image: img/project.jpg
@@ -28,11 +28,11 @@ type: page
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Klassledande kartografi
+###### Kartografi i framkant
 Ge liv åt dina kartografiska idéer med QGIS stora utbud av designalternativ.
 ###### Professionell kartproduktion
-Använd det intuitiva verktyget för layoutdesign för att skapa högkvalitativa tryckta kartor i stort format.
-###### Kraftfulla rapporteringsverktyg
+Använd det intuitiva layoutverktyget för att skapa högkvalitativa tryckta kartor i stort format.
+###### Kraftfulla rapportverktyg
 Skapa atlaser och rapporter med kartor, medier och tabellinnehåll.
 
 {{<column-end >}}
@@ -51,7 +51,7 @@ Skapa atlaser och rapporter med kartor, medier och tabellinnehåll.
 ###### Avancerade möjligheter till digitalisering
 Skapa och redigera punkter, linjer, polygoner och nät med hög precision.
 ###### Avancerade konstruktionsverktyg
-Skapa geometrier med kurvor, CAD-liknande verktyg och ett stort antal geometriska transformationer.
+Bygg geometrier med kurvor, CAD-liknande verktyg och ett stort utbud av geometriska omvandlingar.
 ###### Mycket anpassningsbara formulär
 Skapa användarvänliga formulär med hjälp av formulärredigeraren.
 
@@ -91,7 +91,7 @@ Utforska vårt breda utbud av insticksmoduler från tredje part för utökade an
 ###### Branschledande formatstöd
 Lös problem med dataintegrering med stöd för en mängd datakällor och format.
 ###### Standarder och interoperabilitet
-Utöka dina möjligheter genom att utforska, använda och skapa webbtjänster som bygger på branschstandarder.
+Utöka dina möjligheter genom att utforska, använda och skapa webbtjänster baserade på branschstandarder.
 ###### Publicera ditt arbete
 Gör QGIS tillgängligt i molnet och på mobila enheter.
 
@@ -163,7 +163,7 @@ Gå med i en gemenskap av likasinnade i din region.
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS Server
-Publicera dina QGIS-projekt och lager som OGC-kompatibla WMS-, WMTS-, WFS- och WCS-tjänster. Styr vilka lager, attribut, layouter och koordinatsystem som exporteras. QGIS Server betraktas som en referensimplementation av WMS 1.3.
+Publicera dina QGIS-projekt och lager som OGC-kompatibla WMS-, WMTS-, WFS- och WCS-tjänster. Styr vilka lager, attribut, layouter och koordinatsystem som exporteras. QGIS Server betraktas som en referensimplementation för WMS 1.3.
 
 {{<rich-content-end >}}
 

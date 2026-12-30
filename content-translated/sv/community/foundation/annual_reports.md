@@ -5,15 +5,15 @@ description: Vi publicerar en årsrapport för föregående år som lyfter fram 
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-title: Årliga rapporter
+title: Årsrapporter
 type: page
 
 ---
 {{<content-start >}}
-# Årliga rapporter
+# Årsrapporter
 Sedan 2016, då en formell juridisk person (en schweizisk ”Verein”) bildades, publicerar vi en årsrapport för föregående år som lyfter fram viktiga aktiviteter inom QGIS-projektet.
 
-Observera att rapporten innehåller viss ekonomisk information som också finns i en separat rapport i avsnittet om ekonomi på webbplatsen.
+Observera att rapporten innehåller viss ekonomisk information som också finns i en separat rapport under Ekonomi på webbplatsen.
 
 {{<rich-list listLink="../annual-project-reports/QGISAnnualReport2025.pdf" linkAttr="download" layoutClass="half" listTitle="QGIS årsrapport 2025" listSubtitle="Hämta PDF" >}}
 

@@ -20,9 +20,9 @@ type: showcase/case-studies
 ---
 {{<content-start classes="notification is-light" >}}
 
-The Danish Demining Group (DDG), the specialised mine action unit of the Danish Refugee Council, has been working in Afghanistan since 1999, undertaking humanitarian mineclearance, unexploded ordnance (UXO) disposal and mine risk education. DDG Afghanistan delivers humanitarian mine action to save life, strengthen the sense of safety through risk education and help remove obstacles to the productive use of resources, helping to realise Afghanistan's development potential. Since the start of operations in Afghanistan, DDG has removed over 24,000 landmines and over 940,000 pieces of UXO. Currently, DDG is working in the northern provinces of Balkh and Samangan, and the central provinces of Kabul, Parwan and Panjshir.
+Danish Demining Group (DDG), danska flyktingrådets specialenhet för minröjning, har arbetat i Afghanistan sedan 1999 med humanitär minröjning, omhändertagande av oexploderad ammunition (UXO) och utbildning om minrisker. DDG Afghanistan arbetar humanitärt för att rädda liv, stärka tryggheten genom riskutbildning och undanröja hinder för att använda resurser produktivt och därigenom förverkliga Afghanistans utvecklingspotential. Sedan verksamheten i Afghanistan inleddes har DDG avlägsnat över 24 000 landminor och över 940 000 föremål med oexploderad ammunition. För närvarande arbetar DDG i de norra provinserna Balkh och Samangan samt i de centrala provinserna Kabul, Parwan och Panjshir.
 
-In Afghanistan, mineclearance activities are coordinated through the Mine Action Coordination Centre for Afghanistan (MACCA), who collect and disseminate geospatial information on known hazards (minefields, battlefields, 'spot' UXO tasks), and update this information as clearance progresses. New shapefiles of these 'hazard polygons' are issued by the MACCA on a regular basis, and mineclearance organisations can use these to assess the situation of mineclearance in their areas of operation. DDG is trialling the use of QGIS within the organization to replace the expensive commercial softwares it has used in the past.
+I Afghanistan samordnas minröjningen av Mine Action Coordination Centre for Afghanistan (MACCA), som samlar in och sprider geodata om kända faror (minfält, slagfält och enstaka insatser mot oexploderad ammunition) och uppdaterar informationen allt eftersom röjningen fortskrider. MACCA publicerar regelbundet nya shapefiler med dessa riskområden. Organisationer som röjer minor kan använda dem för att bedöma läget i sina verksamhetsområden. DDG testar QGIS inom organisationen för att ersätta den dyra kommersiella programvara som tidigare använts.
 
 ![Digitala höjdmodeller ger DDG en uppfattning om var ett minfält ligger](afghanistan1.png)
 
@@ -34,11 +34,11 @@ Kabuluniversitetets campus har fortfarande misstänkt förorenade riskområden s
 
 QGIS synkar också väl med uppgifter som samlats in från fältverksamheten med hjälp av handhållen Garmin GPS. Dessa uppgifter bidrar till skapandet av klareringskartor där hittade och förstörda minor visas.
 
-The use of QGIS, along with a renewed interest in data analysis, has spurred new ways of looking at the data available, and combining it with other data sources to better target mineclearance activities. It is also driving improved mapping capabilities within the organisation, and an ability to better communicate the impact of its work to international donors. In a part of the world where 'formal' GIS training is difficult to acquire, the collaborative nature of the QGIS user community is greatly appreciated, as technical problems can often be solved by consulting online forums. In short, QGIS is playing a role in working towards ridding Afghanistan of landmines and UXO.
+Användningen av QGIS och ett förnyat intresse för dataanalys har lett till nya sätt att granska tillgängliga data och kombinera dem med andra datakällor för att bättre rikta minröjningen. Det förbättrar också organisationens kartläggningsförmåga och dess möjligheter att förmedla arbetets resultat till internationella givare. I en del av världen där formell GIS-utbildning är svår att få uppskattas samarbetet i QGIS-användarnas gemenskap, eftersom tekniska problem ofta kan lösas via nätforum. Kort sagt bidrar QGIS till arbetet med att befria Afghanistan från landminor och oexploderad ammunition.
 ## Länk
 - Danish Demining Group <http://www.danishdemininggroup.dk/>
 
-## Skapare
+## Författare
 ![Edward Crowther](afghanistan3.jpg)
 
 Edward Crowther är biträdande landschef för Danish Demining Group i Afghanistan. Innan han började på DDG i Afghanistan arbetade han med den humanitära organisationen The HALO Trust i Angola och Sri Lanka. Han har en masterexamen i utvecklingsstudier från School of Oriental and African Studies vid University of London.

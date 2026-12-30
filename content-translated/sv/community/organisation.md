@@ -8,15 +8,15 @@ type: page
 ---
 {{<content-start >}}
 # Vem är vem
-QGIS-projektet är för närvarande organiserat som en förening med juridiskt säte i Schweiz och följande struktur:
+QGIS-projektet är för närvarande organiserat som en förening med juridisk hemort i Schweiz och följande struktur:
 
 ![QGIS organisationsstruktur](./QGIS-ORG_Organizational_structure.png)
 
 QGIS organisationsstruktur
 
-QGIS-projektet leds av styrelsen (3 ledamöter, juridisk representation) och PSC som består av 6 ledamöter (med deras individuella ansvarsområden angivna inom parentes):
+QGIS-projektet leds av styrelsen med tre ledamöter och juridiskt företrädarskap samt PSC med sex ledamöter, vars ansvarsområden anges inom parentes:
 
-Styrelse
+Styrelsen
 -
 * Marco Bernasocchi (ordförande) \[sedan 5.2020\]
 * Anita Graser (vice ordförande) \[sedan 9.2022\]
@@ -36,10 +36,10 @@ Projektets styrkommitté
 Kontakta PSC på [psc@qgis.org](mailto:psc@qgis.org).
 ### Hedersledamöter i PSC
 * Gary Sherman (grundare och hedersledamot i PSC på livstid)
-* Tim Sutton (utnämnd till hedersledamot i PSC 9.2018 vid FOSS4G i Tanzania)
+* Tim Sutton (utsågs till hedersledamot i PSC i september 2018 vid FOSS4G i Tanzania)
 
 ### Tidigare ledamöter i PSC
-* Tim Sutton (ordförande; test/QA-chef) (till 2018)
+* Tim Sutton (ordförande, test- och kvalitetssäkringsansvarig) (till 2018)
 * Paolo Cavallini \[ledamot 4.2020 - 9.2022; ordförande 4.2018 - 4.2020; vice ordförande 1.2008 - 3.2018\]
 * Marco Hugentobler \[fram till 2016\]
 * Otto Dassau (rådgivare för användargemenskapen) \\[2007 - 2016\\]
@@ -50,19 +50,19 @@ Läs mer om PSC:s ansvarsområden [här]({{< ref "/community/foundation/charter.
 Organisationens adress
 
 QGIS.ORG Via Geinas 2, CH-7031 Laax
-## Röstberättigade ledamöter
-### Ärade röstberättigade ledamöter
+## Röstberättigade medlemmar
+### Röstberättigade hedersmedlemmar
 * Harrissou Sant-anna \[sedan maj 2020\]
 * Nyall Dawson \[sedan 5.2020\]
 
 ### Röstberättigade medlemmar
 Enligt våra stadgar ska varje ny användargrupp välja en röstberättigad QGIS-medlem som företräder gruppens intressen. Dessa medlemmar listas [här]({{< ref "/community/groups.md" >}}). Kontakta [trademark@qgis.org](mailto:trademark@qgis.org) om du har registrerat en ny användargrupp eller bytt gruppens företrädare.
-### Röstberättigade medlemmar i gemenskapen
+### Gemenskapens röstberättigade medlemmar
 Enligt stadgarna kan en person från den bredare gemenskapen väljas för varje röstberättigad medlem. Följande lista innehåller nuvarande röstberättigade medlemmar från gemenskapen:
 * Martin Dobias, Slovakien
 * Nathan Woodrow, Australien
 * Matthias Kuhn, Schweiz
-* Larry Shaffer, Förenta staterna
+* Larry Shaffer, USA
 * ~~Nyall Dawson, Australien~~ (flyttad till status som hedersledamot med rösträtt 2020)
 * Giovanni Manghi, Portugal
 * Denis Rouzaud, Schweiz
@@ -90,7 +90,7 @@ Tillkom 2018
 Tillkom 2019
 * Inga (inga nya användargrupper bildades)
 
-Tillagd 2020
+Tillkom 2020
 * David Signer, Schweiz
 * Enrico Ferreguti, Italien
 * Etienne Trimaille, Frankrike
@@ -105,31 +105,31 @@ Tillkom 2022
 * Adelcides Varela, Cabo Verde
 * Germán Carrillo, Colombia
 
-Tillagd 2024
+Tillkom 2024
 * Stefanos Natsis, Grekland
 * Isabel Kiefer, Schweiz
 * Damiano Lombardi, Schweiz
 
-Tillagd 2026
+Tillkom 2026
 * Lova Andriarimalala, Madagaskar
 
 ### Röstberättigad företrädare för OSGeo
 * Michael Smith [sedan 2015/16]
 
-## Releasehantering
+## Utgåvehantering
 Nuvarande utgivningsansvarig: Jürgen E. Fischer
 
-QGIS-utgåvor hanteras av utgivningsteamet (utgivningsansvarig och utgivningsassistenter). Tillsammans med många bidragsgivare ser de till att stabila versioner av QGIS ges ut regelbundet och i tid på de plattformar som stöds. Utgivningsteamet rekryterar och stöder byggansvariga.
+QGIS-utgåvor hanteras av utgåveteamet, som består av utgåveansvarig och utgåveassistenter. Tillsammans med många bidragsgivare ser de till att stabila QGIS-versioner ges ut regelbundet och i tid på de plattformar som stöds. Teamet rekryterar och stöder byggansvariga som skapar paket för plattformarna och övervakar underhållet av ärendehanteringssystemet.
 ### Paketeringsteam
 QGIS paketeras för olika typer av operativsystem. De personer som ansvarar för dessa paket är följande:
 * Windows-teamet: Jürgen E. Fischer
 * macOS-teamet: Matthias Kuhn, OPENGIS.ch
-* Linux-team:
+* Linux-teamet:
   * Underhållsansvarig för OpenSUSE RPM: Angelos Tzotsos
-  * Fedora RPM-underhållare: Daniel Viganò
+  * Fedora RPM-ansvarig: Daniel Viganò
   * Underhållsansvariga för Debian-/Ubuntu-paket: Jürgen E. Fischer, Bas Couwenberg
 
-### Testgrupp
+### Testteam
 * Ubuntu Linux: Ricardo Soares Garcia, Giovanni Manghi, Luís de Sousa
 * Debian Linux: Paolo Cavallini, Pedro Venâncio, Ivan Mincik
 * Windows: Giovanni Manghi, Pedro Venâncio, Duarte Carreira, Andre Mano, Rui Pedro Henriques
@@ -142,7 +142,7 @@ Gemenskapsresurser
 -
 QGIS-gemenskapens resurser hanteras av gemenskapsteamet (ansvarig för användargemenskapen och assistenter). Tillsammans med många bidragsgivare håller de kontakten med gemenskapen, tar hand om QGIS-evenemang, dokumentation och gränssnittsöversättningar samt ser till att QGIS.org fungerar smidigt.
 
-Nuvarande teamledare i gemenskapen:
+Nuvarande ledare för gemenskapsteamet:
 * Lene Fischer (gemenskapsuppgifter)
 * Matteo Ghetta (dokumentation)
 
@@ -153,14 +153,14 @@ Nuvarande ledare för översättningsteamet: Werner Macho
 QGIS-översättningen hanteras av gemenskapsassistenten (ledaren för översättningsteamet) och stöds av ytterligare språkspecifika team. Information om den aktuella dokumentationsstatusen och översättningsprocessen finns på [Translators Corner](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html).
 
 Kontakt : [qgis-community-team](http://lists.osgeo.org/mailman/listinfo/qgis-community-team) lista eller [QGIS Translation Mailing list](http://lists.osgeo.org/mailman/listinfo/qgis-tr)
-### Pressmaterial + översättning
-Nuvarande teamledare för pressmaterial: Anita Graser
+### Pressmaterial och översättning
+Nuvarande ledare för pressmaterialteamet: Anita Graser
 
 QGIS pressmaterial och dess översättningar hanteras av gemenskapsassistenten (teamledaren för pressmaterial) med stöd av ytterligare språkspecifika team. Information om aktuella aktiviteter och översättningsprocessen finns i Press Centre.
 
 TEAM
 -
-Ett framgångsrikt projekt behöver många personer i olika roller. Vissa medlemmar skriver kod eller dokumentation, medan andra gör värdefulla insatser som testare och skickar in korrigeringar och förslag.
+Ett framgångsrikt projekt kräver att många människor har olika roller. Vissa skriver kod eller dokumentation, medan andra bidrar som testare eller skickar ändringar och förslag.
 
 Projektet har plats för ett obegränsat antal bidragsgivare. Engagera dig i dag. Alla bidrag, såsom kod, dokumentation, rättade skrivfel och felrapporter, är mycket uppskattade.
 

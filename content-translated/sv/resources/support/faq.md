@@ -2,29 +2,29 @@
 draft: false
 sidebar: true
 subtitle: ''
-title: FAQ
+title: Vanliga frågor
 type: page
 
 ---
 {{<content-start >}}
-# FAQ
+# Vanliga frågor
 Här samlar vi svar på frågor som ofta återkommer.
 ## Användarfrågor
-### Problem med nedladdning
+### Nedladdningsproblem
 Om inget verkar hända när du försöker hämta QGIS bör du titta i webbläsarens hämtningshanterare. Den visas vanligen som en ikon med en pil, ett stoppur eller ett cirkeldiagram i webbläsarfönstrets övre högra hörn. Klicka på ikonen för att se hur hämtningen fortskrider eller för att avbryta den. Normalt frågar webbläsaren först var filen ska sparas i en fildialogruta, och sedan behöver du vänta tills hämtningen är klar. Installationspaketen för QGIS kan vara stora beroende på operativsystem, så du kan behöva ha tålamod. Storleken kan variera från flera hundra megabyte till ibland mer än en gigabyte, exempelvis för MSI-paket till MS Windows. Beroende på din anslutningshastighet och belastningen på QGIS-servern kan hämtningen ta från flera minuter till flera timmar.
 ### Måste jag donera för att hämta QGIS?
-Det är en missuppfattning som vi hör ibland. Det är frivilligt att donera till QGIS. Efter nedladdningen visas ett meddelande som påminner om möjligheten att donera. Du kan dock klicka på ”Close this message” och fortsätta utan problem. Vi vill att QGIS ska vara tillgängligt för alla oavsett ekonomisk situation. Om du är ny användare rekommenderar vi att du först hämtar, installerar och testar QGIS för att se om programmet passar dina uppgifter. Först om du tycker om QGIS och det verkligen hjälper dig i ditt företag, dina uppgifter eller arbetsflöden bör du överväga att donera eller stödja projektet som återkommande medlem.
-### Hur ställer man en QGIS-fråga?
+Det är en missuppfattning som vi hör ibland, men det stämmer inte. Att donera till QGIS är frivilligt. Efter hämtningen av QGIS visas ett meddelande om att du kan donera. Du kan dock klicka på ”Close this message” och fortsätta hämtningen utan problem. Vi vill att QGIS ska vara tillgängligt för alla oavsett ekonomisk situation. Om du använder QGIS för första gången rekommenderar vi att du först hämtar, installerar och testar QGIS för att se om programmet passar dina uppgifter. Först om du tycker om QGIS och det ger stor hjälp i din verksamhet, dina uppgifter eller processer bör du överväga att donera eller bli stödmedlem.
+### Hur ställer jag en QGIS-fråga?
 Om du tänker ställa en QGIS-relaterad fråga via [e-postlistorna]({{< ref "community/organisation/mailinglists" >}}), ange tillräckligt med information för att andra lätt ska förstå problemet. Utan en tydlig och precis fråga är det svårt att svara, och det kan ta onödigt lång tid om svaret blir en motfråga. Du kan ange exempelvis:
-- helst en beskrivande ämnesrad för ditt meddelande
-- vilken exakt QGIS-version du använde vid tillfället
-- vilket resultat du förväntar dig
-- vad du har försökt och vilket resultat du fick, om det är relevant
-- om frågan gäller något som inte fungerar kan du också ange:
-  - vad felet är, om möjligt med skärmbild, anropsstack eller kopierad feltext
+- helst en beskrivande ämnesrad för ditt mejl
+- exakt vilken QGIS-version du använde vid tillfället
+- vad du förväntar dig att få
+- vad du har försökt och vilket resultat du fick, om relevant
+- om frågan gäller något som är trasigt kan du också ange
+  - exakt vilket fel som uppstår, gärna en skärmbild, anropsstack eller kopia av feltexten
   - vilket operativsystem och vilken version du använder
-  - hur du installerade programmet (OSGeo4W, fristående installationsprogram eller eget bygge)
-  - när problemet uppstod (ominstallation, nyinstallation, systemuppdatering eller projektändringar)
+  - hur du installerade det, exempelvis osgeo4w, fristående installationsprogram eller eget bygge
+  - när det slutade fungera, exempelvis efter ominstallation, ny installation, systemuppdatering eller projektändringar
 
 Tänk på att ju tydligare din fråga är, desto snabbare och mer precist kan du få svar.
 
@@ -37,8 +37,8 @@ Om en funktion inte fungerar kan du titta i [QGIS ärendehanterare](https://gith
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-### Hur väljs namnen på QGIS-utgåvorna?
-Efter ett lyckat utvecklarmöte i Zürich i Schweiz bestämde vi att nästa utgåva skulle knytas till mötet. Sedan dess har alla utgåvor fått namn efter platserna för våra utvecklarmöten.
+### Hur väljs namnen på QGIS-utgåvor?
+Efter ett lyckat utvecklarmöte i Zürich i Schweiz bestämde vi att nästa utgåva skulle få ett namn med anknytning till mötet. Sedan dess har alla utgåvor fått namn efter platser där utvecklarmöten hållits.
 ### Kan jag öppna ECW-filer med QGIS?
 ECW är ett proprietärt filformat. Läs deras [licenssida](https://supportsi.hexagon.com/s/article/License-for-reading-or-writing-ECW-in-third-party-software) för att förstå hur du får använda det. Läs också [GDAL-dokumentationen](https://gdal.org/en/stable/drivers/raster/ecw.html#creation-options-1) om hur licensierade funktioner aktiveras om du har en betald ECW-version. Stöd för ECW ingår som standard inte i alla QGIS-binärversioner eller på alla plattformar.
 
@@ -136,14 +136,14 @@ Exempel på en BibTeX-post:
   author = {Anita Graser and Tim Sutton and Marco Bernasocchi}
 }
 ```
-### Jag har skapat en karta med QGIS. Måste jag nämna QGIS?
+### Jag skapade en karta med QGIS, måste jag nämna QGIS?
 Det finns inget krav på att nämna QGIS för kartor som skapats med programmet. Du får förstås gärna lägga till en upplysning om att kartan skapades med QGIS. ”Skapad med QGIS” eller ”Kartan skapades med QGIS, fri programvara med öppen källkod” är bra exempel på sådana upplysningar.
 
 {{<rich-box-start icon="✋" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Obs!
-Ange inte ©QGIS eftersom QGIS inte har upphovsrätten till ditt arbete.
+Skriv inte ©QGIS eftersom QGIS inte har upphovsrätten till ditt arbete.
 
 {{<rich-content-end >}}
 

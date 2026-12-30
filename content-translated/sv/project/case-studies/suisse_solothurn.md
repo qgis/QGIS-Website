@@ -22,30 +22,30 @@ type: case-study
 
 ![](../images/suisse_solothurn1.png)
 
-Kantonen Solothurn tillhandahåller tjänster och infrastruktur för 250 000 invånare. År 2001 beslutade kantonparlamentet att gå över från Windows till Linux. Målen var att bli oberoende av en enskild leverantör, främja fritt företagande och minska licenskostnaderna. Därför började kantonens SO!GIS-avdelning tillgodose GIS-behoven hos fler än 3 500 anställda med hjälp av en FOSSGIS-strategi.
+Kantonen Solothurn tillhandahåller tjänster och infrastruktur för 250 000 invånare. År 2001 beslöt kantonsparlamentet att gå från Windows till Linux för att bli oberoende av en viss leverantör, främja fri företagsamhet och minska licenskostnaderna. Därför började SO!GIS-avdelningen i kantonen tillgodose GIS-behoven hos fler än 3 500 anställda med en strategi för fria GIS med öppen källkod.
 
-Det första steget var att införa UMN MapServer och skapa en SO!MAP-klient som erbjuder alla 3 500 anställda en lättanvänd webb-GIS-klient. Det andra steget var att flytta alla geodata från shapefiler till databasmotorn PostGIS. Införandet gick mycket bra, men ett lättanvänt GIS för skrivbordet saknades.
+Först införde vi UMN MapServer och skapade en SO!MAP-klient som ger alla 3 500 anställda en lättanvänd WebGIS-klient. Därefter migrerade vi alla geografiska data från shapefiler till den rumsliga databasmotorn PostGIS. Införandet lyckades väl, men ett lättanvänt GIS för skrivbordet saknades.
 
 Efter att ha utvärderat olika GIS-program för skrivbordet beslutade vi 2006 att använda QGIS tillsammans med GRASS och ersätta Esri ArcInfo och ArcView3.
 
-Beslutet grundades på följande:
+Följande aspekter avgjorde valet:
 - Eftersom vi använder GIS-program i en Linux-terminalservermiljö var Java inget alternativ.
 - OSGeo:s projektorganisation
-- Gränssnittet översatt till tyska
+- Grafiskt gränssnitt översatt till tyska
 - Dokumentation på tyska
-- En aktiv utvecklare (Marco Hugentobler) nära Solothurn i Schweiz.
-- Vi kunde anlita Marco Hugentobler för att införa funktioner som saknades, till exempel digitalisering och kartlayout.
+- En aktiv utvecklare (Marco Hugentobler) i närheten av Solothurn i Schweiz.
+- Vi kunde anlita Marco Hugentobler för att införa funktioner som saknades, exempelvis digitalisering och kartkomposition.
 - Utveckling av program och insticksmoduler med Python
-- En växande användargemenskap
-- En mycket aktiv utvecklargemenskap
-- Oberoende av ett enskilt operativsystem
+- Växande användargemenskap
+- Mycket aktiv utvecklargemenskap
+- Oberoende av ett visst operativsystem
 
 ## Var använder vi QGIS?
-Till skillnad från de interaktiva kartor som UMN MapServer tillhandahåller måste GIS-programmet för skrivbordet erbjuda en flexibel vy över Solothurns geodata. QGIS används dagligen av fler än 50 användare. Många av dem är dock inte GIS-experter. De vill visualisera eller samla in geodata, eller båda delarna, med ett intuitivt gränssnitt.
+Till skillnad från de interaktiva kartor som UMN MapServer tillhandahåller måste skrivbords-GIS ge en flexibel vy av Solothurns geografiska data. Fler än 50 användare arbetar dagligen i QGIS. Många är dock inga GIS-experter. De vill visualisera eller samla in geografiska data med ett intuitivt gränssnitt.
 
 En av de viktigaste frågorna för ett GIS på skrivbordet är ”Hur får jag den information jag behöver från geodatalagret i PostGIS?”. Eftersom slutanvändarna inte känner till datamodellerna och de underliggande strukturerna i vår rumsliga databas var det inget alternativ att ge dem direktåtkomst till PostGIS-databasen. Vi har en metadatabas med beskrivningar av alla produktionsdata, kallad ”SO!DATA”.
 
-SO!DATA innehåller en lättläst förteckning över datamodellerna. Användare utan GIS-expertkunskaper kan använda databasen för att hitta den information de behöver.
+SO!DATA innehåller en läsbar förteckning över datamodellerna där även användare utan GIS-expertkunskaper kan hitta den information de behöver.
 
 <figure>
 <img src="../images/suisse_solothurn2.png" class="align-right" alt="suisse_solothurn2.png" />
@@ -64,13 +64,13 @@ En annan nödvändig insticksmodul för QGIS som vi skapade heter ”SO!GIS Such
 Just nu utvecklas många andra insticksmoduler. De ska stödja databearbetning, analys eller kartläggning i olika projekt. De insticksmoduler som utvecklas omfattar bland annat naturreservat, markskydd, kontroll av fastighetsdata, krishantering och övergivna platser.
 ## Slutsats
 I dag kan vi säga att det var rätt beslut för oss att använda QGIS. QGIS erbjuder de flesta funktioner våra användare efterfrågar. Kantonen Solothurn anlitar kommersiella supportleverantörer för att utveckla funktioner som saknas i QGIS. Med PyQGIS och PyQt finns utmärkta möjligheter att enkelt utveckla egna program baserade på QGIS. En stor fördel är att antalet installationer är obegränsat. Alla som behöver QGIS kan använda det utan begränsningar. För att främja utvecklingen av QGIS har kantonen Solothurn investerat omkring 30 000 dollar per år i QGIS sedan 2007. Det är mycket effektivare och mer målinriktat än att betala vår tidigare programvaruleverantör för support utan insyn. Utöver att använda FOSSGIS tillhandahåller kantonen Solothurn också offentliga geodata kostnadsfritt via webbportalen SO!ONLINE.
-## Skapare
+## Författare
 <figure>
 <img src="../images/suisse_solothurnaut.jpg" class="align-left" height="200" alt="suisse_solothurnaut.jpg" />
 <figcaption>Horst Düster</figcaption>
 </figure>
 
 
-Artikeln skickades in i maj 2009 av dr Horst Düster. Han är GIS-samordnare vid geoinformationsavdelningen i kantonen Solothurn, Schweiz.
+Artikeln skrevs i maj 2009 av dr Horst Düster. Han är GIS-samordnare vid geoinformationsdepartementet i kantonen Solothurn i Schweiz.
 
 {{<content-end >}}

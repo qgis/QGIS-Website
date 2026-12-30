@@ -7,7 +7,7 @@ Fallstudien kommer från avslutningsarbetet på GeoPoints forskarutbildning i ge
 
 ![Coimbrakommunens geografiska läge.](./images/portugal_coimbra1.png){.align-left}
 
-Landskap karakteriseras med kvantitativa index som bygger på landskapsmått. Indexen beskriver landskapets strukturella egenskaper, dokumenterar förändringar och deras samband med förekomsten av arter eller artgrupper (Turner m.fl. 2001, Olsen m.fl. 2007, Fidalgo m.fl. 2009). Det finns mycket många mått som kan beräknas på landskaps-, klass- och fläcknivå (Turner m.fl. 2001, Fidalgo m.fl. 2009). De kan beräknas från Corine Land Cover, markanvändningskartor (COS 90 och COS2006) eller egna kartor över marktäcket.
+Ett landskap karakteriseras med kvantitativa index för landskapsmått. Indexen beskriver landskapets strukturella egenskaper, dokumenterar förändringar och deras samband med förekomsten av arter eller artgrupper (Turner m.fl. 2001, Olsen m.fl. 2007, Fidalgo m.fl. 2009). Ett stort antal mått kan beräknas på landskaps-, klass- och fläcknivå (Turner m.fl. 2001, Fidalgo m.fl. 2009). De kan beräknas från Corine Land Cover, markanvändningsdata (COS 90 och COS 2006) eller egna marktäckeskartor. Enligt Martin Jung (2012) är Landscape Ecology Statistics (LecoS) en QGIS-modul som beräknar landskapsmått i rasterlager. Resultaten kan sparas i CSV-format.
 ## Metoder
 Landskapsmåtten beräknades med Corine Land Cover (CLC) för 1990 och 2006. Först behövde kartlagren omvandlas till raster med cellstorleken 50 × 50 meter. Vi använde GRASS GIS-verktyget r.to.rast i bearbetningsverktygslådan och den första klassificeringsnivån i CLC. Därefter beräknade vi måtten med insticksmodulen Landscape Ecology (LecoS) i det grafiska modelleringsverktyget (figur 2).
 
@@ -21,7 +21,7 @@ Analysen av landskapsmåtten visade att den mänskliga påverkan ökade och att 
 
 Mångfalden ökade mellan 1990 och 2006, men resultatet är direkt kopplat till förändringar i marktäckets fördelning, särskilt minskningen av ”Jordbruksområden” och ”Skog och halvnaturliga områden”. Detsamma gällde jämnheten.
 ## Slutsats
-Med insticksmodulen LecoS gick det att beräkna landskapsmåtten och konstatera att studieområdet är fragmenterat till följd av stor mänsklig påverkan. QGIS visade sig vara intuitivt och praktiskt för dessa beräkningar utan några begränsningar. Det är en robust och användbar lösning jämfört med proprietär programvara. I framtiden vill vi tillämpa metoden på områden med problem med invasiva arter för att studera deras beteende i landskapet.
+Landskapsmåtten kunde beräknas med LecoS-insticksmodulen. Studieområdet uppvisar fragmenteringsproblem på grund av den stora mänskliga påverkan. QGIS visade sig intuitivt och praktiskt för beräkningarna. Det är ett robust och användbart alternativ till proprietär programvara. Framöver vill vi tillämpa metoden på områden med problem med invasiva arter för att studera deras beteende i landskapet.
 ## Referenser
 - Fidalgo, B., R. Salas, et al. (2009). \"Estimation of plant diversity in a forested mosaic landscape: the role of landscape, habitat and patch features.\" Revista Latinoamericana de Recursos Naturales 5 (2): 65-73.
 - Viana, Hélder; Aranha, José (2008) - Estudo da alteração da cobertura do solo no Parque Nacional da Peneda Gerês (1995 e 2007). Análise temporal dos padrões espaciais e avaliação quantitativa da estrutura da paisagem. X Encontro de Utilizadores de Sistemas de Informação Geográfica, 14 a 16 de Maio de 2008 -- Oeiras.
@@ -32,4 +32,4 @@ Med insticksmodulen LecoS gick det att beräkna landskapsmåtten och konstatera 
 ## Författare
 ![André Duarte](./images/portugal_coimbra4.png){.align-left}
 
-Artikeln skrevs i juli 2014 av André Duarte. Han har ingenjörsexamen och masterexamen inom skogliga resurser från Escola Superior Agrária de Coimbra samt examen i geografiska informationssystem från Geopoint. Han samarbetar för närvarande med Grupo Portucel Soporcel.
+Artikeln skrevs i juli 2014 av André Duarte. Han är ingenjör och har en masterexamen i skogsresurser från Escola Superior Agrária de Coimbra. Han har utbildat sig i geografiska informationssystem vid Geopoint och samarbetar för närvarande med Grupo Portucel Soporcel.

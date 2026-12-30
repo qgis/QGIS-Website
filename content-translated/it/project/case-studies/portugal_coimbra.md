@@ -21,32 +21,32 @@ type: case-study
   <span>1 luglio 2014</span>
 </p>
 
-This case study results from the final draft of the Graduate Geographic Information Systems taught by GeoPoint. We proposed to study a landscape using Landscape Ecology plugin (LecoS) in QGIS 2.01 Dufour. The study was conduted in a region of central Portugal, Municipality of Coimbra, with an total area of 31940ha and it has geographic coordinates 40°12\'11.84\" North, 8°24\'37.15\" West. Because the new administrative reorganization this municipality are divided into 18 parishes, which are mostly urban areas (Figure 1).
+Questo caso di studio nasce dal lavoro finale del corso di specializzazione in Sistemi Informativi Geografici tenuto da GeoPoint. Abbiamo proposto di studiare un paesaggio con il plugin Landscape Ecology (LecoS) in QGIS 2.01 Dufour. Lo studio è stato condotto in una regione del Portogallo centrale, il comune di Coimbra, che ha una superficie totale di 31940 ha e coordinate geografiche 40°12\'11.84\" Nord, 8°24\'37.15\" Ovest. In seguito alla nuova riorganizzazione amministrativa, il comune è diviso in 18 parrocchie civili (freguesias), in gran parte aree urbane (Figura 1).
 
 <figure>
 <img src="../images/portugal_coimbra1.png" class="align-left" alt="portugal_coimbra1.png" />
-<figcaption>Geographic location of the municipality of Coimbra.</figcaption>
+<figcaption>Posizione geografica del comune di Coimbra.</figcaption>
 </figure>
 
 La caratterizzazione del paesaggio è condotto utilizzando gli indici quantitativi di metrica del paesaggio. Tali indici sono quindi utilizzati per descrivere le caratteristiche strutturali del paesaggio, per documentare il cambiamento e la loro relazione con l'insorgenza di diverse specie o gruppo di specie (Turner et al, 2001 ;.  Olsen et al, 2007 ;.  Fidalgo et al. , 2009).  Il numero di parametri è estremamente ampia e può essere calcolato a livello del paesaggio, classe e macchia (Turner et al, 2001 ;.  Fidalgo et al, 2009. ).  Le metriche possono essere calcolate dal Corine Land Cover, uso del suolo (COS 90 e COS2006) o mappe di copertura del suolo prodotta da noi. Secondo Martin Jung (2012), Landscape Ecology Stistics (Lecos) è un modulo di Qgis utilizzato per calcolare le metriche del paesaggio nei livelli raster. Il risultato può essere disponibile in formato CSV.
 ## Metodi
-Landscape metrics was calculated using the Corine Land Cover (CLC) of the years 1990 and 2006. For this purpose it was necessary to transform the coverages in raster format with cell size 50x50 meters. We use r.to.raster tool the Grass Gis module that were present in processing toolbox and the CLC classification level used it´s the first. After transform coverages we calculate the metrics in Landscape Ecology plugin (LecoS) using the graphical modeler (Figure 2).
+Le metriche del paesaggio sono state calcolate con il Corine Land Cover (CLC) degli anni 1990 e 2006. A questo scopo è stato necessario trasformare le coperture in formato raster, con celle di 50x50 metri. Abbiamo usato lo strumento r.to.raster del modulo GRASS GIS, presente negli Strumenti di Processing, e il primo livello di classificazione del CLC. Dopo aver trasformato le coperture, abbiamo calcolato le metriche con il plugin Landscape Ecology (LecoS) usando il modellatore grafico (Figura 2).
 
 <figure>
 <img src="../images/portugal_coimbra3.png" class="align-left" alt="portugal_coimbra3.png" />
-<figcaption>Landscape metrics calculated for diferent years (1990 and 2006).</figcaption>
+<figcaption>Metriche del paesaggio calcolate per anni diversi (1990 e 2006).</figcaption>
 </figure>
 
 Si calcola l'area di copertura del suolo, proporzione del paesaggio, densità, numero di macchie, quella più grande, quella più piccola, distanza e la dimensione effettiva delle macchie (Tabella 1).  Le misure di diversità del paesaggio sono state calcolate con lo Shannon index, l'uniformità e lo Simpson index.
 ## Risultati
-From analysis of the landscape metrics calculated it was found that there was an increase in the degree of human disturbance and therefore a greater fragmentation of uses between 1990 and 2006. The number of patches of "Forest Semi Natural areas" and "Agricultural areas" decreased between 1990 and 2006 (Table 1). This metric can give us some indication of ecological processes increasing or decreasing relationships between populations and habitats (Viana and Aranha, 2008). Also of note is the average distance between spots, one measure that allows us to understand the degree of landscape fragmentation, the decline of "Forest and Semi Natural areas" 1990 to 2006 at the expense of increased "Artificial areas" (Table 1).
+Dall'analisi delle metriche del paesaggio calcolate è emerso un aumento del grado di disturbo antropico e quindi una maggiore frammentazione degli usi tra il 1990 e il 2006. Il numero di patch di "Territori boscati e ambienti semi-naturali" e di "Superfici agricole" è diminuito tra il 1990 e il 2006 (Tabella 1). Questa metrica può darci qualche indicazione sui processi ecologici che rafforzano o indeboliscono le relazioni tra popolazioni e habitat (Viana e Aranha, 2008). È interessante anche la distanza media tra le patch, una misura che permette di capire il grado di frammentazione del paesaggio e il calo dei "Territori boscati e ambienti semi-naturali" dal 1990 al 2006 a favore delle "Superfici artificiali" (Tabella 1).
 
 <figure>
 <img src="../images/portugal_coimbra2.png" class="align-left" alt="portugal_coimbra2.png" />
-<figcaption>Model to calculate landscape metrics in 1990.</figcaption>
+<figcaption>Modello per calcolare le metriche del paesaggio nel 1990.</figcaption>
 </figure>
 
-From 1990 to 2006 diversity increased, however it is known that this result is directly related to the transfer between land cover, in particular loss of "Agricultural areas" and "Forest and Semi Natural areas". The same happened with uniformity.
+Dal 1990 al 2006 la diversità è aumentata, ma si sa che questo risultato è legato direttamente ai passaggi tra classi di copertura del suolo, in particolare alla perdita di "Superfici agricole" e di "Territori boscati e ambienti semi-naturali". Lo stesso è successo con l'uniformità.
 ## Conclusione
 E 'stato possibile determinare le metriche di paesaggio utilizzando il plugin LecoS, notando che l'area di studio presenta problemi di frammentazione a causa l'elevato grado di disturbo antropico. Qgis ha dimostrato di essere molto intuitivo e molto pratico nel calcolo delle metriche di paesaggio in assenza di alcun vincolo. È davvero robusto e semplice rispetto alla soluzione software proprietario. In futuro abbiamo intenzione di applicare questo metodo alle aree che hanno problemi con le specie invasive per studiare il loro comportamento nel paesaggio.
 ## Riferimenti

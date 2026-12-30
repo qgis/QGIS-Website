@@ -18,7 +18,7 @@ Genom att köpa QGIS-kläder kan du inte bara visa upp att du använder QGIS, va
 
 {{<column-start class="is-flex-direction-column is-one-third" >}}
 ## Spreadshirt
-Vi samarbetar med Spreadshirt. De producerar lokalt och skickar produkterna till alla länder i världen.
+Vi samarbetar med Spreadshirt, som producerar lokalt och skickar produkterna till alla länder i världen.
 
 [https://shop.spreadshirt.net/qgis/](https://shop.spreadshirt.net/qgis/)
 

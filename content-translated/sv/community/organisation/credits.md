@@ -8,7 +8,7 @@ type: page
 ---
 {{<content-start >}}
 # Tack till
-Personer, institutioner och företag som har bidragit med kod till QGIS kan berätta om sitt bidrag genom att
+Personer, institutioner och företag som bidragit med kod till QGIS kan uppmärksamma sina bidrag genom att
 * lägga till en kort notis i själva incheckningen (i stil med ”Finansierat av …”). Håll formuleringen så kort som möjligt.
 * lägga till en notis i ändringsloggen för den första version som innehåller koden, av typen
 

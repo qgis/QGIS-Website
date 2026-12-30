@@ -116,7 +116,7 @@ Nya genvägar till grupperade kategorier har lagts till i undermenyn för att ko
 <img src="images/entries/86c35bb07f30070746cfeed9bd533c786bba0df4.png" class="img-responsive img-rounded" />
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-## Annoteringar
+## Annotationer
 ### Funktion: Nytt verktyg för att välja anteckningar
 Som en del av arbetet med [QEP \#344](https://github.com/qgis/QGIS-Enhancement-Proposals/pull/344), som syftar till att kunna kopiera, flytta och rotera anteckningslager, ger det nya urvalsverktyget interaktiva åtgärder för anteckningselement, bland annat:
 - Välj anteckningselement och håll ned Skift för att växla markeringen av ytterligare element
@@ -524,7 +524,7 @@ Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 När ett lager eller en lagergrupp sparades som en lagerdefinitionsfil (.qlr) var filnamnsfältet tidigare tomt som standard. QGIS föreslår nu lagrets eller gruppens namn som filnamn för att förenkla exporten.
 
 Funktionen utvecklades av [pgipper](https://github.com/pgipper)
-## Formulär och komponenter
+## Formulär och widgetar
 ### Funktion: Förhandsgranska attributformuläret i dialogrutan för vektorlagrets egenskaper
 Det går nu att förhandsgranska ett attributformulär medan det konfigureras i dialogrutan för vektorlagrets egenskaper.
 
@@ -539,7 +539,7 @@ QGIS attributformulär har fått förbättrad hantering av återanvändning av s
 Funktionen finansierades av DB Fahrwegdienste GmbH
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-## Lagerpanelen
+## Lagerlegend
 ### Funktion: Styr om lager automatiskt tas med i utskriftslayoutens teckenförklaringar
 På fliken Teckenförklaring i lageregenskaperna för vektor-, raster-, nät- och punktmolnslager finns nu inställningen ”Inkludera automatiskt i utskriftslayoutens teckenförklaringar”. Den är markerad som standard. Avmarkera den för att utesluta lagret.
 
@@ -752,7 +752,7 @@ En ny projektinställning för QGIS Server aktiverar läget där HTML-svar från
 <img src="images/entries/5cefab81d09c5bf0e1b757238d74940a2c9d9c55" class="img-responsive img-rounded" />
 
 Funktionen utvecklades av [Björn Hinkeldey](https://github.com/pathmapper)
-## Profildiagram
+## Profilplottar
 ### Funktion: Lägg till alternativ för att synkronisera höjdprofillager med projektlager
 Det nya alternativet finns i höjdprofilens inställningsmeny som ”Synkronisera lager med projektet”. Det är avmarkerat som standard. När det är markerat motsvarar höjdprofilens lager alltid huvudkartdukens lagerstruktur i projektet, inklusive grupper och lagerordning.<br />Grupper kan inte skapas i höjdprofilen. Alla ändringar av huvudprojektets lagerträd återspeglas omedelbart i höjdprofilens lagerstruktur.
 
@@ -775,7 +775,7 @@ En ny komponent visar det aktuella förhållandet mellan avstånds- och höjdska
 Funktionen finansierades av [Erftverband](https://www.erftverband.eu/)
 
 Funktionen utvecklades av [North Road](https://north-road.com/)
-## Bläddraren
+## Bläddrare
 ### Funktion: Flytta flera databastabeller till ett annat schema
 Flera tabeller kan nu flyttas till det angivna schemat samtidigt.
 
@@ -953,21 +953,21 @@ Inbyggt stöd för SFCGAL, ett bibliotek för avancerade geometriska beräkninga
 Funktionen finansierades av [City of Frankfurt – Stadtplanungsamt](https://www.stadtplanungsamt-frankfurt.de/about_us_5645.html)
 
 Funktionen utvecklades av [Benoit D.-M. – Oslandia](https://github.com/benoitdm-oslandia)
-## Viktiga rättelser
+## Viktiga rättningar
 ### Funktion: Felrättningar av Alessandro Pasotti (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | QGIS Server återger inte VRT i WMS-begäranden | [\#64733](https://github.com/qgis/QGIS/issues/64733) | Inget fel: Lokalt problem med miljöinställningen |  |
 | QGIS Server ignorerar MAP-åsidosättning när QGIS_PROJECT_FILE är angiven | [\#64723](https://github.com/qgis/QGIS/issues/64723) | Åtgärdas inte (inget fel) |  |
 | Server: Webbappen för landningssidan fungerar bara om den byggts med stöd för Python-insticksmoduler för servern | [\#64556](https://github.com/qgis/QGIS/issues/64556) | [PR \#64763](https://github.com/qgis/QGIS/pull/64763) | Nej |
 | Rasterkalkylatorn misslyckas när OpenCL-acceleration är aktiverad | [\#64574](https://github.com/qgis/QGIS/issues/64574) | [PR \#64779](https://github.com/qgis/QGIS/pull/64779) | Nej |
 | Singleband Gray Shader bör skapa 32-bitarsvärden i stället för enbart 16-bitarsvärden | [\#64560](https://github.com/qgis/QGIS/issues/64560) | Åtgärdas inte (inget fel) |  |
-| Den virtuella rasterleverantören läcker minne som inte frigörs förrän QGIS stängs | [\#64559](https://github.com/qgis/QGIS/issues/64559) | [PR \#64785](https://github.com/qgis/QGIS/pull/64785) | Återstår |
+| Den virtuella rasterleverantören läcker minne som inte frigörs förrän QGIS stängs | [\#64559](https://github.com/qgis/QGIS/issues/64559) | [PR \#64785](https://github.com/qgis/QGIS/pull/64785) | Att göra |
 | \[gdal\] Behandla maskband som vanliga alfakanaler | [\#64642](https://github.com/qgis/QGIS/issues/64642) | [PR \#64795](https://github.com/qgis/QGIS/pull/64795) |  |
-| Rasterattributtabellen för S-102 visas felaktigt | [\#64797](https://github.com/qgis/QGIS/issues/64797) | [PR \#64811](https://github.com/qgis/QGIS/pull/64811) | Återstår |
+| Rasterattributtabellen för S-102 visas felaktigt | [\#64797](https://github.com/qgis/QGIS/issues/64797) | [PR \#64811](https://github.com/qgis/QGIS/pull/64811) | Att göra |
 | Datadefinierade egenskaper för pilsymbollager använder inte standardvärden vid NULL |  | [PR \#64680](https://github.com/qgis/QGIS/pull/64680), [PR \#64828](https://github.com/qgis/QGIS/pull/64828) |  |
 | ”Återanvänd senast angivet värde” tillämpas inte vid användning av PyQGIS | [\#64655](https://github.com/qgis/QGIS/issues/64655) | Åtgärdas inte (inget fel) |  |
-| SpatiaLite-leverantören returnerar fel schema för vyer och cachar kolumner från underliggande sammanfogade tabeller i stället för vyns definition | [\#64742](https://github.com/qgis/QGIS/issues/64742) | [PR \#64902](https://github.com/qgis/QGIS/pull/64902) | Återstår |
+| SpatiaLite-leverantören returnerar fel schema för vyer och cachar kolumner från underliggande sammanfogade tabeller i stället för vyns definition | [\#64742](https://github.com/qgis/QGIS/issues/64742) | [PR \#64902](https://github.com/qgis/QGIS/pull/64902) | Att göra |
 | Den uppdaterade kartduken ger inkonsekventa minimi- och maximivärden samt färgintervall för ett lokalt raster jämfört med samma raster i PostgreSQL | [\#64917](https://github.com/qgis/QGIS/issues/64917) | [PR \#64953](https://github.com/qgis/QGIS/pull/64953) | [PR \#64998](https://github.com/qgis/QGIS/pull/64998) |
 | Banden rensas när skapandet av attributtabellen misslyckas, vilket orsakar återgivningsproblem och krascher | [\#65040](https://github.com/qgis/QGIS/issues/65040) | [PR \#65052](https://github.com/qgis/QGIS/pull/65052) |  |
 | \[ogr\]\[gpkg\] Åtgärda fel radantal vid attributfiltrering | [\#65067](https://github.com/qgis/QGIS/issues/65067) | [PR \#65097](https://github.com/qgis/QGIS/pull/65097) | Nej |
@@ -998,7 +998,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Alessandro Pasotti (QCooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Even Rouault (Spatialys)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Skräpsamling i QGIS/GDAL orsakar segmenteringsfel | [\#58724](https://github.com/qgis/QGIS/issues/58724) | [PR \#64766](https://github.com/qgis/QGIS/pull/64766) | Nej |
 | NetCDF med EPSG:3416 är feljusterat i senaste QGIS LTR | [\#64873](https://github.com/qgis/QGIS/issues/64873) | [PR \#13886](https://github.com/OSGeo/gdal/pull/13886) | Ej tillämpligt |
@@ -1023,25 +1023,25 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Julien Cabieces (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | pyqt5_to_pyqt6.py: Vissa kända inkompatibiliteter leder inte till en felkod vid avslut | [\#62559](https://github.com/qgis/QGIS/issues/62559) | [PR \#63526](https://github.com/qgis/QGIS/pull/63526) | Nej |
 | \[PyQt5_to_PyQt6\] Åtgärda alla importer från Qt-modulen | Ej rapporterat | [PR \#63565](https://github.com/qgis/QGIS/pull/63565) |  |
 | QgsLayoutExporter.exportToPdf() returnerar olika typer av värden beroende på om en iterator anges | [\#62501](https://github.com/qgis/QGIS/issues/62501) | Åtgärdas inte? |  |
-| Trasiga teman i geospatial PDF | [\#62014](https://github.com/qgis/QGIS/issues/62014) | [PR \#63580](https://github.com/qgis/QGIS/pull/63580) | Återstår |
+| Trasiga teman i geospatial PDF | [\#62014](https://github.com/qgis/QGIS/issues/62014) | [PR \#63580](https://github.com/qgis/QGIS/pull/63580) | Att göra |
 | pyqt5_to_pyqt6.py skapar felaktig syntax för importer | [\#64185](https://github.com/qgis/QGIS/issues/64185) | [PR \#64926](https://github.com/qgis/QGIS/pull/64926) | [PR \#64941](https://github.com/qgis/QGIS/pull/64941) |
 | pyqt5_to_pyqt6.py fångar inte upp ”from PyQt5 import QtWidgets” med mera | [\#63711](https://github.com/qgis/QGIS/issues/63711) | [PR \#64930](https://github.com/qgis/QGIS/pull/64930) | [PR \#64939](https://github.com/qgis/QGIS/pull/64939) |
-| Funktionen ”Session Role” tillämpas inte på inlästa lager | [\#62930](https://github.com/qgis/QGIS/issues/62930) | Redan åtgärdat |  |
+| Funktionen ”Session Role” tillämpas inte på inlästa lager | [\#62930](https://github.com/qgis/QGIS/issues/62930) | Redan rättat |  |
 | Sessionsrollen fungerar inte när tabeller och scheman skapas | [\#63866](https://github.com/qgis/QGIS/issues/63866) | Kunde inte återskapa felet |  |
-| Export av layout till GeoPDF: Fel lagerordning när en ”PDF Group” har angetts | [\#63475](https://github.com/qgis/QGIS/issues/63475) | [PR \#64983](https://github.com/qgis/QGIS/pull/64983) | Återstår |
-| pyqt5_to_pyqt6.py: Vissa förslag hänvisar till fel klass | [\#64462](https://github.com/qgis/QGIS/issues/64462) | [PR \#64989](https://github.com/qgis/QGIS/pull/64989) | Återstår |
+| Export av layout till GeoPDF: Fel lagerordning när en ”PDF Group” har angetts | [\#63475](https://github.com/qgis/QGIS/issues/63475) | [PR \#64983](https://github.com/qgis/QGIS/pull/64983) | Att göra |
+| pyqt5_to_pyqt6.py: Vissa förslag hänvisar till fel klass | [\#64462](https://github.com/qgis/QGIS/issues/64462) | [PR \#64989](https://github.com/qgis/QGIS/pull/64989) | Att göra |
 | \[GeoPdfExport\] Undvik att karttemat påverkar element utan karttema | Rapporterat direkt utan ärende | [PR \#65008](https://github.com/qgis/QGIS/pull/65008) | [PR \#65108](https://github.com/qgis/QGIS/pull/65108) |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Felrättningar av Denis Rouzaud (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Attributtabellen tvingas till dockningsbart och icke-modalt läge och kraschar flera gånger | [\#62416](https://github.com/qgis/QGIS/issues/62416) | [PR \#64954](https://github.com/qgis/QGIS/pull/64954) | [PR \#64954](https://github.com/qgis/QGIS/pull/64954) |
 | \- | \- | [PR \#65055](https://github.com/qgis/QGIS/pull/65055) | ? |
@@ -1051,7 +1051,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Denis Rouzaud (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Germán Carrillo (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Projektfunktioner i redigeraren: Spara verkar inte spara ...? | [\#62752](https://github.com/qgis/QGIS/issues/62752) | [PR \#63425](https://github.com/qgis/QGIS/pull/63425) |  |
 | Diagramegenskaper som rör variabler och uttryck sparas inte | [\#62936](https://github.com/qgis/QGIS/issues/62936) | [PR \#63479](https://github.com/qgis/QGIS/pull/63479) |  |
@@ -1060,14 +1060,14 @@ Funktionen utvecklades av [Denis Rouzaud (OPENGIS)](https://opengis.ch/)
 | Åtgärda initiering av anpassade noder för anpassade höjdprofiler | [\#65058](https://github.com/qgis/QGIS/issues/65058) | [PR \#64762](https://github.com/qgis/QGIS/pull/64762) | Ej tillämpligt |
 | Diagram: Histogram med enbart negativa värden ritas inte | [\#63980](https://github.com/qgis/QGIS/issues/63980) | [PR \#64992](https://github.com/qgis/QGIS/pull/64992) | [PR \#65211](https://github.com/qgis/QGIS/pull/65211) |
 | Attributformuläret ser olika ut beroende på om det öppnas via gränssnittet eller PyQGIS | [\#65010](https://github.com/qgis/QGIS/issues/65010) | Inget fel |  |
-| Lager som lagts till via en .qlr-fil kan inte läggas till i en öppen höjdprofilvy | [\#58533](https://github.com/qgis/QGIS/issues/58533) | Redan åtgärdat |  |
+| Lager som lagts till via en .qlr-fil kan inte läggas till i en öppen höjdprofilvy | [\#58533](https://github.com/qgis/QGIS/issues/58533) | Redan rättat |  |
 | Gruppens titel uppdateras inte i .qgs | [\#65085](https://github.com/qgis/QGIS/issues/65085) | Ogiltig felrapport, problemet gäller en insticksmodul |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Till Frankenbach (OPENGIS)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Tabbning till början av ett datum-/tidsfält med anpassat format i attributformuläret fungerar inte | [\#65022](https://github.com/qgis/QGIS/issues/65022) | [PR \#65023](https://github.com/qgis/QGIS/pull/65023) |  |
 | Insticksmodulshanteraren visar ändringsloggen för den aktuella versionen även för insticksmoduler som kan uppgraderas | [\#64792](https://github.com/qgis/QGIS/issues/64792) | Återstår att ange |  |
@@ -1083,7 +1083,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Till Frankenbach (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Stefanos Natsis (LutraConsulting)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Funktionen ”Identify” i en underklass till QgsMapToolIdentify kraschar | [\#61372](https://github.com/qgis/QGIS/issues/61372) |  |  |
 | VPC: Punktmolnet visas inte eller visas mycket sent i Vue2D | [\#59793](https://github.com/qgis/QGIS/issues/59793) |  |  |
@@ -1111,18 +1111,18 @@ Funktionen utvecklades av [Till Frankenbach (OPENGIS)](https://opengis.ch/)
 | Fliken ”Stilhanterare” saknas för punktmoln i lagerstilspanelen | [\#64789](https://github.com/qgis/QGIS/issues/64789) | [PR \#64868](https://github.com/qgis/QGIS/pull/64868) |  |
 | Städa upp inkluderingsdirektiv i punktmolns- och 3D-koden | Ej rapporterat | [PR \#64820](https://github.com/qgis/QGIS/pull/64820) |  |
 | Ta bort kod för Qt-versioner \< 6.6 | Ej rapporterat | [PR \#64809](https://github.com/qgis/QGIS/pull/64809) |  |
-| Insticksmodulens installationsprogram kan lämna modulen i ett trasigt tillstånd om uppgraderingen misslyckas | [\#64790](https://github.com/qgis/QGIS/issues/64790) | [PR \#64807](https://github.com/qgis/QGIS/pull/64807) | Återstår |
+| Insticksmodulens installationsprogram kan lämna modulen i ett trasigt tillstånd om uppgraderingen misslyckas | [\#64790](https://github.com/qgis/QGIS/issues/64790) | [PR \#64807](https://github.com/qgis/QGIS/pull/64807) | Att göra |
 | Undvik importer av hela QtConcurrent-modulen | Ej rapporterat | [PR \#64775](https://github.com/qgis/QGIS/pull/64775) |  |
 | Undvik krasch när ett lager som redigeras på plats tas bort | Ej rapporterat | [PR \#65107](https://github.com/qgis/QGIS/pull/65107) | Topo |
 | 3D-kartvyn får QGIS att krascha när projektet använder UTM-projektion | [\#41171](https://github.com/qgis/QGIS/issues/41171) | Går inte längre att återskapa |  |
 | Enkla linjer återges felaktigt i 3D | [\#51286](https://github.com/qgis/QGIS/issues/51286) | Går inte längre att återskapa |  |
-| Vissa objekt återges inte i en 3D-kartvy med regelbaserad återgivare | [\#47581](https://github.com/qgis/QGIS/issues/47581) | Redan åtgärdat |  |
+| Vissa objekt återges inte i en 3D-kartvy med regelbaserad återgivare | [\#47581](https://github.com/qgis/QGIS/issues/47581) | Redan rättat |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Stefanos Natsis (LutraConsulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Felrättningar av Jean Felder (Oslandia)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | qgs3daxis: Åtgärda synligheten för axeletiketter i Qt 6 | Ej rapporterat | [PR \#63585](https://github.com/qgis/QGIS/pull/63585) |  |
 | qgs3daxis: Åtgärda val av kub i Qt 6 vid klick på en etikett | Ej rapporterat | [PR \#63585](https://github.com/qgis/QGIS/pull/63585) |  |
@@ -1132,7 +1132,7 @@ Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](ht
 
 Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/en/)
 ### Funktion: Felrättningar av Alexander Bruy (QCooperative)
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Bearbetningsalgoritmerna för PDAL visas inte om QGIS byggts utan PDAL-stöd | [\#63106](https://github.com/qgis/QGIS/issues/63106) | [PR \#63181](https://github.com/qgis/QGIS/pull/63181) |  |
 | Georefereraren: Fönstret ”Transformationsinställningar” är för högt och försvinner vid försök att ändra storlek | [\#63157](https://github.com/qgis/QGIS/issues/63157) | [PR \#63192](https://github.com/qgis/QGIS/pull/63192) |  |
@@ -1160,16 +1160,16 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/en/)
 | Utdata ”Gap errors” är inte egentligen valfria | [\#63614](https://github.com/qgis/QGIS/issues/63614) | [PR \#63616](https://github.com/qgis/QGIS/pull/63616) |  |
 | Åtgärda krasch och fel koordinatordning i WCS-komponenten | Ej rapporterat | [PR \#63615](https://github.com/qgis/QGIS/pull/63615) | [PR \#63632](https://github.com/qgis/QGIS/pull/63632) |
 | Åtgärda flera problem med algoritmerna för geometrikontroll | Ej rapporterat | [PR \#63304](https://github.com/qgis/QGIS/pull/63304) |  |
-| WCS-begäran misslyckas på grund av felaktig BBox när ”Kartdukens utbredning” eller ”Rita på kartduken” används | [\#62528](https://github.com/qgis/QGIS/issues/62528) | [PR \#63542](https://github.com/qgis/QGIS/pull/63542) | Återstår |
+| WCS-begäran misslyckas på grund av felaktig BBox när ”Kartdukens utbredning” eller ”Rita på kartduken” används | [\#62528](https://github.com/qgis/QGIS/issues/62528) | [PR \#63542](https://github.com/qgis/QGIS/pull/63542) | Att göra |
 | WCS rumsliga utbredning använder fel projektion | [\#50432](https://github.com/qgis/QGIS/issues/50432) |  |  |
-| Strängaggregatfunktioner behandlar NULL och tomma strängar som likvärdiga | [\#35433](https://github.com/qgis/QGIS/issues/35433) | [PR \#63324](https://github.com/qgis/QGIS/pull/63324) | Återstår |
+| Strängaggregatfunktioner behandlar NULL och tomma strängar som likvärdiga | [\#35433](https://github.com/qgis/QGIS/issues/35433) | [PR \#63324](https://github.com/qgis/QGIS/pull/63324) | Att göra |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
 Funktionen utvecklades av [Alexander Bruy (QCooperative)](https://www.qcooperative.net/)
 ### Funktion: Felrättningar av Nyall Dawson (North Road)
 ## Nyall Dawson
-| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till incheckning (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
+| Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
 | Åtgärda att inget händer vid zoomning till ett linjeobjekts mycket lilla utbredning | Ej rapporterat | [PR \#65215](https://github.com/qgis/QGIS/pull/65215) | [PR \#65274](https://github.com/qgis/QGIS/pull/65274) |
 | Validera inte underordnade algoritmer i modeller omedelbart | Ej rapporterat | [PR \#65183](https://github.com/qgis/QGIS/pull/65183) | Ej tillämpligt |

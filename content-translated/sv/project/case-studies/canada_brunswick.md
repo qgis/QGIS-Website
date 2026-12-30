@@ -24,22 +24,22 @@ type: case-study
 
 Fundy Footpath är en vandringsled i vildmarken längs Fundykusten i New Brunswick i Kanada. Den är en av de ursprungliga medlemmarna i [UNESCO:s biosfärområde Fundy](http://fundy-biosphere.ca/en/about-us/the-reserve) och är knuten till [NB Trails Council Inc.](http://www.sentiernbtrail.com/) och Trans Canada Trail. Leden går genom den akadiska kustskogen med världens högsta tidvatten, gammelskogar och flera sällsynta och unika växt- och djurarter.
 
-Leden skapades och underhålls och främjas av en grupp volontärer i Fundy Hiking Trail Association Inc. (FHTA), som bildades 1975. Som ideell organisation samlar FHTA in pengar till sin verksamhet genom att sälja guideböcker med en ledkarta. År 2011 erbjöd jag mig att uppdatera den officiella kartan. För en volontär som gjorde en karta åt en ideell organisation passade QGIS bra för både databearbetning och den slutliga kartlayouten. Tillsammans skapade jag och medlemmarna i FHTA den nya officiella kartan över Fundy Footpath helt i QGIS. Den följer med guideboken.
+Leden anlades, underhålls och främjas av en grupp volontärer i Fundy Hiking Trail Association Inc. (FHTA), som bildades 1975. Som ideell organisation samlar FHTA in pengar till verksamheten genom att sälja guideböcker med en ledkarta. År 2011 erbjöd jag mig att på frivillig basis uppdatera den officiella kartan. För en volontär som gjorde en karta åt en ideell organisation passade QGIS bra för både dataredigering och den slutliga kartlayouten. Tillsammans med medlemmar i FHTA skapade jag den nya officiella kartan över Fundy Footpath som medföljer guideboken, från början till slut i QGIS.
 
 <figure> <img src="../images/canada_brunswick2.jpg" class="align-right" alt="canada_brunswick2.jpg" /> <figcaption>QGIS-insticksmodul för GPS-verktyg vid datainsamling</figcaption> </figure> 
 ## Projektet
 Arbetet med att skapa den nya kartan över Fundy Footpath i QGIS kan delas in i tre delar:
 - Datainsamling.
-- Dataredigering och förberedelser.
+- Redigering och förberedelse av data.
 - Kartproduktion.
 
 Data samlades in både med handhållna GPS-enheter och från olika fria datakällor. Leddata, till exempel ledens mittlinje, lägerplatser och tidvattenpassager, samlades in med en Garmin GPSMap 60CSX. Med GPS-insticksmodulen överfördes uppgifterna till QGIS i shapeformat. Fria vektordata hämtades sedan från webbplatserna för [Natural Resources Canada (NRCan) CanVec](http://geogratis.cgdi.gc.ca/geogratis/en/product/search.do?id=5460AA9D-54CD-8349-C95E-1A4D03172FDF) och [Service New Brunswick (SNB)](http://www.snb.ca/gdam-igec/e/2900e_1.asp).
 
 <figure> <img src="../images/canada_brunswick3.jpg" class="align-right" alt="canada_brunswick3.jpg" /> <figcaption>Arbete med vandringskartan i QGIS</figcaption> </figure> 
-För att förbereda data för den färdiga kartan användes följande verktyg i QGIS för särskilda uppgifter:
+För att förbereda data för den slutliga kartan användes följande verktyg i QGIS för särskilda uppgifter:
 - Data som samlats in med GPS rensades med redigeringsverktygsfältet.
 - Vektordata från NRCan och SNB sammanfogades, bearbetades med frågor och klipptes till det slutliga kartområdet med vektorverktygen.
-- En kommaseparerad fil från SNB importerades till QGIS som ett punktlager med insticksmodulen Lägg till avgränsat textlager. Med interpoleringsmodulen skapades ett höjdraster som sedan användes för att skapa ett skuggningsraster och ett höjdkurvelager med insticksmodulen för GDAL:s rasterverktyg.
+- En kommaseparerad fil från SNB importerades till QGIS som ett punktlager med insticksmodulen Lägg till avgränsat textlager. Insticksmodulen Interpolering användes för att skapa ett höjdraster, som sedan användes för att skapa ett raster med terrängskuggning och ett höjdkurvlager med GDAL:s rasterverktyg.
 
 <figure> <img src="../images/canada_brunswick4.jpg" class="align-right" alt="canada_brunswick4.jpg" /> <figcaption>Vandringskartan i utskriftslayouten</figcaption> </figure> 
 När alla data för kartan hade samlats in och fått användbart format började arbetet med den slutliga kartan. För vandringskartan gavs data symboler i dialogrutan för symboliseringsegenskaper och etiketter med QGIS funktioner för etiketter. När etiketter och symboler var på plats skapades layouten med kartkompositören. Det var mycket enkelt att lägga till användbara kartelement, till exempel en egen norrpil och en höjdprofil, i utskriftskompositören. Två layouter skapades eftersom kartan skulle vara dubbelsidig. Båda exporterades sedan som PDF-filer och skickades till tryckeriet.
@@ -52,7 +52,7 @@ Vandringskartan trycktes på kraftigt vattentätt papper, veks och lades i slute
 - <http://www.sentiernbtrail.com>
 - <http://www.snb.ca/gdam-igec/e/2900e_1.asp>
 
-## Skapare
+## Författare
 <figure>
 <img src="../images/canada_brunswickaut.jpg" class="align-left" height="200" alt="canada_brunswickaut.jpg" />
 <figcaption>Jarrett Totton</figcaption>

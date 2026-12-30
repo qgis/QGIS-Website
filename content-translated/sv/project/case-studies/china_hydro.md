@@ -40,10 +40,10 @@ När det grundläggande hydrologiska nätverket var klart använde jag FN:s och 
 
 ![](../images/china_hydro5.jpg)
 
-För att skapa regnrastret gjorde jag en statistisk analys av GHCN-tabeller för att bestämma nederbördsdjup för dimensionerande regn med återkomsttider på 1, 2, 5, 10, 50 och 100 år. Sedan laddade jag ned ett kostnadsfritt exempelraster från PRISM för Kina och omvandlade, med antagandet att sambandet var linjärt, cellernas medelvärden till maximivärden för att skapa raster över maximal regnintensitet.
+För att skapa nederbördsrutnäten analyserade jag GHCN-tabeller statistiskt för att få fram nederbördsdjup för dimensionerande regn med återkomsttider på 1, 2, 5, 10, 50 och 100 år. Sedan hämtade jag ett fritt tillgängligt exempelrutnät från PRISM för Kina och omvandlade, med antagandet om ett linjärt samband, cellernas medelvärden till maximivärden för att skapa rutnät med maximal nederbördsintensitet.
 ## Slutsats
 Jag började använda QGIS av desperation när jag saknade arcMAP, men nu vill jag aldrig gå tillbaka. Tiden jag lägger på fri programvara med öppen källkod är väl värd det, eftersom jag kan ta med mig kunskaperna till vilket jobb som helst. Kombinationen av GRASS, QGIS och PostGIS ger samma fulla funktionalitet som dyra GIS-system. Utbildningsmaterialet på nätet var lika värdefullt som själva programvaran. Jag lärde mig QGIS tillräckligt snabbt för att genomföra ett utmärkt projekt i en tidspressad branschmiljö.
-## Skapare
+## Författare
 <figure>
 <img src="../images/china_hydro6.jpg" class="align-left" height="220" alt="china_hydro6.jpg" />
 <figcaption>Robert Ward</figcaption>

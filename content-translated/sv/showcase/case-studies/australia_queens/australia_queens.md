@@ -2,7 +2,7 @@
 draft: 'true'
 
 ---
-# QGIS och GRASS för riskkartläggning av skogsbränder i kommuner
+# QGIS och GRASS för kartläggning av skogsbrandsrisker i kommuner
 ## Introduktion
 Southern Downs Regional Council (SDRC) är en liten till medelstor kommun i sydöstra Queensland i Australien. Kommunen, framför allt dess södra del, drabbas av stora skogsbränder. Bränderna är en påtaglig oro för invånare och markägare i regionen Southern Downs och har orsakat förlust av människoliv och egendom.
 
@@ -13,11 +13,11 @@ Projektet ska öka fullmäktiges och invånarnas medvetenhet om riskerna och ge 
 Eftersom skogsbränder är ett problem i hela Queensland, inklusive SDRC, kräver delstatsregeringen att varje kommun identifierar skogsbrandsrisken i sitt område enligt State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. Sådant arbete utförs normalt av konsulter, men här gjorde kommunen det själv med QGIS och GRASS.
 
 GIS-delen av projektet delades upp i sex steg
-- Kartläggning och bedömning av lutningar
-- Kartläggning och bedömning av sluttningsriktning
+- Bedömning och kartläggning av lutning
+- Bedömning och kartläggning av sluttningsriktning
 - Kartläggning och bedömning av vegetation
 - Kombinera riskpoäng för att bedöma skogsbrandsrisken
-- Fältverifiering och kvalitativ bedömning
+- Verifiering i fält och kvalitativ bedömning
 - Slutliga kartor
 
 ## Användningen av QGIS och GRASS
@@ -38,7 +38,7 @@ Projektet fick ett uppmuntringspris vid Queensland Planning Institute of Austral
 - \[1\] <http://www.emergency.qld.gov.au/publications/spp/>
 - \[2\] <http://digital.crowtherblayne.com.au/default.aspx?xml=crowther_pia.xml>
 
-## Skapare
+## Författare
 ![Nathan Woodrow](./images/australia_queensaut.jpg){.align-left height="200px"}
 
 Denna artikel skrevs i januari 2011 av Nathan Woodrow. Nathan är GIS-handläggare vid Southern Downs Regional Council och studerar för en kortare högskoleexamen i geografisk vetenskap vid University of Southern Queensland.

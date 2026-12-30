@@ -7,12 +7,12 @@ featured: false
 section: projekt
 sidebar: true
 thumbnail: images/mexico_jalisco1.jpg
-title: Arbete med QGIS i en infrastruktur för geografiska data i Jalisco i Mexiko
+title: Arbeta med QGIS i Jalis­cos geografiska datainfrastruktur i Mexiko
 type: case-study
 
 ---
 {{<content-start >}}
-# Arbete med QGIS i en infrastruktur för geografiska data i Jalisco i Mexiko
+# Arbeta med QGIS i Jalis­cos geografiska datainfrastruktur i Mexiko
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
@@ -20,10 +20,10 @@ type: case-study
   <span>1 juli 2010</span>
 </p>
 
-Instituto de Información Territorial del Estado de Jalisco är en myndighet som bildades 1998 för att dela geografisk information mellan myndigheterna i Jalisco i Mexiko.
+Instituto de Información Territorial del Estado de Jalisco är en myndighet som grundades 1998 för att dela geografisk information mellan myndigheterna i Jalisco i Mexiko.
 
 <figure> <img src="../images/mexico_jalisco1.jpg" class="align-right" alt="mexico_jalisco1.jpg" /> <figcaption>Utforskning av data i kartvisaren på nätet</figcaption> </figure> 
-Under årens lopp har institutet samlat stora mängder information i bland annat SHP, DWG, DXF, GeoTIFF och ECW. Vi ville därför organisera all information i ett gemensamt format så att den kunde tillhandahållas och visas via internet.
+Under årens lopp har institutet samlat stora mängder information i bland annat SHP-, DWG-, DXF-, GeoTIFF- och ECW-format. Vi ville göra all information tillgänglig och organiserad i ett gemensamt format för att kunna tillhandahålla och visa den via internet.
 
 <figure> <img src="../images/mexico_jalisco2.jpg" class="align-right" alt="mexico_jalisco2.jpg" /> <figcaption>Anslutning till infrastrukturen för geodata via WMS</figcaption> </figure> 
 Så utvecklades Sistema de Información Territorial Estatal en Línea med huvudmålet att bygga en infrastruktur för geodata som låter myndigheterna dela denna information och använda den i egna projekt, exempelvis om hälsa, säkerhet och rörlighet.
@@ -41,7 +41,7 @@ Internt använder vi QGIS för att kontrollera myndigheternas raster- och vektor
 Vi uppmuntrar användarna att hämta QGIS och ansluta direkt till vårt Sistema de Información Territorial Estatal en Línea. QGIS har fullt stöd för OGC-standarderna och många intressanta funktioner, till exempel geobearbetningsverktyg som låter användarna göra de analyser de behöver, helt kostnadsfritt.
 ## Slutsats
 Projektet, som utgör den tekniska delen av en infrastruktur för geodata, har betraktats som en fallstudie för PostGIS. Arbetet med öppen källkod i alla delar av systemet har fungerat tillfredsställande och tillförlitligt. Det är den bästa lösning vi har hittat för att dela vår geografiska information.
-## Skapare
+## Författare
 <figure>
 <img src="../images/mexico_jaliscoaut.jpg" class="align-left" height="200" alt="mexico_jaliscoaut.jpg" />
 <figcaption>Carlos Ruiz</figcaption>

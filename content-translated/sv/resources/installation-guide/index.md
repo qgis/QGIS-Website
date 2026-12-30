@@ -25,7 +25,7 @@ Under perioden före en utgåva då funktionerna är frysta (se [Utgivningsschem
 Det finns två alternativ för installation på Windows:
 ## Offlineinstallationsprogram (fristående)
 Fristående installationsprogram innehåller allt som QGIS behöver i en enda nedladdning. När du har hämtat installationsprogrammet behövs ingen internetanslutning för att slutföra installationen. När en ny version finns måste du hämta hela installationsprogrammet igen för att uppgradera. För nybörjare är det fristående installationsprogrammet förmodligen det enklaste sättet att installera QGIS:
-| Utgåva | Version | Paket | Alternativ |
+| Utgivning | Version | Paket | Alternativ |
 | --- | --- | --- | --- |
 | Senaste utgåvan | {{< param "release" >}} {{< param "codename" >}} {{< param "releasenote" >}} | [Installationsprogram]({{< param "lr_msi" >}}) [Kontrollsumma]({{< param "lr_sha" >}}) | [Torrent]({{< param "lr_msi_torrent" >}}) [Magnet]({{< param "lr_msi_magnet" >}}) [Metalink]({{< param "lr_msi_meta4" >}}) |
 | Långtidsversion | {{< param "ltrrelease" >}} {{< param "ltrcodename" >}} {{< param "ltrnote" >}} | [Installationsprogram]({{< param "ltr_msi">}}) [Kontrollsumma]({{< param "ltr_sha">}}) | [Torrent]({{< param "ltr_msi_torrent" >}}) [Magnet]({{< param "ltr_msi_magnet" >}}) [Metalink]({{< param "ltr_msi_meta4" >}}) |
@@ -34,7 +34,7 @@ Fristående installationsprogram innehåller allt som QGIS behöver i en enda ne
 På grund av sin stora storlek ingår de valfria projektionsnäten inte i standardinstallationsprogrammet. QGIS upptäcker under körning när nät behövs för omprojektering och ber dig hämta dem manuellt.
 
 För miljöer där detta inte är möjligt eller lämpligt finns fortfarande fristående installationsprogram som inkluderar näten. Från och med 4.0.1 är det vanliga installationsprogrammet 0,5 GiB, medan det med alla nät är 1,2 GiB.
-| Utgåva | Version | Paket | Alternativ |
+| Utgivning | Version | Paket | Alternativ |
 | --- | --- | --- | --- |
 | Senaste utgåvan | {{< param "release" >}} {{< param "codename" >}} {{< param "releasenote" >}} | [Installationsprogram]({{< param "lr_grids_msi" >}}) [Kontrollsumma]({{< param "lr_grids_sha" >}}) | [Torrent]({{< param "lr_grids_msi_torrent" >}}) [Magnet]({{< param "lr_grids_msi_magnet" >}}) [Metalink]({{< param "lr_grids_msi_meta4" >}}) |
 | Långtidsversion | {{< param "ltrrelease" >}} {{< param "ltrcodename" >}} {{< param "ltrnote" >}} | [Installationsprogram]({{< param "ltr_grids_msi">}}) [Kontrollsumma]({{< param "ltr_grids_sha">}}) | [Torrent]({{< param "ltr_grids_msi_torrent" >}}) [Magnet]({{< param "ltr_grids_msi_magnet" >}}) [Metalink]({{< param "ltr_grids_msi_meta4" >}}) |
@@ -45,18 +45,18 @@ De veckovisa ögonblicksbilderna av det nattligt byggda OSGeo4W-paketet qgis-dev
 ## Onlineinstallationsprogram (OSGeo4W)
 Mer avancerade QGIS-användare bör använda OSGeo4W-paketen. Installationsprogrammet gör det möjligt att installera flera QGIS-versioner parallellt och att uppdatera betydligt effektivare, eftersom bara ändrade komponenter hämtas och installeras vid varje ny utgåva.
 
-OSGeo4W-arkivet innehåller mycket programvara från OSGeo-projekt. Där ingår QGIS och alla dess beroenden samt Python, GRASS, GDAL med mera. Installationsprogrammet kan installera från internet eller hämta alla nödvändiga paket i förväg. De hämtade filerna sparas i en lokal katalog för framtida installationer och kan även användas för installation offline.
+OSGeo4W-paketarkivet innehåller mycket programvara från OSGeo-projekt. Där ingår QGIS och alla dess beroenden tillsammans med Python, GRASS, GDAL med mera. Installationsprogrammet kan installera från internet eller hämta alla nödvändiga paket i förväg. De hämtade filerna sparas i en lokal katalog för framtida installationer och kan även användas för att installera offline.
 
 Gör så här för att installera:
 - Hämta [OSGeo4W Installer](https://download.osgeo.org/osgeo4w/v2/osgeo4w-setup.exe) och kör det.
 - Välj _Express Install_ och välj _QGIS_ för att installera _den senaste utgåvan_ och/eller _QGIS LTR_ för att installera _långtidsversionen_.
 
 Du kan i stället välja _Advanced Install_, gå till avsnittet _Desktop_ och välja ett eller flera av följande paket:
-| Utgåva | Version | Paket | Beskrivning |
+| Utgivning | Version | Paket | Beskrivning |
 | --- | --- | --- | --- |
-| Senaste utgåvan | {{< param "release" >}} {{< param "codename" >}} {{< param "releasenote" >}} | qgis | Utgåva |
+| Senaste utgåvan | {{< param "release" >}} {{< param "codename" >}} {{< param "releasenote" >}} | qgis | Utgivning |
 |  |  | qgis-rel-dev [[1]](#id1) | Nattligt bygge av den kommande delversionen |
-| Långtidsversion | {{< param "ltrrelease" >}} {{< param "ltrcodename" >}} {{< param "ltrnote" >}} | qgis-ltr | Utgåva |
+| Långtidsversion | {{< param "ltrrelease" >}} {{< param "ltrcodename" >}} {{< param "ltrnote" >}} | qgis-ltr | Utgivning |
 |  |  | qgis-ltr-dev [[1]](#id1) | Nattligt bygge av den kommande delversionen med långtidsstöd (Qt 5) |
 | Utveckling | {{< param "devversion" >}} master | qgis-dev [[1]](#id1) | Nattligt bygge av utvecklingsversionen[[2]](#id2) |
 
@@ -153,7 +153,7 @@ Debians och Ubuntus vanliga paketförråd innehåller ofta äldre QGIS-versioner
 
 För att få nyare versioner måste du lägga till alternativa paketförråd genom att lägga till en av deb-raderna nedan i filen `/etc/apt/sources.list.d/qgis.sources`.
 
-Vårt huvudförråd innehåller flera paketserier för olika versioner av **Debian och Ubuntu**, baserade på de beroenden som respektive distribution tillhandahåller.
+Vårt huvudförråd innehåller flera paketserier för olika versioner av **Debian och Ubuntu**, baserade på respektive distributions beroenden.
 
 För Ubuntu brukade vi också ha extra paket i ett separat förråd baserat på [ubuntugis](https://launchpad.net/~ubuntugis), som för LTS-versionerna hade nyare versioner av andra GIS-paket än Ubuntu självt. Om du vill använda dem behöver du också lägga till ubuntugis-unstable ppa i filen /etc/apt/sources.list.d/qgis.list (se [dokumentationen för ubuntugis](https://trac.osgeo.org/ubuntugis/wiki/UbuntuGISRepository)).
 
@@ -164,7 +164,7 @@ För Ubuntu brukade vi också ha extra paket i ett separat förråd baserat på 
 Utgåvepaketen skapas bara en gång, kort efter en ny utgåva. Eftersom instabila, ännu inte utgivna Debian-versioner (testing) och ubuntugis-unstable kan få ändrade bibliotek kan paketen för dessa mål så småningom sluta fungera när utvecklingen i Debian, Ubuntu eller ubuntugis-unstable går vidare och de paket som QGIS är beroende av ändras. I så fall kan du antingen
 - gå över till en stabil Debian-version och använda utgåvepaketen för den,
 - vänta på nästa punktutgåva (planerad till {{< param "nextpointreleasedate" >}}), som kommer varje månad och innehåller de uppdaterade beroendena,
-- byta till ett nattligt paketförråd (tillgängligt för de **två** utgåvegrenarna och master), vars paket byggs om regelbundet och automatiskt hämtar uppdaterade beroenden, eller
+- byta till ett nattligt paketförråd (för de **två** utgåvegrenarna och master), vars paket byggs om regelbundet, eller
 - bygga egna paket (se [build-debian-packages](https://github.com/qgis/QGIS/blob/master/INSTALL.md#310-building-debian-packages)).
 
 {{<rich-content-end >}}
@@ -172,7 +172,7 @@ Utgåvepaketen skapas bara en gång, kort efter en ny utgåva. Eftersom instabil
 {{<rich-box-end >}}
 
 Paketserier:
-| Utgåva | Version | Beskrivning | Paketförråd |
+| Utgivning | Version | Beskrivning | Paketförråd |
 | --- | --- | --- | --- |
 | Senaste utgåvan | {{< param "version" >}}.x {{< param "codename" >}} {{< param "releasenote">}} | Utgåva för **Debian och Ubuntu** | https://qgis.org/debian <br> https://qgis.org/ubuntu |
 |  |  | Utgåva med beroenden från ubuntugis-unstable | https://qgis.org/ubuntugis |
@@ -198,7 +198,7 @@ Nästa utgåva: {{< param "nextreleasedate" >}}
 | --- | --- | --- | --- | --- |
 | Debian | 12.x (tidigare stabil) | bookworm | Ja |  |
 |  | 13.x (stabil) | trixie[[3]](#id3) |  |  |
-|  | unstable | sid |  |  |
+|  | instabil | sid |  |  |
 | Ubuntu | 26.04 (LTS) | resolute[[5]](#id5) |  |  |
 |  | 25.10 | questing[[4]](#id4) |  |  |
 |  | 25.04 | plucky[[3]](#id3) |  |  |
@@ -466,9 +466,9 @@ De senaste stabila paketen och LTR-paketen, med namnen `qgis` och `qgis-ltr`, fi
 | SLE 15 SP1 Backports | https://download.opensuse.org/repositories/Application:/Geo/SLE_15_SP1_Backports/ |
 | SLE 15 SP1 Backports debug | https://download.opensuse.org/repositories/Application:/Geo/SLE_15_SP1_Backports_debug/ |
 
-Alla paket innehåller stöd för GRASS och Python.
+Alla paket har stöd för GRASS och Python.
 
-Alla Geo-förråd för openSUSE finns här: https://download.opensuse.org/repositories/Application:/Geo/
+Alla openSUSE Geo-förråd finns här: https://download.opensuse.org/repositories/Application:/Geo/
 
 Installera QGIS med detta kommando:
 ```
@@ -476,16 +476,16 @@ sudo zypper in qgis qgis-plugin-grass
 ```
 På OpenSUSE MicroOS, Kalpa, Aeon och andra varianter med oföränderligt system bör du följa [instruktionerna för `distrobox`](#distrobox--toolbx). Det går att installera på bassystemet, men det rekommenderas inte.
 ## Mandriva
-### Stabila QGIS-versionen
+### QGIS stable
 Nuvarande:
 ```
 urpmi qgis-python qgis-grass
 ```
 ## Slackware
-### Stabila QGIS-versionen
-Paket finns på https://slackbuilds.org/result/?search=qgis
+### QGIS stable
+Paket på https://slackbuilds.org/result/?search=qgis
 ## Arch Linux
-### Stabila QGIS-versionen
+### QGIS stable
 Den stabila QGIS-versionen finns i Arch Linux officiella förråd: https://archlinux.org/packages/extra/x86_64/qgis/
 
 Installera med:
@@ -493,14 +493,14 @@ Installera med:
 pacman -S qgis
 ```
 ### QGIS LTR
-QGIS långtidsversion finns i AUR (Arch User Repository).
+QGIS Long Term Release finns i AUR (Arch User Repository).
 
 Installera med yaourt eller en annan pakethanterare som stöder AUR:
 ```
 yaourt -S qgis-ltr
 ```
 Läs kommentarerna här om fel och annat beteende: https://aur.archlinux.org/packages/qgis-ltr/
-### QGIS testing
+### QGIS testversion
 QGIS testing finns i AUR (Arch User Repository).
 
 Installera med yaourt eller en annan pakethanterare som stöder AUR:
@@ -509,7 +509,7 @@ yaourt -S qgis-git
 ```
 Läs kommentarerna här om fel och annat beteende: https://aur.archlinux.org/packages/qgis-git
 ## Spack
-Spack är en distributionsoberoende pakethanterare för Linux som utvecklats för högprestandaberäkningar.
+Spack är en distributionsoberoende pakethanterare för Linux som utvecklas för högprestandaberäkningar.
 
 Allmän information om installation av Spack: https://github.com/spack/spack
 
@@ -530,7 +530,7 @@ spack env activate -p myenv
 spack add qgis py-lz4
 spack install
 ```
-Problem med Spack bör rapporteras på https://github.com/spack/spack/issues
+Rapportera Spack-relaterade problem på: https://github.com/spack/spack/issues
 ## Distrobox och Toolbx
 För att installera QGIS på valfritt Linuxsystem kan du också använda `distrobox` eller `toolbx`. De låter dig installera vanliga distributioner som Fedora, openSUSE eller Ubuntu i en container. Containern kan ha en annan version än huvudoperativsystemet, så att du kan använda en nyare, en test- eller en stabilare version av QGIS.
 
@@ -572,7 +572,7 @@ toolbx run -c box sudo dnf update
 Officiella allt-i-ett-installationsprogram för macOS, signerade och notariserade, kan hämtas från [QGIS nedladdningssida]({{< ref "download" >}}).
 
 När du har hämtat QGIS öppnar du DMG-filen. Dra QGIS-programmet till mappen Program.
-| Utgåva | Version | Paket | Alternativ |
+| Utgivning | Version | Paket | Alternativ |
 | --- | --- | --- | --- |
 | Senaste utgåvan | {{< param "release" >}} {{< param "codename" >}} | [Installationsprogram]({{< param "lr_dmg" >}}) [Kontrollsumma]({{< param "lr_dmg_sha" >}}) | [Torrent]({{< param "lr_dmg_torrent" >}}) [Magnet]({{< param "lr_dmg_magnet" >}}) [Metalink]({{< param "lr_dmg_meta4" >}}) |
 | Långtidsversion | {{< param "ltrrelease" >}} {{< param "ltrcodename" >}} {{< param "ltrnote" >}} | [Installationsprogram]({{< param "ltr_dmg" >}}) [Kontrollsumma]({{< param "ltr_dmg_sha" >}}) | [Torrent]({{< param "ltr_dmg_torrent" >}}) [Magnet]({{< param "ltr_dmg_magnet" >}}) [Metalink]({{< param "ltr_dmg_meta4" >}}) |
@@ -599,17 +599,17 @@ sudo port upgrade outdated
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Obs!
-Homebrew och MacPorts är inte kompatibla när de är installerade samtidigt och leder nästan säkert till konflikter. Om du väljer att installera det ena paketsystemet måste du avinstallera det andra.
+Homebrew och MacPorts är inte kompatibla när de installeras samtidigt och kommer nästan säkert att leda till konflikter. Om du väljer att installera det ena paketsystemet måste du avinstallera det andra.
 
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
 ## Äldre utgåvor
-Tidigare utgåvor av det officiella installationsprogrammet kan hämtas från https://qgis.org/downloads/macos/.
+Tidigare utgåvor av det officiella installationspaketet kan hämtas från https://qgis.org/downloads/macos/.
 
-Tidigare utgåvor av kyngchaos installationsprogram kan hämtas från https://www.kyngchaos.com/software/archive/qgis/. De äldsta stöder macOS 10.4 Tiger.
+Tidigare utgåvor av kyngchaos installationspaket kan hämtas från https://www.kyngchaos.com/software/archive/qgis/. De äldsta stöder macOS 10.4 Tiger.
 # FreeBSD
-## Stabila QGIS-versionen
+## QGIS stable
 Skriv följande för att installera QGIS från binärpaket
 ```
 pkg install qgis
@@ -630,7 +630,7 @@ cd /usr/ports/graphics/qgis-ltr
 make install clean
 ```
 # OpenBSD
-Stabila QGIS-versionen
+QGIS stable
 
 Installera QGIS från ett tredjepartspaket
 ```
@@ -664,7 +664,7 @@ GPU-acceleration kräver en NVIDIA-GPU, NVIDIAs Linux-drivrutin och NVIDIA Conta
 {{<rich-box-end >}}
 
 Mer information finns på <https://github.com/b-data/jupyterlab-qgis-docker-stack>.
-## Stabila QGIS-versionen
+## QGIS stable
 Kör följande kommando för att starta behållaren med den senaste stabila QGIS-versionen
 ```shell
 docker run -it --rm \
@@ -745,7 +745,7 @@ För vissa plattformar finns paket för QGIS testversion utöver den stabila ver
 {{<rich-content-end >}}
 
 {{<rich-box-end >}}
-# Installera från källkod
+# Installation från källkod
 Se [utvecklarnas installationsanvisningar](https://github.com/qgis/QGIS/blob/master/INSTALL.md) för information om hur du bygger och installerar QGIS från källkod på de olika plattformar som stöds.
 
 {{<content-end >}}
