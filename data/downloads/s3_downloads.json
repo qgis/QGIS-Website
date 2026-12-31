@@ -1,20 +1,20 @@
 {
   "bucket_name": "qgis-download",
   "prefix": "",
-  "generated_at": "2026-12-30T05:04:13.543173+00:00",
+  "generated_at": "2026-12-31T05:04:03.972509+00:00",
   "statistics": {
-    "total_files": 210196,
-    "total_size": 6949539363909,
+    "total_files": 210198,
+    "total_size": 6951395047929,
     "total_size_formatted": "6.32 TB",
     "by_category": {
       "installer": {
-        "count": 195327,
-        "size": 5842600151998,
-        "size_formatted": "5.31 TB"
+        "count": 195328,
+        "size": 5844455835928,
+        "size_formatted": "5.32 TB"
       },
       "other": {
-        "count": 8995,
-        "size": 42741618816,
+        "count": 8996,
+        "size": 42741618906,
         "size_formatted": "39.81 GB"
       },
       "image": {
@@ -40,12 +40,12 @@
       "no extension": 2299,
       ".bz2": 861,
       ".ddeb": 680,
-      ".sha256sum": 616,
+      ".sha256sum": 617,
       ".exe": 391,
       ".md5sum": 361,
       ".gpg": 357
     },
-    "last_updated": "2026-12-30T05:04:13.465815+00:00"
+    "last_updated": "2026-12-31T05:04:03.899966+00:00"
   },
   "tree": {
     "name": "qgis-download",
@@ -7352,6 +7352,28 @@
                 "last_modified_timestamp": 1798605899,
                 "extension": ".sha256sum",
                 "category": "other"
+              },
+              {
+                "key": "macos/master/qgis_master_2026-12-31.dmg",
+                "name": "qgis_master_2026-12-31.dmg",
+                "path": "macos/master",
+                "size": 1855682824,
+                "size_formatted": "1.73 GB",
+                "last_modified": "2026-12-31T04:42:31.624000+00:00",
+                "last_modified_timestamp": 1798692151,
+                "extension": ".dmg",
+                "category": "installer"
+              },
+              {
+                "key": "macos/master/qgis_master_2026-12-31.sha256sum",
+                "name": "qgis_master_2026-12-31.sha256sum",
+                "path": "macos/master",
+                "size": 90,
+                "size_formatted": "90.00 B",
+                "last_modified": "2026-12-31T04:45:56.774000+00:00",
+                "last_modified_timestamp": 1798692356,
+                "extension": ".sha256sum",
+                "category": "other"
               }
             ]
           },
@@ -9698,10 +9720,10 @@
             "key": "macos/qgis-macos-master.dmg",
             "name": "qgis-macos-master.dmg",
             "path": "macos",
-            "size": 1855681718,
+            "size": 1855682824,
             "size_formatted": "1.73 GB",
-            "last_modified": "2026-12-30T04:44:57.882000+00:00",
-            "last_modified_timestamp": 1798605897,
+            "last_modified": "2026-12-31T04:45:55.120000+00:00",
+            "last_modified_timestamp": 1798692355,
             "extension": ".dmg",
             "category": "installer"
           },
@@ -9711,8 +9733,8 @@
             "path": "macos",
             "size": 90,
             "size_formatted": "90.00 B",
-            "last_modified": "2026-12-30T04:45:00.679000+00:00",
-            "last_modified_timestamp": 1798605900,
+            "last_modified": "2026-12-31T04:45:58.080000+00:00",
+            "last_modified_timestamp": 1798692358,
             "extension": ".sha256sum",
             "category": "other"
           },
