@@ -25,7 +25,7 @@ Parallellt med den riktade finansieringen utvecklade vi program för att stödja
 - anställning av tekniska bidragsgivare för att förbättra delar av projektet som når många, och
 - utveckling av gemenskapen kring projektet för att stärka dess långsiktiga hållbarhet.
 
-## En modell där värde ges tillbaka
+## En modell för ömsesidigt värde
 Många användare går över till QGIS från proprietära alternativ som deras organisationer inte har råd att använda långsiktigt. Vi gläds åt att kunna öppna dörrar för dem som behöver geografiska verktyg som QGIS. Vi ber er samtidigt att dela med er av en del av det värde som bytet till QGIS ger. Medlen ni bidrar med kommer alla användare direkt till godo genom fler funktioner, stabilare verktyg och bättre dokumentation. Denna modell, där värde ges tillbaka, bidrar till QGIS-projektets långsiktiga hållbarhet och utveckling. Med närmare en halv miljon dagliga aktiva användare kan era bidrag göra stor skillnad för många människors liv. Projektet har fått naturabidrag och ekonomiska bidrag från många välkända internationella organisationer, som vi varmt tackar. Vi välkomnar fler organisationer som ser värdet i vårt arbete att ge tillbaka genom ekonomiska bidrag.
 
 {{<button-bar "fa-solid fa-file-pdf:View our License:license/" "fa-solid fa-money-bill:Annual Financial Reports:reports/" >}}

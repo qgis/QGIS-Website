@@ -133,7 +133,7 @@ Funktionen finansierades av [North Road](http://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](http://north-road.com)
 ### Funktion: Styr \"Etikettera alla delar\" med verktyget Etikettegenskaper
-En annan nyhet i QGIS 3.10 är att du interaktivt kan styra om alla delar av ett objekt ska etiketteras med verktyget Etikettegenskaper.
+QGIS 3.10 har verkligen mycket att erbjuda för kartetiketter! En annan nyhet är att du med verktyget Etikettegenskaper interaktivt kan styra om alla delar av ett objekt ska etiketteras.
 
 ![bild14](images/entries/737cd2f8bc569ee9ad7df9aee02eec83b4e6facd.webp)
 

@@ -838,7 +838,7 @@ Funktionen utvecklades av Stephen Knox
 | QGIS kraschar när jag klickar på knappen ”Hantera kartteman” | [#33295](https://github.com/qgis/QGIS/issues/33295) | [PR #34090](https://github.com/qgis/QGIS/pull/34090) | [PR #34098](https://github.com/qgis/QGIS/pull/34098) |
 | QGIS Server – WMS-anropet GetPrint misslyckas med ATLAS_PK | [#30817](https://github.com/qgis/QGIS/issues/30817) | Fungerar för mig i den aktuella huvudgrenen |  |
 | QGIS 3.10.2 ersätter 0 med NULL | [#34118](https://github.com/qgis/QGIS/issues/34118) | [PR #34152](https://github.com/qgis/QGIS/pull/34152) | [PR #34292](https://github.com/qgis/QGIS/pull/34292) |
-| Inkonsistent användning och visning av NULL-värden | [#28643](https://github.com/qgis/QGIS/issues/28643) | [PR #34157](https://github.com/qgis/QGIS/pull/34157) | [PR #34293](https://github.com/qgis/QGIS/pull/34293) |
+| Inkonsekvent användning och visning av NULL-värden | [#28643](https://github.com/qgis/QGIS/issues/28643) | [PR #34157](https://github.com/qgis/QGIS/pull/34157) | [PR #34293](https://github.com/qgis/QGIS/pull/34293) |
 | DB Manager i 3.11 Master kan inte ansluta till en databas med PostGIS aktiverat | [#34132](https://github.com/qgis/QGIS/issues/34132) | [PR #34171](https://github.com/qgis/QGIS/pull/34171) | Ej tillämpligt |
 | QGIS följer inte OGC:s riktlinjer för KVP-parametrar | [#34148](https://github.com/qgis/QGIS/issues/34148) | [PR #34175](https://github.com/qgis/QGIS/pull/34175) | [PR #34294](https://github.com/qgis/QGIS/pull/34294) |
 | QGIS 3.10 hittar inte primärnyckeln för PostgreSQL-vyer | [#34167](https://github.com/qgis/QGIS/issues/34167) | [PR #34179](https://github.com/qgis/QGIS/pull/34179) | [PR #34295](https://github.com/qgis/QGIS/pull/34295) |
@@ -899,9 +899,9 @@ Den här funktionen utvecklades av Alexander Bruy
 | --- | --- | --- | --- |
 | Rättar kompileringen på Arch Linux | Ej rapporterat | [PR #34110](https://github.com/qgis/QGIS/pull/34110) | [PR #34146](https://github.com/qgis/QGIS/pull/34146) |
 
-| Flytta etiketter fungerar inte med GPKG i QGIS 3.4 | [#30408](https://github.com/qgis/QGIS/issues/30408) | Stängt (fungerar i master och 3.10) | - |
+| Flytta etiketter fungerar inte med GPKG i QGIS 3.4 | [#30408](https://github.com/qgis/QGIS/issues/30408) | Stängt (fungerar i huvudgrenen och 3.10) | - |
 
-| Hjälplagring kan inte användas i ett lager som inte är redigerbart | [#30376](https://github.com/qgis/QGIS/issues/30376) | Återkoppling (fungerar i master och 3.10) | - |
+| Hjälplagring kan inte användas i ett lager som inte är redigerbart | [#30376](https://github.com/qgis/QGIS/issues/30376) | Återkoppling (fungerar i huvudgrenen och 3.10) | - |
 
 | Fälten för datadefinierade alternativ för etikettbuffert är inte angivna och bufferten renderas inte i kartvyn | [#28544](https://github.com/qgis/QGIS/issues/28544) | [PR #34153](https://github.com/qgis/QGIS/pull/34153) | riskfyllt |
 

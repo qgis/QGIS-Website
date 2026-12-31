@@ -56,7 +56,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 Ett markerat karttextobjekt kan flyttas med piltangenterna.
 
 Funktionen gör det möjligt att använda kortkommandon enligt samma interaktionsmönster som för layoutobjekt:
-- `shift + cursor`: Stort steg
+- `shift + cursor`: Flytta ett stort steg
 - `alt + cursor`: Flytta 1 px
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
@@ -379,7 +379,7 @@ Dessutom har metoder för `convertVertex()` införts för objekten `QgsGeometry`
 
 ![bild25](images/entries/fcc006352c7b09e37d6d8511ecb7fe2ae6a8be50.gif)
 
-Funktionen finansierades av [Schweiz QGIS-användargrupp](https://qgis.ch/)
+Funktionen finansierades av [den schweiziska QGIS-användargruppen](https://qgis.ch/)
 
 Funktionen utvecklades av [Olivier Dalang](https://github.com/olivierdalang)
 ### Funktion: Lägg till stöd för Z/M i avancerad digitalisering
@@ -595,7 +595,7 @@ Funktionen utvecklades av [David Marteau](https://github.com/dmarteau)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Resultatwidget för anslutnings-API
-Som ett led i arbetet med att flytta tabellhantering från databashanteraren till QGIS-bläddraren, enligt [QEP 205](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/205), finns nu en ny SQL-dialogruta i bläddrarpanelen. Där går det att köra frågor och SQL-satser för följande element:
+Som ett led i arbetet med att flytta tabellhantering från DB Manager till QGIS-bläddraren, enligt [QEP 205](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/205), finns nu en ny SQL-dialogruta i bläddrarpanelen. Där går det att köra frågor och SQL-satser för följande element:
 - Databasanslutningar
 - Schemaposter
 - Tabellposter
@@ -721,7 +721,7 @@ Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
 | POST-begäran för att ändra tidsstämpeln följer inte angivet format | [#44990](https://github.com/qgis/QGIS/issues/44990) | Åtgärdas inte/inte ett fel |  |  |
 | Varningsmeddelandet ”Cannot create temporary SpatiaLite cache” när många WFS-lager läggs till | [#44971](https://github.com/qgis/QGIS/issues/44971) | Dubblett |  |  |
 | QGIS skapar ett ogiltigt filter för WFS GetFeature-begäran | [#43957](https://github.com/qgis/QGIS/issues/43957) | [PR #45043](https://github.com/qgis/QGIS/pull/45043) | [PR #45053](https://github.com/qgis/QGIS/pull/45053) |  |
-| Ett WFS-lager renderas inte när begärt CRS skiljer sig från projektets CRS och alternativet ”Begär bara objekt som överlappar vyutbredningen” är valt | [#44054](https://github.com/qgis/QGIS/issues/44054) | [PR #45044](https://github.com/qgis/QGIS/pull/45044) | [PR #45047](https://github.com/qgis/QGIS/pull/45047) |  |
+| Ett WFS-lager återges inte när begärt CRS skiljer sig från projektets CRS och alternativet ”Begär bara objekt som överlappar vyutbredningen” är valt | [#44054](https://github.com/qgis/QGIS/issues/44054) | [PR #45044](https://github.com/qgis/QGIS/pull/45044) | [PR #45047](https://github.com/qgis/QGIS/pull/45047) |  |
 | Ett WFS-lager med filter för ett attribut som saknas blir ogiltigt när det läggs till | [#43950](https://github.com/qgis/QGIS/issues/43950) | [PR #45045](https://github.com/qgis/QGIS/pull/45045) | [PR #45052](https://github.com/qgis/QGIS/pull/45052) |  |
 | Ett nytt Shapefile-lager skriver över befintliga filer utan varning | [#44299](https://github.com/qgis/QGIS/issues/44299) | [PR #45207](https://github.com/qgis/QGIS/pull/45207) | [PR #45240](https://github.com/qgis/QGIS/pull/45240) |  |
 | QGIS i Linux kraschar när många GeoPackage-filer öppnas samtidigt | [#43620](https://github.com/qgis/QGIS/issues/43620) | [PR #45211](https://github.com/qgis/QGIS/pull/45211) | Nej |  |

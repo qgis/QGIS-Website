@@ -7,77 +7,77 @@ featured: true
 section: progetto
 sidebar: true
 thumbnail: images/ft_europe_migration_balkan-route.png
-title: Use of QGIS at the Financial Times Graphics Team
+title: Uso di QGIS nel team grafico del Financial Times
 type: case-study
 
 ---
 {{<content-start >}}
-# Use of QGIS at the Financial Times Graphics Team
+# Uso di QGIS nel team grafico del Financial Times
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>April 01, 2016</span>
+  <span>1 aprile 2016</span>
 </p>
 
-## Interview with Steven Bernard (Interactive Design Editor)
-Steven is an Interactive Design Editor at Financial Times. You can find him on [Twitter](https://twitter.com/sdbernard). He also publishes useful [HOWTO Videos on Youtube](https://t.co/6aTE6G8h0T) for certain cartographic tasks in QGIS.
+## Intervista a Steven Bernard (Interactive Design Editor)
+Steven è Interactive Design Editor al Financial Times. Puoi trovarlo su [Twitter](https://twitter.com/sdbernard). Pubblica anche utili [video tutorial su Youtube](https://t.co/6aTE6G8h0T) dedicati ad alcune attività cartografiche in QGIS.
 
-**QGIS**: Steven, What is the name of the team you work at FT? Can you provide us a little bit of background about what your team at FT is doing?
+**QGIS**: Steven, come si chiama il team in cui lavori al FT? Puoi raccontarci qualcosa su quello che fa il tuo team al FT?
 
-**Steve**: Our team is in a transition period at the moment, we have a new data visualisation editor, Alan Smith OBE (formerly of the ONS) who is shaking things up and creating a single graphics team. Traditionally we had a web graphics team and print graphics team. The print team would be responsible for all the newspaper graphics as well as creating web-friendly versions of them. My team was responsible for all the web-only content, as well as working closely with the interactive producers/developers in designing interactive graphics.
+**Steve**: Il nostro team è in una fase di transizione: abbiamo un nuovo responsabile della visualizzazione dei dati, Alan Smith OBE (in precedenza all'ONS), che sta rinnovando le cose e creando un unico team grafico. Tradizionalmente avevamo un team per la grafica web e uno per la grafica su carta. Il team della carta era responsabile di tutta la grafica del giornale e della creazione delle versioni adatte al web. Il mio team era responsabile di tutti i contenuti solo web e lavorava a stretto contatto con i produttori e gli sviluppatori interattivi per progettare la grafica interattiva.
 
-The newly formed team will allow for a lot more cross-over of skills between the different media.
+Il nuovo team permetterà uno scambio di competenze molto maggiore tra i diversi media.
 
-Alan has introduced a single digital workflow for our team, including using d3 to help create a larger graphic vocabulary and cutting down the time it takes to create the visuals.
+Alan ha introdotto un unico flusso di lavoro digitale per il nostro team, che comprende l'uso di d3 per creare un vocabolario grafico più ampio e ridurre il tempo necessario per creare gli elementi visivi.
 
 ![](../images/ft_europe_migration_balkan-route.png)
 
-*Example: Migrant flows. Western Balkans route.*
+*Esempio: flussi migratori. Rotta dei Balcani occidentali.*
 
-**QGIS**: How many co-workers are there in your team?
+**QGIS**: Quante persone lavorano nel tuo team?
 
-**Steven**: Including all the designers, developers, producers and statisticians we have a team of 24
+**Steven**: Contando tutti i designer, gli sviluppatori, i produttori e gli statistici, siamo un team di 24 persone
 
-**QGIS**: What\'s your specific role within the team?
+**QGIS**: Qual è il tuo ruolo specifico nel team?
 
-**Steven**: We are a multi-disciplinary department so I don't have a specific role as such. My role includes producing responsive designs for interactive graphics as well as doing the front-end development on the less complicated interactives (e.g. [Inside Isis Inc: The journey of a barrel of oil](http://ig.ft.com/sites/2015/isis-oil/)). I also produce the standard news related charts and maps on a daily basis. Over the past two years I have been concentrating on developing our cartographic offerings at the FT. QGIS has been instrumental in changing how we produce maps, and in conjunction with other tools such Blender have helped me to be more creative with how we approach maps.
+**Steven**: Siamo un reparto multidisciplinare, quindi non ho un vero e proprio ruolo specifico. Mi occupo di produrre design adattivi per la grafica interattiva e di sviluppare il front-end degli interattivi meno complessi (per esempio [Inside Isis Inc: The journey of a barrel of oil](http://ig.ft.com/sites/2015/isis-oil/)). Produco anche ogni giorno i normali grafici e le mappe legati alle notizie. Negli ultimi due anni mi sono concentrato sullo sviluppo della nostra offerta cartografica al FT. QGIS è stato determinante nel cambiare il modo in cui produciamo le mappe e, insieme ad altri strumenti come Blender, mi ha aiutato a essere più creativo nel modo di affrontarle.
 
 ![](../images/ft_nigeria-migration_animation.gif)
 
-*Example: Animation of Dora\'s journey from Nigeria to Sicily - one of thousands by trafficked women each year.*
+*Esempio: animazione del viaggio di Dora dalla Nigeria alla Sicilia, uno delle migliaia affrontati ogni anno dalle donne vittime di tratta.*
 
-**QGIS**: Can you tell us a bit about yourself? What\'s your educational background? What did you do before joining the data visualization team at FT?
+**QGIS**: Puoi raccontarci qualcosa di te? Qual è il tuo percorso di studi? Che cosa facevi prima di entrare nel team di visualizzazione dei dati del FT?
 
 ![](../images/ft_gotthard-tunnel.png)
 
-*Example: Gotthard rail and road tunnel in the Swiss Alps.*
+*Esempio: tunnel ferroviario e stradale del Gottardo, nelle Alpi svizzere.*
 
-**Steven**: I am traditionally trained as scientific illustrator. What's that I hear you ask? It involves producing illustrations for medical journals, natural history publications anything where you are trying to convey information visually where a photograph can't. Think of diagrams showing the human circulatory system, or showing a procedure to fix a broken bone. Sadly there wasn't much call for that kind of work when I left university and I basically fell into the job at the FT. I have always been good at maths, which I think is important when working with data visualisations, it has certainly helped me with my coding as well.
+**Steven**: Ho una formazione tradizionale da illustratore scientifico. Che cos'è, vi chiederete? Significa produrre illustrazioni per riviste mediche, pubblicazioni di storia naturale e tutto ciò in cui si cerca di trasmettere visivamente un'informazione che una fotografia non può dare. Pensate agli schemi che mostrano il sistema circolatorio umano o la procedura per sistemare un osso rotto. Purtroppo, quando ho finito l'università, non c'era molta richiesta per quel tipo di lavoro e sono finito al FT quasi per caso. Sono sempre stato bravo in matematica, che secondo me è importante quando si lavora con le visualizzazioni di dati, e mi ha certamente aiutato anche con la programmazione.
 
 **QGIS**: Come hai scoperto QGIS?
 
-**Steven**: I came across QGIS in 2013 when we were working on a [project mapping the ethnicity of the Middle East](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html)
+**Steven**: Ho scoperto QGIS nel 2013, quando lavoravamo a un [progetto di mappatura delle etnie del Medio Oriente](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html)
 
-We used it to georeference maps that were created by a professor at Columbia University. At first I found it really tricky using the add feature drawing tool, probably because it was unlike anything I'd used in Adobe Illustrator for 17 years prior! I also found it frustrating that you had to save things twice, once when done editing the shapefile, then again to save the project. However, this was just down to inexperience with the program and in the end it did exactly what we needed, which was to produce shapefiles that we could add to a Mapbox base map.
+Lo abbiamo usato per georeferenziare mappe create da un professore della Columbia University. All'inizio ho trovato molto difficile usare lo strumento per disegnare e aggiungere elementi, probabilmente perché era diverso da tutto quello che avevo usato in Adobe Illustrator nei 17 anni precedenti! Trovavo anche frustrante dover salvare due volte: una volta finita la modifica dello shapefile e poi di nuovo per salvare il progetto. Ma dipendeva solo dalla mia inesperienza con il programma, e alla fine ha fatto esattamente quello che ci serviva: produrre shapefile da aggiungere a una mappa base di Mapbox.
 
-**QGIS**: What\'s the role of QGIS within your usual workflows?
+**QGIS**: Qual è il ruolo di QGIS nei tuoi flussi di lavoro abituali?
 
-**Steven**: QGIS is now an integral part of our mapping workflow. I don't use any other GIS tool to create our maps. Although a few members of our team also use Map Publisher as they feel more comfortable staying within Adobe Illustrator. I would say 80% of our maps are now produced in QGIS.
+**Steven**: QGIS è ormai parte integrante del nostro flusso di lavoro cartografico. Non uso nessun altro strumento GIS per creare le nostre mappe, anche se alcuni membri del team usano pure Map Publisher, perché si trovano meglio restando in Adobe Illustrator. Direi che oggi l'80% delle nostre mappe è prodotto in QGIS.
 
 ![](../images/ft_blm-federal-land-map.png)
 
-*Example: Public Lands in the US.*
+*Esempio: terreni pubblici negli Stati Uniti.*
 
-**QGIS**: What other tools do you use besides QGIS and how do you combine these?
+**QGIS**: Quali altri strumenti usi oltre a QGIS e come li combini?
 
-**Steven**: If it is just a straightforward locator map 95% of the work is done in QGIS, with the final polishing done in Adobe Illustrator.
+**Steven**: Se si tratta di una semplice mappa di localizzazione, il 95% del lavoro si fa in QGIS e la rifinitura finale in Adobe Illustrator.
 
-If I am doing a relief map, then the process is a lot more complex. I will retrieve DEM files from Nasa Earth Explorer, and bring them into QGIS to crop to size. I will then take the cropped DEM into Blender to create a 3D render. If I am using a satellite overlay on the hillshading then I will download a BlueMarble image from Nasa and take this into Blender as well. The exported render from Blender is then brought back into QGIS to use as a background layer. I may tweak it in Photoshop beforehand if necessary.
+Se sto preparando una mappa del rilievo, il processo è molto più complesso. Recupero i file DEM da Nasa Earth Explorer e li porto in QGIS per ritagliarli alla dimensione giusta. Poi porto il DEM ritagliato in Blender per creare un rendering 3D. Se uso un'immagine satellitare sovrapposta all'ombreggiatura, scarico un'immagine BlueMarble dalla Nasa e porto in Blender anche quella. Il rendering esportato da Blender torna poi in QGIS, dove lo uso come layer di sfondo. Se necessario, prima lo ritocco in Photoshop.
 
-For responsive maps like those in the [Isis oil story](http://ig.ft.com/sites/2015/isis-oil/), I used all of the above tools but the final step is to use an open source Adobe Illustrator script developed by the New York Times' Archie Tse. This allows me to create responsive versions of my maps that work on all devices.
+Per le mappe adattive come quelle della [storia sul petrolio dell'Isis](http://ig.ft.com/sites/2015/isis-oil/) ho usato tutti gli strumenti citati, ma il passo finale è uno script open source per Adobe Illustrator sviluppato da Archie Tse del New York Times. Mi permette di creare versioni adattive delle mie mappe che funzionano su tutti i dispositivi.
 
-Another tool that is useful is Google My Maps which allows reporters around the world to mark locations on a map and then we can download them as a kmz file and import them straight into QGIS.
+Un altro strumento utile è Google My Maps, che permette ai giornalisti di tutto il mondo di segnare posizioni su una mappa: poi possiamo scaricarle come file kmz e importarle direttamente in QGIS.
 
 The final tool I use is Adobe After Effects as I have recently got into animating my maps to take the user on a journey. As used in the Land Rush series recently:
 - [Land Rush Ethiopia](https://ig.ft.com/sites/land-rush-investment/ethiopia/)

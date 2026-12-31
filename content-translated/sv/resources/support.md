@@ -58,7 +58,7 @@ För Facebook-användare finns en engelskspråkig global grupp för QGIS-använd
 Lokala QGIS-användargrupper är ett utmärkt sätt att träffa andra användare.
 
 Läs mer om lokala användargrupper på sidan [Användargrupper]({{< ref "community/groups" >}}).
-## Rapportering av säkerhetsbrister
+## Rapportera säkerhetsbrister
 Om du tror att du har hittat ett säkerhetsproblem, exempelvis en sårbarhet i QGIS eller dess beroenden, finns detaljerad information om ansvarsfull rapportering på [säkerhetssidan]({{< ref "resources/support/security" >}}).
 ## Projektets styrgrupp (PSC)
 Om du behöver kontakta någon i QGIS styrgrupp (PSC) i juridiska frågor eller frågor om varumärken, finansiering eller administration **(inte allmän support)** använder du följande e-postlista eller e-postadress:

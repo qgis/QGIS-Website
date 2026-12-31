@@ -28,7 +28,7 @@ type: page
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Kartografi i framkant
+###### Ledande kartografi
 Ge liv åt dina kartografiska idéer med QGIS stora utbud av designalternativ.
 ###### Professionell kartproduktion
 Använd det intuitiva layoutverktyget för att skapa högkvalitativa tryckta kartor i stort format.
@@ -68,7 +68,7 @@ Skapa användarvänliga formulär med hjälp av formulärredigeraren.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Omfattande uppsättning analysverktyg
+###### Omfattande analysverktyg
 Upptäck nya insikter i dina data med vårt omfattande utbud av hundratals analysverktyg.
 ###### Automatiserade arbetsflöden för analys
 Kombinera enkelt analysverktyg visuellt för att skapa reproducerbara arbetsflöden.
@@ -93,7 +93,7 @@ Lös problem med dataintegrering med stöd för en mängd datakällor och format
 ###### Standarder och interoperabilitet
 Utöka dina möjligheter genom att utforska, använda och skapa webbtjänster baserade på branschstandarder.
 ###### Publicera ditt arbete
-Gör QGIS tillgängligt i molnet och på mobila enheter.
+Gör QGIS tillgängligt i molnet och på mobila enheter för ökad tillgänglighet.
 
 {{<column-end >}}
 

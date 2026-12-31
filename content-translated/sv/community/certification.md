@@ -12,7 +12,7 @@ type: page
 {{<content-start >}}
 # Certifieringsprogram
 ## QGIS-certifikat
-Letar du efter kurser med det officiella QGIS-certifikatet? På [QGIS Certification Programme website] (https://certification.qgis.org/) kan du utforska en interaktiv karta för att hitta organisationer i ditt land som erbjuder certifierad QGIS-utbildning och hitta kommande kurser som ger ett officiellt QGIS-certifikat.
+Letar du efter kurser som ger ett officiellt QGIS-certifikat? På [webbplatsen för QGIS certifieringsprogram](https://certification.qgis.org/) kan du utforska en interaktiv karta för att hitta organisationer i ditt land som erbjuder certifierad QGIS-utbildning och se kommande kurser som ger ett officiellt QGIS-certifikat.
 
 ![Studenter med certifikat](../students_with_certificate.webp "Studenter med certifikat")
 ## Bli en QGIS-certifierad utbildningsorganisation
@@ -23,11 +23,11 @@ QGIS-certifieringsprogrammet är utformat för att främja både engagemang i an
 * Utveckling och incheckningar i QGIS
 * Bidrag till QGIS dokumentation och utbildningsmaterial
 * Översättning av QGIS-material
-* Utveckling av insticksmoduler
+* Utveckla insticksmoduler
 * Rapportering av fel
 * Ekonomiskt stöd till utveckling av nya funktioner
 * Ekonomiska bidrag till och sponsring av QGIS
-* Engagemang i den lokala QGIS-användargruppen
+* Engagemang i din lokala QGIS-användargrupp
 * Publicering av öppet utbildningsmaterial för QGIS
 * Författande av QGIS-böcker
 

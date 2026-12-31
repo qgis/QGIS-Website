@@ -338,7 +338,7 @@ En knapp för att välja attribut från den största geometrin har lagts till i 
 
 Funktionen utvecklades av [Stefanos Natsis](https://github.com/uclaros)
 ### Funktion: Strömmande digitaliseringsläge
-När strömmande digitalisering är aktiv läggs punkter automatiskt till när muspekaren rör sig, vilket ger en frihandsritning.
+När strömmande digitalisering är aktiverad läggs punkter automatiskt till när muspekaren rör sig, vilket gör att du kan rita på fri hand.
 
 Med tangenten ”R” under digitalisering växlar du mellan strömmande och normal digitalisering (eller digitalisering med cirkulära strängar).
 
@@ -431,7 +431,7 @@ QGIS läser nu automatiskt in och konverterar Esri-metadata i en tillhörande .s
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Överför automatiskt lagerdata från Esri-filgeodatabaser till QGIS lagermetadata
-När data läses in från en .gdb-fil försöker QGIS automatiskt konvertera så mycket som möjligt av de ursprungliga Esri-metadata till QGIS metadata så att de genast kan användas.
+När data läses in från en .gdb-fil försöker QGIS automatiskt konvertera så mycket som möjligt av de ursprungliga Esri-metadata till metadata i QGIS så att de genast kan användas.
 
 Funktionen finansierades av North Road / SLYR
 
@@ -500,7 +500,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Förbättrad rasterisering med 3D-stöd
 GDAL-processen för rasterisering från vektor till raster stöder nu 3D-data genom att kunna använda objektets Z-värde (höjd) som värde vid rasteriseringen.
 
-Alternativet anger att rastervärdet ska hämtas från objektets Z-värden. Det fungerar för punkter och linjer, med linjär interpolering längs varje segment. För polygoner fungerar det korrekt endast om objekten är plana, det vill säga har samma Z-värde för alla brytpunkter
+Alternativet anger att rastervärdet ska hämtas från objektets Z-värden. Det fungerar för punkter och linjer, med linjär interpolering längs varje segment. För polygoner fungerar det korrekt endast om objekten är plana, det vill säga har samma Z-värde för alla brytpunkter.
 
 Funktionen utvecklades av [talledodiego](https://github.com/talledodiego)
 ### Funktion: Spara markerade objekt i algoritmen Paketera lager
@@ -508,7 +508,7 @@ Algoritmen Paketera lager har ändrats så att den kan spara endast markerade ob
 
 Funktionen utvecklades av [Stefan Conrads](https://github.com/stefancon)
 ### Funktion: Loggnivåer för bearbetningssammanhang
-En ny egenskap för loggnivå har lagts till i QgsProcessingContext
+En ny egenskap för loggnivå har lagts till i QgsProcessingContext.
 
 Det gör att algoritmer kan anpassa sina utdata efter loggnivån.
 
@@ -555,7 +555,7 @@ Ytterligare fälttyper för listor har lagts till i OGR-drivrutinen för format 
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Utöka läsning av lageregenskaper till andra lagertyper
-Tidigare var QGIS möjlighet att komma åt lagermetadata, till exempel läsa ett lagers utbredning från metadata, begränsad till vektorlager. Nu omfattar funktionen även andra lagertyper, däribland raster och punktmoln.
+Tidigare var QGIS möjlighet att komma åt lagermetadata, till exempel för att läsa ett lagers utbredning från metadata, begränsad till vektorlager. Nu omfattar funktionen även andra lagertyper, däribland raster och punktmoln.
 
 Den här funktionen finansierades av Ifremer
 
@@ -672,7 +672,7 @@ Den här funktionen utvecklades av [Denis Rouzaud](https://www.opengis.ch/)
 | Felrubrik | URL (om rapporterat, GitHub) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.16 (GitHub) |
 | --- | --- | --- | --- |
 | QgsProjectionSelectionWidget::selectCrs() kan inte åsidosättas i Python | [#43019](https://github.com/qgis/QGIS/issues/43019) | Fungerar för mig. |  |
-| Ett fel? i FindPyQt5.py | [#41913](https://github.com/qgis/QGIS/issues/41913) | [#41913](https://github.com/qgis/QGIS/issues/41913) | Inte relevant |
+| Ett fel i FindPyQt5.py? | [#41913](https://github.com/qgis/QGIS/issues/41913) | [#41913](https://github.com/qgis/QGIS/issues/41913) | Inte relevant |
 | Ikonen för kärninsticksmodulen Geometry Checker saknas | [#42708](https://github.com/qgis/QGIS/issues/42708) | [PR #43536](https://github.com/qgis/QGIS/pull/43536) | [PR #43549](https://github.com/qgis/QGIS/pull/43549) |
 | Ta bort den icke fungerande OWS-gruppen från QGIS webbläsarpanel | [#24841](https://github.com/qgis/QGIS/issues/24841) | [PR #43559](https://github.com/qgis/QGIS/pull/43559) | Inte lämpligt |
 | Bygget misslyckas med extern qwtpolar | [#41910](https://github.com/qgis/QGIS/issues/41910) | [PR #43551](https://github.com/qgis/QGIS/pull/43551) | [PR #43583](https://github.com/qgis/QGIS/pull/43583) |
@@ -691,7 +691,7 @@ Den här funktionen utvecklades av [Loïc Bartoletti](https://www.oslandia.com/)
 | QVariantList-fält visar inget i attributtabellen när listan innehåller ett enda värde | [#33108](https://github.com/qgis/QGIS/issues/33108) | [PR #43508](https://github.com/qgis/QGIS/pull/43508) | [PR #43530](https://github.com/qgis/QGIS/pull/43530) |
 | Kopiera referenssystemet till urklipp när markerade objekt kopieras | [#40117](https://github.com/qgis/QGIS/issues/40117) | [PR #43527](https://github.com/qgis/QGIS/pull/43527) | [PR #43532](https://github.com/qgis/QGIS/pull/43532) |
 | En pågående anslutningsuppgift gör det omöjligt att avsluta QGIS | [#40001](https://github.com/qgis/QGIS/issues/40001) | [PR #43587](https://github.com/qgis/QGIS/pull/43587) |  |
-| Insticksmodulhanteraren fungerar inte med proxy | [#43284](https://github.com/qgis/QGIS/issues/43284) | Återkoppling |  |
+| Insticksmodulhanteraren fungerar inte med en proxy | [#43284](https://github.com/qgis/QGIS/issues/43284) | Återkoppling |  |
 | Formuläret kan inte initiera $geometry | [#34791](https://github.com/qgis/QGIS/issues/34791) | [PR #43617](https://github.com/qgis/QGIS/pull/43617) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://www.qgis.org/)
@@ -743,7 +743,7 @@ Funktionen utvecklades av [Peter Petrik](https://www.lutraconsulting.co.uk/)
 | Åtgärdar prestandaproblem i attributtabellen när filtret ”Redigerade eller nya objekt” används | inte rapporterat | [Incheckning af021f1](https://github.com/qgis/QGIS/commit/af021f10fb73d4850a0486527775e7fdc101ef47) |  |
 | Åtgärda ogiltigt felmeddelande när ett uttryck skapas för ett textobjekt i layouten | [#42884](https://github.com/qgis/QGIS/issues/42884) | [Incheckning db74013](https://github.com/qgis/QGIS/commit/db74013c7fc5966436fc41b3d912e93367bbec23) |  |
 | Förtydliga etiketterna i tidsstyrenheten | inte rapporterat | [Incheckning ed346d8](https://github.com/qgis/QGIS/commit/ed346d88fd3ebdf16839fa5b750dc92731cecfb6) |  |
-| Rita om kartduken korrekt när ändringar i projektegenskaperna tillämpas | inte rapporterat | [Incheckning 41f9842](https://github.com/qgis/QGIS/commit/41f98420e028c251cd0619242b5c1e8d01f5d41e) | [Incheckning 607b44b](https://github.com/qgis/QGIS/commit/607b44b1e0175a97c103eb7c04f2450c1ff924d3) |
+| Rita om kartans arbetsyta korrekt när ändringar i projektegenskaperna tillämpas | inte rapporterat | [Incheckning 41f9842](https://github.com/qgis/QGIS/commit/41f98420e028c251cd0619242b5c1e8d01f5d41e) | [Incheckning 607b44b](https://github.com/qgis/QGIS/commit/607b44b1e0175a97c103eb7c04f2450c1ff924d3) |
 | Få de interaktiva etiketteringsverktygen att fungera korrekt med datadefinierade egenskaper som inte är kopplade till fält | inte rapporterat | [Incheckning c6bd366](https://github.com/qgis/QGIS/commit/c6bd366112f92e836dd071dd395f8b3dbf982d50) |  |
 | Åtgärda krasch vid etikettering om etiketten har datadefinierade x/y-värden och ett projektionsfel uppstår när koordinaterna transformeras | inte rapporterat | [Incheckning 8943ac7](https://github.com/qgis/QGIS/commit/8943ac76d598f96c59d59a2ed530a972f07f89a1) | [Incheckning 2fe68cc](https://github.com/qgis/QGIS/commit/2fe68cc2f9c776f12fb94886d9c5d660a7d2a99f) |
 | [Tid] Åtgärdar filtergenerering för tidsberoende vektorlager | [#38468](https://github.com/qgis/QGIS/issues/38468) | [Incheckning 544708f](https://github.com/qgis/QGIS/commit/544708f4aade5c4451463e045fd23c168552ab40) |  |

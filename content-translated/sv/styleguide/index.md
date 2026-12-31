@@ -19,7 +19,7 @@ Den första versionen av den grafiska stilguiden beskriver kärnelementen i QGIS
 ### Original
 ![Huvudlogotyp](visual/main_logo.png) ![Huvudlogotyp i en färg](visual/main_logo_monochrome.png)
 
-**Hämta logotypfil**
+**Hämta logotypfilen**
 
 [`SVG-logotyp`](visual/qgis-logo.svg)
 

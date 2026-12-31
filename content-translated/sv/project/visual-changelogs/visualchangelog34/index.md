@@ -57,9 +57,9 @@ Många nya uttrycksfunktioner har lagts till i QGIS 3.4. De omfattar praktiska f
 - **map_to_json**: Konverterar en avbildning (ordbok) till en JSON-kodad sträng
 - **hstore_to_map**: Konverterar ett hstore-värde till en avbildning (ordbok)
 - **map_to_hstore**: Konverterar en avbildning (ordbok) till ett hstore-värde
-- **array_foreach** : Går igenom en array och kör ett uttryck för varje element. Returnerar en ny array med de beräknade värdena
+- **array_foreach**: Går igenom en array och kör ett uttryck för varje element. Returnerar en ny array med de beräknade värdena
 - **array_filter** : Filtrerar en array enligt ett uttryck
-- **raster_value**: Returnerar ett värde som samplats från ett rasterlager vid en angiven punkt
+- **raster_value**: Returnerar ett värde som hämtats från ett rasterlager vid en angiven punkt
 - **to_dms**: Konverterar ett tal till en sträng formaterad i grader, minuter och sekunder
 - **to_dm**: Konverterar ett tal till en sträng formaterad i grader och minuter
 - **line_substring**: Returnerar den del av en linje- eller kurvgeometri som ligger mellan angivna start- och slutavstånd, mätta från linjens början. Z- och M-värden interpoleras linjärt från befintliga värden.
@@ -251,7 +251,7 @@ Funktionen finansierades av [Kanton Solothurn](https://www.so.ch/verwaltung/bau-
 Funktionen utvecklades av [Matthias Kuhn (OPENGIS.ch)](https://www.opengis.ch)
 ## Datahantering
 ### Funktion: Översättning av QGIS-projekt
-Precis som QGIS och dess insticksmoduler översätts projekten med Qt:s översättningsprocess. Översättningen läses alltså från en kompilerad Qt-översättningsfil (`.qm`-fil). När användaren öppnar ett projekt letar QGIS efter en `.qm`-fil i samma mapp som `.qgs`-filen. Filen ska ha samma namn som `.qgs`-filen med språkkoden för användarens språk som suffix. Språket anges i QGIS-inställningarna. I projektinställningarna finns ett alternativ för att skapa en `.ts`-fil för översättning. Den kan redigeras i exempelvis Qt Linguist eller Transifex.
+Precis som QGIS och dess insticksmoduler översätts projekten med Qt:s översättningsprocess. Översättningen läses alltså från en kompilerad Qt-översättningsfil (`.qm`-fil). När användaren öppnar ett projekt letar QGIS efter en `.qm`-fil i samma mapp som `.qgs`-filen. Filen ska ha samma namn som `.qgs`-filen med språkkoden för användarens språk som suffix. Språket anges i QGIS-inställningarna. I projektinställningarna går det att generera en `.ts`-fil som kan redigeras med exempelvis Qt Linguist eller Transifex.
 
 Mer information finns i [det här blogginlägget](https://new.opengis.ch/2018/09/11/qgis-speaks-a-lot-of-languages/)
 
@@ -724,7 +724,7 @@ Ett nytt PyQGIS-API har lagts till för att göra det enkelt att hämta en del a
 
 `QgsCurve::curveSubstring - Returns a new curve representing a substring of a curve, from a start distance and end distance.`
 
-Om Z- eller M-värden finns interpoleras utdatafältens Z- och M-värden utifrån de befintliga nodernas värden. Metoden hanterar också krökta geometrier utan informationsförlust eller segmentering.
+Om Z- eller M-värden finns interpoleras utdataobjektets Z- och M-värden utifrån de befintliga nodernas värden. Metoden hanterar också krökta geometrier utan informationsförlust eller segmentering.
 
 Funktionen finansierades av [North Road](https://north-road.com)
 
@@ -763,7 +763,7 @@ Funktionen finansierades av [QGIS-communityn genom gräsrotsfinansiering](https:
 
 Funktionen utvecklades av [Martian Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ### Funktion: Enkel återgivning av 3D-linjesträngar
-Det här läget för återgivning av 3D-linjer använder OpenGL:s linjeåtergivning i stället för att buffra linjer till polygoner och återge dem som mesh.
+Det här läget för återgivning av 3D-linjer använder OpenGL:s linjeåtergivning i stället för att buffra linjer till polygoner och återge dem som nät.
 
 Fördelen är att 3D-linjerna inte förlorar sin Z-koordinat, vilket sker vid vanlig 3D-återgivning efter buffring.
 

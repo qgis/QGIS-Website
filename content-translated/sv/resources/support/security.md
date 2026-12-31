@@ -33,7 +33,7 @@ Om du upptäcker en potentiell sårbarhet, läs CVE-rapporten och beskrivningen 
 
 Meddela också leverantören av kodskannern om resultaten så att katalogen kan uppdateras och färre falska positiva resultat rapporteras framöver.
 
-QGIS bidragsgivare kan inte göra mycket åt rapporter där beroendena klassificeras felaktigt i CVE-databasen.
+QGIS-bidragsgivare kan inte göra mycket åt rapporter där beroendena klassificeras felaktigt i CVE-databasen.
 ### Sårbarheter i själva QGIS
 De är mycket ovanliga men kan förekomma, som i all programvara.
 

@@ -63,7 +63,7 @@ Vi bör överväga att utöka detta i framtiden, till exempel med lägen som ”
 
 Några kända begränsningar och ineffektiviteter:
 - För närvarande går det bara att använda Date- och DateTime-fält. Det förenklar hanteringen av format och gör att vi slipper hantera strängfält med olika datum- och tidsformat. I framtiden bör det gå att välja strängfält och ange en egen formatsträng för datum och tid.
-- Till skillnad från insticksmodulen Time Manager bygger den här metoden helt på QGIS-uttryck och objektförfrågningar för filtrering. Time Manager använder lagerfiltersträngar och försöker ange en inbyggd SQL-filtersyntax så att filtreringen sker på serversidan. Avsikten är att ge en enhetlig filtreringsmetod oavsett leverantör. Då behöver vi inte ta hänsyn till de olika SQL-syntaxer som leverantörerna använder. Kompileringen av uttryck i objektförfrågningar **bör** omvandla QGIS-uttrycken till inbyggda frågor hos leverantören, men eftersom QGIS-uttryck saknar stöd för DateTime-literaler använder vi för närvarande uttrycksfunktionen ”to_datetime” och omvandlar allt via strängar. Ingen av uttryckskompilatorerna hanterar den här funktionen, så *all* filtrering sker för närvarande i QGIS. Vi behöver lägga till funktioner för optimerat skapande av DateTime-literaler och sedan säkerställa…
+- Till skillnad från insticksmodulen Time Manager bygger den här metoden helt på QGIS-uttryck och objektförfrågningar för filtrering. Time Manager använder lagerfiltersträngar och försöker ange en inbyggd SQL-filtersyntax så att filtreringen sker på serversidan. Avsikten är att ge en enhetlig filtreringsmetod oavsett leverantör. Då behöver vi inte ta hänsyn till de olika SQL-syntaxer som leverantörerna använder. Kompileringen av uttryck i objektförfrågningar **bör** omvandla QGIS-uttrycken till inbyggda frågor hos leverantören, men eftersom QGIS-uttryck saknar stöd för DateTime-literaler använder vi för närvarande uttrycksfunktionen ”to_datetime” och omvandlar allt via strängar. Ingen av uttryckskompilatorerna hanterar den här funktionen, så *all* filtrering sker för närvarande i QGIS. Vi behöver lägga till funktioner för optimerat skapande av DateTime-literaler och sedan säkerställa att de olika kompilatorerna översätter dessa literaler korrekt till leverantörens filtersyntax så att all filtrering kan ske på databassidan\...
 
 Prestandan för stora lager är därför för närvarande mycket sämre än i Time Manager, och funktionerna är färre, exempelvis saknas interpolering. Fördelen är att vi kan använda det inbyggda tidsramverket och animera vektorlager tillsammans med mesh- och rasterlager!
 
@@ -525,7 +525,7 @@ Sponsrat av SLYR ![image55](images/entries/80325577-0edce780-8879-11ea-82bd-8f32
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Funktion: Styr det horisontella avståndet före grupper, undergrupper och symboler i teckenförklaringen
-Ger möjlighet att ”nästla” grupper, undergrupper och symboler och ger större kontroll över placeringen i teckenförklaringen.
+Ger möjlighet att nästla grupper, undergrupper och symboler i teckenförklaringen och ger större kontroll över deras placering.
 
 Sponsrat av SLYR
 
@@ -583,7 +583,7 @@ Stilen visar decimaltal som vanliga bråk, till exempel ”3/4” i stället fö
 
 Du kan använda Unicode-tecken som upphöjda och nedsänkta siffror för snyggare typografi, till exempel ¹⁷/₂₃. Det är standardläget. Om alternativet inaktiveras används formatet ”17/23”. Det går också att använda särskilda Unicode-tecken för vissa bråk, när sådana finns, till exempel ½ eller ¾.
 
-Det här gör det till slut möjligt att skapa skalstockar med avstånd i bråkform, till exempel 0 \–\–\–\– ½ \–\–\–\– 1 km (i stället för 0 \–\–\–\– 0.5 \–\–\–\– 1km)
+Det här gör det möjligt att skapa skalstockar med avstånd i bråkform, till exempel 0 –––– ½ –––– 1 km (i stället för 0 –––– 0,5 –––– 1 km).
 
 Sponsrat av SLYR
 
@@ -657,7 +657,7 @@ Funktionen utvecklades av Etienne Trimaille, Jan Caha, Julien Monticolo och Nyal
 ### Funktion: Objektbläddrare för förhandsvisning i uttrycksbyggaren
 Det här lägger till en objektbläddrare i uttrycksbyggaren så att du kan bläddra bland objekten och se uttryckets resultat. ![image65](images/entries/80604352-e6e4b400-8a31-11ea-8f3b-8c864e124c78.webp)
 
-En ny komponent har lagts till: `QgsFeaturePickerWidget`. För närvarande är den en enkel kombinationsruta, men den ärver från widget så att vi senare kan lägga till en knapp för kartval. Den fungerar som den redigerbara kombinationsrutan i komponenten för relationsreferenser.
+En ny komponent har lagts till: `QgsFeaturePickerWidget`. För närvarande är den en enkel kombinationsruta, men den ärver från QWidget så att vi senare kan lägga till en knapp för kartval. Den fungerar som den redigerbara kombinationsrutan i komponenten för relationsreferenser.
 
 Den bygger på samma basmodell (`QgsFeatureFilterModel`). En ny abstrakt klass, `QgsFeaturePickerModelBase`, samlar logiken och den nya modellen heter `QgsFeaturePickerModel`. I huvudsak använder `QgsFeaturePickerModel` objektets ID för att identifiera objekten medan `QgsFeatureFilterModel` använder en lista med attribut, relationens främmande nycklar. Det gör den tidigare modellen lite mer lättöverskådlig.
 
@@ -1025,7 +1025,7 @@ Uppdateringen lägger till två nya algoritmer i Bearbetning:
 - ”Filtrera efter geometrityp”: Algoritmen filtrerar objekt efter geometrityp. Inkommande objekt styrs till olika utdata beroende på om de har punkt-, linje- eller polygongeometri. Det gör att modeller kan tillämpa olika logik beroende på indatalagrets geometrityp.
 - ”Filtrera efter lagertyp”: Algoritmen gör det möjligt att förgrena modellen villkorligt utifrån typen av indatalager. En modell kan till exempel anpassa sig till den faktiska lagertypen för en allmän parameter av typen ”kartlager” och avgöra vilken gren som ska köras.
 
-Den lägger också till det API som krävs för att algoritmer ska kunna ”beskära” modellgrenar utifrån beräknade resultat. Om en modell exempelvis returnerar den nya flaggan *FlagPruneModelBranchesBasedOnAlgorithmResults* hoppas alla återstående delar som är beroende av ett visst utdata över om algoritmen inte returnerar det. Detta är en förutsättning för en framtida generell algoritm för ”villkorlig förgrening med uttryck” och används också av ”Filtrera efter lagertyp” för att styra modellflödet
+Den lägger också till det API som krävs för att algoritmer ska kunna ”beskära” modellgrenar utifrån beräknade resultat. Om en modell exempelvis returnerar den nya flaggan *FlagPruneModelBranchesBasedOnAlgorithmResults* hoppas alla återstående delar som är beroende av ett visst utdata över om algoritmen inte returnerar det. Detta är en förutsättning för en framtida generell algoritm för ”villkorlig förgrening med uttryck” och används också av ”Filtrera efter lagertyp” för att styra modellflödet.
 
 Referens: NRCan Contract#3000707093
 
@@ -1043,7 +1043,7 @@ Lägger till följande:
 - Möjlighet att markera flera objekt samtidigt i modelldesignern
 - Möjlighet att ändra storlek på ett eller flera objekt
 - Möjlighet att ta bort flera markerade objekt
-- Förbättrad hantering av modelldesignerns ”verktyg” enligt samma principer som i layoutdesignern. Alt + blanksteg aktiverar till exempel zoomning genom dragning, och urvalsverktygen fungerar som i layouter. Skift + markering lägger till i urvalet och Ctrl + markering tar bort
+- Förbättrad hantering av modelldesignerns verktyg enligt samma principer som i layoutdesignern. Alt + blanksteg aktiverar till exempel zoomning genom dragning, och urvalsverktygen fungerar som i layouter. Skift + markering lägger till i urvalet och Ctrl + markering tar bort.
 - Markerade objekt kan flyttas med piltangenterna
 
 Referens: NRCan Contract#3000707093
@@ -1156,7 +1156,7 @@ Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawso
 ### Funktion: Lägg till projektvariablerna \@layers och \@layer_ids
 Lägg till projektvariablerna \@layers och \@layer_ids som innehåller listor över kartlager och deras id:n i det aktuella projektet
 
-Det här motsvarar de befintliga @map_layers och @map_layer_ids, men till skillnad från map-varianterna returneras ALLA projektlager, även de som inte hör till kartinställningarna i den aktuella kontexten.
+Det här motsvarar de befintliga \@map_layers och \@map_layer_ids, men till skillnad från \@map-varianterna returneras ALLA projektlager, även de som inte hör till kartinställningarna i den aktuella kontexten.
 
 Sponsrat av SLYR
 
@@ -1169,7 +1169,7 @@ Du kan fortfarande skapa ett tillfälligt lager utan attribut genom att låta f�
 
 Den här funktionen utvecklades av [Alexander Bruy](https://api.github.com/users/alexbruy)
 ### Funktion: Skapa geometrilösa DBF-tabeller i dialogrutan Ny shapefil
-Tillåt att ”vanliga” DBF-filer utan tillhörande geometrier skapas från dialogrutan Ny shapefil.
+Gör det möjligt att skapa vanliga DBF-filer utan tillhörande geometrier från dialogrutan Ny shapefil.
 
 ![bild109](images/entries/81068877-be553200-8ee9-11ea-9a06-a4d30e773cf6.webp)
 
@@ -1414,7 +1414,7 @@ Referens: NRCan Contract#3000707093
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Funktion: Gränssnitt och API för gemensamma utvecklings- och felsökningsverktyg
-Lägger till gränssnittskrokar så att insticksmoduler och C++-kod kan registrera utvecklings- och felsökningsverktyg
+Lägger till anslutningspunkter i gränssnittet så att insticksmoduler och C++-kod kan registrera utvecklings- och felsökningsverktyg
 
 Verktygen visas i en ny dockningspanel för utveckling och felsökning, där de hanteras gemensamt.
 
@@ -1641,7 +1641,7 @@ Den här funktionen utvecklades av Alexander Bruy
 | Undvik skadade projektminiatyrer i vissa fall | inte rapporterat | [Incheckning f404e6e](https://github.com/qgis/QGIS/commit/f404e6e162df954ffb200d550b6c32375b7270c1) | Ej tillämpligt |
 | Placera automatiskt fokus i sökrutan när dialogrutan ”Lägg till lager i teckenförklaringen” öppnas | [#36905](https://github.com/qgis/QGIS/issues/36905) | [Incheckning 019e494](https://github.com/qgis/QGIS/commit/019e494f1d61851ea192900a2cc9cce460d1ea73) | Inte kritiskt |
 | [Bearbetning] Ange rätt utdatalagertyp för algoritmen Punkt till lager | [#36941](https://github.com/qgis/QGIS/issues/36941) | [Incheckning 7ee85cd](https://github.com/qgis/QGIS/commit/7ee85cd93cb5e0b623feaad2ef1ce9ea8f654bac) | Ej tillämpligt |
-| Begränsa Ctrl+C för kopiering av objekt till kartduken och för Python-konsolen till konsolwidgeten | [#27035](https://github.com/qgis/QGIS/issues/27035) (och många andra också) | [Incheckning 873716c](https://github.com/qgis/QGIS/commit/873716c6fa17298868060a6517205ad7bea78a72) | Nej – för påträngande |
+| Begränsa Ctrl+C för kopiering av objekt till kartduken och för Python-konsolen till konsolkomponenten | [#27035](https://github.com/qgis/QGIS/issues/27035) (och många andra också) | [Incheckning 873716c](https://github.com/qgis/QGIS/commit/873716c6fa17298868060a6517205ad7bea78a72) | Nej – för påträngande |
 | Kom ihåg fönsterpositionerna i layoutritningsläget | [#36907](https://github.com/qgis/QGIS/issues/36907) | [Incheckning 97d31d0](https://github.com/qgis/QGIS/commit/97d31d025fe2264afadcf6afcb3eb6ebcfe9e91d) | Inte kritiskt |
 | Åtgärda krasch vid för kraftig inzoomning på etiketter | [#36346](https://github.com/qgis/QGIS/issues/36346) | [Incheckning 3aa5e56](https://github.com/qgis/QGIS/commit/3aa5e56d3c3dbb61f2a28c4874593aa401957ed3) | [Incheckning a22635b](https://github.com/qgis/QGIS/commit/a22635bb64ae6d2a46715bd1208463e22b6080ae) |
 | [Bearbetning] Tillåt att ett överordnat lager anges för indata med fältmappning i modeller | [#26493](https://github.com/qgis/QGIS/issues/26493) | [Incheckning b8d4a39](https://github.com/qgis/QGIS/commit/b8d4a39b58465f93f45ed886e77411c194f44132) | Nej – för påträngande |

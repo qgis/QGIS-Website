@@ -57,7 +57,7 @@ Se även:
 
 2014 – QGIS-utvecklarmöte nr 12 i Essen
 -
-Det 12:e QGIS-utvecklarmötet den 2–5 oktober 2014 anordnades av [Geoinformatikbüro Dassau](http://www.gbd-consult.de) och hölls för andra gången på [Linuxhotel](http://www.linuxhotel.de/) i Essen i Tyskland.
+Det 12:e QGIS-utvecklarmötet den 2–5 oktober 2014 anordnades av [Geoinformatikbüro Dassau](http://www.gbd-consult.de) och hölls för andra gången på [Linuxhotel](http://www.linuxhotel.de/) i Essen i Tyskland. Linuxhotel stod för lokaler, internet, logi och frukost till mycket rimliga villkor. Det är en underbar plats och vi är mycket tacksamma för hjälpen med att ordna mötet och få allt att flyta på.
 
 Vi vill också tacka vår guldsponsor **ASIA AIR SURVEY** [http://www.asiaairsurvey.com/](http://www.asiaairsurvey.com/), våra silversponsorer [G.A.I.A. mbH](http://www.gaia-mbh.de) och [State of Vorarlberg](http://www.vorarlberg.at/), tyska [FOSSGIS e.V.](http://www.fossgis.de/) för deras särskilda bidrag på 1 500 euro till evenemanget och de många personer som har donerat stora och små belopp till QGIS-projektet.
 

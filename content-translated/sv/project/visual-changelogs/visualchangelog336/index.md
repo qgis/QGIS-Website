@@ -16,7 +16,7 @@ Utgivningsdatum: 2024-02-23
 
 QGIS-projektet fortsätter att utveckla geospatial teknik med öppen källkod, vilket utgåvan QGIS 3.36 visar. Nya funktioner och förbättringar hjälper användare att fatta ännu bättre rumsliga beslut. Dessutom införs en ny inbyggd dataleverantör för datakällor med OGC SensorThings API.
 
-Om utgåvans namn: Kommunkansliet i Windsor och Maidenhead var en av de första lokala myndigheterna i Storbritannien som gick över till QGIS, redan med version 1.8 år 2010/11. Där startade Simon Miles och Matt Travis den brittiska QGIS-användargruppen, som också höll sitt allra första möte där. Windsor och Maidenhead bidrog ekonomiskt till många QGIS-insticksmoduler och var bronssponsor.
+Om utgåvans namn: Kommunfullmäktige i Windsor och Maidenhead var bland de första lokala myndigheterna i Storbritannien som gick över till QGIS, redan med version 1.8 år 2010/11. Där startade Simon Miles och Matt Travis den brittiska QGIS-användargruppen, som också höll sitt allra första möte där. Windsor och Maidenhead bidrog ekonomiskt till många QGIS-insticksmoduler och var bronssponsor.
 
 Bland de nya funktionerna finns ett filmläge i tidskontrollen som underlättar skapandet av animerade kartor. Utgåvan ger också nya funktioner för karttips i Desktop och Server samt förbättringar av 3D-funktionerna, så att användarna kan arbeta med avancerade datatyper som nät, punktmoln och 3D-kakel.
 
@@ -35,7 +35,7 @@ QGIS får stöd av givare och stödmedlemmar. En aktuell lista över givare som 
 QGIS är fri programvara och du behöver inte betala för att använda den. Vi vill tvärtom uppmuntra människor överallt att använda den oavsett ekonomisk eller social ställning. Vi tror att verktyg för rumsligt beslutsfattande ger människor möjlighet att skapa ett bättre samhälle för hela mänskligheten.
 ## Bakåtinkompatibla ändringar
 ### Funktion: OTB-leverantören för bearbetning har tagits bort
-**På grund av bristande löpande underhåll har vi beslutat att ta bort Orfeo ToolBox (OTB) som bearbetningsleverantör från QGIS. Användning, insticksmoduler och skript som kräver funktionen behöver anpassas.**
+**På grund av bristande löpande underhåll har vi beslutat att ta bort Orfeo ToolBox (OTB) som bearbetningsleverantör från QGIS. Användare, insticksmoduler och skript som kräver funktionen behöver anpassas.**
 
 Vi uppmuntrar intresserade medlemmar i QGIS-gemenskapen att skapa en externt underhållen insticksmodul som återställer OTB-stödet.
 ## Tid
@@ -48,7 +48,7 @@ Funktionen finansierades av [North Road](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ## Användargränssnitt
-### Funktion: Anpassade lageregenskaper i kartlagrets egenskaper
+### Funktion: Anpassade lageregenskaper bland kartlagrets egenskaper
 Anpassade egenskaper för kartlager visas nu på informationsfliken i lageregenskaperna, så att användaren enkelt kan se ytterligare metadata och egenskaper som är knutna till lagren.
 
 ![](images/entries/393384efc22e1add7f41288a80b6e4bbd681b68d.webp)
@@ -161,7 +161,7 @@ Funktionen utvecklades av [Stefanos Natsis (Lutra Consulting)](https://www.lutra
 ### Funktion: Bevara metadata vid COPC-konvertering
 Verktyget Untwine, som konverterar punktmoln till COPC-format i QGIS, har uppdaterats till version 1.3. Uppdateringen innehåller rättningar och mindre förbättringar. Vid konvertering till COPC bevaras nu följande metadata från LAS/LAZ-filer:
 - Global kodning
-- Skapandetid (år+dag)
+- Skapandetid (år och dag)
 - XYZ-förskjutning
 
 Funktionen finansierades av Natural Resources Canada
@@ -191,7 +191,7 @@ Exempel:
 
 Funktionen utvecklades av [Björn Hinkeldey](https://github.com/pathmapper)
 ### Funktion: Förbättrad infogning av uttryck
-För att göra QGIS 3.36 mer lättanvänt har beteendet för \"Insert/Edit Expression\" ändrats. Nu gäller följande,
+För att göra QGIS 3.36 mer lättanvänt har beteendet för \"Insert/Edit Expression\" ändrats. Nu gäller följande:
 - Om text är markerad inom ett uttryck, det vill säga mellan \[% och %\], markerar uttrycksredigeraren hela uttrycket
 - Om ingen text är markerad och pekaren är i ett uttryck markeras hela uttrycket
 - Annars öppnas uttrycksredigeraren med den befintliga markeringen.
@@ -220,7 +220,7 @@ Funktionen finansierades av [Research Institute for Nature and Forest (INBO)](ht
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ### Funktion: Klicka för att öppna utdatasökvägar i bearbetningsloggar
-I bearbetningsloggen i 3.36 går det nu att klicka på utdatasökvägar, exempelvis för filer, mappar eller HTML-utdata. Då öppnas den innehållande mappen direkt och den skapade filen markeras!
+I bearbetningsloggen i 3.36 går det nu att klicka på utdatasökvägar, exempelvis för filer, mappar eller HTML-utdata. Då öppnas den aktuella mappen direkt och den skapade filen markeras!
 
 ![](images/entries/52699edf93f7fb8710fe715ccc5482ac2f299c9c.webp)
 
@@ -257,7 +257,7 @@ Funktionen finansierades av [QGIS Swiss User Group (QGIS-CH)](https://www.qgis.c
 
 Funktionen utvecklades av [Mathieu Pellerin (OPENGIS.ch)](https://www.opengis.ch/)
 ### Funktion: Snabbare start för GRASS-leverantören
-Bakänden för bearbetningens GRASS-leverantör har gjorts om, vilket förkortar insticksmodulens starttid, särskilt i Windows. Det gynnar framför allt användare av `qgis_process`, som får märkbart snabbare körningar.
+Den interna implementationen av GRASS-leverantören för bearbetning har gjorts om, vilket förkortar insticksmodulens starttid, särskilt i Windows. Det gynnar framför allt användare av `qgis_process`, som får märkbart snabbare körningar.
 
 Funktionen finansierades av [Research Institute for Nature and Forest (INBO)](http://www.inbo.be/en)
 
@@ -359,7 +359,7 @@ När värdet anges innehåller HTML-svaret med objektinformation bara karttipset
 
 Funktionen utvecklades av [Björn Hinkeldey](https://github.com/pathmapper)
 ### Funktion: Alternativ för att utelämna attributet \"name\" för grupper i WMS GetCapabilities
-En ny projektinställning, **Skip name attribute for groups**, har lagts till. Den är avstängd som standard. När den aktiveras utelämnas gruppnamn från GetCapabilities-svaret på en WMS-begäran. Det undviker dubbla namn när ett lager och en grupp har samma namn, samtidigt som gruppelementet bevaras och QGIS Servers kapabiliteter bättre följer OGC:s WMS-specifikation.
+En ny projektinställning, **Skip name attribute for groups**, har lagts till. Den är avstängd som standard. När den aktiveras utelämnas gruppnamn från GetCapabilities-svaret på en WMS-begäran. Det undviker dubbla namn när ett lager och en grupp har samma namn, samtidigt som gruppelementet bevaras och QGIS Servers funktioner bättre följer OGC:s WMS-specifikation.
 
 Till exempel:
 
@@ -405,7 +405,7 @@ Funktionen finansierades av <https://qgis.org>
 
 Funktionen utvecklades av QGIS.org
 ### Funktion: Stöd för vertikala och sammansatta koordinatreferenssystem i KRS-widgetar
-Som en del av QGIS pågående bidragsprojekt för hantering av vertikala KRS (se [QEP 267](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/267)) kan QGIS nu ställas in för att bara visa vertikala eller sammansatta KRS. Insticksmoduler och skript kan därmed erbjuda användaren vertikala KRS för användning i QgsCoordinateTransform-objekt vid vertikala transformationer.
+Som en del av QGIS pågående bidragsprojekt för hantering av vertikala KRS (se [QEP 267](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/267)) kan alla koordinatreferenssystemväljare i QGIS nu begränsas till vertikala eller sammansatta KRS. Insticksmoduler och skript kan därmed erbjuda användaren vertikala KRS för användning i QgsCoordinateTransform-objekt vid vertikala transformationer.
 
 Se QgsCoordinateReferenceSystemProxyModel.Filter för tillgängliga filteralternativ för KRS i dessa widgetar.
 
@@ -464,14 +464,14 @@ Funktionen utvecklades av [Loïc Bartoletti](https://oslandia.com/)
 | Rasterkalkylatorn i rastermenyn: Lagernamn som skapas i farten ger problem | [#55890](https://github.com/qgis/QGIS/issues/55890) | [PR #56067](https://github.com/qgis/QGIS/pull/56067) | Att göra |
 | När en PostGIS-tabell eller ett schema expanderas i QGIS webbläsarpanel granskas alla tabeller i schemat långsamt | [#56069](https://github.com/qgis/QGIS/issues/56069) | [PR #56090](https://github.com/qgis/QGIS/pull/56090) | [PR #56385](https://github.com/qgis/QGIS/pull/56385) |
 | Regression för skyddad WMS i 3.28/3.34? Tjänsten läses inte in men fungerar i äldre QGIS-versioner | [#55984](https://github.com/qgis/QGIS/issues/55984) | Omvandlades till en funktionsbegäran efter felsökning |  |
-| QGIS kraschar vid digitalisering med fästning | [#53956](https://github.com/qgis/QGIS/issues/53956) | [PR #56131](https://github.com/qgis/QGIS/pull/56131) | [PR #56204](https://github.com/qgis/QGIS/pull/56204) |
+| QGIS kraschar vid digitalisering med snappning | [#53956](https://github.com/qgis/QGIS/issues/53956) | [PR #56131](https://github.com/qgis/QGIS/pull/56131) | [PR #56204](https://github.com/qgis/QGIS/pull/56204) |
 | Storleksenheterna för ellipssymboler försvinner när dialogrutan stängs | [#56236](https://github.com/qgis/QGIS/issues/56236) | [PR #56237](https://github.com/qgis/QGIS/pull/56237) | [PR #56248](https://github.com/qgis/QGIS/pull/56248) |
 | QgsFields betraktas som lika trots olika QgsEditorWidgetSetup | [#55873](https://github.com/qgis/QGIS/issues/55873) | [PR #56264](https://github.com/qgis/QGIS/pull/56264) | [PR #56272](https://github.com/qgis/QGIS/pull/56272) |
 | Uttryck med radbrytning och citattecken i flerradskommentar ger syntaxfel | [#55518](https://github.com/qgis/QGIS/issues/55518) | [PR #56315](https://github.com/qgis/QGIS/pull/56315) | [PR #56339](https://github.com/qgis/QGIS/pull/56339) |
 | Radbrytning och text försvinner i HTML-etikett | [#55532](https://github.com/qgis/QGIS/issues/55532) | [PR #56334](https://github.com/qgis/QGIS/pull/56334) | Nej (riskabelt) |
 | PostgreSQL-raster: Glesa rastervärden visas inte korrekt | [#55784](https://github.com/qgis/QGIS/issues/55784) | [PR #56363](https://github.com/qgis/QGIS/pull/56363) | Misslyckades med ett orelaterat fel |
 | VACUUM via QGIS webbläsarpanel visar felmeddelanden utan identifierare | [#56377](https://github.com/qgis/QGIS/issues/56377) | [PR #56380](https://github.com/qgis/QGIS/pull/56380) | Att göra |
-| SHP: Rätta ett orapporterat problem med spatialindex | inte rapporterat | [PR #56366](https://github.com/qgis/QGIS/pull/56366) | [PR #56399](https://github.com/qgis/QGIS/pull/56399) |
+| SHP: Rätta ett orapporterat problem med det rumsliga indexet | inte rapporterat | [PR #56366](https://github.com/qgis/QGIS/pull/56366) | [PR #56399](https://github.com/qgis/QGIS/pull/56399) |
 | WFS-underlagret saknas när FeatureType läggs till från QGIS webbläsarpanel | [#56403](https://github.com/qgis/QGIS/issues/56403) | [PR #56404](https://github.com/qgis/QGIS/pull/56404) | Att göra |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
@@ -487,7 +487,7 @@ Funktionen utvecklades av [Alessandro Pasotti (itOpen / qcooperative)](https://w
 | Kontrollen Värderelation med filteruttryck får QGIS att krascha i redigeringsläge | [#55854](https://github.com/qgis/QGIS/issues/55854) | [PR #55980](https://github.com/qgis/QGIS/pull/55980) | [PR #55986](https://github.com/qgis/QGIS/pull/55986) |
 | QGIS kraschar när flyttverktyget är aktivt och ett annat lager än ett vektorlager är markerat | [#55492](https://github.com/qgis/QGIS/issues/55492) | [PR #55981](https://github.com/qgis/QGIS/pull/55981) | [PR #55985](https://github.com/qgis/QGIS/pull/55985) |
 | Avslutande snedstreck tas bort från filtersträngar utan meddelande | [#55975](https://github.com/qgis/QGIS/issues/55975) | [PR #55988](https://github.com/qgis/QGIS/pull/55988) | [PR #55993](https://github.com/qgis/QGIS/pull/55993) |
-| Vektorlager med punkter importeras eller visas inte från MySQL-datakällor | [#55463](https://github.com/qgis/QGIS/issues/55463) | [GDAL PR 9152](https://github.com/OSGeo/gdal/pull/9152) | [GDAL PR 9180](https://github.com/OSGeo/gdal/pull/9180) |
+| Punkter i vektorlager importeras eller visas inte från MySQL-datakällan | [#55463](https://github.com/qgis/QGIS/issues/55463) | [GDAL PR 9152](https://github.com/OSGeo/gdal/pull/9152) | [GDAL PR 9180](https://github.com/OSGeo/gdal/pull/9180) |
 | OAPIF: QGIS låser sig när ett lager med många brytpunkter läggs till | [#56059](https://github.com/qgis/QGIS/issues/56059) | [PR #56066](https://github.com/qgis/QGIS/pull/56066) | [PR #56095](https://github.com/qgis/QGIS/pull/56095) |
 | [PostgreSQL-leverantör] Lägg till saknad skyddande av specialtecken i namnrymden i SQL-begäranden | inte rapporterat | [PR #56173](https://github.com/qgis/QGIS/pull/56173) | [PR #56186](https://github.com/qgis/QGIS/pull/56186) |
 | Export av objekt till GPKG bevarar inte fältdomäner, vilket Konvertera format gör | [#56184](https://github.com/qgis/QGIS/issues/56184) | [PR #56209](https://github.com/qgis/QGIS/pull/56209) | Inte lämpligt |
@@ -519,7 +519,7 @@ Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/)
 | Dialogrutorna för datadefinierad hjälpreda använder fel versalisering i rubrikerna | [#26925](https://github.com/qgis/QGIS/issues/26925) | [PR #55967](https://github.com/qgis/QGIS/pull/55967) |  |
 | Identifieringsverktyget visar inte ellipsoidenheterna när \"Map units\" är valt | [#26995](https://github.com/qgis/QGIS/issues/26995) | [PR #56003](https://github.com/qgis/QGIS/pull/56003) |  |
 | (API) Användning av None i QgsMeshRendererScalarSettings ger Pythonproblem | [#51033](https://github.com/qgis/QGIS/issues/51033) | [PR #55999](https://github.com/qgis/QGIS/pull/55999) |  |
-| Krasch eller låsning vid Voronoi-analys med stora indata | [#37263](https://github.com/qgis/QGIS/issues/37263) | Fungerar för mig (rättat i QEP #217) |  |
+| Krasch eller låsning vid Voronoi-analys med stora mängder indata | [#37263](https://github.com/qgis/QGIS/issues/37263) | Fungerar för mig (rättat i QEP #217) |  |
 | Fliken för rasterattributtabeller i panelen för lagerstilar bör inte alltid fyllas med knappar | [#55501](https://github.com/qgis/QGIS/issues/55501) | Fungerar för mig |  |
 | Listan över fördefinierade skalor i 2D-kartvyn uppdateras inte | [#51327](https://github.com/qgis/QGIS/issues/51327) | Fungerar för mig |  |
 | Datadefinierad hjälpreda: Kontrollen blir ogiltig när dialogrutan stängs utan att ett uttryck anges | [#24665](https://github.com/qgis/QGIS/issues/24665) | Fungerar för mig |  |
@@ -550,7 +550,7 @@ Funktionen utvecklades av [Loïc Bartoletti (Oslandia)](https://oslandia.com/)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
 | [3D] Inaktivera höjdbindning när höjdanknytningen är absolut | inte rapporterat | [PR #56154](https://github.com/qgis/QGIS/pull/56154) | [PR #56198](https://github.com/qgis/QGIS/pull/56198) |
-| Felaktig typkonvertering av textbaserad primärnyckel vid import med DB Manager | [#55856](https://github.com/qgis/QGIS/issues/55856) | [PR #56243](https://github.com/qgis/QGIS/pull/56243) | [PR #56259](https://github.com/qgis/QGIS/pull/56259) |
+| Felaktig typkonvertering av en textbaserad primärnyckel vid import med DB Manager | [#55856](https://github.com/qgis/QGIS/issues/55856) | [PR #56243](https://github.com/qgis/QGIS/pull/56243) | [PR #56259](https://github.com/qgis/QGIS/pull/56259) |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -558,19 +558,19 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Stefanos Natsis (LutraConsulting)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
-| [Bearbetning] Algoritmen ”Points to path” beräknar fel attributvärden | [#55860](https://github.com/qgis/QGIS/issues/55860) | [PR #55917](https://github.com/qgis/QGIS/pull/55917) | [PR #55932](https://github.com/qgis/QGIS/pull/55932) |
+| [Bearbetning] Algoritmen ”Points to path” beräknar felaktiga attributvärden | [#55860](https://github.com/qgis/QGIS/issues/55860) | [PR #55917](https://github.com/qgis/QGIS/pull/55917) | [PR #55932](https://github.com/qgis/QGIS/pull/55932) |
 | Rätta att gränssnittet låser sig när rasteråtergivaren ändras | inte rapporterat | [PR #56000](https://github.com/qgis/QGIS/pull/56000) | [PR #56077](https://github.com/qgis/QGIS/pull/56077) |
 | Problem med storleksändring av fönstret för punktmolnsegenskaper | [#43276](https://github.com/qgis/QGIS/issues/43276) | [PR #55976](https://github.com/qgis/QGIS/pull/55976) | [PR #56253](https://github.com/qgis/QGIS/pull/56253) |
 | Dialogfönstren är för höga för vissa skärmar och går därför inte att använda | [#32021](https://github.com/qgis/QGIS/issues/32021) | [PR #55978](https://github.com/qgis/QGIS/pull/55978) |  |
 | Punktmolnsåtergivaren behandlar Unsigned8-data som Signed8 | [#55236](https://github.com/qgis/QGIS/issues/55236) | [PR #56159](https://github.com/qgis/QGIS/pull/56159) | [PR #56252](https://github.com/qgis/QGIS/pull/56252) |
 | Om ett lager dupliceras genom att hålla ned Ctrl vid dragning går det inte att byta namn på kopian separat | [#28674](https://github.com/qgis/QGIS/issues/28674) | [PR #56188](https://github.com/qgis/QGIS/pull/56188) | [PR #56193](https://github.com/qgis/QGIS/pull/56193) |
-| Förhindra att lageregenskaper öppnas vid dubbelklick på synlighetskryssrutan i lagerpanelen | [#38179](https://github.com/qgis/QGIS/issues/38179) | [PR #56190](https://github.com/qgis/QGIS/pull/56190) | [PR #56231](https://github.com/qgis/QGIS/pull/56231) |
+| Förhindra att dialogrutan för lageregenskaper öppnas vid dubbelklick på synlighetskryssrutan i lagerpanelen | [#38179](https://github.com/qgis/QGIS/issues/38179) | [PR #56190](https://github.com/qgis/QGIS/pull/56190) | [PR #56231](https://github.com/qgis/QGIS/pull/56231) |
 | QGIS kraschar efter vinkel- eller bäringsmätning | [#54773](https://github.com/qgis/QGIS/issues/54773) | [PR #56202](https://github.com/qgis/QGIS/pull/56202) | [PR #56216](https://github.com/qgis/QGIS/pull/56216) |
 | Krasch när resultatdialogrutan för ”Measure Bearing” eller ”Measure Angle” stängs | [#46151](https://github.com/qgis/QGIS/issues/46151) | [PR #56202](https://github.com/qgis/QGIS/pull/56202) | [PR #56216](https://github.com/qgis/QGIS/pull/56216) |
 | Dialogrutan för vinkelmätning kan visas utanför skärmen | [#56192](https://github.com/qgis/QGIS/issues/56192) | [PR #56205](https://github.com/qgis/QGIS/pull/56205) | [PR #56217](https://github.com/qgis/QGIS/pull/56217) |
 | Inläsningen av en fjärrlagrad COPC-fil fastnar vid statistikberäkning och i 3D-vyn | [#55210](https://github.com/qgis/QGIS/issues/55210) | [PR #56265](https://github.com/qgis/QGIS/pull/56265) | [PR #56278](https://github.com/qgis/QGIS/pull/56278) |
 | Krasch efter högerklick vid ritning av formanteckningar | [#56106](https://github.com/qgis/QGIS/issues/56106) | [PR #56157](https://github.com/qgis/QGIS/pull/56157) |  |
-| Tillåt borttagning av geometridelar från endelade objekt | inte rapporterat | [PR #56279](https://github.com/qgis/QGIS/pull/56279) |  |
+| Tillåt att geometridelar tas bort från endelade objekt | inte rapporterat | [PR #56279](https://github.com/qgis/QGIS/pull/56279) |  |
 | Dialogrutan Inställningar → Alternativ öppnas inte längre på de särskilda sidorna för bearbetning och GPS | [#56381](https://github.com/qgis/QGIS/issues/56381) | [PR #56384](https://github.com/qgis/QGIS/pull/56384) | Endast master |
 | 3D-kartvyn följer inte ändringar i punktmolnets klassificeringssymbolisering när klasser markeras eller avmarkeras | [#56109](https://github.com/qgis/QGIS/issues/56109) | [PR #56391](https://github.com/qgis/QGIS/pull/56391) | [PR #56398](https://github.com/qgis/QGIS/pull/56398) |
 | Problem med georefereringsverktyget i QGIS 3.28.12 Firenze | [#55167](https://github.com/qgis/QGIS/issues/55167) | Inget fel |  |
@@ -600,7 +600,7 @@ Funktionen utvecklades av [Stefanos Natsis (LutraConsulting)](https://lutraconsu
 | QGIS-logotypen är pixlig i dialogrutan för användarprofilval på skärmar med hög DPI | inte rapporterat | [PR #56053](https://github.com/qgis/QGIS/pull/56053) | [PR #56065](https://github.com/qgis/QGIS/pull/56065) |
 | Översiktspanelen återges pixligt på skärmar med hög DPI | inte rapporterat | [PR #56050](https://github.com/qgis/QGIS/pull/56050) | [PR #56087](https://github.com/qgis/QGIS/pull/56087) |
 | Problem med välkomstskärmen på skärmar med hög DPI | inte rapporterat | [PR #56048](https://github.com/qgis/QGIS/pull/56048) | [PR #56084](https://github.com/qgis/QGIS/pull/56084) |
-| Sammanfoga vektorlager lägger även till DBF-filer med Lägg till katalog | [#56010](https://github.com/qgis/QGIS/issues/56010) | [PR #56020](https://github.com/qgis/QGIS/pull/56020) | [PR #56056](https://github.com/qgis/QGIS/pull/56056) |
+| Sammanfoga vektorlager lägger även till DBF-filer när Lägg till katalog används | [#56010](https://github.com/qgis/QGIS/issues/56010) | [PR #56020](https://github.com/qgis/QGIS/pull/56020) | [PR #56056](https://github.com/qgis/QGIS/pull/56056) |
 | Kompositionsrelationer: Endast den första relationen beaktas | [#55892](https://github.com/qgis/QGIS/issues/55892) | [PR #55944](https://github.com/qgis/QGIS/pull/55944) | [PR #56038](https://github.com/qgis/QGIS/pull/56038) |
 | qgis_process ger fel med 'native:dissolve' när SEPARATE_DISJOINT=true och OUTPUT är en uttryckligen angiven fil | [#55587](https://github.com/qgis/QGIS/issues/55587) | [PR #55966](https://github.com/qgis/QGIS/pull/55966) | [PR #55982](https://github.com/qgis/QGIS/pull/55982) |
 | Knappen ”Delete Selected” fungerar inte korrekt i ett lager utan geometri | [#55618](https://github.com/qgis/QGIS/issues/55618) | [PR #55965](https://github.com/qgis/QGIS/pull/55965) | [PR #56006](https://github.com/qgis/QGIS/pull/56006) |
@@ -625,13 +625,13 @@ Den här funktionen utvecklades av Mathieu Pellerin
 | Filter som tillämpas på ett duplicerat AFS-lager tillämpas felaktigt även på originallagret | inte rapporterat | [PR #56195](https://github.com/qgis/QGIS/pull/56195) | [PR #56221](https://github.com/qgis/QGIS/pull/56221) |
 | [Bearbetning] Försök inte tolka avståndswidgetens värde som KRS | inte rapporterat | [PR #56292](https://github.com/qgis/QGIS/pull/56292) | [PR #56297](https://github.com/qgis/QGIS/pull/56297) |
 | [3dtiles] Hoppa över helt genomskinliga primitiver | [#55579](https://github.com/qgis/QGIS/issues/55579) | [PR #56303](https://github.com/qgis/QGIS/pull/56303) | [PR #56323](https://github.com/qgis/QGIS/pull/56323) |
-| Rätta beräkning av strängstatistik när null-värden förekommer | inte rapporterat | [PR #56305](https://github.com/qgis/QGIS/pull/56305) | [PR #56322](https://github.com/qgis/QGIS/pull/56322) |
+| Rätta beräkningen av strängstatistik när null-värden förekommer | inte rapporterat | [PR #56305](https://github.com/qgis/QGIS/pull/56305) | [PR #56322](https://github.com/qgis/QGIS/pull/56322) |
 | Använd inte den felaktiga metoden QgsCoordinateReferenceSystem::createFromSrsId för virtuella punktmoln | inte rapporterat | [PR #56325](https://github.com/qgis/QGIS/pull/56325) | [PR #56333](https://github.com/qgis/QGIS/pull/56333) |
 | Gör intervalltypen för datum- och tidsstatistik enhetlig mellan Qt-versioner | inte rapporterat | [PR #56355](https://github.com/qgis/QGIS/pull/56355) | [PR #56437](https://github.com/qgis/QGIS/pull/56437) |
 | Rätta krasch i QgsStringUtils::truncateMiddleOfString i Qt 6 | inte rapporterat | [PR #56356](https://github.com/qgis/QGIS/pull/56356) | Ej tillämpligt |
 | Rätta hanteringen av typsnittsfamilj från HTML i Qt 6-byggen | inte rapporterat | [PR #56358](https://github.com/qgis/QGIS/pull/56358) | [PR #56436](https://github.com/qgis/QGIS/pull/56436) |
 | Uttryckskontext saknas i uttrycksbyggaren för batchbearbetning | [#56132](https://github.com/qgis/QGIS/issues/56132) | [PR #56411](https://github.com/qgis/QGIS/pull/56411) | [PR #56435](https://github.com/qgis/QGIS/pull/56435) |
-| Rätta krasch när dialogrutan för vektoregenskaper tillämpas | inte rapporterat | [PR #56412](https://github.com/qgis/QGIS/pull/56412) | Ej tillämpligt |
+| Rätta kraschen som uppstår när dialogrutan för vektoregenskaper tillämpas | inte rapporterat | [PR #56412](https://github.com/qgis/QGIS/pull/56412) | Ej tillämpligt |
 | Beräkna inte alltid lagrens utbredningar när lager sparas | inte rapporterat | [PR #56433](https://github.com/qgis/QGIS/pull/56433) | [PR #56444](https://github.com/qgis/QGIS/pull/56444) |
 | Beräkna inte hela lagrets utbredning i onödan när lager klonas | inte rapporterat | [PR #56434](https://github.com/qgis/QGIS/pull/56434) | Ej tillämpligt |
 | Rätta att insticksmoduler som körs inte startas om efter uppgradering | [#56277](https://github.com/qgis/QGIS/issues/56277) | [PR #56443](https://github.com/qgis/QGIS/pull/56443) | [PR #56475](https://github.com/qgis/QGIS/pull/56475) |
@@ -648,7 +648,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 | 3D-kakeldata utan texturer skuggas inte korrekt | [#55752](https://github.com/qgis/QGIS/issues/55752) | [PR #56185](https://github.com/qgis/QGIS/pull/56185) | Ej tillämpligt |
 | Krasch när en 3D-vy skapas | [#53941](https://github.com/qgis/QGIS/issues/53941) | [PR #56320](https://github.com/qgis/QGIS/pull/56320) | [PR #56330](https://github.com/qgis/QGIS/pull/56330) |
 | Rätta dödläge vid hantering av fjärrlagrade COPC-filer i 3D-vyer | inte rapporterat | [PR #56388](https://github.com/qgis/QGIS/pull/56388) | [PR #56419](https://github.com/qgis/QGIS/pull/56419) |
-| Rätta krasch i punktmolnsrenderaren när förhandsvisningens rityta städas | inte rapporterat | [PR #56409](https://github.com/qgis/QGIS/pull/56409) | Ej tillämpligt |
+| Rätta kraschen i punktmolnsrenderaren när förhandsvisningens rithanterare städas | inte rapporterat | [PR #56409](https://github.com/qgis/QGIS/pull/56409) | Ej tillämpligt |
 | Rätta dödläge med lokala COPC-filer vid 2D-rendering | inte rapporterat | [PR #56432](https://github.com/qgis/QGIS/pull/56432) | [PR #56458](https://github.com/qgis/QGIS/pull/56458) |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)

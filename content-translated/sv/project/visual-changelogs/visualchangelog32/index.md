@@ -14,7 +14,7 @@ type: visual-changelog
 
 Utgivningsdatum: 2018-06-22
 
-QGIS bästa utgåva någonsin! QGIS 3.2 innehåller en mycket lång lista med nyheter – här försöker vi beskriva höjdpunkterna. QGIS är ett projekt med öppen källkod. Om du har möjlighet får du gärna stödja arbetet genom [donationer]({{< ref "/funding/donate.md" >}}), [stödmedlemskap]({{< ref "/funding/membership.md" >}}) eller bidrag till koden, dokumentationen, webbplatsen och så vidare.
+QGIS bästa utgåva någonsin! QGIS 3.2 innehåller en mycket lång lista med nyheter. Här försöker vi beskriva höjdpunkterna. QGIS är ett projekt med öppen källkod. Om du har möjlighet får du gärna stödja arbetet genom [donationer]({{< ref "/funding/donate.md" >}}), [stödmedlemskap]({{< ref "/funding/membership.md" >}}) eller bidrag till koden, dokumentationen, webbplatsen och så vidare.
 
 **Tack**
 
@@ -203,7 +203,7 @@ Flyttar markerade lager eller grupper till överst i lagerpanelen.
 
 Funktionen utvecklades av Mie Winstrup
 ### Funktion: Knapp för att kopiera statistikpanelens innehåll till urklipp
-Det går nu att kopiera statistikrutan med utdata från statistikpanelen till urklipp.
+Det går nu att kopiera utdatatabellen i statistikpanelen till urklipp.
 
 ![bild14](images/entries/0d1f4be90052251c05a1fc351dd099aaa92c65f7.png.400x300_q85_crop.webp)
 
@@ -222,7 +222,7 @@ Funktionen finansierades av [North Road](https://north-road.com)
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ## Symbolik
 ### Funktion: Trevligare färger för nya lager
-De ”slumpmässiga” färgerna som tilldelas nya kartlager är nu slumpmässigt valda från en fördefinierad palett med ”harmoniska” färger. Säg adjö till fula, kräkgröna lager!
+De ”slumpmässiga” färger som tilldelas nya kartlager är nu slumpmässigt valda från en fördefinierad palett med ”harmoniska” färger. Säg adjö till fula, kräkgröna lager!
 
 Funktionen finansierades av [North Road](https://north-road.com)
 
@@ -295,7 +295,7 @@ Gör det möjligt att kopiera och klistra in grupper eller lager mellan projekt 
 
 Funktionen utvecklades av [Salvatore Larosa](https://github.com/slarosa)
 ## Kartkomposition
-### Funktion: Datadefinierad tabellkälla för attributtabellobjekt
+### Funktion: Datadefinierad tabellkälla för attributtabellselement
 När en attributtabell har ”Lagerobjekt” som källa gör den nya funktionen det möjligt att datadefiniera vilket underliggande vektorlager objekten hämtas från.
 
 (Alla befintliga tabellegenskaper, det vill säga kolumninställningarna, bevaras. Om en datadefinierad tabell ställs in på ett lager med andra fält blir vissa kolumner därför tomma.)
@@ -409,7 +409,7 @@ I QGIS 3.2 har en ny algoritm, ”Importera geotaggade foton”, lagts till i be
 
 Vid behov kan sökningen göras rekursivt och en tabell skapas över foton som inte kunde läsas eller som saknade geotaggar.
 
-Algoritmen ställer automatiskt in utdatatabellen så att en widget för externa resurser visar de länkade fotona i attributformuläret.
+Algoritmen ställer automatiskt in utdatatabellen så att en komponent för externa resurser visar de länkade fotona i attributformuläret.
 
 ![bild24](images/entries/399ace1f3d437044b9fb478afb820372195b79d8.png.400x300_q85_crop.webp)
 
@@ -517,7 +517,7 @@ Den här funktionen finansierades av SMEC/SJ
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ## Dataleverantörer
-### Funktion: Stöd för meshlager
+### Funktion: Stöd för nätlager
 Ett första arbete har gjorts för att införa meshlager som visar data på strukturerade eller ostrukturerade nät (rutnät), utöver raster- och vektorlager. Arbetet pågår och väntas bli helt klart i QGIS 3.4. Hittills har ett nytt bibliotek, MDAL, skapats för olika format av nätbaserade data och nya API:er har införts i bakgrunden. Användargränssnittet är ännu inte implementerat.
 
 Mer information finns här:

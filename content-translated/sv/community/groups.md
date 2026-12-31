@@ -78,7 +78,7 @@ Ni kan använda dessa stadgar och medlemsansökningar som förebild och anpassa 
 ## Lokal landsdomän qgis.xx
 Användargrupper kan registrera sina lokala landsdomäner, till exempel qgis.ch eller qgis.uk. Om domänen redan innehas av en annan organisation, ett företag eller en privatperson, förhandla om att överföra ägandet till den lokala QGIS-användargruppen. Det internationella QGIS-projektet har registrerat [QGIS som varumärke](../organisation/guidelines), vilket kan underlätta förhandlingarna.
 ## Webbplats
-På den lokala användargruppens webbplats bör ni publicera information och material om gruppens verksamhet och organisation, till exempel användarmöten, fallstudier, delat material och diskussionsforum. Offentligt material bör vara tillgängligt utan inloggning. Kräv till exempel inte att intresserade ska vara med i ett socialt nätverk som Facebook eller Google+. Användning
+På den lokala användargruppens webbplats bör ni publicera information och material om gruppens verksamhet och organisation, till exempel användarmöten, fallstudier, delat material och diskussionsforum. Offentligt material bör vara tillgängligt utan inloggning. Kräv till exempel inte att intresserade ska vara med i ett socialt nätverk som Facebook eller Google+. Sociala medier rekommenderas men bör inte vara den enda informationskanalen. Det bör finnas RSS-flöden på QGIS-användargruppens webbplats.
 
 Lycka till med att organisera den lokala användargruppen! Informera det internationella QGIS-teamet genom att registrera gruppen på QGIS-gemenskapens lista och berätta hur arbetet fortskrider. Tveka inte att ställa frågor om hur ni startar och driver gruppen.
 ## Startpaket

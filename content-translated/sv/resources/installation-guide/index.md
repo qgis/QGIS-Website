@@ -70,7 +70,7 @@ Express-installationerna hänvisar till motsvarande `-full`-variant och även de
 
 Varianterna `-full-grids` innehåller de valfria projektionsnäten, alltså `-full` plus paketet `proj-data`. De mycket stora fristående installationsprogrammen bygger på dessa.
 
-Läs [varningarna](#warning) nedan innan du installerar något av de nattliga byggena.
+Läs [varningarna](#warning) nedan innan du installerar något av nattbyggena.
 # Linux
 De flesta Linuxdistributioner delar upp QGIS i flera paket. Du behöver troligen `qgis` och `qgis-python` för att köra insticksmoduler. Paket som `qgis-grass` (eller `qgis-plugin-grass`) och `qgis-server` kan installeras vid behov.
 
@@ -161,7 +161,7 @@ För Ubuntu brukade vi också ha extra paket i ett separat förråd baserat på 
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Obs!
-Utgåvepaketen skapas bara en gång, kort efter en ny utgåva. Eftersom instabila, ännu inte utgivna Debian-versioner (testing) och ubuntugis-unstable kan få ändrade bibliotek kan paketen för dessa mål så småningom sluta fungera när utvecklingen i Debian, Ubuntu eller ubuntugis-unstable går vidare och de paket som QGIS är beroende av ändras. I så fall kan du antingen
+Utgåvepaketen skapas bara en gång, kort efter en ny utgåva. Eftersom instabila, ännu inte utgivna Debian-versioner (testing) ändras kontinuerligt kan du välja något av följande
 - gå över till en stabil Debian-version och använda utgåvepaketen för den,
 - vänta på nästa punktutgåva (planerad till {{< param "nextpointreleasedate" >}}), som kommer varje månad och innehåller de uppdaterade beroendena,
 - byta till ett nattligt paketförråd (för de **två** utgåvegrenarna och master), vars paket byggs om regelbundet, eller
@@ -361,7 +361,7 @@ rpm-ostree install qgis python3-qgis qgis-grass qgis-server
 ```
 3. Installera i Toolbx eller Distrobox
 
-Följ instruktionerna för [toolbx och distrobox](#distrobox--toolbx).
+Följ instruktionerna för [Toolbx och Distrobox](#distrobox--toolbx).
 
 Fedora växlar mellan den aktuella QGIS-utgåvan och LTR-utgåvorna. Den instabila grenen ”Rawhide” levereras med nyare men möjligen felaktiga QGIS-versioner.
 | Distribution | Version | QGIS-version |
@@ -474,7 +474,7 @@ Installera QGIS med detta kommando:
 ```
 sudo zypper in qgis qgis-plugin-grass 
 ```
-På OpenSUSE MicroOS, Kalpa, Aeon och andra varianter med oföränderligt system bör du följa [instruktionerna för `distrobox`](#distrobox--toolbx). Det går att installera på bassystemet, men det rekommenderas inte.
+På openSUSE MicroOS, Kalpa, Aeon och andra varianter med oföränderligt system bör du följa [instruktionerna för `distrobox`](#distrobox--toolbx). Det går att installera på bassystemet, men det rekommenderas inte.
 ## Mandriva
 ### QGIS stable
 Nuvarande:
@@ -568,7 +568,7 @@ Uppdatera QGIS i en toolbx:
 toolbx run -c box sudo dnf update
 ```
 # Mac OS X / macOS
-## Binary packages (installers)
+## Binärpaket (installationsprogram)
 Officiella allt-i-ett-installationsprogram för macOS, signerade och notariserade, kan hämtas från [QGIS nedladdningssida]({{< ref "download" >}}).
 
 När du har hämtat QGIS öppnar du DMG-filen. Dra QGIS-programmet till mappen Program.

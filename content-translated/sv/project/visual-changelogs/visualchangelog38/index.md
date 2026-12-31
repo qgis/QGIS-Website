@@ -69,7 +69,7 @@ Den här funktionen utvecklades av henrik
 ### Funktion: Symboltypen tvärstreckslinje
 QGIS är utvecklat för kartografi och vi vet att ni gillar att göra fina kartor! Därför har vi lagt till ett nytt linjesymbolalternativ för tvärstreckslinjer. Symboltypen motsvarar ArcGIS symbollager av typen Hash Line och ritar ett upprepat linjesegment längs objektet med en undersymbol för varje segment.
 
-Alla alternativ för befintliga markörlinjer finns också för strecklinjer, exempelvis första och sista vertex, mittpunkter, regelbundna intervall och datadefinierade intervall. Streckens längd och vinkel kan också åsidosättas med datadefinierade värden som utvärderas för varje segment. Därmed kan längden och vinkeln variera längs ett enda objekt.
+Alla alternativ för befintliga markörlinjer finns också för strecklinjer, exempelvis första och sista noden, mittpunkter, regelbundna intervall och datadefinierade intervall. Streckens längd och vinkel kan också åsidosättas med datadefinierade värden som utvärderas för varje segment. Därmed kan längden och vinkeln variera längs ett enda objekt.
 
 ![bild7](images/entries/d540197d4a5088df43cac495dc1a88b931131cfe.webp)
 
@@ -332,7 +332,7 @@ I QGIS 3.8 återkommer OTB-leverantören för bearbetning, som togs bort i uppda
 
 Den här funktionen utvecklades av Rashad Kanavath
 ### Funktion: Uttrycksvariabler för en modell
-Vi har lagt till en ny dockningspanel, ”Modellvariabler”, i modellredigeraren där du kan skapa och ange egna uttrycksvariabler för dina Processing-modeller. Variablerna är tillgängliga överallt där uttryck utvärderas i modellen, exempelvis som värden för indataparametrar till underordnade algoritmer eller i datadefinierade dynamiska parametrar, bland annat.
+Vi har lagt till en ny dockningspanel, ”Modellvariabler”, i modellredigeraren där du kan skapa och ange egna uttrycksvariabler för dina Processing-modeller. Variablerna är tillgängliga överallt där uttryck utvärderas i modellen, exempelvis som värden för indataparametrar till underordnade algoritmer eller i datadefinierade dynamiska parametrar.
 
 Det främsta användningsområdet är modeller som använder ett konstant värde i flera steg, exempelvis följande: \@target_resolution för önskad rasterupplösning eller \@max_simplification för förenkling av indataobjekt från olika källor. Tidigare behövde du hitta och ändra värdena på flera ställen. Med variabler i modellen behöver du bara ändra dem på ett ställe!
 

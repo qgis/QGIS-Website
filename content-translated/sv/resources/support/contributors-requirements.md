@@ -14,7 +14,7 @@ Vi välkomnar nya bidragsgivare till gemenskapen och vill att du använder QGIS 
 - Känna till utvecklingsprocessen och referensmaterialet i [QGIS utvecklarhandbok](https://docs.qgis.org/testing/en/docs/developers_guide/index.html) samt [kodningsdokumentet](https://github.com/qgis/QGIS/blob/master/CONTRIBUTING.md) i QGIS-källkodens rotkatalog.
 - Se till att all kod som checkas in i arkivet är fri från inskränkningar och förenlig med [QGIS licens]({{< relref "license" >}}), GNU Public License (GPL) version 2 eller senare.
 - Inte använda eller inkludera kod som medför intrång i varumärken eller patent. Fråga vid osäkerhet på [utvecklarnas e-postlista]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) eller kontakta en medlem i [projektets styrgrupp]({{< relref "community/organisation/#project-steering-committee" >}}).
-- Gå med i [qgis-developers e-postlista]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) och delta i diskussionerna
+- Gå med i [qgis-developers e-postlista]({{< relref "community/organisation/mailinglists/#qgis-developers-list" >}}) och delta i diskussionerna.
 - Kraven gäller både utvecklare som vill ha incheckningsbehörighet och dem som skickar ändringar.
 - Läsa och godkänna [uppförandekoden]({{< relref "conduct" >}}).
 - Läsa och godkänna [kodningsstandarderna](https://docs.qgis.org/testing/en/docs/developers_guide/codingstandards.html).

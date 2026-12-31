@@ -117,7 +117,7 @@ Behärska tekniker för datahantering, visualisering och rumslig analys i QGIS o
 - Datum: februari 2017
 
 ### Mastering QGIS - Second Edition
-Go beyond the basics and unleash the full power of QGIS with practical, step-by-step examples
+Gå vidare från grunderna och lär dig utnyttja QGIS fullt ut med praktiska stegvisa exempel
 - [https://www.packtpub.com/en-de/product/mastering-qgis-9781786463623](https://www.packtpub.com/en-de/product/mastering-qgis-9781786463623)
 - Kurt Menke, GISP et al.
 - Datum: september 2016

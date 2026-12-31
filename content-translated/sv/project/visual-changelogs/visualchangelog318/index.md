@@ -403,7 +403,7 @@ En ny algoritm för export av lagerinformation har lagts till i bearbetningsverk
 - Filsökväg
 - Lagernamn
 - Delfilter
-- Sammanfattning
+- Beskrivning
 - Upphovsangivelse
 
 Den här funktionen utvecklades av [Mathieu Pellerin](https://api.github.com/users/nirvn)
@@ -666,15 +666,15 @@ Funktionen utvecklades av [Julien Cabieces](https://oslandia.com/en/)
 | Åtgärda felaktigt filteruttryck för objektförfrågan när den regelbaserade återgivaren använder en NOT IN-regel | Inte rapporterat | [Incheckning a895598](https://github.com/qgis/QGIS/commit/a89559879743242d2b7138c2d3d73179c380af97) | [Incheckning 5eec9e4](https://github.com/qgis/QGIS/commit/5eec9e42f3e4ddeb17f63a194df7a1f9ccb2e5e5) |
 | Fråga efter befintliga målfält för resultatfälten i Summera linjelängd och Räkna punkter i polygoner vid körning på plats | [#39807](https://github.com/qgis/QGIS/issues/39807) | [Incheckning 12e8130](https://github.com/qgis/QGIS/commit/12e8130beb0836fe18bf741f5ad26bf599feb84f) | Inte lämpligt |
 | Åtgärda krasch när projektet saknar lager | Inte rapporterat | [Incheckning 039bc20](https://github.com/qgis/QGIS/commit/039bc202733d57e5daaa13d417eb78b2c072851d) | Ej tillämpligt |
-| [Bearbetning] Åtgärdar undantag i algoritmsökarens filter när en algoritm saknar grupp | Inte rapporterat | [Incheckning 46dbd8b](https://github.com/qgis/QGIS/commit/46dbd8b2d6275256779c14938de7424ab1053d7a) | [Incheckning 7ef7b17](https://github.com/qgis/QGIS/commit/7ef7b17f2601bd8ee8f31dc5be7a69b90c89550f) |
+| [Bearbetning] Åtgärdar ett undantag i algoritmsökarens filter när en algoritm saknar grupp | Inte rapporterat | [Incheckning 46dbd8b](https://github.com/qgis/QGIS/commit/46dbd8b2d6275256779c14938de7424ab1053d7a) | [Incheckning 7ef7b17](https://github.com/qgis/QGIS/commit/7ef7b17f2601bd8ee8f31dc5be7a69b90c89550f) |
 | Visa fler omsamplingsmetoder som GDAL stöder som alternativ för ”tidig” rasteromsampling | [#40746](https://github.com/qgis/QGIS/issues/40746) | [Incheckning 13fbcd1c](https://github.com/qgis/QGIS/commit/13fbcd1cff3dfa31a7c592566de9d2f5be1cf965) | Inte lämpligt |
 | [Bearbetning] Lägg till kommandon i qgis_process för att aktivera eller avaktivera insticksmoduler från kommandoraden | [#41218](https://github.com/qgis/QGIS/issues/41218) | [Incheckning d140970](https://github.com/qgis/QGIS/commit/d1409703fbc1eff1c80cc0895e53e2764f332e92) | [PR #41054](https://github.com/qgis/QGIS/pull/41054) |
 | Åtgärdar transparens för ImageServer-lager som lagts till via QGIS webbläsarpanel | [#41126](https://github.com/qgis/QGIS/issues/41126) | [Incheckning 9fb554f](https://github.com/qgis/QGIS/commit/9fb554fde0348c3a78aad6070c6c83986e5470ab) | Inte lämpligt |
 | [Server] Hoppa över trasiga projekt på startsidan i stället för att blockera hela sidan | Inte rapporterat | [Incheckning e4a4b83](https://github.com/qgis/QGIS/commit/e4a4b832dff47e552271c8b024eb8105b88483cb) | Inte lämpligt |
 | Uppdatera automatiskt kartduken och layouterna om de använder ett användardefinierat referenssystem som ändras | Inte rapporterat | [Incheckning ea57cfe](https://github.com/qgis/QGIS/commit/ea57cfea1ff4320b2bd6b7e6be5aea699bdeabe3) | Inte lämpligt |
-| Visa inte dubbla rader för ”källa” och ”sökväg” för lokala filer | Inte rapporterat | [Incheckning 8aa9c6a](https://github.com/qgis/QGIS/commit/8aa9c6a142523aed85ce74d70b93c04553e13dc0) | Ej tillämpligt |
+| Visa inte dubbla rader för ”source” och ”path” för lokala filer | Inte rapporterat | [Incheckning 8aa9c6a](https://github.com/qgis/QGIS/commit/8aa9c6a142523aed85ce74d70b93c04553e13dc0) | Ej tillämpligt |
 | Åtgärda hämtning av SQL-resultat från GeoPackage-filer | [#40856](https://github.com/qgis/QGIS/issues/40856) | [Incheckning f65fe3d](https://github.com/qgis/QGIS/commit/f65fe3dbc95a7f38b24271e9fb979eed68823cff) |  |
-| Välj inte indatan som standard för valfria uttrycksparametrar | [#41063](https://github.com/qgis/QGIS/issues/41063) | [Incheckning 1fed902](https://github.com/qgis/QGIS/commit/1fed9020a21a3f3deb9cece03ebb533aeae8c6a2) | [PR #41054](https://github.com/qgis/QGIS/pull/41054) |
+| Använd inte indatafältet som standard för valfria uttrycksparametrar | [#41063](https://github.com/qgis/QGIS/issues/41063) | [Incheckning 1fed902](https://github.com/qgis/QGIS/commit/1fed9020a21a3f3deb9cece03ebb533aeae8c6a2) | [PR #41054](https://github.com/qgis/QGIS/pull/41054) |
 | [Layouter] Uppdatera alltid etiketten efter textändringar | [#40203](https://github.com/qgis/QGIS/issues/40203) | [Incheckning 5d14c61](https://github.com/qgis/QGIS/commit/5d14c61f224e0f3621f701f96aa499ab355e1888) | [PR #41054](https://github.com/qgis/QGIS/pull/41054) |
 | Åtgärda att egenskaper som bara hör till fyllningssymboler, exempelvis ringfilter, visas för linjesymboler i vissa sammanhang | [#33398](https://github.com/qgis/QGIS/issues/33398) | [Incheckning 9cba248](https://github.com/qgis/QGIS/commit/9cba2489bcde55ee6e072dc7690ff2401928c507) | Inte lämpligt |
 | Se till att stilpanelen för lager uppdateras när objekt i teckenförklaringen växlas via lagerträdets meny | [#40630](https://github.com/qgis/QGIS/issues/40630) | [Incheckning 457d661](https://github.com/qgis/QGIS/commit/457d6618ad6e9843b785854cf85ab5a0b815cd8c) | [PR #41054](https://github.com/qgis/QGIS/pull/41054) |

@@ -86,7 +86,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Stöd för CSS-marginaler för blockelement i HTML-etiketter
 QGIS har fått stöd för CSS-egenskaper för marginaler på blockelement i textåtergivaren. Följande gäller:
 - Detta är bara tillgängligt för blockelement, till exempel DIV, P och H1–H6.
-- Marginaler är INTE tillgängliga för span eller annat innehåll som inte är blockelement, på grund av begränsningar i Qt
+- På grund av begränsningar i Qt stöds marginaler INTE för span eller annat innehåll som inte är blockelement
 - Marginaler kan bara anges i punkter
 - Marginaler kan anges med exempelvis ”margin-left: 5pt; margin-right: 10pt” eller ”margin: 5pt 0pt 10pt 0pt”
 - Negativa marginaler stöds ENDAST för den nedre marginalen på grund av begränsningar i Qt
@@ -390,7 +390,7 @@ Funktionen utvecklades av [Yoann Quenach de Quivillic](https://github.com/YoannQ
 | Skapa shapefillager: tillåt booleska fält | [#60324](https://github.com/qgis/QGIS/issues/60324) | [PR #60327](https://github.com/qgis/QGIS/pull/60327) | [PR #60332](https://github.com/qgis/QGIS/pull/60332) |
 | [cleanup] Minska antalet hårdkodade strängar för lagertyper genom att använda QgsMapLayerFactory::typeToString() | Ingen | [PR #60360](https://github.com/qgis/QGIS/pull/60360) | Ej tillämpligt |
 | Lägg till rasterlager: ta inte med inloggningsuppgifter i lagernamnet | [#60292](https://github.com/qgis/QGIS/issues/60292) | [PR #60380](https://github.com/qgis/QGIS/pull/60380) | [PR #60387](https://github.com/qgis/QGIS/pull/60387) |
-| QgsMapLayer::publicSource(): dölj eller ta bort GDAL-inloggningsuppgifter | [#60292](https://github.com/qgis/QGIS/issues/60292) | [PR #60384](https://github.com/qgis/QGIS/pull/60384) | [PR #60400](https://github.com/qgis/QGIS/pull/60400) |
+| QgsMapLayer::publicSource(): dölj eller ta bort GDAL:s inloggningsuppgifter | [#60292](https://github.com/qgis/QGIS/issues/60292) | [PR #60384](https://github.com/qgis/QGIS/pull/60384) | [PR #60400](https://github.com/qgis/QGIS/pull/60400) |
 | QgsLayoutExporter: undvik att skriva ut GDAL-felmeddelandet ”ERROR 6: The PNG driver does not support update access to existing datasets.” | [PR #60208](https://github.com/qgis/QGIS/pull/60208) | [GDAL PR 11708](https://github.com/OSGeo/gdal/pull/11708) | Ej tillämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
@@ -401,12 +401,12 @@ Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 | --- | --- | --- | --- |
 | En semikolon efter en anpassad SQL-fråga gör att QGIS skapar ett felaktigt lager | [#56993](https://github.com/qgis/QGIS/issues/56993) | [PR #60209](https://github.com/qgis/QGIS/pull/60209) | [PR #60230](https://github.com/qgis/QGIS/pull/60230) |
 | QGIS Server följer inte datumtransformationen | [#60216](https://github.com/qgis/QGIS/issues/60216) | [PR #60239](https://github.com/qgis/QGIS/pull/60239) | [PR #60302](https://github.com/qgis/QGIS/pull/60302) |
-| [OGR] Rätta transaktionell redigering för GPKG/SQLite | [PR #60198](https://github.com/qgis/QGIS/pull/60198) | [PR #60198](https://github.com/qgis/QGIS/pull/60198) | Nej |
+| [OGR] Rätta transaktionsbaserad redigering för GPKG/SQLite | [PR #60198](https://github.com/qgis/QGIS/pull/60198) | [PR #60198](https://github.com/qgis/QGIS/pull/60198) | Nej |
 | QGIS Server: Standardtoleransen för GetFeatureInfo kan vara för liten för linje- och punktobjekt | [#59818](https://github.com/qgis/QGIS/issues/59818) | [PR #60243](https://github.com/qgis/QGIS/pull/60243) | [PR #60259](https://github.com/qgis/QGIS/pull/60259) |
 | Åtgärden Uppdatera saknas för WFS-lager utan geometri | [#60185](https://github.com/qgis/QGIS/issues/60185) | [PR #60266](https://github.com/qgis/QGIS/pull/60266) | [PR #60271](https://github.com/qgis/QGIS/pull/60271) |
 | QGIS Server OGC: Inställningen ”Använd attributformulärets inställningar i GetFeatureInfo-svaret” ignoreras i GML-utdata | [#59355](https://github.com/qgis/QGIS/issues/59355) | [PR #60281](https://github.com/qgis/QGIS/pull/60281) | Nej |
 | Det första fältet i attributtabellen töms vid markering när komponenttypen Datum/tid används | [#60223](https://github.com/qgis/QGIS/issues/60223) | Kan inte återskapa felet | Nej |
-| Hanteraren för datakällor ansluter till alla PostgreSQL-anslutningar vid start | [#60018](https://github.com/qgis/QGIS/issues/60018) | [PR #60319](https://github.com/qgis/QGIS/pull/60319) | [PR #60326](https://github.com/qgis/QGIS/pull/60326) |
+| Hanteraren för datakällor upprättar alla PostgreSQL-anslutningar vid start | [#60018](https://github.com/qgis/QGIS/issues/60018) | [PR #60319](https://github.com/qgis/QGIS/pull/60319) | [PR #60326](https://github.com/qgis/QGIS/pull/60326) |
 | Virtuella lager med JOIN på PostGIS-lager fungerar inte längre | [#60104](https://github.com/qgis/QGIS/issues/60104) | Kan inte återskapa felet | Nej |
 | Aktivering av OpenCL-acceleration ger oförutsägbart beteende vid rasteroperationer | [#60077](https://github.com/qgis/QGIS/issues/60077) | [PR #60339](https://github.com/qgis/QGIS/pull/60339) | [PR #60347](https://github.com/qgis/QGIS/pull/60347) |
 | QGIS Server OGC: Visningsnamnet saknas i GetFeatureInfo-svaret i JSON/GML | [#59353](https://github.com/qgis/QGIS/issues/59353) | [PR #60343](https://github.com/qgis/QGIS/pull/60343) | Nej |
@@ -455,8 +455,8 @@ Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/en/)
 | Flera rättningar av minnesläckor | inte rapporterat | [PR #60629](https://github.com/qgis/QGIS/pull/60629) | [PR #60651](https://github.com/qgis/QGIS/pull/60651) |
 | [stac] Anpassa fler delar av API:et till unique_ptr | inte rapporterat | [PR #60627](https://github.com/qgis/QGIS/pull/60627) | Ej tillämpligt |
 | Rätta långsam återgivning av rasterbildsmarkören | [#51273](https://github.com/qgis/QGIS/issues/51273) | [PR #60604](https://github.com/qgis/QGIS/pull/60604) | För riskabelt |
-| Rätta låsning när ett projekt med många lager har sammanfogningar till samma lager | [#55026](https://github.com/qgis/QGIS/issues/55026) | [PR #60577](https://github.com/qgis/QGIS/pull/60577) | Väntar |
-| Rätta långsamhet i programmet när många frågor visas i panelen för nätverks- och databasloggar | inte rapporterat | [PR #60576](https://github.com/qgis/QGIS/pull/60576) | [PR #60583](https://github.com/qgis/QGIS/pull/60583) |
+| Rätta låsning när lager i ett projekt med många lager har sammanfogningar till samma lager | [#55026](https://github.com/qgis/QGIS/issues/55026) | [PR #60577](https://github.com/qgis/QGIS/pull/60577) | Väntar |
+| Rätta att programmet blir långsamt när många frågor visas i panelen för nätverks- och databasloggar | inte rapporterat | [PR #60576](https://github.com/qgis/QGIS/pull/60576) | [PR #60583](https://github.com/qgis/QGIS/pull/60583) |
 | Rätta återgivningsordningen för symbollager i undersymboler för fylld markör, fylld linje och pil | inte rapporterat | [PR #60575](https://github.com/qgis/QGIS/pull/60575) | [PR #60613](https://github.com/qgis/QGIS/pull/60613) |
 | Markörformen rombstjärna är inte sluten | inte rapporterat | [PR #60574](https://github.com/qgis/QGIS/pull/60574) | [PR #60579](https://github.com/qgis/QGIS/pull/60579) |
 | Rätta bildfel vid återgivning av fylld linjesymbol | [#59689](https://github.com/qgis/QGIS/issues/59689) | [PR #60554](https://github.com/qgis/QGIS/pull/60554) | [PR #60578](https://github.com/qgis/QGIS/pull/60578) |
@@ -473,7 +473,7 @@ Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/en/)
 | Ytterligare rättningar av användningen av inbäddade data för SVG-innehåll | [#60427](https://github.com/qgis/QGIS/issues/60427) | [PR #60448](https://github.com/qgis/QGIS/pull/60448) | [PR #60452](https://github.com/qgis/QGIS/pull/60452) |
 | Rätta möjliga krascher när målgruppen för infogning i lagerträdet tas bort | inte rapporterat | [PR #60446](https://github.com/qgis/QGIS/pull/60446) | [PR #60449](https://github.com/qgis/QGIS/pull/60449) |
 | Använd aktuell storlek när en rektangulär textanteckning byter till läget fast storlek | [#59189](https://github.com/qgis/QGIS/issues/59189) | [PR #60424](https://github.com/qgis/QGIS/pull/60424) | [PR #60451](https://github.com/qgis/QGIS/pull/60451) |
-| Rätta krasch i textåtergivaren vid radbrytning av ett enda ord i en liten rektangel | [#60256](https://github.com/qgis/QGIS/issues/60256) | [PR #60423](https://github.com/qgis/QGIS/pull/60423) | [PR #60450](https://github.com/qgis/QGIS/pull/60450) |
+| Rätta kraschen i textåtergivaren när ett enda ord radbryts i en liten rektangel | [#60256](https://github.com/qgis/QGIS/issues/60256) | [PR #60423](https://github.com/qgis/QGIS/pull/60423) | [PR #60450](https://github.com/qgis/QGIS/pull/60450) |
 | [sensorthings] Tillåt MultiDatastreams som mål för expansion | [#59531](https://github.com/qgis/QGIS/issues/59531) | [PR #60420](https://github.com/qgis/QGIS/pull/60420) | [PR #60426](https://github.com/qgis/QGIS/pull/60426) |
 | [sensorthings] Rätta att dataleverantören inte fungerar med OAuth2-konfigurationsmetoden | [#60407](https://github.com/qgis/QGIS/issues/60407) | [PR #60419](https://github.com/qgis/QGIS/pull/60419) | [PR #60425](https://github.com/qgis/QGIS/pull/60425) |
 | [sensorthings] Tillåt bara att expansion tas bort i slutet av tabellen | [#59532](https://github.com/qgis/QGIS/issues/59532) | [PR #60403](https://github.com/qgis/QGIS/pull/60403) | [PR #60405](https://github.com/qgis/QGIS/pull/60405) |
@@ -484,7 +484,7 @@ Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/en/)
 | [sensorthings] Tillåt inte expansion tillbaka till den ursprungliga objekttypen | [#59722](https://github.com/qgis/QGIS/issues/59722) | [PR #60372](https://github.com/qgis/QGIS/pull/60372) | [PR #60398](https://github.com/qgis/QGIS/pull/60398) |
 | Uppdatera kartvyns lager när ett lager blir rumsligt | [#59723](https://github.com/qgis/QGIS/issues/59723) | [PR #60371](https://github.com/qgis/QGIS/pull/60371) | För riskabelt |
 | Säkerställ att etikettplaceringarna är deterministiska | inte rapporterat | [PR #60369](https://github.com/qgis/QGIS/pull/60369) | [PR #60388](https://github.com/qgis/QGIS/pull/60388) |
-| Ta bort en överflödig inställning av lageromfång för vektorer | [#60112](https://github.com/qgis/QGIS/issues/60112) | [PR #60367](https://github.com/qgis/QGIS/pull/60367) | För riskabelt |
+| Ta bort en överflödig inställning av lagerkontext för vektorer | [#60112](https://github.com/qgis/QGIS/issues/60112) | [PR #60367](https://github.com/qgis/QGIS/pull/60367) | För riskabelt |
 | Använd en teckensnittsknapp i anteckningswidgetar i stället för hela widgeten för textformat | inte rapporterat | [PR #60354](https://github.com/qgis/QGIS/pull/60354) | [PR #60368](https://github.com/qgis/QGIS/pull/60368) |
 | Rätta felet att fel HTML för anteckningar visas när användaren växlar mellan dem | inte rapporterat | [PR #60333](https://github.com/qgis/QGIS/pull/60333) | [PR #60365](https://github.com/qgis/QGIS/pull/60365) |
 | Låt PROJ transformera begränsningsrutan | [#59821](https://github.com/qgis/QGIS/issues/59821) | [PR #60331](https://github.com/qgis/QGIS/pull/60331) | [PR #60439](https://github.com/qgis/QGIS/pull/60439) |
@@ -517,7 +517,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com/)
 | Fel vid skrivning till vektorfil: sökvägen till motsvarande vektorfil visas inte | [#49567](https://github.com/qgis/QGIS/issues/49567) | [PR#60433](https://github.com/qgis/QGIS/pull/60433) | [PR#60444](https://github.com/qgis/QGIS/pull/60444) |
 | WFS-begäran GetFeature använder inte projektets referenssystem trots att WFS erbjuder det | [#44325](https://github.com/qgis/QGIS/issues/44325) | [PR#60476](https://github.com/qgis/QGIS/pull/60476) | [PR#60505](https://github.com/qgis/QGIS/pull/60505) |
 | Rätta saknad import och felaktigt anrop till getThemeIcon() | inte rapporterat | [PR#60480](https://github.com/qgis/QGIS/pull/60480) | [PR#60484](https://github.com/qgis/QGIS/pull/60484) |
-| Variabeln ”CRS” fungerar inte i Processing-uttrycksberäknaren när ett utdatanamn anges i batchläge | [#58313](https://github.com/qgis/QGIS/issues/58313) | [PR#60485](https://github.com/qgis/QGIS/pull/60485) | Nej |
+| Variabeln ”CRS” fungerar inte i Processings uttrycksberäknare när ett utdatanamn anges i batchläge | [#58313](https://github.com/qgis/QGIS/issues/58313) | [PR#60485](https://github.com/qgis/QGIS/pull/60485) | Nej |
 | [WMS] Det går inte att välja ”Ignorera rapporterade lagerutbredningar” | [#60496](https://github.com/qgis/QGIS/issues/60496) | [PR#60513](https://github.com/qgis/QGIS/pull/60513) | [PR#60529](https://github.com/qgis/QGIS/pull/60529) |
 | Alias exporteras inte av algoritmen Exportera till kalkylblad med widgeten för värderelationer | [#59403](https://github.com/qgis/QGIS/issues/59403) | [PR#60542](https://github.com/qgis/QGIS/pull/60542) | [PR#60544](https://github.com/qgis/QGIS/pull/60544) |
 | Bildstorleken för Skapa konstant raster skiljer sig från den för Rasterisera | [#43547](https://github.com/qgis/QGIS/issues/43547) | [PR#60587](https://github.com/qgis/QGIS/pull/60587) | [PR#60608](https://github.com/qgis/QGIS/pull/60608) |
@@ -550,7 +550,7 @@ Funktionen utvecklades av [Alexander Bruy (QCooperative)](https://www.qcooperati
 | Ikonen i Python-redigeraren syns knappt i det grå temat | [#59772](https://github.com/qgis/QGIS/issues/59772) | [PR #60261](https://github.com/qgis/QGIS/pull/60261) | [PR #60352](https://github.com/qgis/QGIS/pull/60352) |
 | Fönstret Hjälp → Om visar en inaktuell lista över aktiva Python-insticksmoduler efter att insticksmoduler aktiverats, inaktiverats, installerats eller avinstallerats | [#59779](https://github.com/qgis/QGIS/issues/59779) | [PR #60257](https://github.com/qgis/QGIS/pull/60257) | [PR #60270](https://github.com/qgis/QGIS/pull/60270) |
 | QGIS hantering av omdirigeringar av nätverksbegäranden fungerar inte under Qt6 | [#60235](https://github.com/qgis/QGIS/issues/60235) | [PR #60238](https://github.com/qgis/QGIS/pull/60238) | [PR #60269](https://github.com/qgis/QGIS/pull/60269) |
-| Dataförlust för nya rader om en kolumn läggs till efter raden i attributtabellen | [#59783](https://github.com/qgis/QGIS/issues/59783) | [PR #60226](https://github.com/qgis/QGIS/pull/60226) | [PR #60310](https://github.com/qgis/QGIS/pull/60310) |
+| Data går förlorade för nya rader om en kolumn läggs till efter raden i attributtabellen | [#59783](https://github.com/qgis/QGIS/issues/59783) | [PR #60226](https://github.com/qgis/QGIS/pull/60226) | [PR #60310](https://github.com/qgis/QGIS/pull/60310) |
 | Texten i anteckningar utan HTML-formatering raderas varje gång en inställning ändras | [#59804](https://github.com/qgis/QGIS/issues/59804) | [PR #60222](https://github.com/qgis/QGIS/pull/60222) | [PR #60334](https://github.com/qgis/QGIS/pull/60334) |
 | `outputCrs` är ett okänt nyckelordsargument i QgsRasterCalculator | [#59890](https://github.com/qgis/QGIS/issues/59890) | [PR #60218](https://github.com/qgis/QGIS/pull/60218) | - |
 | Ogiltigt referenssystem efter skrivning i QgsRasterCalculator | [#59898](https://github.com/qgis/QGIS/issues/59898) | [PR #60214](https://github.com/qgis/QGIS/pull/60214) | [PR #60253](https://github.com/qgis/QGIS/pull/60253) |
@@ -569,7 +569,7 @@ Funktionen utvecklades av [Mathieu Pellerin (OPENGIS)](https://opengis.ch/)
 | Punktmoln – vid konvertering från LAZ till COPC.LAZ försvinner informationen om referenssystemet i COPC.LAZ-filen | [#59662](https://github.com/qgis/QGIS/issues/59662) | [hobuinc/untwine PR #189](https://github.com/hobuinc/untwine/pull/189) | - |
 | Referenssystemet försvinner i .copc.laz som skapas från .laz med dra och släpp | [#57983](https://github.com/qgis/QGIS/issues/57983) | [hobuinc/untwine PR #189](https://github.com/hobuinc/untwine/pull/189) | - |
 | Untwine misslyckas om sökvägen innehåller svenska tecken | [#57913](https://github.com/qgis/QGIS/issues/57913) | [hobuinc/untwine PR #191](https://github.com/hobuinc/untwine/pull/191) | - |
-| När ett nät lästs in i nuvarande master går panelen för lagerstilar inte att använda | [#60083](https://github.com/qgis/QGIS/issues/60083) | Redan rättat | - |
+| När ett nät lästs in i den aktuella master-versionen går panelen för lagerstilar inte att använda | [#60083](https://github.com/qgis/QGIS/issues/60083) | Redan rättat | - |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 

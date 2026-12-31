@@ -14,7 +14,7 @@ type: visual-changelog
 
 Releasedatum: 2024-10-25
 
-QGIS-projektet gläds åt att presentera QGIS 3.40, som utvecklar plattformens funktioner för både yrkesverksamma och entusiaster inom geodata och understryker vårt åtagande att ge användarna nya verktyg för rumslig analys.
+QGIS-projektet presenterar QGIS 3.40, som utvecklar plattformens funktioner för både yrkesverksamma och entusiaster inom geodata och understryker vårt åtagande att ge användarna nya verktyg för rumslig analys.
 
 Den här versionen innebär stora framsteg inom färghantering, som beskrivs i [QEP283](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/283). Stöd för CMYK-färger och möjligheten att ange färgprofiler enligt International Color Consortium (ICC) har införts för komponenter, uttryck och kartografiska arbetsflöden för att säkerställa korrekt färgåtergivning i olika medier.
 
@@ -122,7 +122,7 @@ Funktionen finansierades av Métropôle de Bordeaux
 
 Funktionen utvecklades av [Julien Cabieces](https://github.com/troopa81)
 ### Funktion: Välj färgkomponent som flyttal
-QGIS färgkomponent stöder nu val av färgkomponent som ett flyttal med två decimaler
+I QGIS färgwidget går det nu att välja färgkomponent som ett flyttal med två decimaler
 
 ![](images/entries/ac91b68a5cbaf6376aa12091077f7b5133d2049b.webp)
 
@@ -158,14 +158,14 @@ Funktionen finansierades av [Middle Third Geological](https://www.linkedin.com/i
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ## Annotationer
-### Funktion: Uppgradera automatiskt SVG- och textanteckningar till anteckningslagerobjekt när projektet läses in
-Vi har förbättrat arbetsflödet för projekt med äldre anteckningsobjekt. I tidigare QGIS-versioner hade äldre anteckningsobjekt (text, HTML, SVG och formulär) inte flyttats över till det nya ramverket, vilket påverkade arbetsflödena. I 3.40 har vi prioriterat text och SVG, uppdaterat ramverket och lagt till de funktioner som saknades. När äldre projekt läses in konverteras gamla SVG- och textanteckningar nu automatiskt och utan meddelande till de nya objekttyperna bild och rektangulär text.
+### Funktion: Uppgradera automatiskt SVG- och textanteckningar till objekt i anteckningslager när projektet läses in
+När äldre projekt läses in konverteras gamla SVG- och textanteckningar nu automatiskt och utan meddelande till de nya objekttyperna bild och rektangulär text.
 - Flera fel har rättats under arbetet och följande funktioner har lagts till:
 - Hänvisningar för anteckningar, inklusive text vid punkt, rektangulär text och bildanteckningar.
 - Markörsymbol som kan ritas som en del av hänvisningsstilen ”ballong”.
 - Tillhörande ”synlighetslager” för anteckningar.
 - En redigeringskomponent för formaterad text som gör det möjligt att interaktivt skapa HTML-innehåll för text vid punkt och rektangulär text.
-- Städning av användargränssnittet.
+- Justeringar av användargränssnittet.
 
 Funktionen finansierades av [QGIS Grant Programme 2024](https://github.com/qgis/PSC/issues/60)
 
@@ -188,7 +188,7 @@ Funktionen finansierades av [North Road](https://north-road.com)
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ### Funktion: Lägg till objekttypen bildanteckning
 SVG- eller rasterbilder kan återges som objekt i ett anteckningslager. Det finns alternativ för att
-- låsa bildens proportioner
+- låsa bildens bildförhållande
 - rita med en bakgrundssymbol
 - rita med en ramsymbol
 - använda länkade eller inbäddade bilder
@@ -345,7 +345,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Lägg till talformatet ”Eget uttryck”
 Med det här talformatet kan användaren skapa ett eget QGIS-uttryck för att formatera tal. Uttrycket kan hämta värdet som ska formateras via variabeln @value och sedan använda valfri vanlig QGIS-uttrycksfunktion för att formatera det.
 
-Det kan användas överallt där QgsNumericFormat stöds, exempelvis i layoutens skalstockar, höjdprofiler, layouttabeller och färgrampsförklaringar
+Det kan användas överallt där QgsNumericFormat stöds, exempelvis i layoutens skalstockar, höjdprofiler, layouttabeller och färgrampsförklaringar.
 
 Funktionen finansierades av den schweiziska QGIS-användargruppen
 
@@ -440,7 +440,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Åsidosätt parameterns standardwidget via metadata
 Det gick tidigare att lägga till nya widgetomslag för bearbetningsparametrar, men inte att åsidosätta de standardomslag som definierats för varje parametertyp.
 
-En ny metadatainställning för parametern, ”widget\_type”, gör det möjligt för utvecklare att åsidosätta standardomslaget för en parameter och få större kontroll över programmets dialogrutor.
+En ny metadatainställning för parametern, ”widget\\_type”, gör det möjligt för utvecklare att åsidosätta standardomslaget för en parameter och få större kontroll över programmets dialogrutor.
 
 `param.setMetadata( } )`
 
@@ -481,7 +481,7 @@ Fler alternativ för att skapa raster har lagts till i inbyggda bearbetningsalgo
 - Cellstatistik
 - Konstant raster
 - Exportera nät
-- Fyll i nodata
+- Fyll i celler utan data
 - Fuzzifiera raster
 - Linjetäthet
 - Slumpmässigt raster
@@ -499,8 +499,8 @@ Det går att dra och släppa lager från QGIS datapanel eller filhanteraren till
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Program- och projektalternativ
-### Funktion: Smart hantering av cachestorlek
-QGIS hanterar nu sin nätverksdiskcache bättre genom att använda den smarta hantering av cachestorlek som moderna webbläsare använder.
+### Funktion: Dynamisk anpassning av cachestorleken
+QGIS hanterar nu sin nätverksdiskcache bättre genom att använda den dynamiska anpassning av cachestorleken som moderna webbläsare använder.
 
 Det gör att cachen kan ändra storlek dynamiskt utifrån ledigt lagringsutrymme på cachedisken. De flesta användare får därmed som standard en större cache och bättre nätverksprestanda. Belastningen på externa leverantörer och tjänster för XYZ-plattor begränsas också.
 
@@ -684,7 +684,7 @@ Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Nyall Dawson (North Road)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
-| Rätta återgivningen av riktningssymboler för linjer i etiketter och städa upp koden för etikettåtergivning | [#59107](https://github.com/qgis/QGIS/issues/59107) | [PR #59114](https://github.com/qgis/QGIS/pull/59114) | Ej tillämpligt |
+| Rätta återgivningen av riktningssymboler för linjer i etiketter och rensa upp koden för etikettåtergivning | [#59107](https://github.com/qgis/QGIS/issues/59107) | [PR #59114](https://github.com/qgis/QGIS/pull/59114) | Ej tillämpligt |
 | [gps] Tillåt avsändar-ID:n som inte börjar med 'G' | Rapporterat privat | [PR #59124](https://github.com/qgis/QGIS/pull/59124) | Ej tillämpligt |
 | Rätta osäker användning av QgsProject::instance från vektorlagerklasser | Ej rapporterat | [PR #59118](https://github.com/qgis/QGIS/pull/59118) | För riskabelt |
 | Uteslut endast exakta matchningar när tester utesluts | Ej rapporterat | [PR #59116](https://github.com/qgis/QGIS/pull/59116) | Ej tillämpligt |
@@ -700,7 +700,7 @@ Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/)
 | Visa begripliga varningar när QGIS byggts utan WebKit och layouter med HTML-objekt öppnas | [#58975](https://github.com/qgis/QGIS/issues/58975) | [PR #58997](https://github.com/qgis/QGIS/pull/58997) | Ej tillämpligt |
 | Rätta åtgärderna för att redigera, kopiera och klistra in symboler för lager med inverterad polygonåtergivare | [#55426](https://github.com/qgis/QGIS/issues/55426) | [PR #58967](https://github.com/qgis/QGIS/pull/58967) | [PR #59034](https://github.com/qgis/QGIS/pull/59034) |
 | Ett annat blandningsläge än standardläget bör tvinga fram rasteråtergivning av lagret | [#55629](https://github.com/qgis/QGIS/issues/55629) | [PR #58966](https://github.com/qgis/QGIS/pull/58966) | [PR #59036](https://github.com/qgis/QGIS/pull/59036) |
-| Återge huvudanteckningslagret endast i huvudkartvyn eller dockade kartvyer | [#58766](https://github.com/qgis/QGIS/issues/58766) | [PR #58964](https://github.com/qgis/QGIS/pull/58964) | Ej tillämpligt |
+| Återge det huvudsakliga anteckningslagret endast i den huvudsakliga kartytan eller i dockade kartvyer | [#58766](https://github.com/qgis/QGIS/issues/58766) | [PR #58964](https://github.com/qgis/QGIS/pull/58964) | Ej tillämpligt |
 | Skapa en ny primärnyckel när ett lager görs permanent om lageregenskapen är inställd | [#58942](https://github.com/qgis/QGIS/issues/58942) | [PR #58954](https://github.com/qgis/QGIS/pull/58954) | Ej tillämpligt |
 | QgsMapLayer::setDataSource kräver inte lagernamn eller dataleverantör | Ej rapporterat | [PR #58953](https://github.com/qgis/QGIS/pull/58953) | Ej tillämpligt |
 | Rätta inkompatibilitet mellan radbrytning och HTML-textformatering | Ej rapporterat | [PR #58952](https://github.com/qgis/QGIS/pull/58952) | Ej tillämpligt |
@@ -757,19 +757,19 @@ Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/)
 | --- | --- | --- | --- |
 | Avkortning av långa WKT-strängar för geometriparametrar vid användning av geometrikomponenten | Ej rapporterat | [PR #59209](https://github.com/qgis/QGIS/pull/59209) | Ej tillämpligt |
 | Installationen av teckensnittet Open Sans misslyckades | [#58988](https://github.com/qgis/QGIS/issues/58988) | [PR #59142](https://github.com/qgis/QGIS/pull/59142) | [PR #59152](https://github.com/qgis/QGIS/pull/59152) |
-| Utskriftslayout: Med en roterad karta låser aktivering av Styrs av atlas (atlasScalingMode = Auto som standard) layouthanteraren och skadar projektfilen | [#58245](https://github.com/qgis/QGIS/issues/58245) | [PR #58749](https://github.com/qgis/QGIS/pull/58749) | Ej tillämpligt |
+| Utskriftslayout: Med en roterad karta gör aktivering av Styrs av atlas (atlasScalingMode = Auto som standard) att layouthanteraren låser sig och projektfilen skadas | [#58245](https://github.com/qgis/QGIS/issues/58245) | [PR #58749](https://github.com/qgis/QGIS/pull/58749) | Ej tillämpligt |
 | Ytterligare NoData-värde sparas fel i rasterlagrets egenskaper | [#58293](https://github.com/qgis/QGIS/issues/58293) | [PR #58748](https://github.com/qgis/QGIS/pull/58748) | [PR #58751](https://github.com/qgis/QGIS/pull/58751) |
 | Kopiera inte en geometrikolumn från lager utan geometri | [#58725](https://github.com/qgis/QGIS/issues/58725) | [PR #58746](https://github.com/qgis/QGIS/pull/58746) | [PR #58752](https://github.com/qgis/QGIS/pull/58752) |
 | Attributtabell: krasch och konstigt beteende när ett fält saknar namn | [#58738](https://github.com/qgis/QGIS/issues/58738) | [PR #58745](https://github.com/qgis/QGIS/pull/58745) | [PR #58757](https://github.com/qgis/QGIS/pull/58757) |
-| Felaktig formatering av rullningslister i dialogrutan för insticksmodulhantering | Ej rapporterat | [PR #58713](https://github.com/qgis/QGIS/pull/58713) | [PR #58721](https://github.com/qgis/QGIS/pull/58721) |
+| Felaktig formatering av rullningslister i dialogrutan för insticksmodulshanteraren | Ej rapporterat | [PR #58713](https://github.com/qgis/QGIS/pull/58713) | [PR #58721](https://github.com/qgis/QGIS/pull/58721) |
 | Inställningarna för ”Uppdatera lager med intervall” sparas inte i QML | [#58656](https://github.com/qgis/QGIS/issues/58656) | [PR #58686](https://github.com/qgis/QGIS/pull/58686) | [PR #58714](https://github.com/qgis/QGIS/pull/58714) |
 | Knappen ”Lägg till post” svarar inte vid redigering av lager utan geometri | [#55092](https://github.com/qgis/QGIS/issues/55092) | [PR #58680](https://github.com/qgis/QGIS/pull/58680) | [PR #58710](https://github.com/qgis/QGIS/pull/58710) |
 | -- | [PR \#58747](https://github.com/qgis/QGIS/pull/58747) | -- | -- |
 | Algoritmer med en parameter för utdatakatalog kan inte köras om katalogen anges som ”Spara i tillfällig mapp” | [#58345](https://github.com/qgis/QGIS/issues/58345) | [PR #58619](https://github.com/qgis/QGIS/pull/58619) | [PR #58626](https://github.com/qgis/QGIS/pull/58626) |
 | Texten i meddelanderutan ”Installationen av teckensnittet misslyckades” är svårläst i temat Night Mapping | [#57290](https://github.com/qgis/QGIS/issues/57290) | [PR #58618](https://github.com/qgis/QGIS/pull/58618) | [PR #58628](https://github.com/qgis/QGIS/pull/58628) |
-| Insticksmodulhanteraren ser dålig ut med mörka teman | Ej rapporterat | [PR #58606](https://github.com/qgis/QGIS/pull/58606) |  |
+| Insticksmodulshanteraren ser dålig ut med mörka teman | Ej rapporterat | [PR #58606](https://github.com/qgis/QGIS/pull/58606) |  |
 | Dekorationerna är för små när bilder från tidskontrollen exporteras på Mac | [#58469](https://github.com/qgis/QGIS/issues/58469) | [PR #58605](https://github.com/qgis/QGIS/pull/58605) | [PR #58613](https://github.com/qgis/QGIS/pull/58613) |
-| Ett lager med datadefinierad symbolik visas inte när QGIS öppnas | [#58508](https://github.com/qgis/QGIS/issues/58508) | [PR #58603](https://github.com/qgis/QGIS/pull/58603) | [PR #58615](https://github.com/qgis/QGIS/pull/58615) |
+| Ett lager med datadefinierad symbologi visas inte när QGIS öppnas | [#58508](https://github.com/qgis/QGIS/issues/58508) | [PR #58603](https://github.com/qgis/QGIS/pull/58603) | [PR #58615](https://github.com/qgis/QGIS/pull/58615) |
 | QGIS (3.38.1) kraschar när lageretiketter visas. QGIS avslutades av signal 11. | [#58570](https://github.com/qgis/QGIS/issues/58570) | [PR #58602](https://github.com/qgis/QGIS/pull/58602) | Ej tillämpligt |
 | Rätta återgivningen av förhandsvisningen av XYZ-lager med känd platt-DPI i layoutens kartobjekt | Ej rapporterat | [PR #58543](https://github.com/qgis/QGIS/pull/58543) | [PR #58566](https://github.com/qgis/QGIS/pull/58566) |
 
@@ -788,7 +788,7 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 ### Funktion: Felrättningar av Germán Carrillo (OPENGIS)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Incheckning för återportering till 3.34 (GitHub) |
 | --- | --- | --- | --- |
-| Inkonsistent skalberoende synlighet vid skalintervallens gränser (symbolik, etikettering, diagram) | [#58150](https://github.com/qgis/QGIS/issues/58150) <br> [#42443](https://github.com/qgis/QGIS/issues/42443) | [PR #58968](https://github.com/qgis/QGIS/pull/58968) <br> [PR #59022](https://github.com/qgis/QGIS/pull/59022) | Ej tillämpligt |
+| Inkonsistent skalberoende synlighet vid skalintervallens gränser (symbolisering, etikettering, diagram) | [#58150](https://github.com/qgis/QGIS/issues/58150) <br> [#42443](https://github.com/qgis/QGIS/issues/42443) | [PR #58968](https://github.com/qgis/QGIS/pull/58968) <br> [PR #59022](https://github.com/qgis/QGIS/pull/59022) | Ej tillämpligt |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 

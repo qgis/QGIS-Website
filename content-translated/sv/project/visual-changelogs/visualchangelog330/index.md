@@ -221,7 +221,7 @@ Funktionen finansierades av [3liz](https://3liz.com)
 
 Funktionen utvecklades av [rldhont](https://github.com/rldhont)
 ### Funktion: Lägg till ett alternativ för att logga GPS-punkter och spår direkt till en GeoPackage- eller SpatiaLite-databas
-När åtgärden \"Log to Geopackage/Spatialite\" aktiveras i GPS-verktygsfältets inställningar uppmanas användaren att välja en befintlig GPKG- eller SpatiaLite-fil eller ange ett nytt filnamn. Tabellerna \"gps_points\" och \"gps_tracks\" skapas i filen med en fördefinierad struktur.
+När åtgärden ”Log to Geopackage/Spatialite” aktiveras i GPS-verktygsfältets inställningar uppmanas användaren att välja en befintlig GPKG- eller SpatiaLite-fil eller ange ett nytt filnamn. Tabellerna ”gps_points” och ”gps_tracks” skapas i filen med en fördefinierad struktur.
 
 Alla inkommande GPS-meddelanden loggas till lagret gps_points tillsammans med GPS-uppgifter om hastighet, bäring, höjd och noggrannhet.
 
@@ -245,7 +245,7 @@ En stor del av funktionaliteten från [Python-insticksmodulen RAT](https://githu
 - **Automatisk rasterstil**: Om en RAT finns när ett raster läggs till i projektet och innehåller stilinformation tillämpar QGIS som standard motsvarande stilar på rasterlagret. Automatisk inläsning fungerar både för inbäddade RAT och för separata VAT.DBF-filer med samma basnamn som rastret.
 - **Omklassificering med RAT**: Ett raster kan omklassificeras genom att välja en annan kolumn
 - **Identifiering med RAT**: Värden från RAT-raden som motsvarar det aktuella pixelvärdet visas i kartverktyget för identifiering
-- **RAT-egenskaper**: En ny flik, \"Attribute Table\", finns i rasterlagrets egenskapsfönster
+- **RAT-egenskaper**: En ny flik, ”Attribute Table”, finns i rasterlagrets egenskapsfönster
 - **Redigering av RAT**: Grundläggande redigering av RAT stöds
 - **Skapa RAT från aktuell klassificering**: RAT kan skapas från befintliga stilar med palett eller enfärgsbands pseudofärger
 
@@ -360,7 +360,7 @@ Många bearbetningsalgoritmer stödde datadefinierade parametervärden, men dess
 
 En ny syntax gör det nu möjligt att ange datadefinierade parametervärden när qgis_process körs. När algoritminställningar kopieras från QGIS hanteras också datadefinierade värden korrekt.
 
-Kommandoradsargument anges med prefixet `expression:` i en omsluten sträng, medan JSON-definitionen använder ett uttrycksobjekt med typdefinitionen `data_defined`. Specialtecken i uttrycket måste skrivas med de escape-sekvenser som gäller i sammanhanget.
+Kommandoradsargument anges med prefixet `expression:` i en sträng, medan JSON-definitionen använder ett uttrycksobjekt med typdefinitionen `data_defined`. Specialtecken i uttrycket måste skrivas med de escape-sekvenser som gäller i sammanhanget.
 
 För uttrycket `@variable*"field_name"*to_int('2')/100` ser kommandoradssyntaxen i följande exempel ut så här:
 
@@ -474,7 +474,7 @@ Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Stöd för molnlagring via S3
 S3-kompatibel molnlagring, till exempel AWS S3 och MinIO, stöds nu för åtkomst till och lagring av externa filer. Funktionen är tillgänglig i gränssnittet för extern lagring av bilagor i molnet.
 
-En ny autentiseringsmetod i QGIS, \"AWS S3\", stöder anslutning till tjänster som använder S3-protokollet.
+En ny autentiseringsmetod i QGIS, ”AWS S3”, stöder anslutning till tjänster som använder S3-protokollet.
 
 Funktionen finansierades av Métropole Grand Lyon
 
@@ -659,7 +659,7 @@ Funktionen utvecklades av [Jean Felder](https://oslandia.com/)
 ### Funktion: Felrättningar av Jacky Volpes
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| Ikonen \"Save style\" saknas i panelen för lagerstilar | [#51515](https://github.com/qgis/QGIS/issues/51515) | [PR #52037](https://github.com/qgis/QGIS/pull/52037) | Riskabelt? |
+| Ikonen ”Spara stil…” saknas i panelen för lagerstilar | [#51515](https://github.com/qgis/QGIS/issues/51515) | [PR #52037](https://github.com/qgis/QGIS/pull/52037) | Riskabelt? |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -672,7 +672,7 @@ Funktionen utvecklades av [Jacky Volpes](https://oslandia.com/)
 | Krasch vid försök att dela en linje med en punkt | [#51501](https://github.com/qgis/QGIS/issues/51501) | [PR #51797](https://github.com/qgis/QGIS/pull/51797) | [PR #51951](https://github.com/qgis/QGIS/pull/51951) |
 | QGIS 3.26 kraschar när \"split with line\" utförs. | [#50948](https://github.com/qgis/QGIS/issues/50948) | [PR #51797](https://github.com/qgis/QGIS/pull/51797) | [PR #51951](https://github.com/qgis/QGIS/pull/51951) |
 | Det går inte att dela en linjegeometri vid en hörnpunkt om geometrin har Z-dimension | [#49403](https://github.com/qgis/QGIS/issues/49403) | [PR #51797](https://github.com/qgis/QGIS/pull/51797) | [PR #51951](https://github.com/qgis/QGIS/pull/51951) |
-| Den nuvarande funktionen för att klistra in stilar i flera lager fungerar inte med menykommandot \"Layer / Paste Style\". | [#25214](https://github.com/qgis/QGIS/issues/25214) | [PR #51799](https://github.com/qgis/QGIS/pull/51799) |  |
+| Den nuvarande funktionen för att klistra in stilar i flera lager fungerar inte med menykommandot ”Lager / Klistra in stil”. | [#25214](https://github.com/qgis/QGIS/issues/25214) | [PR #51799](https://github.com/qgis/QGIS/pull/51799) |  |
 | Kopiera attribut/kopiera objektattribut returnerar inget värde om värdet är en URI | [#26899](https://github.com/qgis/QGIS/issues/26899) | [PR #51803](https://github.com/qgis/QGIS/pull/51803) |  |
 | Verktyget Dela försöker dela även när inga punkter har digitaliserats | Inte rapporterat | [PR #51831](https://github.com/qgis/QGIS/pull/51831) | [PR #51955](https://github.com/qgis/QGIS/pull/51955) |
 
@@ -705,14 +705,14 @@ Funktionen utvecklades av [Stefanos Natsis](https://www.lutraconsulting.co.uk/)
 | \[Layouter\] Använd tydligare talformat för dynamiska kartskaleetiketter | [#51764](https://github.com/qgis/QGIS/issues/51764) | [PR #51768](https://github.com/qgis/QGIS/pull/51768) | Inte möjligt |
 | Tillåt åter att format_number utelämnar gruppavgränsare | Ej rapporterat | [PR #51761](https://github.com/qgis/QGIS/pull/51761) | [PR #51763](https://github.com/qgis/QGIS/pull/51763) |
 | Kom ihåg om grupprutan för vektorlagerrenderaren är hopfälld | Ej rapporterat | [PR #51719](https://github.com/qgis/QGIS/pull/51719) | Inte lämpligt |
-| När återgivning av lager som en grupp avmarkeras, se till att underordnade lager saknar blandningslägen för klippning | [#51358](https://github.com/qgis/QGIS/issues/51358) | [PR #51707](https://github.com/qgis/QGIS/pull/51707) | För ingripande |
+| När alternativet att återge lager som en grupp avmarkeras, se till att underordnade lager saknar blandningslägen för klippning | [#51358](https://github.com/qgis/QGIS/issues/51358) | [PR #51707](https://github.com/qgis/QGIS/pull/51707) | För ingripande |
 | Rätta felaktig georeferering av bilder | [#51699](https://github.com/qgis/QGIS/issues/51699) | [PR #51705](https://github.com/qgis/QGIS/pull/51705) | [PR #51736](https://github.com/qgis/QGIS/pull/51736) |
 | Rätta en krasch när verktygstips för ogiltiga lager visas | Ej rapporterat | [PR #51703](https://github.com/qgis/QGIS/pull/51703) | [PR #51708](https://github.com/qgis/QGIS/pull/51708) |
 | Rätta att karttips inte visas för vektorlager där alternativet för HTML-karttips inte används | Ej rapporterat | [PR #51702](https://github.com/qgis/QGIS/pull/51702) | Opåverkat |
 | Rätta skapandet av GeoPDF med exporterade teman som innehåller snedstreck | [#51480](https://github.com/qgis/QGIS/issues/51480) | [PR #51633](https://github.com/qgis/QGIS/pull/51633) | [PR #51677](https://github.com/qgis/QGIS/pull/51677) |
 | Undvik att upprepa träfftestet för symboler för ändringar i teckenförklaringen som inte påverkar vilka symboler som visas på kartan | [#51455](https://github.com/qgis/QGIS/issues/51455) | [PR #51681](https://github.com/qgis/QGIS/pull/51681) | [PR #51738](https://github.com/qgis/QGIS/pull/51738) |
 | Optimera beräkningarna för filtrering av teckenförklaringen efter karta eller uttryck | [#51233](https://github.com/qgis/QGIS/issues/51233) | [PR #51675](https://github.com/qgis/QGIS/pull/51675) | För riskabelt |
-| \[Georefererare\] Rätta att varningen om saknat utdatafilnamn inte visas i alla situationer | Ej rapporterat | [PR #51673](https://github.com/qgis/QGIS/pull/51673) | [PR #51739](https://github.com/qgis/QGIS/pull/51739) |
+| [Georefererare] Rätta att varningen om saknat utdatafilnamn inte visas i alla situationer | Ej rapporterat | [PR #51673](https://github.com/qgis/QGIS/pull/51673) | [PR #51739](https://github.com/qgis/QGIS/pull/51739) |
 | Se till att användning av variablerna \@geometry/@feature utlöser hämtning av geometri vid uttrycksberäkning | [#50791](https://github.com/qgis/QGIS/issues/50791) | [PR #51655](https://github.com/qgis/QGIS/pull/51655) | [PR #51678](https://github.com/qgis/QGIS/pull/51678) |
 | Rätta genereringen av rasterhöjdprofiler för exakt horisontella eller vertikala linjer | [#51196](https://github.com/qgis/QGIS/issues/51196) | [PR #51637](https://github.com/qgis/QGIS/pull/51637) | [PR #52072](https://github.com/qgis/QGIS/pull/52072) |
 | Procentkoda textvärden när fält skapas eller uppdateras i ArcGIS-objekttjänster | [#51509](https://github.com/qgis/QGIS/issues/51509) | [PR #51636](https://github.com/qgis/QGIS/pull/51636) | [PR #51654](https://github.com/qgis/QGIS/pull/51654) |

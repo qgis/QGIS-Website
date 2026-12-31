@@ -5,7 +5,7 @@ draft: 'true'
 # Arbeta med QGIS i Jalis­cos geografiska datainfrastruktur i Mexiko
 Instituto de Información Territorial del Estado de Jalisco är en myndighet som grundades 1998 för att dela geografisk information mellan myndigheterna i Jalisco i Mexiko.
 
-![Utforska data med den virtuella visaren](./images/mexico_jalisco1.jpg){.align-right}
+![Utforska data med webbvisaren](./images/mexico_jalisco1.jpg){.align-right}
 
 Under årens lopp har institutet samlat stora mängder information i bland annat SHP-, DWG-, DXF-, GeoTIFF- och ECW-format. Vi ville göra all information tillgänglig och organiserad i ett gemensamt format för att kunna tillhandahålla och visa den via internet.
 

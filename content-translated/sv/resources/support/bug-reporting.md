@@ -25,7 +25,7 @@ Varje del av QGIS-projektet har en särskild plats för att rapportera, hantera 
 | QGIS Feed-webbplats (https://feed.qgis.org) | https://github.com/qgis/qgis-feed/issues |
 | Externa insticksmoduler | Arkivet som författaren anger i beskrivningen av insticksmodulen |
 
-För hjälp och frågor, kontakta oss via [e-postlistorna]({{< ref "community/organisation/mailinglists" >}}).
+Kontakta oss via [e-postlistorna]({{< ref "community/organisation/mailinglists" >}}) om du har frågor eller behöver hjälp.
 ## Rapportera fel i QGIS-programmen
 Ärenden för QGIS-programmen (QGIS Desktop och QGIS Server) finns på [GitHub](https://github.com/qgis/QGIS/issues). För att skicka in eller kommentera en rapport måste du registrera dig och logga in.
 ### Innan du rapporterar ett ärende

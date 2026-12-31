@@ -55,7 +55,7 @@ Funktionen finansierades av SevenCs GmbH
 
 Funktionen utvecklades av [Nyall Dawson (North Road Consulting)](https://north-road.com)
 ### Funktion: Markera objekt utifrån uttrycksbaserade symboler
-Åtgärden ”Välj objekt” har lagts till i snabbmenyn för symbolklasser i teckenförklaringen. Den gör det snabbt att välja alla objekt i ett lager som matchar symbolklassen i kategoriserade, graderade och regelbaserade återgivare.
+Åtgärden ”Välj objekt” har lagts till i snabbmenyn för symbolklasser i teckenförklaringen. Den gör det möjligt att snabbt att välja alla objekt i ett lager som matchar symbolklassen i kategoriserade, graderade och regelbaserade återgivare.
 
 ![bild5](images/entries/965a5e626ced053fd00fc33288c17330b7f920a0.gif)
 
@@ -540,7 +540,7 @@ Funktionen utvecklades av [Nyall Dawson (North Road Consulting)](https://north-r
 ### Funktion: Lägg till alternativet ”Hoppa över” för egna miljövariabler
 I Inställningar \--> Alternativ \--> Miljö kan en viss användarprofil ändra systemets miljövariabler för ökad flexibilitet.
 
-Funktionen hade alternativen ”Skriv över”, ”Om odefinierad”, ”Avaktivera”, ”Lägg till före” och ”Lägg till efter”. De kan användas för allt från att konfigurera autentiseringsuppgifter till att utöka PATH-variabler.
+Funktionen hade alternativen ”Skriv över”, ”Om odefinierad”, ”Avdefiniera”, ”Lägg till före” och ”Lägg till efter”. De kan användas för allt från att konfigurera autentiseringsuppgifter till att utöka PATH-variabler.
 
 Det nya alternativet ”Hoppa över” gör det möjligt att ignorera värden från ett befintligt fält utan att förlora de sparade värdena eller behöva ta bort dem från inställningarna.
 
@@ -573,7 +573,7 @@ Interaktiv navigering på plottytan stöds via vanliga kortkommandon för panore
 - Mittenknappen på musen: Panorera
 - Blanksteg: Panorera
 - Ctrl + blanksteg: Zooma
-- Ctrl + mushjul: Finzooma
+- Ctrl + mushjul: Finjustera zoomningen
 
 Kortkommandon kan flytta höjdprofilkurvan åt vänster och höger så att du kan föra den över kartans ram och hitta den bästa profillinjen. Stegavståndet motsvarar diagrammets toleransavstånd, så att varje steg visar en annan uppsättning punkt- och punktmolnsobjekt i diagrammet.
 

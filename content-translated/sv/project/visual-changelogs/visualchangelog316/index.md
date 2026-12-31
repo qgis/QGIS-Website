@@ -60,7 +60,7 @@ Logiken för XY-strängen är följande:
 Den här funktionen utvecklades av [Mathieu Pellerin](https://api.github.com/users/nirvn)
 ## Användargränssnitt
 ### Lägg till en snabbmeny på kartduken
-Kartvyn har nu en snabbmeny som öppnas med högerklick. Som standard skapas alternativet ”Kopiera koordinat”, som infördes i QGIS 3.14. Avsikten är att utöka funktionen så att fler möjligheter blir tillgängliga i ett rumsligt sammanhang.
+Kartvyn har nu en snabbmeny som öppnas med högerklick. Som standard visas alternativet ”Kopiera koordinat”, som infördes i QGIS 3.14. Avsikten är att utöka funktionen så att fler möjligheter blir tillgängliga i ett rumsligt sammanhang.
 
 ![bild4](images/entries/f6e3ce9dca04583c9fa791204fe7e1a3c49c61d0.webp)
 
@@ -581,7 +581,7 @@ Vi har lagt till rasteranalysalgoritmen **Cellstatistik**. Den beräknar statist
 - Majoritet (vanligaste värdet)
 - Minoritet (ovanligaste värdet)
 - Variationsbredd (max − min)
-- Variationsrikedom (antal unika värden)
+- Antal unika värden
 
 ![bild49](images/entries/fca13f48b118ed13ebe84191a226ca0e20c37bfa.webp)
 
@@ -733,7 +733,7 @@ Den nya miljövariabeln `QGIS_SERVER_DISABLE_GETPRINT` i QGIS Server förhindrar
 Den här funktionen finansierades av [Ifremer](https://wwz.ifremer.fr)
 
 Den här funktionen utvecklades av [3Liz](https://www.3liz.com)
-### Miljövariabel för att lita på lagermetadata i serverinställningarna
+### Miljövariabel för att åsidosätta tilliten till lagermetadata i serverinställningarna
 Förtroende för lagermetadata kan anges på projektnivå. En ny flagga för projektinläsning har lagts till som gör det möjligt att tvinga fram detta förtroende.
 
 För QGIS Server kan alternativet för tillförlitliga lagermetadata åsidosättas med miljövariabeln `QGIS_SERVER_TRUST_LAYER_METADATA`.
@@ -914,7 +914,7 @@ Funktionen utvecklades av [Matthias Kuhn](https://www.opengis.ch/)
 | När ett lager bäddas in följer visningsuttrycket för en relationsreferens inte med | [#38422](https://github.com/qgis/QGIS/issues/38422) | Stängd (Funktionsbegäran) |  |
 | Kortkommandot Ctrl+C kopierar bara den första cellen, inte hela raden | [#37503](https://github.com/qgis/QGIS/issues/37503) | [PR #38810](https://github.com/qgis/QGIS/pull/38810) |  |
 | Om kortkommandot anges för kopiering av objekt slutar Ctrl+C att fungera | [#37401](https://github.com/qgis/QGIS/issues/37401) | Dubblett #37503 |  |
-| Ordna kolumner fungerar inte om tabellen är tom | [#38653](https://github.com/qgis/QGIS/issues/38653) | Uppströms (Qt) |  |
+| Ordna kolumner fungerar inte om tabellen är tom | [#38653](https://github.com/qgis/QGIS/issues/38653) | I underliggande projekt (Qt) |  |
 | Kopiering och inklistring av stil för formulär ignorerar redigeringswidgetens typ | [#37702](https://github.com/qgis/QGIS/issues/37702) | [PR #38836](https://github.com/qgis/QGIS/pull/38836) |  |
 | Behåll ordningen vid dragning och släpp av flera widgetar | [#37038](https://github.com/qgis/QGIS/issues/37038) | [PR #38844](https://github.com/qgis/QGIS/pull/38844) | [PR #39239](https://github.com/qgis/QGIS/pull/39239) |
 | QGIS kraschar när QgsAnnotation tas bort i Python | [#36098](https://github.com/qgis/QGIS/issues/36098) | Återkoppling |  |
@@ -965,7 +965,7 @@ Den här funktionen utvecklades av [Olivier Dalang](https://www.opengis.ch/)
 | Förbättra standardbelysningen i 3D-scener | Inte rapporterat | [Ändring 350bc602e0ecd0f93dc2cc90ab34ce09993a687b](https://github.com/qgis/QGIS/commit/350bc602e0ecd0f93dc2cc90ab34ce09993a687b) | Ej tillämpligt |
 | Tillåt konvertering av QgsFeatureStoreList-resultat till Python-objekt | [#39479](https://github.com/qgis/QGIS/issues/39479) | [Ändring 49c508921d7ccb59b1f1abaff4f890456cca1455](https://github.com/qgis/QGIS/commit/49c508921d7ccb59b1f1abaff4f890456cca1455) | För riskabelt |
 | Åtgärdar felaktig symbolförhandsvisning vid förskjutning av punktsymboler | Inte rapporterat | [Ändring 62409b92ce20a84dd92188cf42a98d7cdc0b08c3](https://github.com/qgis/QGIS/commit/62409b92ce20a84dd92188cf42a98d7cdc0b08c3) | Ej tillämpligt |
-| Använd klick-klick-beteende för verktygen för rotation och förskjutning av markörer | Inte rapporterat | [Ändring 00a3a6b8057f96dfa6c37943427a276cd3a5065d](https://github.com/qgis/QGIS/commit/00a3a6b8057f96dfa6c37943427a276cd3a5065d) | Ej tillämpligt |
+| Använd två klick i verktygen för rotation och förskjutning av markörer | Inte rapporterat | [Ändring 00a3a6b8057f96dfa6c37943427a276cd3a5065d](https://github.com/qgis/QGIS/commit/00a3a6b8057f96dfa6c37943427a276cd3a5065d) | Ej tillämpligt |
 | Undvik att gränssnittet låser sig när ett lager har komplicerade åtgärder | Inte rapporterat | [Ändring 9aa805c15bb2cf8f9ba33fd2905f5784d6eb4668](https://github.com/qgis/QGIS/commit/9aa805c15bb2cf8f9ba33fd2905f5784d6eb4668) | För riskabelt |
 | Se till att verktyget för kartåtgärder använder visningsuttrycket, inte objektens råa id:n | Inte rapporterat | [Ändring e304d4d7e3eae0f48f336c7eb34542be6055df5d](https://github.com/qgis/QGIS/commit/e304d4d7e3eae0f48f336c7eb34542be6055df5d) | Låg prioritet |
 | Förbättra användarupplevelsen vid konfigurering av ljus i en 3D-scen och åtgärda det förvirrande gränssnittet | Inte rapporterat | [Ändring 3019b82100d4fc405f64cebcddf9aaae253c4293](https://github.com/qgis/QGIS/commit/3019b82100d4fc405f64cebcddf9aaae253c4293) | Ej tillämpligt |
@@ -983,10 +983,10 @@ Den här funktionen utvecklades av [Olivier Dalang](https://www.opengis.ch/)
 | Åtgärda att algoritmen Importera geotaggade foton tilldelar fel formulärwidgetar vid lagring i GPKG | Inte rapporterat | [Incheckning ff336ade18f4d6b307e4ed0e98fee77ee11a157c](https://github.com/qgis/QGIS/commit/ff336ade18f4d6b307e4ed0e98fee77ee11a157c) | [PR #39563](https://github.com/qgis/QGIS/pull/39563) |
 | [Bearbetning] Säkerställ att driverName skickas till QgsVectorLayerExporter så att GPKG-optimeringar kan användas vid sparande till GeoPackage | Inte rapporterat | [Incheckning 501c63feb3887e18da35188062546186d8a767ac](https://github.com/qgis/QGIS/commit/501c63feb3887e18da35188062546186d8a767ac) | För riskabelt |
 | Uppdatera strängar och gränssnitt för inställningen som åsidosätter lagrets referenssystem | [#32101](https://github.com/qgis/QGIS/issues/32101) | [Incheckning 06cfdd9563b15d8fbb27aee94b83d1b15773df77](https://github.com/qgis/QGIS/commit/06cfdd9563b15d8fbb27aee94b83d1b15773df77) | Ej tillämpligt |
-| Använd en riktig SQL-kodredigerare i filtrets förhandsvisningswidget för vektorlageregenskaper och visa inte filtret som avaktiverat | Inte rapporterat | [Incheckning 0f4270cfe600e77f09db7727bd3ba965be7acb0e](https://github.com/qgis/QGIS/commit/0f4270cfe600e77f09db7727bd3ba965be7acb0e) | Ej tillämpligt |
+| Använd en riktig SQL-kodredigerare i filtrets förhandsvisning i vektorlagrets egenskaper och visa inte filtret som avaktiverat | Inte rapporterat | [Incheckning 0f4270cfe600e77f09db7727bd3ba965be7acb0e](https://github.com/qgis/QGIS/commit/0f4270cfe600e77f09db7727bd3ba965be7acb0e) | Ej tillämpligt |
 | Åtgärda visningen av booleska literaler i dox/PyQGIS-dokumentationen | Inte rapporterat | [Incheckning 746ee315bd0a4140f6e84617d547cc89103f79aa](https://github.com/qgis/QGIS/commit/746ee315bd0a4140f6e84617d547cc89103f79aa) | Ej tillämpligt |
 | Påskynda QGIS geometrivalidering | Inte rapporterat | [Incheckning 2a15c3b0a4a631db1b55ac7e46256fdbd89949f9](https://github.com/qgis/QGIS/commit/2a15c3b0a4a631db1b55ac7e46256fdbd89949f9) | För riskabelt |
-| [Bearbetning] Kasta korrekt bort fid-fältvärden när algoritmer med flaggan RegeneratePrimaryKey körs på plats | [#37761](https://github.com/qgis/QGIS/issues/37761), [#33816](https://github.com/qgis/QGIS/issues/33816) | [Incheckning db7b97705967041d4eaca7e7f69cbf49f5692aef](https://github.com/qgis/QGIS/commit/db7b97705967041d4eaca7e7f69cbf49f5692aef) | För riskabelt |
+| [Bearbetning] Ignorera fid-fältvärden korrekt när algoritmer med flaggan RegeneratePrimaryKey körs på plats | [#37761](https://github.com/qgis/QGIS/issues/37761), [#33816](https://github.com/qgis/QGIS/issues/33816) | [Incheckning db7b97705967041d4eaca7e7f69cbf49f5692aef](https://github.com/qgis/QGIS/commit/db7b97705967041d4eaca7e7f69cbf49f5692aef) | För riskabelt |
 | [Bearbetning] Ange även lagernamnet när ett objekt rapporteras som ogiltigt | [#26664](https://github.com/qgis/QGIS/issues/26664) | [Incheckning a53bb3d49b59a3f814d862f30202ff156f74d6bc](https://github.com/qgis/QGIS/commit/a53bb3d49b59a3f814d862f30202ff156f74d6bc) | För riskabelt |
 | Tillåt att XLS-, ODS-, GPX- och PDF-filer expanderas i QGIS webbläsarpanel så att lagerkällor kan repareras för dessa filtyper | Inte rapporterat | [Incheckning 252976b739527e213f5d1c8c98a345911dfeab32](https://github.com/qgis/QGIS/commit/252976b739527e213f5d1c8c98a345911dfeab32) | Ej tillämpligt |
 | [Bearbetning] Åtgärdar att algoritmen ”Dela med linjer” kan fastna i en oändlig loop | Inte rapporterat | [Incheckning 05645b320d8547f50a308843e961e343c383036d](https://github.com/qgis/QGIS/commit/05645b320d8547f50a308843e961e343c383036d) | För riskabelt |

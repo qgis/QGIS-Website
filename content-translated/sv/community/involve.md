@@ -116,7 +116,7 @@ Vill du skapa en egen? Läs hur du kommer igång!
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### Utveckla QGIS Core
-QGIS Core består av bibliotek för att bygga anpassade program via ett robust API. Det innehåller även skrivbordsprogrammet.
+QGIS Core består av bibliotek för att bygga anpassade program via ett robust API. Det innehåller även skrivbords- och serverprogram som visar bibliotekens funktioner och erbjuder ett användarvänligt gränssnitt 
 
 [Krav på bidragsgivare]({{< ref "resources/support/contributors-requirements" >}})
 

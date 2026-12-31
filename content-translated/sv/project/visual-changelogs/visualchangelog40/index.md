@@ -58,7 +58,7 @@ Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ### Funktion: Kartverktyg för att redigera tomma segment
 Ett nytt kartverktyg för att redigera tomma segment har lagts till enligt [QEP \#345](https://github.com/qgis/QGIS-Enhancement-Proposals/pull/345)<br />Det gör det möjligt att definiera tomma segment per objekt utifrån en mallbaserad linjesymbolik och hindrar streck eller markörer från att ritas i dessa segment.<br />Segmenten lagras i en datadefinierad egenskap (ett datafält eller ett fält i hjälplagringen). Verktyget låter dig:
 - Klicka nära linjen för att börja skapa ett segment och klicka igen för att avsluta redigeringen
-- Välja ett segment och trycka på Delete för att ta bort det
+- Markera ett segment och tryck på Delete för att ta bort det
 - Dra början eller slutet av ett befintligt segment längs linjen för att förkorta eller förlänga det
 
 <img src="images/entries/05d17bd62aaa441e7756a5bf5970d4ddc90760da" class="img-responsive img-rounded" />
@@ -260,7 +260,7 @@ Algoritmen Skapa virtuellt punktmoln (VPC) varnar nu om LAS- eller LAZ-filer anv
 Funktionen finansierades av [Danish Agency for Climate Data](https://www.klimadatastyrelsen.dk/)
 
 Funktionen utvecklades av [Jan Caha (Lutra Consulting)](https://github.com/JanCaha)
-### Funktion: Ny Processing-algoritm för att jämföra punktmoln (M3C2)
+### Funktion: Ny bearbetningsalgoritm: Jämför punktmoln (M3C2)
 En ny algoritm för att jämföra två punktmolnslager finns nu tillgänglig.<br />M3C2 (Multiscale Model to Model Cloud Comparison) beräknar avstånd mellan två 3D-punktmoln längs lokalt uppskattade ytnormaler, i stället för i en fast projektionsriktning. Den arbetar i flera skalor för att robust uppskatta både ytans riktning och det teckenbestämda avståndet. Den passar därför för att upptäcka förändringar på komplexa 3D-ytor som klippväggar eller flodbankar.<br />Obs! Algoritmen använder `filters.m3c2` från PDAL och fungerar bara om QGIS-installationen innehåller PDAL version \>2.10.
 
 <img src="images/entries/d9a6459aac43a28b79857ac0c6a48870abbe1681.png" class="img-responsive img-rounded" />
@@ -292,19 +292,19 @@ Det går nu att redigera punktmolnsdata i virtuella punktmoln (VPC). Det kräver
 Funktionen finansierades av [Danish Agency for Climate Data](https://www.klimadatastyrelsen.dk/)
 
 Funktionen utvecklades av [Dominik Cindric (Lutra Consulting)](https://github.com/ViperMiniQ)
-### Funktion: Ny Processing-algoritm: Höjd över mark
+### Funktion: Ny bearbetningsalgoritm: Höjd över mark
 Algoritmen ”Höjd över mark” beräknar varje punkts lodräta avstånd från en uppskattad markyta. Det är viktigt för att normalisera höjddata över varierande terräng och användbart för exempelvis beräkning av byggnads- eller vegetationshöjd.<br />Algoritmen returnerar samma punktmoln med ett nytt attribut, ”HeightAboveGround”, som innehåller den beräknade höjden. Användaren kan även ersätta punkternas Z-värden med den beräknade höjden över mark, vilket kan vara användbart för 3D-visualisering eller fortsatt bearbetning.<br />Algoritmen finns i två varianter. Den grundläggande uppskattar markytan från ett antal närliggande markpunkter. Den andra triangulerar markpunkterna och uppskattar höjden utifrån dem.<br />Några punkter i indatapunktmolnet måste vara klassificerade som mark (classification=2).
 
 Funktionen finansierades av [QGIS 3D for Open Source Digital Twins (gräsrotsfinansieringskampanj)](https://www.lutraconsulting.co.uk/crowdfunding/qgis-3d-for-open-source-digital-twins)
 
 Funktionen utvecklades av [Jan Caha (Lutra Consulting)](https://github.com/JanCaha)
-### Funktion: Ny Processing-algoritm: Klassificera markpunkter
+### Funktion: Ny bearbetningsalgoritm: Klassificera markpunkter
 Algoritmen klassificerar markpunkter med Simple Morphological Filter (SMRF).<br />SMRF använder successiva morfologiska operationer för att skilja markpunkter från andra punkter, som vegetation och byggnader, i lidar-punktmoln. Den utför upprepade öppningsoperationer med ökande fönsterstorlek i kombination med ett höjdtröskelvärde. Det gör den beräkningseffektiv och lämplig för att skapa digitala terrängmodeller av bar mark.
 
 Funktionen finansierades av [QGIS 3D for Open Source Digital Twins (gräsrotsfinansieringskampanj)](https://www.lutraconsulting.co.uk/crowdfunding/qgis-3d-for-open-source-digital-twins)
 
 Funktionen utvecklades av [Jan Caha (Lutra Consulting)](https://github.com/JanCaha)
-### Funktion: Ny Processing-algoritm: Filtrera brus
+### Funktion: Ny bearbetningsalgoritm: Filtrera brus
 Det finns två nya algoritmer för brusfiltrering av punktmoln, en statistisk och en radiebaserad.<br />Brusfiltreringsalgoritmer identifierar och tar bort avvikande punkter i ett punktmoln som orsakas av sensorfel, flervägsreflektioner eller atmosfäriska störningar. De analyserar varje punkts lokala omgivning och markerar punkter som avviker tydligt från den.
 
 Funktionen finansierades av [QGIS 3D for Open Source Digital Twins (gräsrotsfinansieringskampanj)](https://www.lutraconsulting.co.uk/crowdfunding/qgis-3d-for-open-source-digital-twins)
@@ -353,7 +353,7 @@ Funktionen finansierades av [City of Frankfurt – Stadtplanungsamt](https://www
 
 Funktionen utvecklades av [Mathieu Pellerin](https://opengis.ch)
 ### Funktion: Nytt diagram för cirkeldiagram
-Ett nytt cirkeldiagram har lagts till bland diagramtyperna i QGIS och dess layoutredigerare.
+En ny diagramtyp, cirkeldiagram, har lagts till i QGIS och dess layoutredigerare.
 
 <img src="images/entries/ae30dae66281636965dbff50915b96b6ecbabacc.png" class="img-responsive img-rounded" />
 
@@ -485,7 +485,7 @@ Observera att detta kräver GDAL \>= 3.13.0
 
 <img src="images/entries/60cec0aa212eb189e7749c242ba1ca49423ca845.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av [QGIS-DE – Anwendergruppe Deutschland e.V.](https://qgis.de/)
+Funktionen finansierades av [QGIS-DE - Anwendergruppe Deutschland e.V.](https://qgis.de/)
 
 Funktionen utvecklades av [Even Rouault](https://github.com/rouault)
 ### Funktion: Kopiera råa attributvärden
@@ -609,7 +609,7 @@ Gör det möjligt att tillämpa gaussisk oskärpa på ett rasterlager
 Funktionen finansierades av [North Road](https://north-road.com/)
 
 Funktionen utvecklades av [North Road](https://north-road.com/)
-### Funktion: Lägg till den inbyggda algoritmen total krökning från biblioteket för terränganalys
+### Funktion: Lägg till den inbyggda algoritmen för total krökning från biblioteket för terränganalys
 Algoritmen Total krökning läggs till i bearbetningsverktygen. Filtret har funnits i biblioteket för terränganalys i flera år och är nu tillgängligt i gränssnittet via bearbetningsverktygen tillsammans med övriga terränganalysfilter.
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
@@ -617,18 +617,18 @@ Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 Visa alternativen för NODATA i utdata och för skapande av raster i de inbyggda verktygen för rasterbaserad terränganalys (lutning, aspekt, reliefskuggning och ojämnhetsindex).
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
-### Funktion: Lägg till GDAL Processing-algoritmen Dataset Identification
+### Funktion: Lägg till GDAL-bearbetningsalgoritmen Dataset Identification
 Den nya algoritmen Data Identification gör det möjligt att automatiskt extrahera metadata med GDAL.<br />Algoritmen kräver GDAL \>= 3.13.0 eftersom den använder de nya möjligheterna i [gdal dataset identify](https://gdal.org/en/stable/programs/gdal_dataset_identify.html).
 
 <img src="images/entries/76dfc1189b899bedaa208692766fc765ccb76175.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av [QGIS-DE – Anwendergruppe Deutschland e.V.](https://qgis.de/)
+Funktionen finansierades av [QGIS-DE - Anwendergruppe Deutschland e.V.](https://qgis.de/)
 
 Funktionen utvecklades av [Even Rouault](https://github.com/rouault)
 ### Funktion: Ange rasterformat för utdata från Processing-algoritmer
 Funktionen gör det möjligt att ange rasterformat för utdata med GDAL:s konfigurationsflaggor, främst för att framtvinga export till Cloud Optimized GeoTIFF.<br />I tidigare versioner avgjordes utdataformatet av filändelsen. Det fungerar inte för COG eftersom både GDAL:s GTiff- och COG-drivrutiner använder `.tif/.tiff`. Nu går det att ange `-of COG` uttryckligen för att säkerställa COG-export.
 
-Funktionen finansierades av [QGIS-DE – Anwendergruppe Deutschland e.V.](https://qgis.de/)
+Funktionen finansierades av [QGIS-DE - Anwendergruppe Deutschland e.V.](https://qgis.de/)
 
 Funktionen utvecklades av [Even Rouault](https://github.com/rouault)
 ### Funktion: Visa antalet objekt som passerar genom modellen i modellredigeraren
@@ -760,7 +760,7 @@ Funktionen finansierades av [Lutra](https://www.lutraconsulting.co.uk/)
 
 Funktionen utvecklades av [North Road](https://north-road.com/)
 ### Funktion: Återge punktmoln som en sammanhängande höjdlinje
-QGIS profildiagram kan nu visa höjdprofilen för ett punktmolnslager som en sammanhängande höjdlinje i stället för enskilda punkter. Då kan punktmoln återges på liknande sätt som vektor- eller rasterlager. Användaren kan justera toleransen för att förbättra resultatet när för få punkter finns i vyn, utan att triangulera hela lagret
+QGIS profildiagram kan nu visa höjdprofilen för ett punktmolnslager som en sammanhängande höjdlinje i stället för enskilda punkter. Då kan punktmoln återges på liknande sätt som vektor- eller rasterlager. Användaren kan justera toleransen för att förbättra resultatet när för få punkter finns i vyn, utan att triangulera hela lagret.
 
 <img src="images/entries/ab52589956629cc34cb09bef22e63478a65a96bf.png" class="img-responsive img-rounded" />
 
@@ -810,7 +810,7 @@ Objekttjänster från OGC API for Features-källor som följer parametern `outpu
 
 <img src="images/entries/3f0add13c921416314030ca3f9ff12118dd288b2.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av [QGIS-DE – Anwendergruppe Deutschland e.V.](https://qgis.de/)
+Funktionen finansierades av [QGIS-DE - Anwendergruppe Deutschland e.V.](https://qgis.de/)
 
 Funktionen utvecklades av [Even Rouault](https://github.com/rouault)
 ### Funktion: Tillåt uppdatering och borttagning av fältdomäner i GPKG
@@ -867,7 +867,7 @@ Kan identifiera de format som servern faktiskt erbjuder och lagra dem i inställ
 
 <img src="images/entries/9736fdc6bcb34c3bbdf6d85cf3d9eaa567176313.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av [QGIS-DE – Anwendergruppe Deutschland e.V.](https://qgis.de/)
+Funktionen finansierades av [QGIS-DE - Anwendergruppe Deutschland e.V.](https://qgis.de/)
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## QGIS Server
@@ -888,7 +888,7 @@ OAPIF-tjänstens rotsökväg kan nu konfigureras med en ny serverinställning<br
 
 Ändra standardvärdet från ”/wfs3” till ”/ogcapi”.
 
-Funktionen finansierades av [QGIS-DE – Anwendergruppe Deutschland e.V.](https://qgis.de/)
+Funktionen finansierades av [QGIS-DE - Anwendergruppe Deutschland e.V.](https://qgis.de/)
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Programmerbarhet
@@ -896,7 +896,7 @@ Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 Klassen QgsGeometry har utökats med `area3D`, geometrins tredimensionella ytarea.
 - För Point och LineString är värdet alltid 0.
 - För Polygon är värdet den tredimensionella arean av ytterringen minus den tredimensionella arean av innerringarna.
-- För Polyhedral och TIN är det summan av de tredimensionella areorna för alla dess ytdelar.
+- För Polyhedral och TIN är värdet summan av de tredimensionella areorna för alla dess ytdelar.
 - För GeometryCollection är det summan av de tredimensionella areorna för alla dess geometrier.
 
 Funktionen utvecklades av [Jean Felder](https://github.com/ptitjano)
@@ -1069,14 +1069,14 @@ Funktionen utvecklades av [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 ### Funktion: Felrättningar av Till Frankenbach (OPENGIS)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| Tabbning till början av ett datum-/tidsfält med anpassat format i attributformuläret fungerar inte | [\#65022](https://github.com/qgis/QGIS/issues/65022) | [PR \#65023](https://github.com/qgis/QGIS/pull/65023) |  |
+| Det går inte att tabba till början av ett datum- eller tidsfält med anpassat format i attributformuläret | [\#65022](https://github.com/qgis/QGIS/issues/65022) | [PR \#65023](https://github.com/qgis/QGIS/pull/65023) |  |
 | Insticksmodulshanteraren visar ändringsloggen för den aktuella versionen även för insticksmoduler som kan uppgraderas | [\#64792](https://github.com/qgis/QGIS/issues/64792) | Återstår att ange |  |
 | QGIS begär inte standardstilen för ett WMS-lager när det ingår i en grupp eller behållare | [\#63754](https://github.com/qgis/QGIS/issues/63754) | [PR \#65081](https://github.com/qgis/QGIS/pull/65081) |  |
 | Flera problem med ett tidsberoende WMS-lager (bara en bild visas med tidsstyrenheten) I | [\#64099](https://github.com/qgis/QGIS/issues/64099) | [PR \#64925](https://github.com/qgis/QGIS/pull/64925) |  |
 | Flera problem med ett tidsberoende WMS-lager (bara en bild visas med tidsstyrenheten) II | [\#64099](https://github.com/qgis/QGIS/issues/64099) | [PR \#64863](https://github.com/qgis/QGIS/pull/64863) |  |
 | \[mvt\] WMS-rasterkällor fungerar inte | [\#61040](https://github.com/qgis/QGIS/issues/61040) | [PR \#65087](https://github.com/qgis/QGIS/pull/65087) |  |
 | Lägg till enhetstester för funktionen unzip i pyplugin-installationsprogrammet | Begärt i [PR \#65051](https://github.com/qgis/QGIS/pull/65051) | [PR \#65119](https://github.com/qgis/QGIS/pull/65119) |  |
-| Åtgärda valet av temporal resourceURL för WMTS-T-lager | [\#54043](https://github.com/qgis/QGIS/issues/54043) | [PR \#65190](https://github.com/qgis/QGIS/pull/65190) |  |
+| Åtgärda valet av tidsberoende resourceURL för WMTS-T-lager | [\#54043](https://github.com/qgis/QGIS/issues/54043) | [PR \#65190](https://github.com/qgis/QGIS/pull/65190) |  |
 | Välj det första avsnittet när QgsDateTimeEdit får fokus | [\#65022](https://github.com/qgis/QGIS/issues/65022) | [PR \#65023](https://github.com/qgis/QGIS/pull/65023) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)

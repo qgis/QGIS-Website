@@ -14,7 +14,7 @@ type: visual-changelog
 
 Releasedatum: 2025-06-20
 
-QGIS-projektet presenterar stolt QGIS 3.44, en milstolpe som avslutar QGIS 3-serien. Versionen ingår i ett växande ekosystem av fria och öppna geodataverktyg, bibliotek och gemenskapsstöd för användare världen över. QGIS 3.44 bygger vidare på tidigare utgåvor och ger alla användare en stabil och förfinad upplevelse när projektet övergår till det moderna ramverket Qt6 med den kommande [QGIS 4.0](https://blog.qgis.org/2025/04/17/qgis-is-moving-to-qt6-and-launching-qgis-4-0/) i oktober 2025.
+QGIS-projektet presenterar QGIS 3.44, en milstolpe som avslutar QGIS 3-serien. Versionen ingår i ett växande ekosystem av fria och öppna geodataverktyg, bibliotek och gemenskapsstöd för användare världen över. QGIS 3.44 bygger vidare på tidigare utgåvor och ger alla användare en stabil och välfungerande miljö när projektet övergår till det moderna ramverket Qt6 med den kommande [QGIS 4.0](https://blog.qgis.org/2025/04/17/qgis-is-moving-to-qt6-and-launching-qgis-4-0/) i oktober 2025.
 
 Som den sista funktionsutgåvan i QGIS 3.x-serien ger versionen en tillförlitlig miljö för befintliga arbetsflöden. Utvecklare av insticksmoduler kan vänta sig en smidig övergång, eftersom QGIS 4.0 behåller utfasade API:er för att minimera arbetet med kompatibilitet och låta ekosystemet utvecklas tillsammans med kärnprogrammet.
 
@@ -128,7 +128,7 @@ Funktionen utvecklades av Lutra Consulting och North Road
 ### Funktion: Uppdatera pdal_wrench till v1.2
 Det ger följande:
 - Förbättrat stöd för virtuella punktmoln (VPC) i bearbetningsalgoritmer
-- Möjlighet att skapa punktmoln i formatet Cloud Optimized Point Cloud (COPC) direkt för flera format
+- Möjlighet att direkt skapa punktmoln i formatet Cloud Optimized Point Cloud (COPC) från flera format
 
 Mer information om andra förbättringar finns i [ändringsloggen för pdal_wrench](https://github.com/PDAL/wrench/releases/tag/v1.2).
 
@@ -153,7 +153,7 @@ Det går nu att redigera punktmolnslager i 3D-kartvyerna. Användaren väljer vi
 Det finns flera kartverktyg för att välja punkter som ska redigeras:
 - Välj med polygon
 - Välj med pensel
-- Välj ovanför/under linje
+- Välj ovanför eller under en linje
 
 Användaren kan filtrera de redigerade punkterna med QGIS-uttryck så att attributvärdet bara ändras för vissa punkter.
 
@@ -310,7 +310,7 @@ I enlighet med [QEP 401](https://github.com/qgis/QGIS-Enhancement-Proposals/blob
 Detta har möjliggjort nya funktioner, bland annat att växla mellan fältnamn och fältalias i både panelen Tillgängliga widgetar och panelen Formulärlayout.
 
 Ytterligare förbättringar omfattar:
-- Föräldralösa fält markeras i formulärlayouten på samma sätt som brutna relationer.
+- Fält utan tillhörighet markeras i formulärlayouten, på samma sätt som brutna relationer.
 - Förbättringar av brutna relationer: relationsnamnen behålls när relationen fortfarande finns i relationshanteraren,
 
 <img src="images/entries/5501d969ec51c06d6ecf49c691c484bec4d08b33.gif" class="img-responsive img-rounded" />
@@ -560,9 +560,9 @@ Den här funktionen utvecklades av [Germán Carrillo](https://github.com/gacarri
 | \[Tester\] Åtgärda test_core_ogcutils i Qt 6 |  | [PR \#61876](https://github.com/qgis/QGIS/pull/61876) | Ej tillämpligt |
 | \[Tester\] Åtgärda PyQgsDelimitedTextProvider i Qt 6 |  | [PR \#61877](https://github.com/qgis/QGIS/pull/61877) | Ej tillämpligt |
 | \[Tester\] Åtgärda PyQgsSymbolLayerReadSld i Qt 6 |  | [PR \#61878](https://github.com/qgis/QGIS/pull/61878) | Ej tillämpligt |
-| Underliga inkluderingssökvägar med CMake-nyckelord | [\#61887](https://github.com/qgis/QGIS/issues/61887) | [PR \#61894](https://github.com/qgis/QGIS/pull/61894) | Ej tillämpligt |
+| Ovanliga inkluderingssökvägar med CMake-nyckelord | [\#61887](https://github.com/qgis/QGIS/issues/61887) | [PR \#61894](https://github.com/qgis/QGIS/pull/61894) | Ej tillämpligt |
 | QGIS Server anger inte längre EX_GeographicBoundingBox i GetProjectSettings för projekt med omvänd axelordning | [\#61999](https://github.com/qgis/QGIS/issues/61999) | [PR \#62002](https://github.com/qgis/QGIS/pull/62002) | [PR \#62036](https://github.com/qgis/QGIS/pull/62036) |
-| Spilhaus visas inte fullständigt i QGIS 3.42.1 | [\#61318](https://github.com/qgis/QGIS/issues/61318) | [PR \#62002](https://github.com/qgis/QGIS/pull/62002) | [PR \#62036](https://github.com/qgis/QGIS/pull/62036) |
+| Spilhaus visas inte i sin helhet i QGIS 3.42.1 | [\#61318](https://github.com/qgis/QGIS/issues/61318) | [PR \#62002](https://github.com/qgis/QGIS/pull/62002) | [PR \#62036](https://github.com/qgis/QGIS/pull/62036) |
 | Qt 6-tester: åtgärda PyQgsServerAccessControlWFSTransactional |  | [PR \#62034](https://github.com/qgis/QGIS/pull/62034) | Ej tillämpligt |
 | OAPIF: CQL-filteruttrycket för lagret används inte i begäran | [\#60092](https://github.com/qgis/QGIS/issues/60092) | [PR \#62156](https://github.com/qgis/QGIS/pull/62156) | [PR \#62186](https://github.com/qgis/QGIS/pull/62186) |
 
@@ -572,12 +572,12 @@ Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 ### Funktion: Felrättningar av Alessandro Pasotti (QCooperative)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.40 (GitHub) |
 | --- | --- | --- | --- |
-| QGIS Server – etikettbakgrunden blir genomskinlig beroende på lagrets transparens | [\#61801](https://github.com/qgis/QGIS/issues/61801) | Åtgärdas inte (inget fel) |  |
+| QGIS Server – etikettbakgrunden blir genomskinlig i takt med lagrets genomskinlighet | [\#61801](https://github.com/qgis/QGIS/issues/61801) | Åtgärdas inte (inget fel) |  |
 | Inkonsekvent innehåll i OpenAPI-specifikationen för OGC API | [\#61848](https://github.com/qgis/QGIS/issues/61848) | [PR \#61903](https://github.com/qgis/QGIS/pull/61903) | [PR \#61922](https://github.com/qgis/QGIS/pull/61922) |
 | QGIS Server listar inte ett lager i WMS GetCapabilities om en datumtransformation används | [\#61293](https://github.com/qgis/QGIS/issues/61293) | Återkoppling |  |
 | QGIS Server 3.40.4 – ogiltig cachestrategi | [\#60947](https://github.com/qgis/QGIS/issues/60947) | [PR \#61907](https://github.com/qgis/QGIS/pull/61907) | Ej tillämpligt |
 | Server LTR: OAPIF/WFS3 describe collections fungerar inte för ett tomt PostgreSQL-lager med SRID för en UTM-zon | [\#60686](https://github.com/qgis/QGIS/issues/60686) | Kan inte återskapas |  |
-| Felaktig återgivning för HIGHLIGHT_LABEL_ROTATION över 89° | [\#54598](https://github.com/qgis/QGIS/issues/54598) | Gammalt ärende: frågade den som rapporterat det och satte status till väntar på återkoppling |  |
+| Felaktig återgivning för HIGHLIGHT_LABEL_ROTATION över 89° | [\#54598](https://github.com/qgis/QGIS/issues/54598) | Gammalt ärende: bad den som rapporterat det om återkoppling och satte status till väntar på återkoppling |  |
 | Standardvärdet för CGIDIR i Unix är fel (bin bör vara libexec/cgi-bin eller åtminstone inte bin) | [\#54424](https://github.com/qgis/QGIS/issues/54424) | Gammalt ärende: bad om återkoppling |  |
 | Prestandaproblem vid redigering av stora PostGIS-lager. | [\#61879](https://github.com/qgis/QGIS/issues/61879) | Otillräcklig information: satte status till väntar på återkoppling och rekommenderade att anlita en konsult |  |
 | Den nya dialogrutan för HTTP-anslutningar (WMS med flera) är för hög | [\#61867](https://github.com/qgis/QGIS/issues/61867) | [PR \#61912](https://github.com/qgis/QGIS/pull/61912) | Inte kritiskt |
@@ -665,14 +665,14 @@ Funktionen utvecklades av [Alexander Bruy (QCooperative)](https://www.qcooperati
 | --- | --- | --- | --- |
 | Anslutningen till STAC-klienten misslyckas | [\#62232](https://github.com/qgis/QGIS/issues/62232) | [PR \#62258](https://github.com/qgis/QGIS/pull/62258) | Ej tillämpligt |
 | \[webbläsare\] Olämpliga menyer i snabbmenyn för Postgres-anslutningar | [\#62183](https://github.com/qgis/QGIS/issues/62183) | [PR \#62270](https://github.com/qgis/QGIS/pull/62270#discussion_r2149355232) | Ej tillämpligt |
-| QGIS master kraschar vid användning av verktyget för omformning av objekt | [\#55859](https://github.com/qgis/QGIS/issues/55859) | [PR \#62295](https://github.com/qgis/QGIS/pull/62295) | [PR \#62326](https://github.com/qgis/QGIS/pull/62326) |
+| QGIS i master-versionen kraschar vid användning av verktyget för omformning av objekt | [\#55859](https://github.com/qgis/QGIS/issues/55859) | [PR \#62295](https://github.com/qgis/QGIS/pull/62295) | [PR \#62326](https://github.com/qgis/QGIS/pull/62326) |
 | Omforma objekt kan inte hantera exklaver som uppstår | [\#24884](https://github.com/qgis/QGIS/issues/24884) | [PR \#62312](https://github.com/qgis/QGIS/pull/62312) |  |
 | Omformningsverktyget följer inte ”Undvik överlappningar” när ett objekt är valt. | [\#61720](https://github.com/qgis/QGIS/issues/61720) | [PR \#62312](https://github.com/qgis/QGIS/pull/62312) |  |
 | Åtgärda omformning vid fästning mot ett segment | inte rapporterat | [PR \#62315](https://github.com/qgis/QGIS/pull/62315) |  |
 | Ohanterat GEOS-undantag vid omformning | inte rapporterat | [PR \#62322](https://github.com/qgis/QGIS/pull/62322) |  |
 | Omformning returnerar Success i stället för NothingHappened | inte rapporterat | [PR \#62323](https://github.com/qgis/QGIS/pull/62323) | [PR \#62336](https://github.com/qgis/QGIS/pull/62336) |
 | Omformningsverktyget försöker köras med en enda digitaliserad punkt | inte rapporterat | [PR \#62324](https://github.com/qgis/QGIS/pull/62324) |  |
-| Åtgärda krasch när den första digitaliserade punkten ångras i formverktygen | inte rapporterat | [PR \#62335](https://github.com/qgis/QGIS/pull/62335) |  |
+| Åtgärda kraschen när den första digitaliserade punkten ångras i formverktygen | inte rapporterat | [PR \#62335](https://github.com/qgis/QGIS/pull/62335) |  |
 | Åtgärda krascher i formverktygen när för få punkter har digitaliserats | inte rapporterat | [PR \#62338](https://github.com/qgis/QGIS/pull/62338) |  |
 | Krasch varje gång jag försöker ändra en polygon med ”Aktivera spårning” markerat. | [\#60856](https://github.com/qgis/QGIS/issues/60856) | [PR \#62345](https://github.com/qgis/QGIS/pull/62345) |  |
 | Spårningsfunktionen i verktygen för fästning får QGIS att stängas när den startas | [\#60978](https://github.com/qgis/QGIS/issues/60978) | [PR \#62345](https://github.com/qgis/QGIS/pull/62345) |  |
@@ -700,9 +700,9 @@ Funktionen utvecklades av [Germán Carrillo (OPENGIS)](https://opengis.ch/)
 | --- | --- | --- | --- |
 | QGIS kan inte importera sprites från OpenStreetMaps vektorplattstilar | inte rapporterat | [PR \#62175](https://github.com/qgis/QGIS/pull/62175) |  |
 | Menyraden följer inte den angivna teckenstorleken i Qt 6-bygget | [\#62007](https://github.com/qgis/QGIS/issues/62007) | [PR \#62086](https://github.com/qgis/QGIS/pull/62086) |  |
-| I QGIS med Qt 6 syns gränssnittet för profilval dåligt | [\#61557](https://github.com/qgis/QGIS/issues/61557) | [PR \#62083](https://github.com/qgis/QGIS/pull/62083) |  |
+| I QGIS med Qt 6 är gränssnittet för profilval svårläst | [\#61557](https://github.com/qgis/QGIS/issues/61557) | [PR \#62083](https://github.com/qgis/QGIS/pull/62083) |  |
 | Klipp ut efter utbredning skriver ut ett fel i konsolen | [\#61365](https://github.com/qgis/QGIS/issues/61365) | [PR \#62075](https://github.com/qgis/QGIS/pull/62075) | [PR \#62094](https://github.com/qgis/QGIS/pull/62094) |
-| QGIS fryser och använder mycket CPU när enheterna för vågrätt och lodrätt avstånd i ”Fyllning med punktmönster” sätts till ”meter vid skala” | [\#53550](https://github.com/qgis/QGIS/issues/53550) | [PR \#62074](https://github.com/qgis/QGIS/pull/62074) | [PR \#62106](https://github.com/qgis/QGIS/pull/62106) |
+| QGIS låser sig och använder mycket CPU när enheterna för vågrätt och lodrätt avstånd i ”Fyllning med punktmönster” sätts till ”meter vid skala” | [\#53550](https://github.com/qgis/QGIS/issues/53550) | [PR \#62074](https://github.com/qgis/QGIS/pull/62074) | [PR \#62106](https://github.com/qgis/QGIS/pull/62106) |
 | Projektöversättning sker bara för .qgs, inte för .qgz | [\#61485](https://github.com/qgis/QGIS/issues/61485) | [PR \#62070](https://github.com/qgis/QGIS/pull/62070) | [PR \#62101](https://github.com/qgis/QGIS/pull/62101) |
 | Fastnar i panoreringsläget när både mittenknappen och blanksteg används för panorering i modellen eller layouten | [\#61528](https://github.com/qgis/QGIS/issues/61528) | [PR \#62069](https://github.com/qgis/QGIS/pull/62069) | [PR \#62093](https://github.com/qgis/QGIS/pull/62093) |
 | När ”Inkludera Z-dimension” avmarkeras inkluderas ändå Z om geometritypen är automatisk | [\#61554](https://github.com/qgis/QGIS/issues/61554) | [PR \#62068](https://github.com/qgis/QGIS/pull/62068) | [PR \#62092](https://github.com/qgis/QGIS/pull/62092) |
@@ -736,7 +736,7 @@ Funktionen utvecklades av [Julien Cabieces (Oslandia)](https://oslandia.com/en/)
 | Åtgärda en allvarlig regression i hanteringen av booleska värden i uttryck | [\#61072](https://github.com/qgis/QGIS/issues/61072) | [PR \#62217](https://github.com/qgis/QGIS/pull/62217) | [PR \#62248](https://github.com/qgis/QGIS/pull/62248) |
 | Återge inte effekter som kräver rasterisering när vektoråtergivning tvingas fram | [\#58230](https://github.com/qgis/QGIS/issues/58230) | [PR \#62218](https://github.com/qgis/QGIS/pull/62218) | Ej tillämpligt |
 | Åtgärda objekträkningen i den kategoriserade symbolåtergivaren för NULL-värden | [\#52690](https://github.com/qgis/QGIS/issues/52690) | [PR \#62174](https://github.com/qgis/QGIS/pull/62174) | [PR \#62203](https://github.com/qgis/QGIS/pull/62203) |
-| Försök extrahera endast polygoner från Voronoi-resultaten | [\#62158](https://github.com/qgis/QGIS/issues/62158) | [PR \#62173](https://github.com/qgis/QGIS/pull/62173) | [PR \#62194](https://github.com/qgis/QGIS/pull/62194) |
+| Försök att extrahera endast polygoner från Voronoi-resultaten | [\#62158](https://github.com/qgis/QGIS/issues/62158) | [PR \#62173](https://github.com/qgis/QGIS/pull/62173) | [PR \#62194](https://github.com/qgis/QGIS/pull/62194) |
 | \[Processing\] Åtgärda alternativet Visa antal objekt och utdatalagrens ordning | [\#61146](https://github.com/qgis/QGIS/issues/61146) | [PR \#62143](https://github.com/qgis/QGIS/pull/62143) | [PR \#62172](https://github.com/qgis/QGIS/pull/62172) |
 | Slutför inte strängstatistiken efter varje tillagt värde | [\#62122](https://github.com/qgis/QGIS/issues/62122) | [PR \#62170](https://github.com/qgis/QGIS/pull/62170) | [PR \#62192](https://github.com/qgis/QGIS/pull/62192) |
 | Åtgärda bygget med SIP \>= 6.11 | [\#61951](https://github.com/qgis/QGIS/issues/61951) | [PR \#62113](https://github.com/qgis/QGIS/pull/62113) | [PR \#62142](https://github.com/qgis/QGIS/pull/62142) |

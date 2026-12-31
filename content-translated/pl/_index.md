@@ -16,8 +16,8 @@ SupportedOS: Dostępny na Windows, macOS i Linux'a
 draft: false
 heroLogo: img/logosign.svg
 heroSize: is-medium
-subtitle: Narzędzi do wizualizacji przestrzennych i podejmowania decyzji  dla każdego
-title: Przestrzeń bez kompromisów
+subtitle: Narzędzia do pracy z danymi przestrzennymi dla każdego
+title: Geoinformacja bez kompromisów
 type: page
 
 ---
@@ -25,6 +25,6 @@ type: page
 
 {{<feature title="Edytuj warstwy" text="Wykorzystaj niezrównane możliwości zaawansowanych narzędzi do digitalizacji i konstruowania geometrii." col-title-1="Wyjątkowe możliwości digitalizacji" col-text-1="Precyzyjnie twórz i edytuj punkty, linie, poligony i siatki." col-title-2="Zaawansowane narzędzia konstrukcyjne" col-text-2="Twórz geometrie za pomocą krzywych, narzędzi typu CAD i szerokiego zakresu transformacji geometrii." col-title-3="Formularze o szerokich możliwościach dostosowania" col-text-3="Twórz formularze przyjazne dla użytkownika za pomocą naszego projektanta formularzy." img="img/main-edit.webp" order=2 >}}
 
-{{<feature title="Przetwarzaj i analizuj" text="Korzystaj z najnowocześniejszych narzędzi analizy, które stanowią integralną część naszego zestawu narzędzi." col-title-1="Wszechstronny zestaw narzędzi analizy" col-text-1="Wydobywaj wiedzę ze swoich danych dzięki naszemu wszechstronnemu zestawowi narzędzi analizy." col-title-2="Zautomatyzowane procesy analityczne" col-text-2="Łącz graficznie narzędzia analizy, aby tworzyć łatwo odtwarzalne procesy analityczne." col-title-3="Rozszerzalne środowisko analiz" col-text-3="Poznaj różnorodny ekosystem narzędzi analitycznych innych dostawców, aby zyskać dodatkowe możliwości." img="img/main-analyze.webp" order=3 >}}
+{{<feature title="Przetwarzaj i analizuj" text="Korzystaj z najnowocześniejszych analiz, które stanowią integralną część naszego narzędziownika." col-title-1="Wszechstronny zestaw narzędzi analizy" col-text-1="Wydobywaj wiedzę ze swoich danych dzięki naszemu wszechstronnemu zestawowi narzędzi analizy." col-title-2="Zautomatyzowane procesy analityczne" col-text-2="Łącz graficznie narzędzia analizy, aby łatwo tworzyć powtarzalne procesy." col-title-3="Rozszerzalne środowisko analiz" col-text-3="Poznaj różnorodny ekosystem narzędzi analitycznych innych dostawców, aby zyskać dodatkowe możliwości." img="img/main-analyze.webp" order=3 >}}
 
 {{<feature title="Udostępniaj mapy" text="QGIS zapewnia wszystkim równy dostęp do platformy umożliwiającej udostępnianie własnych wyników." col-title-1="Wiodąca w branży obsługa formatów" col-text-1="Pokonaj trudności związane z integracją danych dzięki obsłudze różnych źródeł i formatów danych." col-title-2="Standardy i interoperacyjność" col-text-2="Zwiększ wpływ swojej pracy, poznając, wykorzystując i tworząc usługi sieciowe oparte na standardach branżowych." col-title-3="Publikuj swoje prace" col-text-3="Rozszerz QGIS do chmury i na urządzenia mobilne, dla szerszego dostępu" img="img/main-share.webp" order=4 >}}

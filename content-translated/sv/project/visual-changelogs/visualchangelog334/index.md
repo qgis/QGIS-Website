@@ -39,7 +39,7 @@ Tack vare ett ekosystembidrag från [Cesium](https://www.cesium.com/) stöder QG
 Funktionen utvecklades av [Martin Dobias](https://github.com/wonder-sk) och [Nyall Dawson](https://github.com/nyalldawson)
 ## Kartverktyg
 ### Funktion: Valfritt krav på punkt som decimaltecken i mätverktyget
-Mätverktyget har fått en ny kryssruta, `Always use decimal point`. Alternativet ser till att mätvärden och koordinater kopieras till urklipp med punkt som decimaltecken även om den aktuella lokalen använder komma.
+Mätverktyget har fått en ny kryssruta, `Always use decimal point`. Alternativet ser till att mätvärden och koordinater kopieras till urklipp med punkt som decimaltecken även om den aktuella lokala inställningen använder komma.
 
 Det gör det möjligt att kopiera kommaseparerade data (CSV) även när användarens lokal använder komma som decimaltecken.
 
@@ -102,8 +102,8 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 När \"Refresh Layer at Interval\" användes för vektorlager i tidigare QGIS-versioner ritades lagret bara om, exempelvis för animationer, utan att data hämtades på nytt från datakällan.
 
 En ny widget gör det möjligt att välja uppdateringsalternativ för lagret efter behov:
-- \"Reload Data\": Lagret uppdateras helt. Alla cachade data kastas och hämtas på nytt från leverantören. Kartan kan då uppdateras långsammare.
-- \"Redraw Layer Only\": Läget är användbart för animationer eller när lagerstilen ska uppdateras regelbundet. Uppdateringen av kartytan skjuts upp för att undvika flera uppdateringar om fler än ett lager har automatisk uppdatering.
+- ”Reload Data”: Lagret uppdateras helt. Alla cachade data kastas och hämtas på nytt från leverantören. Kartan kan då uppdateras långsammare.
+- ”Redraw Layer Only”: Läget är användbart för animationer eller när lagerstilen ska uppdateras regelbundet. Uppdateringen av kartytan skjuts upp för att undvika flera uppdateringar om fler än ett lager har automatisk uppdatering.
 
 ![bild8](images/entries/e0b0d4561cf7963d9a16bef9f77ea8214fe15f7b.webp)
 
@@ -300,7 +300,7 @@ Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
 | QGIS kan inte ansluta till MySQL om användarens lösenord innehåller kommatecken. | [#54493](https://github.com/qgis/QGIS/issues/54493) | [PR #54573](https://github.com/qgis/QGIS/pull/54573) | Nej |
-| QGIS WFS-server söker efter .qgz-filen på fel plats om \"map\" ingår i sökvägen | [#54533](https://github.com/qgis/QGIS/issues/54533) | [PR #54639](https://github.com/qgis/QGIS/pull/54639) | [PR #54855](https://github.com/qgis/QGIS/pull/54855) |
+| QGIS WFS-server letar efter .qgz-filen på fel plats om \"map\" ingår i sökvägen | [#54533](https://github.com/qgis/QGIS/issues/54533) | [PR #54639](https://github.com/qgis/QGIS/pull/54639) | [PR #54855](https://github.com/qgis/QGIS/pull/54855) |
 | Rasterlagrets genomskinlighet/opacitet sparas inte i stilen | [#54496](https://github.com/qgis/QGIS/issues/54496) | [PR #54644](https://github.com/qgis/QGIS/pull/54644) | [PR #54854](https://github.com/qgis/QGIS/pull/54854) |
 | WMS GetPrint med ATLAS_PK ger felaktig lagersynlighet i versioner från 3.22 | [#54475](https://github.com/qgis/QGIS/issues/54475) | [PR #54651](https://github.com/qgis/QGIS/pull/54651) | [PR #54663](https://github.com/qgis/QGIS/pull/54663) |
 | Fel när redigeringar av PostGIS-geometri sparas om tabellen även innehåller geography | [#54572](https://github.com/qgis/QGIS/issues/54572) | [PR #54664](https://github.com/qgis/QGIS/pull/54664) | [PR #54714](https://github.com/qgis/QGIS/pull/54714) |
@@ -407,7 +407,7 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 | Rätta logiken för att anpassa layoutetiketters storlek till texten | inte rapporterat | [PR #54896](https://github.com/qgis/QGIS/pull/54896) | Väntar |
 | Rätta att växling av grupplagers synlighet återställer underordnade lagers maskblandningslägen | [#53088](https://github.com/qgis/QGIS/issues/53088) | [PR #54897](https://github.com/qgis/QGIS/pull/54897) | Ej tillämpligt |
 | Säkerställ att identifieringsmarkeringen fungerar för mycket genomskinliga symboler | [#54830](https://github.com/qgis/QGIS/issues/54830) | [PR #54864](https://github.com/qgis/QGIS/pull/54864) | [PR #54883](https://github.com/qgis/QGIS/pull/54883) |
-| Rätta att layoutkartor tvingar fram rasterisering av hela layouten när kartobjektet har genomskinlighet | inte rapporterat | [PR #54882](https://github.com/qgis/QGIS/pull/54882) | För ingripande |
+| Rätta att kartor i layouten tvingar fram rasterisering av hela layouten när kartobjektet har genomskinlighet | inte rapporterat | [PR #54882](https://github.com/qgis/QGIS/pull/54882) | För ingripande |
 | Rätta en krasch i dialogrutan för objektsammanslagning när ett fält har en unikhetsbegränsning | [#54856](https://github.com/qgis/QGIS/issues/54856) | [PR #54862](https://github.com/qgis/QGIS/pull/54862) | [PR #54878](https://github.com/qgis/QGIS/pull/54878) |
 | Rätta den första zoomnivån när layoutredigerarens fönster öppnas | [#44421](https://github.com/qgis/QGIS/issues/44421) | [PR #54849](https://github.com/qgis/QGIS/pull/54849) | [PR #54880](https://github.com/qgis/QGIS/pull/54880) |
 | Rätta att export av 3D-kartor låser sig | [#50067](https://github.com/qgis/QGIS/issues/50067) | [PR #54845](https://github.com/qgis/QGIS/pull/54845) | För riskabelt |

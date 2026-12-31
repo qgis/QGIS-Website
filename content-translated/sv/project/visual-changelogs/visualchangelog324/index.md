@@ -317,7 +317,7 @@ Funktionen finansierades av [North Road med stöd från SLYR](https://north-road
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Sortera overlay_intersects efter skärningsstorlek
 Vi har förbättrat funktionen `overlay_intersects` med två nya valfria argument:
-- **return_details**: Gäller bara tillsammans med ett uttryck. Sätt värdet till true för att returnera en lista med kartobjekt som innehåller objektets ”id”, uttryckets ”result” och värdet ”overlap”. För ett målager med polygoner returneras även radien ”radius” för den största inskrivna cirkeln.
+- **return_details**: Gäller bara tillsammans med ett uttryck. Sätt värdet till true för att returnera en lista med kartobjekt som innehåller objektets ”id”, uttryckets ”result” och värdet ”overlap”. För ett mållager med polygoner returneras även radien ”radius” för den största inskrivna cirkeln.
 - **sort_by_intersection_size**: Gäller bara tillsammans med ett uttryck. Sätt värdet till true för att returnera resultaten i fallande ordning efter överlappningsvärdet.
 
 ![bild29](images/entries/74ef8569e9142ace7235302fd562a6729821ee7e.webp)
@@ -357,7 +357,7 @@ Funktionen finansierades av Kanton Solothurn
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Funktionen map_prefix_keys
-I QGIS 3.24 har vi lagt till funktionen `map_prefix_keys`, som tar en karta och ett prefix och returnerar en karta där alla nycklar har prefixet.
+I QGIS 3.24 har vi lagt till funktionen `map_prefix_keys`, som tar en uppslagstabell och ett prefix och returnerar en uppslagstabell där alla nycklar har prefixet.
 
 Exempel: `map_prefix_keys(map('1','one','2','two'), 'prefix-')`
 
@@ -620,7 +620,7 @@ QGIS har nu inbyggt stöd för Terrarium DEM-formatet för WMS/XYZ-lager. Det g�
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Autentiseringsmetoden HMAC SHA256 för MapTiler
-Vi har lagt till en autentiseringsmetod för MapTiler som låter dig använda en token kodad med HMAC-SHA256.
+Vi har lagt till en autentiseringsmetod för MapTiler som låter dig använda en token autentiserad med HMAC-SHA256.
 
 ![bild52](images/entries/3f4f8ef8eef605c25bf84e0e86420c6493e02729.webp)
 
@@ -892,8 +892,8 @@ Felen rättades av [Matthias Kuhn](https://www.opengis.ch/)
 | Markera situationer där ungefärliga transformationer är lämpliga så att varningar inte visas | [#45621](https://github.com/qgis/QGIS/issues/45621) | [PR #46957](https://github.com/qgis/QGIS/pull/46957) | [PR #46961](https://github.com/qgis/QGIS/pull/46961) |
 | Åtgärda krascher när lagerstilar sparas | [#46954](https://github.com/qgis/QGIS/issues/46954) | [PR #46955](https://github.com/qgis/QGIS/pull/46955) | Inte lämpligt |
 | Åtgärda verktyget Sammanfoga objekt som inte fungerar | inte rapporterat | [PR #46924](https://github.com/qgis/QGIS/pull/46924) | Ej tillämpligt |
-| \[mssql\] Åtgärda leverantören för databaslokaler som skiljer på stora och små bokstäver | [#46907](https://github.com/qgis/QGIS/issues/46907) | [PR #46923](https://github.com/qgis/QGIS/pull/46923) | [PR #46949](https://github.com/qgis/QGIS/pull/46949) |
-| \[mssql\] Åtgärda infogning av objekt när primärnyckelns attributnamn innehåller specialtecken | [#42290](https://github.com/qgis/QGIS/issues/42290) | [PR #46876](https://github.com/qgis/QGIS/pull/46876) | [PR #46903](https://github.com/qgis/QGIS/pull/46903) |
+| [mssql] Åtgärda leverantören för databaslokaler som skiljer på stora och små bokstäver | [#46907](https://github.com/qgis/QGIS/issues/46907) | [PR #46923](https://github.com/qgis/QGIS/pull/46923) | [PR #46949](https://github.com/qgis/QGIS/pull/46949) |
+| [mssql] Åtgärda infogning av objekt när primärnyckelns attributnamn innehåller specialtecken | [#42290](https://github.com/qgis/QGIS/issues/42290) | [PR #46876](https://github.com/qgis/QGIS/pull/46876) | [PR #46903](https://github.com/qgis/QGIS/pull/46903) |
 
 Dessa felrättningar finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 

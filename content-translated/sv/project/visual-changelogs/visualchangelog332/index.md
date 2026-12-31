@@ -290,7 +290,7 @@ Det går att markera ett intervall av celler och kopiera dem till urklipp. Resul
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Ändrat beteende i dialogrutan Nytt fält och stöd för alias
-När nya fält skapas visas alternativet \"Comment\" nu bara för datakällor som stöder redigering av kommentarer. Då riskerar QGIS inte att tyst kasta bort informationen.
+När nya fält skapas visas alternativet ”Comment” nu bara för datakällor som stöder redigering av kommentarer. Då riskerar QGIS inte att tyst kasta bort informationen.
 
 Detta ger också stöd för fältalias i dialogrutan för nya fält och utökar stödet för fältkommentarer och alias för OGR-format som stöds.
 
@@ -384,13 +384,13 @@ Funktionen finansierades av [camptocamp](https://camptocamp.com)
 
 Funktionen utvecklades av [Ismail Sunni](https://github.com/ismailsunni)
 ### Funktion: Stöd för fältkommentarer och alias i bearbetningsalgoritmer
-Detta ger stöd för fältkommentarer och alias i bearbetningsalgoritmerna \"add field to attributes table\" och \"refactor fields\". Fältkommentarer och alias kopieras också från källager till mållager när de finns.
+Detta ger stöd för fältkommentarer och alias i bearbetningsalgoritmerna ”add field to attributes table” och ”refactor fields”. Fältkommentarer och alias kopieras också från källager till mållager när de finns.
 
 Om utdatalagren inte stöder kommentarer eller alias visas tydliga varningar om begränsningen i bearbetningsloggen.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Algoritmen Bygg virtuellt punktmoln (VPC)
-Den nya algoritmen låter användaren bygga filer med [virtuella punktmoln (VPC)](https://github.com/PDAL/wrench/blob/main/vpc-spec.md) som hänvisar till flera befintliga punktmolnsdataset. Då kan många punktmolnsfiler visualiseras och bearbetas som ett enda lager i QGIS.
+Den nya algoritmen låter användaren bygga filer med [virtuella punktmoln (VPC)](https://github.com/PDAL/wrench/blob/main/vpc-spec.md) som hänvisar till flera befintliga punktmolnsdatamängder. Då kan många punktmolnsfiler visualiseras och bearbetas som ett enda lager i QGIS.
 
 Bearbetningsalgoritmen \"Build VPC\" har ytterligare alternativ för att bygga virtuella punktmoln:
 - beräkna statistik från indata
@@ -415,7 +415,7 @@ Enskilda bearbetningsalgoritmer kan nu ha en miljöinställning för att ange en
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Låt bearbetningsdialogrutan åsidosätta standardinställningarna för bearbetningskontexten
-En ny åtgärd, \"Algorithm Settings\", finns under knappen Avancerat i bearbetningsalgoritmernas gränssnitt. Den visar en panel där användaren kan styra allmänna bearbetningsinställningar för en **enskild körning** av algoritmen. Där kan användaren tillfälligt åsidosätta globala inställningar utan att ändra sina vanliga standardinställningar.
+En ny åtgärd, ”Algorithm Settings”, finns under knappen Avancerat i bearbetningsalgoritmernas gränssnitt. Den visar en panel där användaren kan styra allmänna bearbetningsinställningar för en **enskild körning** av algoritmen. Där kan användaren tillfälligt åsidosätta globala inställningar utan att ändra sina vanliga standardinställningar.
 
 Innehåller inställningar för:
 - hantering av ogiltiga geometrier (Till skillnad från det befintliga åsidosättandet per parameter gäller metoden här för ALLA indata till algoritmen)
@@ -452,7 +452,7 @@ Funktionen utvecklades av [Chris Shucksmith](https://github.com/shuckc)
 ### Funktion: Uppdaterad inställningsredigerare
 Gränssnittet för inställningsredigerare har gjorts om grundligt. Gränssnittet för avancerade inställningar har följande ändringar för användaren:
 - Det går att välja mellan den gamla och nya inställningspanelen, och valet sparas
-- En \"hidden\"-inställning gör det möjligt att hoppa över varningen innan inställningsträdet visas
+- En ”hidden”-inställning gör det möjligt att hoppa över varningen innan inställningsträdet visas
 - Inställningarna har särskilda redigerare, till exempel stegrutor, kryssrutor och färgknappar
 - Ändringar av inställningar genomförs nu först när Använd trycks in
 - Aktuella inställningar visas kursivt medan inställningar som ska ändras visas i rött
@@ -551,7 +551,7 @@ Funktionen finansierades av [Sevenson Environmental Services](https://sevenson.c
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
 ### Funktion: Register och konfigurationskomponenter för sensorernas gränssnitt
-Konfigurationswidgetar finns för sensortyperna TCP, UDP och seriell port. Med dem kan användaren konfigurera, lägga till och ta bort sensorer i sensorpanelen i dialogrutan för projektegenskaper.
+Konfigurationskomponenter finns för sensortyperna TCP, UDP och seriell port. Med dem kan användaren konfigurera, lägga till och ta bort sensorer i sensorpanelen i dialogrutan för projektegenskaper.
 
 Implementeringen innehåller ett register för sensorernas grafiska gränssnitt som gör det enkelt att skapa ytterligare Python-sensorer och distribuera dem som insticksmoduler.
 
@@ -760,10 +760,10 @@ Funktionen utvecklades av [Alessandro Pasotti (itOpen / qcooperative)](https://w
 ### Funktion: Felrättningar av Alex Bruy (LutraConsulting)
 | Felrubrik | URL till ärende (GitHub, om rapporterat) | URL till ändring (GitHub) | Ändring för bakåtportering till 3.28 (GitHub) |
 | --- | --- | --- | --- |
-| \[Uttryck\]: Hjälp för operatorn \"//\" saknas | [#52094](https://github.com/qgis/QGIS/issues/52094) | [PR #53355](https://github.com/qgis/QGIS/pull/53355) | [PR #53396](https://github.com/qgis/QGIS/pull/53396) |
+| [Uttryck]: Hjälp för operatorn ”//” saknas | [#52094](https://github.com/qgis/QGIS/issues/52094) | [PR #53355](https://github.com/qgis/QGIS/pull/53355) | [PR #53396](https://github.com/qgis/QGIS/pull/53396) |
 | Omsampling eller omskalning av en rasterbild finns inte i någon meny eller i bearbetningsverktygslådan | [#49208](https://github.com/qgis/QGIS/issues/49208) | [PR #53356](https://github.com/qgis/QGIS/pull/53356) | Fel när algoritmdialogrutor stängs: RuntimeError: det omslutna C/C++-objektet av typen QgsMapToolCapture har tagits bort |
 | Modellbyggarens export eller körning som Python hanterade inte radbrytningar i algoritmkommentarer | [#50715](https://github.com/qgis/QGIS/issues/50715) | [PR #53358](https://github.com/qgis/QGIS/pull/53358) | [PR #53397](https://github.com/qgis/QGIS/pull/53397) |
-| Knappen Add för att lägga till XYZ-lager via datakällhanteraren förblir inaktiverad | [#52622](https://github.com/qgis/QGIS/issues/52622) | [PR #53359](https://github.com/qgis/QGIS/pull/53359) | [PR #53404](https://github.com/qgis/QGIS/pull/53404) |
+| Knappen ”Add” för att lägga till XYZ-lager via datakällhanteraren förblir inaktiverad | [#52622](https://github.com/qgis/QGIS/issues/52622) | [PR #53359](https://github.com/qgis/QGIS/pull/53359) | [PR #53404](https://github.com/qgis/QGIS/pull/53404) |
 | Algoritmens utdata hoppar till övre vänstra hörnet när de flyttas | [#51757](https://github.com/qgis/QGIS/issues/51757) | [PR #53363](https://github.com/qgis/QGIS/pull/53363) | [PR #53402](https://github.com/qgis/QGIS/pull/53402) |
 | Kolumnen Namn visar alltid alias i stället för fältnamn i algoritmen Omarbeta fält | [#53028](https://github.com/qgis/QGIS/issues/53028) | [PR #53365](https://github.com/qgis/QGIS/pull/53365) | [PR #53407](https://github.com/qgis/QGIS/pull/53407) |
 | Sentinel 1-datamängden fungerar inte korrekt | [#52694](https://github.com/qgis/QGIS/issues/52694) | Inget fel, fel dataformat valdes för mycket stora och komplexa geometrier | Generera XYZ-rutor (MBTiles) – fel vid körning |

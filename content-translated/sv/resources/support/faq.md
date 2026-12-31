@@ -85,7 +85,7 @@ Se QGIS sida på Zenodo ([QGIS Zenodo Landing Page](https://zenodo.org/search?q=
 - QGIS 4.0.0 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18889261.svg)](https://doi.org/10.5281/zenodo.18889261)
 - QGIS 3.44 LTR [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.15705458.svg)](https://doi.org/10.5281/zenodo.15705458)
 
-**Citera QGIS-projektet i allmänhet**
+Citera QGIS-projektet i allmänhet
 
 QGIS.org, {{< yeartag >}}. QGIS Geographic Information System. QGIS Association. http://www.qgis.org
 

@@ -103,7 +103,7 @@ Funktionen utvecklades av [Stefanos Natsis](https://github.com/uclaros)
 ### Funktion: Inställning för maximalt avstånd för punktetiketter
 En ny valfri inställning för placeringslägena ”Around point” och ”Cartographic” anger etikettens största avstånd från objektet. Tillsammans med den befintliga avståndsinställningen definierar den ett intervall för hur långt från respektive punktobjekt etiketterna får placeras.
 
-Det ger större flexibilitet i placeringen och gör det möjligt att placera fler etiketter på tätt befolkade kartor.
+Det ger större flexibilitet i placeringen och gör det möjligt att placera fler etiketter på kartor med mycket innehåll.
 
 I läget ”around point” prioriteras alltid etikettplaceringar närmare punkten framför dem längre bort.
 
@@ -190,7 +190,7 @@ Funktionen utvecklades av [signedav](https://github.com/signedav)
 ### Funktion: Tidsläget \"Fixed Time Range Per Band\" för raster
 Läget kan användas när varje band i rasterlagret har ett fast tidsintervall, exempelvis i NetCDF-filer.
 
-Användaren kan fylla i en tabell med start- och slutdatum för varje rasterband manuellt eller skapa tabellen med QGIS-uttryck som returnerar datum- och tidsvärden
+Användaren kan manuellt fylla i en tabell med start- och slutdatum för varje rasterband eller skapa tabellen med QGIS-uttryck som returnerar datum- och tidsvärden
 
 ![](images/entries/7075b0b60ec0f0d4e5901e4d94452fa187b9a787.webp)
 
@@ -230,7 +230,7 @@ Med uttryck går det att hämta användbar information ur filmetadata som annars
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Läget \"dynamic elevation range per band\" för raster
-I det nya dynamiska läget beräknas rasterbandens höjdintervall med två QGIS-uttryck för intervallets nedre och övre gräns.
+I det nya dynamiska läget beräknas rasterbandens höjdintervall med två QGIS-uttryck för intervallets nedre och övre gränser.
 
 Användaren kan ange ett QGIS-uttryck för vardera gränsen med variabler som @band, @band\_name och @band\_description, tillsammans med vanliga uttrycksvärden, globala variabler och projektvariabler.
 
@@ -385,7 +385,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Avståndströskel för ändpunkter i nätverksanalys
 Nätverksanalysverktygen har fått en valfri parameter för ändpunkternas avståndströskel.
 
-Tidigare fästes ändpunkter ALLTID vid närmaste punkt i nätverkslagret oavsett avstånd. Det är fortfarande standard och kan orsaka fel när punkter fästs vid en kant på godtyckligt avstånd.
+Ändpunkter fästs som standard ALLTID vid närmaste punkt i nätverkslagret, oavsett avståndet till nätverket. Det kan orsaka fel när punkter fästs vid en kant på godtyckligt avstånd.
 
 Tröskelns beteende beror på algoritmen:
 - Verktyget ”Service area (from layer)” har fått ett valfritt nytt utdata för objekt som inte kan ruttberäknas. Det innehåller objekt som ligger för långt från nätverket. Övriga objekt inom toleransavståndet hamnar i verktygets vanliga utdata.
@@ -573,7 +573,7 @@ Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 | --- | --- | --- | --- |
 | Problem med QGIS Server GetFeatureInfo för WMTS-lager | [#57441](https://github.com/qgis/QGIS/issues/57441) | [PR #57491](https://github.com/qgis/QGIS/pull/57491) | i kö |
 | Det går inte att ansluta till SQL Server i QGIS 3.34.3 | [#56136](https://github.com/qgis/QGIS/issues/56136) | Kan inte återskapa felet |  |
-| Ballongannoteringar tar inte över textformateringen | [#57423](https://github.com/qgis/QGIS/issues/57423) | Kan inte återskapa felet |  |
+| Ballongannoteringar behåller inte textformateringen | [#57423](https://github.com/qgis/QGIS/issues/57423) | Kan inte återskapa felet |  |
 | Generera XYZ-kakel återger inte etiketter från ArcGIS Vector Tile Service-lager | [#57443](https://github.com/qgis/QGIS/issues/57443) | [PR #57517](https://github.com/qgis/QGIS/pull/57517) | i kö |
 | Ett blanksteg efter värdnamnet i SQL Server ger inkonsekventa fel | [#57358](https://github.com/qgis/QGIS/issues/57358) | [PR #57518](https://github.com/qgis/QGIS/pull/57518) | i kö |
 | GDAL/OGR-algoritmer för bearbetning kan utan varning ge felaktiga resultat om indata är ett vektorlager i minnet med en "fid"-kolumn | [#57343](https://github.com/qgis/QGIS/issues/57343) | [PR #57522](https://github.com/qgis/QGIS/pull/57522) | i kö |
@@ -584,7 +584,7 @@ Funktionen utvecklades av [Even Rouault (Spatialys)](https://www.spatialys.com/)
 | QGIS låser sig när typsnittsstorleken för etiketter sätts till mindre än 0,3 med meter som enhet | [#57336](https://github.com/qgis/QGIS/issues/57336) | [PR #57560](https://github.com/qgis/QGIS/pull/57560) |  |
 | Server: OAPIF/WFS3-tjänstens samlings-ID stämmer inte | [#57556](https://github.com/qgis/QGIS/issues/57556) | [PR #57561](https://github.com/qgis/QGIS/pull/57561) | i kö |
 | [Layouthanteraren] Uttrycksfunktionen wordwrap fungerar inte om teckenförklaringsobjektet är dolt | [#57589](https://github.com/qgis/QGIS/issues/57589) | Kan inte återskapa felet (på master) – stängt av rapportören |  |
-| [UX][Layouter] Rätta mutex för teckenförklaringsobjektets stil | inte rapporterat | [PR #57605](https://github.com/qgis/QGIS/pull/57605) | Ej tillämpligt |
+| [UX][Layouter] Rätta mutext för teckenförklaringsobjektets stil | inte rapporterat | [PR #57605](https://github.com/qgis/QGIS/pull/57605) | Ej tillämpligt |
 | Uttryckets utdata visas inte förrän attributtabellen öppnas (PostGIS-lager) | [#57578](https://github.com/qgis/QGIS/issues/57578) | Kan inte återskapa felet (på master och 3.36) |  |
 | QGIS Server placerar kartobjekten fel i utdata när det finns fler än en karta | [#57631](https://github.com/qgis/QGIS/issues/57631) | Inget fel |  |
 | Det markerade objektet är fortfarande markerat som ”dirty” efter att det sparats i attributtabellens formulärvy | [#57644](https://github.com/qgis/QGIS/issues/57644) | [PR #57674](https://github.com/qgis/QGIS/pull/57674) |  |
@@ -619,7 +619,7 @@ Funktionen utvecklades av [David Signer (OPENGIS)](https://www.opengis.ch/)
 | Testet test_core_project misslyckas om TMPDIR är satt till något annat än /tmp | [#57610](https://github.com/qgis/QGIS/issues/57610) | [PR #57606](https://github.com/qgis/QGIS/pull/57606) |  |
 | Tester skapar kataloger under ~/.local/share | [#50587](https://github.com/qgis/QGIS/issues/50587) |  |  |
 | Katalogen /tmp fylls med tillfälliga QGIS-filer efter körning av ctest | [#48884](https://github.com/qgis/QGIS/issues/48884) |  |  |
-| test_provider_postgresprovider: TestPyQgsPostgresProvider.testExtent testar inte utbredning | [#57818](https://github.com/qgis/QGIS/issues/57818) | [PR #57829](https://github.com/qgis/QGIS/pull/57829) |  |
+| test_provider_postgresprovider: Testet TestPyQgsPostgresProvider.testExtent testar inte utbredning | [#57818](https://github.com/qgis/QGIS/issues/57818) | [PR #57829](https://github.com/qgis/QGIS/pull/57829) |  |
 
 Funktionen finansierades av [QGIS.ORG (genom donationer och stödmedlemskap)](https://qgis.org/)
 
@@ -675,7 +675,7 @@ Funktionen utvecklades av [Jean Felder (Oslandia)](https://oslandia.com/)
 | Rätta felet att dialogrutan för att lägga till objekt inte återställer sin position när den visas modalt | inte rapporterat | [PR #57686](https://github.com/qgis/QGIS/pull/57686) | [PR #57700](https://github.com/qgis/QGIS/pull/57700) |
 | Rätta åtgärden ”open in external editor” i Python-skriptredigeraren | inte rapporterat | [PR #57682](https://github.com/qgis/QGIS/pull/57682) | Inte lämpligt |
 | Rätta trasigt stöd för förhämtning för rasterlager | inte rapporterat | [PR #57663](https://github.com/qgis/QGIS/pull/57663) | [PR #57667](https://github.com/qgis/QGIS/pull/57667) |
-| Rätta saknad information om fälttyp, exempelvis i attributtabellens vågräta rubrikers verktygstips | inte rapporterat | [PR #57621](https://github.com/qgis/QGIS/pull/57621) | Inte lämpligt |
+| Lägg till fälttypsinformation som saknas, exempelvis i verktygstipsen för de vågräta rubrikerna i attributtabellen | inte rapporterat | [PR #57621](https://github.com/qgis/QGIS/pull/57621) | Inte lämpligt |
 | Försök inte rita på en indexerad bild | inte rapporterat | [PR #57601](https://github.com/qgis/QGIS/pull/57601) |  |
 | Begränsa värden för set_color_part så att Qt-varningar undviks när värden utanför intervallet anges | inte rapporterat | [PR #57600](https://github.com/qgis/QGIS/pull/57600) |  |
 | Lägg till några tester för textrendering med RTL-markörer | [PR #57586](https://github.com/qgis/QGIS/pull/57586) |  |  |

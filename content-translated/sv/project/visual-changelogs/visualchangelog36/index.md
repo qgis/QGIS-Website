@@ -193,7 +193,7 @@ Funktionen finansierades av [North Road](https://north-road.com)
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
 ### Funktion: Förbättringar i dialogrutan Stilhanteraren
 Dialogrutan Stilhanteraren har fått flera förbättringar.
-- Ett nytt listvy-läge har lagts till
+- Ett nytt listvyläge har lagts till
 - En flik för ”alla” har lagts till som visar alla matchande symboler oavsett symboltyp
 
 Funktionen utvecklades av [Nyall Dawson (North Road)](https://north-road.com)
@@ -634,7 +634,7 @@ Flera användbara tillägg har gjorts till QgsLineString-API:t:
 - utlöser IndexError när pointN, xAt, yAt, zAt, mAt, setXAt, setYAt, setMAt eller setZAt anropas med ogiltiga hörnindex
 - Lägg till hämtning med \[\] för enskilda vertex, exempelvis returnerar ls\[0\] QgsPoint(\...)
 - Lägg till tilldelning med \[\] för att ange enskilda befintliga vertex, exempelvis ls\[1\] = QgsPoint(1,2)
-- Lägg till stöd för del för att ta bort vertex, exempelvis tar del ls\[1\] bort den andra punkten
+- Lägg till stöd för del för att ta bort noder, exempelvis tar del ls\\[1\\] bort den andra noden
 
 Funktionen finansierades av [North Road](https://north-road.com)
 
@@ -736,7 +736,7 @@ Funktionen utvecklades av [Peter Petrik (Lutra Consulting)](https://www.lutracon
 | Fel när KML-sidan på nätverket öppnades. Servern stöder inte intervallhämtning! | [#21091](https://issues.qgis.org/issues/21091) | [PR #8985](https://github.com/qgis/QGIS/pull/8985) | Klart |
 | Det går inte att lägga till ett virtuellt fält eller uppdatera ett befintligt fält i ett WFS-lager med fältkalkylatorn | [#21086](https://issues.qgis.org/issues/21086) | [PR #8990](https://github.com/qgis/QGIS/pull/8990) | Klart |
 | Ogiltig datakälla när shapefiler öppnas från en ZIP-fil | [#21097](https://issues.qgis.org/issues/21097) | Kan inte återskapas med 3.5 |  |
-| SpatiaLite: Redigering av tabell i DB Manager fungerar inte i master. Fel: ingen sådan tabell: pg_description | [#21151](https://issues.qgis.org/issues/21151) | [PR #9086](https://github.com/qgis/QGIS/pull/9086) | Ej tillämpligt |
+| SpatiaLite: Redigering av tabell i DB Manager fungerar inte i master-versionen. Fel: ingen sådan tabell: pg_description | [#21151](https://issues.qgis.org/issues/21151) | [PR #9086](https://github.com/qgis/QGIS/pull/9086) | Ej tillämpligt |
 | Ett lager med avgränsad text sparar en absolut sökväg när projektet använder relativa sökvägar | [#21150](https://issues.qgis.org/issues/21150) | [PR #9099](https://github.com/qgis/QGIS/pull/9099) | Klart |
 | Fältkalkylatorn läser inte in värden för GeoPackage-filer med blanksteg eller bindestreck i fältnamnen | [#21100](https://issues.qgis.org/issues/21100) | [PR #9071](https://github.com/qgis/QGIS/pull/9071) | Klart |
 | Det går inte att öppna objektformuläret när primärnyckeln för ett SpatiaLite-lager har skapats som text | [#21176](https://issues.qgis.org/issues/21176) | [PR \#](https://issues.qgis.org/projects/qgis/repository/revisions/7f61dc495491752fd26c7f3bad56adc1f8950e3f) | Nej (uppskjutet) |
@@ -799,7 +799,7 @@ Den här funktionen utvecklades av Alexander Bruy
 | Stöd för WEBP i GeoPackage-raster | [#21083](https://issues.qgis.org/issues/21083) |  |  |
 | GRASS-algoritmer fungerar inte från Processing-verktygslådan (problem med katalogen grass-7.7.svn) | [#21114](https://issues.qgis.org/issues/21114) | [Direkt ändring](https://github.com/qgis/QGIS/commit/febbc4f0b9e6f1e1c74c18bcb117148d6587ff87) | [Direkt ändring](https://github.com/qgis/QGIS/commit/3221b1c83fc00d4f292b2b767a27e4bfcef0f88b) |
 | Fixa hjälpen för substr | [#21192](https://issues.qgis.org/issues/21192) | [Direkt ändring](https://github.com/qgis/QGIS/commit/2bed7ab0018696dba76d2c8053d22633a271486e) | [Direkt ändring](https://github.com/qgis/QGIS/commit/eb8e36c27dad5413936218893393031e7d0a9915) |
-| \[OSGeo4W\] Introducera med spatialindex 1.9 | Rättning i spatialindex | [Direkt ändring](https://github.com/qgis/QGIS/commit/29d44964529defd0aac94c89e747eee095a89f3a) | [Direkt ändring](https://github.com/qgis/QGIS/commit/af723c4942427fdce5b935560abd242c5c90ef0a) |
+| \\[OSGeo4W\\] Innan med spatialindex 1.9 | Rättning i spatialindex | [Direkt ändring](https://github.com/qgis/QGIS/commit/29d44964529defd0aac94c89e747eee095a89f3a) | [Direkt ändring](https://github.com/qgis/QGIS/commit/af723c4942427fdce5b935560abd242c5c90ef0a) |
 | OSGeo4W: rätta b6293f23c8c | [#21210](https://issues.qgis.org/issues/21210) | [Direkt ändring](https://github.com/qgis/QGIS/commit/eea4eda6a35f1a06f84f198249b51b169144c46f) |  |
 | Expandera ZipItem i förgrunden | [#21268](https://issues.qgis.org/issues/21268) | [Direkt ändring](https://github.com/qgis/QGIS/commit/407adc761ebe224a2d72df65551cdcf2addf1735) |  |
 | DWG-import: fånga feltolkning av splines | [#20392](https://issues.qgis.org/issues/20392) | [Direkt ändring](https://github.com/qgis/QGIS/commit/3aa2d9ff9bc673a6c11456524bb7bfb6532556a7) | [Direkt ändring](https://github.com/qgis/QGIS/commit/3a0f7363087bce639f4429d9099dac48a708ac69) |
@@ -838,7 +838,7 @@ Funktionen utvecklades av [Peter Petrik](https://www.lutraconsulting.co.uk/)
 | QGIS 3.4 kraschar reproducerbart i viloläge | [#20581](https://issues.qgis.org/issues/20581) | [PR #8988](https://github.com/qgis/QGIS/pull/8988) och [PR #9019](https://github.com/qgis/QGIS/pull/9019) | [PR #9027](https://github.com/qgis/QGIS/pull/9027) och [direkt ändring](https://github.com/qgis/QGIS/commit/9ea7f1efa44c47d4070a1623b18059014e658017) |
 | Krasch i Processing\....qgis:snapgeometries | [#18497](https://issues.qgis.org/issues/18497) | [PR #8966](https://github.com/qgis/QGIS/pull/8966) | [PR #9010](https://github.com/qgis/QGIS/pull/9010) |
 | QgsExternalResourceWidgetWrapper kraschar | [#20140](https://issues.qgis.org/issues/20140) | Dubblett |  |
-| Krasch när ett vektorlager med referenssystem 4326 redigeras och omprojiceras till 3857 | [#19579](https://issues.qgis.org/issues/19579) | [Föreslagen PR för libspatialindex](https://github.com/libspatialindex/libspatialindex/pull/126) |  |
+| Krasch när ett vektorlager med referenssystem 4326 redigeras och omprojiceras till 3857 | [#19579](https://issues.qgis.org/issues/19579) | [Föreslog en PR för libspatialindex](https://github.com/libspatialindex/libspatialindex/pull/126) |  |
 | Det går inte att lägga till nya objekt i PostGIS när attributfönstret visas | [#20523](https://issues.qgis.org/issues/20523) | Fungerar för mig |  |
 | Det går inte att ta bort ett villkor från ett fält när det har sparats | [#20516](https://issues.qgis.org/issues/20516) | [PR #9032](https://github.com/qgis/QGIS/pull/9032) | [PR #9229](https://github.com/qgis/QGIS/pull/9229) |
 | QGIS 3.5 läser inte in eller sparar flerdimensionella arrayer korrekt i PostGIS-lager | [#20872](https://issues.qgis.org/issues/20872) | [PR #9048](https://github.com/qgis/QGIS/pull/9048) | Att göra |
@@ -894,7 +894,7 @@ Funktionen utvecklades av [Even Rouault](http://www.spatialys.com/)
 | Felrubrik | URL till issues.qgis.org (om rapporterat) | URL till ändring (GitHub) | Bakåtporterad ändring för 3.4 (GitHub) |
 | --- | --- | --- | --- |
 | \[nodverktyget\] Åtgärda problemet med att dolda lager kan redigeras | [#18434](https://issues.qgis.org/issues/18434) | [PR #8992](https://github.com/qgis/QGIS/pull/8992) | [Direkt incheckning](https://github.com/qgis/QGIS/commit/2ad47198c446a1f541dca195439bb432da0dce6a) |
-| \[vertexverktyget\] Åtgärda tillägg av vertex till polygonens första segment | [#20774](https://issues.qgis.org/issues/20774) | [PR #9024](https://github.com/qgis/QGIS/pull/9024) | [Direkt incheckning](https://github.com/qgis/QGIS/commit/4423caff0994de64185fcc7b3acb5058ca047c14) |
+| \\[vertexverktyget\\] Åtgärda tillägg av noder till polygonens första segment | [#20774](https://issues.qgis.org/issues/20774) | [PR #9024](https://github.com/qgis/QGIS/pull/9024) | [Direkt incheckning](https://github.com/qgis/QGIS/commit/4423caff0994de64185fcc7b3acb5058ca047c14) |
 | \[vertexverktyget\] Missvisande meddelande när alla noder i en ring eller del tas bort | [#17754](https://issues.qgis.org/issues/17754) | Inte rättat! Kräver en ganska omfattande rättning |  |
 | \[vertexverktyget\] Förbättra högerklicksbeteendet vid val av låst objekt | Ej tillämpligt | [PR #9052](https://github.com/qgis/QGIS/pull/9052) | [PR #9161](https://github.com/qgis/QGIS/pull/9161) |
 | \[vertexverktyget\] Högerklick för att växla mellan redigerbara objekt | Ej tillämpligt | [PR #9087](https://github.com/qgis/QGIS/pull/9087) | [PR #9161](https://github.com/qgis/QGIS/pull/9161) |
