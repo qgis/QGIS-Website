@@ -21,7 +21,7 @@ This interactive map displays the geographic distribution of QGIS contributors a
 ### Πηγή δεδομένων
 Contributor data is automatically generated from GitHub repositories and includes contributions to:
 - QGIS Core
-- Τεκμηρίωση του QGIS
+- Τεκμηρίωση QGIS
 - QGIS Websites and related projects
 
 *Note: Only contributors with publicly available location data are shown on the map.*

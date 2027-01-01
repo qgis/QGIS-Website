@@ -271,7 +271,7 @@ Nya gränssnittselement gör det möjligt att läsa in Quantized Mesh-datakällo
 
 ![](images/entries/9873b9077c396a54266bed908c8b68a46e5ecd5c.webp)
 
-Funktionen finansierades av den schweiziska QGIS-användargruppen
+Den här funktionen finansierades av den schweiziska QGIS-användargruppen.
 
 Funktionen utvecklades av [David Koňařík](https://github.com/dvdkon)
 ## Rendering

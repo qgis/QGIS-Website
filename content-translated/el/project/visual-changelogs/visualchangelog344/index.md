@@ -24,7 +24,7 @@ For a whirlwind tour of all the new functionalities introduced, you can view the
 
 [![](https://img.youtube.com/vi/5a02yaDKAiE/0.jpg)](https://www.youtube.com/watch?v=5a02yaDKAiE)
 
-QGIS is a community effort, and we would like to extend a big thank you to the developers, documenters, testers, and the many folks out there who volunteer their time and effort (or fund people to do so) to make these releases possible. From the QGIS community, we hope you enjoy this release! If you wish to donate time, money, or otherwise contribute towards making QGIS more awesome, please wander along to [QGIS.ORG](https://qgis.org) and lend a hand!
+Το QGIS είναι μια προσπάθεια της κοινότητας και θα θέλαμε να εκφράσουμε ένα τεράστιο ευχαριστώ στους προγραμματιστές, στους τεκμηριωτές, στους ελεγκτές και στους πολλούς ανθρώπους εκεί έξω που αφιερώνουν εθελοντικά τον χρόνο και την προσπάθειά τους (ή χρηματοδοτούν ανθρώπους για να το κάνουν) για να γίνουν δυνατές αυτές οι εκδόσεις. Από την κοινότητα του QGIS, ελπίζουμε να απολαύσετε αυτή την έκδοση! Αν θέλετε να δωρίσετε χρόνο, χρήματα ή με οποιονδήποτε άλλο τρόπο να συνεισφέρετε για να καταστεί το QGIS πιο υπέροχο, περάστε από το [QGIS.ORG](https://qgis.org) και δώστε ένα χέρι βοήθειας!
 
 QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large or small to the project can be seen on our [list of donors](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). If you would like to become an official project sustaining member, please visit our [sustaining member page](https://qgis.org/en/site/about/sustaining_members.html) for more details. Sponsoring QGIS helps us to fund our regular developer meetings, maintain project infrastructure, and fund bug-fixing efforts. A complete list of current sponsors is provided below - our very big thank you to all of our sponsors!
 
@@ -32,7 +32,7 @@ QGIS is supported by donors and sustaining members. A current list of donors who
 
 [Click here to see all of our sustaining members]({{< ref "/funding/membership/members.md" >}})
 
-QGIS is free software and you are under no obligation to pay anything to use it - in fact, we want to encourage people far and wide to use it regardless of their financial or social status - we believe that empowering people with spatial decision-making tools will result in a better society for all of humanity.
+Το QGIS είναι ελεύθερο λογισμικό και δεν έχετε καμία υποχρέωση να πληρώσετε οτιδήποτε για να το χρησιμοποιήσετε - στην πραγματικότητα, θέλουμε να ενθαρρύνουμε ανθρώπους σε όλο τον κόσμο να το χρησιμοποιούν ανεξάρτητα από την οικονομική ή κοινωνική τους κατάσταση - πιστεύουμε ότι η ενδυνάμωση των ανθρώπων με εργαλεία χωρικής λήψης αποφάσεων θα έχει ως αποτέλεσμα μια καλύτερη κοινωνία για όλη την ανθρωπότητα.
 ## Χρονικό
 ### Feature: Allow WMS-T group node to expose time dimension
 A new option to allow the layer tree group node to expose the time dimension has been added on WMS-T layers.

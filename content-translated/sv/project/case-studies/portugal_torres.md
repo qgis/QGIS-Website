@@ -47,7 +47,7 @@ Stödet för flera plattformar talade också för QGIS. Institutionen har tre an
 
 
 ## Slutsats
-Vår samlade erfarenhet av QGIS är mycket god och vi rekommenderar det varmt. Den främsta fördelen är att QGIS fungerar som en produktivitetssvit för rumsliga data. I samma arbetsmiljö kunde vi använda GRASS, PostGIS, GPS-data, webbtjänster och ett stort antal användbara insticksmoduler från utvecklare världen över. Det användarvänliga gränssnittet är en stor fördel, särskilt när man ska utbilda nya användare som vi har gjort. Det enkla gränssnittet gör kartframställning till en vardaglig uppgift. Det har också gjort det lättare för människor att arbeta med geografiska data.
+Vår samlade erfarenhet av QGIS är mycket god och vi rekommenderar det varmt. Den främsta fördelen är att QGIS fungerar som en verktygssamling för geografiska data. I samma arbetsmiljö kunde vi använda GRASS, PostGIS, GPS-data, webbtjänster och ett stort antal användbara insticksmoduler från utvecklare världen över. Det användarvänliga gränssnittet är en stor fördel, särskilt när man ska utbilda nya användare som vi har gjort. Det enkla gränssnittet gör kartframställning till en vardaglig uppgift. Det har också gjort det lättare för människor att arbeta med geografiska data.
 ## Referenser
 - \[1\] www.alt-shn.org (endast på portugisiska)
 - \[2\] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.

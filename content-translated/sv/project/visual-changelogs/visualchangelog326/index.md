@@ -171,7 +171,7 @@ Funktionen finansierades av City of Freiburg im Breisgau
 
 Funktionen utvecklades av [Nyall Dawson (North Road Consulting)](https://north-road.com/slyr/)
 ### Funktion: Flytta böjda linjeetiketter interaktivt längs linjen
-Placeringen av texten i en böjd etikett kan nu ändras med det interaktiva verktyget ”Flytta etiketter”.
+Textens placering längs en böjd etikett kan nu ändras med det interaktiva verktyget ”Flytta etiketter”.
 
 ![bild16](images/entries/31ad531d280be178c752850a8860a95f2b8c3bf2.gif)
 
@@ -302,7 +302,7 @@ QGIS stöder nu de SQL-liknande operatorerna `BETWEEN` och `NOT BETWEEN` i uttry
 
 ![bild25](images/entries/01fbc5c6454d48b126daa9597332ca8e94811608.gif)
 
-Funktionen finansierades av Kanton Solothurn
+Den här funktionen finansierades av Kanton Solothurn.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Statisk överordnad variabel i aggregatuttryck
@@ -428,7 +428,7 @@ Teckensnitt och färg för formuläretiketter samt grupp- och flikrubriker kan n
 
 ![bild35](images/entries/df03bff457eac65712cad54d0acee177526a3f13.webp)
 
-Funktionen finansierades av ARPA Piemonte
+Den här funktionen finansierades av ARPA Piemonte.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Minimera formulärgrupp med uttryck
@@ -436,7 +436,7 @@ Gruprutor i dra och släpp-formulär har nu en inställning för ett uttryck som
 
 ![bild36](images/entries/d601af9dff97189a63c0c9d7125ad9d50de3ff66.webp)
 
-Funktionen finansierades av ARPA Piemonte
+Den här funktionen finansierades av ARPA Piemonte.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Analysverktyg

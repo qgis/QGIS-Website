@@ -73,7 +73,7 @@ Den senaste tillgängliga offentliga granskningen utfördes av Schweiz nationell
 
 {{<rich-list listLink="../media/ntc-test-report-qgis-v1-2025-10-13.pdf" linkAttr="download" layoutClass="third" listTitle="Säkerhetsgranskning av QGIS Server och QWC2 – testrapport från NCSC 2025-10-13" listSubtitle="Hämta PDF" >}}
 
-Många organisationer har gjort privata bedömningar av QGIS, ibland i mycket känsliga sammanhang som säkerhetshantering och nätverksverktyg.<br />QGIS Server är den mest kritiska delen eftersom den är en webbserver som kommunicerar med databaser. Den har härdats mot SQL-injektioner.
+Många organisationer har genomfört interna bedömningar av QGIS, ibland i mycket känsliga sammanhang som säkerhetshantering och nätverksverktyg.<br />QGIS Server är den mest kritiska delen eftersom den är en webbserver som kommunicerar med databaser. Den har härdats mot SQL-injektioner.
 ### Har penetrationstester genomförts?
 QGIS Desktop är ett skrivbordsverktyg och kräver ingen fjärrinfrastruktur som en SaaS-tjänst.
 
@@ -81,7 +81,7 @@ QGIS Server har testats för sårbarheter och följer ett vedertaget förfarande
 ### Säker programvaruutveckling och kodgranskning
 En övergripande bild av vår säkerhet finns i [OpenSSF Scorecard-rapporten](https://securityscorecards.dev/viewer/?uri=github.com/qgis/QGIS).
 
-Flerfaktorsautentisering är obligatorisk i våra GitHub-arkiv.
+Flerfaktorsautentisering är obligatorisk i våra GitHub-kodförråd.
 ### Mekanismer för utgåvornas integritet och verifiering
 Varje [tillgängligt paket](https://www.qgis.org/resources/installation-guide/) har en kontrollsumma. Paketen för macOS är notariserade. Vi känner till riskerna för leveranskedjeangrepp av den typ som drabbade XZ. Bidragsgivare kan få behörigheter först efter en lång tids engagerat arbete och efter att ha träffat oss personligen på våra bidragsgivarmöten.
 ### Vilka versioner stöds och vilken policy gäller för säkerhetsrättningar och supportslut?

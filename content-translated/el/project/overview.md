@@ -2,22 +2,23 @@
 ButtonLink: download/
 ButtonText: Μεταφόρτωση
 HasBanner: true
-LabelText: Free and open source
+LabelText: Δωρεάν και ανοιχτού κώδικα
 Reviewed: 1 June 2024
 Reviewer: Tim Sutton
-SupportedOS: Available on Windows, Mac, Linux
+SupportedOS: Διαθέσιμο για Windows, Mac, Linux
 draft: false
 heroImage: img/project.jpg
 og_image: img/project.jpg
 sidebar: true
-subtitle: Giving the power of spatial visualization and decision making tools to everyone
-title: QGIS overview
+subtitle: Παροχή της δύναμης των εργαλείων χωρικής απεικόνισης και λήψης αποφάσεων
+  σε όλους
+title: Επισκόπηση QGIS
 type: page
 
 ---
 {{<content-start >}}
-## Key features
-{{<tabs tab1="Create maps" tab2="Edit layers" tab3="Process and analyze" tab4="Share maps" >}}
+## Βασικά χαρακτηριστικά
+{{<tabs tab1="Δημιουργία χαρτών" tab2="Επεξεργασία επιπέδων" tab3="Επεξεργασία και ανάλυση" tab4="Κοινοποίηση χαρτών" >}}
 
 {{<columns-start id="content-tab-1" >}}
 
@@ -28,11 +29,11 @@ type: page
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Class-leading cartography
-Experience QGIS' extensive set of design options to bring your cartographic ideas to life.
-###### Professional map production
-Use the intuitive layout design tool to produce high-quality, large-format print maps.
-###### Powerful reporting tools
+###### Κορυφαία χαρτογραφία
+Βιώστε την εκτεταμένη συλλογή επιλογών σχεδίασης του QGIS για να ζωντανέψετε τις χαρτογραφικές σας ιδέες.
+###### Επαγγελματική παραγωγή χαρτών
+Χρησιμοποιήστε το διαισθητικό εργαλείο σχεδίασης διατάξεων για να δημιουργήσετε χάρτες εκτύπωσης υψηλής ποιότητας, μεγάλων διαστάσεων.
+###### Ισχυρά εργαλεία αναφορών
 Create atlases and reports with maps, media and tabular content.
 
 {{<column-end >}}
@@ -48,12 +49,12 @@ Create atlases and reports with maps, media and tabular content.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Exceptional digitizing proficiency
-Create and edit points, lines, polygons, and meshes with precision.
-###### Advanced construction tools
-Build geometries with curves, CAD-like tools, and an extensive range of geometry transformations.
-###### Highly customizable forms
-Create user-friendly forms using our form designer.
+###### Εξαιρετικές δυνατότητες ψηφιοποίησης
+Δημιουργήστε και επεξεργαστείτε σημεία, γραμμές, πολύγωνα και πλέγματα με ακρίβεια.
+###### Προχωρημένα εργαλεία κατασκευής
+Δημιουργήστε γεωμετρίες με καμπύλες, εργαλεία τύπου CAD και ένα εκτεταμένο εύρος μετασχηματισμών γεωμετρίας.
+###### Υψηλά προσαρμόσιμες φόρμες
+Δημιουργήστε φιλικές προς τον χρήστη φόρμες με τη χρήση του σχεδιαστή φορμών μας.
 
 {{<column-end >}}
 
@@ -68,12 +69,12 @@ Create user-friendly forms using our form designer.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Comprehensive analysis toolset
-Uncover insights from your data with our comprehensive array of hundreds of analysis tools.
-###### Automated analysis workflows
-Visually combine analysis tools to create reproducible workflows easily.
-###### Extensible analysis environment
-Explore our diverse plugin ecosystem of third-party analysis tools for expanded capabilities.
+###### Ολοκληρωμένο σύνολο εργαλείων ανάλυσης
+Ανακαλύψτε πληροφορίες από τα δεδομένα σας με την ολοκληρωμένη συλλογή εκατοντάδων εργαλείων ανάλυσης.
+###### Αυτοματοποιημένες ροές εργασίας ανάλυσης
+Συνδυάστε οπτικά εργαλεία ανάλυσης για να δημιουργήσετε εύκολα επαναλαμβανόμενες ροές εργασίας.
+###### Επεκτάσιμο περιβάλλον ανάλυσης
+Εξερευνήστε το ποικιλόμορφο οικοσύστημα πρόσθετων μας με εργαλεία ανάλυσης τρίτων για διευρυμένες δυνατότητες.
 
 {{<column-end >}}
 
@@ -88,17 +89,17 @@ Explore our diverse plugin ecosystem of third-party analysis tools for expanded 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center is-one-third" >}}
-###### Industry-leading format support
-Conquer data integration challenges with support for a multitude of data sources and formats.
-###### Standards and interoperability
-Amplify your impact by exploring, utilizing, and creating web services based on industry standards.
-###### Publish your work
-Extend QGIS to the cloud and mobile devices for wider accessibility.
+###### Κορυφαία στον κλάδο υποστήριξη μορφών
+Αντιμετωπίστε τις προκλήσεις ολοκλήρωσης δεδομένων με υποστήριξη πληθώρας πηγών και μορφών δεδομένων.
+###### Πρότυπα και διαλειτουργικότητα
+Ενισχύστε τον αντίκτυπό σας εξερευνώντας, αξιοποιώντας και δημιουργώντας υπηρεσίες ιστού που βασίζονται σε πρότυπα του κλάδου.
+###### Δημοσιεύστε την εργασία σας
+Επεκτείνετε το QGIS στο cloud και σε κινητές συσκευές για ευρύτερη προσβασιμότητα.
 
 {{<column-end >}}
 
 {{<columns-end >}}
-## Level up with community resources
+## Ανέβετε επίπεδο με πόρους της κοινότητας
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column rounded" >}}
@@ -108,8 +109,8 @@ Extend QGIS to the cloud and mobile devices for wider accessibility.
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### 2000+ plugins developed by community
-Enhance the functionality of QGIS application with thousands of free additional features.
+### 2000+ πρόσθετα που αναπτύχθηκαν από την κοινότητα
+Ενισχύστε τη λειτουργικότητα της εφαρμογής QGIS με χιλιάδες δωρεάν πρόσθετες δυνατότητες.
 
 [Go to plugins](https://plugins.qgis.org/)
 
@@ -126,8 +127,8 @@ Enhance the functionality of QGIS application with thousands of free additional 
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### Annual international conference
-Connect with professionals, enthusiasts, and QGIS users for networking and knowledge sharing at our annual international user conference.
+### Ετήσιο διεθνές συνέδριο
+Συνδεθείτε με επαγγελματίες, ενθουσιώδεις και χρήστες του QGIS για δικτύωση και ανταλλαγή γνώσεων στο ετήσιο διεθνές συνέδριο χρηστών μας.
 
 [Community meetings]({{< ref "community/organisation/meetings/user_meetings.md" >}})
 
@@ -144,8 +145,8 @@ Connect with professionals, enthusiasts, and QGIS users for networking and knowl
 {{<column-end >}}
 
 {{<column-start class="is-flex-direction-column is-justify-content-center " >}}
-### Local user groups and support providers
-Join a community of like-minded individuals in your region.
+### Τοπικές ομάδες χρηστών και πάροχοι υποστήριξης
+Γίνετε μέλος μιας κοινότητας ομοϊδεατών στην περιοχή σας.
 
 [Local groups list]({{< ref "community/groups.md" >}})
 
@@ -153,8 +154,8 @@ Join a community of like-minded individuals in your region.
 
 {{<columns-end >}}
 
-[Join the community]({{< ref "community/involve.md" >}} "is-size-5 mb-4")
-## Cross platform
+[Γίνετε μέλος της κοινότητας]({{< ref "community/involve.md" >}} "is-size-5 mb-4")
+## Διαπλατφορμικό
 {{<columns-start >}}
 
 {{<column-start >}}
@@ -177,7 +178,7 @@ Publish your QGIS projects and layers as OGC compatible WMS, WMTS, WFS and WCS s
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### QGIS Desktop
-Δημιούργησε, επεξεργάσου, οπτικοποίησε και δημοσίευσε γεωχωρικές πληροφορίες.
+Δημιουργία, επεξεργασία, οπτικοποίηση, ανάλυση και δημοσίευση χωρικών πληροφοριών.
 
 [Download]({{< ref "download.md" >}}) for Windows, Mac, Linux, BSD and Android.
 
@@ -197,9 +198,9 @@ Publish your QGIS projects and layers as OGC compatible WMS, WMTS, WFS and WCS s
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ### Πελάτης Ιστού του QGIS
-Publish your QGIS projects on the web with ease.
+Δημοσιεύστε τα έργα σας στο QGIS στον ιστό με ευκολία.
 
-Benefit from the powerful symbology, labeling and blending features to impress the world with your maps.
+Επωφεληθείτε από τις ισχυρές δυνατότητες συμβολογίας, ετικετών και blending για να εντυπωσιάσετε τον κόσμο με τους χάρτες σας.
 
 [QGIS Web Client 2](https://github.com/qgis/qwc2)
 
@@ -214,10 +215,10 @@ Benefit from the powerful symbology, labeling and blending features to impress t
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
-### QGIS on mobiles and tablets
-The QGIS experience does not stop on the desktop. Various third-party touch optimized apps allow you to take QGIS out of the office.
+### QGIS σε κινητά και tablet
+Η εμπειρία χρήσης του QGIS δεν σταματά στην επιφάνεια εργασίας. Διάφορες εφαρμογές τρίτων κατασκευαστών, βελτιστοποιημένες για οθόνες αφής, σας επιτρέπουν να χρησιμοποιείτε το QGIS και εκτός γραφείου.
 * [QField]({{< ref "download.md" >}})
-* [Mergin Maps mobile app]({{< ref "download.md" >}})
+* [Εφαρμογή Mergin Maps για κινητά]({{< ref "download.md" >}})
 * [IntraMaps Roam]({{< ref "download.md" >}})
 
 {{<rich-content-end >}}
@@ -231,8 +232,8 @@ The QGIS experience does not stop on the desktop. Various third-party touch opti
 {{<rich-box-start layoutClass="has-right mt-6 mb-6" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-### Case Studies
-We gather inspiring stories from our users that showcase the versatility and power of the QGIS project.
+### Μελέτες Περίπτωσης
+Συγκεντρώνουμε εμπνευσμένες ιστορίες από τους χρήστες μας που αναδεικνύουν την ευελιξία και την ισχύ του έργου QGIS.
 
 [Find out more]({{< ref "project/case-studies.md" >}})
 
@@ -249,10 +250,10 @@ We gather inspiring stories from our users that showcase the versatility and pow
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-third mb-6" >}}
-## Maps showcase
-Demonstrations of our user's creativity, showcasing the powerful map creation capabilities of QGIS.
+## Παρουσίαση χαρτών
+Επίδειξη της δημιουργικότητας των χρηστών μας, αναδεικνύοντας τις ισχυρές δυνατότητες δημιουργίας χαρτών του QGIS.
 
-[Go to maps showcase]({{< ref "project/overview/maps.md" >}})
+[Μετάβαση στην παρουσίαση χαρτών]({{< ref "project/overview/maps.md" >}})
 
 {{<column-end >}}
 
@@ -267,8 +268,8 @@ Demonstrations of our user's creativity, showcasing the powerful map creation ca
 {{<columns-start >}}
 
 {{<column-start class="is-flex-direction-column is-one-third" >}}
-## Application screenshots
-Below are some screenshots from QGIS itself and a selection of maps which were created with QGIS.
+## Στιγμιότυπα εφαρμογής
+Παρακάτω θα βρείτε μερικά στιγμιότυπα από το ίδιο το QGIS και μια επιλογή χαρτών που δημιουργήθηκαν με το QGIS.
 
 [Go to screenshots]({{< ref "project/overview/screenshots.md" >}})
 

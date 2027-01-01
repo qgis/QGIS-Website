@@ -19,7 +19,7 @@ Den tyska versionen av dokumentet är juridiskt bindande. Det kan översättas t
 1. **QGIS-projektet** – utveckling, underhåll och spridning av GIS-programvaran QGIS och annan programvara i de officiella QGIS-arkiven som fri programvara i Free Software Foundations mening.
 2. **”Föreningen”, ”QGIS.ORG”** – den ideella juridiska personen enligt Verein im Sinne des Schweizerischen Zivilgesetzbuches (Art. 60-79 ZGB)
 3. **QGIS-gemenskapen** – alla som deltar aktivt i QGIS-gemenskapen, däribland användare, kodbidragsgivare, de som bidrar med korrigeringar, översättare, dokumentationsansvariga, rådgivare och bidragsgivare på Stack Exchange.
-4. **QGIS-incheckare** – alla som har behörighet att checka in ändringar i något av QGIS officiella arkiv
+4. **QGIS-incheckare** – Alla som har fått behörighet att checka in ändringar i något av QGIS officiella kodförråd
 5. **QGIS Project Steering Committee (PSC)** – de valda representanterna för QGIS-gemenskapen som ger råd till styrelsen.
 6. **QGIS styrelse** – en del av PSC (se nedan) med mandat att utöva juridisk och ekonomisk tillsyn över QGIS.ORG. Styrelsen är föreningen QGIS.ORG:s juridiska företrädare.
 7. **Ordförande** – en person som väljs av styrelsen och är QGIS-projektets officiella representant.

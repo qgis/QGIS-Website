@@ -191,7 +191,7 @@ Det kan förhindra att automatiskt skapade teckenförklaringar blir för breda.
 
 <img src="images/entries/ec81517776eea3e38142ca38436789fbdb9e7f9a.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av North Road med stöd från SLYR
+Den här funktionen finansierades av North Road. Tack till SLYR!
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Uttryck

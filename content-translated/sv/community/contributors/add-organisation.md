@@ -66,7 +66,7 @@ ____
 ## Steg 3: Skicka in via en pullbegäran på GitHub
 ### Alternativ A: Använd GitHubs webbredigerare (enklast)
 1. **Klicka här för att redigera filen direkt:** [Redigera organizations.json](https://github.com/qgis/QGIS-Website/edit/main/data/contributors/organizations.json)
-   - GitHub skapar automatiskt en förgrening av arkivet åt dig
+   - GitHub skapar automatiskt en förgrening av kodförrådet åt dig
 2. **Bläddra längst ned** i filen
 3. **Lägg till ett kommatecken** efter det sista `}` i föregående post
 4. **Klistra in organisationens uppgifter** (från steg 2)

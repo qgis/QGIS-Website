@@ -34,7 +34,7 @@ QGIS-certifieringsprogrammet är utformat för att främja både engagemang i an
 #### Ansökan
 Du är skyldig att lämna in utbildningsmaterialet för var och en av dina kurser. Det omfattar övningar, föreläsningar och data. Detta material kommer att granskas för att kontrollera att det är aktuellt, ger en korrekt bild av QGIS-projektet och håller god kvalitet. Om materialet inte är av tillräcklig kvalitet kan detta vara skäl till avslag.
 
-Efter en första granskning kommer ansökan att skickas till lokala [QGIS-användargrupper](https://qgis.org/community/groups/) för yttrande. Denna del av granskningen bör vara klar inom en månad. Om det inte finns någon lokal QGIS-användargrupp kommer QGIS Project Steering Committee (PSC) att fatta ett beslut baserat på det material som tillhandahålls och ditt rykte bland användarna. I det senare fallet uppmuntras du att etablera en lokal QGIS-användargrupp. Om du inte anses vara en en väl ansedd medlem i QGIS-gemenskapen kan detta vara ett skäl till avslag.
+Efter en första granskning kommer ansökan att skickas till lokala [QGIS-användargrupper](https://qgis.org/community/groups/) för yttrande. Denna del av granskningen bör vara klar inom en månad. Om det inte finns någon lokal QGIS-användargrupp kommer QGIS Project Steering Committee (PSC) att fatta ett beslut baserat på det material som tillhandahålls och ditt rykte bland användarna. I det senare fallet uppmuntras du att etablera en lokal QGIS-användargrupp. Om du inte anses vara en väl ansedd medlem i QGIS-gemenskapen kan detta vara ett skäl till avslag.
 
 PSC kommer att fatta det slutliga beslutet. Om du accepteras som en QGIS-certifierad organisation kommer dina bidrag till projektet att publiceras för att skapa insyn.
 

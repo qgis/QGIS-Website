@@ -53,11 +53,11 @@ Det nattliga bygget i [OSGeo4W](https://trac.osgeo.org/osgeo4w) (paketet qgis-de
 ## Rapportera fel på QGIS webbplats eller i dokumentationen
 QGIS-projektet har en aktiv [webbplats](https://qgis.org) och omfattande [dokumentation](https://qgis.org/en/docs/index.html). Trots våra ansträngningar får du gärna rapportera om du hittar inaktuell information, felaktiga eller otydliga påståenden eller om värdefull information saknas.
 
-Källorna till dokumenten finns och hanteras i GitHub-arkiv. För att rapportera fel eller skicka ändringar behöver du ett GitHub-konto och vara inloggad.
+Huvudkällorna till dessa dokument finns och hanteras i GitHub-kodförråd. För att rapportera fel eller skicka ändringsförslag behöver du därför ett GitHub-konto och vara inloggad.
 
 Börja med att [skapa ett GitHub-konto](https://github.com/join).
 
-Välj sedan lämpligt arkiv:
+Välj sedan lämpligt kodförråd:
 - https://github.com/qgis/QGIS-Documentation/issues för QGIS-dokumentationen
 - https://github.com/qgis/QGIS-Website/issues för webbplatsen
 

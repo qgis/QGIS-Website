@@ -134,7 +134,7 @@ Det anger den kartskala där symbologins och etiketternas storlekar kan anges i 
 
 Om ett linjelager exempelvis har linjebredden 2 mm vid referensskalan 1:2000 återges linjerna med bredden 4 mm vid skalan 1:1000 och 1 mm vid skalan 1:4000.
 
-Funktionen finansierades av North Road med stöd från SLYR
+Den här funktionen finansierades av North Road. Tack till SLYR!
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Filteralternativ för att invertera rasterfärger
@@ -367,7 +367,7 @@ Två funktioner för att läsa EXIF-taggar ur bildfiler har lagts till i QGIS ut
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
 ## Digitalisering
 ### Funktion: Optimering av algoritmen för geometrifästning
-Geometrifästningen har blivit mycket snabbare efter ytterligare optimering. Små fästningsavstånd låser inte längre QGIS på obestämd tid.
+Geometrisnappningen har blivit mycket snabbare efter ytterligare optimering. Små snappningsavstånd låser inte längre QGIS på obestämd tid.
 
 Funktionen finansierades av [SwissTierras Colombia](https://www.swisstierrascolombia.com/)
 

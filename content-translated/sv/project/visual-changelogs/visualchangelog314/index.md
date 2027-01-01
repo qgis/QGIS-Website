@@ -75,7 +75,7 @@ Tidsfunktioner har integrerats för PostgreSQL-raster.
 
 ![bild4](images/entries/a8347da9570ae597bc17e23236e4eb4d57efb1d1.gif)
 
-Funktionen finansierades av ARPA Piemonte
+Den här funktionen finansierades av ARPA Piemonte.
 
 Den här funktionen utvecklades av [Alessandro Pasotti](https://api.github.com/users/elpaso)
 ### Funktion: Tidsinställningar för QGIS-projekt
@@ -917,7 +917,7 @@ Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawso
 ### Funktion: Skjut upp modellvalideringen
 I stället för att kräva att alla underalgoritmer genast är giltiga och har alla parametrar korrekt ifyllda skjuter funktionen upp modellvalideringen till körning eller tills den nya åtgärden ”Validera modell” används.
 
-En vanlig källa till frustration i QGIS modelldesigner är att även modeller som fortfarande bearbetas hela tiden måste vara giltiga. Det går därför inte att lägga till en komponent och bara delvis fylla i dess inställningar. Allt måste anges direkt. Om du under tiden upptäcker att du behöver ändra något annat i modellen måste du avbryta och förlorar då alla inställningar du redan har gjort.
+En vanlig källa till frustration i QGIS modelldesigner är att även modeller som fortfarande bearbetas hela tiden måste vara giltiga. Det går därför inte att lägga till en komponent och bara delvis fylla i dess inställningar. Allt måste anges direkt. Om du under tiden upptäcker att du behöver ändra något annat i modellen måste du avbryta, och då förlorar du alla inställningar du redan har gjort.
 
 Valideringen skjuts nu upp till körningen. Modeller får tillfälligt vara ogiltiga, exempelvis när en algoritm bara delvis konfigurerats. Du kan fylla i det som saknas senare utan att förlora inställningar. Om du kör en ogiltig modell får du en varning som beskriver vad som behöver ändras.
 
@@ -1074,7 +1074,7 @@ Det gör iterativ modelldesign MYCKET enklare!
 
 Sponsrat av Alta Ehf
 
-Innehåller också en delvis portning av modelldesignerns dialogruta från Python till C++, eftersom C++ >> Python.
+Innehåller också en delvis överförd dialogruta för modelldesignern från Python till C++, eftersom C++ >> Python.
 
 Funktionen utvecklades av [Nyall Dawson](https://api.github.com/users/nyalldawson)
 ### Funktion: Kommentarer i bearbetningsmodeller

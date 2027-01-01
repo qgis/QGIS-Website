@@ -30,13 +30,13 @@ QGIS är fri programvara och du behöver inte betala för att använda den. Vi v
 
 {{<table-of-contents >}}
 ## Användargränssnitt
-### Funktion: Hämta kartutbredningar direkt från layoutkartor och bokmärken
-Utbredningswidgeten i QGIS låter dig nu direkt hämta och matcha kartutbredningen från bokmärken och layouter i projektet. Det sparar tid!
+### Ny funktion: Hämta kartutbredningar direkt från layoutkartor och bokmärken
+Det här sparar tid! Med utbredningsfältet i QGIS kan du nu direkt hämta och matcha kartutbredningar från bokmärken och layouter i projektet.
 
 ![bild3](images/entries/2dc42086879501e4645c8f6b7bbaba0f90fa4164.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: Enklare skapande av anpassade koordinatreferenssystem
+### Ny funktion: Skapa egna referenssystem enklare
 När du väljer koordinatreferenssystem har ett nytt alternativ lagts till som låter dig ange en egen definition direkt från PROJ- eller WKT-strängar. Du behöver då inte först lägga till systemet i projektionsdatabasen.
 
 Det är enklare när du bara behöver definiera en projektion för ett enstaka ändamål, till exempel en översiktskarta med en projektion för en viss latitud och longitud.
@@ -46,18 +46,18 @@ Det är enklare när du bara behöver definiera en projektion för ett enstaka �
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Symbolik
 ### Funktion: Markör- och strecklinjer kan förskjutas längs linjen med en procentandel av dess längd (även negativt!)
-Du kan nu ange *förskjutning längs linjen* i procent för både markör- och strecklinjesymbollager. Förskjutningen räknas som en andel av linjens totala längd.
+Du kan nu ange *förskjutningen längs linjen* i procent för både markör- och strecklinjesymbolskikt. Förskjutningen beräknas som en andel av hela linjens längd.
 
 När inställningen *förskjutning längs linjen* för ett markör- eller strecklinjesymbollager är längre än en **sluten** ring fortsätter QGIS nu förskjutningen runt ringen. En förskjutning på 150 % behandlas exempelvis som 50 % av den slutna ringens längd.
 
-Det går också att ange negativ *förskjutning längs linjen* för en sluten ring. Negativa värden beräknas bakåt längs ringen.
+Slutligen gjorde vi det också möjligt att ange en negativ *förskjutning längs linjen* för en sluten ring. Negativa förskjutningar beräknas bakåt längs ringen.
 
 ![bild5](images/entries/78402d91402744c434c0501a4fa078b686f31251.webp)
 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Styr om första och sista nodens placering gäller varje del av flerdelade geometrier
+### Ny funktion: Styr om placering vid första och sista brytpunkten ska gälla varje del av en flerdelad geometri
 Det nya alternativet för markör- och strecklinjer styr om placeringen vid första och sista noden gäller varje del av en flerdelad linje eller polygon separat, eller bara den allra första och sista noden i hela geometrin.
 
 ![bild6](images/entries/49ea4f5c6e67426b41fefcdcb38cb3625e03bd34.gif)
@@ -66,7 +66,7 @@ Funktionen finansierades av [North Road med stöd från SLYR](https://north-road
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Placeringen ”På hörn” för markör- och strecklinjer ersätts av ”På inre hörn”
-Det nya läget *På inre noder* placerar symbolerna enbart på de **inre** noderna, alltså alla utom den första och sista.
+Det nya läget *På inre brytpunkter* placerar symbolerna enbart på alla **inre** brytpunkter, alltså alla utom den första och den sista.
 
 Tidigare placerade läget ”Brytpunkt” symboler på både första och sista brytpunkten samt på alla inre brytpunkter. Det var därför i princip omöjligt att använda en **annan** markör på första eller sista brytpunkten. Med *På inre brytpunkter* är det nu enkelt!
 
@@ -74,16 +74,16 @@ Tidigare placerade läget ”Brytpunkt” symboler på både första och sista b
 
 ![bild7](images/entries/4eaf67cc6d084f5f22f2dea6bdac9b62ab0ae25a.webp)
 
-Funktionen finansierades av North Road med stöd från SLYR
+Den här funktionen finansierades av North Road. Tack till SLYR!
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Kryssrutor för placering av markör- och strecklinjer
-Det blir enklare att skapa markör- eller strecklinjer med markörer på både den första **och** den sista noden, liksom i andra kombinationer.
+### Ny funktion: Placeringsalternativen i symbolskikt för markör- och strecklinjer är nu kryssrutor i stället för ömsesidigt uteslutande knappar
+Förbättringen gör det betydligt enklare att skapa markör- eller strecklinjer med markörer på både den första **och** den sista brytpunkten, bland andra användbara kombinationer!
 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Styr färgmodellen vid interpolering av färggradienter
+### Ny funktion: Välj färgmodell för interpolering i färgtoningsramper
 När en färggradient återges kan oberoende interpolering av rött, grönt och blått ge dunkla grå mellantoner. Ett alternativ är att interpolera färgernas nyans, mättnad och ljushet eller värde. Det kan ge klarare och mer tilltalande gradienter.
 
 Färgspecifikationen kan nu anges för varje stopp i en färgtoning med flera stopp, så att användarna styr interpoleringsmetoden. Det finns också ett alternativ för att styra riktningen för nyanskomponenten vid HSL/HSV-interpolering, vilket i vissa fall undviker oönskad interpolering genom hela regnbågens färgspektrum!
@@ -93,7 +93,7 @@ Den här [videon](https://user-images.githubusercontent.com/1829991/140872101-b6
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Ändra storlek på miniatyrbilder i stilhanteraren
+### Ny funktion: Ändra storlek på miniatyrbilderna i stilhanteraren
 Ett nytt skjutreglage styr storleken på miniatyrbilderna i stilhanteraren. Ibland är de för små för att symbolerna ska återges tydligt!
 
 ![bild8](images/entries/48ee80e3b2307562c724664ce3d59fa8ac7cf477.webp)
@@ -112,19 +112,19 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Symboler med rasterlinjer
 Den nya linjesymboltypen låter dig återge en rasterbild längs formen på ett linjeobjekt. Den ger nya möjligheter att symbolisera data i QGIS och är särskilt användbar för kartor med handritad eller målad stil.
 
-Det finns alternativ för att styra:
-- bildens sökväg, även datadefinierad sökväg
+Det finns alternativ för att styra följande
+- bildens sökväg (även datadefinierad sökväg)
 - linjebredd
 - opacitet
-- sammanfognings- och ändavslutningsstilar för linjer
+- stilar för linjeskarvar och linjeändar
 
 ![bild10](images/entries/fa66229ff4db5e654b673579cde7d58dff4cc85d.webp)
 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Välj klippningsbeteende för linjemönsterfyllningar
-Det går nu att styra hur linjer i en linjemönsterfyllning klipps till polygoner:
+### Ny funktion: Välj hur linjemönsterfyllningar klipps
+Du kan nu styra hur linjer i en symbol med linjemönsterfyllning klipps mot polygonernas form. Alternativen omfattar följande
 - **Klipp endast vid återgivning**: Linjer skapas över hela objektets *begränsningsruta* och klipps när de ritas. Ändpunkterna syns inte, precis som i äldre QGIS-versioner.
 - **Klipp linjer före återgivning**: Linjer klipps till polygonens *exakta form* före återgivning. Ändarna, inklusive ändavslutningar och markörlinjesymboler, syns och kan ibland sträcka sig utanför polygonen beroende på symbolinställningarna.
 - **Ingen klippning**: Linjerna klipps inte alls utan täcker hela objektets begränsningsruta.
@@ -134,34 +134,34 @@ Det går nu att styra hur linjer i en linjemönsterfyllning klipps till polygone
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Förbättrad återgivning av linjemönsterfyllningar
+### Ny funktion: Förbättrad rendering av linjemönsterfyllningar
 Vid export till vektorformat som PDF eller SVG, eller när en linjeundersymbol har dynamiska (datadefinierade) egenskaper, växlar QGIS nu automatiskt till att återge fyllningen linje för linje. Tidigare användes alltid ett plattmönster, vilket ofta gav synliga skarvar och andra oönskade artefakter.
 
-Förändringen har bland annat följande fördelar:
+Några av de många fördelarna med ändringen är följande
 - Mindre PDF- och SVG-filer – linjemönsterfyllningarna lagras inte som rasterbilder i utdata, så den totala filstorleken blir ofta mycket mindre
-- Exporterade PDF- och SVG-filer är lättare att efterbearbeta i exempelvis Inkscape eller Adobe Illustrator, eftersom varje linje i mönstret kan ändras.
+- Exporterade PDF- och SVG-filer är lättare att efterbearbeta i externa program, till exempel Inkscape eller Adobe Illustrator, eftersom varje linje i mönstret kan ändras för sig.
 - Bättre PDF- och SVG-kvalitet eftersom fyllningen är oberoende av DPI och ser skarp ut oavsett zoomnivå
-- Inga synliga artefakter vid vissa vinklar, avstånd eller linjesymbolstilar
+- Inga synliga artefakter vid vissa vinklar eller avstånd eller med vissa linjesymbolstilar
 
-Det öppnar också för nya symbolstilar, exempelvis:
-- linjemönster där enskilda linjer ändrar färg, bredd eller streckmönster
-- linjemönster med markörlinjesymboler vid mittpunkten
-- geometrigeneratoreffekter per linje, till exempel vågiga eller handritade linjer
+Ännu bättre är att ändringen möjliggör en rad nya symbolstilar, till exempel
+- linjemönster där de enskilda linjerna ändrar färg, bredd, streckmönster med mera.
+- linjemönster med linjemarkörsymboler i mittpunkten med mera
+- geometrigeneratoreffekter per linje, till exempel vågiga linjemönster och handritade linjestilar
 
 ![bild12](images/entries/ddab2e2d054c9535c86e7a94c2045e9ffa2b0b48.webp)
 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Rotationsvinkel för punktmönsterfyllningar
-Det går nu att ange en valfri rotationsvinkel för hela punktmönstret. Det är särskilt användbart när flera punktmönsterfyllningar läggs ovanpå varandra.
+### Ny funktion: Rotationsvinkel för punktmönsterfyllningar
+Du kan nu ange en valfri rotationsvinkel för punktmönsterfyllningar så att hela punktmönstret vrids. Det är särskilt användbart när du lägger flera punktmönsterfyllningar ovanpå varandra!
 
 ![bild13](images/entries/f43cb7d8a69d6765a0873888cbe6cc7f17bb8c51.gif)
 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Slumpmässig punktförskjutning för punktmönsterfyllningar
+### Ny funktion: Slumpmässiga punktförskjutningar för punktmönsterfyllningar
 Den valfria inställningen låter varje punkt i en punktmönsterfyllning förskjutas slumpmässigt högst det angivna avståndet i x- eller y-led. Maximal förskjutning kan anges i millimeter, punkter, kartenheter eller procent av mönstrets bredd eller höjd.
 
 Du kan ange ett valfritt slumptalsfrö för att undvika att symbolmönstren ”hoppar” mellan kartuppdateringar. Datadefinierade åsidosättningar stöds också.
@@ -173,7 +173,7 @@ Till skillnad från den befintliga symboltypen *slumpmässig markörfyllning* ti
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Koordinatreferensläge för linje- och punktmönsterfyllningar
+### Ny funktion: Inställning för koordinatreferensläge i symbolskikt med linje- och punktmönsterfyllning
 Symbollager för linje- och punktmönster har ett nytt koordinatreferensläge för att justera mönstrens förankring. Mönstren kan därmed linjera mellan angränsande och överlappande objekt.
 
 ![relief](https://changelog.qgis.orgimages/entries/e36d0e51676a76cf1655adc1453fd2a2e8a449b6.gif)
@@ -181,27 +181,27 @@ Symbollager för linje- och punktmönster har ett nytt koordinatreferensläge f�
 ![bild16](images/entries/afd8b9d9b32f494472a3787323764d9266f6f6ff.gif)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: Styr klippning av markörer i punktmönsterfyllningar
-Det nya alternativet styr hur markörer klipps i en punktmönsterfyllning:
+### Ny funktion: Styr klippning av markörer för punktmönsterfyllningar
+Med det här nya alternativet styr du hur markörer klipps i en punktmönsterfyllning. Alternativen omfattar följande:
 - **Klipp till form**: Markörer klipps vid formens gräns, så att ”avklippta” markörer kan synas (som i tidigare QGIS-versioner)
-- **Markörens tyngdpunkt inom formen**: Markörer ritas bara om tyngdpunkten ligger inom formen och klipps **inte** vid gränsen.
-- **Markören helt inom formen**: Markörer ritas bara om de ryms helt inom formen.
-- **Ingen klippning**: Hela markören ritas om **någon** del ligger inom formen.
+- **Markörens tyngdpunkt inom formen**: markörer ritas bara om deras tyngdpunkt ligger inom formen, och markörerna klipps **inte** vid formens gräns
+- **Markören helt inom formen**: markörer ritas bara om de ryms helt inom formen
+- **Ingen klippning**: hela markörsymboler ritas om **någon** del av markören ligger inom formen
 
 ![bild17](images/entries/4fcff106088f49e8828b8dfcbaa0867c7735aa71.webp)
 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Uttryck för att skapa triangulära, fyrkantiga och böjda vågor
+### Ny funktion: Uttrycksfunktioner för att skapa triangelvågor, fyrkantsvågor och rundade vågor
 Vi har lagt till uttrycksfunktioner som skapar vågiga linjer längs geometriers gränser. Flera vågformer finns, bland annat:
 - Våg (sinusliknande)
 - Triangulär
 - Fyrkantig
 
-Uttrycksfunktioner har också lagts till för regelbundna eller slumpmässiga vågor.
+Dessutom har uttrycksfunktioner lagts till för att skapa vågor med regelbundet eller slumpmässigt mönster.
 
-Med geometrigeneratorer kan uttrycken användas för avancerade kartografiska effekter!
+Tillsammans med geometrigeneratorer kan dessa uttryck användas för avancerade kartografiska effekter!
 
 ![bild18](images/entries/fc0f7dd38a16926620e0d1d62cce022b9d2618e5.webp)
 
@@ -217,17 +217,17 @@ Textbuffertens storlek, skuggans förskjutning och oskärperadien kan nu anges s
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Datadefinierade etikettpositioner med punktgeometrier
-Etiketternas datadefinierade placering kan nu knytas till ett punktgeometrifält eller uttryck. Tidigare kunde placeringen bara anges med två separata numeriska fält för x och y.
+### Ny funktion: Datadefinierade etikettpositioner med punktgeometrier
+Du kan nu låta ett punktgeometrifält eller ett uttryck styra den datadefinierade placeringen av etiketter. Tidigare versioner av QGIS krävde två separata numeriska fält för x och y.
 
-Verktyget *Flytta etikett* kan nu också ändra positionen för en etikett som är knuten till ett punktgeometrifält. Den nya positionen lagras då som en punktgeometri i attributet.
+Ändringen gör att du också kan använda verktyget *Flytta etikett* för att flytta en etikett som är knuten till ett punktgeometrifält. Den nya positionen lagras då som en punktgeometri i attributet.
 
 ![bild20](images/entries/0d4347d53e5b2383aab0b5207dcc9dd6317faf3f.webp)
 
-Funktionen finansierades av den schweiziska QGIS-användargruppen
+Den här funktionen finansierades av den schweiziska QGIS-användargruppen.
 
 Funktionen utvecklades av [Damiano Lombardi](http://OPENGIS.ch)
-### Funktion: Utsträckt text för etiketter och textformat
+### Ny funktion: Utdragen text för etiketter och textformat
 Text kan nu sträckas ut eller komprimeras horisontellt med en procentfaktor. Det är ofta användbart för att få plats med lite mer text i etiketter. Använd det sparsamt, eftersom kraftig utdragning kan ge fula resultat!
 
 **Obs!** Förbättringen kräver Qt 6.3 eller senare eller KDE:s 5.15-gren. I andra byggen är sträckningsalternativen dolda och kan inte anges.
@@ -237,7 +237,7 @@ Funktionen finansierades av [North Road med stöd från SLYR](https://north-road
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Rendering
 ### Funktion: Återge lager som grupper
-Denna kartografiska förbättring öppnar nya möjligheter för symbolisering och kartvisualisering i QGIS!
+Det här är ytterligare en kartografisk förbättring som ger helt nya möjligheter att utforma symboler och visualisera kartor i QGIS!
 
 Tidigare kunde QGIS gruppera lager i lagerträdet för att strukturera projekt, men grupperna påverkade inte hur de ingående lagren återgavs. I QGIS 3.24 har vi infört alternativet *Återge som grupp*, som gör att alla ingående lager återges som ett enda sammanfogat objekt när kartan ritas.
 
@@ -247,23 +247,23 @@ När ett lager ingår i en grupp med det nya alternativet *Återge som grupp* ak
 
 ![bild21](images/entries/aa14990a802d70d0302c5441ea955248bc1dd40d.webp)
 
-Funktionen finansierades av Andrew Fletcher.
+Den här funktionen finansierades av Andrew Fletcher.
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Stöd för linjemönster vid konvertering av Mapbox GL-stilar för vektorrutlager
-Med det nya rastrerade linjesymbollagret återger QGIS 3.24 nu linjemönster i Mapbox GL-stilar korrekt för nya vektorplattelager.
+Med det nya rasterlinjesymbolskiktet återger QGIS 3.24 nu linjemönster från Mapbox GL korrekt i nyinlagda vektorplattelager.
 
 ![bild22](images/entries/8a1550b27e8d8252b4b79267b0cef1c72ff10659.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: Stöd för bakgrundsstilar i Mapbox GL-stilsatta vektorplattelager
-Vi återger nu fördefinierade bakgrundsstilar i vektorrutlager med Mapbox GL-stil korrekt. Det förbättrar utseendet på vektorrutlager med mörka stilar avsevärt!
+### Ny funktion: Stöd för bakgrundsstilar i vektorplattelager med Mapbox GL-stilar
+QGIS återger nu fördefinierade bakgrundsstilar i vektorplattelager med Mapbox GL-stilar korrekt. Det förbättrar utseendet på vektorplattelager med mörka stilar avsevärt!
 
 ![bild23](images/entries/38d362b08812fcb3d9129f2f8881d3bf02e77703.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
 ## 3D-funktioner
-### Funktion: Ta hänsyn till Z-ordning vid återgivning av punktmoln i 2D
+### Ny funktion: Beakta Z-ordning vid rendering av punktmoln i 2D
 Ett nytt alternativ återger punktmoln enligt deras Z-ordning i 2D-kartvyer. När ordningen *nedifrån och upp* är aktiverad täcker punkter med större Z-värden de lägre punkterna, vilket ger utseendet av ett riktigt ortofoto. Det finns också en omvänd sortering (*uppifrån och ned*), där scenen ser ut att betraktas underifrån.
 
 ![bild24](images/entries/7edd9bfb77f56b17d2c74c43a8ca1a8ab7456298.webp)
@@ -294,11 +294,11 @@ Standardläget för navigering i tidigare QGIS-versioner kunde bete sig underlig
 
 Mer information finns i [Rätta terräng- och kameraproblem i 3D](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/215)
 
-Funktionen finansierades av QGIS.orgs bidrag (2021)
+Den här funktionen finansierades genom ett anslag från QGIS.org (2021).
 
 Funktionen utvecklades av [Nedjima Belgacem (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
 ## Utskriftslayouter
-### Funktion: Fullständigt stöd för textåtergivning i layoutetiketter
+### Ny funktion: Fullständiga textrenderingsmöjligheter för textetiketter i layouter
 I äldre QGIS-versioner behövdes HTML och CSS för att exempelvis lägga till skuggor i kartlayouternas text. I 3.24 kan du använda samma textegenskaper som vid etikettering även i layouter. Textobjekten stöder nu skuggor, textbuffertar, bakgrunder samt tecken- och ordavstånd.
 
 ![bild27](images/entries/42e4f30b9e1adc647a7b7ef774186d8b90374a9f.gif)
@@ -315,7 +315,7 @@ Den nya funktionen `geometry_type` returnerar geometrins övergripande typ, det 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Sortera overlay_intersects efter skärningsstorlek
+### Ny funktion: Sortera skärningar i overlay_intersects efter skärningsstorlek
 Vi har förbättrat funktionen `overlay_intersects` med två nya valfria argument:
 - **return_details**: Gäller bara tillsammans med ett uttryck. Sätt värdet till true för att returnera en lista med kartobjekt som innehåller objektets ”id”, uttryckets ”result” och värdet ”overlap”. För ett mållager med polygoner returneras även radien ”radius” för den största inskrivna cirkeln.
 - **sort_by_intersection_size**: Gäller bara tillsammans med ett uttryck. Sätt värdet till true för att returnera resultaten i fallande ordning efter överlappningsvärdet.
@@ -325,25 +325,25 @@ Vi har förbättrat funktionen `overlay_intersects` med två nya valfria argumen
 Funktionen finansierades av [Kanton Solothurn, Amt für Geoinformation](https://geo.so.ch/)
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
-### Funktion: Visa alla lagers fältnamn i uttrycksbyggaren
+### Ny funktion: Visa alla fältnamn i lagret när du bygger uttryck
 För att spara tid visas nu alla fältnamn från projektets lager direkt i uttrycksbyggaren. Dubbelklicka på ett fältnamn för att lägga till det i uttrycket som ett strängvärde (`'field_name'`).
 
 ![bild30](images/entries/e08ee30c934aa44f05b3037531e9502fd0d1feee.webp)
 
-Funktionen finansierades av ARPA Piemonte
+Den här funktionen finansierades av ARPA Piemonte.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: represent_attributes
 Den nya funktionen returnerar en karta med alla attributens fältnamn som nycklar och deras konfigurerade representationsvärden som värden. Representationen beror på varje attributs konfigurerade widgettyp.
 
-Funktionen kan anropas med noll, ett eller flera argument:
-- Utan parametrar returnerar funktionen representationen av attributen för det **aktuella objektet** i det aktuella lagret.
+Funktionen kan användas med noll, ett eller flera argument:
+- Om funktionen anropas utan parametrar returnerar den representationen av attributen för det **aktuella objektet** i det aktuella lagret.
 - Med enbart parametern ”feature” returneras attributens representation för det angivna objektet i det aktuella lagret.
 - Med parametrarna ”layer” och ”feature” returneras attributens representation för det angivna objektet i det angivna lagret.
 
 ![bild31](images/entries/2d81dc010346379fa47fb7f2e301f41d0b7f42fb.webp)
 
-Funktionen finansierades av Kanton Solothurn
+Den här funktionen finansierades av Kanton Solothurn.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Valfri minsta överlappningsarea och cirkelradie för overlay_intersection
@@ -353,7 +353,7 @@ Vi har lagt till två valfria argument till uttrycksfunktionen `overlay_intersec
 
 ![bild32](images/entries/c94c8c8c3879b90c6c0a602d8d932c505a9a6868.webp)
 
-Funktionen finansierades av Kanton Solothurn
+Den här funktionen finansierades av Kanton Solothurn.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Funktionen map_prefix_keys
@@ -365,11 +365,11 @@ returnerar: `{ 'prefix-1': 'one', 'prefix-2': 'two' }`
 
 ![bild33](images/entries/f8f2becdcaaa40fb07b3bb875928b3edcbdedcfc.webp)
 
-Funktionen finansierades av Kanton Solothurn
+Den här funktionen finansierades av Kanton Solothurn.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Funktionerna densify_by_count och densify_by_distance
-Funktionen fanns tidigare bara i bearbetningsverktygslådan och kan nu också användas i uttryck!
+Den här funktionen var tidigare bara tillgänglig i bearbetningsverktygslådan och kan nu också användas i uttryck!
 
 Funktionen finansierades av [North Road med stöd från SLYR](https://north-road.com)
 
@@ -383,11 +383,11 @@ Funktionen finansierades av [North Road med stöd från SLYR](https://north-road
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Funktion: Funktionen apply_dash_pattern
-Den nya uttrycksfunktionen tillämpar ett streckmönster på en geometri och returnerar en MultiLineString-geometri där varje linje eller ring ritas med streckmönstret.
+Den här nya uttrycksfunktionen tillämpar ett streckmönster på en geometri och returnerar en MultiLineString-geometri där varje linje eller ring i indatageometrin ritas med ett streckat linjemönster.
 
 Regler kan styra hur streckmönstret justeras vid linjernas ändar. Om du anger en start- eller slutregel avgör alternativet ”adjustment” om både streck och mellanrum, enbart streck eller enbart mellanrum ska justeras för att uppfylla reglerna.
 
-Det går också att ange en valfri mönsterförskjutning för att bestämma var i mönstret resultatet börjar.
+Du kan också ange en valfri förskjutning för att bestämma var i mönstret resultatet ska börja.
 
 ![bild35](images/entries/ba54e83091593860e9e61425565b085ad082f5ff.webp)
 
@@ -407,7 +407,7 @@ Vi har utökat funktionen `get_feature` med stöd för filtrering efter flera at
 
 Funktionen utvecklades av [Alex](https://github.com/roya0045)
 ## Datahantering
-### Funktion: Stöd för multiredigering i relationsredigeraren
+### Ny funktion: Stöd för redigering av flera relationer i relationsredigeraren
 Relationsredigeraren har fått ett nytt läge för samtidig redigering där underordnade objekt snabbt kan läggas till för flera överordnade objekt. Du kan till exempel välja flera träd och lägga till en underhållspost för dem alla med ett klick.
 
 ![bild37](images/entries/c610c679ea1906d12ca9d4893e60796fd8a3ecab.gif)
@@ -416,25 +416,25 @@ Funktionen finansierades av [QGIS Model Baker](https://opengisch.github.io/QgisM
 
 Funktionen utvecklades av [Damiano Lombardi, OPENGIS.ch](https://github.com/domi4484)
 ## Metadata och metasökning
-### Funktion: Stöd för OGC API – Records i MetaSearch
+### Ny funktion: Stöd för OGC API – Records i MetaSearch
 MetaSearch har uppdaterats med stöd för standarden [OGC API – Records](https://ogcapi.ogc.org/records) (OARec). I utvecklingen av OGC API efterträder Records OGC:CSW, på motsvarande sätt som OGC API – Features efterträder WFS.
 
 Standarden OGC API – Records utvecklas fortfarande och OGC planerar en offentlig remiss för första kvartalet 2022. Observera att specifikationen är ett utkast och kan ändras under de närmaste månaderna. Hanteringen av länkar som kan användas för åtgärder behöver ännu preciseras, vilket bör förbättra arbetsflödet jämfört med CSW:s publicera/sök/anslut.
 
-Funktionen i QGIS gör sökningen enklare och hjälper både användare och leverantörer på längre sikt.
+Den här funktionen i QGIS gör det mycket enklare att söka och kommer att hjälpa både användare och leverantörer på lång sikt.
 
 ![bild38](images/entries/5422b5fd0f6fce0bff486b0268a425f7498b1efc.webp)
 
 Funktionen utvecklades av [Tom Kralidis](https://github.com/tomkralidis)
 ## Formulär och widgetar
-### Funktion: Åtgärder för formulärinskickning med HTTP POST
+### Ny funktion: Åtgärder för att skicka formulär med HTTP POST
 I QGIS 3.24 lade vi till två HTTP POST-åtgärder som liknar den befintliga åtgärden `Open`, vilken använder HTTP GET.
 
-Åtgärderna skiljer sig åt i hur formulärdata kodas:
+De två åtgärderna skiljer sig åt i hur formulärdata kodas:
 1. application/x-www-form-urlencoded
 2. multipart/form-data
 
-I båda fallen skickas data till åtgärden i en URL med URL-kodning.
+I båda fallen skickas data till åtgärden i en URL-kodad webbadress.
 
 En ny funktion, `url_encode(<map>)`, konverterar en ordlista (en avbildning) till det kodade formatet.
 
@@ -442,22 +442,22 @@ När innehållet har lagrats i en tillfällig fil öppnas svaret från den skick
 
 ![bild39](images/entries/7d4d7ec8aa1eb9c16be7e2e8dad3af8c6fc900a1.webp)
 
-Funktionen finansierades av Kanton Solothurn
+Den här funktionen finansierades av Kanton Solothurn.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
-### Funktion: Ny knapp för att öppna attributtabellen med filtrerade objekt
+### Ny funktion: Knapp för att öppna attributtabellen för filtrerade objekt
 Vi har lagt till en knapp i attributformulärets sökläge som öppnar en attributtabell med enbart matchande objekt.
 
 ![bild40](images/entries/1dfb86fa1bec6a73056c703ae49504cc2b61fb7a.gif)
 
-Funktionen finansierades av ARPA Piemonte
+Den här funktionen finansierades av ARPA Piemonte.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Analysverktyg
-### Funktion: Lägg till rundhetsmetod för kurvpolygoner
+### Ny funktion: Metod för att beräkna rundhet hos kurvpolygoner
 Vi har lagt till metoden ”roundness” i `QgsCurvePolygon` för att beräkna ett ytobjekts rundhet enligt formeln `Roundness = (4 * pi * Area) / Perimeter^2`.
 
-En ny uttrycksfunktion och ett bearbetningsverktyg för rundhet ingår också. Verktyget skapar ett nytt lager med varje objekts rundhet i ett nytt fält.
+Detta omfattar ett nytt uttryck och ett bearbetningsverktyg för att beräkna rundhet. Verktyget skapar ett nytt lager med rundheten för varje objekt i ett nytt fält.
 
 ![bild41](images/entries/0ebc31c2437a3f5595257edd778d3f2fcbca9486.webp)
 
@@ -466,9 +466,9 @@ Funktionen utvecklades av [Antoine Facchini](https://github.com/Koyaani)
 ### Funktion: Algoritm för att extrahera etiketter
 För version 3.24 lade vi till ett nytt verktyg i QGIS bearbetningsverktygslåda, ”Extrahera etiketter”. Algoritmen extraherar etikettinformation från en återgiven karta med en viss utbredning och skala.
 
-Informationen omfattar positionen som punktgeometri, tillhörande lagernamn och objekt-id samt egenskaper som rotation, text, justering, teckensnitt, storlek och vikt.
+Den extraherade etikettinformationen omfattar positionen (som punktgeometrier), lagernamnet och objektets ID samt egenskaper för etikettens utseende, till exempel rotation, text, justering, typsnitt, storlek och vikt.
 
-Algoritmen skapar också en standardstil med etiketter men utan symboler för utdatalagret. När lagren dras till ett projekt ritas etiketterna då som vid exporten.
+Algoritmen skapar också en standardstil med etiketter men utan symboler för utdatalagret. Därmed kan du dra de sparade lagren till projekt och få etiketterna ritade precis som vid exporten.
 
 Om ett karttema anges vid extraheringen motsvarar de exporterade etiketterna temats synlighet och symbolisering. Om fältet lämnas tomt används projektets för närvarande synliga lager.
 
@@ -477,24 +477,24 @@ Om ett karttema anges vid extraheringen motsvarar de exporterade etiketterna tem
 Funktionen finansierades av [TEKSI](https://www.teksi.ch/)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://github.com/nirvn)
-### Funktion: Valfri utbredningsparameter för utdatalagret i GDAL:s rasterkalkylator
+### Ny funktion: Valfri utbredningsparameter för GDAL:s rasterkalkylator
 Med GDAL 3.3 eller senare kan du nu ange en valfri ”utdatautbredning” i bearbetningsverktyget GDAL:s rasterkalkylator i QGIS. Det är användbart för stora datamängder och gör det ofta onödigt att först skapa ett mellanliggande beskuret raster.
 
 ![bild43](images/entries/7ebbfa145decc6a81678410d53e4d96709d6b2c7.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: Valfri utbredning vid rasterklippning med GDAL-mask
+### Ny funktion: Valfri utbredningsparameter för GDAL:s algoritm för att klippa raster med en mask
 Vi har lagt till en valfri utbredningsparameter i GDAL-algoritmen ”Klipp raster med mask”, vilket kan vara användbart för stora rasterdatamängder.
 
 ![bild44](images/entries/08731bc9d93110cb048f5ac8c9256c9b7556694d.webp)
 
 Funktionen utvecklades av [Mathieu Pellerin](https://www.opengis.ch/)
-### Funktion: Omarbetad bearbetningshistorik
+### Ny funktion: Omarbetad bearbetningshistorik
 QGIS 3.24 innehåller en delvis implementerad version av ramverket i [QEP 130](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/130). Bearbetningsloggen har porterats till ramverket.
 
 Det nya sättet att lagra bearbetningshistorik är flexiblare och kan spara obegränsat med ytterligare information om verktyget, inklusive indata, utdata och hela textloggen. Historiken lagras nu i en SQLite-databas i stället för i en textfil, vilket effektiviserar lagring, hämtning och filtrering.
 
-Ramverket kan även användas för att lagra historiken för andra användaråtgärder, till exempel projektredigering och layoutexport.
+Det nya ramverket kan även användas utanför bearbetningen, till exempel för att spara historik över andra användaråtgärder som projektändringar och layoutexporter!
 
 Vi kommer att använda ramverket för att vidareutveckla dialogrutan för bearbetningshistorik. I version 3.24 använder vi det för flera användbara tillägg:
 - Om du högerklickar på en post i loggen kan du nu kopiera körningsparametrarna som ett motsvarande `qgis_process`-kommando. Det gör det mycket enkelt att skapa kommandon som kan köras från en kommandorad.
@@ -505,11 +505,11 @@ Vi kommer att använda ramverket för att vidareutveckla dialogrutan för bearbe
 Funktionen finansierades av [Research Institute for Nature and Forest](https://www.inbo.be/en), den flamländska regeringen
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Avancerade åtgärder i bearbetningsdialogrutor
+### Ny funktion: Avancerade åtgärder i bearbetningsdialogrutor
 Vi har lagt till nya åtgärder i bearbetningsdialogrutan, däribland **kopiera som qgis_process-kommando** och **kopiera/klistra in som JSON**. Tillsammans gör åtgärderna följande:
-- enkelt kopiera motsvarande PyQGIS-kommando för att köra verktyget med angivna parametrar
+- Gör det enkelt att kopiera motsvarande PyQGIS-kommando för att köra verktyget med de parametrar som angetts i dialogrutan
 - Gör det enkelt att skapa qgis_process-kommandon i QGIS gränssnitt, även för besvärliga parametervärden som utdata till särskilda GeoPackage-lager
-- kopiera dialogrutans inställningar som text för att lagra och senare återställa dem genom att klistra in värdena
+- Gör det möjligt att kopiera dialogrutans inställningar i textform, så att du enkelt kan spara dem och senare återställa dem genom att klistra in värdena.
 - Gör det enkelt att kopiera inställningarna till det JSON-format som qgis_process använder och se det förväntade formatet även för komplexa parametrar, som parametrar för TIN-interpolering.
 
 ![bild46](images/entries/d372e3463624cffbf522dd16d72d17570a7c511b.webp)
@@ -517,24 +517,24 @@ Vi har lagt till nya åtgärder i bearbetningsdialogrutan, däribland **kopiera 
 Funktionen finansierades av [Research Institute for Nature and Forest](https://www.inbo.be/en), den flamländska regeringen
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Exportera atlas till en enda PDF-fil
+### Ny funktion: Exportera en atlas till en enda PDF-fil
 Du kan nu exportera en kartbokslayout till en enda sammanfogad PDF-fil med bearbetningsalgoritmen ”Exportera kartbokslayout som PDF”.
 
 ![bild47](images/entries/ced24ad63c3ff2bf6d47b975a965e6a0b9b28466.webp)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Projektmodeller visas i projektmenyn
+### Ny funktion: Projektmodeller visas på projektmenyn
 Vi har lagt till en undermeny i menyn ”Projekt” som listar alla bearbetningsmodeller som lagras i det aktuella projektet. Där kan du snabbt starta de projektspecifika modellerna enskilt eller i omgångar!
 
 ![bild48](images/entries/46c8c42ecd96ab046c3e8fcf944607621f43b2f8.webp)
 
-Funktionen finansierades av Kanton Solothurn
+Den här funktionen finansierades av Kanton Solothurn.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
-### Funktion: Lägg till en målparameter och utdata för punktmoln i bearbetning
-Punktmolnsstödet i bearbetningsramverket har utökats och förbättrats genom att
+### Ny funktion: Punktmoln som destinationsparameter och utdata i bearbetningen
+Vi har utökat och förbättrat stödet för punktmoln i bearbetningen, bland annat genom följande ändringar:
 - Rätta filtreringen av punktmolnslager i komponenten baserad på `QgsProcessingMapLayerComboBox` som används för parametrar
-- en målparametertyp och utdatatyp för punktmoln med tillhörande widgetar har lagts till. De är användbara för externa leverantörer och insticksmoduler som skapar punktmoln
+- Vi har lagt till en parametertyp för punktmolnsdestinationer och typer för punktmolnsutdata med tillhörande gränssnittselement. Dessa är för närvarande användbara för tredjepartsleverantörer och insticksmoduler som skapar punktmolnsutdata.
 - Göra de nya punktmolnsparametrarna för utdata och mål tillgängliga i omslaget `algfactory`
 
 Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
@@ -542,9 +542,9 @@ Funktionen utvecklades av [Alexander Bruy](https://github.com/alexbruy)
 I QGIS 3.24 har vi gett arrayfält fullvärdigt stöd i bearbetningsverktygslådan! Följande algoritmer har uppdaterats för att stödja arrayfält:
 - Algoritmen Omstrukturera;
 - Aggregera,
-- Lägg till fält i attributtabell,
+- Algoritmen Lägg till fält i attributtabell
 - Fältkalkylator och
-- Avancerad fältkalkylator (Python).
+- Algoritmen Avancerad fältkalkylator (Python)
 
 Funktionen finansierades av [SwissTierras Colombia](https://www.swisstierrascolombia.com/)
 
@@ -565,7 +565,7 @@ Exempel: `./qgis --skipbadlayers` eller `./qgis -B`
 
 Vid automatisering eller andra processer efter start kan det vara önskvärt att starten inte avbryts av felaktiga lager. Efter start ignorerar QGIS saknade lager men markerar dem fortfarande som felaktiga i lagerlistan.
 
-Giuseppe Baiamonte föreslog funktionen under QGIS öppna dag den 17 december 2021, då den också kodades inför deltagarna.
+Giuseppe Baiamonte föreslog funktionen under QGIS öppna dag den 17 december 2021, då den också programmerades inför deltagarna.
 
 ![bild49](images/entries/3b60790eb1b2f970940e9280d3eccee6a6f2b8f9.webp)
 
@@ -583,7 +583,7 @@ JSON-objektet måste innehålla nyckeln ”inputs”, som är en avbildning av i
 ``` 
 echo "{"inputs": {\"INPUT\": \"my_shape.shp\", DISTANCE: 5}}" | qgis_process run native:buffer -
 ```
-Objektet kan också innehålla inställningar för avstånds- och areaenheter, ellipsoid och projektsökväg:
+Dessutom kan extra inställningar som avståndsenheter, areaenheter, ellipsoid och projektsökväg ingå i JSON-objektet:
 ``` 
 {
     'ellipsoid': 'EPSG:7019',
@@ -605,7 +605,7 @@ Kommandoradsverktyget qgis_process stöder nu att köra en Python-skriptalgoritm
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ## Dataleverantörer
-### Funktion: Tydligare felmeddelanden från XYZ-rasterplattor, WMS och vektorplattor
+### Ny funktion: Tydligare felmeddelanden från XYZ-rasterplattor, WMS och vektorplattor
 Serverfel vid nätverksförfrågningar för XYZ, vektorrutor eller WMS visas nu direkt i QGIS-fönstrets meddelanderad. Felmeddelandena har gjorts tydligare och mer informativa genom att serverns ursprungliga feltext tas med när det är möjligt!
 
 ![bild50](images/entries/006a532d89422cfe5ddb6638ae635384e4f8b8f2.gif)
@@ -613,13 +613,13 @@ Serverfel vid nätverksförfrågningar för XYZ, vektorrutor eller WMS visas nu 
 Funktionen finansierades av [MapTiler](https://www.maptiler.com/)
 
 Funktionen utvecklades av [Lutra Consulting (Vincent Cloarec)](http://www.lutraconsulting.co.uk)
-### Funktion: Färdig anslutning till Mapzen Global Terrain-plattor
+### Ny funktion: Färdig anslutning till Mapzen Global Terrain-plattor
 QGIS har nu inbyggt stöd för Terrarium DEM-formatet för WMS/XYZ-lager. Det går också att direkt lägga till Mapzen Global Terrain Tiles som finns på AWS. Det nya alternativet MapZen finns i XYZ-avsnittet i bläddrarpanelen. Därmed finns en global höjdmodell omedelbart tillgänglig för projekten! Se även <https://registry.opendata.aws/terrain-tiles/>
 
 ![bild51](images/entries/68cfde8b146eb42d4e75fd089adb2fbe8e7e5012.webp)
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
-### Funktion: Autentiseringsmetoden HMAC SHA256 för MapTiler
+### Ny funktion: Autentiseringsmetoden HMAC SHA256 för MapTiler
 Vi har lagt till en autentiseringsmetod för MapTiler som låter dig använda en token autentiserad med HMAC-SHA256.
 
 ![bild52](images/entries/3f4f8ef8eef605c25bf84e0e86420c6493e02729.webp)

@@ -314,7 +314,7 @@ En ny bearbetningsalgoritm för nätdataset exporterar en yta i nätet som en Mu
 Funktionen utvecklades av [Jan Caha](https://github.com/JanCaha)
 ## Profilplottar
 ### Funktion: Egen tolerans för vektorlager
-Användaren kan ange en egen tolerans genom egenskapen `custom tolerance` i lagrets höjdegenskaper. När den anges åsidosätter den den globala toleransparametern i panelen Höjdprofil.
+Användaren kan ange en egen tolerans genom egenskapen `custom tolerance` i lagrets höjdegenskaper. När den anges åsidosätter den globala toleransparametern i panelen Höjdprofil.
 
 ![](images/entries/235450d3d9a4e73de42c567c3fc7120b31b5185f)
 

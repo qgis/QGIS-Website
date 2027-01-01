@@ -79,66 +79,66 @@ Per le mappe adattive come quelle della [storia sul petrolio dell'Isis](http://i
 
 Un altro strumento utile è Google My Maps, che permette ai giornalisti di tutto il mondo di segnare posizioni su una mappa: poi possiamo scaricarle come file kmz e importarle direttamente in QGIS.
 
-The final tool I use is Adobe After Effects as I have recently got into animating my maps to take the user on a journey. As used in the Land Rush series recently:
+L'ultimo strumento che uso è Adobe After Effects: di recente ho iniziato ad animare le mie mappe per accompagnare l'utente in un viaggio, come nella recente serie Land Rush:
 - [Land Rush Ethiopia](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
 - [Land Rush Myanmar](https://ig.ft.com/sites/land-rush-investment/myanmar/)
 - [Land Rush Indonesia](https://ig.ft.com/sites/land-rush-investment/indonesia/)
 
-**QGIS**: Do you use other spatial tools or GIS besides QGIS, and if yes, which ones?
+**QGIS**: Usi altri strumenti spaziali o GIS oltre a QGIS? Se sì, quali?
 
-**Steven**: QGIS all the way for me, but as mentioned above some of my colleagues use Map Publisher as well.
+**Steven**: Per me solo QGIS, ma come ho detto alcuni miei colleghi usano anche Map Publisher.
 
 ![](../images/ft_isis-air-strikes_febupdate.png)
 
-*Example: Strikes on Syria in February 2016.*
+*Esempio: attacchi in Siria a febbraio 2016.*
 
-**QGIS**: Can you describe the strengths and weaknesses of QGIS regarding the tasks you have to do?
+**QGIS**: Puoi descrivere i punti di forza e di debolezza di QGIS rispetto alle attività che devi svolgere?
 
-**Steven**: When I first used QGIS I saw it as a specialist tool, fit for only dealing with specific tasks. I really didn't see it a production tool. In late 2014 two of my colleagues went on a QGIS course held by Alasdair Rae at Sheffield University. They both enthused about how good QGIS was, so I took it upon myself to evaluate it as a tool that could be used to produce all our maps.
+**Steven**: Quando ho usato QGIS per la prima volta l'ho visto come uno strumento specialistico, adatto solo ad attività specifiche. Non lo vedevo proprio come uno strumento di produzione. Alla fine del 2014 due miei colleghi hanno seguito un corso su QGIS tenuto da Alasdair Rae alla Sheffield University. Entrambi erano entusiasti di QGIS, quindi ho deciso di valutarlo come strumento per produrre tutte le nostre mappe.
 
-Within about two weeks I was convinced that it would be viable. The main selling point was the ability to set up style guides for everything including zoom level styling for street-level maps.
+Nel giro di circa due settimane mi ero convinto che fosse una soluzione praticabile. Il punto decisivo è stata la possibilità di impostare guide di stile per tutto, compresi gli stili in base al livello di zoom per le mappe a livello stradale.
 
-I have a system set up where we have sets of Google sheets with columns for name, lat, long, marker-icon, fontweight, fontsize and whether you want the marker visible or not.
+Ho impostato un sistema con una serie di fogli Google con colonne per nome, lat, long, icona del simbolo, spessore e dimensione del carattere e per indicare se il simbolo deve essere visibile o no.
 
-The marker icon is a dropdown connected to a vLookUp table which fills in all the details for that marker.
+L'icona del simbolo è un menu a tendina collegato a una tabella vLookUp, che compila tutti i dettagli di quel simbolo.
 
-So all I have to do is download the csv, import it into QGIS, apply a style and I have a map that is 95% ready to go.
+Quindi devo solo scaricare il csv, importarlo in QGIS, applicare uno stile e ho una mappa pronta al 95%.
 
-To be perfectly honest I can't think of any weaknesses, there are a couple of things that I would like to see or be able to do but, I don't see that as a weakness, just a missing feature.
+A essere sincero non mi viene in mente nessun punto debole. Ci sono un paio di cose che mi piacerebbe vedere o poter fare, ma non le considero punti deboli, solo funzionalità mancanti.
 
 ![](../images/ft_chinaMigration.png)
 
-*Example: Urban Attraction and Migration within China.*
+*Esempio: attrazione urbana e migrazione in Cina.*
 
-**QGIS**: What are the concepts or features you like the most in QGIS?
+**QGIS**: Quali sono i concetti o le funzionalità di QGIS che ti piacciono di più?
 
-**Steven**: There are numerous features that I would class as life savers! But primarily Quick OSM and Georeferencer have saved me so much time, this is absolutely essential when deadlines are tight. Which, when working for a news organisation, is usually 90% of the time.
+**Steven**: Ci sono numerose funzionalità che definirei dei salvavita! Ma soprattutto Quick OSM e il Georeferenziatore mi hanno fatto risparmiare moltissimo tempo, cosa assolutamente essenziale quando le scadenze sono strette. E quando si lavora per una testata giornalistica succede di solito il 90% delle volte.
 
 ![](../images/ft_china_henanGuangdong.png)
 
-*Example: Urban Attraction and Migration within China. Detail views.*
+*Esempio: attrazione urbana e migrazione in Cina. Viste di dettaglio.*
 
-**QGIS**: What features or functionality in QGIS do you miss the most? Do you have a list of missing features that would help you a lot if implemented?
+**QGIS**: Quali caratteristiche o funzionalità ti mancano di più in QGIS? Hai un elenco di funzionalità mancanti che ti aiuterebbero molto se venissero implementate?
 
-**Steven**: A couple of things I would like to see in future versions are\...
+**Steven**: Un paio di cose che vorrei vedere nelle versioni future sono\...
 
-Bezier curve support, this would be particularly useful in conjunction with Georeferencer. I know there is a spline plugin but it doesn't give you the full control a bezier curve would.
+Il supporto per le curve di Bezier, che sarebbe particolarmente utile insieme al Georeferenziatore. So che esiste un plugin per le spline, ma non offre il pieno controllo che darebbe una curva di Bezier.
 
-Being able to save as image at larger file sizes. Currently this is the only way I can create a georeferenced crop of a DEM file to take into Blender. But it is limited to the size of your screen. If I had an 8,000 pixel DEM file loaded into QGIS I would like to be able to export the crop at a larger size than my screen for use in HD video for example.
+La possibilità di salvare come immagine con dimensioni maggiori. Attualmente è l'unico modo che ho per creare un ritaglio georeferenziato di un file DEM da portare in Blender, ma è limitato alle dimensioni dello schermo. Se avessi un file DEM da 8.000 pixel caricato in QGIS, vorrei poter esportare il ritaglio con dimensioni maggiori di quelle del mio schermo, per esempio per usarlo in un video HD.
 
-**QGIS**: If you miss certain features in QGIS that would help you - would you consider improving QGIS yourself (with coding in QGIS core or Python plugins), or would you consider to hire a QGIS developer to implement the missing feature for you? Or would you instead look for other tools to fill in that gap?
+**QGIS**: Se ti mancano alcune funzionalità in QGIS che ti sarebbero utili, prenderesti in considerazione l'idea di migliorare QGIS di persona (programmando nel core di QGIS o plugin in Python) o di assumere uno sviluppatore QGIS che implementi per te la funzionalità mancante? Oppure cercheresti altri strumenti per colmare quella lacuna?
 
-**Steven**: I certainly don't have the necessary skills to do the coding myself, I'm fairly proficient in Javascript but would struggle with Python. I would love to hire a developer to get features implemented but unfortunately I'm not in control of any budgets, so I use other tools to get around this.
+**Steven**: Di certo non ho le competenze necessarie per programmare di persona: me la cavo abbastanza bene con Javascript, ma farei fatica con Python. Mi piacerebbe molto assumere uno sviluppatore per far implementare le funzionalità, ma purtroppo non gestisco nessun budget, quindi uso altri strumenti per aggirare il problema.
 
 ![](../images/ft_us_broadband_internet_subscription.png)
 
-*Example: Percentage of households with a broadband internet subscription in the US.*
+*Esempio: percentuale di famiglie con un abbonamento a Internet a banda larga negli Stati Uniti.*
 
-**QGIS**: Let\'s talk about user experience - the QGIS team is aware that there are various places in the UI (dialogs, panels, etc) that could be improved a lot. Can you tell us a little bit where in the UI you see the biggest potential for a UI overhaul?
+**QGIS**: Parliamo dell'esperienza utente: il team di QGIS sa che diversi punti dell'interfaccia (finestre di dialogo, pannelli, ecc.) si potrebbero migliorare molto. Puoi dirci in quali parti dell'interfaccia vedi il maggior potenziale per una revisione?
 
-**Steven**: I think the main tools are fine as they are, once you are familiar with them they're pretty obvious. However, one thing I do find a little frustrating is trying to hunt down a plugin once it's been installed. They either create their own menu (MMQGIS), live under one of the menus (Georeferencer) or create their own icon (threejs). It would be handy to have a plugin window that has all installed plugins in it. Again this isn't a deal breaker but would make it easier than hunting in several different locations.
+**Steven**: Credo che gli strumenti principali vadano bene così come sono: una volta che li conosci sono piuttosto intuitivi. Una cosa che trovo un po' frustrante, però, è andare a cercare un plugin dopo averlo installato. I plugin possono creare un proprio menu (MMQGIS), trovarsi sotto uno dei menu (Georeferenziatore) o creare una propria icona (threejs). Sarebbe comodo avere una finestra dei plugin con tutti quelli installati. Anche in questo caso non è un problema insormontabile, ma sarebbe più facile che cercare in tanti posti diversi.
 
-**QGIS**: Thank you for your time and the work you do for promoting and documenting workflows in QGIS!
+**QGIS**: Grazie per il tuo tempo e per il lavoro che fai per promuovere e documentare i flussi di lavoro in QGIS!
 
 ![](../images/ft_potrait_steve_bernard.jpg)
 

@@ -820,7 +820,7 @@ Funktionen utvecklades av [Jacky Volpes (Oslandia)](https://oslandia.com/)
 | Rätta rotation och justering av punkttextanteckningar | Ej rapporterat | [PR #53337](https://github.com/qgis/QGIS/pull/53337) | Ej tillämpligt |
 | Utöka intervallet för z-index i snurrutan för anteckningar | Ej rapporterat | [PR #53319](https://github.com/qgis/QGIS/pull/53319) | [PR #53326](https://github.com/qgis/QGIS/pull/53326) |
 | Rätta felaktig skalning av textens bakgrundsmarkörer i anteckningar | Ej rapporterat | [PR #53318](https://github.com/qgis/QGIS/pull/53318) | Rätta en krasch vid ogiltiga sökvägar till GRASS-lager |
-| Markera fjärrmappar i OneDrive som fjärrresurser för att undvika långsam öppning av sökvägar på Windows | [#51710](https://github.com/qgis/QGIS/issues/51710) | [PR #53315](https://github.com/qgis/QGIS/pull/53315) | För riskabelt |
+| Markera fjärrmappar i OneDrive som fjärrmappar för att undvika att det tar lång tid att öppna sökvägar i Windows | [#51710](https://github.com/qgis/QGIS/issues/51710) | [PR #53315](https://github.com/qgis/QGIS/pull/53315) | För riskabelt |
 | Rätta krasch när nya GRASS-kartområden skapas genom att trycka på \"Set\" utan att välja en region | Ej rapporterat | [PR #53293](https://github.com/qgis/QGIS/pull/53293) | [PR #53311](https://github.com/qgis/QGIS/pull/53311) |
 | Rätta testresultat för anpassad koordinattransformation | [#52184](https://github.com/qgis/QGIS/issues/52184) | [PR #53292](https://github.com/qgis/QGIS/pull/53292) | [PR #53353](https://github.com/qgis/QGIS/pull/53353) |
 | Skapa inte alfaband för ovridna raster med söder uppåt | [#50879](https://github.com/qgis/QGIS/issues/50879) | [PR #53290](https://github.com/qgis/QGIS/pull/53290) | [PR #53310](https://github.com/qgis/QGIS/pull/53310) |

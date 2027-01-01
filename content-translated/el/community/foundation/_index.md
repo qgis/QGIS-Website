@@ -2,7 +2,8 @@
 HasBanner: false
 draft: false
 sidebar: true
-subtitle: Giving the power of spatial visualization and decision making tools to everyone
+subtitle: Παροχή της δύναμης των εργαλείων χωρικής απεικόνισης και λήψης αποφάσεων
+  σε όλους
 title: QGIS Foundation
 type: page
 

@@ -258,7 +258,7 @@ Datakällhanteraren har dessutom en ny flik för sökning i lagermetadata, och d
 
 ![bild21](images/entries/17fc26636b3c1fe423ec8f715e69365495519add.webp)
 
-Funktionen finansierades av ARPA Piemonte
+Den här funktionen finansierades av ARPA Piemonte.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ## Bearbetning
@@ -292,7 +292,7 @@ Bearbetningsverktyget ”Paketera lager” kan nu följa projektets relationer o
 
 ![bild25](images/entries/26076b13de92a8ac2a1fea1511e03776c1aeae13.webp)
 
-Funktionen finansierades av ARPA Piemonte
+Den här funktionen finansierades av ARPA Piemonte.
 
 Funktionen utvecklades av [Alessandro Pasotti](https://github.com/elpaso)
 ### Funktion: Lägg till parametern \"Offset\" i \"Drape\"-algoritmerna

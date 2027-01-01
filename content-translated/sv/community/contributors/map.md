@@ -19,7 +19,7 @@ Den här interaktiva kartan visar hur QGIS-bidragsgivare är fördelade över v�
 - **Bidragskategorier**: Visa bidragen uppdelade efter område (kärnan, dokumentationen, webbplatserna)
 
 ### Datakälla
-Uppgifter om bidragsgivare skapas automatiskt från GitHub-arkiv och omfattar bidrag till:
+Uppgifter om bidragsgivare skapas automatiskt från GitHub-kodförråd och omfattar bidrag till:
 - QGIS-kärnan
 - QGIS-dokumentation
 - QGIS webbplatser och relaterade projekt

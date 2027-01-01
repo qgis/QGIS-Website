@@ -2,8 +2,8 @@
 draft: 'true'
 heroImage: img/banners/banner3.png
 submenus: showcase
-subtitle: Amazing work from our community
-title: Gallery - Screenshots
+subtitle: Θαυμάσια δουλειά από την κοινότητά μας
+title: Γκαλερί - Στιγμιότυπα οθόνης
 type: page
 
 ---

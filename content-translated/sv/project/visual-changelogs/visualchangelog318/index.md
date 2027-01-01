@@ -555,9 +555,9 @@ QGIS Python-konsol kan nu köra flera markerade kommandon från historikdialogru
 
 Funktionen utvecklades av [Salvatore Larosa](https://api.github.com/users/slarosa)
 ### Funktion: Aktivera eller inaktivera insticksmoduler från kommandoraden
-Kommandoradsverktyget qgis_process har fått nya kommandon för att aktivera eller avaktivera insticksmoduler enligt följande:
+Kommandoradsverktyget qgis_process har fått nya kommandon för att aktivera eller inaktivera insticksmoduler enligt följande:
 - `qgis_process plugins enable plugin_name`: aktiverar den angivna insticksmodulen
-- `qgis_process plugins disable plugin_name`: avaktiverar den angivna insticksmodulen
+- `qgis_process plugins disable plugin_name`: inaktiverar den angivna insticksmodulen
 
 Detta förbättrar automatiseringen i QGIS och gör det möjligt att använda insticksmoduler utan grafiskt gränssnitt med qgis_process.
 

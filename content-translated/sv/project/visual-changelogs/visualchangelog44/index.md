@@ -118,7 +118,7 @@ Funktionen utvecklades av [Denis Rouzaud](https://github.com/3nids)
 ### Stöd för textjustering för anteckningsobjekt av typen text längs linje
 Gör det möjligt att placera texten i slutet eller mitten av linjen för anteckningsobjekt av typen ”text längs linje”.
 
-Funktionen finansierades av North Road med stöd från SLYR
+Den här funktionen finansierades av North Road. Tack till SLYR!
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
@@ -148,7 +148,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 ### Stöd för rotation av horisontella linjeetiketter
 Gör det möjligt att ange rotationsvinkeln för etiketter när linjeplaceringsläget ”horisontellt” används.
 
-Funktionen finansierades av North Road med stöd från SLYR
+Den här funktionen finansierades av North Road. Tack till SLYR!
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
@@ -310,7 +310,7 @@ När vinklar anges avlänkas förlängningarna i början eller slutet med den an
 
 <img src="images/entries/d23f87740e4c95b474779dac087339923c98e7fe.png" class="img-responsive img-rounded" />
 
-Funktionen finansierades av North Road med stöd från SLYR
+Den här funktionen finansierades av North Road. Tack till SLYR!
 
 Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
@@ -533,7 +533,7 @@ Funktionen utvecklades av [Nyall Dawson](https://github.com/nyalldawson)
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### SAGAs verktyg för interpolation med tunnplattssplines i QGIS
-Dessa är en direkt portning av SAGAs TPS-interpoleringsverktyg, uppdelad i två bearbetningsalgoritmer för att bättre motsvara QGIS algoritmbeteende.<br />Algoritmen ”Interpolation med tunnplattssplines (global)” motsvarar SAGAs standardinställningar. <br />En enda global tunnplattsspline genom alla indatapunkter används samtidigt för interpoleringen. Detta passar bara dataset med färre punkter.<br /><br />Algoritmen ”Interpolation med tunnplattssplines (lokal)” motsvarar SAGAs lokala läge med ett maximalt sökavstånd. En TPS skapas för varje rastercell utifrån de närmaste punkterna inom sökavståndet. Denna version är optimerad för mycket stora punktdataset.
+Det här är en direkt portning av SAGAs TPS-interpoleringsverktyg, uppdelad i två bearbetningsalgoritmer för att bättre motsvara QGIS algoritmbeteende.<br />Algoritmen ”Interpolation med tunnplattssplines (global)” motsvarar SAGAs standardinställningar. <br />En enda global tunnplattsspline genom alla indatapunkter används samtidigt för interpoleringen. Detta passar bara dataset med färre punkter.<br /><br />Algoritmen ”Interpolation med tunnplattssplines (lokal)” motsvarar SAGAs lokala läge med ett maximalt sökavstånd. En TPS skapas för varje rastercell utifrån de närmaste punkterna inom sökavståndet. Denna version är optimerad för mycket stora punktdataset.
 
 Den här funktionen finansierades av [Hans van der Kwast och en gräsrotsfinansieringskampanj](https://www.qwast-gis.com/l/crowdfunding-native-qgis-tools-for-hydrology/)
 
