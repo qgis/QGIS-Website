@@ -20,7 +20,7 @@ jobs:
         submodules: recursive
 
     - name: Install Nix
-      uses: cachix/install-nix-action@v31
+      uses: cachix/install-nix-action@v32
   
     - name: Set up Cachix
       uses: cachix/cachix-action@v17
