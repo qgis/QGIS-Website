@@ -1,7 +1,7 @@
 {
     "_meta": {
         "hash": {
-            "sha256": "b89af7fe058f9eb06fc52d11758639cd4f43c5dbfb877cb83c8fc507dd12c13f"
+            "sha256": "11459ca75d9cc47c8bfd4b25cc0d81f0467c517588b6399e918a6c82c9b0c435"
         },
         "pipfile-spec": 6,
         "requires": {
@@ -560,12 +560,12 @@
         },
         "rss-parser": {
             "hashes": [
-                "sha256:918c2f662838850fd902123e3955ab3d3be3aae8c463c5376a8aadd5ba9b213c",
-                "sha256:da1ad8c683e2948309988b0e52900ddcb918d82fd1181a49915d4b8ef8f5b52e"
+                "sha256:87b0b4d3c51442c90b60d35998522ac1a41e75c96c7be717583fe605187d2299",
+                "sha256:b5ad248c5a114d4556cd4e501fe6d3f9285ad171019acb0c2edb8c57662cb34a"
             ],
             "index": "pypi",
-            "markers": "python_version >= '3.7' and python_version < '4.0'",
-            "version": "==0.2.4"
+            "markers": "python_version >= '3.9' and python_version < '4.0'",
+            "version": "==3.0.0"
         },
         "s3transfer": {
             "hashes": [
@@ -628,6 +628,14 @@
             "markers": "python_version >= '3.8'",
             "version": "==4.70.1"
         },
+        "types-xmltodict": {
+            "hashes": [
+                "sha256:9224c2422c5b6359cf826685b4ee50b14dc2cb9134561ab793ef6b03dd7108e1",
+                "sha256:92812e17ffa9171416b35806cb5f4ed3f8f52b6724b2c555e4733e902ef4afd0"
+            ],
+            "markers": "python_version >= '3.8'",
+            "version": "==0.14.0.20241009"
+        },
         "typing-extensions": {
             "hashes": [
                 "sha256:04e5ca0351e0f3f85c6853954072df659d0d13fac324d0072316b67d7794700d",
@@ -645,6 +653,14 @@
             "index": "pypi",
             "markers": "python_version >= '2.7' and python_version != '3.0' and python_version != '3.1' and python_version != '3.2' and python_version != '3.3' and python_version != '3.4' and python_version != '3.5'",
             "version": "==1.26.13"
+        },
+        "xmltodict": {
+            "hashes": [
+                "sha256:341595a488e3e01a85a9d8911d8912fd922ede5fecc4dce437eb4b6c8d037e56",
+                "sha256:aa89e8fd76320154a40d19a0df04a4695fb9dc5ba977cbb68ab3e4eb225e7852"
+            ],
+            "markers": "python_version >= '3.4'",
+            "version": "==0.13.0"
         }
     },
     "develop": {}
