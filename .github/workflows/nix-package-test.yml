@@ -23,7 +23,7 @@ jobs:
       uses: cachix/install-nix-action@v31
   
     - name: Set up Cachix
-      uses: cachix/cachix-action@v17
+      uses: cachix/cachix-action@v18
       with:
         name: qgiswebsite
         # Use public cache for reading, no auth token needed
