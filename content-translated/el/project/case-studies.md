@@ -9,28 +9,28 @@ type: page
 ---
 {{<content-start >}}
 # Μελέτες Περίπτωσης
-> **Want to showcase your QGIS project?** [Submit your case study](#submit-your-case-study) and inspire the community with your success story.
+> **Θέλετε να παρουσιάσετε το έργο σας QGIS;** [Υποβάλετε τη μελέτη περίπτωσής σας](#submit-your-case-study) και εμπνεύστε την κοινότητα με την ιστορία επιτυχίας σας.
 
 {{<usecases >}}
 _______
 {{<rich-box-start icon="🙋" layoutClass="tips" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Submit Your Case Study
-Share your QGIS success story with the community! We welcome case study submissions that showcase real-world applications and inspire other users.
-### Option 1: Direct Contribution
-1. **Create your case study** - Add a new markdown file under `content/project/case-studies/` in the [QGIS Website repository](https://github.com/qgis/QGIS-Website/)
-2. **Follow the template** - Use existing case studies as a structural guide
-3. **Optimize images** - Add visuals to the `images/` folder in `.webp` format for optimal performance
-4. **Submit via PR** - Create a pull request with your contribution
+## Υποβάλετε τη Μελέτη Περίπτωσής σας
+Μοιραστείτε την ιστορία επιτυχίας σας με το QGIS με την κοινότητα! Καλωσορίζουμε υποβολές μελετών περιπτώσεων που παρουσιάζουν εφαρμογές πραγματικού κόσμου και εμπνέουν άλλους χρήστες.
+### Επιλογή 1: Άμεση Συνεισφορά
+1. **Δημιουργήστε τη μελέτη περίπτωσής σας** - Προσθέστε ένα νέο αρχείο markdown στον φάκελο `content/project/case-studies/` στο [αποθετήριο QGIS Website](https://github.com/qgis/QGIS-Website/)
+2. **Ακολουθήστε το πρότυπο** - Χρησιμοποιήστε υπάρχουσες μελέτες περιπτώσεων ως δομικό οδηγό
+3. **Βελτιστοποιήστε τις εικόνες** - Προσθέστε οπτικό υλικό στον φάκελο `images/` σε μορφή `.webp` για βέλτιστη απόδοση
+4. **Υποβάλετε μέσω PR** - Δημιουργήστε ένα pull request με τη συνεισφορά σας
 
-### Option 2: Submit via Issue
-1. **Open an issue** - Create a new issue in the [QGIS Website repository](https://github.com/qgis/QGIS-Website/issues)
-2. **Share your story** - Write your case study text directly in the issue description
-3. **Attach media** - Upload images, screenshots, or other relevant files to the issue
-4. **Let us handle the rest** - Our team will format and integrate your submission
+### Επιλογή 2: Υποβολή μέσω Issue
+1. **Ανοίξτε ένα issue** - Δημιουργήστε ένα νέο issue στο [αποθετήριο QGIS Website](https://github.com/qgis/QGIS-Website/issues)
+2. **Μοιραστείτε την ιστορία σας** - Γράψτε το κείμενο της μελέτης περίπτωσής σας απευθείας στην περιγραφή του issue
+3. **Επισυνάψτε πολυμέσα** - Ανεβάστε εικόνες, στιγμιότυπα οθόνης ή άλλα σχετικά αρχεία στο issue
+4. **Αφήστε τα υπόλοιπα σε εμάς** - Η ομάδα μας θα μορφοποιήσει και θα ενσωματώσει την υποβολή σας
 
-Your case study demonstrates QGIS capabilities and helps grow our community knowledge base.
+Η μελέτη περίπτωσής σας αποδεικνύει τις δυνατότητες του QGIS και βοηθά στην ανάπτυξη της βάσης γνώσεων της κοινότητάς μας.
 
 {{<rich-content-end >}}
 

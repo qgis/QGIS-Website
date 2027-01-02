@@ -18,17 +18,17 @@ type: page
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### Συμμετοχή στα Κανάλια Υποστήριξης
-{{<button class="is-primary1 is-small is-rounded" link="community/groups" text="User groups 🇩🇪 🇫🇷 🇪🇸" >}}
+{{<button class="is-primary1 is-small is-rounded" link="community/groups" text="Ομάδες χρηστών 🇩🇪 🇫🇷 🇪🇸" >}}
 
 {{<button class="is-primary1 is-small is-rounded" link="community/organisation/mailinglists" text="λίστες ταχυδρομίου QGIS" >}}
 
-{{<button class="is-primary1 is-small is-rounded" link="resources/support/#communication-channels" text="Chats rooms" >}}
+{{<button class="is-primary1 is-small is-rounded" link="resources/support/#communication-channels" text="Αίθουσες συζητήσεων" >}}
 
 Χρησιμοποιήστε τα κανάλια για να ζητήσετε βοήθεια από άλλους χρήστες και προγραμματιστές ή για να παραμένετε ενημερωμένοι για τα τρέχοντα γεγονότα του έργου.
 
 Μη διστάσετε να εγγραφείτε σε οποιαδήποτε από τις λίστες και θυμηθείτε να συνεισφέρετε απαντώντας σε ερωτήσεις και μοιράζοντας τις εμπειρίες σας.
 
-[Community support channels page]({{< ref "resources/support" >}})
+[Σελίδα καναλιών υποστήριξης κοινότητας]({{< ref "resources/support" >}})
 
 {{<rich-content-end >}}
 
@@ -46,7 +46,7 @@ type: page
 ### Αναφορά σφαλμάτων
 Αν αντιμετωπίσετε οποιοδήποτε πρόβλημα κατά την εργασία με το QGIS, ενημερώστε σχετικά τους προγραμματιστές του QGIS.
 
-[Report an issue]({{< ref "resources/support/bug-reporting" >}})
+[Αναφορά προβλήματος]({{< ref "resources/support/bug-reporting" >}})
 
 {{<rich-content-end >}}
 
@@ -64,7 +64,7 @@ type: page
 ### Τεκμηρίωση QGIS
 Η δημιουργία τεκμηρίωσης προσφέρει ένα ιδανικό σημείο εκκίνησης για την πρώτη σας συνεισφορά στο έργο. Αν ενδιαφέρεστε να συμμετάσχετε στην προσπάθεια τεκμηρίωσης, μπορείτε να βρείτε μια ήπια εισαγωγή και οδηγίες εδώ:
 
-[How to write documentation](https://docs.qgis.org/latest/en/docs/documentation_guidelines/)
+[Πώς να γράψετε τεκμηρίωση](https://docs.qgis.org/latest/en/docs/documentation_guidelines/)
 
 {{<rich-content-end >}}
 
@@ -82,7 +82,7 @@ type: page
 ### Μετάφραση QGIS
 Αν ενδιαφέρεστε να συνεισφέρετε στην προσπάθεια τεκμηρίωσης, όπως η μετάφραση του αγγλικού εγχειριδίου σε άλλη γλώσσα, μάθετε πώς να ξεκινήσετε εδώ:
 
-[How to translate QGIS](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html )
+[Πώς να μεταφράσετε το QGIS](https://docs.qgis.org/latest/en/docs/documentation_guidelines/do_translations.html )
 
 {{<rich-content-end >}}
 
@@ -100,7 +100,7 @@ type: page
 ### Ανάπτυξη ενός Πρόσθετου
 Σας ενδιαφέρει να δημιουργήσετε το δικό σας; Μάθετε πώς να ξεκινήσετε!
 
-[Develop Python plugins](https://docs.qgis.org/latest/en/docs/pyqgis_developer_cookbook/index.html)
+[Ανάπτυξη προσθέτων Python](https://docs.qgis.org/latest/en/docs/pyqgis_developer_cookbook/index.html)
 
 {{<rich-content-end >}}
 
@@ -122,7 +122,7 @@ type: page
 
 [Ρυθμίστε το περιβάλλον για την ανάπτυξη του QGIS Core](https://docs.qgis.org/latest/en/docs/developers_guide/index.html )
 
-[QGIS roadmap]({{< ref "resources/roadmap" >}})
+[Χάρτης πορείας QGIS]({{< ref "resources/roadmap" >}})
 
 {{<rich-content-end >}}
 
@@ -140,9 +140,9 @@ type: page
 ### Υποστήριξη & Δωρεά
 Χαιρετίζουμε δύο τύπους οικονομικών συνεισφορών:
 
-{{<button class="is-primary1" link="funding/membership" text="Become a Sustaining Member" >}}
+{{<button class="is-primary1" link="funding/membership" text="Γίνετε Υποστηρικτικό Μέλος" >}}
 
-{{<button class="is-primary6" link="funding/donate" text="One-Time Donation" >}}
+{{<button class="is-primary6" link="funding/donate" text="Εφάπαξ Δωρεά" >}}
 
 {{<rich-content-end >}}
 

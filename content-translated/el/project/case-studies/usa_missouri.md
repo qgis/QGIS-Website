@@ -7,56 +7,56 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/usa_missouri1.png
-title: QGIS Maps Historic Herpetofaunal Records (in Missouri, USA)
+title: Το QGIS χαρτογραφεί ιστορικά αρχεία ερπετοπανίδας (στο Missouri, ΗΠΑ)
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS Maps Historic Herpetofaunal Records (in Missouri, USA)
+# Το QGIS χαρτογραφεί ιστορικά αρχεία ερπετοπανίδας (στο Missouri, ΗΠΑ)
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>February 01, 2013</span>
+  <span>01 Φεβρουαρίου 2013</span>
 </p>
 
-The Missouri Herpetological Atlas Project (MOHAP) was initiated in 1997 as a result of the desire to obtain and easily update detailed distribution maps for Missouri (United States of America) amphibians and reptiles. A database was established to store all valid localities, including records published in historical literature sources and specimens vouchered from museums. From the database, a series of maps can be produced representing both locality records and \"county records\" for each species.
+Το Missouri Herpetological Atlas Project (MOHAP) ξεκίνησε το 1997 ως αποτέλεσμα της επιθυμίας απόκτησης και εύκολης ενημέρωσης λεπτομερών χαρτών κατανομής για τα αμφίβια και τα ερπετά του Missouri (Ηνωμένες Πολιτείες της Αμερικής). Δημιουργήθηκε μια βάση δεδομένων για την αποθήκευση όλων των έγκυρων τοποθεσιών, συμπεριλαμβανομένων εγγραφών που δημοσιεύτηκαν σε ιστορικές βιβλιογραφικές πηγές και δειγμάτων που τεκμηριώθηκαν από μουσεία. Από τη βάση δεδομένων, μπορεί να παραχθεί μια σειρά χαρτών που αντιπροσωπεύουν τόσο τα αρχεία τοποθεσιών όσο και τα \"county records\" για κάθε είδος.
 
-MOHAP hosts a web site at <http://atlas.moherp.org/> that describes the project in detail and displays a variety of static maps, all produced by QGIS. An atlas, published as a downloadable PDF, is released periodically as a gratis publication in the spirit of open access to scientific research (Daniel, R.E. and B.S. Edmond. 2012. Atlas of Missouri Amphibians and Reptiles for 2011. \<<http://atlas.moherp.org/pubs/atlas11.pdf>\>). Published maps are used by field biologists, land managers, and others to better understand species\' distributions in Missouri.
+Το MOHAP φιλοξενεί έναν ιστότοπο στο <http://atlas.moherp.org/> που περιγράφει λεπτομερώς το έργο και εμφανίζει μια ποικιλία στατικών χαρτών, όλοι παραγμένοι με QGIS. Ένας άτλας, δημοσιευμένος ως διαθέσιμο προς λήψη PDF, κυκλοφορεί περιοδικά ως δωρεάν έκδοση στο πνεύμα της ανοιχτής πρόσβασης στην επιστημονική έρευνα (Daniel, R.E. and B.S. Edmond. 2012. Atlas of Missouri Amphibians and Reptiles for 2011. \<<http://atlas.moherp.org/pubs/atlas11.pdf>\>). Οι δημοσιευμένοι χάρτες χρησιμοποιούνται από βιολόγους πεδίου, διαχειριστές γης και άλλους για την καλύτερη κατανόηση της κατανομής των ειδών στο Missouri.
 
-As of February 2013, the MOHAP database contained 31,495 entries representing the specimens housed in 34 museum collections and cited in 32 historical literature sources; 5,118 documented county records; 6,884 unique localities; and 12,866 unique species / locality combinations. The state\'s herpetofauna consists of 113 species.
-## Generate and Export Static Maps
-The process of creating maps with QGIS starts with data stored in several PostgreSQL tables, spatially-enabled with PostGIS. Because maps are static and ultimately destined for either the web or a printed atlas, they are generated automatically for each species using a custom QGIS Python plugin (Figures 1,2).
+Από τον Φεβρουάριο του 2013, η βάση δεδομένων του MOHAP περιείχε 31.495 εγγραφές που αντιπροσωπεύουν τα δείγματα που φυλάσσονται σε 34 μουσειακές συλλογές και αναφέρονται σε 32 ιστορικές βιβλιογραφικές πηγές· 5.118 τεκμηριωμένα county records· 6.884 μοναδικές τοποθεσίες· και 12.866 μοναδικούς συνδυασμούς ειδών / τοποθεσιών. Η ερπετοπανίδα της πολιτείας αποτελείται από 113 είδη.
+## Δημιουργία και εξαγωγή στατικών χαρτών
+Η διαδικασία δημιουργίας χαρτών με QGIS ξεκινά με δεδομένα αποθηκευμένα σε αρκετούς πίνακες PostgreSQL, με χωρική επέκταση μέσω PostGIS. Επειδή οι χάρτες είναι στατικοί και τελικά προορίζονται είτε για το web είτε για έναν εκτυπωμένο άτλαντα, παράγονται αυτόματα για κάθε είδος χρησιμοποιώντας ένα προσαρμοσμένο πρόσθετο QGIS Python (Εικόνες 1,2).
 
 <figure>
 <img src="../images/usa_missouri1.png" class="align-right" alt="usa_missouri1.png" />
-<figcaption>Custom map generation and export user interface, maps are generated and exported in a batch process.</figcaption>
+<figcaption>Προσαρμοσμένη διεπαφή χρήστη δημιουργίας και εξαγωγής χαρτών, οι χάρτες παράγονται και εξάγονται σε μια διαδικασία παρτίδας.</figcaption>
 </figure>
 
-The final species maps have a clean and professional appearance (Figure 3). To better understand species\' distributions, a series of base maps are also created and labelled (Figure 4). Because of the way styles are managed within each data layer, the base map layers can also be incorporated into a set of species maps with little extra effort.
+Οι τελικοί χάρτες ειδών έχουν καθαρή και επαγγελματική εμφάνιση (Εικόνα 3). Για την καλύτερη κατανόηση της κατανομής των ειδών, δημιουργείται επίσης μια σειρά βασικών χαρτών με ετικέτες (Εικόνα 4). Λόγω του τρόπου με τον οποίο διαχειρίζονται τα στυλ εντός κάθε στρώματος δεδομένων, τα στρώματα βασικού χάρτη μπορούν επίσης να ενσωματωθούν σε ένα σύνολο χαρτών ειδών με μικρή επιπλέον προσπάθεια.
 
 <figure>
 <img src="../images/usa_missouri2.png" class="align-right" alt="usa_missouri2.png" />
-<figcaption>Maps are displayed as static images.</figcaption>
+<figcaption>Οι χάρτες εμφανίζονται ως στατικές εικόνες.</figcaption>
 </figure>
 
 <figure>
 <img src="../images/usa_missouri3.png" class="align-right" alt="usa_missouri3.png" />
-<figcaption>Labelled Level III Ecoregion map for Missouri and surrounding states.</figcaption>
+<figcaption>Χάρτης με ετικέτες Οικοπεριοχής Επιπέδου III για το Missouri και τις γύρω πολιτείες.</figcaption>
 </figure>
 
-## Conclusions
-At the beginning of the MOHAP project, several commercial and proprietary tools were used to store and process data and produce maps for publication. Starting in 2007, we set about to move all aspects of the project to open source software. QGIS, along with PHP, PostgreSQL, PostGIS, Python, and ReportLab, forms the open source linchpin to MOHAP, effectively allowing the project and all data to exist free of proprietary software entanglements.
+## Συμπεράσματα
+Στην αρχή του έργου MOHAP, χρησιμοποιήθηκαν αρκετά εμπορικά και ιδιόκτητα εργαλεία για την αποθήκευση και επεξεργασία δεδομένων και την παραγωγή χαρτών για δημοσίευση. Ξεκινώντας το 2007, βάλαμε στόχο να μεταφέρουμε όλες τις πτυχές του έργου σε λογισμικό ανοιχτού κώδικα. Το QGIS, μαζί με PHP, PostgreSQL, PostGIS, Python και ReportLab, αποτελεί τον ανοιχτού κώδικα ακρογωνιαίο λίθο του MOHAP, επιτρέποντας ουσιαστικά στο έργο και σε όλα τα δεδομένα να υπάρχουν ελεύθερα από εμπλοκές ιδιόκτητου λογισμικού.
 
-QGIS contains native support for PostGIS and a Python plugin architecture, which were essential in creating the automated map generation and export. The extensive API documentation was used along with the plugin developer cookbook to create exactly what we needed for the automation. The community support is also very good and includes a huge array of shared plugins built and ready to use.
+Το QGIS περιέχει εγγενή υποστήριξη για PostGIS και μια αρχιτεκτονική προσθέτων Python, τα οποία ήταν απαραίτητα για τη δημιουργία της αυτοματοποιημένης δημιουργίας και εξαγωγής χαρτών. Η εκτεταμένη τεκμηρίωση API χρησιμοποιήθηκε μαζί με το cookbook του προγραμματιστή προσθέτων για να δημιουργήσουμε ακριβώς αυτό που χρειαζόμασταν για την αυτοματοποίηση. Η υποστήριξη της κοινότητας είναι επίσης πολύ καλή και περιλαμβάνει μια τεράστια σειρά κοινόχρηστων προσθέτων, έτοιμων προς χρήση.
 
-Although we use QGIS in a small and specific way, its capabilities and extensibility using Python is more than sufficient to tackle larger and more complex projects.
+Αν και χρησιμοποιούμε το QGIS με μικρό και συγκεκριμένο τρόπο, οι δυνατότητές του και η επεκτασιμότητα μέσω Python είναι περισσότερο από επαρκείς για την αντιμετώπιση μεγαλύτερων και πιο σύνθετων έργων.
 ## Συντάκτης
 <figure>
 <img src="../images/usa_missouriaut.jpg" class="align-left" height="200" alt="usa_missouriaut.jpg" />
 <figcaption>Brian Edmond</figcaption>
 </figure>
 
-This article was contributed by Brian Edmond in February 2013. He is a Senior Systems Analyst in Computer Services at Missouri State University. He holds a BS in Wildlife Biology from the University of Missouri and has spent his career in the intergrade zone between biology and technology.
+Αυτό το άρθρο συνεισφέρθηκε από τον Brian Edmond τον Φεβρουάριο του 2013. Είναι Ανώτερος Αναλυτής Συστημάτων στις Υπηρεσίες Πληροφορικής στο Missouri State University. Κατέχει BS στη Βιολογία Άγριας Ζωής από το University of Missouri και έχει αφιερώσει την καριέρα του στη διατομεακή ζώνη μεταξύ βιολογίας και τεχνολογίας.
 
 {{<content-end >}}

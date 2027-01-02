@@ -7,112 +7,113 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/italy_igag1.png
-title: QGIS geoprocessing model to simplify first level seismic microzonation analysis
+title: Μοντέλο γεωεπεξεργασίας QGIS για την απλοποίηση της ανάλυσης σεισμικής μικροζωνοποίησης
+  πρώτου επιπέδου
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS geoprocessing model to simplify first level seismic microzonation analysis
+# Μοντέλο γεωεπεξεργασίας QGIS για την απλοποίηση της ανάλυσης σεισμικής μικροζωνοποίησης πρώτου επιπέδου
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2015</span>
+  <span>01 Μαρτίου 2015</span>
 </p>
 
-The Institute of Environmental Geology and Geoengineering (IGAG) of the National Research Council (CNR) is located in Rome, in the Area of Research \"Roma 1\". It was founded in 2002 by regrouping five former research Institutes and Centers that had been active for more than 40 years in their field of expertise. IGAG covers a wide range of scientific topics in the field of Earth sciences, mainly focusing towards the study of:
-- Environmental geochemistry and remediation of contaminated soils and waters;
-- Mineral deposits and mineral processing, including the treatment of waste waters;
-- Geoengineering and safety of rock excavations;
-- Recent geological evolution;
-- Mitigation of natural hazards;
-- Geoarchaeology and archaeometry.
-- Marine Geology
-- Geomatics, GIS analysis and development.
+Το Ινστιτούτο Περιβαλλοντικής Γεωλογίας και Γεωμηχανικής (IGAG) του Εθνικού Συμβουλίου Έρευνας (CNR) βρίσκεται στη Ρώμη, στην Περιοχή Έρευνας "Roma 1". Ιδρύθηκε το 2002 με την ανασύνταξη πέντε πρώην ερευνητικών Ινστιτούτων και Κέντρων που δραστηριοποιούνταν για περισσότερα από 40 χρόνια στον τομέα της εξειδίκευσής τους. Το IGAG καλύπτει ένα ευρύ φάσμα επιστημονικών θεμάτων στον τομέα των γεωεπιστημών, εστιάζοντας κυρίως στη μελέτη:
+- Περιβαλλοντική γεωχημεία και αποκατάσταση μολυσμένων εδαφών και υδάτων;
+- Κοιτάσματα ορυκτών και επεξεργασία ορυκτών, συμπεριλαμβανομένης της επεξεργασίας λυμάτων;
+- Γεωμηχανική και ασφάλεια των βραχωδών εκσκαφών;
+- Πρόσφατη γεωλογική εξέλιξη;
+- Μείωση των φυσικών κινδύνων;
+- Γεωαρχαιολογία και αρχαιομετρία.
+- Θαλάσσια Γεωλογία
+- Γεωπληροφορική, ανάλυση GIS και ανάπτυξη.
 
-The level 1 seismic microzonation study of the Pietramontecorvino area (Apulia, Southern Italy, located along the Central-Southern Apennine chain) is part of a project, in collaboration with the Basin Authority of Apulia (Puglia AdB) and the Department of Geology and Geophysics (DGG) of the University of Bari, aimed at the seismic microzonation of 63 Municipalities of the area of Foggia. The activity was promoted by the Italian Department of Civil Protection (DPC) and financed by the Interministerial Committee for Economic Planning (CIPE n. 20/2004).
-## QGIS geoprocessing tool for first level seismic microzonation studies
-The seismic microzonation evaluate the seismic hazard at the local scale proposing to identify areas of territory characterized by homogeneous seismic behavior. The first level of seismic microzoning has the purpose of defining the lithological properties and geometry of geological units that characterize these portions of territory (microzones).
+Η μελέτη σεισμικής μικροζωνοποίησης επιπέδου 1 της περιοχής Pietramontecorvino (Απουλία, Νότια Ιταλία, κατά μήκος της Κεντρο-Νότιας οροσειράς των Αππεννίνων) αποτελεί μέρος ενός έργου, σε συνεργασία με την Αρχή Λεκάνης της Απουλίας (Puglia AdB) και το Τμήμα Γεωλογίας και Γεωφυσικής (DGG) του Πανεπιστημίου του Bari, με στόχο τη σεισμική μικροζωνοποίηση 63 Δήμων της περιοχής της Foggia. Η δραστηριότητα προωθήθηκε από το Ιταλικό Τμήμα Πολιτικής Προστασίας (DPC) και χρηματοδοτήθηκε από τη Διυπουργική Επιτροπή Οικονομικού Προγραμματισμού (CIPE n. 20/2004).
+## Εργαλείο γεωεπεξεργασίας QGIS για μελέτες σεισμικής μικροζωνοποίησης πρώτου επιπέδου
+Η σεισμική μικροζωνοποίηση αξιολογεί τον σεισμικό κίνδυνο σε τοπική κλίμακα προτείνοντας τον εντοπισμό περιοχών του εδάφους που χαρακτηρίζονται από ομοιογενή σεισμική συμπεριφορά. Το πρώτο επίπεδο της σεισμικής μικροζωνοποίησης έχει ως σκοπό τον ορισμό των λιθολογικών ιδιοτήτων και της γεωμετρίας των γεωλογικών ενοτήτων που χαρακτηρίζουν αυτά τα τμήματα του εδάφους (μικροζώνες).
 
-The observation of the damage caused by an earthquake often shows variations at local scale caused not only by geological structures but also by different quality and type of building structures, resulting in different seismic hazards.
+Η παρατήρηση των ζημιών που προκαλούνται από έναν σεισμό δείχνει συχνά διαφοροποιήσεις σε τοπική κλίμακα που οφείλονται όχι μόνο στις γεωλογικές δομές αλλά και στην διαφορετική ποιότητα και τύπο των κτιριακών κατασκευών, με αποτέλεσμα διαφορετικούς σεισμικούς κινδύνους.
 
-The seismic microzonation evaluates the local seismic hazard, through the identification of areas of territory characterized by homogeneous seismic behavior.
+Η σεισμική μικροζωνοποίηση αξιολογεί τον τοπικό σεισμικό κίνδυνο, μέσω του εντοπισμού περιοχών του εδάφους που χαρακτηρίζονται από ομοιογενή σεισμική συμπεριφορά.
 
-The Guidelines and Criteria for Seismic microzoning 2008 (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>) provide standards for seismic microzoning studies on Italian territory; they distinguish three levels of increasing depth (from 1 to 3).
+Οι Οδηγίες και τα Κριτήρια για τη Σεισμική Μικροζωνοποίηση 2008 (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>) παρέχουν πρότυπα για μελέτες σεισμικής μικροζωνοποίησης στην ιταλική επικράτεια· διακρίνουν τρία επίπεδα αυξανόμενου βάθους (από 1 έως 3).
 
-The first level seismic microzonation consists in the creation of three thematic maps:
-1. Survey map containing the surveys for seismic microzonation studies;
-2. Geo-lithological map, obtained from detailed scale geological and geomorphological maps integrating existing lithological, stratigraphic and geotechnical data related to surveys;
-3. Level 1 seismic microzonation map (the principal product of level 1 microzonation), identifying the microzones into three categories of local hazards:
-   - Stable zones;
-   - Stable zones prone to ground amplification;
-   - Unstable zones.
+Η σεισμική μικροζωνοποίηση πρώτου επιπέδου συνίσταται στη δημιουργία τριών θεματικών χαρτών:
+1. Χάρτης αποτυπώσεων που περιέχει τις αποτυπώσεις για τις μελέτες σεισμικής μικροζωνοποίησης;
+2. Γεω-λιθολογικός χάρτης, που προκύπτει από γεωλογικούς και γεωμορφολογικούς χάρτες λεπτομερούς κλίμακας με ενσωμάτωση των υπαρχόντων λιθολογικών, στρωματογραφικών και γεωτεχνικών δεδομένων που σχετίζονται με τις αποτυπώσεις;
+3. Χάρτης σεισμικής μικροζωνοποίησης Επιπέδου 1 (το κύριο προϊόν της μικροζωνοποίησης επιπέδου 1), που προσδιορίζει τις μικροζώνες σε τρεις κατηγορίες τοπικών κινδύνων:
+   - Σταθερές ζώνες;
+   - Σταθερές ζώνες επιρρεπείς σε ενίσχυση του εδάφους;
+   - Ασταθείς ζώνες.
 
-The scope of this work is to contribute to the creation of a methodology for processing topographical, geological, geophysical and geo-technical data aimed at level 1 seismic microzonation map drafting, through the use of open source tools.
+Σκοπός αυτής της εργασίας είναι να συμβάλει στη δημιουργία μιας μεθοδολογίας για την επεξεργασία τοπογραφικών, γεωλογικών, γεωφυσικών και γεωτεχνικών δεδομένων με στόχο τη σύνταξη χάρτη σεισμικής μικροζωνοποίησης επιπέδου 1, μέσω της χρήσης εργαλείων ανοικτού κώδικα.
 
-The Graphical Modeler tool integrated in the latest version of QGIS (2.8.1 as of writing) has been used for the creation of a simple geoprocessing model. This tool is useful to automate one of the analysis commonly performed for the creation of level 1 seismic microzonation maps, in particular to identify unstable zones as polygon features.
+Το εργαλείο Graphical Modeler που είναι ενσωματωμένο στην τελευταία έκδοση του QGIS (2.8.1 κατά τη συγγραφή) χρησιμοποιήθηκε για τη δημιουργία ενός απλού μοντέλου γεωεπεξεργασίας. Αυτό το εργαλείο είναι χρήσιμο για την αυτοματοποίηση μίας από τις αναλύσεις που εκτελούνται συνήθως για τη δημιουργία χαρτών σεισμικής μικροζωνοποίησης επιπέδου 1, συγκεκριμένα για τον εντοπισμό ασταθών ζωνών ως πολυγωνικών στοιχείων.
 
-The model makes use of different open source software and libraries (GRASS, GDAL, QGIS), demonstrating the usefulness of QGIS as a simplified and unified interface for heterogeneous GFOSS (Geospatial Free and Open Source Software) tools (Fig. 1).
+Το μοντέλο κάνει χρήση διαφορετικών λογισμικών και βιβλιοθηκών ανοικτού κώδικα (GRASS, GDAL, QGIS), αποδεικνύοντας τη χρησιμότητα του QGIS ως απλοποιημένης και ενοποιημένης διεπαφής για ετερογενή εργαλεία GFOSS (Geospatial Free and Open Source Software) (Εικ. 1).
 
 <figure>
 <img src="../images/italy_igag1.png" class="align-right" alt="italy_igag1.png" />
-<figcaption>(Fig. 1) Screenshot from the geoprocessing model.</figcaption>
+<figcaption>(Εικ. 1) Στιγμιότυπο οθόνης από το μοντέλο γεωεπεξεργασίας.</figcaption>
 </figure>
 
-The model takes as input (Fig. 2):
-- A shapefile of contour lines containing a field with elevation values;
-- The name of the field containing elevation values;
-- The desired raster resolution in meters for DEM and Slope (default 10);
-- A polygon shapefile from which features intersecting areas with slope greater than 15 degrees will be extracted;
-- The name of the resulting polygon layer.
+Το μοντέλο δέχεται ως είσοδο (Εικ. 2):
+- Ένα shapefile ισοϋψών γραμμών που περιέχει ένα πεδίο με τιμές υψομέτρου;
+- Το όνομα του πεδίου που περιέχει τις τιμές υψομέτρου;
+- Η επιθυμητή ανάλυση raster σε μέτρα για DEM και Slope (προεπιλογή 10);
+- Ένα πολυγωνικό shapefile από το οποίο θα εξαχθούν στοιχεία που τέμνουν περιοχές με κλίση μεγαλύτερη των 15 μοιρών;
+- Το όνομα του προκύπτοντος πολυγωνικού επιπέδου.
 
 <figure>
 <img src="../images/italy_igag2.png" class="align-right" alt="italy_igag2.png" />
-<figcaption>(Fig. 2) Model input form (left) and execution log (right).</figcaption>
+<figcaption>(Εικ. 2) Φόρμα εισόδου του μοντέλου (αριστερά) και αρχείο καταγραφής εκτέλεσης (δεξιά).</figcaption>
 </figure>
 
-When launched, the model performs the following operations:
-- The GRASS tool v.to.rast.attribute converts contour elevation lines to raster, taking the contour shapefile, the name of the z field and the raster resolution as input;
-- The GRASS tool r.surf.contour generates the elevation model taking as input the rasterized temporary output from previous step and the raster resolution;
-- The GDAL tool "gdaldem" generates the slope expressed as degrees from the elevation model;
-- The GRASS tool r.mapcalculator is used to generate a 1 bit raster identifying areas with slope greater than 15 degrees (this value is coded in the microzonation guidelines, and so it is fixed), using the expression:
+Όταν εκκινείται, το μοντέλο εκτελεί τις ακόλουθες εργασίες:
+- Το εργαλείο GRASS v.to.rast.attribute μετατρέπει τις ισοϋψείς γραμμές υψομέτρου σε raster, λαμβάνοντας ως είσοδο το shapefile των ισοϋψών, το όνομα του πεδίου z και την ανάλυση του raster;
+- Το εργαλείο GRASS r.surf.contour δημιουργεί το μοντέλο υψομέτρου λαμβάνοντας ως είσοδο την ψηφιοποιημένη προσωρινή έξοδο του προηγούμενου βήματος και την ανάλυση του raster;
+- Το εργαλείο GDAL "gdaldem" δημιουργεί την κλίση εκφρασμένη σε μοίρες από το μοντέλο υψομέτρου;
+- Το εργαλείο GRASS r.mapcalculator χρησιμοποιείται για τη δημιουργία ενός raster 1 bit που προσδιορίζει περιοχές με κλίση μεγαλύτερη των 15 μοιρών (αυτή η τιμή είναι κωδικοποιημένη στις οδηγίες μικροζωνοποίησης και επομένως είναι σταθερή), χρησιμοποιώντας την έκφραση:
 
 if(A\>15,1,null())
 
-where A is the temporary slope raster generated by gdaldem;
-- The GDAL tool "gdal_polygonize" converts the 1 bit raster to polygons;
-- The QGIS tool "Intersection" is used to overlay the areas with slope greater than 15 degrees with the chosen intersection layer.
+όπου A είναι το προσωρινό raster κλίσης που δημιουργήθηκε από το gdaldem;
+- Το εργαλείο GDAL "gdal_polygonize" μετατρέπει το raster 1 bit σε πολύγωνα;
+- Το εργαλείο QGIS "Intersection" χρησιμοποιείται για την επικάλυψη των περιοχών με κλίση μεγαλύτερη των 15 μοιρών με το επιλεγμένο επίπεδο τομής.
 
-The result is a polygon layer with areas prone to instability due to a slope value greater than 15 degrees, automatically extracted from a thematic map such as a landslides polygon layer (Fig. 3) or a lithological map.
+Το αποτέλεσμα είναι ένα πολυγωνικό επίπεδο με περιοχές επιρρεπείς σε αστάθεια λόγω τιμής κλίσης μεγαλύτερης των 15 μοιρών, που εξάγονται αυτόματα από έναν θεματικό χάρτη όπως ένα πολυγωνικό επίπεδο κατολισθήσεων (Εικ. 3) ή έναν λιθολογικό χάρτη.
 
 <figure>
 <img src="../images/italy_igag3.png" class="align-right" alt="italy_igag3.png" />
-<figcaption>(Fig. 3) The model output (in red) shows highly unstable areas extracted from a landslides layer (orange).</figcaption>
+<figcaption>(Εικ. 3) Η έξοδος του μοντέλου (με κόκκινο) δείχνει ιδιαίτερα ασταθείς περιοχές που εξήχθησαν από ένα επίπεδο κατολισθήσεων (πορτοκαλί).</figcaption>
 </figure>
 
-## Conclusions
-This work clearly demonstrates that open source GIS tools like QGIS, GRASS, GDAL/OGR, can successfully be used for spatial analysis and data processing aimed at first level seismic microzonation studies. In this example work, QGIS has been used as a simplified and unified interface for different high quality GFOSS tools; the Graphical Modeler allows to intuitively construct geoprocessing models that can be easily shared as portable and cross-platform tools that doesn\'t require expensive software licenses. The tool leverages the QGIS modeling capabilities to graphically chain different algorithms, defining input and output parameters and leaving to the software the task of managing intermediate data output. The use of GRASS algorithms does not require defining and using a GRASS database and mapset, greatly simplifying the design of the model. Future developments include the creation of a package of tools and models, based on open source software, that can be used to simplify and speed up spatial analysis tasks necessary for seismic microzonation studies.
+## Συμπεράσματα
+Αυτή η εργασία αποδεικνύει σαφώς ότι τα εργαλεία GIS ανοικτού κώδικα όπως τα QGIS, GRASS, GDAL/OGR, μπορούν να χρησιμοποιηθούν με επιτυχία για χωρική ανάλυση και επεξεργασία δεδομένων με στόχο μελέτες σεισμικής μικροζωνοποίησης πρώτου επιπέδου. Σε αυτή την ενδεικτική εργασία, το QGIS χρησιμοποιήθηκε ως απλοποιημένη και ενοποιημένη διεπαφή για διάφορα υψηλής ποιότητας εργαλεία GFOSS· ο Graphical Modeler επιτρέπει τη διαισθητική κατασκευή μοντέλων γεωεπεξεργασίας που μπορούν να κοινοποιηθούν εύκολα ως φορητά και δια-πλατφόρμα εργαλεία που δεν απαιτούν ακριβές άδειες λογισμικού. Το εργαλείο αξιοποιεί τις δυνατότητες μοντελοποίησης του QGIS για τη γραφική αλυσίδωση διαφορετικών αλγορίθμων, ορίζοντας παραμέτρους εισόδου και εξόδου και αφήνοντας στο λογισμικό την εργασία διαχείρισης της ενδιάμεσης εξόδου δεδομένων. Η χρήση των αλγορίθμων GRASS δεν απαιτεί τον ορισμό και τη χρήση βάσης δεδομένων και mapset GRASS, απλοποιώντας σημαντικά τον σχεδιασμό του μοντέλου. Μελλοντικές εξελίξεις περιλαμβάνουν τη δημιουργία ενός πακέτου εργαλείων και μοντέλων, βασισμένου σε λογισμικό ανοικτού κώδικα, που μπορεί να χρησιμοποιηθεί για την απλοποίηση και επιτάχυνση των εργασιών χωρικής ανάλυσης που είναι απαραίτητες για τις μελέτες σεισμικής μικροζωνοποίησης.
 ## Αναφορές
 - G. Baldassarre; Gallicchio, S.; Giannandrea, P. & Tropeano, M.: \"Relazione Finale Geolitologica per la microzonazione sismica di livello 1dei Comuni della Provincia di Foggia Dipartimento di Geologia e Geofisica dell\'Università di Bari, 2011\"
 - Cavinato,G.P.; Cavuoto, G.; Coltella, M.; Cosentino, G.; Paolucci, E.; Peronace, E. & Simionato, M.: \"Studio di fattibilità per il monitoraggio e la messa in sicurezza delle aree urbane a rischio di stabilità statica e vulnerabilità strutturale del Comune e della Provincia di Foggia -CIPE 20/2004 Consiglio Nazionale delle Ricerche - Istituto di Geologia Ambientale e Geoingegneria, 2013, 526\"
 - Contributi per l\'aggiornamento degli \"Indirizzi e criteri per la microzonazione sismica \" 2008. Ingegneria sismica, Pàtron Editore Bologna, 2011 (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB28083>)
 - Gruppo di lavoro MS, 2008. Indirizzi e criteri per la microzonazione sismica. Conferenza delle Regioni e delle Province autonome - Dipartimento della protezione civile, Roma, 3 vol. e Dvd, Presidenza del Consiglio dei Ministri, Dipartimento di Protezione Civile, 2008, 424. (<http://www.protezionecivile.gov.it/jcms/it/view_pub.wp?contentId=PUB1137>)
 
-## Authors
-This article was contributed March 2015 by Giuseppe Cosentino and Francesco Pennica (www.igag.cnr.it).
+## Συγγραφείς
+Το άρθρο αυτό συνεισφέρθηκε τον Μάρτιο του 2015 από τους Giuseppe Cosentino και Francesco Pennica (www.igag.cnr.it).
 
 <figure>
 <img src="../images/guiseppe_cosentino.png" class="align-left" height="200" alt="guiseppe_cosentino.png" />
 <figcaption>Giuseppe Cosentino</figcaption>
 </figure>
 
-Giuseppe Cosentino \<<g.cosentino@igag.cnr.it>\> is geologist and technologist specializied in Geographic Information Systems for the management of geological and engineering hazards. Currently working in the field of seismic microzonation and environmental characterization of the lands in contaminated sites. Areas of interest: geological and environmental hazards, cartography, structural geology, explorative drillings.
+Ο Giuseppe Cosentino \<<g.cosentino@igag.cnr.it>\> είναι γεωλόγος και τεχνολόγος εξειδικευμένος στα Συστήματα Γεωγραφικών Πληροφοριών για τη διαχείριση γεωλογικών και τεχνικών κινδύνων. Εργάζεται σήμερα στον τομέα της σεισμικής μικροζωνοποίησης και της περιβαλλοντικής χαρακτηριστικής των εδαφών σε μολυσμένες τοποθεσίες. Τομείς ενδιαφέροντος: γεωλογικοί και περιβαλλοντικοί κίνδυνοι, χαρτογραφία, δομική γεωλογία, ερευνητικές γεωτρήσεις.
 
 <figure>
 <img src="../images/francesco_pennica.png" class="align-left" height="200" alt="francesco_pennica.png" />
 <figcaption>Francesco Pennica</figcaption>
 </figure>
 
-Francesco Pennica provides GIS and WebGIS software development and data management: GeoServer, MapServer, ArcGIS Server, GeoNetwork OGC standard based webgis services, Java, HTML, CSS, Javascript, Python, PHP languages and frameworks, WebGIS front-end development with OpenLayers, ExtJS, GeoExt, JQuery, GWT, Ext-GWT, Google Maps API SQL, geodatabase management, PostgreSQL, PostGIS, GIS desktop software based analysis and scripting (ArcGIS, GRASS, GFOSS tools), Software configuration and management in Linux and Windows based servers and desktops.
+Ο Francesco Pennica παρέχει ανάπτυξη λογισμικού GIS και WebGIS και διαχείριση δεδομένων: GeoServer, MapServer, ArcGIS Server, υπηρεσίες webgis βασισμένες στο πρότυπο OGC του GeoNetwork, γλώσσες και frameworks Java, HTML, CSS, Javascript, Python, PHP, ανάπτυξη front-end WebGIS με OpenLayers, ExtJS, GeoExt, JQuery, GWT, Ext-GWT, Google Maps API SQL, διαχείριση γεωβάσεων δεδομένων, PostgreSQL, PostGIS, ανάλυση και scripting βασισμένα σε λογισμικό GIS desktop (ArcGIS, GRASS, εργαλεία GFOSS), διαμόρφωση και διαχείριση λογισμικού σε εξυπηρετητές και υπολογιστές βασισμένους σε Linux και Windows.
 
 {{<content-end >}}

@@ -4,834 +4,834 @@ draft: false
 releaseDate: '2022-06-17'
 section: έργο
 sidebar: true
-title: Changelog for QGIS 3.26
+title: Αλλαγές για το QGIS 3.26
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.26{#changelog326 }
+# Αλλαγές για το QGIS 3.26{#changelog326 }
 ![image1](images/projects/916ce336f8f5939eb158506ea38290af6f1ce0f0.png)
 
-Release date: 2022-06-17
+Ημερομηνία κυκλοφορίας: 2022-06-17
 
-The feature-packed release of QGIS 3.26 Buenos Aires includes a vast number of enhancements to a range of advanced core functionalities. This includes numerous improvements to 3D capabilities, improved tooling for point clouds, and the introduction of a new profile plotting framework for the creation of cross-sections and elevation profiles. Best of all, the new plotting framework uses the native QGIS rendering capabilities and comes with all the styling, symbology, and data driven properties we all know and love baked right in!
+Η έκδοση γεμάτη δυνατότητες του QGIS 3.26 Buenos Aires περιλαμβάνει ένα τεράστιο πλήθος βελτιώσεων σε ένα εύρος προηγμένων βασικών λειτουργικοτήτων. Αυτό περιλαμβάνει πολλές βελτιώσεις στις δυνατότητες 3D, βελτιωμένα εργαλεία για νέφη σημείων και την εισαγωγή ενός νέου πλαισίου γραφημάτων προφίλ για τη δημιουργία διατομών και προφίλ υψομέτρου. Το καλύτερο από όλα, το νέο πλαίσιο γραφημάτων χρησιμοποιεί τις εγγενείς δυνατότητες απόδοσης του QGIS και έρχεται με όλα τα στυλ, τη συμβολογία και τις ιδιότητες που βασίζονται σε δεδομένα που όλοι γνωρίζουμε και αγαπάμε ενσωματωμένα!
 
-For a whirlwind tour of all the new functionalities introduced, you can view the highlight reel video on YouTube at <https://youtu.be/pZmrw_zR7sA>
+Για μια περιήγηση-αστραπή σε όλες τις νέες λειτουργικότητες που εισάγονται, μπορείτε να δείτε το βίντεο με τα βασικά σημεία στο YouTube στη διεύθυνση <https://youtu.be/pZmrw_zR7sA>
 
 <div style="position:relative;width:100%;height:0;padding-bottom:56.25%"><iframe style="position:absolute;top:0;left:0;width:100%;height:100%" src="https://www.youtube.com/embed/pZmrw_zR7sA" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope;" allowfullscreen></iframe></div>
 
-The QGIS Community has also been active in various crowd-funding campaigns, [Open Day events](https://github.com/qgis/QGIS/wiki#qgis-open-day), and the growth of the [STAC Ecosystem](https://medium.com/radiant-earth-insights/stac-updates-february-2022-e02a194861e) has led to inter-agency collaboration initiatives which include outcomes such as the [STAC Browser QGIS Plugin](https://stac-utils.github.io/qgis-stac-plugin/), which make it nearly trivial to produce [Raster Mosaics](https://www.youtube.com/watch?v=se2Xd7CKhHg) from Earth Observation data using Open Source and Open Data. There is also a new [online analytics dashboard](https://blog.qgis.org/2022/06/16/qgis-userbase-analytics/) which collects information from the QGIS Feed in an attempt to show how and where QGIS is being used, providing valuable insight to developers and the QGIS community.
+Η κοινότητα του QGIS έχει επίσης δραστηριοποιηθεί σε διάφορες εκστρατείες crowdfunding, [εκδηλώσεις Open Day](https://github.com/qgis/QGIS/wiki#qgis-open-day), και η ανάπτυξη του [οικοσυστήματος STAC](https://medium.com/radiant-earth-insights/stac-updates-february-2022-e02a194861e) έχει οδηγήσει σε πρωτοβουλίες διαϋπηρεσιακής συνεργασίας οι οποίες περιλαμβάνουν αποτελέσματα όπως το [πρόσθετο QGIS STAC Browser](https://stac-utils.github.io/qgis-stac-plugin/), που καθιστούν σχεδόν trivial την παραγωγή [ψηφιδωτών raster](https://www.youtube.com/watch?v=se2Xd7CKhHg) από δεδομένα παρατήρησης της Γης με ανοιχτό λογισμικό και ανοιχτά δεδομένα. Υπάρχει επίσης ένας νέος [διαδικτυακός πίνακας αναλυτικών στοιχείων](https://blog.qgis.org/2022/06/16/qgis-userbase-analytics/) ο οποίος συλλέγει πληροφορίες από το QGIS Feed με στόχο να δείξει πώς και πού χρησιμοποιείται το QGIS, παρέχοντας πολύτιμες ιδέες στους προγραμματιστές και την κοινότητα του QGIS.
 
-We would also like to extend a big thank you to the developers, documenters, testers, and the many folks out there who volunteer their time and effort (or fund people to do so) to make these releases possible. From the QGIS community, we hope you enjoy this release! If you wish to donate time, money, or otherwise get involved in making QGIS more awesome, please wander along to [QGIS.ORG](https://qgis.org) and lend a hand!
+Θα θέλαμε επίσης να εκφράσουμε ένα μεγάλο ευχαριστώ στους προγραμματιστές, τους τεκμηριωτές, τους ελεγκτές και τους πολλούς ανθρώπους εκεί έξω που αφιερώνουν εθελοντικά τον χρόνο και την προσπάθειά τους (ή χρηματοδοτούν ανθρώπους για να το κάνουν) ώστε να είναι δυνατές αυτές οι εκδόσεις. Από την κοινότητα του QGIS, ελπίζουμε να απολαύσετε αυτή την έκδοση! Αν θέλετε να δωρίσετε χρόνο, χρήματα ή με άλλον τρόπο να συμβάλετε στο να γίνει το QGIS πιο υπέροχο, περάστε από το [QGIS.ORG](https://qgis.org) και δώστε ένα χέρι βοήθειας!
 
-QGIS is supported by donors and sustaining members. A current list of donors who have made financial contributions large and small to the project can be seen on our [list of donors](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). If you would like to become an official project sustaining member, please visit our sustaining member page for details. Sponsoring QGIS helps us to fund our regular developer meetings, maintain project infrastructure, and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+Το QGIS υποστηρίζεται από δωρητές και μόνιμα μέλη. Μια τρέχουσα λίστα δωρητών που έχουν κάνει οικονομικές συνεισφορές, μεγάλες και μικρές, στο έργο μπορεί να δει κανείς στη [λίστα δωρητών](https://qgis.org/en/site/about/sustaining_members.html#list-of-donors). Αν θέλετε να γίνετε επίσημο μόνιμο μέλος του έργου, επισκεφθείτε τη σελίδα μόνιμων μελών για λεπτομέρειες. Η χορηγία του QGIS μας βοηθά να χρηματοδοτούμε τις τακτικές συναντήσεις προγραμματιστών, να συντηρούμε την υποδομή του έργου και να χρηματοδοτούμε προσπάθειες διόρθωσης σφαλμάτων. Μια πλήρης λίστα των τρεχόντων χορηγών παρέχεται παρακάτω - ένα πολύ μεγάλο ευχαριστώ σε όλους τους χορηγούς μας!
 
 {{<fund type="active" >}}
 
-QGIS is free software and you are under no obligation to pay anything to use it - in fact, we want to encourage people far and wide to use it regardless of what their financial or social status is - we believe that empowering people with spatial decision-making tools will result in a better society for all of humanity.
+Το QGIS είναι ελεύθερο λογισμικό και δεν έχετε καμία υποχρέωση να πληρώσετε τίποτα για να το χρησιμοποιήσετε - στην πραγματικότητα, θέλουμε να ενθαρρύνουμε ανθρώπους παντού να το χρησιμοποιούν ανεξάρτητα από την οικονομική ή κοινωνική τους κατάσταση - πιστεύουμε ότι η ενδυνάμωση των ανθρώπων με εργαλεία χωρικής λήψης αποφάσεων θα έχει ως αποτέλεσμα μια καλύτερη κοινωνία για όλη την ανθρωπότητα.
 
 {{<table-of-contents >}}
-## Breaking Changes
-### Feature: DB2 Support Removed
-The DB2 provider has been marked deprecated and hidden from the QGIS UI for a number of releases. As no maintainers have come forward to support the maintenance of this data provider, it has been removed and will no longer be available for use in QGIS.
+## Αλλαγές που προκαλούν ασυμβατότητα
+### Δυνατότητα: Αφαίρεση υποστήριξης DB2
+Ο πάροχος DB2 έχει χαρακτηριστεί απαρχαιωμένος και έχει κρυφτεί από το περιβάλλον του QGIS για μια σειρά εκδόσεων. Καθώς κανένας συντηρητής δεν προθυμοποιήθηκε να υποστηρίξει τη συντήρηση αυτού του παρόχου δεδομένων, αφαιρέθηκε και δεν θα είναι πλέον διαθέσιμος για χρήση στο QGIS.
 ## Εργαλεία Χάρτη
-### Feature: Selecting all features by attribute value from Identify Results panel
-The identify results tools now provides an option available from the context menu of an attribute field value which allows for the quick selection of all features in that layer with matching values to be selected.
+### Δυνατότητα: Επιλογή όλων των γεωγραφικών στοιχείων κατά τιμή ιδιότητας από το παράθυρο Αποτελεσμάτων ταυτοποίησης
+Τα εργαλεία αποτελεσμάτων ταυτοποίησης παρέχουν πλέον μια επιλογή διαθέσιμη από το μενού περιβάλλοντος μιας τιμής πεδίου ιδιότητας, η οποία επιτρέπει την γρήγορη επιλογή όλων των γεωγραφικών στοιχείων σε αυτό το επίπεδο με αντιστοιχούσες τιμές.
 
 ![image3](images/entries/d2f2d4bf5b05b7e21aa6ff0957ad8be8ccda082f.gif)
 
-This feature was funded by [Camptocamp](https://www.camptocamp.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Camptocamp](https://www.camptocamp.com)
 
-This feature was developed by [Ismail Sunni](https://github.com/ismailsunni)
-## User Interface
-### Feature: Coordinate ordering according to CRS
-QGIS will now use the correct coordinate ordering for the project CRS when displaying coordinates in status bar (and identify results). A setting has been added in the project properties to allow users to override this with a specific coordinate ordering if desired (x/y or y/x).
+Αυτή η δυνατότητα αναπτύχθηκε από [Ismail Sunni](https://github.com/ismailsunni)
+## Διεπαφή Χρήστη
+### Δυνατότητα: Διάταξη συντεταγμένων σύμφωνα με το CRS
+Το QGIS θα χρησιμοποιεί πλέον τη σωστή διάταξη συντεταγμένων για το CRS του έργου κατά την εμφάνιση συντεταγμένων στη γραμμή κατάστασης (και στα αποτελέσματα ταυτοποίησης). Προστέθηκε μια ρύθμιση στις ιδιότητες του έργου ώστε οι χρήστες να μπορούν να την παρακάμψουν με μια συγκεκριμένη διάταξη συντεταγμένων αν το επιθυμούν (x/y ή y/x).
 
-Specifically, this means that projects in geographic CRS like EPSG:4326 will now show coordinates in latitude/longitude order instead of longitude/latitude (unless the specific CRS has different native ordering).
+Συγκεκριμένα, αυτό σημαίνει ότι έργα σε γεωγραφικό CRS όπως το EPSG:4326 θα εμφανίζουν πλέον συντεταγμένες με σειρά γεωγραφικού πλάτους/μήκους αντί για μήκος/πλάτος (εκτός αν το συγκεκριμένο CRS έχει διαφορετική εγγενή διάταξη).
 
 ![image4](images/entries/7dada94231069c7f647d9a4a239d57506ad14bfd.gif)
 
-This feature was funded by SevenCs GmbH
+Αυτή η δυνατότητα χρηματοδοτήθηκε από SevenCs GmbH
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Select features from expression based symbols
-A \"Select Features\" action has been added to the right click context menu on legend class symbols. This allows you to rapidly select all features within a layer that match the associated symbol class in categorized, graduated, and rule based renderers.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Επιλογή γεωγραφικών στοιχείων με βάση σύμβολα έκφρασης
+Μια ενέργεια \"Select Features\" έχει προστεθεί στο μενού περιβάλλοντος δεξιού κλικ στα σύμβολα κατηγορίας θρύλου. Αυτό σας επιτρέπει να επιλέξετε γρήγορα όλα τα γεωγραφικά στοιχεία εντός ενός επιπέδου που ταιριάζουν με τη συσχετιζόμενη κλάση συμβόλου σε ταξινομημένους, βαθμονομημένους και βασισμένους σε κανόνες αποδόσεις.
 
 ![image5](images/entries/965a5e626ced053fd00fc33288c17330b7f920a0.gif)
 
-This feature was funded by City of Canning
+Αυτό το χαρακτηριστικό χρηματοδοτήθηκε από το City of Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Copy preview expression value to clipboard
-A new button has been added to the expression builder interface which allows the copying of the value in the expression preview field to the clipboard.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Αντιγραφή τιμής προεπισκόπησης έκφρασης στο πρόχειρο
+Ένα νέο κουμπί έχει προστεθεί στο περιβάλλον δημιουργίας εκφράσεων το οποίο επιτρέπει την αντιγραφή της τιμής στο πεδίο προεπισκόπησης έκφρασης στο πρόχειρο.
 
 ![image6](images/entries/0ecfdc2b0f6dae82ab5650f4d1d97d37df33aee4.gif)
 
-This feature was funded by [Camptocamp](https://www.camptocamp.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Camptocamp](https://www.camptocamp.com/)
 
-This feature was developed by [Ismail Sunni](https://github.com/ismailsunni)
-### Feature: Option to synchronize statistics panel with layer selection
-A \"Keep synchronized with TOC\" checkbox has been added to the statistics panel, which allows the statistics panel to automatically synchronize with the table of contents layer list, ensuring that the active layer is selected for the computed statistics displayed in the statistics panel.
+Αυτή η δυνατότητα αναπτύχθηκε από [Ismail Sunni](https://github.com/ismailsunni)
+### Δυνατότητα: Επιλογή συγχρονισμού πάνελ στατιστικών με την επιλογή επιπέδου
+Ένα πλαίσιο ελέγχου \"Keep synchronized with TOC\" έχει προστεθεί στο πάνελ στατιστικών, το οποίο επιτρέπει στο πάνελ στατιστικών να συγχρονίζεται αυτόματα με τη λίστα επιπέδων του πίνακα περιεχομένων, διασφαλίζοντας ότι το ενεργό επίπεδο είναι επιλεγμένο για τους υπολογιζόμενους στατιστικούς που εμφανίζονται στο πάνελ στατιστικών.
 
-The most recently defined expression used for defining the statistics calculation on a layer will be retained for each layer independently.
+Η πιο πρόσφατα ορισμένη έκφραση που χρησιμοποιήθηκε για τον ορισμό του υπολογισμού στατιστικών σε ένα επίπεδο θα διατηρηθεί για κάθε επίπεδο ανεξάρτητα.
 
 ![image7](images/entries/0075fa6cc3b8410072eeec8bb43ac4cef4c38e61.webp)
 
-This feature was developed by [Jacky Volpes](https://github.com/Djedouas)
-### Feature: Implement scroll wheel action for color and symbol buttons
-Triggering a mouse wheel action while hovering a symbol layers will now automatically adjust one of the style attributes, making it more efficient to adjust common symbology rules. This feature affects different symbol styles in various ways, based on which UI control is selected.
-- For marker symbols, the marker size increases / decreases
-- For line symbols, the line width increases / decreases
+Αυτή η δυνατότητα αναπτύχθηκε από [Jacky Volpes](https://github.com/Djedouas)
+### Δυνατότητα: Υλοποίηση ενέργειας ρόδας κύλισης για κουμπιά χρώματος και συμβόλου
+Η ενεργοποίηση ενέργειας ρόδας ποντικιού ενώ αιωρείται πάνω σε στρώματα συμβόλου θα προσαρμόζει πλέον αυτόματα μία από τις ιδιότητες στυλ, καθιστώντας πιο αποδοτική την προσαρμογή κοινών κανόνων συμβολογίας. Αυτή η δυνατότητα επηρεάζει διαφορετικά στυλ συμβόλων με διάφορους τρόπους, ανάλογα με ποιο στοιχείο διεπαφής είναι επιλεγμένο.
+- Για σύμβολα σημείου, το μέγεθος του σημείου αυξάνεται / μειώνεται
+- Για σύμβολα γραμμής, το πλάτος της γραμμής αυξάνεται / μειώνεται
 
-In addition, when triggering a mouse wheel action while hovering a color symbol, the color opacity will increase / decrease.
+Επιπλέον, όταν ενεργοποιείται ενέργεια ρόδας ποντικιού ενώ αιωρείται πάνω σε σύμβολο χρώματος, η αδιαφάνεια του χρώματος θα αυξάνεται / μειώνεται.
 
 ![image8](images/entries/ab668355973259b389bd2623c4b1ba01b5e8f237.gif)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
-## Accessibility
-### Feature: Horizontal table scroll with shift+wheel
-Attribute tables can now be scrolled horizontally using the key combination of Shift+ Mouse wheel, switching from the default vertical scroll operation.
+Αυτή η δυνατότητα αναπτύχθηκε από [Mathieu Pellerin](https://www.opengis.ch/)
+## Προσβασιμότητα
+### Δυνατότητα: Οριζόντια κύλιση πίνακα με shift+ρόδα
+Οι πίνακες ιδιοτήτων μπορούν πλέον να κυλίονται οριζόντια χρησιμοποιώντας το συνδυασμό πλήκτρων Shift+ρόδα ποντικιού, εναλλάσσοντας από την προεπιλεγμένη λειτουργία κάθετης κύλισης.
 
-This matches the behavior exposed by LibreOffice, and provides a convenient way to quickly horizontally scroll tables when a mouse doesn\'t have a dedicated horizontal scroll wheel.
+Αυτό αντιστοιχεί στη συμπεριφορά που εκτίθεται από το LibreOffice και παρέχει έναν βολικό τρόπο γρήγορης οριζόντιας κύλισης πινάκων όταν ένα ποντίκι δεν έχει αποκλειστικό ρόδα οριζόντιας κύλισης.
 
 ![image9](images/entries/7bf2a8d0d0500149ed7b1cb5edb22b8cd6258c86.gif)
 
-This feature was funded by the City of Canning
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την City of Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
 ## Σύμβολα
-### Feature: New \"Animated Marker\" symbol type
-A new marker symbol type allows points to be rendered using an animated marker, sourced from an animated gif, webp or mng animation. Options are present for marker file, size, angle and frame rate.
+### Δυνατότητα: Νέος τύπος συμβόλου \"Animated Marker\"
+Ένας νέος τύπος συμβόλου σημείου επιτρέπει την απόδοση σημείων χρησιμοποιώντας ένα κινούμενο σύμβολο σημείου, προερχόμενο από κινούμενη εικόνα gif, webp ή mng. Υπάρχουν επιλογές για το αρχείο σημείου, το μέγεθος, την γωνία και τον ρυθμό καρέ.
 
-There are two ways in which animated symbols are handled.
-- If the map is NOT considered an animation (i.e. a regular QGIS project), then the frame to render will be based on the current timestamp alone.
-- If the map itself is considered an animation, then the frame rendered for the animated marker is based on the map animation frame and frame rate. This is the case when the temporal controller is set to the Animation mode. In this case, the animated markers will follow the temporal controller animation, e.g. pausing when the animation is paused, advancing frames with the animation, etc. This mode also applies when exporting an animation from the temporal controller and is used when a plugin specifically sets the frame rate and current frame properties.
+Υπάρχουν δύο τρόποι με τους οποίους χειρίζονται τα κινούμενα σύμβολα.
+- Αν ο χάρτης ΔΕΝ θεωρείται κινούμενη εικόνα (δηλ. ένα κανονικό έργο QGIS), τότε το καρέ που θα αποδοθεί θα βασίζεται μόνο στην τρέχουσα χρονική στιγμή.
+- Αν ο ίδιος ο χάρτης θεωρείται κινούμενη εικόνα, τότε το καρέ που αποδίδεται για το κινούμενο σύμβολο σημείου βασίζεται στο καρέ κινούμενης εικόνας του χάρτη και στον ρυθμό καρέ. Αυτή είναι η περίπτωση όταν ο χρονοελεγκτής έχει ρυθμιστεί στη λειτουργία Animation. Στην περίπτωση αυτή, τα κινούμενα σύμβολα σημείου θα ακολουθούν την κινούμενη εικόνα του χρονοελεγκτή, π.χ. παύση όταν παύει η κινούμενη εικόνα, προώθηση καρέ με την κινούμενη εικόνα κ.λπ. Αυτή η λειτουργία ισχύει επίσης κατά την εξαγωγή κινούμενης εικόνας από τον χρονοελεγκτή και χρησιμοποιείται όταν ένα πρόσθετο ορίζει συγκεκριμένα τον ρυθμό καρέ και τις ιδιότητες τρέχοντος καρέ.
 
 ![image10](images/entries/e5330839c8c13220ccbbb2ea1c5fc556548a21be.gif)
 
-This feature was funded by [North Road Consulting](https://north-road.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road Consulting](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Allow any symbol to be an animated symbol
-Users can now indicate that a symbol should be treated as an animated symbol, through the new \"Animation Settings\" option in the symbol widget\'s Advanced menu.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Να μπορεί οποιοδήποτε σύμβολο να είναι κινούμενο σύμβολο
+Οι χρήστες μπορούν πλέον να υποδείξουν ότι ένα σύμβολο πρέπει να αντιμετωπίζεται ως κινούμενο σύμβολο, μέσω της νέας επιλογής \"Animation Settings\" στο μενού Advanced του στοιχείου συμβόλου.
 
-This settings panel allows users to enable animation for the symbol and set a specific frame rate at which the symbol should be redrawn. When enabled, the \@symbol_frame variable can be used in any symbol data defined property in order to animate that property.
+Αυτό το πάνελ ρυθμίσεων επιτρέπει στους χρήστες να ενεργοποιήσουν την κινούμενη εικόνα για το σύμβολο και να ορίσουν έναν συγκεκριμένο ρυθμό καρέ στον οποίο το σύμβολο πρέπει να ξανασχεδιάζεται. Όταν είναι ενεργοποιημένο, η μεταβλητή \@symbol_frame μπορεί να χρησιμοποιηθεί σε οποιαδήποτε ορισμένη από δεδομένα ιδιότητα του συμβόλου για κινούμενη εικόνα αυτής της ιδιότητας.
 
-For instance, setting the symbol\'s rotation to the following data defined expression will cause the symbol to rotate over time, with rotation speed dictated by the symbol\'s refresh rate.
+Για παράδειγμα, η ρύθμιση της περιστροφής του συμβόλου στην ακόλουθη έκφραση ορισμένης από δεδομένα θα προκαλέσει την περιστροφή του συμβόλου με την πάροδο του χρόνου, με την ταχύτητα περιστροφής να υπαγορεύεται από τον ρυθμό ανανέωσης του συμβόλου.
 
     @symbol_frame % 360
     
 ![image11](images/entries/c5c8938147137d9264d57a56c00548cc535cdaa2.gif)
 
-This feature was funded by [North Road Consulting](https://north-road.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road Consulting](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Add a new classification method for \"Fixed interval\"
-Allows users to create graduated breaks using a specific interval width for classes (instead of the total number of classes).
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Προσθήκη νέας μεθόδου ταξινόμησης για \"Fixed interval\"
+Επιτρέπει στους χρήστες να δημιουργούν διαλείμματα βαθμονομημένων χρησιμοποιώντας ένα συγκεκριμένο πλάτος διαστήματος για τις κλάσεις (αντί του συνολικού αριθμού κλάσεων).
 
 ![image13](images/entries/5f4efe2866e8ba166c3948fb22946ec1ed3fa02b.gif)
 
-This feature was funded by [SLYR](https://north-road.com/slyr/)
+Αυτό το χαρακτηριστικό χρηματοδοτήθηκε από την [SLYR](https://north-road.com/slyr/)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Custom dash pattern panel shows total pattern length
-The custom dash pattern panel now displays the total dash pattern length, enhancing the ability for users to match the overall pattern length with sizes from other parts of a symbol.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Το πάνελ προσαρμοσμένου μοτίβου παύλας εμφανίζει το συνολικό μήκος μοτίβου
+Το πάνελ προσαρμοσμένου μοτίβου παύλας εμφανίζει πλέον το συνολικό μήκος του μοτίβου παύλας, βελτιώνοντας τη δυνατότητα των χρηστών να αντιστοιχίσουν το συνολικό μήκος μοτίβου με μεγέθη από άλλα μέρη ενός συμβόλου.
 
 ![image14](images/entries/201cc3be8689d55102c675c4af0ffdf4204c2a2b.webp)
 
-This feature was funded by [North Road Consulting](https://north-road.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road Consulting](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Select style categories when storing styles in database
-QGIS supports the storing of layer styles in the source database, or in the local style database. QGIS then provides the ability to use those styles as the default style for a layer, or provide access to the style via the style manager.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Επιλογή κατηγοριών στυλ κατά την αποθήκευση στυλ στη βάση δεδομένων
+Το QGIS υποστηρίζει την αποθήκευση στυλ επιπέδου στην πηγή βάση δεδομένων ή στην τοπική βάση στυλ. Το QGIS παρέχει στη συνέχεια τη δυνατότητα χρήσης αυτών των στυλ ως προεπιλεγμένο στυλ για ένα επίπεδο ή την παροχή πρόσβασης στο στυλ μέσω του διαχειριστή στυλ.
 
-In prior releases of QGIS, this process stored all available style categories in the database, however new functionality allows users to select which specific style categories should be stored, providing a similar level of flexibility for storing styles in database sources as was previously available only for the QML and SLD style formats.
+Στις προηγούμενες εκδόσεις του QGIS, αυτή η διαδικασία αποθήκευε όλες τις διαθέσιμες κατηγορίες στυλ στη βάση δεδομένων, ωστόσο η νέα λειτουργικότητα επιτρέπει στους χρήστες να επιλέξουν ποιες συγκεκριμένες κατηγορίες στυλ πρέπει να αποθηκευτούν, παρέχοντας ένα παρόμοιο επίπεδο ευελιξίας για την αποθήκευση στυλ σε πηγές βάσης δεδομένων όπως ήταν προηγουμένως διαθέσιμο μόνο για τις μορφές στυλ QML και SLD.
 
 ![image15](images/entries/0bd238b2326485fe91d8dd6f2aa8956e5534a5e3.webp)
 
-This feature was developed by [Jacky Volpes](https://github.com/Djedouas)
-## Labelling
-### Feature: Allow data-defined control over line anchor type
-Allows data-defined control over whether the \'hint\' or \'strict\' anchoring type is used.
+Αυτή η δυνατότητα αναπτύχθηκε από [Jacky Volpes](https://github.com/Djedouas)
+## Ετικετοποίηση
+### Δυνατότητα: Να επιτρέπεται ο έλεγχος ορισμένος από δεδομένα για τον τύπο αγκύρωσης γραμμής
+Επιτρέπει τον έλεγχο ορισμένο από δεδομένα για το αν θα χρησιμοποιείται ο τύπος αγκύρωσης \'hint\' ή \'strict\'.
 
-This feature was funded by City of Freiburg im Breisgau
+Αυτή η δυνατότητα χρηματοδοτήθηκε από City of Freiburg im Breisgau
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Control label anchor placement relative to text position
-A control is now provided for defining what part of the text (start, middle, or end) of line labels correspond to the anchor position defined in label placement. This allows for more precise placement of labels according to specific requirements, such as lining up the end of a labels text with a specific point on a line feature.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Έλεγχος τοποθέτησης αγκύρωσης ετικέτας σε σχέση με τη θέση του κειμένου
+Πλέον παρέχεται ένα στοιχείο ελέγχου για τον ορισμό ποιο μέρος του κειμένου (αρχή, μέση ή τέλος) των ετικετών γραμμής αντιστοιχεί στη θέση αγκύρωσης που ορίζεται στην τοποθέτηση ετικετών. Αυτό επιτρέπει πιο ακριβή τοποθέτηση ετικετών σύμφωνα με συγκεκριμένες απαιτήσεις, όπως η ευθυγράμμιση του τέλους του κειμένου μιας ετικέτας με ένα συγκεκριμένο σημείο σε ένα γεωγραφικό στοιχείο γραμμής.
 
-In prior releases of QGIS, labels would always be centered over the anchor position of lines, unless it was a curved label, which used the start of the label for determining the anchor orientation.
+Στις προηγούμενες εκδόσεις του QGIS, οι ετικέτες ήταν πάντα κεντραρισμένες πάνω από τη θέση αγκύρωσης των γραμμών, εκτός αν επρόκειτο για καμπύλη ετικέτα, η οποία χρησιμοποιούσε την αρχή της ετικέτας για τον προσδιορισμό του προσανατολισμού αγκύρωσης.
 
-A new option for \"Follow placement\" has also been added, which means that the text anchor will depend on the placement along line setting. This control attempts to determine the appropriate alignment option automatically according to the label placement on the feature and exhibits the following behaviors:
-- For labels anchored near the start of the line (0-25%), the anchor placement will be the **start** of the label text
-- For labels anchored near the end of the line (75-100%), the anchor placement will be the **end** of the label text
-- For anchor placements between 25 and 75%, the anchor placement will be the **center** of the label text
+Μια νέα επιλογή για \"Follow placement\" έχει επίσης προστεθεί, που σημαίνει ότι η αγκύρωση του κειμένου θα εξαρτάται από τη ρύθμιση τοποθέτησης κατά μήκος γραμμής. Αυτό το στοιχείο ελέγχου προσπαθεί να προσδιορίσει αυτόματα την κατάλληλη επιλογή ευθυγράμμισης σύμφωνα με την τοποθέτηση της ετικέτας στο γεωγραφικό στοιχείο και εμφανίζει τις ακόλουθες συμπεριφορές:
+- Για ετικέτες αγκυρωμένες κοντά στην αρχή της γραμμής (0-25%), η τοποθέτηση αγκύρωσης θα είναι η **αρχή** του κειμένου της ετικέτας
+- Για ετικέτες αγκυρωμένες κοντά στο τέλος της γραμμής (75-100%), η τοποθέτηση αγκύρωσης θα είναι το **τέλος** του κειμένου της ετικέτας
+- Για τοποθετήσεις αγκύρωσης μεταξύ 25 και 75%, η τοποθέτηση αγκύρωσης θα είναι το **κέντρο** του κειμένου της ετικέτας
 
-This feature was funded by City of Freiburg im Breisgau
+Αυτή η δυνατότητα χρηματοδοτήθηκε από City of Freiburg im Breisgau
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com/slyr/)
-### Feature: Interactively move curved line labels along their line features
-Placement of curved label text can now be manipulated by using the interactive \"Move Labels\" tool.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com/slyr/)
+### Δυνατότητα: Διαδραστική μετακίνηση καμπύλων ετικετών γραμμής κατά μήκος των γεωγραφικών στοιχείων γραμμής τους
+Η τοποθέτηση του κειμένου καμπύλης ετικέτας μπορεί πλέον να χειραγωγηθεί χρησιμοποιώντας το διαδραστικό εργαλείο \"Move Labels\".
 
 ![image16](images/entries/31ad531d280be178c752850a8860a95f2b8c3bf2.gif)
 
-This feature was funded by City of Freiburg im Breisgau
+Αυτή η δυνατότητα χρηματοδοτήθηκε από City of Freiburg im Breisgau
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Αυτή η λειτουργία αναπτύχθηκε από τον [Alessandro Pasotti](https://github.com/elpaso)
 ## Απόδοση
-### Feature: WMS provider resampling
-Following the ability of QGIS 3.24 to convert WMS raster tiles to elevation data, QGIS has further been enhanced to include various resampling methods to reduce rendering artifacts in WMS DEM sources, such as pixelation encountered with hillshade rendering.
+### Δυνατότητα: Επαναδειγματοληψία (resampling) παρόχου WMS
+Ακολουθώντας τη δυνατότητα του QGIS 3.24 να μετατρέπει πλακίδια raster WMS σε δεδομένα υψομέτρου, το QGIS έχει περαιτέρω βελτιωθεί ώστε να περιλαμβάνει διάφορες μεθόδους επαναδειγματοληψίας για τη μείωση των σφαλμάτων απόδοσης στις πηγές WMS DEM, όπως την πιξελίωση που συναντάται με την απόδοση hillshade.
 
 ![image17](images/entries/60b9ae3354e9c6e2086986aee3b0828dc738187f.gif)
 
-This feature was funded by [Maptiler](https://www.maptiler.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Maptiler](https://www.maptiler.com/)
 
-This feature was developed by [Lutra Consulting (Vincent Cloarec)](http://www.lutraconsulting.co.uk)
-### Feature: Selective masking vectorization
-QGIS introduced a selective masking feature in [version 3.12](https://changelog.qgis.org/en/qgis/version/3.12/#selective-masking), however the implementation relied on the rasterization of the map products and made it unsuitable for some cartographic work.
+Αυτή η δυνατότητα αναπτύχθηκε από [Lutra Consulting (Vincent Cloarec)](http://www.lutraconsulting.co.uk)
+### Δυνατότητα: Επιλεκτική vectorization μάσκας
+Το QGIS εισήγαγε μια δυνατότητα επιλεκτικής μάσκας στην [έκδοση 3.12](https://changelog.qgis.org/en/qgis/version/3.12/#selective-masking), ωστόσο η υλοποίηση βασιζόταν στην rasterization των προϊόντων χάρτη και την καθιστούσε ακατάλληλη για ορισμένες καρτογραφικές εργασίες.
 
-This long awaited feature implements selective masking in a way that vectorizes appropriate masked or clipped features wherever possible, allowing high quality vector outputs for SVG and PDF maps which use the masking features of QGIS.
+Αυτή η μακρά αναμενόμενη δυνατότητα υλοποιεί την επιλεκτική μάσκα με τρόπο που μετατρέπει σε διανυσματική μορφή τα κατάλληλα μάσκαρισμένα ή περικομμένα γεωγραφικά στοιχεία όπου είναι δυνατόν, επιτρέποντας διανυσματικές εξόδους υψηλής ποιότητας για χάρτες SVG και PDF που χρησιμοποιούν τις δυνατότητες μάσκας του QGIS.
 
-This is implemented in line with [QEP 186](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/186).
+Αυτό υλοποιείται σε συμφωνία με [QEP 186](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/186).
 
 ![image18](images/entries/c717fac5bdd68a9f803738c77a5637fc070823e0.webp)
 
-This feature was developed by [Julien Cabieces](https://github.com/troopa81)
-## 3D Features
-### Feature: Transparency support for 3D Phong material
-Provides support for rendering semi transparent objects in 3D. An opacity slider is provided for the phong material widget, which defaults to 100% (fully opaque).
+Αυτή η λειτουργία αναπτύχθηκε από [Julien Cabieces](https://github.com/troopa81)
+## Δυνατότητες 3D
+### Δυνατότητα: Υποστήριξη αδιαφάνειας για υλικό 3D Phong
+Παρέχει υποστήριξη απόδοσης ημιδιαφανών αντικειμένων σε 3D. Παρέχεται ένα ρυθμιστικό αδιαφάνειας για το στοιχείο υλικού phong, το οποίο έχει προεπιλογή 100% (πλήρως αδιαφανές).
 
 ![image19](images/entries/38a2c9b60971a3056d2749373b2153e59eb0b3e1.webp)
 
-This feature was funded by [Swedish QGIS user group.](https://www.qgis.se/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Swedish QGIS user group.](https://www.qgis.se/)
 
-This feature was developed by [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
-### Feature: 3D Maps inherit terrain settings from project
-When a new 3D map is created in the project, the map will default to using the same terrain settings as are defined for the project. This makes it easier to create and destroy 3D maps, without having to re-setup their terrain settings each time.
+Αυτή η δυνατότητα αναπτύχθηκε από [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
+### Δυνατότητα: Οι χάρτες 3D κληρονομούν τις ρυθμίσεις εδάφους από το έργο
+Όταν δημιουργείται ένας νέος χάρτης 3D στο έργο, ο χάρτης θα έχει προεπιλογή τη χρήση των ίδιων ρυθμίσεων εδάφους όπως ορίζονται για το έργο. Αυτό διευκολύνει τη δημιουργία και καταστροφή χαρτών 3D, χωρίς να χρειάζεται να ρυθμίζετε ξανά τις ρυθμίσεις εδάφους τους κάθε φορά.
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Sync 2D and 3D navigation
-A new \"Navigation sync\" setting for 3D map frames provides the ability to automatically synchronize the 2D main map canvas extent and the 3D viewport based on various navigation options.
-- Option 1: Whenever the camera is moved in the 3D view, the main map (2D) canvas extent will be set to the viewed area
-- Option 2: Every change in position on the main map canvas (2D) will result in the 3D camera orientation being shifted to view approximately the same extent from the top (Nadir view position)
-- Option 3: A trapezoid area representing the field of view from the 3D map frame will be drawn on the main map (2D) canvas
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Συγχρονισμός πλοήγησης 2D και 3D
+Μια νέα ρύθμιση \"Navigation sync\" για πλαίσια χάρτη 3D παρέχει τη δυνατότητα αυτόματου συγχρονισμού της περιοχής προβολής του κύριου καμβά χάρτη 2D και της προβολής 3D με βάση διάφορες επιλογές πλοήγησης.
+- Επιλογή 1: Όταν μετακινείται η κάμερα στην προβολή 3D, η περιοχή προβολής του κύριου χάρτη (2D) καμβά θα ορίζεται στην εμφανιζόμενη περιοχή
+- Επιλογή 2: Κάθε αλλαγή θέσης στον κύριο καμβά χάρτη (2D) θα έχει ως αποτέλεσμα ο προσανατολισμός της κάμερας 3D να μετατοπίζεται ώστε να προβάλλει περίπου την ίδια περιοχή από πάνω (θέση προβολής Nadir)
+- Επιλογή 3: Μια τραπεζοειδής περιοχή που αντιπροσωπεύει το πεδίο όρασης από το πλαίσιο χάρτη 3D θα σχεδιάζεται στον κύριο καμβά χάρτη (2D)
 
-Actions are also available for quickly turning these options on and off.
+Είναι επίσης διαθέσιμες ενέργειες για γρήγορη ενεργοποίηση και απενεργοποίηση αυτών των επιλογών.
 
 ![image20](images/entries/9438a5861c6891d7123bdba4918fd4cd9da82343.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
-### Feature: 3D axis in 3D map viewer
-A 3D axis annotation has been added to the 3D map viewer allowing users to better orient their view with their data.
+Αυτή η δυνατότητα αναπτύχθηκε από [Lutra Consulting (Nedjima Belgacem)](http://www.lutraconsulting.co.uk)
+### Δυνατότητα: Άξονας 3D στο πρόγραμμα προβολής χάρτη 3D
+Αυτή η σημείωση άξονα 3D έχει προστεθεί στο πρόγραμμα προβολής χάρτη 3D, επιτρέποντας στους χρήστες να προσανατολίζουν καλύτερα την προβολή τους με τα δεδομένα τους.
 
-This various additional includes controls and options for:
-- Displaying axis for X/Y/Z or using North/East/South/West based on the frame coordinate reference system (CRS)
-- Displaying a face-labeled cube instead of typical axis arrows
+Πρόσθετοι έλεγχοι και επιλογές περιλαμβάνονται για:
+- Εμφάνιση άξονα για X/Y/Z ή με βάση Βορρά/Ανατολή/Νότος/Δύση σύμφωνα με το σύστημα αναφοράς συντεταγμένων πλαισίου (CRS)
+- Εμφάνιση κύβου με επισήμανση εδρών αντί για τα συνηθισμένα βέλη άξονα
 
 ![image21](images/entries/bc7d732eed29aa4c9cd5a3888d2b80262960f41a.gif)
 
-This feature was developed by [benoitdm-oslandia](https://github.com/benoitdm-oslandia)
-## Point Clouds
-### Feature: Point cloud triangulation in 3D views
-QGIS can now render point cloud layers in the 3D view as a solid surface, which is obtained by 2.5D triangulation.
+Αυτή η δυνατότητα αναπτύχθηκε από [benoitdm-oslandia](https://github.com/benoitdm-oslandia)
+## Νέφη σημείων
+### Δυνατότητα: Τριγωνοποίηση νέφους σημείων στις προβολές 3D
+Το QGIS μπορεί πλέον να αποδίδει επίπεδα νεφών σημείων στην προβολή 3D ως συμπαγή επιφάνεια, η οποία προέρχεται από τριγωνοποίηση 2.5D.
 
-Triangulation is configured using a checkbox in the 3D styling options, and configuration options allow exclusion of triangles which surpass user defined thresholds for width or height.
+Η τριγωνοποίηση διαμορφώνεται χρησιμοποιώντας ένα πλαίσιο ελέγχου στις επιλογές στυλ 3D, και οι επιλογές διαμόρφωσης επιτρέπουν τον αποκλεισμό τριγώνων που υπερβαίνουν τα όρια ορισμένα από τον χρήστη για πλάτος ή ύψος.
 
-This triangulation is available for all the 3D point cloud renderer styles, including unique color, ramp color, classification, and RGB.
+Αυτή η τριγωνοποίηση είναι διαθέσιμη για όλα τα στυλ αποδόσης νεφών σημείων 3D, συμπεριλαμβανομένων μοναδικού χρώματος, κλιμακωτού χρώματος (ramp), ταξινόμησης και RGB.
 
 ![image22](images/entries/4b103066398ae065f4e3eb1e898356fceda8ef1d.webp)
 
-This feature was developed by [Vincent Cloarec](https://github.com/vcloarec)
-### Feature: Cloud Optimized Point Clouds (COPC) support
-QGIS now provides support for reading Cloud Optimized Point Clouds from local and remote data sources.
+Αυτή η δυνατότητα αναπτύχθηκε από [Vincent Cloarec](https://github.com/vcloarec)
+### Δυνατότητα: Υποστήριξη Cloud Optimized Point Clouds (COPC)
+Το QGIS παρέχει πλέον υποστήριξη ανάγνωσης Cloud Optimized Point Clouds από τοπικές και απομακρυσμένες πηγές δεδομένων.
 
-For more information on the COPC format, visit <https://copc.io/>.
+Για περισσότερες πληροφορίες σχετικά με τη μορφή COPC, επισκεφθείτε <https://copc.io/>.
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Lutra Consulting (Nedjima Belgacem)](https://www.lutraconsulting.co.uk/)
-### Feature: Point cloud filtering
-Filtering support has been added for point cloud layers, including a graphical query tool. Using filter expressions, point cloud points on both 2d and 3d canvases may be conditionally displayed based on xyz and/or LAS attributes.
+Αυτή η δυνατότητα αναπτύχθηκε από [Lutra Consulting (Nedjima Belgacem)](https://www.lutraconsulting.co.uk/)
+### Δυνατότητα: Φιλτράρισμα νέφους σημείων
+Προστέθηκε υποστήριξη φιλτραρίσματος για επίπεδα νεφών σημείων, συμπεριλαμβανομένου ενός γραφικού εργαλείου ερωτήματος. Χρησιμοποιώντας εκφράσεις φίλτρου, τα σημεία νεφών σημείων τόσο στους καμβάδες 2d όσο και 3d μπορεί να εμφανίζονται υπό όρους με βάση ιδιότητες xyz και/ή LAS.
 
 ![image23](images/entries/a86ac2e8e5f5f1dbdc9630e2b71d4e62686362d9.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
-### Feature: Point cloud style synchronization
-A new \"Follow 2d renderer\" style for 3D point cloud symbology allows for a point cloud layer\'s 3D symbol to be kept in sync with its 2D counterpart. Any changes to the 2D symbology will be automatically applied to the 3D symbology.
+Αυτή η δυνατότητα αναπτύχθηκε από [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
+### Δυνατότητα: Συγχρονισμός στυλ νέφους σημείων
+Ένα νέο στυλ \"Follow 2d renderer\" για τη συμβολογία νεφών σημείων 3D επιτρέπει στο 3D σύμβολο ενός επιπέδου νεφών σημείων να διατηρείται σε συγχρονισμό με το αντίστοιχό του 2D. Οποιαδήποτε αλλαγή στη συμβολογία 2D θα εφαρμόζεται αυτόματα στη συμβολογία 3D.
 
 ![image12](images/entries/9fde94a418b67018b72ad7d0e71c01cf9bc19afa.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
-### Feature: Improvements to the classified renderer
-Classified renderer for point clouds has been improved to:
-- Show only classes that are in the dataset (instead of hard-coded list) & show also non-standard classes
-- Show percentage of points for each class
-- Work also for other attributes (return number, number of returns, point source and few other classes)
+Αυτή η δυνατότητα αναπτύχθηκε από [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
+### Δυνατότητα: Βελτιώσεις στον ταξινομημένο renderer
+Ο ταξινομημένος renderer για νέφη σημείων έχει βελτιωθεί ώστε να:
+- Εμφανίζει μόνο τις κλάσεις που υπάρχουν στο dataset (αντί για προκαθορισμένη λίστα) και εμφανίζει επίσης μη τυπικές κλάσεις
+- Εμφανίζει το ποσοστό των σημείων για κάθε κλάση
+- Λειτουργεί επίσης για άλλες ιδιότητες (αριθμός επιστροφής, αριθμός επιστροφών, πηγή σημείου και μερικές άλλες κλάσεις)
 
 ![image55](images/entries/74d4c97f9c4d402e928893c88f331e9.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
-## Print Layouts
-### Feature: Apply font settings from layer conditional styling to layout attribute tables
-Previously, only the font color and background color settings from the conditional styling rules were applied to attribute tables in layouts. Additional styling settings such as font family, bold, italic, strikeout, and underline are now applied from conditional rules.
+Αυτή η δυνατότητα αναπτύχθηκε από [Lutra Consulting (Stefanos Natsis)](http://www.lutraconsulting.co.uk)
+## Διατάξεις Εκτύπωσης
+### Δυνατότητα: Εφαρμογή ρυθμίσεων γραμματοσειράς από την υπό όρους μορφοποίηση επιπέδου στους πίνακες ιδιοτήτων της διάταξης
+Προηγουμένως, μόνο οι ρυθμίσεις χρώματος γραμματοσειράς και χρώματος φόντου από τους κανόνες υπό όρους μορφοποίησης εφαρμόζονταν στους πίνακες ιδιοτήτων σε διατάξεις. Πρόσθετες ρυθμίσεις μορφοποίησης όπως οικογένεια γραμματοσειράς, έντονη, πλάγια, διαγράμμιση και υπογράμμιση εφαρμόζονται πλέον από τους υπό όρους κανόνες.
 
 ![image24](images/entries/a15e95f80ef5f86dd2de37e4e1642984db89f8a9.gif)
 
-This feature was funded by City of Canning
+Αυτό το χαρακτηριστικό χρηματοδοτήθηκε από το City of Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Scalebar Data Defined Overrides
-Adds data defined overrides to the Scalebar layout item. This feature is useful when generating an atlas with the atlas feature containing the scale as a field. The map can be driven by this value, but the scalebar cannot. This implements #48084, which allows the scalebar properties to be data driven by the atlas feature.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Παρακάμψεις ορισμένες από δεδομένα για τη γραμμική κλίμακα (scalebar)
+Προσθέτει παρακάμψεις ορισμένες από δεδομένα στο στοιχείο διάταξης Scalebar. Αυτή η δυνατότητα είναι χρήσιμη κατά τη δημιουργία ενός atlas με το γεωγραφικό στοιχείο atlas που περιέχει την κλίμακα ως πεδίο. Ο χάρτης μπορεί να οδηγείται από αυτή την τιμή, αλλά το scalebar όχι. Αυτό υλοποιεί το #48084, το οποίο επιτρέπει στις ιδιότητες του scalebar να βασίζονται σε δεδομένα από το γεωγραφικό στοιχείο atlas.
 
 ![image56](images/entries/d3e680f3e4facc9078e4755045152d57f7dc680f.webp)
 
-This feature was developed by [Ethan Snyder](https://github.com/esnyder-rve)
-## Expressions
-### Feature: Between/Not between operators
-QGIS now includes support for SQL-like `BETWEEN` and `NOT BETWEEN` operators in expression clauses.
+Αυτή η δυνατότητα αναπτύχθηκε από [Ethan Snyder](https://github.com/esnyder-rve)
+## Εκφράσεις
+### Δυνατότητα: Τελεστές Between/Not between
+Το QGIS περιλαμβάνει πλέον υποστήριξη για τελεστές SQL-like `BETWEEN` και `NOT BETWEEN` στις ρήτρες εκφράσεων.
 
 ![image25](images/entries/01fbc5c6454d48b126daa9597332ca8e94811608.gif)
 
-This feature was funded by Kanton Solothurn
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το Kanton Solothurn
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-### Feature: Static parent variable in aggregate expression functions
-In prior releases of QGIS, aggregate expressions did not pass the parent object parameters as static variables, preventing them from being executed by the data provider (e.g. PostgreSQL). This change will result in significant performance increases for a number of aggregate expressions. For example, in the aggregate expression:
+Αυτή η λειτουργία αναπτύχθηκε από τον [Alessandro Pasotti](https://github.com/elpaso)
+### Δυνατότητα: Στατική μεταβλητή parent στις συναρτήσεις έκφρασης aggregate
+Στις προηγούμενες εκδόσεις του QGIS, οι εκφράσεις aggregate δεν περνούσαν τις παραμέτρους αντικειμένου parent ως στατικές μεταβλητές, εμποδίζοντάς τις από το να εκτελεστούν από τον πάροχο δεδομένων (π.χ. PostgreSQL). Αυτή η αλλαγή θα έχει ως αποτέλεσμα σημαντικές αυξήσεις απόδοσης για έναν αριθμό εκφράσεων aggregate. Για παράδειγμα, στην aggregate έκφραση:
 
 `IF(aggregate(layer:='parks',aggregate:='count', expression:= 't_id', filter:=intersects( $geometry, geometry(@parent))) < 1, 'FALSE', 'TRUE')`
 
-The execution of the `intersects( $geometry, geometry(@parent))` filter will be performed on the data provider directly.
+Η εκτέλεση του φίλτρου `intersects( $geometry, geometry(@parent))` θα πραγματοποιείται απευθείας στον πάροχο δεδομένων.
 
-This feature was funded by [Amt für Geoinformation Kanton Schaffhausen](https://agi.sh.ch)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Amt für Geoinformation Kanton Schaffhausen](https://agi.sh.ch)
 
-This feature was developed by [David Signer](https://github.com/signedav)
-## Digitising
-### Feature: Add a checkbox to disable vertex tool dock auto-opening behavior
-The vertex tool dock now has a new checkbox for \"Auto-open table\", which is checked by default and retains the existing behavior.
+Αυτή η δυνατότητα αναπτύχθηκε από [David Signer](https://github.com/signedav)
+## Ψηφιοποίηση
+### Δυνατότητα: Προσθήκη πλαισίου ελέγχου για απενεργοποίηση της αυτόματης ανοίγματος του vertex tool dock
+Το vertex tool dock έχει πλέον ένα νέο πλαίσιο ελέγχου για \"Auto-open table\", το οποίο είναι επιλεγμένο εξ προεπιλογής και διατηρεί την υπάρχουσα συμπεριφορά.
 
-If a user opts to uncheck this, then the vertex editor dock auto open/close behavior will be disabled, leaving the dock as regular QGIS dock which behaves the same as any other dock.
+Αν ο χρήστης επιλέξει να το αποεπιλέξει, τότε η αυτόματη συμπεριφορά ανοίγματος/κλεισίματος του dock επεξεργασίας κορυφών θα απενεργοποιηθεί, αφήνοντας το dock ως κανονικό dock QGIS που συμπεριφέρεται όπως οποιοδήποτε άλλο dock.
 
-This is desirable in situations when:
-- The user is editing in a full screen session with docks hidden, and doesn\'t want the vertex editor dock to keep opening itself
-- The user has a heavily customized setup of stacked/tabbed/rearranged docks, and doesn\'t want the vertex editor dock to keep appearing and disappearing and causing other docks to be rearranged
+Αυτό είναι επιθυμητό σε περιπτώσεις όταν:
+- Ο χρήστης επεξεργάζεται σε συνεδρία πλήρους οθόνης με κρυμμένα docks και δεν θέλει το dock επεξεργασίας κορυφών να συνεχίζει να ανοίγει μόνο του
+- Ο χρήστης έχει μια πολύ προσαρμοσμένη διάταξη με stacked/tabbed/rearranged docks και δεν θέλει το dock επεξεργασίας κορυφών να συνεχίζει να εμφανίζεται και να εξαφανίζεται και να προκαλεί την αναδιάταξη άλλων docks
 
-If a user has opted out of the auto-open table behavior, then the dock can be closed and won\'t show immediately when switching to the vertex tool. The dock can then be re-opened either through the standard Views - Panels menu (or by right clicking a toolbar), OR through a new \"Show Vertex Editor\" action which has been added to the dropdown menu for the vertex editor toolbar button.
+Αν ένας χρήστης έχει επιλέξει να εξαιρεθεί από τη λειτουργία αυτόματου ανοίγματος πίνακα, τότε το dock μπορεί να κλείσει και δεν θα εμφανιστεί αμέσως κατά την εναλλαγή στο vertex tool. Το dock μπορεί στη συνέχεια να ανοίξει ξανά είτε μέσω του κανονικού μενού Views - Panels (ή κάνοντας δεξί κλικ σε μια γραμμή εργαλείων), ΕΙΤΕ μέσω μιας νέας ενέργειας \"Show Vertex Editor\" που έχει προστεθεί στο αναπτυσσόμενο μενού για το κουμπί γραμμής εργαλείων του επεξεργαστή κορυφών.
 
 ![image26](images/entries/b8569c513e1dffa0fabb253e8074588d44cce5eb.gif)
 
-This feature was funded by SevenCs GmbH
+Αυτή η δυνατότητα χρηματοδοτήθηκε από SevenCs GmbH
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Integrate shape map tools into feature digitizing
-The Shape Tools have been extended and integrated with the features from digitizing tools, allowing the use of map tools to use shapes for digitizing operations.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Ενσωμάτωση εργαλείων shape map στην ψηφιοποίηση γεωγραφικών στοιχείων
+Τα Shape Tools έχουν επεκταθεί και ενσωματωθεί με τις δυνατότητες από τα εργαλεία ψηφιοποίησης, επιτρέποντας στα εργαλεία χάρτη να χρησιμοποιούν σχήματα για λειτουργίες ψηφιοποίησης.
 
-This includes digitizing support for items such as:
+Αυτό περιλαμβάνει υποστήριξη ψηφιοποίησης για στοιχεία όπως:
 - StraightSegments
 - CircularStrings
 - Streaming
 - Σχήματα
 
-This results in the ability to use the add part, add ring, or any other digitizing operations with the shape tools for hybrid digitizing operations, for example using the circular string or rectangle shape tools to create rings in existing area features.
+Αυτό έχει ως αποτέλεσμα τη δυνατότητα χρήσης των προσθηκών μέρους, προσθηκών δακτυλίου ή οποιωνδήποτε άλλων λειτουργιών ψηφιοποίησης με τα εργαλεία σχημάτων για υβριδικές λειτουργίες ψηφιοποίησης, για παράδειγμα χρησιμοποιώντας τα εργαλεία σχήματος κυκλικής γραμμής ή ορθογωνίου για τη δημιουργία δακτυλίων σε υπάρχοντα γεωγραφικά στοιχεία περιοχής.
 
-This required significant refactoring and the porting of code from `QgsMapToolDigitizeFeature` to `QgsMapToolCapture`.
+Αυτό απαιτούσε σημαντική αναδιάρθρωση και τη μεταφορά κώδικα από `QgsMapToolDigitizeFeature` σε `QgsMapToolCapture`.
 
 ![image27](images/entries/c0a8faef50107305ea8a04e92f68f9d7518507ff.gif)
 
-This feature was developed by [Denis Rouzaud](https://github.com/3nids)
-### Feature: New constraints for advanced digitizing panel
-The advanced digitizing panel now includes two additional soft constraints (snapping guides) for allowing users to capture positions relative to existing features. These constraints are optionally enabled and include:
-- **Line extension**: QGIS will provide a constraint that traces the extension of a line, based on the segment orientation defined by the selected vertex
-- **Xy vertex**: QGIS will provide a constraint that runs perpendicular to an existing vertex in vertical or horizontal orientation.
+Αυτή η δυνατότητα αναπτύχθηκε από [Denis Rouzaud](https://github.com/3nids)
+### Δυνατότητα: Νέοι περιορισμοί για το προηγμένο πάνελ ψηφιοποίησης
+Το προηγμένο πάνελ ψηφιοποίησης περιλαμβάνει πλέον δύο επιπλέον απλούς περιορισμούς (οδηγούς snapping) που επιτρέπουν στους χρήστες να καταγράφουν θέσεις σε σχέση με υπάρχοντα γεωγραφικά στοιχεία. Αυτοί οι περιορισμοί είναι προαιρετικά ενεργοποιημένοι και περιλαμβάνουν:
+- **Επέκταση γραμμής**: Το QGIS θα παρέχει έναν περιορισμό που ιχνηλατεί την επέκταση μιας γραμμής, με βάση τον προσανατολισμό τμήματος που ορίζεται από την επιλεγμένη κορυφή
+- **Κορυφή Xy**: Το QGIS θα παρέχει έναν περιορισμό που εκτείνεται κάθετα σε μια υπάρχουσα κορυφή σε κατακόρυφη ή οριζόντια κατεύθυνση.
 
 ![image28](images/entries/4a68cb3c6e9a4f55c5f95ca4b827405ce0aed526.gif)
 
-This feature was funded by Métropole Européenne de Lille \@Jean-Roc
+Αυτή η λειτουργία χρηματοδοτήθηκε από τη Métropole Européenne de Lille \@Jean-Roc
 
-This feature was developed by [Antoine Facchini](https://github.com/Koyaani)
-## Data Management
-### Feature: Add a \"filter rules\" search box to vector tile renderer and labeling widgets
-Users may now filter the visible rules by a portion of their label, layer or filter strings. This can greatly help with finding rules in complex vector tile styles.
+Αυτή η λειτουργία αναπτύχθηκε από [Antoine Facchini](https://github.com/Koyaani)
+## Διαχείριση Δεδομένων
+### Δυνατότητα: Προσθήκη πλαισίου αναζήτησης \"filter rules\" στο renderer vector tile και στα widgets επισήμανσης
+Οι χρήστες μπορούν πλέον να φιλτράρουν τους ορατούς κανόνες κατά τμήμα της ετικέτας, του επιπέδου ή των συμβολοσειρών φίλτρου τους. Αυτό μπορεί να βοηθήσει πολύ στην εύρεση κανόνων σε σύνθετα στυλ vector tile.
 
 ![image29](images/entries/1cb1d1557bac8d4552a3ef617a27e0fcf9c082ff.gif)
 
-This feature was funded by [North Road Consulting](https://north-road.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road Consulting](https://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: User defined field names in export
-When exporting layers, users may now override the field names in the resulting layers.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Ονόματα πεδίων ορισμένα από τον χρήστη στην εξαγωγή
+Κατά την εξαγωγή επιπέδων, οι χρήστες μπορούν πλέον να παρακάμψουν τα ονόματα πεδίων στα προκύπτοντα επίπεδα.
 
-The export dialog fields interface includes the following changes:
-- A new \"Export names\" column has been introduced to the fields table
-- A convenience checkbox is provided to automatically generate aliases, or revert to original field names
-- When field names are modified by the user, the checkbox will display a \"PartiallyChecked\" state indicator
+Η διεπαφή πεδίων του διαλόγου εξαγωγής περιλαμβάνει τις ακόλουθες αλλαγές:
+- Μια νέα στήλη \"Export names\" έχει εισαχθεί στον πίνακα πεδίων
+- Παρέχεται ένα βολικό πλαίσιο ελέγχου για αυτόματη δημιουργία ψευδωνύμων ή επιστροφή στα αρχικά ονόματα πεδίων
+- Όταν τα ονόματα πεδίων τροποποιούνται από τον χρήστη, το πλαίσιο ελέγχου θα εμφανίζει έναν δείκτη κατάστασης \"PartiallyChecked\"
 
 ![image30](images/entries/77669a9cc8355f9fae0e331a28de7ace46e730d6.gif)
 
-This feature was funded by the Swiss QGIS User Group
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την Swiss QGIS User Group
 
-This feature was developed by [Damiano Lombardi](https://github.com/domi4484)
-### Feature: Georeferencing vector layers in georeferencer
-QGIS now supports georeferencing vector layers in the georeferencer tool. This allows vector layers without spatial referencing to be interactively georeferenced, or layers with referencing to be re-referenced, in a similar manner to raster data. Georeferencing occurs in a task, so QGIS should remain responsive, even with large datasets.
+Αυτή η λειτουργία αναπτύχθηκε από τον [Damiano Lombardi](https://github.com/domi4484)
+### Δυνατότητα: Γεωαναφορά διανυσματικών επιπέδων στο georeferencer
+Το QGIS υποστηρίζει πλέον τη γεωαναφορά διανυσματικών επιπέδων στο εργαλείο georeferencer. Αυτό επιτρέπει στα διανυσματικά επίπεδα χωρίς χωρική αναφορά να γεωαναφέρονται διαδραστικά, ή τα επίπεδα με αναφορά να ξανααναφέρονται, με παρόμοιο τρόπο όπως τα δεδομένα raster. Η γεωαναφορά γίνεται σε μια εργασία, ώστε το QGIS να παραμένει ανταποκρινόμενο, ακόμη και με μεγάλα datasets.
 
-Based on [#41386](https://github.com/qgis/QGIS/pull/41386)
+Βασισμένο στο [#41386](https://github.com/qgis/QGIS/pull/41386)
 
 ![image31](images/entries/b6e89fcd31aec118497af05f94586d2bbf6f4491.gif)
 
-This feature was funded by the Danish QGIS Usergroup
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την Danish QGIS Usergroup
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Add field domain management capabilities to browser
-A new API has been added to manage field domains through database connections, and QGIS now exposes this functionality through the browser panel.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Προσθήκη δυνατοτήτων διαχείρισης domains πεδίων στο browser
+Ένα νέο API έχει προστεθεί για τη διαχείριση domains πεδίων μέσω συνδέσεων βάσης δεδομένων, και το QGIS εκθέτει πλέον αυτή τη λειτουργικότητα μέσω του πάνελ browser.
 
-This functionality is currently exposed only for GeoPackages, but support for other providers could potentially be exposed in future.
+Αυτή η λειτουργικότητα εκτίθεται προς το παρόν μόνο για GeoPackages, αλλά η υποστήριξη για άλλους παρόχους θα μπορούσε δυνητικά να εκτεθεί στο μέλλον.
 
-Included in this functionality is the ability to create new field domains, as well as set the field domain for GeoPackage table fields.
+Σε αυτή τη λειτουργικότητα περιλαμβάνεται η δυνατότητα δημιουργίας νέων domains πεδίων, καθώς και ο ορισμός του domain πεδίου για τα πεδία πινάκων GeoPackage.
 
 ![image32](images/entries/e5f0feb4e3c4d925c98336d8938170ac9bb9fc1c.gif)
 
-This feature was funded by Provincie Gelderland
+Αυτή η δυνατότητα χρηματοδοτήθηκε από Provincie Gelderland
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Buffered Transactional Editing
-With this edit mode, all editable layers are toggled synchronously and all edits are saved in a local edit buffer. Saving changes is executed within a single transaction on all layers (per provider).
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Συναλλακτική επεξεργασία με buffer
+Με αυτή τη λειτουργία επεξεργασίας, όλα τα επεξεργάσιμα επίπεδα εναλλάσσονται συγχρόνως και όλες οι επεξεργασίες αποθηκεύονται σε ένα τοπικό buffer επεξεργασίας. Η αποθήκευση αλλαγών εκτελείται εντός μιας ενιαίας συναλλαγής σε όλα τα επίπεδα (ανά πάροχο).
 
-This new edit mode attempts to provide a hybrid alternative for managing the data editing approaches used in the current editing modes, local edit buffers and transactional editing, and is implemented in line with [QEP 203](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/203)
+Αυτή η νέα λειτουργία επεξεργασίας προσπαθεί να παρέχει μια υβριδική εναλλακτική για τη διαχείριση των προσεγγίσεων επεξεργασίας δεδομένων που χρησιμοποιούνται στις τρέχουσες λειτουργίες επεξεργασίας, τους τοπικούς buffer επεξεργασίας και την συναλλακτική επεξεργασία, και υλοποιείται σε συμφωνία με [QEP 203](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/203)
 
 ![image33](images/entries/c7c3eea32a0cf34a07a9325fd87fdefcf8afb280.webp)
 
-This feature was funded by Kanton Glarus
+Αυτή η δυνατότητα χρηματοδοτήθηκε από Kanton Glarus
 
-This feature was developed by [Damiano Lombardi](https://github.com/domi4484)
-## Forms and Widgets
-### Feature: Access form reference in python form actions
-The form instance, or `QgsAttributeForm` object, has now been exposed to the Python API for Drag and drop form actions.
+Αυτή η λειτουργία αναπτύχθηκε από τον [Damiano Lombardi](https://github.com/domi4484)
+## Φόρμες και widgets
+### Δυνατότητα: Πρόσβαση στην αναφορά φόρμας στις ενέργειες φόρμας Python
+Το στιγμιότυπο φόρμας, ή το αντικείμενο `QgsAttributeForm`, έχει πλέον εκτεθεί στο Python API για τις ενέργειες φόρμας Drag and drop.
 
-This means that QGIS users can now reference the current form and produce actions that change values within the form itself, such as resetting default values or quick actions for applying other user defined presets.
+Αυτό σημαίνει ότι οι χρήστες του QGIS μπορούν πλέον να αναφέρονται στην τρέχουσα φόρμα και να παράγουν ενέργειες που αλλάζουν τιμές εντός της ίδιας της φόρμας, όπως την επαναφορά προεπιλεγμένων τιμών ή γρήγορες ενέργειες για την εφαρμογή άλλων προκαθορισμένων από τον χρήστη preset.
 
-This implementation has been done in line with [QEP 251](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/251)
+Αυτή η υλοποίηση έγινε σε συμφωνία με [QEP 251](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/251)
 
 ![image34](images/entries/8f71244038218dae15182ee507699de0050b405d.gif)
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-### Feature: Allow drag and drop forms label font and color customization
-The font and color of form labels and group or tabs titles can now be customized in the Drag & Drop from designer interface.
+Αυτή η λειτουργία αναπτύχθηκε από τον [Alessandro Pasotti](https://github.com/elpaso)
+### Δυνατότητα: Να επιτρέπεται η προσαρμογή γραμματοσειράς και χρώματος ετικετών φορμών drag and drop
+Η γραμματοσειρά και το χρώμα των ετικετών φόρμας και των τίτλων ομάδων ή καρτελών μπορούν πλέον να προσαρμοστούν στη διεπαφή του σχεδιαστή Drag & Drop.
 
 ![image35](images/entries/df03bff457eac65712cad54d0acee177526a3f13.webp)
 
-This feature was funded by ARPA Piemonte
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την ARPA Piemonte
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-### Feature: Collapse form group by expression
-New configuration options are now available for Drag & Drop form group boxes which allow specifying an expression to define whether a form group should be collapsed.
+Αυτή η λειτουργία αναπτύχθηκε από τον [Alessandro Pasotti](https://github.com/elpaso)
+### Δυνατότητα: Σύμπτυξη ομάδας φόρμας με έκφραση
+Νέες επιλογές διαμόρφωσης είναι πλέον διαθέσιμες για τα group boxes φόρμας Drag & Drop που επιτρέπουν τον ορισμό μιας έκφρασης για τον προσδιορισμό του αν μια ομάδα φόρμας πρέπει να είναι συμπτυγμένη.
 
 ![image36](images/entries/d601af9dff97189a63c0c9d7125ad9d50de3ff66.webp)
 
-This feature was funded by ARPA Piemonte
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την ARPA Piemonte
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-## Analysis Tools
-### Feature: \"Keep disjoint features separate\" option for dissolve algorithm
-A \"Keep disjoint features separate\" option has been added for the dissolve algorithm which will cause features and parts that do not overlap or touch to be exported as separate features instead of parts of a single multipart feature. This makes it much simpler to perform simple aggregation based dissolves on a single class.
+Αυτή η λειτουργία αναπτύχθηκε από τον [Alessandro Pasotti](https://github.com/elpaso)
+## Εργαλεία ανάλυσης
+### Δυνατότητα: Επιλογή \"Keep disjoint features separate\" για τον αλγόριθμο dissolve
+Μια επιλογή \"Keep disjoint features separate\" έχει προστεθεί για τον αλγόριθμο dissolve η οποία θα προκαλέσει τα γεωγραφικά στοιχεία και τα μέρη που δεν επικαλύπτονται ή δεν αγγίζουν να εξάγονται ως ξεχωριστά γεωγραφικά στοιχεία αντί για μέρη ενός ενιαίου multipart γεωγραφικού στοιχείου. Αυτό καθιστά πολύ πιο απλή την εκτέλεση απλών aggregation-based dissolves σε μία κλάση.
 
 ![image37](images/entries/350b223b3d7b647643338f57158c2b139df11f87.webp)
 
-This feature was funded by City of Canning
+Αυτό το χαρακτηριστικό χρηματοδοτήθηκε από το City of Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
 ## Επεξεργασία
-### Feature: Raise message model tool
-A raise message algorithm has been added to the model tools which allows users to output additional information in models logs. This prevents the abuse of the raise error/warning algorithms and provides more granular control of model logging levels.
+### Δυνατότητα: Εργαλείο μοντέλου raise message
+Ένας αλγόριθμος raise message έχει προστεθεί στα εργαλεία μοντέλου που επιτρέπει στους χρήστες να εξάγουν επιπλέον πληροφορίες στα logs των μοντέλων. Αυτό αποτρέπει την κατάχρηση των αλγορίθμων raise error/warning και παρέχει πιο λεπτομερή έλεγχο των επιπέδων logging του μοντέλου.
 
 ![image38](images/entries/e2433bb4fe23b076129ea4accd516e3b7939d64f.gif)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
-### Feature: Run batch processing steps in tasks
-Individual steps from the batch processing dialog now run as a separate task whenever possible. Although individual steps are still run sequentially rather than parallel, this keeps the UI responsive, and permits responsive cancellation and progress reporting.
+Αυτή η δυνατότητα αναπτύχθηκε από [Mathieu Pellerin](https://www.opengis.ch/)
+### Δυνατότητα: Εκτέλεση βημάτων batch processing σε tasks
+Τα μεμονωμένα βήματα από το διάλογο batch processing εκτελούνται πλέον ως ξεχωριστό task όποτε είναι δυνατόν. Αν και τα μεμονωμένα βήματα εξακολουθούν να εκτελούνται διαδοχικά αντί παράλληλα, αυτό διατηρεί την UI responsive και επιτρέπει responsive ακύρωση και αναφορά προόδου.
 
-This feature was funded by NRCan Contract#3000739399
+Αυτή η δυνατότητα χρηματοδοτήθηκε από NRCan Contract#3000739399
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Background processing of model algorithms
-Previously, any graphical models designed in Processing would be forced to run on the main thread, and did not support background execution. QGIS now supports running model algorithms off the main thread so that they can safely be run in background tasks.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Background processing αλγορίθμων μοντέλου
+Προηγουμένως, οποιαδήποτε γραφικά μοντέλα σχεδιάζονταν στο Processing θα έπρεπε να εκτελούνται στο κύριο νήμα και δεν υποστήριζαν εκτέλεση στο background. Το QGIS υποστηρίζει πλέον την εκτέλεση αλγορίθμων μοντέλου εκτός του κύριου νήματος ώστε να μπορούν να εκτελούνται με ασφάλεια σε εργασίες background.
 
-This feature was funded by NRCan Contract#3000739399
+Αυτή η δυνατότητα χρηματοδοτήθηκε από NRCan Contract#3000739399
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Allow setting Examples in graphical model help
-A new \'Examples\' section has been added to the graphical model help editor dialog, allowing users to enter their own custom examples to help explain usage of the model.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Να επιτρέπεται ο ορισμός Examples στη βοήθεια γραφικού μοντέλου
+Μια νέα ενότητα \'Examples\' έχει προστεθεί στο διάλογο επεξεργασίας βοήθειας γραφικού μοντέλου, επιτρέποντας στους χρήστες να εισάγουν τα δικά τους προσαρμοσμένα παραδείγματα για να εξηγήσουν τη χρήση του μοντέλου.
 
-More instructive help is now shown for models in the qgis_process tool, including outputting any example help which has been set.
+Περισσότερο επεξηγηματική βοήθεια εμφανίζεται πλέον για τα μοντέλα στο εργαλείο qgis_process, συμπεριλαμβανομένης της εξόδου οποιασδήποτε βοήθειας παραδείγματος έχει οριστεί.
 
 ![image39](images/entries/64e788f716481fbb085a0ba70e8cc4f2333ad744.gif)
 
-This feature was funded by NRCan Contract#3000739399
+Αυτή η δυνατότητα χρηματοδοτήθηκε από NRCan Contract#3000739399
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Overlay tools with multiple overlay layers support
-Adds new Intersect, Union and Difference tools which support multiple \"overlay\" inputs instead of a single overlay layer. The current workflow includes selecting the order of overlay layers used in the operation, which are used in an iterative process by using the output of an operation between two layers as an input for the same operation with the next layer.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Εργαλεία overlay με υποστήριξη πολλαπλών overlay επιπέδων
+Προσθέτει νέα εργαλεία Intersect, Union και Difference τα οποία υποστηρίζουν πολλαπλές εισόδους \"overlay\" αντί για ένα ενιαίο overlay επίπεδο. Η τρέχουσα ροή εργασίας περιλαμβάνει την επιλογή της σειράς των overlay επιπέδων που χρησιμοποιούνται στην λειτουργία, τα οποία χρησιμοποιούνται σε μια επαναληπτική διαδικασία χρησιμοποιώντας την έξοδο μιας λειτουργίας μεταξύ δύο επιπέδων ως είσοδο για την ίδια λειτουργία με το επόμενο επίπεδο.
 
-This is a useful abstraction which can be utilized in various scenarios, such as processing models where iterative processes or loops may be limited.
+Αυτή είναι μια χρήσιμη αφαίρεση που μπορεί να χρησιμοποιηθεί σε διάφορα σενάρια, όπως μοντέλα επεξεργασίας όπου οι επαναληπτικές διαδικασίες ή οι βρόχοι μπορεί να είναι περιορισμένοι.
 
 ![image40](images/entries/419403e295be2748e89100cb31117685b151e409.webp)
 
-This feature was developed by [Alexander Bruy](https://github.com/alexbruy)
-## Application and Project Options
-### Feature: Project elevation properties framework
-Elevation/terrain settings are now project-level settings, which are defined through the Project Properties, Terrain tab, in line with [QEP 246](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/246) and in order to support the new elevation profile tools.
+Αυτή η λειτουργία αναπτύχθηκε από [Alexander Bruy](https://github.com/alexbruy)
+## Επιλογές εφαρμογής και έργου
+### Δυνατότητα: Πλαίσιο ιδιοτήτων υψομέτρου έργου
+Οι ρυθμίσεις Elevation/terrain είναι πλέον ρυθμίσεις επιπέδου έργου, οι οποίες ορίζονται μέσω των Project Properties, καρτέλα Terrain, σε συμφωνία με [QEP 246](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/246) και προκειμένου να υποστηριχθούν τα νέα εργαλεία προφίλ υψομέτρου.
 
-This framework provides configuration options for:
-- **Flat terrain** with a configurable terrain height setting
-- **DEM (Raster Layer)** with settings for defining the source raster layer, vertical scale and offset
-- **Mesh** with settings for defining the source mesh layer, vertical scale and offset
+Αυτό το πλαίσιο παρέχει επιλογές διαμόρφωσης για:
+- **Επίπεδο έδαφος** με ρυθμιζόμενη ρύθμιση ύψους εδάφους
+- **DEM (Raster Layer)** με ρυθμίσεις για τον ορισμό του raster layer πηγής, της κατακόρυφης κλίμακας και της μετατόπισης
+- **Mesh** με ρυθμίσεις για τον ορισμό του mesh layer πηγής, της κατακόρυφης κλίμακας και της μετατόπισης
 
 ![image41](images/entries/c58fa193b00b77b743b17b9ef50336f1b13d1b9f.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Optionally store UI configuration in projects
-An opt-in setting for projects has been added for \"Remember attribute table windows and docks between sessions\". If checked for a project, then any opened attribute tables will be saved into the project and immediately restored when loading that project.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Προαιρετική αποθήκευση διαμόρφωσης UI στα projects
+Μια ρύθμιση opt-in για projects έχει προστεθεί για \"Remember attribute table windows and docks between sessions\". Αν είναι επιλεγμένο για ένα project, τότε οποιοιδήποτε ανοιχτοί πίνακες ιδιοτήτων θα αποθηκεύονται στο project και θα επαναφέρονται αμέσως κατά τη φόρτωσή του.
 
-This has been designed to improve workflows when a user has constructed a project with a particular set of attribute table configurations for their requirements, and re-setting up these attribute tables is a hassle.
+Αυτό έχει σχεδιαστεί για να βελτιώσει τις ροές εργασίας όταν ένας χρήστης έχει δημιουργήσει ένα project με ένα συγκεκριμένο σύνολο διαμορφώσεων πινάκων ιδιοτήτων για τις απαιτήσεις του, και η εκ νέου ρύθμιση αυτών των πινάκων ιδιοτήτων είναι ενοχλητική.
 
 ![image42](images/entries/a9b8aad7c60417bb1d7a811da40af7a1b763efbe.gif)
 
-This feature was funded by City of Canning
+Αυτό το χαρακτηριστικό χρηματοδοτήθηκε από το City of Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Optionally store layer edit state in projects
-An opt-in setting has been added to project properties for \"Remember editable layer status between sessions\". If checked, then any layers which are editable will be remembered when saving that project and immediately made editable whenever the project is restored to make it simpler for users who are making complex, data-editing focused projects to store their configurations on a project by project basis.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Προαιρετική αποθήκευση κατάστασης επεξεργασίας επιπέδου στα projects
+Μια ρύθμιση opt-in έχει προστεθεί στις ιδιότητες του project για \"Remember editable layer status between sessions\". Αν είναι επιλεγμένο, τότε οποιαδήποτε επίπεδα είναι επεξεργάσιμα θα θυμούνται κατά την αποθήκευση του project και θα γίνονται αμέσως επεξεργάσιμα κάθε φορά που το project επαναφέρεται, για να διευκολυνθούν οι χρήστες που δημιουργούν σύνθετα projects εστιασμένα στην επεξεργασία δεδομένων να αποθηκεύουν τις διαμορφώσεις τους ανά project.
 
 ![image43](images/entries/04bf91d7cd37549d0949e2d3c67be6e7a809a3a5.webp)
 
-This feature was funded by City of Canning
+Αυτό το χαρακτηριστικό χρηματοδοτήθηκε από το City of Canning
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Project style databases support
-A new feature allows users to set a list of QGIS style databases for a project. This allows projects to link to multiple style databases, and then show all symbols and entities from those databases in the layer styling interface.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Υποστήριξη project style databases
+Μια νέα δυνατότητα επιτρέπει στους χρήστες να ορίσουν μια λίστα από QGIS style databases για ένα project. Αυτό επιτρέπει στα projects να συνδέονται με πολλές style databases και στη συνέχεια να εμφανίζουν όλα τα σύμβολα και οντότητες από αυτές τις βάσεις στο περιβάλλον στυλ επιπέδου.
 
-The style paths can point to style .db databases or .xml exports. When a project is loaded, symbol and label style selectors will show ALL symbols from ALL styles linked to the project. Additionally, every project now has a project-specific style database (which is stored alongside the project), for storing project-specific symbols, text formats, etc.
+Οι διαδρομές στυλ μπορούν να δείχνουν σε style .db databases ή .xml exports. Όταν φορτώνεται ένα project, οι επιλογείς στυλ συμβόλων και ετικετών θα εμφανίζουν ΟΛΑ τα σύμβολα από ΟΛΑ τα στυλ που είναι συνδεδεμένα στο project. Επιπλέον, κάθε project έχει πλέον μια project-specific style database (η οποία αποθηκεύεται μαζί με το project), για την αποθήκευση project-specific συμβόλων, text formats κ.λπ.
 
-**This functionality requires a QGIS build based on Qt 5.13 or later, and is hidden on older builds (e.g. on Ubuntu 20.04)**
+**Αυτή η λειτουργικότητα απαιτεί ένα QGIS build βασισμένο στο Qt 5.13 ή νεότερο, και κρύβεται σε παλαιότερα builds (π.χ. στο Ubuntu 20.04)**
 
 ![image44](images/entries/6172a0a8196db373e0eac8edbcbf790ae9532ba8.webp)
 
-This feature was funded by the QGIS Swiss user group.
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την QGIS Swiss user group.
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Added setting to show feature counts by default for newly added layers
-If enabled, this option will cause the feature count to be enabled for any newly added/created map layers. This setting will remain disabled by default.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Προσθήκη ρύθμισης για εμφάνιση του πλήθους γεωγραφικών στοιχείων εξ προεπιλογής στα νέα προστεθέντα επίπεδα
+Αν είναι ενεργοποιημένο, αυτή η επιλογή θα προκαλέσει την ενεργοποίηση του πλήθους γεωγραφικών στοιχείων για οποιαδήποτε νέα προστεθέντα/δημιουργηθέντα map layers. Αυτή η ρύθμιση θα παραμείνει απενεργοποιημένη εξ προεπιλογής.
 
 ![image45](images/entries/3706248ef1ca50af9877d04df93d6f3455bce9ca.webp)
 
-This feature was funded by SevenCs GmbH
+Αυτή η δυνατότητα χρηματοδοτήθηκε από SevenCs GmbH
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Add a \"Skip\" option for custom environmental variables
-The QGIS settings allow a particular user profile to modify the system environment variables for enhanced flexibility, in Settings \--\> Options \--\> Environment.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Προσθήκη επιλογής \"Skip\" για προσαρμοσμένες μεταβλητές περιβάλλοντος
+Οι ρυθμίσεις του QGIS επιτρέπουν σε ένα συγκεκριμένο προφίλ χρήστη να τροποποιεί τις μεταβλητές περιβάλλοντος συστήματος για βελτιωμένης ευελιξίας, στη διαδρομή Settings \--\> Options \--\> Environment.
 
-This functionality included options for \"Overwrite\", \"If Undefined\", \"Unset\", \"Prepend\", and \"Append\", which allowed users to perform various functions from configuring credentials to extending their PATH variables.
+Αυτή η λειτουργικότητα περιλάμβανε επιλογές για \"Overwrite\", \"If Undefined\", \"Unset\", \"Prepend\", και \"Append\", οι οποίες επέτρεπαν στους χρήστες να εκτελούν διάφορες λειτουργίες από τη διαμόρφωση credentials έως την επέκταση των μεταβλητών PATH.
 
-A new \"Skip\" option is now provided which allows users to ignore values from an existing field, without losing the stored values or having to remove them from the settings to disable them.
+Μια νέα επιλογή \"Skip\" παρέχεται πλέον που επιτρέπει στους χρήστες να αγνοούν τιμές από ένα υπάρχον πεδίο, χωρίς να χάνονται οι αποθηκευμένες τιμές ή να χρειάζεται να αφαιρεθούν από τις ρυθμίσεις για να απενεργοποιηθούν.
 
 ![image46](images/entries/31251db3a673149dcd900737dd9aada0fafb93ff.gif)
 
-This feature was developed by [Andrea Giudiceandrea](https://github.com/agiudiceandrea)
-### Feature: Revamped projects\' default symbols, color ramp, and text format
-This new version of QGIS has revamped the way default projects symbols are handled, aiming at upgrading its UI/UX as well as behaving correctly in multi-user environments. The changes include:
-- Projects\' default symbols and color ramps are now stored as symbology XML rather than references, improving portability and integration with external applications and services
-- A new project-level default text format setting has been added to allow user defined configuration of the default project font for newly-added vector layers
-- The user interface has been upgraded to make use of QGIS\' symbol and color ramp buttons
+Αυτή η δυνατότητα αναπτύχθηκε από [Andrea Giudiceandrea](https://github.com/agiudiceandrea)
+### Δυνατότητα: Ανασχεδιασμένα προεπιλεγμένα σύμβολα, color ramp και text format των projects
+Αυτή η νέα έκδοση του QGIS έχει ανασχεδιάσει τον τρόπο διαχείρισης των προεπιλεγμένων συμβόλων των projects, με στόχο την αναβάθμιση του UI/UX καθώς και τη σωστή συμπεριφορά σε περιβάλλοντα πολλαπλών χρηστών. Οι αλλαγές περιλαμβάνουν:
+- Τα προεπιλεγμένα σύμβολα και color ramps των projects αποθηκεύονται πλέον ως symbology XML αντί για references, βελτιώνοντας την φορητότητα και την ολοκλήρωση με εξωτερικές εφαρμογές και υπηρεσίες
+- Μια νέα ρύθμιση default text format σε επίπεδο project έχει προστεθεί για να επιτρέπει την user defined διαμόρφωση της προεπιλεγμένης γραμματοσειράς project για τα νεοπροστιθέμενα διανυσματικά επίπεδα
+- Η διεπαφή χρήστη έχει αναβαθμιστεί ώστε να χρησιμοποιεί τα κουμπιά συμβόλων και color ramp του QGIS
 
 ![image47](images/entries/5fca0da47e4af53c46a12dcd5b68a1982afff16b.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
-## Profile Plots
-### Feature: Elevation profile plotting tool
-QGIS now includes a native elevation profile plotting tool.
+Αυτή η δυνατότητα αναπτύχθηκε από [Mathieu Pellerin](https://www.opengis.ch/)
+## Γραφήματα προφίλ
+### Δυνατότητα: Εργαλείο γραφήματος προφίλ υψομέτρου
+Το QGIS περιλαμβάνει πλέον ένα εγγενές εργαλείο γραφήματος προφίλ υψομέτρου.
 
-The tool includes the following features:
-- Support for vector, raster, mesh, and point cloud layers, based on the corresponding layer\'s elevation settings.
-- Drawing profile lines interactively using a map tool, which supports snapping, tracing, stream digitizing and curves
-- Picking an existing line feature to use as the profile line. When this tool is active, users can click any line feature on the map to generate a profile curve along that line. If multiple features are present at the clicked point then a popup menu will appear allowing users to select from the available features.
-- Plots can be exported to PDF (as high quality vector objects) or various image formats
-- Profiles are rendered using standard QGIS line symbols, and so include support for advanced design and configuration, including support for geometry generators and paint effects.
-- Measuring distances on the plots
-- Identifying features in the plot via either a single click, or click-and-drag rectangle. Results are shown in the standard identify results dock, and support vector, raster, mesh, and point cloud layers.
+Το εργαλείο περιλαμβάνει τα ακόλουθα χαρακτηριστικά:
+- Υποστήριξη για vector, raster, mesh και point cloud layers, με βάση τις ρυθμίσεις υψομέτρου του αντίστοιχου layer.
+- Σχεδίαση γραμμών προφίλ διαδραστικά χρησιμοποιώντας ένα map tool, το οποίο υποστηρίζει snapping, tracing, stream digitizing και curves
+- Επιλογή ενός υπάρχοντος line feature για χρήση ως γραμμής προφίλ. Όταν αυτό το εργαλείο είναι ενεργό, οι χρήστες μπορούν να κάνουν κλικ σε οποιοδήποτε line feature στον χάρτη για να δημιουργήσουν μια καμπύλη προφίλ κατά μήκος αυτής της γραμμής. Αν υπάρχουν πολλαπλά γεωγραφικά στοιχεία στο σημείο κλικ, θα εμφανιστεί ένα αναδυόμενο μενού που επιτρέπει στους χρήστες να επιλέξουν από τα διαθέσιμα γεωγραφικά στοιχεία.
+- Τα γραφήματα μπορούν να εξαχθούν σε PDF (ως vector αντικείμενα υψηλής ποιότητας) ή σε διάφορες μορφές εικόνας
+- Τα προφίλ αποδίδονται χρησιμοποιώντας standard QGIS line symbols, και έτσι περιλαμβάνουν υποστήριξη για προηγμένο σχεδιασμό και διαμόρφωση, συμπεριλαμβανομένης της υποστήριξης για geometry generators και paint effects.
+- Μέτρηση αποστάσεων στα γραφήματα
+- Αναγνώριση γεωγραφικών στοιχείων στο γράφημα μέσω είτε ενός μεμονωμένου κλικ είτε click-and-drag ορθογωνίου. Τα αποτελέσματα εμφανίζονται στο standard identify results dock, και υποστηρίζουν vector, raster, mesh και point cloud layers.
 
-Interactive navigation of the plot canvas is supported using the standard QGIS pan/zoom shortcuts, such as:
-- Middle mouse button: Pan
-- Space: Pan
-- Ctrl + Space: Zoom
-- Ctrl + Mouse wheel: Fine zoom
+Η διαδραστική πλοήγηση του καμβά γραφήματος υποστηρίζεται χρησιμοποιώντας standard QGIS pan/zoom συντομεύσεις, όπως:
+- Κουμπί μεσαίου ποντικιού: μετακίνηση
+- Πλήκτρο Space: μετακίνηση
+- Ctrl + Space: μεγέθυνση
+- Ctrl + ρόδα ποντικιού: λεπτομερής μεγέθυνση
 
-Shortcuts are available for nudging the elevation profile curve left and right, which allows users to \"scrub\" the curve across the map frame and find the optimal profile line. The step distance is set to match the chart\'s tolerance distance, so that a single step will result in a different set of point and point cloud features shown in the chart.
+Υπάρχουν συντομεύσεις για τη μετατόπιση της καμπύλης προφίλ υψομέτρου αριστερά και δεξιά, οι οποίες επιτρέπουν στους χρήστες να \"scrub\" την καμπύλη μέσω του πλαισίου χάρτη και να βρουν την βέλτιστη γραμμή προφίλ. Η απόσταση βήματος ορίζεται ώστε να ταιριάζει με την tolerance distance του γραφήματος, ώστε ένα μεμονωμένο βήμα να έχει ως αποτέλεσμα ένα διαφορετικό σύνολο σημείων και point cloud γεωγραφικών στοιχείων που εμφανίζονται στο γράφημα.
 
-Keyboard shortcuts for nudging are:
-- Ctrl+Alt+,: Scrub left
-- Ctrl+Alt+.: Scrub right
+Οι συντομεύσεις πληκτρολογίου για τη μετατόπιση είναι:
+- Ctrl+Alt+,: Scrub αριστερά
+- Ctrl+Alt+.: Scrub δεξιά
 
-For more information on this awesome feature and framework, be sure to watch the [QGIS Elevation Profiles Deep Dive](https://www.youtube.com/watch?v=AknJjNPystU) presentation on YouTube.
+Για περισσότερες πληροφορίες σχετικά με αυτή την υπέροχη δυνατότητα και framework, φροντίστε να δείτε την παρουσίαση [QGIS Elevation Profiles Deep Dive](https://www.youtube.com/watch?v=AknJjNPystU) στο YouTube.
 
 ![image48](images/entries/6c530f4bfd565313f515ae9f6a79662d1682bfc7.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Flexible vector layer symbology in elevation profiles
-Vector layers added to profile charts will default to respecting their layer symbology. A checkbox has been added to disable this in the layer elevation properties.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Ευέλικτη συμβολογία διανυσματικού επιπέδου στα προφίλ υψομέτρου
+Τα διανυσματικά επίπεδα που προστίθενται στα γραφήματα προφίλ θα έχουν προεπιλογή τον σεβασμό της συμβολογίας του επιπέδου τους. Ένα πλαίσιο ελέγχου έχει προστεθεί για την απενεργοποίηση αυτού στις ιδιότητες υψομέτρου του επιπέδου.
 
-This means that vector results in elevation profile charts will default to showing features using their corresponding 2D renderer, so custom styles such as categorized classes will be visible on the profile chart by default.
+Αυτό σημαίνει ότι τα vector αποτελέσματα στα γραφήματα προφίλ υψομέτρου θα έχουν προεπιλογή την εμφάνιση γεωγραφικών στοιχείων χρησιμοποιώντας τον αντίστοιχο 2D renderer τους, ώστε προσαρμοσμένα στυλ όπως ταξινομημένες κλάσεις θα είναι ορατά στο γράφημα προφίλ εξ προεπιλογής.
 
-There\'s also options to change the interpretation of the elevation profile for vector layers. By default, the elevation profile tool will use an \"individual features\" option, which samples discrete positions where the cross section profile line intersects the vector features. There\'s also a \"continuous surface\" option which will generate an interpretation of the surface by interpolating across the sample positions for enhanced visualization, such as the production of a continuous surface line from contour lines or surveyed elevation points.
+Υπάρχουν επίσης επιλογές για την αλλαγή της ερμηνείας του προφίλ υψομέτρου για διανυσματικά επίπεδα. Εξ προεπιλογής, το εργαλείο προφίλ υψομέτρου θα χρησιμοποιεί μια επιλογή \"individual features\", η οποία δειγματοληπτεί διακριτές θέσεις όπου η γραμμή διατομής προφίλ τέμνει τα διανυσματικά γεωγραφικά στοιχεία. Υπάρχουν επίσης μια επιλογή \"continuous surface\" η οποία θα δημιουργήσει μια ερμηνεία της επιφάνειας παρεμβάλλοντας μεταξύ των θέσεων δειγματοληψίας για βελτιωμένη οπτικοποίηση, όπως την παραγωγή μιας γραμμής συνεχούς επιφάνειας από ισοϋψείς καμπύλες ή μετρημένα σημεία υψομέτρου.
 
-Additional rendering capabilities are provided for the \"continuous surface\" interpretation option, such as a \"fill below\" symbol style. This can be easier to interpret in some cases, and helps match expected symbology conventions in certain disciplines.
+Πρόσθετες δυνατότητες απόδοσης παρέχονται για την επιλογή ερμηνείας \"continuous surface\", όπως ένα στυλ συμβόλου \"fill below\". Αυτό μπορεί να είναι πιο εύκολο στην ερμηνεία σε ορισμένες περιπτώσεις, και βοηθά στην αντιστοίχιση των αναμενόμενων συμβολογικών συμβάσεων σε ορισμένα πεδία.
 
 ![image49](images/entries/50ff18ed7962a0fbc09ca17f3b0688db6ed33bd3.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Flexible symbology for point cloud profile plotting
-Point cloud layers in profile charts include the following symbology features:
-- Single color display of points or a setting to inherit classification and coloring from the 2D symbology (e.g. RGB colors)
-- Respecting the profile curve distance tolerance setting
-- Option to reduce the opacity of points which are further from the profile curve
-- Automatic refinement based on plot visible area and scale, with a user controllable max screen error
-- Control over appearance of points (color, size and shape)
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Ευέλικτη συμβολογία για γραφήματα προφίλ point cloud
+Τα point cloud layers στα γραφήματα προφίλ περιλαμβάνουν τα ακόλουθα χαρακτηριστικά συμβολογίας:
+- Μονόχρωμη εμφάνιση σημείων ή μια ρύθμιση κληρονομικότητας ταξινόμησης και χρωματισμού από τη 2D συμβολογία (π.χ. χρώματα RGB)
+- Σεβασμός της ρύθμισης ανοχής απόστασης της καμπύλης προφίλ
+- Επιλογή μείωσης της αδιαφάνειας των σημείων που απέχουν περισσότερο από την καμπύλη προφίλ
+- Αυτόματη βελτίωση με βάση την ορατή περιοχή και κλίμακα του γραφήματος, με μέγιστο σφάλμα οθόνης ελεγχόμενο από τον χρήστη
+- Έλεγχος εμφάνισης των σημείων (χρώμα, μέγεθος και σχήμα)
 
 ![image50](images/entries/c8cf49088468d798190f56a32c0e6c6d1cefe72f.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: Vector feature extrusion for profile charts
-The elevation profile tool provides support for vector feature extrusion and offset heights for incorporation of 2D vector in profile charts. These propertied can be data defined, and will also be used as the default offset/extrusion settings for any new 3D polygon symbols created for that layer.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: Extrusion γεωγραφικών στοιχείων vector για γραφήματα προφίλ
+Το εργαλείο προφίλ υψομέτρου παρέχει υποστήριξη για vector feature extrusion και offset heights για την ενσωμάτωση 2D vector στα γραφήματα προφίλ. Αυτές οι ιδιότητες μπορούν να οριστούν από δεδομένα, και θα χρησιμοποιούνται επίσης ως οι προεπιλεγμένες ρυθμίσεις offset/extrusion για οποιαδήποτε νέα 3D polygon symbols δημιουργηθούν για αυτό το επίπεδο.
 
 ![image51](images/entries/3bfe2bcf8051167fd7729ef3c5a2a4f5249f823b.webp)
 
-This feature was funded by [Crowdfunding for raster and point clouds improvements](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Crowdfunding για βελτιώσεις raster και νεφών σημείων](https://www.lutraconsulting.co.uk/crowdfunding/elevation-pointcloud-enhancements-qgis)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
 ## Εξερεύνηση
-### Feature: Rename bookmark groups context menu control
-Creating new spatial bookmarks from the browser will now default to the \"project bookmark\" category, and a new context menu option has been added for renaming of bookmark groups. The existing behavior of renaming bookmark groups using the F2 key remains unchanged.
+### Δυνατότητα: Στοιχείο ελέγχου μετονομασίας ομάδων bookmarks στο μενού περιβάλλοντος
+Η δημιουργία νέων spatial bookmarks από το browser θα έχει προεπιλογή την κατηγορία \"project bookmark\", και μια νέα επιλογή μενού περιβάλλοντος έχει προστεθεί για τη μετονομασία ομάδων bookmarks. Η υπάρχουσα συμπεριφορά μετονομασίας ομάδων bookmarks χρησιμοποιώντας το πλήκτρο F2 παραμένει αμετάβλητη.
 
 ![image52](images/entries/79d5021866775b2eb429eb60c96f697ac0c6af49.gif)
 
-This feature was funded by [Camptocamp](https://www.camptocamp.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [Camptocamp](https://www.camptocamp.com)
 
-This feature was developed by [Ismail Sunni](https://github.com/ismailsunni)
-## Data Providers
-### Feature: Support reading ESRI vector tile packages (.vtpk) files directly
-ESRI vector tile packages (VTPK files) can now be opened directly as vector tile layers via drag and drop, including support for style translation.
+Αυτή η δυνατότητα αναπτύχθηκε από [Ismail Sunni](https://github.com/ismailsunni)
+## Πάροχοι δεδομένων
+### Δυνατότητα: Υποστήριξη ανάγνωσης ESRI vector tile packages (.vtpk) αρχείων απευθείας
+Τα ESRI vector tile packages (αρχεία VTPK) μπορούν πλέον να ανοίγονται απευθείας ως vector tile layers μέσω drag and drop, συμπεριλαμβανομένης της υποστήριξης μεταφοράς στυλ.
 
-This feature was funded by [North Road Consulting, thanks to SLYR](https://north-road.com/slyr/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road Consulting, ευχαριστίες στο SLYR](https://north-road.com/slyr/)
 
-This feature was developed by [Nyall Dawson (North Road Consulting)](https://north-road.com)
-### Feature: SQL Logging in the Debugging/Development panel
-The debugging/development panel now includes support for logging the SQL queries made by QGIS to backend data providers.
+Αυτή η δυνατότητα αναπτύχθηκε από [Nyall Dawson (North Road Consulting)](https://north-road.com)
+### Δυνατότητα: SQL Logging στο πάνελ Debugging/Development
+Το πάνελ debugging/development περιλαμβάνει πλέον υποστήριξη logging των SQL ερωτημάτων που κάνει το QGIS προς τους backend data providers.
 
-This provides an effective method of debugging algorithms and data providers, as well as capturing the SQL statements made to perform specific actions against particular providers.
+Αυτό παρέχει μια αποτελεσματική μέθοδο debugging αλγορίθμων και data providers, καθώς και καταγραφής των SQL statements που γίνονται για την εκτέλεση συγκεκριμένων ενεργειών σε συγκεκριμένους παρόχους.
 
-Note that this is specifically designed to be used as a debugging and development tool and is not designed to be a replacement for any logging capabilities on the backend databases systems.
+Σημειώστε ότι αυτό έχει σχεδιαστεί συγκεκριμένα για χρήση ως εργαλείο debugging και development και δεν προορίζεται να είναι υποκατάστατο για οποιεσδήποτε δυνατότητες logging στα backend database systems.
 
-This has been implemented in line with [QEP 242](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/242).
+Αυτό υλοποιήθηκε σε συμφωνία με [QEP 242](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/242).
 
 ![image53](images/entries/62594ee3295e3276fe9510f42e2ba54d05153ebd.webp)
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
+Αυτή η λειτουργία αναπτύχθηκε από τον [Alessandro Pasotti](https://github.com/elpaso)
 ## QGIS Εξυπηρετητής
-### Feature: Alternate periodic check strategy for detecting project updates
-QGIS Server now provides an alternate lastModified() strategy for invalidating the internal project cache, addressing concerns about the ability of QGIS server to invalidate the cache when a project file is updated on atypical file systems, such as NFS, or when the project file is stored in a database system like PostgreSQL.
+### Δυνατότητα: Εναλλακτική στρατηγική περιοδικού ελέγχου για ανίχνευση ενημερώσεων project
+Ο QGIS Server παρέχει πλέον μια εναλλακτική στρατηγική lastModified() για την ακύρωση της internal project cache, αντιμετωπίζοντας ανησυχίες σχετικά με την ικανότητα του QGIS server να ακυρώσει την cache όταν ένα αρχείο project ενημερώνεται σε μη τυπικά file systems, όπως NFS, ή όταν το αρχείο project αποθηκεύεται σε ένα database system όπως PostgreSQL.
 
-An asynchronous periodic check strategy using the last modified value of a project is now provided for checking project configuration for changes.
+Μια ασύγχρονη περιοδική στρατηγική ελέγχου χρησιμοποιώντας την τελευταία τροποποιημένη τιμή ενός project παρέχεται πλέον για τον έλεγχο της διαμόρφωσης project για αλλαγές.
 
-The `QGIS_SERVER_PROJECT_CACHE_STRATEGY` environment variable may be used to configure the server caching strategy using the following values:
-- `periodic` for the alternative strategy
-- `filesystem` to use the file system watcher strategy
-- `off` to disable internal caching completely.
+Η μεταβλητή περιβάλλοντος `QGIS_SERVER_PROJECT_CACHE_STRATEGY` μπορεί να χρησιμοποιηθεί για τη διαμόρφωση της στρατηγικής caching του server με τις ακόλουθες τιμές:
+- `periodic` για την εναλλακτική στρατηγική
+- `filesystem` για χρήση της στρατηγικής file system watcher
+- `off` για πλήρη απενεργοποίηση της internal caching.
 
-`QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL` is used for controlling the periodic strategy interval.
+Το `QGIS_SERVER_PROJECT_CACHE_CHECK_INTERVAL` χρησιμοποιείται για τον έλεγχο του διαστήματος της περιοδικής στρατηγικής.
 
-The `QFileSystemWatcher` strategy remains the default configuration.
+Η στρατηγική `QFileSystemWatcher` παραμένει η προεπιλεγμένη διαμόρφωση.
 
-This feature was funded by [3Liz](https://3liz.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [3Liz](https://3liz.com)
 
-This feature was developed by [David Marteau](https://github.com/dmarteau)
-### Feature: Add more server highlight label parameters
-New parameters have been added to better control the placement of highlight labels on the WMS server, including:
-- `HIGHLIGHT_LABELDISTANCE`: Distance between the feature and the label, defined in mm
-- `HIGHLIGHT_LABELROTATION`: Label rotation, defined in degrees
-- `HIGHLIGHT_LABELVALI`: Vertical alignment for placing the label directly on a point
-- `HIGHLIGHT_LABELHALI`: Horizontal alignment for placing the label directly on a point
+Αυτή η λειτουργία αναπτύχθηκε από [David Marteau](https://github.com/dmarteau)
+### Δυνατότητα: Προσθήκη περισσότερων παραμέτρων highlight label για server
+Νέες παράμετροι έχουν προστεθεί για καλύτερο έλεγχο της τοποθέτησης των highlight labels στο WMS server, συμπεριλαμβανομένων:
+- `HIGHLIGHT_LABELDISTANCE`: Απόσταση μεταξύ του γεωγραφικού στοιχείου και της ετικέτας, ορισμένη σε mm
+- `HIGHLIGHT_LABELROTATION`: Περιστροφή ετικέτας, ορισμένη σε μοίρες
+- `HIGHLIGHT_LABELVALI`: Κατακόρυφη ευθυγράμμιση για την τοποθέτηση της ετικέτας απευθείας σε ένα σημείο
+- `HIGHLIGHT_LABELHALI`: Οριζόντια ευθυγράμμιση για την τοποθέτηση της ετικέτας απευθείας σε ένα σημείο
 
-This feature was developed by [mhugent](https://github.com/mhugent)
-### Feature: Temporal properties support for WMS Server
-Prior releases of QGIS Server only provided support for the dimensions of time and elevation for vector layers and provided no integration with the updated temporal properties API provided by QGIS.
+Αυτή η λειτουργία αναπτύχθηκε από τον [mhugent](https://github.com/mhugent)
+### Δυνατότητα: Υποστήριξη temporal properties για WMS Server
+Οι προηγούμενες εκδόσεις του QGIS Server παρείχαν υποστήριξη μόνο για τις διαστάσεις χρόνου και υψομέτρου για vector layers και δεν παρείχαν integration με το API ενημερωμένων temporal properties που παρέχεται από το QGIS.
 
-QGIS Server has now been extended to support the time dimension in the `GetCapabilities` response for WMS services, and accept a `TIME` query string parameter which provides capacity for temporal data filtering.
+Ο QGIS Server έχει πλέον επεκταθεί ώστε να υποστηρίζει τη χρονική διάσταση στην απόκριση `GetCapabilities` για WMS υπηρεσίες, και να δέχεται μια παράμετρο query string `TIME` η οποία παρέχει δυνατότητα φιλτραρίσματος χρονικών δεδομένων.
 
-Parsing time values will be performed with the implementation specification provided by OGC API - Features (OAPIF) and use the following structure:
+Η ανάλυση τιμών χρόνου θα εκτελείται με την implementation specification που παρέχεται από OGC API - Features (OAPIF) και θα χρησιμοποιεί την ακόλουθη δομή:
 
 \| interval\| syntax \| \|\-\--\|\-\--\| \| interval-closed \| date-time \"/\" date-time \| \| interval-open-start \| \[\"..\"\] \"/\" date-time \| \| interval-open-end \| date-time \"/\" \[\"..\"\] \| \| interval \| interval-closed / interval-open-start / interval-open-end \| \| datetime \| date-time / interval \|
 
-Note that this filtering applies to single values only, and a list of instants or ranges is not currently supported.
+Σημειώστε ότι αυτό το φιλτράρισμα ισχύει μόνο για μεμονωμένες τιμές, και μια λίστα χρονικών στιγμών ή εύρων δεν υποστηρίζεται προς το παρόν.
 
-To prevent conflict with existing TIME dimension stipulations on legacy projects, if a `TIME` dimension was explicitly defined for a vector layer, the temporal properties for that layer will not be activated and the explicitly set `TIME` dimension will be considered instead.
+Για να αποφευχθεί σύγκρουση με τις υπάρχουσες stipulations διάστασης TIME σε legacy projects, αν μια διάσταση `TIME` ορίστηκε ρητά για ένα vector layer, οι temporal properties για αυτό το layer δεν θα ενεργοποιηθούν και θα ληφθεί υπόψη αντ' αυτού η ρητά ορισμένη διάσταση `TIME`.
 
-This feature was funded by Gis3W
+Αυτή η δυνατότητα χρηματοδοτήθηκε από Gis3W
 
-This feature was developed by [Alessandro Pasotti](https://github.com/elpaso)
-## Programmability
-### Feature: Add a QgsScaleCalculator function to calculate canvas width from a given extent, scale, and dpi
-A new `calculateCanvasWidth( extent, scale )` was added to the `QgsScaleCalculator` class to derive canvas width in pixel unit when providing an extent, a scale, and a DPI.
+Αυτή η λειτουργία αναπτύχθηκε από τον [Alessandro Pasotti](https://github.com/elpaso)
+## Προγραμματιστικότητα
+### Δυνατότητα: Προσθήκη συνάρτησης QgsScaleCalculator για υπολογισμό πλάτους καμβά από δοθέν extent, κλίμακα και dpi
+Ένα νέο `calculateCanvasWidth( extent, scale )` έχει προστεθεί στην κλάση `QgsScaleCalculator` για την παραγωγή πλάτους καμβά σε pixel unit όταν παρέχεται extent, κλίμακα και DPI.
 
-This feature was developed by [Mathieu Pellerin](https://github.com/nirvn)
-### Feature: Clear current symbol action in symbol button widget
-A set to null / clear current symbol action has been added to clear the current symbol attached to a symbol button widget.
+Αυτή η δυνατότητα αναπτύχθηκε από [Mathieu Pellerin](https://github.com/nirvn)
+### Δυνατότητα: Ενέργεια εκκαθάρισης τρέχοντος συμβόλου στο widget κουμπιού συμβόλου
+Μια ενέργεια set to null / clear current symbol έχει προστεθεί για την εκκαθάριση του τρέχοντος συμβόλου που είναι συνδεδεμένο με ένα widget κουμπιού συμβόλου.
 
 ![image54](images/entries/e7c6ed595485dd51c3bccb87f2a31f9691ad4aae.webp)
 
-This feature was developed by [Mathieu Pellerin](https://www.opengis.ch/)
-## Notable Fixes
-### Bug fixes by Even Rouault
-| Bug Title | URL Issues (if reported, Github) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+Αυτή η δυνατότητα αναπτύχθηκε από [Mathieu Pellerin](https://www.opengis.ch/)
+## Αξιοσημείωτες διορθώσεις
+### Διορθώσεις σφαλμάτων από Even Rouault
+| Τίτλος Σφάλματος | Ζητήματα URL (αν αναφερθούν, στο Github) | URL commit (Github) | 3.22 backport μεταγλώττιση (GitHub) |
 | --- | --- | --- | --- |
-| WFS provider doesn\'t recognize CRS strings other than OGC URNs | [#46485](https://github.com/qgis/QGIS/issues/46485) | [PR #48550](https://github.com/qgis/QGIS/pull/48550) | N/A |
-| QgsMapCanvas::showEvent access violation / QGIS crash | [#48438](https://github.com/qgis/QGIS/issues/48438) | [PR #48551](https://github.com/qgis/QGIS/pull/48551) | [PR #48558](https://github.com/qgis/QGIS/pull/48558) |
-| \[GDAL provider\] Minimal support for GDT_Int64/GDT_UInt64 of GDAL 3.5.0 | (not reported) | [PR #48553](https://github.com/qgis/QGIS/pull/48553) |  |
-| access to QgsRubberBand-methods crashes QGis | [#48471](https://github.com/qgis/QGIS/issues/48471) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
-| annotationManager with access to canvas-items crashes QGis | [#48436](https://github.com/qgis/QGIS/issues/48436) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
-| Can not import excel File with new version of QGIS | [#47838](https://github.com/qgis/QGIS/issues/47838) | N/A - freexl bug. Patch submitted to upstream | N/A |
-| Layers added by QGIS are not correct if datasource is a collection | [#47610](https://github.com/qgis/QGIS/issues/47610) | [PR #48556](https://github.com/qgis/QGIS/pull/48556) | [PR #48572](https://github.com/qgis/QGIS/pull/48572) |
-| SQLite: No Spatial Index Creation though QGIS misleadingly reports success | [#44513](https://github.com/qgis/QGIS/issues/44513) | [PR #48557](https://github.com/qgis/QGIS/pull/48557) | [PR #48565](https://github.com/qgis/QGIS/pull/48565) |
-| Saving a large edited point layer takes far too long | [#46355](https://github.com/qgis/QGIS/issues/46355) | [GDAL PR 5730](https://github.com/OSGeo/gdal/pull/5730) | [GDAL PR 5753](https://github.com/OSGeo/gdal/pull/5753) |
-| Non-existent but registered attribute table in GPKG is added as empty table | [#30670](https://github.com/qgis/QGIS/issues/30670) | [GDAL PR 5752](https://github.com/OSGeo/gdal/pull/5752) | Not appropriate |
-| Accents displayed incorrectly when saving metadata to geopackage | [#47435](https://github.com/qgis/QGIS/issues/47435) | [PR #48625](https://github.com/qgis/QGIS/pull/48625) | [PR #48631](https://github.com/qgis/QGIS/pull/48631) |
-| Raster tiles are clipped based on the gpkg_contents bounding box of a GeoPackage | [#45530](https://github.com/qgis/QGIS/issues/45530) | Not a bug |  |
-| Pan-action freeze after use of middle mouse button and \'copy coordinate\' | [#48645](https://github.com/qgis/QGIS/issues/48645) | [PR #48666](https://github.com/qgis/QGIS/pull/48666) | [PR #48684](https://github.com/qgis/QGIS/pull/48684) |
-| New GeoPackage layer cannot be loaded (QGIS thinks it\'s invalid but it isn\'t really) | [#48671](https://github.com/qgis/QGIS/issues/48671) | [PR #48692](https://github.com/qgis/QGIS/pull/48692) | [PR #48774](https://github.com/qgis/QGIS/pull/48774) |
-| \[regression\] New filter for duplicated WFS layer is also applied on source layer | [#48465](https://github.com/qgis/QGIS/issues/48465) | [PR #48998](https://github.com/qgis/QGIS/pull/48998) | N/A |
+| Ο πάροχος WFS δεν αναγνωρίζει συμβολοσειρές CRS άλλες από OGC URNs | [#46485](https://github.com/qgis/QGIS/issues/46485) | [PR #48550](https://github.com/qgis/QGIS/pull/48550) | N/A |
+| QgsMapCanvas::showEvent access violation / κατάρρευση του QGIS | [#48438](https://github.com/qgis/QGIS/issues/48438) | [PR #48551](https://github.com/qgis/QGIS/pull/48551) | [PR #48558](https://github.com/qgis/QGIS/pull/48558) |
+| \[πάροχος GDAL\] Ελάχιστη υποστήριξη για GDT_Int64/GDT_UInt64 του GDAL 3.5.0 | (δεν αναφέρθηκε) | [PR #48553](https://github.com/qgis/QGIS/pull/48553) |  |
+| πρόσβαση στις μεθόδους QgsRubberBand προκαλεί κατάρρευση του QGis | [#48471](https://github.com/qgis/QGIS/issues/48471) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
+| το annotationManager με πρόσβαση στα canvas-items προκαλεί κατάρρευση του QGis | [#48436](https://github.com/qgis/QGIS/issues/48436) | [PR #48554](https://github.com/qgis/QGIS/pull/48554) | [PR #48561](https://github.com/qgis/QGIS/pull/48561) |
+| Δεν είναι δυνατή η εισαγωγή αρχείου Excel με τη νέα έκδοση του QGIS | [#47838](https://github.com/qgis/QGIS/issues/47838) | Μη διαθέσιμο - σφάλμα freexl. Το patch υποβλήθηκε στο upstream. | N/A |
+| Τα επίπεδα που προστίθενται από το QGIS δεν είναι σωστά αν η datasource είναι collection | [#47610](https://github.com/qgis/QGIS/issues/47610) | [PR #48556](https://github.com/qgis/QGIS/pull/48556) | [PR #48572](https://github.com/qgis/QGIS/pull/48572) |
+| SQLite: Δεν δημιουργείται Spatial Index παρόλο που το QGIS αναφέρει παραπλανητικά επιτυχία | [#44513](https://github.com/qgis/QGIS/issues/44513) | [PR #48557](https://github.com/qgis/QGIS/pull/48557) | [PR #48565](https://github.com/qgis/QGIS/pull/48565) |
+| Η αποθήκευση ενός μεγάλου επεξεργασμένου point layer διαρκεί πολύ περισσότερο από το αναμενόμενο | [#46355](https://github.com/qgis/QGIS/issues/46355) | [GDAL PR 5730](https://github.com/OSGeo/gdal/pull/5730) | [GDAL PR 5753](https://github.com/OSGeo/gdal/pull/5753) |
+| Ένας μη υπαρκτός αλλά καταχωρημένος attribute table σε GPKG προστίθεται ως κενός πίνακας | [#30670](https://github.com/qgis/QGIS/issues/30670) | [GDAL PR 5752](https://github.com/OSGeo/gdal/pull/5752) | Μη κατάλληλο |
+| Οι τόνοι εμφανίζονται εσφαλμένα κατά την αποθήκευση μεταδεδομένων στο geopackage | [#47435](https://github.com/qgis/QGIS/issues/47435) | [PR #48625](https://github.com/qgis/QGIS/pull/48625) | [PR #48631](https://github.com/qgis/QGIS/pull/48631) |
+| Τα raster tiles περικόπτονται με βάση το bounding box του gpkg_contents ενός GeoPackage | [#45530](https://github.com/qgis/QGIS/issues/45530) | Δεν είναι σφάλμα |  |
+| Παγώνημα ενέργειας pan μετά τη χρήση του μεσαίου κουμπιού ποντικιού και του \'copy coordinate\' | [#48645](https://github.com/qgis/QGIS/issues/48645) | [PR #48666](https://github.com/qgis/QGIS/pull/48666) | [PR #48684](https://github.com/qgis/QGIS/pull/48684) |
+| Το νέο GeoPackage layer δεν μπορεί να φορτωθεί (το QGIS το θεωρεί άκυρο αλλά δεν είναι πραγματικά) | [#48671](https://github.com/qgis/QGIS/issues/48671) | [PR #48692](https://github.com/qgis/QGIS/pull/48692) | [PR #48774](https://github.com/qgis/QGIS/pull/48774) |
+| \[παλινδρόμηση\] Το νέο φίλτρο για το αντίγραφο WFS layer εφαρμόζεται επίσης στο source layer | [#48465](https://github.com/qgis/QGIS/issues/48465) | [PR #48998](https://github.com/qgis/QGIS/pull/48998) | N/A |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Αυτές οι διορθώσεις σφαλμάτων χρηματοδοτήθηκαν από [QGIS.ORG (μέσω δωρεών και συνδρομών υποστηρικτικών μελών)](https://qgis.org/)
 
-Bugs fixed by [Even Rouault](https://www.spatialys.com/)
-### Bug fixes by Alessandro Pasotti
-| Bug Title | URL Issues (if reported, Github) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+Bugs που διορθώθηκαν από [Even Rouault](https://www.spatialys.com/)
+### Διορθώσεις σφαλμάτων από Alessandro Pasotti
+| Τίτλος Σφάλματος | Ζητήματα URL (αν αναφερθούν, στο Github) | URL commit (Github) | 3.22 backport μεταγλώττιση (GitHub) |
 | --- | --- | --- | --- |
-| \@project_keywords are no longer tested on Rule based filters | [#48480](https://github.com/qgis/QGIS/issues/48480) | Not a bug |  |
-| No more styles after duplicate layer and change filter in query builder in 3.22.6 | [#48467](https://github.com/qgis/QGIS/issues/48467) | Works for me on 3.24.2 and master |  |
-| MSSQL Add Connection Dialog never enables OK button | [#48462](https://github.com/qgis/QGIS/issues/48462) | Works for me on master |  |
-| Highlight of identified feature not displaying correctly on \"geometry generator\" marker from different CRS | [#48439](https://github.com/qgis/QGIS/issues/48439) | [PR #48579](https://github.com/qgis/QGIS/pull/48579) | TODO |
-| Cannot past copied features as temporary scratch layer | [#48401](https://github.com/qgis/QGIS/issues/48401) | [PR #48611](https://github.com/qgis/QGIS/pull/48611) | TODO |
-| QGIS crash by opening a form with relation content | [#48443](https://github.com/qgis/QGIS/issues/48443) | [PR #48616](https://github.com/qgis/QGIS/pull/48616) | TODO |
-| Relation reference widget: filter expression does not work with variables | [#48190](https://github.com/qgis/QGIS/issues/48190) | [PR #48619](https://github.com/qgis/QGIS/pull/48619) | TODO |
-| Random order of attributes in oracle feature query | [#35309](https://github.com/qgis/QGIS/issues/35309) | [PR #48668](https://github.com/qgis/QGIS/pull/48668) | όχι |
-| CSV datasource not converted from 3.16 to 3.22 correctly - projects not usable anymore | [#48587](https://github.com/qgis/QGIS/issues/48587) | Works for me on 3.24 and master |  |
-| Documentation doctest failure | [QGIS developer mail list](https://lists.osgeo.org/pipermail/qgis-developer/2022-May/064720.html) | [QGIS Documentation PR 7581](https://github.com/qgis/QGIS-Documentation/pull/7581) | όχι |
-| \"Add to group\" option in sub layer window always add at top of layer tree | [#48694](https://github.com/qgis/QGIS/issues/48694) | [PR #48696](https://github.com/qgis/QGIS/pull/48696) | όχι |
-| Name/id of map objects in GetProjectSettings follows an order that is the inverse of the order used to add the map objects in a layout | [#46143](https://github.com/qgis/QGIS/issues/46143) | [PR #48728](https://github.com/qgis/QGIS/pull/48728) | όχι |
-| Aborted inserts in Postgis geometryless tables are saved anyway | [#48171](https://github.com/qgis/QGIS/issues/48171) | [PR #48741](https://github.com/qgis/QGIS/pull/48741) | όχι |
-| Inconsistent coordinate rounding in Raster \"Layer Properties\" | [#48767](https://github.com/qgis/QGIS/issues/48767) | [PR #48790](https://github.com/qgis/QGIS/pull/48790) | TODO |
-| Drag and Drop Postgis-Table in QGIS Browser alters name of Geometry-Column | [#48748](https://github.com/qgis/QGIS/issues/48748) | [PR #48796](https://github.com/qgis/QGIS/pull/48796) | όχι |
-| Layer filter does not work on multiline strings values with linebreaks | [#47530](https://github.com/qgis/QGIS/issues/47530) | [PR #48818](https://github.com/qgis/QGIS/pull/48818) | no need |
-| QGIS Crashes while searching in the expression builder | [#48189](https://github.com/qgis/QGIS/issues/48189) | [PR #48856](https://github.com/qgis/QGIS/pull/48856) | [PR #48864](https://github.com/qgis/QGIS/pull/48864) |
-| Server GetPrint with multiple maps following map themes apply prefixed LAYERS (map0:LAYERS) to all maps | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | TODO |
+| \@project_keywords δεν ελέγχονται πλέον σε φίλτρα βασισμένα σε κανόνες | [#48480](https://github.com/qgis/QGIS/issues/48480) | Δεν είναι σφάλμα |  |
+| Κανένα στυλ μετά την αντιγραφή επιπέδου και την αλλαγή φίλτρου στο query builder στην 3.22.6 | [#48467](https://github.com/qgis/QGIS/issues/48467) | Λειτουργεί για μένα στην 3.24.2 και στο master |  |
+| Το διάλογο Add Connection της MSSQL δεν ενεργοποιεί ποτέ το κουμπί OK | [#48462](https://github.com/qgis/QGIS/issues/48462) | Λειτουργεί για μένα στο master |  |
+| Το highlight του identified feature δεν εμφανίζεται σωστά στο \"geometry generator\" marker από διαφορετικό CRS | [#48439](https://github.com/qgis/QGIS/issues/48439) | [PR #48579](https://github.com/qgis/QGIS/pull/48579) | TODO |
+| Δεν είναι δυνατή η επικόλληση των αντιγραμμένων γεωγραφικών στοιχείων ως προσωρινού scratch layer | [#48401](https://github.com/qgis/QGIS/issues/48401) | [PR #48611](https://github.com/qgis/QGIS/pull/48611) | TODO |
+| Κατάρρευση του QGIS κατά το άνοιγμα μιας φόρμας με relation content | [#48443](https://github.com/qgis/QGIS/issues/48443) | [PR #48616](https://github.com/qgis/QGIS/pull/48616) | TODO |
+| Widget αναφοράς σχέσης: η έκφραση φίλτρου δεν λειτουργεί με μεταβλητές | [#48190](https://github.com/qgis/QGIS/issues/48190) | [PR #48619](https://github.com/qgis/QGIS/pull/48619) | TODO |
+| Τυχαία σειρά ιδιοτήτων στο oracle feature query | [#35309](https://github.com/qgis/QGIS/issues/35309) | [PR #48668](https://github.com/qgis/QGIS/pull/48668) | όχι |
+| Η CSV datasource δεν μετατράπηκε σωστά από την 3.16 στην 3.22 - τα projects δεν είναι πλέον χρησιμοποιήσιμα | [#48587](https://github.com/qgis/QGIS/issues/48587) | Λειτουργεί για μένα στην 3.24 και στο master |  |
+| Αποτυχία doctest της τεκμηρίωσης | [Λίστα αλληλογραφίας προγραμματιστών QGIS](https://lists.osgeo.org/pipermail/qgis-developer/2022-May/064720.html) | [PR τεκμηρίωσης QGIS 7581](https://github.com/qgis/QGIS-Documentation/pull/7581) | όχι |
+| Η επιλογή \"Add to group\" στο παράθυρο sub layer προσθέτει πάντα στην κορυφή του layer tree | [#48694](https://github.com/qgis/QGIS/issues/48694) | [PR #48696](https://github.com/qgis/QGIS/pull/48696) | όχι |
+| Το όνομα/id των map objects στο GetProjectSettings ακολουθεί μια σειρά που είναι το αντίστροφο της σειράς με την οποία προστίθενται τα map objects σε μια διάταξη | [#46143](https://github.com/qgis/QGIS/issues/46143) | [PR #48728](https://github.com/qgis/QGIS/pull/48728) | όχι |
+| Οι aborted inserts σε Postgis geometryless πίνακες αποθηκεύονται ούτως ή άλλως | [#48171](https://github.com/qgis/QGIS/issues/48171) | [PR #48741](https://github.com/qgis/QGIS/pull/48741) | όχι |
+| Ασυνεπής στρογγυλοποίηση συντεταγμένων στο Raster \"Layer Properties\" | [#48767](https://github.com/qgis/QGIS/issues/48767) | [PR #48790](https://github.com/qgis/QGIS/pull/48790) | TODO |
+| Το Drag and Drop Postgis-Table στο QGIS Browser αλλάζει το όνομα της Geometry-Column | [#48748](https://github.com/qgis/QGIS/issues/48748) | [PR #48796](https://github.com/qgis/QGIS/pull/48796) | όχι |
+| Το layer filter δεν λειτουργεί σε τιμές multiline strings με linebreaks | [#47530](https://github.com/qgis/QGIS/issues/47530) | [PR #48818](https://github.com/qgis/QGIS/pull/48818) | δεν χρειάζεται |
+| Το QGIS καταρρέει κατά την αναζήτηση στο expression builder | [#48189](https://github.com/qgis/QGIS/issues/48189) | [PR #48856](https://github.com/qgis/QGIS/pull/48856) | [PR #48864](https://github.com/qgis/QGIS/pull/48864) |
+| GetPrint του server με πολλαπλούς χάρτες ακολουθώντας map themes εφαρμόζει prefixed LAYERS (map0:LAYERS) σε όλους τους χάρτες | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | [PR #48923](https://github.com/qgis/QGIS/pull/48923) | TODO |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Αυτές οι διορθώσεις σφαλμάτων χρηματοδοτήθηκαν από [QGIS.ORG (μέσω δωρεών και συνδρομών υποστηρικτικών μελών)](https://qgis.org/)
 
-Bugs fixed by [Alessandro Pasotti](https://www.qcooperative.net/)
-### Bug fixes by Alex Bruy
-| Bug Title | URL Issues (if reported, Github) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+Bugs που διορθώθηκαν από [Alessandro Pasotti](https://www.qcooperative.net/)
+### Διορθώσεις σφαλμάτων από τον Alex Bruy
+| Τίτλος Σφάλματος | Ζητήματα URL (αν αναφερθούν, στο Github) | URL commit (Github) | 3.22 backport μεταγλώττιση (GitHub) |
 | --- | --- | --- | --- |
-| QgsProcessingParameterMultipleLayers adds an extra list element when reordering inputs | [#45634](https://github.com/qgis/QGIS/issues/45634) | Works for me on 3.24 and master |  |
-| GDAL Vector to Raster (gdal_rasterize) fail to produce ESRI ASCII as output | [#39140](https://github.com/qgis/QGIS/issues/39140) | Not a bug |  |
-| Processing: Drape / qgis:setzfromraster inconsistent NODATA behaviour | [#43650](https://github.com/qgis/QGIS/issues/43650) | Works for me on master |  |
-| Algorithm output node is placed half outsize model canvas | [#48132](https://github.com/qgis/QGIS/issues/48132) | [PR #48600](https://github.com/qgis/QGIS/pull/48600) | [PR #48661](https://github.com/qgis/QGIS/pull/48661) |
-| Inconsequence in CRS-names/id\'s in Copy Coordinate in MapCanvas | [#37226](https://github.com/qgis/QGIS/issues/37226) | [PR #48599](https://github.com/qgis/QGIS/pull/48599) |  |
-| QGIS Batch Mode Populating Form are producing gaps between rows | [#43869](https://github.com/qgis/QGIS/issues/43869) | [PR #48601](https://github.com/qgis/QGIS/pull/48601) | [PR #48636](https://github.com/qgis/QGIS/pull/48636) |
-| Processing settings dialog cleared after a search is done in Settings dialog | [#34543](https://github.com/qgis/QGIS/issues/34543) | [PR #48602](https://github.com/qgis/QGIS/pull/48602) | [PR #48633](https://github.com/qgis/QGIS/pull/48633) |
-| QgsProcessingAlgorithm with FlagHideFromModeler flag is still visible in the Model Designer | [#48586](https://github.com/qgis/QGIS/issues/48586) | [PR #48603](https://github.com/qgis/QGIS/pull/48603) | [PR #48632](https://github.com/qgis/QGIS/pull/48632) |
-| Batch Nominatim Geocoder output directly saved to file has no CRS | [#48385](https://github.com/qgis/QGIS/issues/48385) | [PR #48618](https://github.com/qgis/QGIS/pull/48618) | [PR #48708](https://github.com/qgis/QGIS/pull/48708) |
-| Iterating over features in processing algorithm not creating correct destination folder | [#48383](https://github.com/qgis/QGIS/issues/48383) | [PR #48646](https://github.com/qgis/QGIS/pull/48646) | [PR #48657](https://github.com/qgis/QGIS/pull/48657) |
-| Dragging multiple layers in processing algorithm layer selection widget crashes QGIS | [#47728](https://github.com/qgis/QGIS/issues/47728) | [PR #48649](https://github.com/qgis/QGIS/pull/48649) | [PR #48656](https://github.com/qgis/QGIS/pull/48656) |
+| Το QgsProcessingParameterMultipleLayers προσθέτει ένα επιπλέον στοιχείο λίστας κατά την αναδιάταξη των inputs | [#45634](https://github.com/qgis/QGIS/issues/45634) | Λειτουργεί για μένα στην 3.24 και στο master |  |
+| Η GDAL Vector to Raster (gdal_rasterize) αποτυγχάνει να παράγει ESRI ASCII ως έξοδο | [#39140](https://github.com/qgis/QGIS/issues/39140) | Δεν είναι σφάλμα |  |
+| Processing: Drape / qgis:setzfromraster ασυνεπής συμπεριφορά NODATA | [#43650](https://github.com/qgis/QGIS/issues/43650) | Λειτουργεί για μένα στο master |  |
+| Ο κόμβος εξόδου αλγορίθμου τοποθετείται μισός εκτός του model canvas | [#48132](https://github.com/qgis/QGIS/issues/48132) | [PR #48600](https://github.com/qgis/QGIS/pull/48600) | [PR #48661](https://github.com/qgis/QGIS/pull/48661) |
+| Ασυνέπεια στα ονόματα/ταυτοτικά CRS κατά την Αντιγραφή Συντεταγμένης στον MapCanvas | [#37226](https://github.com/qgis/QGIS/issues/37226) | [PR #48599](https://github.com/qgis/QGIS/pull/48599) |  |
+| Η λειτουργία μαζικής συμπλήρωσης φόρμας του QGIS προκαλεί κενά μεταξύ των γραμμών | [#43869](https://github.com/qgis/QGIS/issues/43869) | [PR #48601](https://github.com/qgis/QGIS/pull/48601) | [PR #48636](https://github.com/qgis/QGIS/pull/48636) |
+| Ο διάλογος ρυθμίσεων επεξεργασίας εκκαθαρίζεται μετά την ολοκλήρωση αναζήτησης στον διάλογο Ρυθμίσεις | [#34543](https://github.com/qgis/QGIS/issues/34543) | [PR #48602](https://github.com/qgis/QGIS/pull/48602) | [PR #48633](https://github.com/qgis/QGIS/pull/48633) |
+| Το QgsProcessingAlgorithm με τη σημαία FlagHideFromModeler είναι ακόμα ορατό στον Σχεδιαστή Μοντέλου | [#48586](https://github.com/qgis/QGIS/issues/48586) | [PR #48603](https://github.com/qgis/QGIS/pull/48603) | [PR #48632](https://github.com/qgis/QGIS/pull/48632) |
+| Η έξοδος του μαζικού geocoder Nominatim που αποθηκεύεται απευθείας σε αρχείο δεν έχει CRS | [#48385](https://github.com/qgis/QGIS/issues/48385) | [PR #48618](https://github.com/qgis/QGIS/pull/48618) | [PR #48708](https://github.com/qgis/QGIS/pull/48708) |
+| Η επανάληψη μέσω των χαρακτηριστικών σε αλγόριθμο επεξεργασίας δεν δημιουργεί τον σωστό φάκελο προορισμού | [#48383](https://github.com/qgis/QGIS/issues/48383) | [PR #48646](https://github.com/qgis/QGIS/pull/48646) | [PR #48657](https://github.com/qgis/QGIS/pull/48657) |
+| Το σύρσιμο πολλαπλών επιπέδων στο στοιχείο επιλογής επιπέδου αλγόριθμου επεξεργασίας προκαλεί κατάρρευση του QGIS | [#47728](https://github.com/qgis/QGIS/issues/47728) | [PR #48649](https://github.com/qgis/QGIS/pull/48649) | [PR #48656](https://github.com/qgis/QGIS/pull/48656) |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Αυτές οι διορθώσεις σφαλμάτων χρηματοδοτήθηκαν από [QGIS.ORG (μέσω δωρεών και συνδρομών υποστηρικτικών μελών)](https://qgis.org/)
 
-Bugs fixed by [Alex Bruy](https://www.qcooperative.net/)
-### Bug fixes by Sandro Santilli
-| Bug Title | URL Issues (if reported, Github) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+Διορθωμένα σφάλματα από [Alex Bruy](https://www.qcooperative.net/)
+### Διορθώσεις bugs από τον Sandro Santilli
+| Τίτλος Σφάλματος | Ζητήματα URL (αν αναφερθούν, στο Github) | URL commit (Github) | 3.22 backport μεταγλώττιση (GitHub) |
 | --- | --- | --- | --- |
-| Add simple bash script to run tests as done by CI | [QGIS QEP #244](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/244) | [PR #48617](https://github.com/qgis/QGIS/pull/48617) | Not appropriate |
-| test_provider_eptprovider occasionally aborts | [#48778](https://github.com/qgis/QGIS/issues/48778) | [PR #48793](https://github.com/qgis/QGIS/pull/48793) | not needed |
-| Issue with QgsVectorLayerUndoCommand class (QGIS crashes) | [#23243](https://github.com/qgis/QGIS/issues/23243) | [PR #48700](https://github.com/qgis/QGIS/pull/48700) | [PR #48934](https://github.com/qgis/QGIS/pull/48934) |
-| Check that source files are not overridden | [#25830](https://github.com/qgis/QGIS/issues/25830) | [PR #48654](https://github.com/qgis/QGIS/pull/48654) | Not appropriate |
-| TestQgsGdalProvider failures in absence of netcdf support | [#48906](https://github.com/qgis/QGIS/issues/48906) | [PR #48907](https://github.com/qgis/QGIS/pull/48907) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
-| test_core_gdalprovider modifies tests/testdata/zip/landsat_b1.zip source file | [#48846](https://github.com/qgis/QGIS/issues/48846) | [PR #48917](https://github.com/qgis/QGIS/pull/48917) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
-| Drop gpkg_metadata_reference_column_name_update trigger generated by GDAL \< 2.4.0 | N/A | [PR #48953](https://github.com/qgis/QGIS/pull/48953) | [PR #48957](https://github.com/qgis/QGIS/pull/48957) |
-| Fix test analysis processing modification of source files | [#48937](https://github.com/qgis/QGIS/issues/48937) | [PR #48959](https://github.com/qgis/QGIS/pull/48959) | [PR #48961](https://github.com/qgis/QGIS/pull/48961) |
-| ctest: No module named \'qgis.server\' | [#48958](https://github.com/qgis/QGIS/issues/48958) | [PR #48993](https://github.com/qgis/QGIS/pull/48993) | [PR #48999](https://github.com/qgis/QGIS/pull/48999) |
-| PyQgsLocalServer test fails: AttributeError: module \'platform\' has no attribute \'dist\' | [#48962](https://github.com/qgis/QGIS/issues/48962) | [PR #48976](https://github.com/qgis/QGIS/pull/48976) | [PR #49028](https://github.com/qgis/QGIS/pull/49028) |
-| Fix old GDAL triggers in geopackage files | N/A | [PR #49037](https://github.com/qgis/QGIS/pull/49037) | [PR #49039](https://github.com/qgis/QGIS/pull/49039) |
+| Προσθήκη απλού bash script για εκτέλεση δοκιμών όπως κάνει το CI | [QGIS QEP #244](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/244) | [PR #48617](https://github.com/qgis/QGIS/pull/48617) | Μη κατάλληλο |
+| Η δοκιμή test_provider_eptprovider διακόπτεται περιστασιακά | [#48778](https://github.com/qgis/QGIS/issues/48778) | [PR #48793](https://github.com/qgis/QGIS/pull/48793) | δεν απαιτείται |
+| Πρόβλημα με την κλάση QgsVectorLayerUndoCommand (κατάρρευση QGIS) | [#23243](https://github.com/qgis/QGIS/issues/23243) | [PR #48700](https://github.com/qgis/QGIS/pull/48700) | [PR #48934](https://github.com/qgis/QGIS/pull/48934) |
+| Έλεγχος ότι τα αρχεία προέλευσης δεν υπεργράφονται | [#25830](https://github.com/qgis/QGIS/issues/25830) | [PR #48654](https://github.com/qgis/QGIS/pull/48654) | Μη κατάλληλο |
+| Αποτυχίες TestQgsGdalProvider απουσία υποστήριξης netcdf | [#48906](https://github.com/qgis/QGIS/issues/48906) | [PR #48907](https://github.com/qgis/QGIS/pull/48907) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
+| Η test_core_gdalprovider τροποποιεί το αρχείο προέλευσης tests/testdata/zip/landsat_b1.zip | [#48846](https://github.com/qgis/QGIS/issues/48846) | [PR #48917](https://github.com/qgis/QGIS/pull/48917) | [PR #48926](https://github.com/qgis/QGIS/pull/48926) |
+| Κατάργηση του trigger gpkg_metadata_reference_column_name_update που δημιουργήθηκε από GDAL \< 2.4.0 | N/A | [PR #48953](https://github.com/qgis/QGIS/pull/48953) | [PR #48957](https://github.com/qgis/QGIS/pull/48957) |
+| Διόρθωση της τροποποίησης αρχείων προέλευσης από τη δοκιμή ανάλυσης επεξεργασίας | [#48937](https://github.com/qgis/QGIS/issues/48937) | [PR #48959](https://github.com/qgis/QGIS/pull/48959) | [PR #48961](https://github.com/qgis/QGIS/pull/48961) |
+| ctest: Δεν βρέθηκε module \'qgis.server\' | [#48958](https://github.com/qgis/QGIS/issues/48958) | [PR #48993](https://github.com/qgis/QGIS/pull/48993) | [PR #48999](https://github.com/qgis/QGIS/pull/48999) |
+| Η δοκιμή PyQgsLocalServer αποτυγχάνει: AttributeError: module \'platform\' has no attribute \'dist\' | [#48962](https://github.com/qgis/QGIS/issues/48962) | [PR #48976](https://github.com/qgis/QGIS/pull/48976) | [PR #49028](https://github.com/qgis/QGIS/pull/49028) |
+| Διόρθωση παλιών triggers GDAL στα αρχεία geopackage | N/A | [PR #49037](https://github.com/qgis/QGIS/pull/49037) | [PR #49039](https://github.com/qgis/QGIS/pull/49039) |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Αυτές οι διορθώσεις σφαλμάτων χρηματοδοτήθηκαν από [QGIS.ORG (μέσω δωρεών και συνδρομών υποστηρικτικών μελών)](https://qgis.org/)
 
-Bugs fixed by [Sandro Santilli (strk)](https://strk.kbt.io/)
-### Bug fixes by Nyall Dawson
-| Bug Title | URL Issues (if reported, Github) | URL Commit (Github) | 3.22 backport commit (GitHub) |
+Διορθωμένα σφάλματα από [Sandro Santilli (strk)](https://strk.kbt.io/)
+### Διορθώσεις σφαλμάτων από Nyall Dawson
+| Τίτλος Σφάλματος | Ζητήματα URL (αν αναφερθούν, στο Github) | URL commit (Github) | 3.22 backport μεταγλώττιση (GitHub) |
 | --- | --- | --- | --- |
-| layer_property(\..., \'path\') should work for all layer types | [#49011](https://github.com/qgis/QGIS/issues/49011) | [PR #49042](https://github.com/qgis/QGIS/pull/49042) | [PR #49046](https://github.com/qgis/QGIS/pull/49046) |
-| Improve UX for virtual layer creation dialog | unreported | [PR #49015](https://github.com/qgis/QGIS/pull/49015) | Not appropriate |
-| \[db manager\] Don\'t load preview layers into project | [#47159](https://github.com/qgis/QGIS/issues/47159) | [PR #49016](https://github.com/qgis/QGIS/pull/49016) | [PR #49019](https://github.com/qgis/QGIS/pull/49019) |
-| Don\'t hang when an error occurs while trying to build a virtual layer | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Commit 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Too intrusive |
-| Don\'t offer non-vector layer providers as options for virtual layer | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Commit 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Too intrusive |
-| Fix selecting/deselecting all in offline editing dialog when some layers are in unchecked groups | [#48971](https://github.com/qgis/QGIS/issues/48971) | [PR #48985](https://github.com/qgis/QGIS/pull/48985) | [PR #49002](https://github.com/qgis/QGIS/pull/49002) |
-| Fix hovering features in attribute table in dark themes selects them | [#48914](https://github.com/qgis/QGIS/issues/48914) | [PR #48986](https://github.com/qgis/QGIS/pull/48986) | [PR #49001](https://github.com/qgis/QGIS/pull/49001) |
-| Fix atlas expression context is not available when rendering item overview frames | [#48963](https://github.com/qgis/QGIS/issues/48963) | [PR #48967](https://github.com/qgis/QGIS/pull/48967) | [PR #48984](https://github.com/qgis/QGIS/pull/48984) |
-| Fix regression where layout attribute table conditional styles don\'t apply | [#48965](https://github.com/qgis/QGIS/issues/48965) | [PR #48968](https://github.com/qgis/QGIS/pull/48968) | [PR #48973](https://github.com/qgis/QGIS/pull/48973) |
-| Review and finish open PR [PR #48314](https://github.com/qgis/QGIS/pull/48314) |  |  |  |
-| Fix geometry based expression attributes for diagrams | [#47800](https://github.com/qgis/QGIS/issues/47800) | [PR #48893](https://github.com/qgis/QGIS/pull/48893) | [PR #48911](https://github.com/qgis/QGIS/pull/48911) |
-| Fix loss of precision when an extent is manually entered in processing extent widgets | [#48887](https://github.com/qgis/QGIS/issues/48887) | [PR #48895](https://github.com/qgis/QGIS/pull/48895) | [PR #48910](https://github.com/qgis/QGIS/pull/48910) |
-| Fix some undersized icons on hidpi displays | unreported | [PR #48875](https://github.com/qgis/QGIS/pull/48875) | Not appropriate |
-| Make atlas coverage layer available to expression builder for custom grid format | [#48833](https://github.com/qgis/QGIS/issues/48833) | [PR #48839](https://github.com/qgis/QGIS/pull/48839) | [PR #48894](https://github.com/qgis/QGIS/pull/48894) |
-| Fix regression where user defined default style doesn\'t apply to MapInfo TAB files | [#48667](https://github.com/qgis/QGIS/issues/48667) | [PR #48840](https://github.com/qgis/QGIS/pull/48840) | [PR #48892](https://github.com/qgis/QGIS/pull/48892) |
-| Fix picking values from QgsFeatureListComboBox | [#48459](https://github.com/qgis/QGIS/issues/48459) | [PR #48841](https://github.com/qgis/QGIS/pull/48841) | [PR #48881](https://github.com/qgis/QGIS/pull/48881) |
-| Fix clear values for offset along line spin boxes | unreported | [PR #48872](https://github.com/qgis/QGIS/pull/48872) | [PR #48878](https://github.com/qgis/QGIS/pull/48878) |
-| Fix ambiguous \"show all labels\" setting and address regressions in label when this setting is misinterpreted | [#41043](https://github.com/qgis/QGIS/issues/41043) | [PR #48771](https://github.com/qgis/QGIS/pull/48771) | Too intrusive |
-| Main annotation layer should follow project crs unless it has items added | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Too intrusive |
-| Fix some misleading warnings about transformations for non-earth crs | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Too intrusive |
-| Never show the transformation selection dialog for the first layer added to a project | unreported | [PR #48811](https://github.com/qgis/QGIS/pull/48811) | [PR #48814](https://github.com/qgis/QGIS/pull/48814) |
-| Ensure layer level expressions work correctly for diagrams | [#47800](https://github.com/qgis/QGIS/issues/47800)0 | [PR #48803](https://github.com/qgis/QGIS/pull/48803) | [PR #48813](https://github.com/qgis/QGIS/pull/48813) |
-| Fix handling of WMTS sources with dimensions in browser | [#36264](https://github.com/qgis/QGIS/issues/36264) | [PR #48800](https://github.com/qgis/QGIS/pull/48800) | [PR #48812](https://github.com/qgis/QGIS/pull/48812) |
-| Ensure that all units are changed when setting output unit for a symbol | [#45961](https://github.com/qgis/QGIS/issues/45961) | [PR #48786](https://github.com/qgis/QGIS/pull/48786) |  |
-| Fix loss of mesh layer styling when fixing a broken path to a mesh layer | unreported | [PR #48765](https://github.com/qgis/QGIS/pull/48765) | [PR #48768](https://github.com/qgis/QGIS/pull/48768) |
-| Show pinned label highlights also for pinned curved labels | [#48753](https://github.com/qgis/QGIS/issues/48753) | [PR #48764](https://github.com/qgis/QGIS/pull/48764) | N/A |
-| Don\'t hide parts of the mesh renderer widget if the layer is invalid | unreported | [PR #48757](https://github.com/qgis/QGIS/pull/48757) |  |
-| Add layer opacity widget in mesh layer renderer properties widget | unreported | [PR #48756](https://github.com/qgis/QGIS/pull/48756) |  |
-| Review and finish open PR [PR #44941](https://github.com/qgis/QGIS/pull/44941) |  |  |  |
-| Fix a crash when QgsProject::instance() is accessed when no QgsApplication exists | unreported | [PR #48721](https://github.com/qgis/QGIS/pull/48721) | N/A |
-| Better approach to filtering lists by tags which works across different styles | [#48659](https://github.com/qgis/QGIS/issues/48659) | [PR #48689](https://github.com/qgis/QGIS/pull/48689) | N/A |
-| Fix slow layout view when atlas is enabled with legend filter enabled | [#47033](https://github.com/qgis/QGIS/issues/47033) | [PR #48686](https://github.com/qgis/QGIS/pull/48686) | [PR #48704](https://github.com/qgis/QGIS/pull/48704) |
-| Fix crash after running model from history dialog | [#40258](https://github.com/qgis/QGIS/issues/40258) | [PR #48687](https://github.com/qgis/QGIS/pull/48687) | [PR #48709](https://github.com/qgis/QGIS/pull/48709) |
-| Fix crash on QGIS exit | likely solves a number of open tickets, but needs end user confirmation | [Commit 5b052730b5](https://github.com/qgis/QGIS/commit/5b052730b5c10f12570dd5e68fca1962f113b3f3) | Too intrusive |
-| Add support for map field types to memory provider, avoid data loss in models/processing | unreported | [PR #48638](https://github.com/qgis/QGIS/pull/48638) | Too intrusive |
-| Fix crash when convertng a curved geometry to curves | [#48045](https://github.com/qgis/QGIS/issues/48045) | [#48045](https://github.com/qgis/QGIS/issues/48045) | [PR #49024](https://github.com/qgis/QGIS/pull/49024) |
-| Fix many memory leaks | unreported | [PR #48590](https://github.com/qgis/QGIS/pull/48590) | N/A |
-| Fix ctrl modifier scrolling on symbol buttons | unreported | [PR #48581](https://github.com/qgis/QGIS/pull/48581) | N/A |
+| Το layer_property(\..., \'path\') πρέπει να λειτουργεί για όλους τους τύπους επιπέδων | [#49011](https://github.com/qgis/QGIS/issues/49011) | [PR #49042](https://github.com/qgis/QGIS/pull/49042) | [PR #49046](https://github.com/qgis/QGIS/pull/49046) |
+| Βελτίωση UX για τον διάλογο δημιουργίας εικονικού επιπέδου | μη αναφερόμενο | [PR #49015](https://github.com/qgis/QGIS/pull/49015) | Μη κατάλληλο |
+| \[db manager\] Δεν φορτώνονται επίπεδα προεπισκόπησης στο έργο | [#47159](https://github.com/qgis/QGIS/issues/47159) | [PR #49016](https://github.com/qgis/QGIS/pull/49016) | [PR #49019](https://github.com/qgis/QGIS/pull/49019) |
+| Να μην κολλάει όταν συμβαίνει σφάλμα κατά την προσπάθεια δημιουργίας εικονικού επιπέδου | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Commit 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Πάρα πολύ επεμβατικό |
+| Να μην προσφέρονται πάροχοι μη διανυσματικών επιπέδων ως επιλογές για εικονικό επίπεδο | [#48908](https://github.com/qgis/QGIS/issues/48908) | [Commit 988edc8700](https://github.com/qgis/QGIS/commit/988edc8700bd8d6363ebc4e4379963924bfa02b5) | Πάρα πολύ επεμβατικό |
+| Διόρθωση επιλογής/αποεπιλογής όλων στο διάλογο εκτός σύνδεσης επεξεργασίας όταν κάποια επίπεδα είναι σε μη επιλεγμένες ομάδες | [#48971](https://github.com/qgis/QGIS/issues/48971) | [PR #48985](https://github.com/qgis/QGIS/pull/48985) | [PR #49002](https://github.com/qgis/QGIS/pull/49002) |
+| Διόρθωση επιλογής χαρακτηριστικών κατά την αιώρηση στον πίνακα χαρακτηριστικών σε σκούρα θέματα | [#48914](https://github.com/qgis/QGIS/issues/48914) | [PR #48986](https://github.com/qgis/QGIS/pull/48986) | [PR #49001](https://github.com/qgis/QGIS/pull/49001) |
+| Διόρθωση του πλαισίου έκφρασης atlas που δεν είναι διαθέσιμο κατά την απόδοση πλαισίων επισκόπησης στοιχείων | [#48963](https://github.com/qgis/QGIS/issues/48963) | [PR #48967](https://github.com/qgis/QGIS/pull/48967) | [PR #48984](https://github.com/qgis/QGIS/pull/48984) |
+| Διόρθωση παλινδρόμησης όπου τα conditional styles του πίνακα χαρακτηριστικών διάταξης δεν εφαρμόζονται | [#48965](https://github.com/qgis/QGIS/issues/48965) | [PR #48968](https://github.com/qgis/QGIS/pull/48968) | [PR #48973](https://github.com/qgis/QGIS/pull/48973) |
+| Αναθεώρηση και ολοκλήρωση ανοιχτού PR [PR #48314](https://github.com/qgis/QGIS/pull/48314) |  |  |  |
+| Διόρθωση ιδιοτήτων έκφρασης βάσει γεωμετρίας για διαγράμματα | [#47800](https://github.com/qgis/QGIS/issues/47800) | [PR #48893](https://github.com/qgis/QGIS/pull/48893) | [PR #48911](https://github.com/qgis/QGIS/pull/48911) |
+| Διόρθωση απώλειας ακρίβειας όταν εισάγεται χειροκίνητα ένα εύρος στα στοιχεία εύρους επεξεργασίας | [#48887](https://github.com/qgis/QGIS/issues/48887) | [PR #48895](https://github.com/qgis/QGIS/pull/48895) | [PR #48910](https://github.com/qgis/QGIS/pull/48910) |
+| Διόρθωση μερικών υποδιαστασιολογημένων εικονιδίων σε οθόνες hidpi | μη αναφερόμενο | [PR #48875](https://github.com/qgis/QGIS/pull/48875) | Μη κατάλληλο |
+| Κάντε το επίπεδο κάλυψης atlas διαθέσιμο στο πρόγραμμα δημιουργίας εκφράσεων για προσαρμοσμένη μορφή πλέγματος | [#48833](https://github.com/qgis/QGIS/issues/48833) | [PR #48839](https://github.com/qgis/QGIS/pull/48839) | [PR #48894](https://github.com/qgis/QGIS/pull/48894) |
+| Διόρθωση παλινδρόμησης όπου το προκαθορισμένο στυλ που ορίζεται από τον χρήστη δεν εφαρμόζεται στα αρχεία MapInfo TAB | [#48667](https://github.com/qgis/QGIS/issues/48667) | [PR #48840](https://github.com/qgis/QGIS/pull/48840) | [PR #48892](https://github.com/qgis/QGIS/pull/48892) |
+| Διόρθωση επιλογής τιμών από το QgsFeatureListComboBox | [#48459](https://github.com/qgis/QGIS/issues/48459) | [PR #48841](https://github.com/qgis/QGIS/pull/48841) | [PR #48881](https://github.com/qgis/QGIS/pull/48881) |
+| Διόρθωση εκκαθάρισης τιμών για τα spin boxes μετατόπισης κατά μήκος γραμμής | μη αναφερόμενο | [PR #48872](https://github.com/qgis/QGIS/pull/48872) | [PR #48878](https://github.com/qgis/QGIS/pull/48878) |
+| Διόρθωση της ασαφούς ρύθμισης \"εμφάνιση όλων των ετικετών\" και αντιμετώπιση παλινδρομήσεων στην ετικετοποίηση όταν η ρύθμιση παρερμηνεύεται | [#41043](https://github.com/qgis/QGIS/issues/41043) | [PR #48771](https://github.com/qgis/QGIS/pull/48771) | Πάρα πολύ επεμβατικό |
+| Το επίπεδο annotation πρέπει να ακολουθεί το crs του έργου εκτός αν έχει προστεθούν στοιχεία | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Πάρα πολύ επεμβατικό |
+| Διόρθωση μερικών παραπλανητικών προειδοποιήσεων για μετασχηματισμούς για crs που δεν είναι της γης | [#42378](https://github.com/qgis/QGIS/issues/42378) | [PR #48815](https://github.com/qgis/QGIS/pull/48815) | Πάρα πολύ επεμβατικό |
+| Να μην εμφανίζεται ποτέ ο διάλογος επιλογής μετασχηματισμού για το πρώτο επίπεδο που προστίθεται σε ένα έργο | μη αναφερόμενο | [PR #48811](https://github.com/qgis/QGIS/pull/48811) | [PR #48814](https://github.com/qgis/QGIS/pull/48814) |
+| Βεβαιωθείτε ότι οι εκφράσεις επιπέδου λειτουργούν σωστά για διαγράμματα | [#47800](https://github.com/qgis/QGIS/issues/47800)0 | [PR #48803](https://github.com/qgis/QGIS/pull/48803) | [PR #48813](https://github.com/qgis/QGIS/pull/48813) |
+| Διόρθωση χειρισμού πηγών WMTS με διαστάσεις στον browser | [#36264](https://github.com/qgis/QGIS/issues/36264) | [PR #48800](https://github.com/qgis/QGIS/pull/48800) | [PR #48812](https://github.com/qgis/QGIS/pull/48812) |
+| Βεβαιωθείτε ότι όλες οι μονάδες αλλάζουν κατά τον ορισμό μονάδας εξόδου για ένα σύμβολο | [#45961](https://github.com/qgis/QGIS/issues/45961) | [PR #48786](https://github.com/qgis/QGIS/pull/48786) |  |
+| Διόρθωση απώλειας στυλιστικής απόδοσης επιπέδου πλέγματος κατά την επιδιόρθωση σπασμένου μονοπατιού προς επίπεδο πλέγματος | μη αναφερόμενο | [PR #48765](https://github.com/qgis/QGIS/pull/48765) | [PR #48768](https://github.com/qgis/QGIS/pull/48768) |
+| Εμφάνιση τονισμένων επισημάνσεων καρφιτσωμένων ετικετών και για καρφιτσωμένες καμπύλες ετικέτες | [#48753](https://github.com/qgis/QGIS/issues/48753) | [PR #48764](https://github.com/qgis/QGIS/pull/48764) | N/A |
+| Να μην κρύβονται μέρη του στοιχείου απόδοσης πλέγματος αν το επίπεδο είναι άκυρο | μη αναφερόμενο | [PR #48757](https://github.com/qgis/QGIS/pull/48757) |  |
+| Προσθήκη στοιχείου αδιαφάνειας επιπέδου στο στοιχείο ιδιοτήτων απόδοσης επιπέδου πλέγματος | μη αναφερόμενο | [PR #48756](https://github.com/qgis/QGIS/pull/48756) |  |
+| Αναθεώρηση και ολοκλήρωση ανοιχτού PR [PR #44941](https://github.com/qgis/QGIS/pull/44941) |  |  |  |
+| Διόρθωση κατάρρευσης όταν γίνεται προσπέλαση του QgsProject::instance() χωρίς να υπάρχει QgsApplication | μη αναφερόμενο | [PR #48721](https://github.com/qgis/QGIS/pull/48721) | N/A |
+| Καλλίτερη προσέγγιση φιλτραρίσματος λιστών κατά ετικέτες που λειτουργεί σε διαφορετικά στυλ | [#48659](https://github.com/qgis/QGIS/issues/48659) | [PR #48689](https://github.com/qgis/QGIS/pull/48689) | N/A |
+| Διόρθωση αργής προβολής διάταξης όταν είναι ενεργό το atlas με ενεργό φίλτρο υπομνήματος | [#47033](https://github.com/qgis/QGIS/issues/47033) | [PR #48686](https://github.com/qgis/QGIS/pull/48686) | [PR #48704](https://github.com/qgis/QGIS/pull/48704) |
+| Διόρθωση κατάρρευσης μετά την εκτέλεση μοντέλου από τον διάλογο ιστορικού | [#40258](https://github.com/qgis/QGIS/issues/40258) | [PR #48687](https://github.com/qgis/QGIS/pull/48687) | [PR #48709](https://github.com/qgis/QGIS/pull/48709) |
+| Διόρθωση κατάρρευσης κατά την έξοδο από το QGIS | επίλυσε πιθανώς αριθμό ανοιχτών tickets, αλλά χρειάζεται επιβεβαίωση από τον τελικό χρήστη | [Commit 5b052730b5](https://github.com/qgis/QGIS/commit/5b052730b5c10f12570dd5e68fca1962f113b3f3) | Πάρα πολύ επεμβατικό |
+| Προσθήκη υποστήριξης τύπων πεδίου χάρτη στον πάροχο μνήμης, αποφυγή απώλειας δεδομένων στα μοντέλα/επεξεργασία | μη αναφερόμενο | [PR #48638](https://github.com/qgis/QGIS/pull/48638) | Πάρα πολύ επεμβατικό |
+| Διόρθωση κατάρρευσης κατά τη μετατροπή καμπύλης γεωμετρίας σε καμπύλες | [#48045](https://github.com/qgis/QGIS/issues/48045) | [#48045](https://github.com/qgis/QGIS/issues/48045) | [PR #49024](https://github.com/qgis/QGIS/pull/49024) |
+| Διόρθωση πολλών διαρροών μνήμης | μη αναφερόμενο | [PR #48590](https://github.com/qgis/QGIS/pull/48590) | N/A |
+| Διόρθωση κύλισης με τροποποιητή ctrl στα κουμπιά συμβόλων | μη αναφερόμενο | [PR #48581](https://github.com/qgis/QGIS/pull/48581) | N/A |
 
-These bugfixes were funded by [QGIS.ORG (through donations and sustaining memberships)](https://qgis.org/)
+Αυτές οι διορθώσεις σφαλμάτων χρηματοδοτήθηκαν από [QGIS.ORG (μέσω δωρεών και συνδρομών υποστηρικτικών μελών)](https://qgis.org/)
 
-Bugs fixed by [Nyall Dawson](https://north-road.com/)
+Διορθωμένα σφάλματα από [Nyall Dawson](https://north-road.com/)
 
 {{<content-end >}}

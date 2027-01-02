@@ -1,9 +1,9 @@
 ---
 HasBanner: false
-description: Amazing maps created using QGIS
+description: Εκπληκτικοί χάρτες που δημιουργήθηκαν με QGIS
 draft: false
 sidebar: true
-title: QGIS Maps
+title: Χάρτες QGIS
 type: page
 
 ---

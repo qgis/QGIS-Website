@@ -7,60 +7,60 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/canada_brunswick1.jpg
-title: Creating the Fundy Footpath Trail Map with QGIS
+title: Δημιουργία του Χάρτη Μονοπατιού Fundy Footpath με QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Creating the Fundy Footpath Trail Map with QGIS
+# Δημιουργία του Χάρτη Μονοπατιού Fundy Footpath με QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2013</span>
+  <span>1 Ιανουαρίου 2013</span>
 </p>
 
 ![](../images/canada_brunswick1.jpg)
 
-The Fundy Footpath is a wilderness hiking trail located along the Fundy coast of New Brunswick, Canada. It is a charter member of the [UNESCO Fundy Biosphere Reserve](http://fundy-biosphere.ca/en/about-us/the-reserve) and affiliated with the [NB Trails Council Inc.](http://www.sentiernbtrail.com/) and the Trans Canada Trail. The Footpath takes hikers through the coastal Acadian Forest, home to the world's highest tides, old growth forests, and several rare and unique types of flora and fauna.
+Το Fundy Footpath είναι ένα μονοπάτι πεζοπορίας στην άγρια φύση που βρίσκεται κατά μήκος της ακτής Fundy του New Brunswick, Καναδάς. Είναι ιδρυτικό μέλος του [UNESCO Fundy Biosphere Reserve](http://fundy-biosphere.ca/en/about-us/the-reserve) και συνεργάζεται με το [NB Trails Council Inc.](http://www.sentiernbtrail.com/) και το Trans Canada Trail. Το Footpath οδηγεί τους πεζοπόρους μέσα από το παραθαλάσσιο Ακαδιανό Δάσος, πατρίδα των υψηλότερων παλιρροιών στον κόσμο, αρχέγονων δασών και πολλών σπάνιων και μοναδικών τύπων χλωρίδας και πανίδας.
 
-The trail was created, is maintained, and promoted by a group of volunteers known as the Fundy Hiking Trail Association Inc. (FHTA)(1975). As a non-profit organization the FHTA raises funds for its activities through the sale of guidebooks that include a trail map. In 2011 I approached the FHTA to volunteer to update the official trail map. As a volunteer creating a map for a non-profit organization QGIS fit the bill as both a tool for editing data and for final map layout. Through the efforts of myself and members of the FHTA the new official map of the Fundy Footpath included with the guidebook was created from start to finish with QGIS.
+Το μονοπάτι δημιουργήθηκε, συντηρείται και προωθείται από μια ομάδα εθελοντών γνωστή ως Fundy Hiking Trail Association Inc. (FHTA)(1975). Ως μη κερδοσκοπικός οργανισμός, η FHTA συγκεντρώνει κεφάλαια για τις δραστηριότητές της μέσω της πώλησης οδηγών που περιλαμβάνουν χάρτη μονοπατιού. Το 2011 προσέγγισα την FHTA για να προσφερθώ εθελοντικά να ενημερώσω τον επίσημο χάρτη του μονοπατιού. Ως εθελοντής που δημιουργεί χάρτη για μη κερδοσκοπικό οργανισμό, το QGIS κάλυψε τις ανάγκες τόσο ως εργαλείο επεξεργασίας δεδομένων όσο και για την τελική διάταξη χάρτη. Μέσω των προσπαθειών εμού και μελών της FHTA, ο νέος επίσημος χάρτης του Fundy Footpath που περιλαμβάνεται στον οδηγό δημιουργήθηκε από την αρχή έως το τέλος με QGIS.
 
 <figure>
 <img src="../images/canada_brunswick2.jpg" class="align-right" alt="canada_brunswick2.jpg" />
-<figcaption>QGIS GPS Tools Plugin for data collection</figcaption>
+<figcaption>Plugin QGIS GPS Tools για συλλογή δεδομένων</figcaption>
 </figure>
 
-## The Project
-The process of creating the new Fundy Footpath map with QGIS can be broken down into three different parts:
-- Data collection.
-- Data editing and preparation.
-- Map production.
+## Το Έργο
+Η διαδικασία δημιουργίας του νέου χάρτη Fundy Footpath με QGIS μπορεί να χωριστεί σε τρία διαφορετικά μέρη:
+- Συλλογή δεδομένων.
+- Επεξεργασία και προετοιμασία δεδομένων.
+- Παραγωγή χάρτη.
 
-Data was collected both with handheld GPS units and from various free data sources. Trail data (e.g. trail centerline, campsite locations, and tidal crossings) was collected with a Garmin GPSMap 60CSX. This data was then transferred from the GPS and to shapefile format in QGIS using the GPS plugin. Free data in vector formats was then obtained from the [Natural Resources Canada (NRCan) CanVec](http://geogratis.cgdi.gc.ca/geogratis/en/product/search.do?id=5460AA9D-54CD-8349-C95E-1A4D03172FDF) website and from [Service New Brunswick (SNB) online](http://www.snb.ca/gdam-igec/e/2900e_1.asp).
+Τα δεδομένα συλλέχθηκαν τόσο με φορητές μονάδες GPS όσο και από διάφορες δωρεάν πηγές δεδομένων. Τα δεδομένα μονοπατιού (π.χ. κεντρική γραμμή μονοπατιού, τοποθεσίες κατασκήνωσης και παλιρροϊκές διαβάσεις) συλλέχθηκαν με ένα Garmin GPSMap 60CSX. Αυτά τα δεδομένα στη συνέχεια μεταφέρθηκαν από το GPS σε μορφή shapefile στο QGIS χρησιμοποιώντας το plugin GPS. Δωρεάν δεδομένα σε διανυσματικές μορφές αποκτήθηκαν στη συνέχεια από τον ιστότοπο [Natural Resources Canada (NRCan) CanVec](http://geogratis.cgdi.gc.ca/geogratis/en/product/search.do?id=5460AA9D-54CD-8349-C95E-1A4D03172FDF) και από το [Service New Brunswick (SNB) online](http://www.snb.ca/gdam-igec/e/2900e_1.asp).
 
 <figure>
 <img src="../images/canada_brunswick3.jpg" class="align-right" alt="canada_brunswick3.jpg" />
-<figcaption>Creation of the footpath map in QGIS</figcaption>
+<figcaption>Δημιουργία του χάρτη μονοπατιού σε QGIS</figcaption>
 </figure>
 
-To prepare the data for use in the final map product the following tools within QGIS were used to accomplish specific tasks:
-- The data collected with GPS was cleaned using the editing toolbar.
-- The vector data obtained from NRCan and SNB was merged together, queried, and clipped for the final map area using the vector tools.
-- A comma-separated file obtained from SNB was imported to QGIS as a point layer using the Add Delimited Text Layer plugin, the Interpolation plugin was used to create an elevation raster that was then used to create a hillshade raster and elevation contour layer with the GDAL raster tools plugin.
+Για την προετοιμασία των δεδομένων για χρήση στο τελικό προϊόν χάρτη χρησιμοποιήθηκαν τα ακόλουθα εργαλεία εντός του QGIS για την ολοκλήρωση συγκεκριμένων εργασιών:
+- Τα δεδομένα που συλλέχθηκαν με GPS καθαρίστηκαν χρησιμοποιώντας τη γραμμή εργαλείων επεξεργασίας.
+- Τα διανυσματικά δεδομένα που αποκτήθηκαν από NRCan και SNB συγχωνεύτηκαν, υποβλήθηκαν σε ερώτημα και κόπηκαν για την περιοχή του τελικού χάρτη χρησιμοποιώντας τα διανυσματικά εργαλεία.
+- Ένα αρχείο διαχωρισμένο με κόμματα που αποκτήθηκε από SNB εισήχθη στο QGIS ως επίπεδο σημείων χρησιμοποιώντας το plugin Add Delimited Text Layer, το plugin Interpolation χρησιμοποιήθηκε για τη δημιουργία ράστερ υψομέτρου που στη συνέχεια χρησιμοποιήθηκε για τη δημιουργία ράστερ hillshade και επιπέδου ισοϋψών καμπυλών υψομέτρου με το plugin GDAL raster tools.
 
 <figure>
 <img src="../images/canada_brunswick4.jpg" class="align-right" alt="canada_brunswick4.jpg" />
-<figcaption>Footpath map in the Print Composer</figcaption>
+<figcaption>Χάρτης μονοπατιού στο Print Composer</figcaption>
 </figure>
 
-Once the data required to create the map was assembled and in a usable format the creation of the final map was started. To create the hiking map data was symbolized and labeled with the symbolization properties dialog and labeled with QGIS's very functional label engine. Once labels and symbolization were in place the map composer tool was run to create the layout. It was very easy to add useful map elements such as a custom north arrow and elevation profile in the print composer. Two layouts were created since it was to be a double-sided map. Once both layouts were created they were exported as PDF files and sent to the printers.
-## Conclusion
-The hiking map was printed on heavy-duty waterproof paper, folded and inserted in the back of the new edition of the Fundy Footpath Hiker's Guide Book. QGIS was the best and most functional choice for the creation of this map. Being free software the price was right for a volunteer creating a map for a non-profit organization. But the real advantage of QGIS was that it had all of the functionality and tools required to create a highly useful and detailed hiking map from start to finish. I would highly recommend QGIS to both experienced and beginning GIS users alike.
+Μόλις τα δεδομένα που απαιτούνταν για τη δημιουργία του χάρτη συγκεντρώθηκαν και ήταν σε χρησιμοποιήσιμη μορφή, ξεκίνησε η δημιουργία του τελικού χάρτη. Για τη δημιουργία του χάρτη πεζοπορίας τα δεδομένα συμβολίστηκαν και επισημάνθηκαν με τον διάλογο ιδιοτήτων συμβολισμού και επισημάνθηκαν με την πολύ λειτουργική μηχανή ετικετών του QGIS. Μόλις οι ετικέτες και ο συμβολισμός ήταν στη θέση τους, εκτελέστηκε το εργαλείο map composer για τη δημιουργία της διάταξης. Ήταν πολύ εύκολο να προστεθούν χρήσιμα στοιχεία χάρτη όπως ένα προσαρμοσμένο βέλος βορρά και προφίλ υψομέτρου στο print composer. Δημιουργήθηκαν δύο διατάξεις καθώς επρόκειτο να είναι χάρτης διπλής όψης. Μόλις δημιουργήθηκαν και οι δύο διατάξεις, εξήχθησαν ως αρχεία PDF και στάλθηκαν στους εκτυπωτές.
+## Συμπέρασμα
+Ο χάρτης πεζοπορίας εκτυπώθηκε σε ανθεκτικό αδιάβροχο χαρτί, διπλώθηκε και τοποθετήθηκε στο πίσω μέρος της νέας έκδοσης του Βιβλίου Οδηγού Πεζοπόρου Fundy Footpath. Το QGIS ήταν η καλύτερη και πιο λειτουργική επιλογή για τη δημιουργία αυτού του χάρτη. Όντας δωρεάν λογισμικό, η τιμή ήταν η κατάλληλη για έναν εθελοντή που δημιουργεί χάρτη για μη κερδοσκοπικό οργανισμό. Αλλά το πραγματικό πλεονέκτημα του QGIS ήταν ότι διέθετε όλη τη λειτουργικότητα και τα εργαλεία που απαιτούνται για τη δημιουργία ενός ιδιαίτερα χρήσιμου και λεπτομερούς χάρτη πεζοπορίας από την αρχή έως το τέλος. Θα συνιστούσα ανεπιφύλακτα το QGIS τόσο σε έμπειρους όσο και σε αρχάριους χρήστες GIS.
 
 <figure>
 <img src="../images/canada_brunswick5.jpg" class="align-right" alt="canada_brunswick5.jpg" />
-<figcaption>The final Fundy Footpath map with accompanying guidebook</figcaption>
+<figcaption>Ο τελικός χάρτης Fundy Footpath με τον συνοδευτικό οδηγό</figcaption>
 </figure>
 
 ## Σύνδεσμοι
@@ -74,6 +74,6 @@ The hiking map was printed on heavy-duty waterproof paper, folded and inserted i
 <figcaption>Jarrett Totton</figcaption>
 </figure>
 
-This article was contributed by Jarrett Totton in January 2013. Jarrett is a GIS Technologist living in Alberta, Canada.
+Αυτό το άρθρο συνεισφέρθηκε από τον Jarrett Totton τον Ιανουάριο του 2013. Ο Jarrett είναι Τεχνολόγος GIS που ζει στην Alberta του Καναδά.
 
 {{<content-end >}}

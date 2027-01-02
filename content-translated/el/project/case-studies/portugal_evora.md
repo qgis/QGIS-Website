@@ -7,37 +7,37 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/portugal_evora1.png
-title: QGIS and GRASS in Biogeographical Research in the Iberian Peninsula
+title: QGIS και GRASS στη Βιογεωγραφική Έρευνα στην Ιβηρική Χερσόνησο
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS in Biogeographical Research in the Iberian Peninsula
+# QGIS και GRASS στη Βιογεωγραφική Έρευνα στην Ιβηρική Χερσόνησο
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2010</span>
+  <span>01 Ιουλίου 2010</span>
 </p>
 
-I started applying GIS to my work in biogeography about 10 years ago. Through my graduate internship, PhD work and two other research jobs, I used the proprietary software packages that were available and used at my workplaces — mainly CartaLinx, Idrisi, ArcView and ArcGIS. But I found it rather annoying that we were constantly dealing with license renewal issues, and that I could not use the software away from the workplace unless I acquired my own license.
+Άρχισα να εφαρμόζω GIS στην εργασία μου στη βιογεωγραφία πριν από περίπου 10 χρόνια. Μέσω της μεταπτυχιακής μου πρακτικής, της διδακτορικής μου εργασίας και δύο άλλων ερευνητικών θέσεων, χρησιμοποίησα τα ιδιόκτητα πακέτα λογισμικού που ήταν διαθέσιμα και χρησιμοποιούνταν στους χώρους εργασίας μου — κυρίως CartaLinx, Idrisi, ArcView και ArcGIS. Αλλά μου φαινόταν αρκετά ενοχλητικό που ασχολούμασταν συνεχώς με θέματα ανανέωσης αδειών, και ότι δεν μπορούσα να χρησιμοποιήσω το λογισμικό μακριά από τον χώρο εργασίας εκτός αν αποκτούσα τη δική μου άδεια.
 
 <figure>
 <img src="../images/portugal_evora1.png" alt="portugal_evora1.png" />
-<figcaption>Distribution of Spanish algyroides (Algyroides marchi) at three spatial scales and from two different data sources.</figcaption>
+<figcaption>Κατανομή του Ισπανικού algyroides (Algyroides marchi) σε τρεις χωρικές κλίμακες και από δύο διαφορετικές πηγές δεδομένων.</figcaption>
 </figure>
 
-It crossed my mind on several occasions that switching to free software would spare me those problems. However, there was prejudice against the analytical capabilities of free software, and even after I heard about the potential of GRASS, I was still reluctant because I thought it would be too difficult to learn. I was also afraid it would be cumbersome to migrate all the maps and analyses that I had done so far. At the beginning of my post-doc in 2008, I finally gave it an opportunity and took a training course on QGIS and GRASS. It was probably the best decision of my professional life! I found that QGIS provided a very intuitive interface for GRASS, hat they complemented each other perfectly, and they provided all the analytical capabilities I needed.
+Μου πέρασε από το μυαλό αρκετές φορές ότι η μετάβαση σε ελεύθερο λογισμικό θα με γλίτωνε από αυτά τα προβλήματα. Ωστόσο, υπήρχε προκατάληψη κατά των αναλυτικών δυνατοτήτων του ελεύθερου λογισμικού, και ακόμη αφού άκουσα για τις δυνατότητες του GRASS, ήμουν ακόμη διστακτικός επειδή νόμιζα ότι θα ήταν πολύ δύσκολο να το μάθω. Φοβόμουν επίσης ότι θα ήταν επίπονη η μετανάστευση όλων των χαρτών και αναλύσεων που είχα κάνει μέχρι τότε. Στην αρχή του μεταδιδακτορικού μου το 2008, τελικά του έδωσα μια ευκαιρία και παρακολούθησα ένα εκπαιδευτικό μάθημα στο QGIS και το GRASS. Ήταν πιθανότατα η καλύτερη απόφαση της επαγγελματικής μου ζωής! Διαπίστωσα ότι το QGIS παρείχε μια πολύ διαισθητική διεπαφή για το GRASS, ότι αλληλοσυμπληρώνονταν τέλεια και ότι παρείχαν όλες τις αναλυτικές δυνατότητες που χρειαζόμουν.
 
-I started using both programs immediately after the course. Not only did I begin all my new GIS work with QGIS/GRASS \[e.g. 1, 2\], but I also did follow-up analyses on previous works that I had done with commercial software. For example, I had built models of otter \[3\] and desman \[4\] distribution in the Iberian Peninsula. After switching to QGIS-GRASS, I analysed how those models behaved when downscaled to a finer resolution \[5\]. Another previous work on biogeographic relationships between Iberian lynx and rabbit \[6\] had a follow-up after I switched to QGIS-GRASS \[7\]. Not only did I not have any problems with the migration of the data and previous results: I also found it much easier to do the things I wanted to do with the new software, and was able to do extra analyses which I could not have done with the programs I used before.
+Άρχισα να χρησιμοποιώ και τα δύο προγράμματα αμέσως μετά το μάθημα. Όχι μόνο ξεκίνησα όλη τη νέα μου εργασία GIS με QGIS/GRASS \[e.g. 1, 2\], αλλά έκανα επίσης επακόλουθες αναλύσεις σε προηγούμενες εργασίες που είχα κάνει με εμπορικό λογισμικό. Για παράδειγμα, είχα κατασκευάσει μοντέλα κατανομής της βίδρας \[3\] και του desman \[4\] στην Ιβηρική Χερσόνησο. Μετά τη μετάβαση στο QGIS-GRASS, ανέλυσα πώς συμπεριφέρθηκαν αυτά τα μοντέλα όταν υποβιβάστηκαν σε λεπτότερη ανάλυση \[5\]. Μια άλλη προηγούμενη εργασία για τις βιογεωγραφικές σχέσεις μεταξύ του ιβηρικού λυγξ και του κουνελιού \[6\] είχε επακόλουθο αφού μετέβηκα στο QGIS-GRASS \[7\]. Όχι μόνο δεν είχα κανένα πρόβλημα με τη μετανάστευση των δεδομένων και των προηγούμενων αποτελεσμάτων: βρήκα επίσης πολύ πιο εύκολο να κάνω τα πράγματα που ήθελα να κάνω με το νέο λογισμικό, και μπόρεσα να κάνω επιπρόσθετες αναλύσεις που δεν θα μπορούσα να έχω κάνει με τα προγράμματα που χρησιμοποιούσα πριν.
 
 <figure>
 <img src="../images/portugal_evora2.png" alt="portugal_evora2.png" />
-<figcaption>Environmental suitability for the Pyrenean desman (Galemys pyrenaicus) together with presence, absence, and random points in north Catalonia (Spain).</figcaption>
+<figcaption>Περιβαλλοντική καταλληλότητα για τον Πυρηναϊκό desman (Galemys pyrenaicus) μαζί με σημεία παρουσίας, απουσίας και τυχαία σημεία στο βόρειο Catalonia (Ισπανία).</figcaption>
 </figure>
 
-## Conclusion
-All in all, switching to QGIS/GRASS brought me nothing but advantages. I can now work freely at work, at home and on my laptop on the move, without having to worry about software licenses or moving to new institutions. Open-source software covers all my research needs and gives me the freedom I longed for.
+## Συμπέρασμα
+Συνολικά, η μετάβαση στο QGIS/GRASS μου έφερε μόνο πλεονεκτήματα. Τώρα μπορώ να εργάζομαι ελεύθερα στη δουλειά, στο σπίτι και στο laptop μου εν κινήσει, χωρίς να χρειάζεται να ανησυχώ για άδειες λογισμικού ή για μετακίνηση σε νέους οργανισμούς. Το λογισμικό ανοικτού κώδικα καλύπτει όλες τις ερευνητικές μου ανάγκες και μου δίνει την ελευθερία που ποθούσα.
 ## Αναφορές
 - \[1\] Barbosa A.M., Fontaneto D., Marini L. & Pautasso M. (2010) Is the human population a large-scale indicator of the species richness of ground beetles? Animal Conservation, early view. doi: 10.1111/j.1469-1795.2010.00363.x.
 - \[2\] Fontaneto D., Barbosa A.M., Pautasso M. & Segers H. (submitted) The \'rotiferologist\' effect and the drivers of species richness in rotifers.
@@ -53,6 +53,6 @@ All in all, switching to QGIS/GRASS brought me nothing but advantages. I can now
 <figcaption>A Márcia Barbosa</figcaption>
 </figure>
 
-This article was contributed in July 2010 by A. Márcia Barbosa. She is a post-doctoral researcher at Imperial College London (UK) and the University of Évora (Portugal).
+Το άρθρο αυτό συνεισφέρθηκε τον Ιούλιο του 2010 από την A. Márcia Barbosa. Είναι μεταδιδακτορική ερευνήτρια στο Imperial College London (Ηνωμένο Βασίλειο) και στο Πανεπιστήμιο του Évora (Πορτογαλία).
 
 {{<content-end >}}

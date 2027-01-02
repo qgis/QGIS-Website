@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2024-06-14'
-description: Thanks to generous supporters, we are in the wonderful position to be
-  able to announce that another project is successfully…
+description: Χάρη στους γενναιόδωρους υποστηρικτές, βρισκόμαστε στην θαυμάσια θέση
+  να ανακοινώσουμε ότι ένα ακόμη έργο προχωρά με επιτυχία…
 externalLink: https://blog.qgis.org/2024/06/14/qgis-grant-programme-2024-update-no.-2/
-title: QGIS Grant Programme 2024 Update no. 2
+title: Ενημέρωση Προγράμματος Επιχορηγήσεων QGIS 2024 αρ. 2
 
 ---

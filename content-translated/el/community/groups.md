@@ -10,15 +10,15 @@ type: page
 ---
 {{<content-start >}}
 # Ομάδες Χρηστών
-Local user groups bring QGIS users together in their own country and language. They run meetings, share know how and help shape QGIS. This page explains how a group works and how to start one.
+Οι τοπικές ομάδες χρηστών φέρνουν κοντά τους χρήστες του QGIS στη χώρα και τη γλώσσα τους. Διοργανώνουν συναντήσεις, μοιράζονται τεχνογνωσία και βοηθούν στη διαμόρφωση του QGIS. Αυτή η σελίδα εξηγεί πώς λειτουργεί μια ομάδα και πώς να ξεκινήσετε μια.
 
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Find a group near you
-Search the groups by name, country or continent. Switch between cards and a sortable table.
+## Βρείτε μια ομάδα κοντά σας
+Αναζητήστε τις ομάδες κατά όνομα, χώρα ή ήπειρο. Εναλλάσσεστε μεταξύ καρτών και ταξινομήσιμου πίνακα.
 
-{{<button class="is-success" link="/community/groups/list/" text="Browse the list" >}}
+{{<button class="is-success" link="/community/groups/list/" text="Περιηγηθείτε στη λίστα" >}}
 
 {{<rich-content-end >}}
 
@@ -33,10 +33,10 @@ Search the groups by name, country or continent. Switch between cards and a sort
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## See the groups on a map
-Every highlighted country has a local group. Select a logo to meet the group.
+## Δείτε τις ομάδες σε χάρτη
+Κάθε επισημασμένη χώρα έχει μια τοπική ομάδα. Επιλέξτε ένα λογότυπο για να γνωρίσετε την ομάδα.
 
-{{<button class="is-success" link="/community/groups/map/" text="Open the map" >}}
+{{<button class="is-success" link="/community/groups/map/" text="Ανοίξτε τον χάρτη" >}}
 
 {{<rich-content-end >}}
 
@@ -55,7 +55,7 @@ Every highlighted country has a local group. Select a logo to meet the group.
 * Χορηγίες: ενθαρρύνονται οι τοπικές ομάδες χρηστών να συλλέγουν λογικά ετήσια τέλη συμμετοχής (ανάλογα με τη χώρα). Τα συγκεντρωμένα κεφάλαια μπορούν να χρησιμοποιηθούν για τη χρηματοδότηση της ανάπτυξης σχετικών λειτουργιών, για βοήθεια στην επιδιόρθωση σφαλμάτων ή ως δωρεά στο διεθνές έργο QGIS.
 * Ίδρυση ομάδων ενδιαφέροντος, π.χ. τοπογραφία, πολεοδομικός σχεδιασμός, εξυπηρετητής/πελάτης web, κ.λπ.
 * Αρχικοποίηση/συντονισμός των ενοτήτων της εφαρμογής, π.χ. τοπογράφηση, πολεοδομικός σχεδιασμός, εξυπηρετητής/πελάτης web, κ.λπ.
-* Electing a representative to act as a [QGIS Voting Member]({{< ref "/community/organisation#voting-members" >}})
+* Εκλογή εκπροσώπου που θα ενεργεί ως [Ψηφίζον Μέλος QGIS]({{< ref "/community/organisation#voting-members" >}})
 
 ## Γενικές υποθέσεις/συστάσεις
 * οι τοπικές ομάδες χρηστών πρέπει να παραμένουν ουδέτερες απέναντι σε προμηθευτές/εταιρείες
@@ -67,26 +67,26 @@ Every highlighted country has a local group. Select a logo to meet the group.
 Ανάλογα με τη χώρα σας, μπορεί να συσταθεί μια μικρότερη νομική οντότητα, π.χ. ένας σύλλογος ή μη κερδοσκοπικός οργανισμός. Ανάλογα με την τοπική νομοθεσία, μια τέτοια οντότητα συνεπάγεται ότι συναντιέστε τουλάχιστον μία φορά τον χρόνο (γενική συνέλευση), δημοσιεύετε μια ετήσια έκθεση και καθιστάτε τη οικονομική έκθεση διαθέσιμη στα μέλη σας. Συχνά συνεπάγεται επίσης τη δημιουργία καταστατικού.
 
 Καταστατικό της ελβετικής ομάδας χρηστών QGIS ως παράδειγμα:
-* German (master): [https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf](https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf)
-* French (translation): [https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf](https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf)
+* Γερμανικά (πρωτότυπο): [https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf](https://www.qgis.ch/assets/pdf/StatutenderQGISAnwendergruppeSchweiz.pdf)
+* Γαλλικά (μετάφραση): [https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf](https://www.qgis.ch/assets/pdf/StatutsdugroupedutilisateursQGISSuisse.pdf)
 
 Φόρμες αίτησης εγγραφής ως μέλος:
-* German: [https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf](https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf)
-* French: [https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf](https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf)
+* Γερμανικά: [https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf](https://www.qgis.ch/assets/pdf/QGIS%20Usergruppe%20Beitrittserklaerung.pdf)
+* Γαλλικά: [https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf](https://www.qgis.ch/assets/pdf/QGIS%20groupe%20d%20utilisateurs%20Suisse%20declaration%20d%20adhesion.pdf)
 
 Μπορείτε να χρησιμοποιήσετε αυτά τα καταστατικά και τις φόρμες αίτησης εγγραφής ως σημείο αναφοράς και να τα τροποποιήσετε όπως χρειάζεται για την τοπική σας κατάσταση.
 ## Τοπικό domain χώρας qgis.xx
-User groups can register their local country domains, e.g. qgis.ch or qgis.uk. If the domain is already taken by another organization, company or person, please negotiate if you can transfer the owner to the local QGIS user group. The QGIS international project has registered [QGIS as a trademark](../organisation/guidelines), which should help you during your negotiations.
+Οι ομάδες χρηστών μπορούν να καταχωρήσουν τα τοπικά τους domain χώρας, π.χ. qgis.ch ή qgis.uk. Εάν το domain έχει ήδη καταληφθεί από άλλον οργανισμό, εταιρεία ή πρόσωπο, παρακαλούμε διαπραγματευτείτε εάν μπορεί να μεταβιβαστεί ο ιδιοκτήτης στην τοπική ομάδα χρηστών QGIS. Το διεθνές έργο QGIS έχει καταχωρήσει το [QGIS ως εμπορικό σήμα](../organisation/guidelines), κάτι που θα σας βοηθήσει κατά τις διαπραγματεύσεις σας.
 ## Ιστότοπος
 Ο ιστότοπος της τοπικής σας ομάδας χρηστών πρέπει να χρησιμοποιείται για τη δημοσίευση οποιουδήποτε υλικού σχετίζεται με την ενημέρωση και τη διαχείριση της ομάδας χρηστών. Παραδείγματα αποτελούν οι συναντήσεις χρηστών, οι μελέτες περίπτωσης, το κοινόχρηστο υλικό, τα φόρα συζήτησης, κ.λπ. Το δημόσιο υλικό πρέπει να είναι διαθέσιμο χωρίς απαιτήσεις σύνδεσης (π.χ. μην απαιτείτε από ενδιαφερόμενους να είναι μέλη κοινωνικού δικτύου όπως το Facebook ή το Google+). Η χρήση μέσων κοινωνικής δικτύωσης συνιστάται, αλλά δεν πρέπει να αποτελεί το μοναδικό κανάλι ενημέρωσης. Οι ροές RSS πρέπει να είναι διαθέσιμες στον ιστότοπο της ομάδας χρηστών QGIS.
 
 Καλή επιτυχία με την οργάνωση της τοπικής σας ομάδας χρηστών! Ενημερώστε την διεθνή ομάδα QGIS εγγραφόμενοι στη λίστα της κοινότητας QGIS και αναφέροντας την πρόοδό σας. Μην διστάσετε να θέσετε ερωτήματα σχετικά με τη σύσταση και τη συντήρηση της τοπικής σας ομάδας χρηστών.
-## Starter pack
-### QGIS.org subdomain hosting
-User groups are encouraged to use the official QGIS.org branding and host the user group's website on a QGIS.org subdomain (e.g., `sweden.qgis.org`), you can utilize the provided template repository at [https://github.com/qgis/QGIS-User-Group-Website](https://github.com/qgis/QGIS-User-Group-Website). This option ensures consistency with the main QGIS website design. Please carefully read and follow the setup instructions provided in the repository.
-### QGIS News Feed submission access
-Local user groups can request access to the [QGIS News Feed system](https://feed.qgis.org), which allows you to submit news entries (such as events, crowdfunding campaigns, meetups, or announcements) that will appear in the QGIS news section once approved by moderators. This is an excellent way to share your group's activities with the global QGIS community.
-### Template for local country domain qgis.xx
-If you do not wish to use the QGIS.org subdomain hosting you can design your website using the template provided at [https://github.com/qgis/qgis-template.github.io](https://github.com/qgis/qgis-template.github.io) or create your own from scratch.
+## Πακέτο εκκίνησης
+### Φιλοξενία σε υποτομέα QGIS.org
+Οι ομάδες χρηστών ενθαρρύνονται να χρησιμοποιούν την επίσημη επωνυμία QGIS.org και να φιλοξενούν τον ιστότοπο της ομάδας χρηστών σε υποτομέα QGIS.org (π.χ. `sweden.qgis.org`), μπορείτε να αξιοποιήσετε το παρεχόμενο αποθετήριο προτύπου στη διεύθυνση [https://github.com/qgis/QGIS-User-Group-Website](https://github.com/qgis/QGIS-User-Group-Website). Αυτή η επιλογή διασφαλίζει συνέπεια με το σχεδιασμό του κύριου ιστότοπου QGIS. Παρακαλούμε διαβάστε προσεκτικά και ακολουθήστε τις οδηγίες εγκατάστασης που παρέχονται στο αποθετήριο.
+### Πρόσβαση υποβολής στο QGIS News Feed
+Οι τοπικές ομάδες χρηστών μπορούν να ζητήσουν πρόσβαση στο [σύστημα QGIS News Feed](https://feed.qgis.org), το οποίο σας επιτρέπει να υποβάλλετε ειδήσεις (όπως εκδηλώσεις, καμπάνιες crowdfunding, συναντήσεις ή ανακοινώσεις) που θα εμφανίζονται στην ενότητα ειδήσεων QGIS μόλις εγκριθούν από τους συντονιστές. Αυτός είναι ένας εξαιρετικός τρόπος να μοιραστείτε τις δραστηριότητες της ομάδας σας με την παγκόσμια κοινότητα QGIS.
+### Πρότυπο για τοπικό domain χώρας qgis.xx
+Εάν δεν επιθυμείτε να χρησιμοποιήσετε τη φιλοξενία σε υποτομέα QGIS.org, μπορείτε να σχεδιάσετε τον ιστότοπό σας χρησιμοποιώντας το πρότυπο που παρέχεται στη διεύθυνση [https://github.com/qgis/qgis-template.github.io](https://github.com/qgis/qgis-template.github.io) ή να δημιουργήσετε το δικό σας από το μηδέν.
 
 {{<content-end >}}

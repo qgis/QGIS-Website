@@ -7,58 +7,59 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/nigeria_jos1.jpg
-title: Amurum forest reserve habitat and avifauna mapping with QGIS in Nigeria
+title: Χαρτογράφηση ενδιαιτημάτων και ορνιθοπανίδας του δασικού αποθέματος Amurum
+  με QGIS στη Νιγηρία
 type: case-study
 
 ---
 {{<content-start >}}
-# Amurum forest reserve habitat and avifauna mapping with QGIS in Nigeria
+# Χαρτογράφηση ενδιαιτημάτων και ορνιθοπανίδας του δασικού αποθέματος Amurum με QGIS στη Νιγηρία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2011</span>
+  <span>31 Δεκεμβρίου 2011</span>
 </p>
 
-Amurum forest reserve is located near the city of Jos, Plateau state, Nigeria. It was established in conjunction with the initiation of the A.P. Leventis Ornithological Research Institute (APLORI) for the purpose of natural conservation, education and research. APLORI is hosted by the Department of Zoology at the University of Jos. Yearly a group of approximately eight highly motivated students from all over Nigeria obtain training in conservation biology, statistics (with R) and as of 2011 GIS as well. During two weeks in December 2011 we studied basic GIS concepts and applied those with QGIS for various conservation purposes. In this article we describe the way in which we used QGIS to map the habitats and its determinants of Amurum reserve and how the basic habitat maps were used to obtain strata for the purpose of efficiently determining the spatial distribution of the avifauna including the biodiversity.
+Το δασικό απόθεμα Amurum βρίσκεται κοντά στην πόλη Jos, πολιτεία Plateau, Νιγηρία. Ιδρύθηκε σε συνδυασμό με την έναρξη του Ορνιθολογικού Ερευνητικού Ινστιτούτου A.P. Leventis (APLORI) με σκοπό τη φυσική διατήρηση, την εκπαίδευση και την έρευνα. Το APLORI φιλοξενείται από το Τμήμα Ζωολογίας του Πανεπιστημίου του Jos. Ετησίως μια ομάδα περίπου οκτώ ιδιαίτερα κινητοποιημένων φοιτητών από όλη τη Νιγηρία λαμβάνει εκπαίδευση στη βιολογία διατήρησης, στατιστική (με R) και από το 2011 και GIS. Κατά τη διάρκεια δύο εβδομάδων τον Δεκέμβριο του 2011 μελετήσαμε βασικές έννοιες GIS και τις εφαρμόσαμε με το QGIS για διάφορους σκοπούς διατήρησης. Σε αυτό το άρθρο περιγράφουμε τον τρόπο με τον οποίο χρησιμοποιήσαμε το QGIS για τη χαρτογράφηση των ενδιαιτημάτων και των παραγόντων τους του αποθέματος Amurum και πώς οι βασικοί χάρτες ενδιαιτημάτων χρησιμοποιήθηκαν για την απόκτηση στρωμάτων με σκοπό τον αποδοτικό προσδιορισμό της χωρικής κατανομής της ορνιθοπανίδας συμπεριλαμβανομένης της βιοποικιλότητας.
 
 <figure>
 <img src="../images/nigeria_jos1.jpg" class="align-right" alt="nigeria_jos1.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Ομάδα Εκπαίδευσης</figcaption>
 </figure>
 
-## Mapping elevation, hill shade, slope and habitats
-1) Mapping elevation and groundtruthing: We downloaded (free) elevation data originating from the NASA Shuttle Radar Topographic Mission (SRTM) for the area in which Amurum is located. (Information about the global elevation data set can be found here: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>).
-2) The GdalTools were used to merge original data sets and to clip a smaller area containing the reserve so that the raster data sets remained relatively small. By means of GPS we collected elevations at various locations in the reserve.
-3) Overall, the elevations of the SRTM data set corresponded well to the gps-collected elevations. Terrain models in GdalTools were used to calculate hills hades and slopes for the area. These variables are important from an ecological point of view because they are strongly associated with the type of habitat.
+## Χαρτογράφηση υψομέτρου, σκίασης εδάφους, κλίσης και ενδιαιτημάτων
+1) Χαρτογράφηση υψομέτρου και επαλήθευση εδάφους: Κατεβάσαμε (δωρεάν) δεδομένα υψομέτρου που προέρχονται από την Αποστολή Τοπογραφικής Ραντάρ του Διαστημικού Λεωφορείου της NASA (SRTM) για την περιοχή στην οποία βρίσκεται το Amurum. (Πληροφορίες σχετικά με το παγκόσμιο σύνολο δεδομένων υψομέτρου μπορούν να βρεθούν εδώ: <http://www.cgiar-csi.org/data/elevation/item/45-srtm-90m-digital-elevation-database-v41>).
+2) Τα GdalTools χρησιμοποιήθηκαν για τη συγχώνευση των αρχικών συνόλων δεδομένων και για την αποκοπή μιας μικρότερης περιοχής που περιέχει το απόθεμα ώστε τα σύνολα δεδομένων raster να παραμείνουν σχετικά μικρά. Μέσω GPS συλλέξαμε υψόμετρα σε διάφορες τοποθεσίες του αποθέματος.
+3) Συνολικά, τα υψόμετρα του συνόλου δεδομένων SRTM αντιστοιχούσαν καλά στα υψόμετρα που συλλέχθηκαν με gps. Τα μοντέλα εδάφους στα GdalTools χρησιμοποιήθηκαν για τον υπολογισμό σκιάσεων λόφων και κλίσεων για την περιοχή. Αυτές οι μεταβλητές είναι σημαντικές από οικολογική άποψη επειδή συνδέονται ισχυρά με τον τύπο του ενδιαιτήματος.
 
 <figure>
 <img src="../images/nigeria_jos2.jpg" class="align-right" alt="nigeria_jos2.jpg" />
-<figcaption>QGIS screenshot</figcaption>
+<figcaption>Στιγμιότυπο οθόνης QGIS</figcaption>
 </figure>
 
-4) Since we intended to develop a good-looking map, we interpolated the original (clipped) elevation map to obtain a higher resolution map. We used the warp tool in GdalTools. By means of the contour tool we obtained smooth contour lines.
-5) Coordinates of the boundary of the reserve were obtained by walking along the boundaries of the reserve with a GPS. The waypoints and tracks stored in the GPS were smoothly imported using the GPS Tools. The imported waypoints and tracks were used to construct a polygon shapefile. The tracks inside the reserve were mapped in a similar fashion.
-6) We were able to quickly and precisely construct a habitat map of Amurum using a Google satellite image which we got into the workspace with the Openlayers plugin. The reserve has three types of distinct habitat: Savannah, Gallery forest and Rocky outcrop. On the basis of the satellite image we used the editor to draw polygons demarcating the three habitats. Setting the snapping options correctly allowed the construction of non-overlapping polygons.
+4) Επειδή σκοπεύαμε να αναπτύξουμε έναν ευπαρουσίαστο χάρτη, κάναμε παρεμβολή του αρχικού (αποκομμένου) χάρτη υψομέτρου για να αποκτήσουμε χάρτη υψηλότερης ανάλυσης. Χρησιμοποιήσαμε το εργαλείο warp στα GdalTools. Μέσω του εργαλείου περιγράμματος αποκτήσαμε ομαλές ισοϋψείς γραμμές.
+5) Οι συντεταγμένες του ορίου του αποθέματος αποκτήθηκαν περπατώντας κατά μήκος των ορίων του αποθέματος με ένα GPS. Τα waypoints και τα tracks που ήταν αποθηκευμένα στο GPS εισήχθησαν ομαλά χρησιμοποιώντας τα GPS Tools. Τα εισαγμένα waypoints και tracks χρησιμοποιήθηκαν για την κατασκευή ενός πολυγωνικού shapefile. Τα tracks μέσα στο απόθεμα χαρτογραφήθηκαν με παρόμοιο τρόπο.
+6) Καταφέραμε να κατασκευάσουμε γρήγορα και με ακρίβεια έναν χάρτη ενδιαιτημάτων του Amurum χρησιμοποιώντας μια δορυφορική εικόνα Google την οποία εισάγαμε στον χώρο εργασίας με το πρόσθετο Openlayers. Το απόθεμα έχει τρεις τύπους διακριτών ενδιαιτημάτων: Σαβάνα, Παρόχθιο δάσος και Βραχώδης έξαρση. Βάσει της δορυφορικής εικόνας χρησιμοποιήσαμε τον επεξεργαστή για να σχεδιάσουμε πολύγωνα που οριοθετούν τα τρία ενδιαιτήματα. Η σωστή ρύθμιση των επιλογών snapping επέτρεψε την κατασκευή μη επικαλυπτόμενων πολυγώνων.
 
-## Mapping bird distributions and diversity
-The habitat maps were used to generate random locations. The area of the various types of habitat were used to generate a number of locations proportional to the surface of each habitat type (stratification).
+## Χαρτογράφηση κατανομών και ποικιλότητας πτηνών
+Οι χάρτες ενδιαιτημάτων χρησιμοποιήθηκαν για τη δημιουργία τυχαίων τοποθεσιών. Η επιφάνεια των διαφόρων τύπων ενδιαιτήματος χρησιμοποιήθηκε για τη δημιουργία ενός αριθμού τοποθεσιών ανάλογου με την επιφάνεια κάθε τύπου ενδιαιτήματος (στρωματοποίηση).
 
 <figure>
 <img src="../images/nigeria_jos3.jpg" class="align-right" alt="nigeria_jos3.jpg" />
-<figcaption>Training Group</figcaption>
+<figcaption>Ομάδα Εκπαίδευσης</figcaption>
 </figure>
 
-The random points in fTools were used for this purpose. All the locations were visited during two mornings by four groups of students (2 per group) giving a total of 38 random locations dispersed throughout the reserve. The observation data were entered in a spreadsheet and analyzed using R. In addition, the Shannon-Wiener diversity index was calculated using R. After merging the location file with the resulting observation data it was exported as a csv file which was loaded into QGIS using the "Add delimited text layer" tool. On the basis of the above mentioned layers a map was constructed presenting some of the most important landscape features and avian diversity of the Amurum reserve.
-## Conclusion
-Overall, the course was a great success. We - a group of students with no previous GIS experience —— enjoyed working with QGIS a lot. Within just two weeks time we were able to develop an extremely useful map of the reserve. Amongst others, the extents of the various habitats were determined which allows for stratification and thus for better estimates of abundances of various kinds of organisms. Basically we are now able to do better ecological research using QGIS as an open source platform.
+Τα τυχαία σημεία στα fTools χρησιμοποιήθηκαν για αυτόν τον σκοπό. Όλες οι τοποθεσίες επισκέφθηκαν κατά τη διάρκεια δύο πρωινών από τέσσερις ομάδες φοιτητών (2 ανά ομάδα) δίνοντας συνολικά 38 τυχαίες τοποθεσίες διασκορπισμένες σε όλο το απόθεμα. Τα δεδομένα παρατήρησης καταχωρήθηκαν σε ένα υπολογιστικό φύλλο και αναλύθηκαν χρησιμοποιώντας R. Επιπλέον, ο δείκτης ποικιλότητας Shannon-Wiener υπολογίστηκε χρησιμοποιώντας R. Μετά τη συγχώνευση του αρχείου τοποθεσιών με τα προκύπτοντα δεδομένα παρατήρησης εξήχθη ως αρχείο csv το οποίο φορτώθηκε στο QGIS χρησιμοποιώντας το εργαλείο "Add delimited text layer". Βάσει των προαναφερθέντων επιπέδων κατασκευάστηκε ένας χάρτης που παρουσιάζει μερικά από τα πιο σημαντικά χαρακτηριστικά τοπίου και την ποικιλότητα πτηνών του αποθέματος Amurum.
+## Συμπέρασμα
+Συνολικά, το μάθημα ήταν μεγάλη επιτυχία. Εμείς - μια ομάδα φοιτητών χωρίς προηγούμενη εμπειρία GIS —— απολαύσαμε πολύ την εργασία με το QGIS. Μέσα σε μόλις δύο εβδομάδες καταφέραμε να αναπτύξουμε έναν εξαιρετικά χρήσιμο χάρτη του αποθέματος. Μεταξύ άλλων, προσδιορίστηκαν οι εκτάσεις των διαφόρων ενδιαιτημάτων που επιτρέπει τη στρωματοποίηση και έτσι καλύτερες εκτιμήσεις αφθονίας διαφόρων ειδών οργανισμών. Βασικά τώρα είμαστε σε θέση να κάνουμε καλύτερη οικολογική έρευνα χρησιμοποιώντας το QGIS ως πλατφόρμα ανοικτού κώδικα.
 
 <figure>
 <img src="../images/nigeria_jos4.png" class="align-right" alt="nigeria_jos4.png" />
-<figcaption>QGIS map: Diversity of Amurum Forest Reserve</figcaption>
+<figcaption>Χάρτης QGIS: Ποικιλότητα του Δασικού Αποθέματος Amurum</figcaption>
 </figure>
 
-## Authors
+## Συγγραφείς
 Abengowe Elmond Chiadikaobi, Adeyanju Temidayo Esther, Akiemen Nerioya, Albert Malangale Tauje, Azi Abok Joel, Echude Daniel, Eelke Folmer, Nwaogu Chima Josiah, Onoja Joseph Daniel, Yadok Biplang Godwill
 
 {{<content-end >}}

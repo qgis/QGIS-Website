@@ -4,1153 +4,1153 @@ draft: false
 releaseDate: '2018-02-23'
 section: έργο
 sidebar: true
-title: Changelog for QGIS 3.0
+title: Κατάλογος αλλαγών για το QGIS 3.0
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 3.0{#changelog30 }
+# Κατάλογος αλλαγών για το QGIS 3.0{#changelog30 }
 ![image1](images/projects/8c7c6c5ded71fa7284d9e31144e2c0cdb02059ee.png)
 
-Release date: 2018-02-23
+Ημερομηνία κυκλοφορίας: 2018-02-23
 
-The greatest QGIS release ever! QGIS 3.0 is a huge overhaul and cleanup of our beloved Open Source GIS. QGIS 3.0 brings a massive list of new changes - the highlights of which we will try to cover here. As always can we remind you that QGIS is an open source project and if you are able to, consider supporting our work through [donations](http://www.qgis.org/en/site/getinvolved/donations.html?highlight=donate), [sponsorship](http://www.qgis.org/en/site/getinvolved/governance/sponsorship/sponsorship.html) or contributions to the code documentation, web site and so on.
+Η μεγαλύτερη έκδοση QGIS ποτέ! Το QGIS 3.0 είναι μια τεράστια αναδιάρθρωση και εκκαθάριση του αγαπημένου μας GIS Ανοικτού Κώδικα. Το QGIS 3.0 φέρνει μια μαζική λίστα νέων αλλαγών - τα κυριότερα σημεία των οποίων θα προσπαθήσουμε να καλύψουμε εδώ. Όπως πάντα σας υπενθυμίζουμε ότι το QGIS είναι ένα έργο ανοικτού κώδικα και αν μπορείτε, σκεφτείτε να υποστηρίξετε τη δουλειά μας μέσω [δωρεών](http://www.qgis.org/en/site/getinvolved/donations.html?highlight=donate), [χορηγίας](http://www.qgis.org/en/site/getinvolved/governance/sponsorship/sponsorship.html) ή συνεισφορών στην τεκμηρίωση κώδικα, στον ιστότοπο κ.λπ.
 
-**Thanks**
+**Ευχαριστίες**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Θα θέλαμε να ευχαριστήσουμε τους προγραμματιστές, τους τεκμηριωτές, τους δοκιμαστές και όλους τους πολλούς ανθρώπους εκεί έξω που προσφέρουν εθελοντικά τον χρόνο και την προσπάθειά τους (ή χρηματοδοτούν ανθρώπους για να το κάνουν). Από την κοινότητα του QGIS ελπίζουμε να απολαύσετε αυτή την έκδοση! Εάν θέλετε να δωρίσετε χρόνο, χρήματα ή με άλλον τρόπο να συμμετάσχετε στο να γίνει το QGIS πιο εκπληκτικό, παρακαλούμε περάστε από το [qgis.org](https://qgis.org) και βοηθήστε!
 
-QGIS is supported by donors and sponsors. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+Το QGIS υποστηρίζεται από δωρητές και χορηγούς. Μια τρέχουσα λίστα δωρητών που έχουν κάνει μικρές και μεγάλες οικονομικές συνεισφορές στο έργο είναι διαθέσιμη στη [λίστα δωρητών](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Αν θέλετε να γίνετε επίσημος χορηγός του έργου, επισκεφθείτε [τη σελίδα χορηγίας μας](https://qgis.org/en/site/about/sponsorship.html#sponsorship) για λεπτομέρειες. Η χορηγία του QGIS μας βοηθά να χρηματοδοτούμε τις εξαμηνιαίες συναντήσεις προγραμματιστών, να συντηρούμε την υποδομή του έργου και να χρηματοδοτούμε τις προσπάθειες διόρθωσης σφαλμάτων. Παρακάτω παρέχεται μια πλήρης λίστα τρεχόντων χορηγών - ένα πολύ μεγάλο ευχαριστώ σε όλους τους χορηγούς μας!
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+Το QGIS είναι ελεύθερο λογισμικό και δεν έχετε καμία υποχρέωση να πληρώσετε τίποτα για να το χρησιμοποιήσετε - στην πραγματικότητα θέλουμε να ενθαρρύνουμε ανθρώπους παντού να το χρησιμοποιούν ανεξάρτητα από την οικονομική ή κοινωνική τους κατάσταση - πιστεύουμε ότι η ενδυνάμωση των ανθρώπων με εργαλεία χωρικής λήψης αποφάσεων θα οδηγήσει σε μια καλύτερη κοινωνία για όλη την ανθρωπότητα.
 
 {{<table-of-contents >}}
-## Sponsors for QGIS version 3.0
+## Χορηγοί για την έκδοση QGIS 3.0
 {{<fund type="changelog" relativeImgPath=true >}}
-### Feature: Remove dxf2shp converter plugin
-This functionality is available in OGR and there is no longer a need for a dedicated QGIS plugin to do this task
-### Feature: Remove orphaned oracle raster plugin
-### Feature: remove TauDEM provider from core Processing
-TauDEM is quite specific set of tools and it requires installation of some additional tools. So we decide to turn it into separate provider, reducing core codebase size and maintenance efforts.
-### Feature: More help and possibility to configure location of the QGIS help files
-More Help buttons for algorithms and dialogs are added and now pointing to the online QGIS Documentation.
+### Δυνατότητα: Αφαίρεση προσθέτου μετατροπέα dxf2shp
+Αυτή η λειτουργικότητα είναι διαθέσιμη στο OGR και δεν υπάρχει πλέον ανάγκη για ένα αφιερωμένο πρόσθετο QGIS για να εκτελέσει αυτή την εργασία
+### Δυνατότητα: Αφαίρεση ορφανού προσθέτου oracle raster
+### Δυνατότητα: αφαίρεση παρόχου TauDEM από τον πυρήνα Processing
+Το TauDEM είναι ένα αρκετά εξειδικευμένο σύνολο εργαλείων και απαιτεί εγκατάσταση μερικών επιπλέον εργαλείων. Έτσι αποφασίσαμε να το μετατρέψουμε σε ξεχωριστό πάροχο, μειώνοντας το μέγεθος του βασικού κώδικα και τις προσπάθειες συντήρησης.
+### Δυνατότητα: Περισσότερη βοήθεια και δυνατότητα διαμόρφωσης της τοποθεσίας των αρχείων βοήθειας QGIS
+Προστέθηκαν περισσότερα κουμπιά Βοήθειας για αλγορίθμους και παράθυρα διαλόγου και τώρα δείχνουν στη διαδικτυακή τεκμηρίωση QGIS.
 
-Configuration allows to access context help stored online, in the organization network or on local computer. Also it is possible to combine different help sources.
+Η διαμόρφωση επιτρέπει την πρόσβαση σε σχετική βοήθεια που είναι αποθηκευμένη διαδικτυακά, στο δίκτυο του οργανισμού ή στον τοπικό υπολογιστή. Επίσης είναι δυνατό να συνδυαστούν διαφορετικές πηγές βοήθειας.
 
 ![image112](images/entries/7c17e43c0c6738c9588f3bef149ca7f3d8a13948.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: Migrate Photo, WebView and FileName widgets to Attachment
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Μεταφορά widgets Photo, WebView και FileName στο Attachment
 ![image113](images/entries/d2e949a9804de76d196af6e58996165d01350fec.jpeg.400x300_q85_crop.webp)
-### Feature: Removed otb and lidartools providers from processing
-The new logic will be to develop plugin providers that will be able to follow the external software lifecycle.
-## User Interface
-### Feature: Enable tabbed floating docks
-For qt \> 5.6 builds, it is possible to drop several floating docks in the same floating window where they appear as tabs <https://woboq.com/blog/qdockwidget-changes-in-56.html>
+### Δυνατότητα: Αφαιρέθηκαν οι πάροχοι otb και lidartools από την επεξεργασία
+Η νέα λογική θα είναι η ανάπτυξη παρόχων προσθέτων που θα μπορούν να ακολουθούν τον κύκλο ζωής του εξωτερικού λογισμικού.
+## Διεπαφή Χρήστη
+### Δυνατότητα: Ενεργοποίηση επιπλεόντων παραθύρων με καρτέλες
+Για κατασκευές qt \> 5.6, είναι δυνατό να αποθέσετε πολλά επιπλέοντα παράθυρα στο ίδιο επιπλέον παράθυρο όπου εμφανίζονται ως καρτέλες <https://woboq.com/blog/qdockwidget-changes-in-56.html>
 
 ![image66](images/entries/02137f3073c3f8a32bc505bd4916a8df751db79f.gif)
-### Feature: Add support for fine-resolution mouse wheel zooming
-Some mouse / pointer devices (notably on mac) have finer resolutions. They send mouse wheel events at a high frequency but with smaller delta values. Zooming with such devices was unusable for fast zoom actions. This has been fixed in 3.0.
+### Δυνατότητα: Προσθήκη υποστήριξης για ζουμ με τροχό ποντικιού υψηλής ανάλυσης
+Μερικές συσκευές ποντικιού / δείκτη (ιδιαίτερα σε mac) έχουν πιο λεπτές αναλύσεις. Στέλνουν γεγονότα τροχού ποντικιού σε υψηλή συχνότητα αλλά με μικρότερες τιμές delta. Το ζουμ με τέτοιες συσκευές ήταν άχρηστο για γρήγορες ενέργειες ζουμ. Αυτό διορθώθηκε στην έκδοση 3.0.
 
-This feature was developed by Matthias Kuhn
-### Feature: add search bar to the Configure Shortcuts dialog
-Supports search by action name and by shortcut
+Αυτή η δυνατότητα αναπτύχθηκε από τον Matthias Kuhn
+### Δυνατότητα: προσθήκη γραμμής αναζήτησης στο παράθυρο διαλόγου Διαμόρφωση συντομεύσεων
+Υποστηρίζει αναζήτηση κατά όνομα ενέργειας και κατά συντόμευση
 
 ![image67](images/entries/5f9439417546fff26fe410b5a860a7680b07c53e.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: Locator bar
-The Locator bar is a fast, always ready, generic and pluggable search facility in the Left Bottom corner of QGIS.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Γραμμή εντοπιστή (Locator)
+Η γραμμή Locator είναι μια γρήγορη, πάντα έτοιμη, γενική και επεκτάσιμη δυνατότητα αναζήτησης στην κάτω αριστερή γωνία του QGIS.
 
-Currently it is able to search for algorithms, actions and layer names, but also to select a feature in current active layer by typing an attribute value.
+Προς το παρόν μπορεί να αναζητήσει αλγορίθμους, ενέργειες και ονόματα επιπέδων, αλλά και να επιλέξει ένα στοιχείο στο τρέχον ενεργό επίπεδο πληκτρολογώντας μια τιμή χαρακτηριστικού.
 
-It is \'easy\' extendable, so everybody can create a QgsLocatorFilter for his/her national geocoding service or other search online or database search facility.
+Είναι \'εύκολα\' επεκτάσιμο, ώστε όλοι να μπορούν να δημιουργήσουν ένα QgsLocatorFilter για την εθνική τους υπηρεσία γεωκωδικοποίησης ή άλλη δυνατότητα αναζήτησης στο διαδίκτυο ή σε βάση δεδομένων.
 
 ![image68](images/entries/c5eba5f5e5a6745d1a81df88eb55f01a68fcc1ad.gif)
 
-This feature was developed by Nyall Dawson
-### Feature: More non-blocking, inline editing
-- map unit scaling
-- color brewer and limited random ramp editors
-- editing colors in a color list inline in the style panel
-- inline editing of colors and symbols in composer
+Αυτή η δυνατότητα αναπτύχθηκε από τον Nyall Dawson
+### Δυνατότητα: Περισσότερη μη-αποκλειστική, ενσωματωμένη επεξεργασία
+- κλιμάκωση μονάδας χάρτη
+- επεξεργαστές color brewer και περιορισμένης τυχαίας διαβάθμισης
+- επεξεργασία χρωμάτων σε μια λίστα χρωμάτων ενσωματωμένα στο πάνελ στυλ
+- ενσωματωμένη επεξεργασία χρωμάτων και συμβόλων στον συνθέτη
 
-now shown inline in style panel
-### Feature: Add an option to show user color schemes menus
-This adds the ability for users to set whether a user created color scheme should show up in the color button drop-down menus.
+τώρα εμφανίζεται ενσωματωμένα στο πάνελ στυλ
+### Δυνατότητα: Προσθήκη επιλογής εμφάνισης μενού χρωματικών σχημάτων χρήστη
+Αυτό προσθέτει τη δυνατότητα στους χρήστες να ορίσουν αν ένα χρωματικό σχήμα που δημιουργήθηκε από τον χρήστη θα εμφανίζεται στα αναδυόμενα μενού του κουμπιού χρώματος.
 
-It\'s accessed through the color picker dialog, on the lists tab. Just add a new color scheme, then from the scheme menu tick the new \"show in buttons\" option.
+Αυτό\' προσπελάζεται μέσω του παραθύρου διαλόγου επιλογέα χρώματος, στην καρτέλα λιστών. Απλά προσθέστε ένα νέο χρωματικό σχήμα, και στη συνέχεια από το μενού σχήματος επιλέξτε τη νέα επιλογή \"εμφάνιση στα κουμπιά\".
 
-This is handy if you have sets of common palettes and want them to be instantly available through the color menu.
+Αυτό είναι βολικό αν έχετε σύνολα κοινών παλετών και θέλετε να είναι άμεσα διαθέσιμα μέσω του μενού χρώματος.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Color setting for map canvas north arrow decoration
-Color setting has been added for all map canvas north arrow decoration.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Ρύθμιση χρώματος για τη διακόσμηση του βέλους βορρά στον καμβά χάρτη
+Πλέον μπορεί να ρυθμιστεί το χρώμα για όλα τα στοιχεία διακόσμησης του βέλους βορρά στον καμβά χάρτη.
 
 ![image69](images/entries/6a3fa6fb065a02defaa42440f301847e8fbbeb75.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Improved map canvas\' save as image
-The map canvas\' save as image function has been expanded and now offers users the possibility to tweak the scale, resolution, and extent on-the-fly. Extents can be restricted to a height-width ratio. A save as PDF function was also added to quickly export the map canvas into a resolution-independent PDF.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Βελτιωμένη αποθήκευση του καμβά χάρτη ως εικόνα
+Η λειτουργία αποθήκευσης του καμβά χάρτη ως εικόνα έχει επεκταθεί και πλέον επιτρέπει στους χρήστες να προσαρμόζουν άμεσα την κλίμακα, την ανάλυση και την έκταση. Οι εκτάσεις μπορούν να περιοριστούν σε συγκεκριμένη αναλογία ύψους-πλάτους. Προστέθηκε επίσης λειτουργία αποθήκευσης ως PDF για γρήγορη εξαγωγή του καμβά χάρτη σε PDF ανεξάρτητο από ανάλυση.
 
 ![image70](images/entries/a2adf1e9930f23fa739e68a6e2c55e1b553867b9.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann (partial funding)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τον Andreas Neumann (μερική χρηματοδότηση)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Toggle visibility of opened panels in main window
-Accessible via: - View menu \> Toggle Panels Visibility - **Ctrl+Tab** keyboard shortcut
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Εναλλαγή ορατότητας των ανοικτών πλαισίων στο κύριο παράθυρο
+Προσβάσιμο μέσω: - μενού Προβολή \> Εναλλαγή ορατότητας πλαισίων - συντόμευση πληκτρολογίου **Ctrl+Tab**
 
 ![image71](images/entries/68249b50c2813f4b204cb0305587b2850e7cd61e.gif)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Improved consistency to the user interface
-This work sponsored by the QGIS grant program on \"adding consistency to UI controls\" is now complete and merged into master. The following tasks were done as part of this work:
-- All API regarding **transparency/opacity/alpha** was standardised to **setOpacity()** and **opacity()**. The methods take a double value between 0 (transparent) and 1 (opaque), keeping consistency with the Qt API.
-- A **new widget QgsOpacityWidget** was created, and is now used everywhere through the UI where opacity is set. This ensures consistent behavior and look for opacity controls everywhere.
-- **Rotation** has been standardised in the API and UI, so now rotation is always applied clockwise. All rotation widgets have been updated so they accept values from -360 to 360.
-- 2.x Projects with labeling using rotation and data defined rotation are transparently **upgraded** upon opening in 3.0
-- Scale APIs have been made consistent throughout the QGIS API. **The confusing mix of scale denominators vs real scales has been removed**, with everything now operating on scale denominators. The behaviour of all scale range calls is standardised with a common meaning for min/max scales (and explicit api documentation regarding this)
-- All scale controls now use the standard scale widgets for consistency across the UI
-- Labeling now uses the same definition for min/max scale as the rest of the UI, and existing projects are transparently upgraded on opening in 3.0.
-- Fixed most outstanding bugs relating to scale usage, including bugs breaking the rule based scale limits
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Βελτιωμένη συνέπεια στο περιβάλλον χρήστη
+Η εργασία που χρηματοδοτήθηκε από το πρόγραμμα επιχορηγήσεων QGIS με θέμα «προσθήκη συνέπειας στα στοιχεία ελέγχου του περιβάλλοντος χρήστη» ολοκληρώθηκε και συγχωνεύτηκε στο master. Στο πλαίσιο αυτής της εργασίας έγιναν τα εξής:
+- Όλο το API που αφορά τη **διαφάνεια/αδιαφάνεια/άλφα** τυποποιήθηκε σε **setOpacity()** και **opacity()**. Οι μέθοδοι δέχονται τιμή double μεταξύ 0 (διαφανές) και 1 (αδιαφανές), διατηρώντας συνέπεια με το API της Qt.
+- Δημιουργήθηκε ένα **νέο widget QgsOpacityWidget**, το οποίο χρησιμοποιείται πλέον παντού στο περιβάλλον χρήστη όπου ορίζεται η αδιαφάνεια. Έτσι διασφαλίζεται συνεπής συμπεριφορά και εμφάνιση των στοιχείων ελέγχου αδιαφάνειας παντού.
+- Η **περιστροφή** τυποποιήθηκε στο API και στο περιβάλλον χρήστη, ώστε πλέον να εφαρμόζεται πάντα δεξιόστροφα. Όλα τα widget περιστροφής ενημερώθηκαν ώστε να δέχονται τιμές από -360 έως 360.
+- Τα έργα 2.x με ετικετοποίηση που χρησιμοποιεί περιστροφή και περιστροφή καθοριζόμενη από δεδομένα **αναβαθμίζονται** αυτόματα κατά το άνοιγμά τους σε 3.0
+- Τα API κλίμακας έχουν γίνει συνεπή σε όλο το API του QGIS. **Έχει αφαιρεθεί η μπερδεμένη ανάμειξη παρονομαστών κλίμακας και πραγματικών κλιμάκων**, με τα πάντα πλέον να λειτουργούν με παρονομαστές κλίμακας. Η συμπεριφορά όλων των κλήσεων εύρους κλίμακας τυποποιήθηκε με κοινή σημασία για τις ελάχιστες/μέγιστες κλίμακες (και ρητή τεκμηρίωση API σχετικά με αυτό)
+- Όλα τα στοιχεία ελέγχου κλίμακας χρησιμοποιούν πλέον τα τυπικά widget κλίμακας για συνέπεια σε όλο το περιβάλλον χρήστη
+- Η ετικετοποίηση χρησιμοποιεί πλέον τον ίδιο ορισμό για την ελάχιστη/μέγιστη κλίμακα με το υπόλοιπο περιβάλλον χρήστη, και τα υπάρχοντα έργα αναβαθμίζονται αυτόματα κατά το άνοιγμά τους σε 3.0.
+- Διορθώθηκαν τα περισσότερα εκκρεμή σφάλματα που σχετίζονται με τη χρήση κλίμακας, συμπεριλαμβανομένων σφαλμάτων που παραβίαζαν τα όρια κλίμακας βάσει κανόνων
 
-Thanks to the QGIS PSC and project donors for sponsoring this work and allowing it to proceed!
+Ευχαριστούμε το PSC του QGIS και τους δωρητές του έργου για τη χρηματοδότηση αυτής της εργασίας και τη δυνατότητα να προχωρήσει!
 
-This feature was funded by QGIS Sponsors and Donors
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τους Χορηγούς και Δωρητές του QGIS
 
-This feature was developed by [Nyall Dawson](https://north-road.com)
-### Feature: Open layers in a single group
-If you try to open many sublayers, you can now open them all within a same group in the legend.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson](https://north-road.com)
+### Δυνατότητα: Άνοιγμα επιπέδων σε μία μόνο ομάδα
+Αν προσπαθείτε να ανοίξετε πολλά υποεπίπεδα, πλέον μπορείτε να τα ανοίξετε όλα μέσα στην ίδια ομάδα στο υπόμνημα.
 
 ![image72](images/entries/a64155774fee81370dfb5a786cf7386bffb7a089.png.400x300_q85_crop.webp)
 
-This feature was funded by [Kartoza](http://www.kartoza.com)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την [Kartoza](http://www.kartoza.com)
 
-This feature was developed by [Etienne Trimaille](https://github.com/Gustry)
-## 3D Features
-### Feature: 3D map view and terrain generation
-We have a brand new native 3D map view in QGIS! The 3D map view displays 2D map (rendered from project layers) on top terrain. By default the terrain is a flat plane, but it is possible to use raster layers with digital elevation model as the source of height data.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Etienne Trimaille](https://github.com/Gustry)
+## Δυνατότητες 3D
+### Δυνατότητα: προβολή χάρτη 3D και δημιουργία αναγλύφου
+Το QGIS διαθέτει πλέον μια εντελώς νέα, ενσωματωμένη προβολή χάρτη 3D! Η προβολή χάρτη 3D εμφανίζει χάρτη 2D (που αποδίδεται από τα επίπεδα του έργου) πάνω στο ανάγλυφο. Από προεπιλογή το ανάγλυφο είναι μια επίπεδη επιφάνεια, αλλά είναι δυνατό να χρησιμοποιηθούν επίπεδα raster με ψηφιακό μοντέλο υψομέτρου ως πηγή δεδομένων ύψους.
 
-Use menu View \> New 3D Map View to add a 3D view of the project. This will create a new dock widget with 3D map canvas. The 3D view uses the same controls like 2D map views to browse the map using mouse (drag map to move it around, mouse wheel to zoom) or keyboard arrow keys. In addition there are camera controls specific to 3D views: it is possible to rotate and tilt camera by one of the following ways:
-- by dragging the mouse with middle mouse button pressed
-- by pressing Shift and dragging the mouse with left mouse button pressed
-- by pressing Shift and using up/down/left/right keys
+Χρησιμοποιήστε το μενού Προβολή \> Νέα προβολή χάρτη 3D για να προσθέσετε μια προβολή 3D του έργου. Έτσι δημιουργείται ένα νέο dock widget με καμβά χάρτη 3D. Η προβολή 3D χρησιμοποιεί τα ίδια στοιχεία ελέγχου με τις προβολές χάρτη 2D για περιήγηση στον χάρτη με ποντίκι (σύρετε τον χάρτη για μετακίνηση, τροχός ποντικιού για ζουμ) ή τα βέλη του πληκτρολογίου. Επιπλέον, υπάρχουν στοιχεία ελέγχου κάμερας ειδικά για προβολές 3D: μπορείτε να περιστρέψετε και να γείρετε την κάμερα με έναν από τους ακόλουθους τρόπους:
+- σύροντας το ποντίκι με πατημένο το μεσαίο κουμπί του ποντικιού
+- πατώντας το Shift και σύροντας το ποντίκι με πατημένο το αριστερό κουμπί του ποντικιού
+- πατώντας το Shift και χρησιμοποιώντας τα πλήκτρα πάνω/κάτω/αριστερά/δεξιά
 
 ![image121](images/entries/86e6303419d84812266eada5327e74dbc6d507a4.jpg.400x300_q85_crop.webp)
 
-This feature was funded by [QGIS.ORG](https://qgis.org/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [QGIS.ORG](https://qgis.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: 3D renderers for map layers
-In the default configuration, map layers are rendered into 2D map images on top of the terrain. It is however possible to make better use of the 3D world by configuring 3D renderers for some map layers. With 3D renderers, the data can be displayed in 3D views as true 3D objects - this is currently supported for vector layers (all geometry types - point, line or polygon). This enables much better visualization, for example:
-- polygons with building footprints may be extruded (possibly with data-defined height) to achieve 3D look
-- points with tree point locations can be rendered with 3D symbols of trees (simple geometric shapes or existing 3D models loaded from a supported file format)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Δυνατότητα: αποδότες 3D για επίπεδα χάρτη
+Στην προεπιλεγμένη διαμόρφωση, τα επίπεδα χάρτη αποδίδονται σε δισδιάστατες εικόνες χάρτη πάνω στο ανάγλυφο. Ωστόσο, είναι δυνατό να αξιοποιηθεί καλύτερα ο τρισδιάστατος κόσμος με τη διαμόρφωση αποδοτών 3D για ορισμένα επίπεδα χάρτη. Με τους αποδότες 3D, τα δεδομένα μπορούν να εμφανίζονται σε προβολές 3D ως πραγματικά τρισδιάστατα αντικείμενα - αυτό υποστηρίζεται προς το παρόν για διανυσματικά επίπεδα (όλοι οι τύποι γεωμετρίας - σημείο, γραμμή ή πολύγωνο). Έτσι γίνεται δυνατή πολύ καλύτερη απεικόνιση, για παράδειγμα:
+- τα πολύγωνα με τα περιγράμματα κτιρίων μπορούν να εξωθηθούν (ενδεχομένως με ύψος καθοριζόμενο από δεδομένα) για τρισδιάστατη εμφάνιση
+- τα σημεία με θέσεις δέντρων μπορούν να αποδίδονται με τρισδιάστατα σύμβολα δέντρων (απλές γεωμετρικές μορφές ή υπάρχοντα τρισδιάστατα μοντέλα που φορτώνονται από υποστηριζόμενη μορφή αρχείου)
 
-To configure 3D renderers, use layer styling dock widget or the vector layer properties dialog - there is a new tab for configuration of 3D renderers.
+Για να διαμορφώσετε τους αποδότες 3D, χρησιμοποιήστε το dock widget στυλ επιπέδου ή το παράθυρο διαλόγου ιδιοτήτων του διανυσματικού επιπέδου - υπάρχει νέα καρτέλα για τη διαμόρφωση των αποδοτών 3D.
 
 ![image122](images/entries/311f1b52d068ccca9ef74f9ea1dcba259c7ed674.png.400x300_q85_crop.webp)
 
-This feature was funded by [QGIS.ORG](https://qgis.org/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [QGIS.ORG](https://qgis.org/)
 
-This feature was developed by [Martin Dobias, Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Expressions
-### Feature: New expression variables
-Adds `@project_crs` and `@project_crs_definition` variables for retrieving the current project CRS
-### Feature: new global expression variable \@qgis_locale
-Returns current locale used by QGIS. By default this is current system locale. If user enabled locale override in QGIS settings overriden locale will be returned.
+Αυτή η δυνατότητα αναπτύχθηκε από τους [Martin Dobias, Peter Petrik (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+## Εκφράσεις
+### Δυνατότητα: Νέες μεταβλητές εκφράσεων
+Προσθέτει τις μεταβλητές `@project_crs` και `@project_crs_definition` για την ανάκτηση του τρέχοντος CRS του έργου
+### Δυνατότητα: νέα καθολική μεταβλητή έκφρασης \@qgis_locale
+Επιστρέφει την τρέχουσα τοπική ρύθμιση που χρησιμοποιείται από το QGIS. Από προεπιλογή, αυτή είναι η τρέχουσα τοπική ρύθμιση του συστήματος. Αν ο χρήστης έχει ενεργοποιήσει παράκαμψη τοπικής ρύθμισης στις ρυθμίσεις του QGIS, επιστρέφεται η παρακαμψθείσα τοπική ρύθμιση.
 
 ![image63](images/entries/23e0bd2bc2cd560dad2d2a873e7d9ab98c532fb0.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: New expression variables for map settings
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Νέες μεταβλητές εκφράσεων για ρυθμίσεις χάρτη
     - map_crs, map_crs_definition: retrieves crs details for map
     - map_units: retrieves units for map (eg 'meters','degrees')
     
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New expression functions
-**Atlas expressions**
-- **atlas_layerid** and **atlas_layername**: Returns layer ID and layer name of the current layer in the atlas.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέες συναρτήσεις εκφράσεων
+**Εκφράσεις Atlas**
+- **atlas_layerid** και **atlas_layername**: Επιστρέφουν το αναγνωριστικό και το όνομα του τρέχοντος επιπέδου στο Atlas.
 
-**Aggregate expressions**
-- **array_agg(expression, group_by, filter)**: Returns an array of aggregated values from a field or expression.
+**Συγκεντρωτικές εκφράσεις**
+- **array_agg(expression, group_by, filter)**: Επιστρέφει έναν πίνακα με συγκεντρωτικές τιμές από ένα πεδίο ή μια έκφραση.
 
-**Array expressions**
+**Εκφράσεις πινάκων**
 
-New group that contains expression functions for the creation and manipulation of arrays (also known as list data structures). The order of values within the array matters, in contrary to the \'map\' data structure, where the order of key-value pairs is irrelevant and values are identified by their keys.
-- **array(value1, value2, ...)** : Returns an array containing all the values passed as parameter.
-- **array_append(array, value)**: Returns an array with the given value added at the end.
-- **array_cat(array1, array2, ...)**: Returns an array containing all the given arrays concatenated.
-- **array_contains(array, value)**: Returns true if an array contains the given value.
-- **array_distinct(array)**: Returns an array containing distinct values of the given array.
-- **array_find(array, value)**: Returns the index (0 for the first one) of a value within an array. Returns -1 if the value is not found.
-- **array_first(array)**: Returns the first value of an array.
-- **array_get(array, index)**: Returns the Nth value (0 for the first one) of an array.
-- **array_insert(array, pos, value)**: Returns an array with the given value added at the given position.
-- **array_intersect(array1, array2)**: Returns true if any element of array1 exists in array2.
-- **array_last(array)**: Returns the last value of an array.
-- **array_length(array)**: Returns the number of elements of an array.
-- **array_prepend(array, value)**: Returns an array with the given value added at the beginning.
-- **array_remove_all(array, value)**: Returns an array with all the entries of the given value removed.
-- **array_remove_at(array, pos)**: Returns an array with the given index removed.
-- **array_reverse(array)**: Returns the given array with array values in reversed order.
-- **array_slice(array, start_pos, end_pos)**: Returns a portion of the array. The slice is defined by the start_pos and end_pos arguments.
-- **array_to_string(array, delimiter, empty_value)**: Concatenates array elements into a string separated by a delimiter using and optional string for empty values.
-- **regexp_matches(string, regex, empty_value)**: Returns an array of all strings captured by capturing groups, in the order the groups themselves appear in the supplied regular expression against a string.
-- **string_to_array(string, delimiter, empty_value)**: Splits string into an array using supplied delimiter and optional string for empty values.
+Νέα ομάδα που περιέχει συναρτήσεις εκφράσεων για τη δημιουργία και τον χειρισμό πινάκων (γνωστών και ως δομές δεδομένων λίστας). Η σειρά των τιμών μέσα στον πίνακα έχει σημασία, σε αντίθεση με τη δομή δεδομένων «map», όπου η σειρά των ζευγών κλειδιού-τιμής είναι αδιάφορη και οι τιμές προσδιορίζονται από τα κλειδιά τους.
+- **array(value1, value2, ...)** : Επιστρέφει έναν πίνακα που περιέχει όλες τις τιμές που δόθηκαν ως παράμετροι.
+- **array_append(array, value)**: Επιστρέφει έναν πίνακα με τη δοθείσα τιμή προστεθειμένη στο τέλος.
+- **array_cat(array1, array2, ...)**: Επιστρέφει έναν πίνακα με τη συνένωση όλων των δοθέντων πινάκων.
+- **array_contains(array, value)**: Επιστρέφει true αν ο πίνακας περιέχει τη δοθείσα τιμή.
+- **array_distinct(array)**: Επιστρέφει έναν πίνακα με τις διακριτές τιμές του δοθέντος πίνακα.
+- **array_find(array, value)**: Επιστρέφει το ευρετήριο (0 για το πρώτο στοιχείο) μιας τιμής μέσα σε έναν πίνακα. Επιστρέφει -1 αν η τιμή δεν βρεθεί.
+- **array_first(array)**: Επιστρέφει την πρώτη τιμή ενός πίνακα.
+- **array_get(array, index)**: Επιστρέφει την N-οστή τιμή (0 για την πρώτη) ενός πίνακα.
+- **array_insert(array, pos, value)**: Επιστρέφει έναν πίνακα με τη δοθείσα τιμή προστεθειμένη στη δοθείσα θέση.
+- **array_intersect(array1, array2)**: Επιστρέφει true αν οποιοδήποτε στοιχείο του array1 υπάρχει στον array2.
+- **array_last(array)**: Επιστρέφει την τελευταία τιμή ενός πίνακα.
+- **array_length(array)**: Επιστρέφει τον αριθμό των στοιχείων ενός πίνακα.
+- **array_prepend(array, value)**: Επιστρέφει έναν πίνακα με τη δοθείσα τιμή προστεθειμένη στην αρχή.
+- **array_remove_all(array, value)**: Επιστρέφει έναν πίνακα από τον οποίο έχουν αφαιρεθεί όλα τα στοιχεία με τη δοθείσα τιμή.
+- **array_remove_at(array, pos)**: Επιστρέφει έναν πίνακα με αφαιρεμένο το στοιχείο στη δοθείσα θέση.
+- **array_reverse(array)**: Επιστρέφει τον δοθέντα πίνακα με τις τιμές σε αντίστροφη σειρά.
+- **array_slice(array, start_pos, end_pos)**: Επιστρέφει ένα τμήμα του πίνακα. Το τμήμα ορίζεται από τα ορίσματα start_pos και end_pos.
+- **array_to_string(array, delimiter, empty_value)**: Ενώνει τα στοιχεία του πίνακα σε μια συμβολοσειρά, διαχωρισμένα με ένα διαχωριστικό, χρησιμοποιώντας μια προαιρετική συμβολοσειρά για κενές τιμές.
+- **regexp_matches(string, regex, empty_value)**: Επιστρέφει έναν πίνακα με όλες τις συμβολοσειρές που συλλαμβάνονται από ομάδες σύλληψης, με τη σειρά που εμφανίζονται οι ίδιες οι ομάδες στην παρεχόμενη κανονική έκφραση κατά τον έλεγχο μιας συμβολοσειράς.
+- **string_to_array(string, delimiter, empty_value)**: Χωρίζει τη συμβολοσειρά σε πίνακα χρησιμοποιώντας το παρεχόμενο διαχωριστικό και μια προαιρετική συμβολοσειρά για κενές τιμές.
 
-**Color expressions**
-- **create_ramp(map, discrete)**: Returns a gradient ramp from a map of color strings and steps.
+**Εκφράσεις χρώματος**
+- **create_ramp(map, discrete)**: Επιστρέφει μια χρωματική διαβάθμιση από μια δομή map συμβολοσειρών χρώματος και βημάτων.
 
-**Date and Time expressions**
-- **epoch(date)**: Return the interval in milliseconds between the unix epoch and a given date value.
+**Εκφράσεις ημερομηνίας και ώρας**
+- **epoch(date)**: Επιστρέφει το διάστημα σε χιλιοστά του δευτερολέπτου μεταξύ της εποχής unix και μιας δοθείσας τιμής ημερομηνίας.
 
-**General expressions**
-- **env(name)**: Gets an environment variable and returns its content as a string. If the variable is not found, NULL will be returned.
-- **raster_statistic(layer, band, property)**: Returns statistics from a raster layer. Properties: min/max/avg/range/stdev/sum
-- **with_variable(name, value, node)**: This function sets a variable for any expression code that will be provided as 3rd argument. This is only useful for complicated expressions, where the same calculated value needs to be used in different places.
+**Γενικές εκφράσεις**
+- **env(name)**: Λαμβάνει μια μεταβλητή περιβάλλοντος και επιστρέφει το περιεχόμενό της ως συμβολοσειρά. Αν η μεταβλητή δεν βρεθεί, επιστρέφεται NULL.
+- **raster_statistic(layer, band, property)**: Επιστρέφει στατιστικά από ένα επίπεδο raster. Ιδιότητες: min/max/avg/range/stdev/sum
+- **with_variable(name, value, node)**: Αυτή η συνάρτηση ορίζει μια μεταβλητή για οποιονδήποτε κώδικα έκφρασης που θα παρεχθεί ως 3ο όρισμα. Είναι χρήσιμη μόνο σε σύνθετες εκφράσεις, όπου η ίδια υπολογισμένη τιμή πρέπει να χρησιμοποιηθεί σε διαφορετικά σημεία.
 
-**Geometry expressions**
-- **extend(geometry, start_distance, end_distance)**: Extends linestrings by a specified amount at the start and end of the line
-- **hausdorff_distance(geometry a, geometry b, densify_fraction)**: Returns the Hausdorff distance between two geometries. This is basically a measure of how similar or dissimilar 2 geometries are, with a lower distance indicating more similar geometries.
-- **inclination(inclination(point_a, point_b)**: Returns the inclination measured from the zenith (0) to the nadir (180) on point_a to point_b.
-- **make_circle(center, radius, segment)**: Creates a circular, segmentized, polygon.
-- **make_ellipse(center, semi_major_axis, semi_minor_axis, azimuth, segment)**: Creates an elliptical, segmentized, polygon.
-- **make_regular_polygon(center, radius, number_sides, circle)**: Creates a regular polygon.
-- **make_triangle()**: help still missing
-- **minimal_circle(geometry, segment)**: Returns the minimal enclosing circle of a geometry. It represents the minimum circle that encloses all geometries within the set.
-- **offset_curve(geometry, distance, segments, join, miter_limit)**: Returns a geometry formed by offsetting a linestring geometry to the side. Distances are in the Spatial Reference System of this geometry.
-- **oriented_bbox(geom)**: Returns a geometry which represents the minimal oriented bounding box of an input geometry.
-- **pole_of_inaccessibility(geometry, tolerance)**: Calculates the approximate pole of inaccessibility for a surface, which is the most distant internal point from the boundary of the surface. This function uses the \'polylabel\' algorithm (Vladimir Agafonkin, 2016), which is an iterative approach guaranteed to find the true pole of inaccessibility within a specified tolerance.
-- **simplify(geometry, tolerance)**: Simplifies a geometry by removing nodes using a distance based threshold (ie, the Douglas Peucker algorithm). The algorithm preserves large deviations in geometries and reduces the number of vertices in nearly straight segments.
-- **simplify_vw(geometry, tolerance)**: Simplifies a geometry by removing nodes using an area based threshold (the Visvalingam-Whyatt algorithm). The algorithm removes vertices which create small areas in geometries, e.g., narrow spikes or nearly straight segments.
-- **smooth(geometry, iterations, offset, min_length, max_angle)**: Smooths a geometry by adding extra nodes which round off corners in the geometry.
-- **single_sided_buffer(geometry, distance, segments, join, miter_limit)**: Returns a geometry formed by buffering out just one side of a linestring geometry. Distances are in the Spatial Reference System of this geometry.
+**Εκφράσεις γεωμετρίας**
+- **extend(geometry, start_distance, end_distance)**: Επεκτείνει τις πολυγραμμές κατά ένα καθορισμένο ποσό στην αρχή και στο τέλος της γραμμής
+- **hausdorff_distance(geometry a, geometry b, densify_fraction)**: Επιστρέφει την απόσταση Hausdorff μεταξύ δύο γεωμετριών. Βασικά, είναι ένα μέτρο του πόσο όμοιες ή διαφορετικές είναι δύο γεωμετρίες, με μικρότερη απόσταση να υποδηλώνει πιο όμοιες γεωμετρίες.
+- **inclination(inclination(point_a, point_b)**: Επιστρέφει την κλίση που μετράται από το ζενίθ (0) έως το ναδίρ (180) από το point_a στο point_b.
+- **make_circle(center, radius, segment)**: Δημιουργεί ένα κυκλικό πολύγωνο με τμηματοποίηση.
+- **make_ellipse(center, semi_major_axis, semi_minor_axis, azimuth, segment)**: Δημιουργεί ένα ελλειπτικό πολύγωνο με τμηματοποίηση.
+- **make_regular_polygon(center, radius, number_sides, circle)**: Δημιουργεί ένα κανονικό πολύγωνο.
+- **make_triangle()**: η βοήθεια λείπει ακόμη
+- **minimal_circle(geometry, segment)**: Επιστρέφει τον ελάχιστο περιέχοντα κύκλο μιας γεωμετρίας. Αναπαριστά τον μικρότερο κύκλο που περικλείει όλες τις γεωμετρίες του συνόλου.
+- **offset_curve(geometry, distance, segments, join, miter_limit)**: Επιστρέφει μια γεωμετρία που σχηματίζεται με μετατόπιση μιας γεωμετρίας πολυγραμμής στο πλάι. Οι αποστάσεις είναι στο Σύστημα Χωρικής Αναφοράς αυτής της γεωμετρίας.
+- **oriented_bbox(geom)**: Επιστρέφει μια γεωμετρία που αναπαριστά το ελάχιστο προσανατολισμένο οριοθετικό πλαίσιο μιας γεωμετρίας εισόδου.
+- **pole_of_inaccessibility(geometry, tolerance)**: Υπολογίζει το προσεγγιστικό πόλο απροσιτότητας για μια επιφάνεια, ο οποίος είναι το πιο απομακρυσμένο εσωτερικό σημείο από το όριο της επιφάνειας. Η συνάρτηση χρησιμοποιεί τον αλγόριθμο «polylabel» (Vladimir Agafonkin, 2016), ο οποίος είναι μια επαναληπτική προσέγγιση που εγγυάται την εύρεση του πραγματικού πόλου απροσιτότητας εντός καθορισμένης ανοχής.
+- **simplify(geometry, tolerance)**: Απλοποιεί μια γεωμετρία αφαιρώντας κόμβους με χρήση ορίου βασισμένου στην απόσταση (δηλ. ο αλγόριθμος Douglas Peucker). Ο αλγόριθμος διατηρεί τις μεγάλες αποκλίσεις στις γεωμετρίες και μειώνει τον αριθμό των κορυφών σε σχεδόν ευθύγραμμα τμήματα.
+- **simplify_vw(geometry, tolerance)**: Απλοποιεί μια γεωμετρία αφαιρώντας κόμβους με χρήση ορίου βασισμένου στο εμβαδόν (ο αλγόριθμος Visvalingam-Whyatt). Ο αλγόριθμος αφαιρεί κορυφές που δημιουργούν μικρά εμβαδά σε γεωμετρίες, π.χ. στενές ακίδες ή σχεδόν ευθύγραμμα τμήματα.
+- **smooth(geometry, iterations, offset, min_length, max_angle)**: Εξομαλύνει μια γεωμετρία προσθέτοντας επιπλέον κόμβους που στρογγυλεύουν τις γωνίες της γεωμετρίας.
+- **single_sided_buffer(geometry, distance, segments, join, miter_limit)**: Επιστρέφει μια γεωμετρία που σχηματίζεται με δημιουργία ζώνης μόνο στη μία πλευρά μιας γεωμετρίας πολυγραμμής. Οι αποστάσεις είναι στο Σύστημα Χωρικής Αναφοράς αυτής της γεωμετρίας.
 
-**Layer Property**
-- **crs_description** returns the CRS description of the layer.
+**Ιδιότητα επιπέδου**
+- **crs_description** επιστρέφει την περιγραφή του CRS του επιπέδου.
 
-**Map Expressions**
+**Εκφράσεις χάρτη**
 
-This group contains expression functions for the creation and manipulation of \'map\' data structures (also known as dictionary objects, key-value pairs, or associative arrays). One can assign values to given keys. The order of the key-value pairs in the map object is not relevant.
-- **map(key1, value1, key2, value2, , ...)**: Returns a map containing all the keys and values passed as pair of parameters.
-- **map_akeys(map)**: Returns all the keys of a map as an array.
-- **map_avals(map)**: Returns all the values of a map as an array.
-- **map_concat(map1, map2, ...)**: Returns a map containing all the entries of the given maps. If two maps contain the same key, the value of the second map is taken.
-- **map_delete(map, key)**: Returns a map with the given key and its corresponding value deleted.
-- **map_exist(map, key)**: Returns true if the given key exists in the map.
-- **map_get(map, key)**: Returns the value of a map, given it\'s key.
-- **map_insert(map, key, value)**: Returns a map with an added key/value.
+Αυτή η ομάδα περιέχει συναρτήσεις εκφράσεων για τη δημιουργία και τον χειρισμό δομών δεδομένων «map» (γνωστών και ως αντικείμενα λεξικού, ζεύγη κλειδιού-τιμής ή συσχετιστικοί πίνακες). Μπορεί κανείς να αντιστοιχίσει τιμές σε δοθέντα κλειδιά. Η σειρά των ζευγών κλειδιού-τιμής στο αντικείμενο map δεν έχει σημασία.
+- **map(key1, value1, key2, value2, , ...)**: Επιστρέφει μια δομή map που περιέχει όλα τα κλειδιά και τις τιμές που πέρασαν ως ζεύγη παραμέτρων.
+- **map_akeys(map)**: Επιστρέφει όλα τα κλειδιά ενός map ως πίνακα.
+- **map_avals(map)**: Επιστρέφει όλες τις τιμές ενός map ως πίνακα.
+- **map_concat(map1, map2, ...)**: Επιστρέφει μια δομή map που περιέχει όλες τις εγγραφές των δοθέντων map. Αν δύο δομές map περιέχουν το ίδιο κλειδί, χρησιμοποιείται η τιμή της δεύτερης δομής map.
+- **map_delete(map, key)**: Επιστρέφει μια δομή map με διαγραμμένο το δοθέν κλειδί και την αντίστοιχη τιμή του.
+- **map_exist(map, key)**: Επιστρέφει true αν το δοθέν κλειδί υπάρχει στη δομή map.
+- **map_get(map, key)**: Επιστρέφει την τιμή που αντιστοιχεί στο δοθέν κλειδί μιας δομής map.
+- **map_insert(map, key, value)**: Επιστρέφει μια δομή map με προστεθειμένο ένα ζεύγος κλειδιού/τιμής.
 
-**Map Layers**
+**Επίπεδα χάρτη**
 
-New group that contains a list of map layers available in the current project. Returns internal map layer ids. This is used in many other expression functions that reference map layers.
+Νέα ομάδα που περιέχει μια λίστα των επιπέδων χάρτη που είναι διαθέσιμα στο τρέχον έργο. Επιστρέφει εσωτερικά αναγνωριστικά (ids) επιπέδων χάρτη. Χρησιμοποιείται σε πολλές άλλες συναρτήσεις εκφράσεων που αναφέρονται σε επίπεδα χάρτη.
 
-**Math expressions**
-- **inclination(point_a, point_b)**: Returns the inclination measured from the zenith (0) to the nadir (180) on point_a to point_b.
+**Μαθηματικές εκφράσεις**
+- **inclination(point_a, point_b)**: Επιστρέφει την κλίση που μετράται από το ζενίθ (0) έως το ναδίρ (180) από το point_a στο point_b.
 
-**Operators**
-- **\~:** Performs a regular expression match on a string value.
+**Τελεστές**
+- **\~:** Εκτελεί έλεγχο αντιστοίχισης κανονικής έκφρασης σε μια τιμή συμβολοσειράς.
 
-**Record and Attributes Expressions**
+**Εκφράσεις εγγραφών και ιδιοτήτων**
 
-renamed from just \"Record\"
-- **get_feature_by_id(layer, feature_id)**: Returns the feature with an id on a layer.
-- **is_selected(feature, layer)**: Returns if a feature is selected. If called with no parameters checks the current feature.
-- **num_selected(layer)**: Returns the number of selected features on a given layer. By default works on the layer on which the expression is evaluated.
-- **represent_value(value, fieldName)**: Returns the configured representafftion value for a field value. It depends on the configured widget type. Often, this is useful for \'Value Map\' widgets.
-- **uuid()**: Generates a Universally Unique Identifier (UUID) for each row using the Qt QUuid::createUuid method. Each UUID is 38 characters long.
+μετονομάστηκε από το προηγούμενο «Εγγραφή»
+- **get_feature_by_id(layer, feature_id)**: Επιστρέφει το χαρακτηριστικό που έχει το δοθέν id στο επίπεδο.
+- **is_selected(feature, layer)**: Επιστρέφει αν ένα χαρακτηριστικό είναι επιλεγμένο. Αν κληθεί χωρίς παραμέτρους, ελέγχει το τρέχον χαρακτηριστικό.
+- **num_selected(layer)**: Επιστρέφει τον αριθμό των επιλεγμένων χαρακτηριστικών σε ένα δοθέν επίπεδο. Από προεπιλογή λειτουργεί στο επίπεδο στο οποίο αξιολογείται η έκφραση.
+- **represent_value(value, fieldName)**: Επιστρέφει τη διαμορφωμένη τιμή αναπαράστασης για μια τιμή πεδίου. Εξαρτάται από τον διαμορφωμένο τύπο widget. Συχνά, αυτό είναι χρήσιμο για widget «Value Map».
+- **uuid()**: Δημιουργεί ένα Καθολικά Μοναδικό Αναγνωριστικό (UUID) για κάθε γραμμή χρησιμοποιώντας τη μέθοδο Qt QUuid::createUuid. Κάθε UUID έχει μήκος 38 χαρακτήρων.
 
-**Relations**
+**Σχέσεις**
 
-New group listing all available table relations in a project. Useful for relation_aggregate functions.
+Νέα ομάδα που παραθέτει όλες τις διαθέσιμες σχέσεις πινάκων σε ένα έργο. Χρήσιμη για τις συναρτήσεις relation_aggregate.
 
-**Deprecated**
-- **\$scale**: old variable to get current map scale. Replaced by **maps_scale**
+**Απαρχαιωμένο**
+- **\$scale**: παλιά μεταβλητή για τη λήψη της τρέχουσας κλίμακας χάρτη. Αντικαταστάθηκε από **maps_scale**
 
-**Changes**
-- Change in **substr()** function
-  - support negative start value (e.g. substr(\'hello\',-2) returns \'lo\')
-  - support negative length value (e.g. substr(\'hello\',3,-1) returns \'ll\')
-  - length parameter now optional, defaults to end of string (e.g. substr(\'hello world\',7) returns \'world\')
-- **strpos()** now relies on a simple string within a string search
-- **regexp_match()** now returns pos of a matching regular expression
+**Αλλαγές**
+- Αλλαγή στη συνάρτηση **substr()**
+  - υποστήριξη αρνητικής τιμής έναρξης (π.χ. substr(\'hello\',-2) επιστρέφει \'lo\')
+  - υποστήριξη αρνητικού μήκους (π.χ. substr(\'hello\',3,-1) επιστρέφει \'ll\')
+  - η παράμετρος μήκους είναι πλέον προαιρετική και από προεπιλογή εκτείνεται έως το τέλος της συμβολοσειράς (π.χ. substr(\'hello world\',7) επιστρέφει \'world\')
+- Η **strpos()** βασίζεται πλέον σε αναζήτηση απλής συμβολοσειράς μέσα σε συμβολοσειρά
+- Η **regexp_match()** επιστρέφει πλέον τη θέση μιας αντιστοιχισμένης κανονικής έκφρασης
 
-This feature was developed by numerous developers
-### Feature: Expose \@parent variable in aggregate functions
-This makes it possible to access attributes and geometry from the parent feature when in the filter of the \"aggregate\" expression function. With this in place aggregates can be calculated per feature.
+Αυτή η δυνατότητα αναπτύχθηκε από πολυάριθμους προγραμματιστές
+### Δυνατότητα: Έκθεση της μεταβλητής \@parent στις συγκεντρωτικές συναρτήσεις
+Αυτό καθιστά δυνατή την πρόσβαση στις ιδιότητες και στη γεωμετρία του γονικού χαρακτηριστικού όταν βρίσκεστε στο φίλτρο της συνάρτησης έκφρασης «aggregate». Με αυτό, τα συγκεντρωτικά αποτελέσματα μπορούν να υπολογίζονται ανά χαρακτηριστικό.
 
     E.g. max "measurement" for each point_station per polygon_research_area.
     
-Or a default attribute value when digitizing features:
+Ή μια προεπιλεγμένη τιμή ιδιότητας κατά την ψηφιοποίηση χαρακτηριστικών:
 
 `aggregate(layer:='countries', aggregate:='max', expression:=\"code\", filter:=intersects( $geometry, geometry(@parent) ) )`
 
 ![image64](images/entries/7666e6f1fd7a95ec3e099c27c6bf9ef6b145c956.jpeg.400x300_q85_crop.webp)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](https://opengis.ch)
-### Feature: Item_variables expression function inside compositions
-This adds a new item_variables expression function when expressions are used inside a composition context.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Matthias Kuhn (OPENGIS.ch)](https://opengis.ch)
+### Δυνατότητα: Συνάρτηση έκφρασης Item_variables μέσα σε συνθέσεις
+Προσθέτει μια νέα συνάρτηση έκφρασης item_variables όταν οι εκφράσεις χρησιμοποιούνται μέσα σε περιβάλλον σύνθεσης.
 
-The function takes a single argument, the id for an item inside the composition, and returns a map of variable name to value for that item. This allows you to do things like insert text in a label fetching properties of another item in the composition, eg
+Η συνάρτηση δέχεται ένα μόνο όρισμα, το id ενός στοιχείου μέσα στη σύνθεση, και επιστρέφει μια δομή map με αντιστοίχιση ονόματος μεταβλητής σε τιμή για αυτό το στοιχείο. Αυτό σας επιτρέπει να κάνετε πράγματα όπως να εισάγετε κείμενο σε μια ετικέτα αντλώντας ιδιότητες ενός άλλου στοιχείου της σύνθεσης, π.χ.
 
-Insert scale of map into a label:
+Εισαγωγή της κλίμακας του χάρτη σε μια ετικέτα:
 
 `map_get( item_variables( 'map'),'map_scale')`
 
-Insert x coordinate of map center into a label:
+Εισαγωγή της συντεταγμένης x του κέντρου του χάρτη σε μια ετικέτα:
 
 `x(map_get( item_variables( 'map'),'map_extent_center'))`
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
 ## Τεκμηρίωση
-### Feature: Processing algorithms enhancements
-Processing algorithms have been reviewed and documented. Clicking the Help button will open the QGIS website and show the algorithm description with enhanced documentation and pictures.
+### Δυνατότητα: Βελτιώσεις αλγορίθμων του Processing
+Οι αλγόριθμοι του Processing αναθεωρήθηκαν και τεκμηριώθηκαν. Με κλικ στο κουμπί Βοήθεια ανοίγει ο ιστότοπος του QGIS και εμφανίζεται η περιγραφή του αλγορίθμου με βελτιωμένη τεκμηρίωση και εικόνες.
 
 ![image65](images/entries/ca710bbcb3e67a83217d5894ccccfcb5103b1bf4.png.400x300_q85_crop.webp)
 
-This feature was funded by QGIS Grant Proposal
+Αυτή η δυνατότητα χρηματοδοτήθηκε μέσω πρότασης επιχορήγησης του QGIS
 
-This feature was developed by [Matteo Ghetta (Faunalia), Alexander Bruy](http://www.faunalia.eu/)
+Αυτή η δυνατότητα αναπτύχθηκε από τους [Matteo Ghetta (Faunalia), Alexander Bruy](http://www.faunalia.eu/)
 ## Σύμβολα
-### Feature: Data defined symbol layer visibility
-Adds a data defined override to control a symbol layer\'s visibility. Allows users to disable drawing certain symbol layers for matching features.
+### Δυνατότητα: Ορατότητα στρώματος συμβόλου καθοριζόμενη από δεδομένα
+Προσθέτει μια παράκαμψη καθοριζόμενη από δεδομένα για τον έλεγχο της ορατότητας ενός στρώματος συμβόλου. Επιτρέπει στους χρήστες να απενεργοποιούν την απόδοση ορισμένων στρωμάτων συμβόλων για τα χαρακτηριστικά που πληρούν τα κριτήρια.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: save and restore color ramp used for singleband pseudocolor rendering
-This feature was developed by Alexander Bruy
-### Feature: Add Points and Inches to available symbol units
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: αποθήκευση και επαναφορά της χρωματικής διαβάθμισης που χρησιμοποιείται στην απόδοση ψευδοχρώματος μονής ζώνης
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Προσθήκη πόντων και ιντσών στις διαθέσιμες μονάδες συμβόλων
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New color ramp button widget
-In QGIS 3.0, handling of color ramps has gotten much better via a newly introduced color ramp button widget. Improvements include: - custom color ramp settings are remembered when projects are re-opened - color ramp inversion is implemented within the widget, enabling this action across QGIS - quick access to \"favorite\" color ramps within the widget pop-up menu - interfacing with catalogs (cpt-city and ColorBrewer) is now much more pleasant
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέο widget κουμπιού χρωματικής διαβάθμισης
+Στο QGIS 3.0, ο χειρισμός των χρωματικών διαβαθμίσεων έχει βελτιωθεί σημαντικά μέσω ενός νέου widget κουμπιού χρωματικής διαβάθμισης. Οι βελτιώσεις περιλαμβάνουν: - οι προσαρμοσμένες ρυθμίσεις χρωματικής διαβάθμισης διατηρούνται όταν τα έργα ανοίγουν ξανά - η αντιστροφή χρωματικής διαβάθμισης εφαρμόζεται μέσα στο widget, επιτρέποντας αυτή την ενέργεια σε όλο το QGIS - γρήγορη πρόσβαση στις «αγαπημένες» χρωματικές διαβαθμίσεις από το αναδυόμενο μενού του widget - η διασύνδεση με καταλόγους (cpt-city και ColorBrewer) είναι πλέον πολύ πιο ευχάριστη
 
 ![image73](images/entries/547ffa26f79435ff28198820bb0d95dc495b4f13.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Style management re-work and upgrade
-Style management has received a major upgrade. The improvements include:
-- A new favorite grouping system was added, which the symbols list widget defaults to
-- The selected tag / smartgroup in the symbols list widget now persists when switching layers (and across sessions)
-- The symbols list widget will update the tag / smartgroup combo box when users add / rename / remove categories
-- Users can now directly tag, as well as add to favorites, symbols while saving those to the style database
-- To streamline style management, groups have been removed and fully replaced by tags
-- Tags have been integrated into the import/export user interface
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Ανασχεδιασμός και αναβάθμιση της διαχείρισης στυλ
+Η διαχείριση στυλ έχει αναβαθμιστεί σημαντικά. Οι βελτιώσεις περιλαμβάνουν:
+- Προστέθηκε ένα νέο σύστημα ομαδοποίησης αγαπημένων, το οποίο χρησιμοποιείται από προεπιλογή από το widget λίστας συμβόλων
+- Η επιλεγμένη ετικέτα / έξυπνη ομάδα στο widget λίστας συμβόλων διατηρείται πλέον κατά την αλλαγή επιπέδων (και μεταξύ συνεδριών)
+- Το widget λίστας συμβόλων ενημερώνει το σύνθετο πλαίσιο ετικέτας / έξυπνης ομάδας όταν οι χρήστες προσθέτουν / μετονομάζουν / αφαιρούν κατηγορίες
+- Οι χρήστες μπορούν πλέον να προσθέτουν απευθείας ετικέτες στα σύμβολα, καθώς και να τα προσθέτουν στα αγαπημένα, κατά την αποθήκευσή τους στη βάση δεδομένων στυλ
+- Για την απλοποίηση της διαχείρισης στυλ, οι ομάδες αφαιρέθηκαν και αντικαταστάθηκαν πλήρως από ετικέτες
+- Οι ετικέτες ενσωματώθηκαν στο περιβάλλον χρήστη εισαγωγής/εξαγωγής
 
 ![image74](images/entries/bb43cc8a048018b0f54463674ebf2d11bb0abc21.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Support setting of color and transparency on multiple items for raster renderers
-It is now possible to change the color and transparency for multiple values at the same time for the singleband pseudocolor and the paletted renderers. Simply select values within the values\' list and right click to have a pop-up menu appear.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Υποστήριξη ορισμού χρώματος και διαφάνειας σε πολλαπλά στοιχεία για αποδότες raster
+Πλέον είναι δυνατό να αλλάζουν το χρώμα και η διαφάνεια για πολλαπλές τιμές ταυτόχρονα στους αποδότες ψευδοχρώματος μονής ζώνης και παλέτας. Απλώς επιλέξτε τιμές στη λίστα τιμών και κάντε δεξί κλικ για να εμφανιστεί ένα αναδυόμενο μενού.
 
 ![image75](images/entries/dc60a3f5fdc3a6568e8f3b9bf635066fcde9926d.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Show an alpha slider in color button drop down menu
-Allows quick tweaks to the color alpha
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Εμφάνιση ρυθμιστικού άλφα στο αναπτυσσόμενο μενού του κουμπιού χρώματος
+Επιτρέπει γρήγορες προσαρμογές του άλφα του χρώματος
 
 ![image76](images/entries/669437f416c6ef5c18dd87ecdfc52772e0b597c7.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Raster stretch toolbar actions support for pseudocolor renderer
-This feature was developed by Mathieu Pellerin
-### Feature: Transparency support for paletted renderer
-In QGIS 3.0, it is now possible to change the transparency value for unique values for the paletted renderer.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Υποστήριξη ενεργειών τεντώματος raster στη γραμμή εργαλείων για τον αποδότη ψευδοχρώματος
+Αυτή η δυνατότητα αναπτύχθηκε από τον Mathieu Pellerin
+### Δυνατότητα: Υποστήριξη διαφάνειας για τον αποδότη παλέτας
+Στο QGIS 3.0, πλέον είναι δυνατό να αλλάζει η τιμή διαφάνειας για μοναδικές τιμές στον αποδότη παλέτας.
 
 ![image77](images/entries/603b73fbf8ad7db9cdb43689641eb70326c11bbf.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: raster auto-stretching when updating canvas
-see <https://lists.osgeo.org/pipermail/qgis-developer/2016-September/044393.html> follow up to raster pseudocolor updated extent auto classification.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: αυτόματο τέντωμα raster κατά την ενημέρωση του καμβά
+δείτε <https://lists.osgeo.org/pipermail/qgis-developer/2016-September/044393.html> για τη συνέχεια σχετικά με την αυτόματη ταξινόμηση της ενημερωμένης έκτασης ψευδοχρώματος raster.
 
-This feature was developed by Even Rouault
-### Feature: Control over annotation contents margins
-Allows setting left/top/right/bottom margins for the contents within an annotation.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Even Rouault
+### Δυνατότητα: Έλεγχος των περιθωρίων περιεχομένου των σημειώσεων
+Επιτρέπει τον ορισμό αριστερού/πάνω/δεξιού/κάτω περιθωρίου για τα περιεχόμενα μιας σημείωσης.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Annotations can be styled using fill symbol styles
-This changes the rendering of annotation frames to use QGIS\' symbology engine, which means that all the existing fill styles can now be used to style annotation frames.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Οι σημειώσεις μπορούν να μορφοποιηθούν με στυλ συμβόλων πλήρωσης
+Αυτό αλλάζει την απόδοση των πλαισίων σημειώσεων ώστε να χρησιμοποιεί τη μηχανή συμβολολογίας του QGIS, πράγμα που σημαίνει ότι όλα τα υπάρχοντα στυλ πλήρωσης μπορούν πλέον να χρησιμοποιηθούν για τη μορφοποίηση των πλαισίων σημειώσεων.
 
-Also paint effects & data defined symbol parameters.
+Επίσης εφέ ζωγραφικής & παράμετροι συμβόλων καθοριζόμενες από δεδομένα.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Point cluster renderer
-New symbol renderer that groups nearby points into a single rendered marker symbol. Optionally, a label displays the number of features that have been aggregated into the single symbol.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Αποδότης συστάδων σημείων
+Νέος αποδότης συμβόλων που ομαδοποιεί κοντινά σημεία σε ένα μόνο αποδιδόμενο σύμβολο δείκτη. Προαιρετικά, μια ετικέτα εμφανίζει τον αριθμό των χαρακτηριστικών που έχουν συγκεντρωθεί στο μεμονωμένο σύμβολο.
 
-Additionally, some improvements have been made to the point displacement renderer, specifically:
-- points are now assigned to the group which is \"nearest\" them, rather then just assigning them first group within the search distance. In some cases this was assigning features to a more distant cluster, resulting in less predictable cluster patterns
-- individual points are now correctly shown in their own selection state
-- lots of code cleanup + documentation too.
+Επιπλέον, έγιναν ορισμένες βελτιώσεις στον αποδότη μετατόπισης σημείων, συγκεκριμένα:
+- τα σημεία αντιστοιχίζονται πλέον στην ομάδα που είναι «πλησιέστερη» σε αυτά, αντί να αντιστοιχίζονται απλώς στην πρώτη ομάδα εντός της απόστασης αναζήτησης. Σε ορισμένες περιπτώσεις, αυτό αντιστοιχίζει χαρακτηριστικά σε μια πιο απομακρυσμένη συστάδα, με αποτέλεσμα λιγότερο προβλέψιμα μοτίβα συστάδων
+- τα μεμονωμένα σημεία εμφανίζονται πλέον σωστά στη δική τους κατάσταση επιλογής
+- πολλή εκκαθάριση κώδικα + τεκμηρίωση επίσης.
 
-For developers: QgsPointDisplacementRenderer has been split into a new pure virtual QgsPointDistanceRenderer base class which handles the detection of clusters and grouping of points. The new cluster renderer reuses this base class to avoid code duplication.
+Για προγραμματιστές: το QgsPointDisplacementRenderer χωρίστηκε σε μια νέα καθαρά εικονική βασική κλάση QgsPointDistanceRenderer που χειρίζεται την ανίχνευση συστάδων και την ομαδοποίηση σημείων. Ο νέος αποδότης συστάδων επαναχρησιμοποιεί αυτή τη βασική κλάση για την αποφυγή επανάληψης κώδικα.
 
-See the crowd [funding programme](https://north-road.com/qgis-cluster-renderer-crowdfunding/) for more details.
+Δείτε το [πρόγραμμα συλλογικής χρηματοδότησης](https://north-road.com/qgis-cluster-renderer-crowdfunding/) για περισσότερες λεπτομέρειες.
 
 ![image78](images/entries/a9a26b2c7154f918f8b218c2e01f3b38f599436a.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann, Qtibia Engineering (Tudor Barascu), Karl-Magnus Jönsson, Geonesia (Nicolas Ponzo) & numerous additional anonymous backers whose generous contributions are also highly valued!
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τους Andreas Neumann, Qtibia Engineering (Tudor Barascu), Karl-Magnus Jönsson, Geonesia (Nicolas Ponzo) & πολυάριθμους επιπλέον ανώνυμους υποστηρικτές των οποίων οι γενναιόδωρες συνεισφορές εκτιμώνται επίσης ιδιαίτερα!
 
-This feature was developed by [Nyall Dawson](https://north-road.com/qgis-cluster-renderer-crowdfunding/)
-### Feature: NEW MAP COLORING ALGORITHMS IN QGIS 3.0
-see <http://nyalldawson.net/2017/02/new-map-coloring-algorithms-in-qgis-3-0/>
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson](https://north-road.com/qgis-cluster-renderer-crowdfunding/)
+### Δυνατότητα: ΝΕΟΙ ΑΛΓΟΡΙΘΜΟΙ ΧΡΩΜΑΤΙΣΜΟΥ ΧΑΡΤΗ ΣΤΟ QGIS 3.0
+δείτε <http://nyalldawson.net/2017/02/new-map-coloring-algorithms-in-qgis-3-0/>
 
 ![image79](images/entries/1a507363f0c35065d8c2751e167531b96600d700.png.400x300_q85_crop.webp)
 
-This feature was developed by Nyall Dawson
-### Feature: New \"preset\" colors color ramp option
-Allows use of a color ramp consisting of a list of selected colors. Currently there\'s no way in QGIS to classify a renderer using some list of colors you\'ve previously selected. So you can modify the colors manually after classifying, but that\'s a pain if you\'re regularly using the same color scheme. Basically, it\'s like the color brewer color ramp options but allowing users to pick their own preset list of colors to use (Because Cynthia Brewer isn\'t the only cartographic color expert!)
+Αυτή η δυνατότητα αναπτύχθηκε από τον Nyall Dawson
+### Δυνατότητα: Νέα επιλογή χρωματικής διαβάθμισης με «προκαθορισμένα» χρώματα
+Επιτρέπει τη χρήση μιας χρωματικής διαβάθμισης που αποτελείται από μια λίστα επιλεγμένων χρωμάτων. Προς το παρόν δεν υπάρχει τρόπος στο QGIS να ταξινομηθεί ένας αποδότης χρησιμοποιώντας μια λίστα χρωμάτων που έχετε επιλέξει προηγουμένως. Έτσι μπορείτε να τροποποιήσετε τα χρώματα χειροκίνητα μετά την ταξινόμηση, αλλά αυτό είναι επίπονο αν χρησιμοποιείτε τακτικά το ίδιο χρωματικό σχήμα. Βασικά, είναι όπως οι επιλογές χρωματικής διαβάθμισης color brewer, αλλά επιτρέπει στους χρήστες να επιλέξουν τη δική τους προκαθορισμένη λίστα χρωμάτων προς χρήση (Επειδή η Cynthia Brewer δεν είναι η μόνη ειδική στα χρώματα της χαρτογραφίας!)
 
 ![image80](images/entries/ea1e2fe7215ea888b9de00329e230f6b665610a6.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Allow symbol layers to be temporarily disabled
-Adds a new checkbox at the bottom of each symbol layer\'s properties which allows you to control whether the layer is enabled or not. Disabled layers are not drawn, but are saved and can be enabled at a later stage. This makes it easier to tweak symbol appearance without having to totally delete a symbol layer.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προσωρινή απενεργοποίηση στρωμάτων συμβόλων
+Προσθέτει ένα νέο πλαίσιο ελέγχου στο κάτω μέρος των ιδιοτήτων κάθε στρώματος συμβόλου, με το οποίο μπορείτε να ελέγχετε αν το στρώμα είναι ενεργοποιημένο ή όχι. Τα απενεργοποιημένα στρώματα δεν αποδίδονται, αλλά αποθηκεύονται και μπορούν να ενεργοποιηθούν αργότερα. Έτσι γίνεται ευκολότερη η προσαρμογή της εμφάνισης του συμβόλου χωρίς να χρειάζεται πλήρης διαγραφή ενός στρώματος συμβόλου.
 
 ![image81](images/entries/555204a38e13852e4717179a9981cb522244613a.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Easy styling of discrete rasters
-In QGIS 3.0, the existing raster Paletted Renderer for rasters was adapted to allow for easy styling of discrete raster layers, such as landcover or boolean rasters. Now, users can select the renamed \"Paletted/Unique Values\" renderer and click the \"Add Unique Values\" button to load all unique raster values from the layer. These are automatically assigned a color using the selected color ramp.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Εύκολη μορφοποίηση διακριτών raster
+Στο QGIS 3.0, ο υπάρχων αποδότης Paletted Renderer για raster προσαρμόστηκε ώστε να επιτρέπει την εύκολη μορφοποίηση διακριτών επιπέδων raster, όπως raster κάλυψης γης ή δυαδικά raster. Πλέον, οι χρήστες μπορούν να επιλέξουν τον μετονομασμένο αποδότη «Paletted/Unique Values» και να κάνουν κλικ στο κουμπί «Add Unique Values» για να φορτώσουν όλες τις μοναδικές τιμές raster από το επίπεδο. Στις τιμές αυτές αντιστοιχίζεται αυτόματα ένα χρώμα χρησιμοποιώντας την επιλεγμένη χρωματική διαβάθμιση.
 
-The unique value calculation is performed in a background thread to keep the UI responsive for large (or remote) raster layers. Additionally, users can manually add individual new classes as desired, and edit the associated pixel value for any existing class. Deleting multiple classes at once is also supported, as well as changing the color, transparency and labels for multiple classes at once.
+Ο υπολογισμός των μοναδικών τιμών εκτελείται σε νήμα παρασκηνίου για να παραμένει το περιβάλλον χρήστη ανταποκρινόμενο για μεγάλα (ή απομακρυσμένα) επίπεδα raster. Επιπλέον, οι χρήστες μπορούν να προσθέτουν χειροκίνητα μεμονωμένες νέες κλάσεις όπως επιθυμούν και να επεξεργάζονται τη συσχετισμένη τιμή pixel για οποιαδήποτε υπάρχουσα κλάση. Υποστηρίζεται επίσης η διαγραφή πολλαπλών κλάσεων ταυτόχρονα, καθώς και η αλλαγή του χρώματος, της διαφάνειας και των ετικετών για πολλαπλές κλάσεις ταυτόχρονα.
 
-Color palettes can be loaded from a text file, with ESRI clr/GDAL/GRASS color table formats supported. Color palettes can be saved to a clr text file for sharing.
+Οι χρωματικές παλέτες μπορούν να φορτωθούν από αρχείο κειμένου, με υποστήριξη των μορφών πίνακα χρωμάτων ESRI clr/GDAL/GRASS. Οι χρωματικές παλέτες μπορούν να αποθηκευτούν σε αρχείο κειμένου clr για κοινή χρήση.
 
 ![image82](images/entries/536a7bce4d526e2d5fbeeb3189de6f60b2d79256.png.400x300_q85_crop.webp)
 
-This feature was funded by Stéphane Henriod, Satelligence (<http://satelligence.com/>), Bird\'s Eye View (<https://www.birdseyeviewgis.com/>), other anonymous backers
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τους Stéphane Henriod, Satelligence (<http://satelligence.com/>), Bird's Eye View (<https://www.birdseyeviewgis.com/>), άλλους ανώνυμους υποστηρικτές
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Labelling
-### Feature: Allow label font size in mm/pixels
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+## Ετικετοποίηση
+### Δυνατότητα: Μέγεθος γραμματοσειράς ετικετών σε mm/pixels
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Custom labelling toolbar is now always enabled
-Thanks to the awesome **auxiliary data storage** and the editable joined table, the manual label customization is now always enabled. You do not need anymore to add dedicated fields in your datasource to change labels position, rotation, or any of the possible settings for labels to activate the toolbar. **No more copy of readonly datasources and so much faster labeling !** **Be warned**, labels are **only saved along with your project file** in a .qgd sqlite database, or inside the .qgz zipped project file if you chose that format. Don\'t forget to share that .qgd file if you want to share your project file.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Η προσαρμοσμένη γραμμή εργαλείων ετικετοποίησης είναι πλέον πάντα ενεργοποιημένη
+Χάρη στην **αποθήκευση βοηθητικών δεδομένων** και στον επεξεργάσιμο συνημμένο πίνακα, η χειροκίνητη προσαρμογή ετικετών είναι πλέον πάντα ενεργοποιημένη. Δεν χρειάζεται πλέον να προσθέτετε αποκλειστικά πεδία στην πηγή δεδομένων σας για να αλλάξετε θέση, περιστροφή ή οποιαδήποτε από τις πιθανές ρυθμίσεις ετικετών ώστε να ενεργοποιηθεί η γραμμή εργαλείων. **Δεν χρειάζεται πλέον αντιγραφή πηγών δεδομένων μόνο για ανάγνωση και η ετικετοποίηση είναι πολύ πιο γρήγορη!** **Προσοχή**, οι ετικέτες **αποθηκεύονται μόνο μαζί με το αρχείο του έργου σας** σε μια βάση δεδομένων .qgd sqlite ή μέσα στο συμπιεσμένο αρχείο έργου .qgz αν επιλέξατε αυτή τη μορφή. Μην ξεχάσετε να κοινοποιήσετε το αρχείο .qgd αν θέλετε να κοινοποιήσετε το αρχείο του έργου σας.
 
-And for power users, the old way of having data defined fields in your datasource is still there. Just define them in the layer\'s properties as before!
+Και για τους έμπειρους χρήστες, ο παλιός τρόπος χρήσης πεδίων καθοριζόμενων από δεδομένα στην πηγή δεδομένων σας εξακολουθεί να υπάρχει. Απλώς ορίστε τα στις ιδιότητες του επιπέδου όπως πριν!
 
 ![image83](images/entries/546a77b230bf9b0b28bf61bb231b78cbb6bd5b5f.png.400x300_q85_crop.webp)
 
-This feature was funded by [French ministry of Ecology and Sustainable Developpement](https://www.ecologique-solidaire.gouv.fr/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [Γαλλικό υπουργείο Οικολογίας και Βιώσιμης Ανάπτυξης](https://www.ecologique-solidaire.gouv.fr/)
 
-This feature was developed by [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
+Αυτή η δυνατότητα αναπτύχθηκε από την [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
 ## Διαγράμματα
-### Feature: Data definable properties
-Add support for more data definable properties to diagrams:
+### Δυνατότητα: Ιδιότητες καθοριζόμενες από δεδομένα
+Προσθήκη υποστήριξης για περισσότερες ιδιότητες καθοριζόμενες από δεδομένα στα διαγράμματα:
 - Απόσταση 
 - Προτεραιότητα
 - ZIndex
 - IsObstacle
 - Εμφάνιση
 - AlwaysShow
-- Diagram Start Angle
+- Γωνία έναρξης διαγράμματος
 
-This feature was funded by QGIS Grant Program
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το Πρόγραμμα Επιχορηγήσεων QGIS
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
 ## Απόδοση
-### Feature: Live layer support
-QGIS 3.0 now supports live layers. These layers get re-rendered automatically at a time interval that you determine, in a clean and flicker free way. Live layers are great for tracking continuously changing data like a fleet of cars, a flock of birds that you have telemetry data for and so on.
+### Δυνατότητα: Υποστήριξη ζωντανών επιπέδων
+Το QGIS 3.0 υποστηρίζει πλέον ζωντανά επίπεδα. Αυτά τα επίπεδα επαναποδίδονται αυτόματα σε ένα χρονικό διάστημα που καθορίζετε εσείς, με καθαρό τρόπο και χωρίς τρεμόπαιγμα. Τα ζωντανά επίπεδα είναι ιδανικά για την παρακολούθηση συνεχώς μεταβαλλόμενων δεδομένων, όπως ένας στόλος αυτοκινήτων, ένα κοπάδι πουλιών για το οποίο έχετε δεδομένα τηλεμετρίας και ούτω καθεξής.
 
 ![image84](images/entries/5a9cd3df6f804b903fee30a08f7018887c1d8710.gif)
 
-This feature was developed by Kartoza & North Road
-### Feature: Trigger layer refresh or layer actions from PostgreSQL NOTIFY signal
-Following the live layer effects, this allows to trigger actions or layer refresh in QGIS only when the database notifies QGIS it should do something. It will require less ressources than refreshing on interval, and you can even code a chat application in QGIS with that :)
+Αυτή η δυνατότητα αναπτύχθηκε από τις εταιρείες Kartoza & North Road
+### Δυνατότητα: Ενεργοποίηση ανανέωσης επιπέδου ή ενεργειών επιπέδου από σήμα PostgreSQL NOTIFY
+Συνεχίζοντας τις δυνατότητες των ζωντανών επιπέδων, αυτό επιτρέπει την ενεργοποίηση ενεργειών ή ανανέωσης επιπέδου στο QGIS μόνο όταν η βάση δεδομένων ειδοποιεί το QGIS ότι πρέπει να κάνει κάτι. Απαιτεί λιγότερους πόρους από την ανανέωση σε τακτά διαστήματα, και μπορείτε ακόμη και να κωδικοποιήσετε μια εφαρμογή συνομιλίας στο QGIS με αυτό :)
 
-See <https://vimeo.com/236604742>
+Δείτε <https://vimeo.com/236604742>
 
 <http://oslandia.com/en/2017/10/07/refresh-your-maps-from-postgresql/>
 
-This feature was funded by [QGIS.org Grant application](https://qgis.org)
+Αυτή η δυνατότητα χρηματοδοτήθηκε μέσω [αίτησης επιχορήγησης QGIS.org](https://qgis.org)
 
-This feature was developed by [OSLANDIA - Vincent Mora](https://github.com/vmora)
-### Feature: Cache labeling result to avoid unnecessary redraws when refreshing canvas
-This change allows the labeling results to be cached to an image following a map render. If the cached label result image can be reused for the next render then it will be, avoiding the need to redraw all layers participating in the labeling problem and resolving the labeling solution. Basically this means that **canvas refreshes as a result of changes to any NON-LABELED layer are much faster**. (Changing a layer which is part of the labeling solution still requires all labeled layers to be completely redrawn)
+Αυτή η δυνατότητα αναπτύχθηκε από την [OSLANDIA - Vincent Mora](https://github.com/vmora)
+### Δυνατότητα: Προσωρινή αποθήκευση του αποτελέσματος ετικετοποίησης για την αποφυγή περιττών επανασχεδιάσεων κατά την ανανέωση του καμβά
+Αυτή η αλλαγή επιτρέπει την προσωρινή αποθήκευση των αποτελεσμάτων ετικετοποίησης σε μια εικόνα μετά από μια απόδοση χάρτη. Αν η εικόνα του αποθηκευμένου αποτελέσματος ετικετών μπορεί να επαναχρησιμοποιηθεί για την επόμενη απόδοση, τότε θα επαναχρησιμοποιηθεί, αποφεύγοντας την ανάγκη επανασχεδίασης όλων των επιπέδων που συμμετέχουν στο πρόβλημα ετικετοποίησης και στην επίλυση της λύσης ετικετοποίησης. Βασικά, αυτό σημαίνει ότι **η ανανέωση του καμβά ως αποτέλεσμα αλλαγών σε οποιοδήποτε ΜΗ ΕΤΙΚΕΤΟΠΟΙΗΜΕΝΟ επίπεδο είναι πολύ πιο γρήγορη**. (Η αλλαγή ενός επιπέδου που αποτελεί μέρος της λύσης ετικετοποίησης εξακολουθεί να απαιτεί πλήρη επανασχεδίαση όλων των επιπέδων με ετικέτες)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Grid renderer for points displacement
-Grid renderer for points displacement
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Αποδότης πλέγματος για μετατόπιση σημείων
+Αποδότης πλέγματος για μετατόπιση σημείων
 
 ![image85](images/entries/0247dfa555b6a80139f399b69071a2cc9bd278b3.png.400x300_q85_crop.webp)
 
-This feature was developed by [Muhammad Yarjuna Rohmat (Kartoza)](http://www.kartoza.com)
-## Digitising
-### Feature: Range vertex selection in node tool
-That feature makes it possible to select a **range of vertices** from one feature.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Muhammad Yarjuna Rohmat (Kartoza)](http://www.kartoza.com)
+## Ψηφιοποίηση
+### Δυνατότητα: Επιλογή εύρους κορυφών στο εργαλείο κόμβων
+Αυτή η δυνατότητα καθιστά δυνατή την επιλογή ενός **εύρους κορυφών** από ένα χαρακτηριστικό.
 
-It can be activated by pressing **Shift+R** - afterwards one needs to click start and final point within a feature - this will selected all vertices between the two.
+Ενεργοποιείται πατώντας **Shift+R** - στη συνέχεια πρέπει να κάνετε κλικ στο αρχικό και στο τελικό σημείο μέσα σε ένα χαρακτηριστικό - με αυτό θα επιλεγούν όλες οι κορυφές μεταξύ των δύο.
 
-The range selection can be cancelled anytime by right-click or by pressing Esc key.
+Η επιλογή εύρους μπορεί να ακυρωθεί οποτεδήποτε με δεξί κλικ ή πατώντας το πλήκτρο Esc.
 
-For closed curves (polygons), it is possible to switch to the \"longer\" way around the ring by holding **Ctrl** while clicking the final point.
+Για κλειστές καμπύλες (πολύγωνα), είναι δυνατό να ακολουθήσετε τη «μεγαλύτερη» διαδρομή γύρω από τον δακτύλιο κρατώντας πατημένο το **Ctrl** ενώ κάνετε κλικ στο τελικό σημείο.
 
 ![image86](images/entries/b44524fe2864249a334cb7d21fd1a0c1d885ff15.gif)
 
-This feature was funded by [French ministry in charge of ecology](https://www.ecologique-solidaire.gouv.fr/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [Γαλλικό υπουργείο αρμόδιο για την οικολογία](https://www.ecologique-solidaire.gouv.fr/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk)
-### Feature: Add default Z value option
-Create Geopackages/Shapefiles: Now with the option to have Z-values
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk)
+### Δυνατότητα: Προσθήκη επιλογής προεπιλεγμένης τιμής Z
+Δημιουργία Geopackages/Shapefiles: Πλέον με την επιλογή τιμών Z
 
 ![image87](images/entries/80e8c78a1b38dfde5120144fac7354e800b9daff.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Lisovenko / Paul Blottiere
-### Feature: Move feature now benefits from Advanced Digitizing
-Just move a feature using the new \"click - click ergonomy\" and use the advanced digitizing panel and shortcut to constraint angles, distances, exact XY.
+Αυτή η δυνατότητα αναπτύχθηκε από τους Alexander Lisovenko / Paul Blottiere
+### Δυνατότητα: Η μετακίνηση χαρακτηριστικού χρησιμοποιεί πλέον την προηγμένη ψηφιοποίηση
+Απλώς μετακινήστε ένα χαρακτηριστικό χρησιμοποιώντας τη νέα «εργονομία κλικ - κλικ» και χρησιμοποιήστε το πλαίσιο προηγμένης ψηφιοποίησης και τη συντόμευση για περιορισμό γωνιών, αποστάσεων και ακριβούς XY.
 
-This feature was developed by Denis Rouzaud
-### Feature: Added functionality to copy/move feature to move feature map tool
-This allow to duplicate feature and move them in one move from a selected feature
+Αυτή η δυνατότητα αναπτύχθηκε από τον Denis Rouzaud
+### Δυνατότητα: Προσθήκη λειτουργικότητας αντιγραφής/μετακίνησης χαρακτηριστικού στο εργαλείο χάρτη μετακίνησης χαρακτηριστικών
+Αυτό επιτρέπει τη δημιουργία αντιγράφου χαρακτηριστικού και τη μετακίνησή του με μία μόνο κίνηση από το επιλεγμένο χαρακτηριστικό.
 
 ![image88](images/entries/eea327329365ad80c7fc3363ad0fb455fc9d4335.png.400x300_q85_crop.webp)
 
-This feature was developed by Denis Rouzaud
-### Feature: Tracing with offset
-You can now use the trace digitising tool with an offset as shown in the accompanying image.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Denis Rouzaud
+### Δυνατότητα: Ιχνηλάτηση με μετατόπιση
+Πλέον μπορείτε να χρησιμοποιήσετε το εργαλείο ψηφιοποίησης ιχνηλάτησης με μετατόπιση, όπως φαίνεται στη συνοδευτική εικόνα.
 
 ![image89](images/entries/974604dc8908668c2d727e12975707560cffb493.gif)
 
-This feature was funded by [d.b.g. Datenbankgesellschaft mbH](http://www.datenbankgesellschaft.de/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την [d.b.g. Datenbankgesellschaft mbH](http://www.datenbankgesellschaft.de/)
 
-This feature was developed by [Martin Dobias](http://www.lutraconsulting.co.uk)
-### Feature: Overhaul of the Vertex tool
-The Node tool (now renamed to Vertex tool) has undergone a complete rework to make it more flexible. Some of the more important changes are:
-1. Instead of requiring users to first select a feature and then edit its vertices in the second step, the tool now capable of working with multiple features at the same time. It is therefore easy to select vertices from several features and move or delete them at once. If there is a need to constrain selection of vertices to just specific feature(s), it is possible to select the features with selection tool first - the vertex tool will only work with vertices from selected feature(s) in such cases.
-2. Instead of working just with the currently selected layer, the tool is now able to work with all layers that are in editing mode at the same time. Moving of features that logically belong together but are located in different layers has got much easier. Still, the current layer is respected if there are multiple choices when picking vertices.
-3. Features and their vertices get highlighted as the user moves the mouse pointer over them, giving better visual feedback.
-4. In QGIS 2.x the vertices would be moved by clicking a vertex, dragging it with the left mouse button still pressed and finally dropping them by releasing the mouse button. This behavior has been changed to \"click-click\" approach where user first clicks a vertex to pick it, then drag it without having any mouse buttons pressed and drop it by clicking again on the final destination. The arguments for this change were the following:
-5. it is easier to precisely place nodes (not having to apply force to the mouse button all the time)
-6. one does not move nodes inadvertently
-7. it is possible to cancel the operation
-8. it allows to pan the map by pressing space bar while the node is being moved
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Martin Dobias](http://www.lutraconsulting.co.uk)
+### Δυνατότητα: Πλήρης ανασχεδιασμός του εργαλείου κορυφών
+Το εργαλείο Κόμβων (πλέον μετονομασμένο σε εργαλείο Κορυφών) ανασχεδιάστηκε πλήρως για να γίνει πιο ευέλικτο. Ορισμένες από τις πιο σημαντικές αλλαγές είναι:
+1. Αντί να απαιτείται από τους χρήστες να επιλέξουν πρώτα ένα χαρακτηριστικό και στη συνέχεια να επεξεργαστούν τις κορυφές του σε δεύτερο βήμα, το εργαλείο μπορεί πλέον να λειτουργεί με πολλαπλά χαρακτηριστικά ταυτόχρονα. Έτσι είναι εύκολο να επιλέγονται κορυφές από πολλά χαρακτηριστικά και να μετακινούνται ή να διαγράφονται ταυτόχρονα. Αν χρειάζεται να περιοριστεί η επιλογή κορυφών μόνο σε συγκεκριμένο(α) χαρακτηριστικό(α), είναι δυνατό να επιλεγούν πρώτα τα χαρακτηριστικά με το εργαλείο επιλογής - σε τέτοιες περιπτώσεις το εργαλείο κορυφών θα λειτουργεί μόνο με κορυφές των επιλεγμένων χαρακτηριστικών.
+2. Αντί να λειτουργεί μόνο με το τρέχον επιλεγμένο επίπεδο, το εργαλείο μπορεί πλέον να λειτουργεί ταυτόχρονα με όλα τα επίπεδα που βρίσκονται σε λειτουργία επεξεργασίας. Η μετακίνηση χαρακτηριστικών που λογικά ανήκουν μαζί αλλά βρίσκονται σε διαφορετικά επίπεδα έχει γίνει πολύ ευκολότερη. Ωστόσο, το τρέχον επίπεδο λαμβάνεται υπόψη όταν υπάρχουν πολλαπλές επιλογές κατά την επιλογή κορυφών.
+3. Τα χαρακτηριστικά και οι κορυφές τους επισημαίνονται καθώς ο χρήστης μετακινεί τον δείκτη του ποντικιού πάνω τους, παρέχοντας καλύτερη οπτική ανατροφοδότηση.
+4. Στο QGIS 2.x οι κορυφές μετακινούνταν με κλικ σε μια κορυφή, σύρσιμο με το αριστερό κουμπί του ποντικιού πατημένο και τελικά άφημα με την απελευθέρωση του κουμπιού. Αυτή η συμπεριφορά άλλαξε σε προσέγγιση «κλικ-κλικ» όπου ο χρήστης πρώτα κάνει κλικ σε μια κορυφή για να την επιλέξει, μετά τη σύρει χωρίς να έχει πατημένο κανένα κουμπί του ποντικιού και την αφήνει κάνοντας ξανά κλικ στον τελικό προορισμό. Τα επιχειρήματα για αυτή την αλλαγή ήταν τα εξής:
+5. είναι ευκολότερη η ακριβής τοποθέτηση κόμβων (χωρίς να χρειάζεται συνεχής πίεση στο κουμπί του ποντικιού)
+6. δεν μετακινούνται κόμβοι ακούσια
+7. είναι δυνατή η ακύρωση της λειτουργίας
+8. επιτρέπει τη μετατόπιση του χάρτη πατώντας το πλήκτρο διαστήματος ενώ ο κόμβος μετακινείται
 
-See <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/69> for more information.
+Δείτε <https://github.com/qgis/QGIS-Enhancement-Proposals/issues/69> για περισσότερες πληροφορίες.
 
 ![image90](images/entries/c2761555d13be6b8a1893da2bd3240dd6343c9a6.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Vertex tool: mid-point markers to add vertices
-The improved vertex tool now also displays extra markers on the mid-point of line segments of features. Clicking such marker results in addition of a new vertex. The existing way of adding vertices by double-clicking segments has been kept.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Δυνατότητα: Εργαλείο κορυφών: δείκτες μέσου σημείου για προσθήκη κορυφών
+Το βελτιωμένο εργαλείο κορυφών εμφανίζει πλέον επίσης επιπλέον δείκτες στο μέσο των γραμμικών τμημάτων των χαρακτηριστικών. Με κλικ σε τέτοιο δείκτη προστίθεται μια νέα κορυφή. Ο υπάρχων τρόπος προσθήκης κορυφών με διπλό κλικ σε τμήματα έχει διατηρηθεί.
 
 ![image91](images/entries/b47f105d5ea3ecf5176a8296cc386c65bce21da7.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Vertex tool: continue line
-When editing linestring geometries with the vertex tool, moving the mouse towards the first or the last vertex will display an extra marker just next to the endpoint. Clicking the marker will add a vertex at the end of the geometry.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Δυνατότητα: Εργαλείο κορυφών: συνέχεια γραμμής
+Κατά την επεξεργασία γεωμετριών πολυγραμμής με το εργαλείο κορυφών, η μετακίνηση του ποντικιού προς την πρώτη ή την τελευταία κορυφή εμφανίζει έναν επιπλέον δείκτη ακριβώς δίπλα στο τελικό σημείο. Με κλικ στον δείκτη προστίθεται μια κορυφή στο τέλος της γεωμετρίας.
 
 ![image92](images/entries/b355e0701d6b395d25a965cc7d31b9f8acce49d7.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-### Feature: Vertex tool: support for advanced digitizing panel
-The advanced digitizing panel now works also with the vertex tool - it is possible to enter coordinates of new or existing vertices in the panel just like in other digitizing map tools.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+### Δυνατότητα: Εργαλείο κορυφών: υποστήριξη για το πλαίσιο προηγμένης ψηφιοποίησης
+Το πλαίσιο προηγμένης ψηφιοποίησης λειτουργεί πλέον και με το εργαλείο κορυφών - είναι δυνατό να εισάγονται συντεταγμένες νέων ή υπαρχουσών κορυφών στο πλαίσιο όπως και σε άλλα εργαλεία χάρτη ψηφιοποίησης.
 
 ![image93](images/entries/297f18356a626066332b4c28e13ce4c94bb70166.gif)
 
-This feature was funded by [QWAT](http://qwat.org/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [QWAT](http://qwat.org/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
-## Data Management
-### Feature: Pan to current feature in attribute table
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Martin Dobias (Lutra Consulting)](https://www.lutraconsulting.co.uk/)
+## Διαχείριση Δεδομένων
+### Δυνατότητα: Μετατόπιση στο τρέχον χαρακτηριστικό στον πίνακα ιδιοτήτων
 ![image94](images/entries/2f488f086cb64fb0394d1848b4a41f28f80a2adf.gif)
 
-This feature was developed by Marco Hugentobler
-### Feature: Map of CRS-extent in Project properties
+Αυτή η δυνατότητα αναπτύχθηκε από τον Marco Hugentobler
+### Δυνατότητα: Χάρτης της έκτασης του CRS στις ιδιότητες του έργου
 ![image95](images/entries/d56d5d68aff5b7f10999751041490769b79e619d.png.400x300_q85_crop.webp)
-### Feature: Auxiliary Storage Support
-A new tab is available in vector layer properties to manage auxiliary storage :
+### Δυνατότητα: Υποστήριξη Βοηθητικής Αποθήκευσης
+Μια νέα καρτέλα είναι διαθέσιμη στις ιδιότητες του διανυσματικού επιπέδου για τη διαχείριση της βοηθητικής αποθήκευσης:
 
-A new action *Store data in the project* is available in the data defined menu providing an easy way to manage auxiliary data for a property :
+Μια νέα ενέργεια *Αποθήκευση δεδομένων στο έργο* είναι διαθέσιμη στο μενού καθοριζόμενων από δεδομένα, παρέχοντας έναν εύκολο τρόπο διαχείρισης βοηθητικών δεδομένων για μια ιδιότητα:
 
-Auxiliary data is stored in a sqlite database and managed thanks to the OGR data provider (instead of the spatialite provider) to keep as small as possible the database file. This database file (with extension *.qgd*) is either saved just next to the project file or directly embedded within the new *.qgz* format.
+Τα βοηθητικά δεδομένα αποθηκεύονται σε μια βάση δεδομένων sqlite και διαχειρίζονται μέσω του παρόχου δεδομένων OGR (αντί του παρόχου spatialite) ώστε το αρχείο της βάσης δεδομένων να παραμένει όσο το δυνατόν μικρότερο. Αυτό το αρχείο βάσης δεδομένων (με επέκταση *.qgd*) είτε αποθηκεύεται ακριβώς δίπλα στο αρχείο του έργου είτε ενσωματώνεται απευθείας στη νέα μορφή *.qgz*.
 
-See the original [pull request](https://github.com/qgis/QGIS/pull/5086) and this article [which explains more](http://oslandia.com/en/2017/10/17/auxiliary-storage-support-in-qgis-3/)
+Δείτε την αρχική [αίτηση ενσωμάτωσης](https://github.com/qgis/QGIS/pull/5086) και αυτό το άρθρο [που εξηγεί περισσότερα](http://oslandia.com/en/2017/10/17/auxiliary-storage-support-in-qgis-3/)
 
 ![image96](images/entries/f0fded6f5276d4b7e51b11834bad3d615e2b4f2d.png.400x300_q85_crop.webp)
 
-This feature was developed by [Paul Blottiere / Oslandia](http://oslandia.com/)
-### Feature: Metadata overhaul
-The metadata system in QGIS has been overhauled. In QGIS 3.0 we introduce our own internal, formalised metadata schema which is separate from the QGIS project file format. We introduce new API capabilities for reading and writing metadata for layers. We have separated the display of metatadata from the editing and have added a new metadata editing tool. Metadata are currently saved in the project file. It can also be saved as an XML file alongside file based layers or in a local sqlite database for remote layers (e.g. PostGIS).
+Αυτή η δυνατότητα αναπτύχθηκε από τους [Paul Blottiere / Oslandia](http://oslandia.com/)
+### Δυνατότητα: Πλήρης ανασχεδιασμός μεταδεδομένων
+Το σύστημα μεταδεδομένων του QGIS ανασχεδιάστηκε πλήρως. Στο QGIS 3.0 εισάγουμε το δικό μας εσωτερικό, τυποποιημένο σχήμα μεταδεδομένων, το οποίο είναι ξεχωριστό από τη μορφή αρχείου έργου QGIS. Εισάγουμε νέες δυνατότητες API για ανάγνωση και εγγραφή μεταδεδομένων για επίπεδα. Έχουμε διαχωρίσει την προβολή των μεταδεδομένων από την επεξεργασία και προσθέσαμε ένα νέο εργαλείο επεξεργασίας μεταδεδομένων. Τα μεταδεδομένα αποθηκεύονται προς το παρόν στο αρχείο του έργου. Μπορούν επίσης να αποθηκευτούν ως αρχείο XML δίπλα σε επίπεδα βασισμένα σε αρχεία ή σε μια τοπική βάση δεδομένων sqlite για απομακρυσμένα επίπεδα (π.χ. PostGIS).
 
-you can read more about the design considerations adopted in this work by referring to the QGIS Enhancement Proposal (QEP) - [QEP-92](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/91)
+μπορείτε να διαβάσετε περισσότερα για τις σχεδιαστικές παραδοχές που υιοθετήθηκαν σε αυτή την εργασία ανατρέχοντας στο QGIS Enhancement Proposal (QEP) - [QEP-92](https://github.com/qgis/QGIS-Enhancement-Proposals/issues/91)
 
-Please note this is the first phase in the development of a complete and standards compliant metadata infrastructure for QGIS. We are seeking further funding to implement a more complete implementation for the metadata system - see [this document](https://docs.google.com/document/d/1twE8J345Sz1rk1z34672eqlEiL2mJT4bZbuF5oRTCoM/edit?usp=sharing) for details of future planned work packages that need funding.
+Σημειώστε ότι αυτή είναι η πρώτη φάση στην ανάπτυξη μιας πλήρους και συμβατής με τα πρότυπα υποδομής μεταδεδομένων για το QGIS. Αναζητούμε πρόσθετη χρηματοδότηση για μια πιο ολοκληρωμένη υλοποίηση του συστήματος μεταδεδομένων - δείτε [αυτό το έγγραφο](https://docs.google.com/document/d/1twE8J345Sz1rk1z34672eqlEiL2mJT4bZbuF5oRTCoM/edit?usp=sharing) για λεπτομέρειες των μελλοντικών προγραμματισμένων πακέτων εργασίας που χρειάζονται χρηματοδότηση.
 
-The specification for the QGIS metadata schema is [here](https://github.com/qgis/QGIS/blob/master/resources/qgis-resource-metadata.xsd).
+Η προδιαγραφή του σχήματος μεταδεδομένων του QGIS βρίσκεται [εδώ](https://github.com/qgis/QGIS/blob/master/resources/qgis-resource-metadata.xsd).
 
-The primary funder for this work was [The WorldBank/GFDRR](https://www.gfdrr.org) with supporting funding provided by [NINA](https://www.nina.no/english).
+Η εργασία αυτή χρηματοδοτήθηκε κυρίως από [The WorldBank/GFDRR](https://www.gfdrr.org), με πρόσθετη υποστήριξη από [NINA](https://www.nina.no/english).
 
 ![image97](images/entries/a26adc99ea62733e65222769095537e3be3fb29a.png.400x300_q85_crop.webp)
 
-This feature was funded by [WorldBank/GFDRR](http://gfdrr.org)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [WorldBank/GFDRR](http://gfdrr.org)
 
-This feature was developed by [Kartoza and collaborators](http://kartoza.com)
-### Feature: Unified data source manager dialog
-A single unified dialog to handle data source management and layers loading.
+Αυτή η δυνατότητα αναπτύχθηκε από [Kartoza και συνεργάτες](http://kartoza.com)
+### Δυνατότητα: Ενοποιημένο παράθυρο διαλόγου διαχείρισης πηγών δεδομένων
+Ένα ενιαίο παράθυρο διαλόγου για τη διαχείριση πηγών δεδομένων και τη φόρτωση επιπέδων.
 
 ![image98](images/entries/3d6a40ee709ca4f18d8532291f3cbc97997f1932.gif)
 
-This feature was funded by Boundless
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την Boundless
 
-This feature was developed by [Alessandro Pasotti](https://www.itopen.it)
-### Feature: OSM Downloader tool removed
-We have removed the OSM downloader tool that was provided in 2.x releases of QGIS. We encourage you to rather use the QuickOSM plugin which has been ported to QGIS 3.0.
-## Forms and Widgets
-### Feature: Allow controlling labels for individual edit widgets
-In the drag and drop designer, a double click on an item will allow controlling if the label should be shown for each item individually.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Alessandro Pasotti](https://www.itopen.it)
+### Δυνατότητα: Αφαίρεση του εργαλείου OSM Downloader
+Αφαιρέσαμε το εργαλείο OSM downloader που παρεχόταν στις εκδόσεις 2.x του QGIS. Σας προτρέπουμε να χρησιμοποιείτε αντ' αυτού το πρόσθετο QuickOSM, το οποίο μεταφέρθηκε στο QGIS 3.0.
+## Φόρμες και widgets
+### Δυνατότητα: Έλεγχος των ετικετών για μεμονωμένα widgets επεξεργασίας
+Στον σχεδιαστή drag and drop, ένα διπλό κλικ σε ένα στοιχείο επιτρέπει τον έλεγχο του αν η ετικέτα θα εμφανίζεται για κάθε στοιχείο ξεχωριστά.
 
-This feature was developed by Matthias Kuhn
-### Feature: Allow configuring link/unlink feature buttons on relation editor widget
-This feature was developed by Matthias Kuhn
-### Feature: conditional visibility for tabs and groupboxes
-This adds a new configuration option to conditionally show or hide tabs and groupboxes in drag and drop designer forms. Configuration is done via a double click in the designer tree in the fields configuration interface. An expression can be entered to control the visibility. The expression will be re-evaluated everytime values in the form change and the tab or groupbox shown/hidden accordingly.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Matthias Kuhn
+### Δυνατότητα: Διαμόρφωση των κουμπιών σύνδεσης/αποσύνδεσης χαρακτηριστικού στο widget επεξεργασίας σχέσεων
+Αυτή η δυνατότητα αναπτύχθηκε από τον Matthias Kuhn
+### Δυνατότητα: συνθηματική ορατότητα για καρτέλες και πλαίσια ομάδων
+Αυτό προσθέτει μια νέα επιλογή διαμόρφωσης για συνθηματική εμφάνιση ή απόκρυψη καρτελών και πλαισίων ομάδων σε φόρμες του σχεδιαστή drag and drop. Η διαμόρφωση γίνεται με διπλό κλικ στο δέντρο του σχεδιαστή στο περιβάλλον διαμόρφωσης πεδίων. Μπορεί να εισαχθεί μια έκφραση για τον έλεγχο της ορατότητας. Η έκφραση επαναξιολογείται κάθε φορά που αλλάζουν τιμές στη φόρμα και η καρτέλα ή το πλαίσιο ομάδας εμφανίζεται/αποκρύπτεται ανάλογα.
 
-This feature was developed by Matthias Kuhn
-### Feature: Smarter default edit widgets with plugins to pick them
-Now the widgets can give a score on how well they could handle the type of a field. Leading to better default widgets.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Matthias Kuhn
+### Δυνατότητα: Εξυπνότερα προεπιλεγμένα widget επεξεργασίας με πρόσθετα για την επιλογή τους
+Πλέον τα widget μπορούν να δίνουν μια βαθμολογία για το πόσο καλά μπορούν να χειριστούν τον τύπο ενός πεδίου. Αυτό οδηγεί σε καλύτερα προεπιλεγμένα widget.
 
-Additionally, plugins can be added to choose a widget type in function of external information. One of them uses a table in PostgreSQL, allowing to specify the widget type and configuration to use for each field.
+Επιπλέον, μπορούν να προστεθούν πρόσθετα για την επιλογή τύπου widget ανάλογα με εξωτερικές πληροφορίες. Ένα από αυτά χρησιμοποιεί έναν πίνακα στο PostgreSQL, επιτρέποντας τον καθορισμό του τύπου και της διαμόρφωσης του widget που θα χρησιμοποιηθεί για κάθε πεδίο.
 
-Automatically pick RelationReference widgets for foreign keys.
+Αυτόματη επιλογή widget RelationReference για εξωτερικά κλειδιά.
 
-This feature was developed by Patrick Valsecchi
-### Feature: Field constraints can be enforced or not
-Non-enforced constraints just show a warning to the user, but do not prevent committing the feature. Enforced constraints block users from committing non compliant features. So we have soft warnings now! Any constraints detected by the provider are always enforced.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Patrick Valsecchi
+### Δυνατότητα: Οι περιορισμοί πεδίων μπορούν να επιβάλλονται ή όχι
+Οι μη επιβαλλόμενοι περιορισμοί εμφανίζουν απλώς μια προειδοποίηση στον χρήστη, αλλά δεν εμποδίζουν την οριστικοποίηση του χαρακτηριστικού. Οι επιβαλλόμενοι περιορισμοί εμποδίζουν την οριστικοποίηση μη συμμορφούμενων χαρακτηριστικών. Έτσι έχουμε πλέον ήπιες προειδοποιήσεις! Οποιοιδήποτε περιορισμοί εντοπίζονται από τον πάροχο επιβάλλονται πάντα.
 
 ![image99](images/entries/da468dc209eb7e7da3696ee26850af6b9017312c.png.400x300_q85_crop.webp)
 
-This feature was funded by OpenGIS.ch
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το OpenGIS.ch
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add layer scoped actions
-Within the attribute table, there is a new button to trigger actions which are not based on individual features but instead on the whole layer. Normally they will perform actions based on all features or the selection.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προσθήκη ενεργειών με εμβέλεια επιπέδου
+Μέσα στον πίνακα ιδιοτήτων, υπάρχει ένα νέο κουμπί για την ενεργοποίηση ενεργειών που δεν βασίζονται σε μεμονωμένα χαρακτηριστικά αλλά σε ολόκληρο το επίπεδο. Συνήθως εκτελούν ενέργειες με βάση όλα τα χαρακτηριστικά ή την επιλογή.
 
-This feature was developed by Matthias Kuhn
-### Feature: Show field values in autocompleter in form filter mode
-The autocompleter is nicely updated in the background so that the gui remains nice and responsive, even if there\'s millions of records in the associated table.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Matthias Kuhn
+### Δυνατότητα: Εμφάνιση τιμών πεδίου στον αυτόματο συμπληρωτή σε λειτουργία φίλτρου φόρμας
+Ο αυτόματος συμπληρωτής ενημερώνεται ομαλά στο παρασκήνιο ώστε το περιβάλλον χρήστη να παραμένει ομαλό και ανταποκρινόμενο, ακόμη κι αν υπάρχουν εκατομμύρια εγγραφές στον συσχετισμένο πίνακα.
 
-It\'s now used as a search widget for text fields, so can be seen in the browser window if you set the filter to a text field, or if you launch the form based select/filter by selecting a layer and pressing F3.
+Χρησιμοποιείται πλέον ως widget αναζήτησης για πεδία κειμένου, οπότε μπορεί να φανεί στο παράθυρο του περιηγητή αν ορίσετε το φίλτρο σε πεδίο κειμένου ή αν εκκινήσετε την επιλογή/φιλτράρισμα βάσει φόρμας επιλέγοντας ένα επίπεδο και πατώντας F3.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add zoom to features and flash features shortcuts in select by form dialog
-Allows very quick navigation and identification of features which match the criteria in the form
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προσθήκη συντομεύσεων ζουμ σε χαρακτηριστικά και επισήμανσης χαρακτηριστικών στο παράθυρο διαλόγου επιλογής βάσει φόρμας
+Επιτρέπει πολύ γρήγορη πλοήγηση και αναγνώριση χαρακτηριστικών που πληρούν τα κριτήρια της φόρμας
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add between/not between to numerical fields in select by form
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προσθήκη μεταξύ/όχι μεταξύ σε αριθμητικά πεδία στην επιλογή βάσει φόρμας
 ![image100](images/entries/4bfb34794edbff35e6336c165993278e9a515644.jpeg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
 ## Υπόμνημα επιπέδου
-### Feature: Hide Deselected Layers action
-Allows you to quickly hide all deselected layers. This is very handy when you have a large project and want to quickly hide all except for a couple of layers
+### Δυνατότητα: Ενέργεια «Απόκρυψη αποεπιλεγμένων επιπέδων»
+Σας επιτρέπει να αποκρύπτετε γρήγορα όλα τα αποεπιλεγμένα επίπεδα. Είναι πολύ βολικό όταν έχετε ένα μεγάλο έργο και θέλετε να αποκρύψετε γρήγορα όλα εκτός από μερικά επίπεδα
 
 ![image101](images/entries/a8419d6027de9351afa6f8a99700509b24cc7418.png.400x300_q85_crop.webp)
 
-This feature was funded by [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Change of ergonomy of the visibility of layers inside groups
-- Checking/unchecking a group doesn\'t change the check state of its children. A node is visible if and only if it is checked and all its parents too.
-- There is no more a semi-checked state for a group
-- **Ctrl-clic** on a unchecked group will check the group and all its descendants.
-- Clic on a unchecked layer will check the lager and all its parents.
-- Ctrl-clic on a checked group will uncheck the group and all its descendants.
-- Ctrl-clic on a checked layer will uncheck the layer and all its parents.
-- Those actions are available in contextual menu items in the tree view.
-- Invisible layers because they or their parent(s) is unchecked are greyed out.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Αλλαγή της εργονομίας της ορατότητας των επιπέδων μέσα σε ομάδες
+- Η επιλογή/αποεπιλογή μιας ομάδας δεν αλλάζει την κατάσταση επιλογής των θυγατρικών της. Ένας κόμβος είναι ορατός αν και μόνο αν είναι επιλεγμένος και όλοι οι γονείς του επίσης.
+- Δεν υπάρχει πλέον κατάσταση μερικής επιλογής για μια ομάδα
+- Το **Ctrl-clic** σε μια μη επιλεγμένη ομάδα θα επιλέξει την ομάδα και όλους τους απογόνους της.
+- Ένα κλικ σε ένα μη επιλεγμένο επίπεδο θα επιλέξει το επίπεδο και όλους τους γονείς του.
+- Το Ctrl-clic σε μια επιλεγμένη ομάδα θα αποεπιλέξει την ομάδα και όλους τους απογόνους της.
+- Το Ctrl-clic σε ένα επιλεγμένο επίπεδο θα αποεπιλέξει το επίπεδο και όλους τους γονείς του.
+- Αυτές οι ενέργειες είναι διαθέσιμες σε στοιχεία του μενού περιβάλλοντος στην προβολή δέντρου.
+- Τα επίπεδα που είναι αόρατα επειδή τα ίδια ή οι γονείς τους είναι αποεπιλεγμένα εμφανίζονται με γκρι χρώμα.
 
-This feature was developed by Even Rouault
-## Map Composer
-### Feature: Control over drawing of composer table grid horizontal & vertical lines
-It is now possible to independently control horizontal and vertical line rendering of composer table items. This added flexibility expends the styling possibilities of this item directly within QGIS.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Even Rouault
+## Συνθέτης Χαρτών
+### Δυνατότητα: Έλεγχος της απόδοσης των οριζόντιων & κάθετων γραμμών του πλέγματος πίνακα συνθέτη
+Πλέον είναι δυνατό να ελέγχεται ανεξάρτητα η απόδοση οριζόντιων και κάθετων γραμμών των στοιχείων πίνακα του συνθέτη. Αυτή η πρόσθετη ευελιξία επεκτείνει τις δυνατότητες μορφοποίησης αυτού του στοιχείου απευθείας στο QGIS.
 
 ![image102](images/entries/ac1b2079c9e6c19747322d246d666df7e3c4ac0d.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Drag qpt to QGIS to create new composer from template
-This feature was funded by [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Μεταφορά qpt στο QGIS για τη δημιουργία νέου συνθέτη από πρότυπο
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την [SMEC (Surbana Jurong)](http://www.smec.com/en_au)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Allow customization of line spacing for composer legend item labels
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Allow choice of CRS for map items
-This allows the CRS for map items to differ from the canvas/project CRS. It also allows different map items to have different CRS, eg an overview map can be set to a different CRS to the main map.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προσαρμογή της απόστασης γραμμών για τις ετικέτες του στοιχείου υπομνήματος του συνθέτη
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Επιλογή CRS για στοιχεία χάρτη
+Αυτό επιτρέπει το CRS των στοιχείων χάρτη να διαφέρει από το CRS του καμβά/έργου. Επιτρέπει επίσης διαφορετικά στοιχεία χάρτη να έχουν διαφορετικό CRS, π.χ. ένας επισκοπικός χάρτης μπορεί να οριστεί σε διαφορετικό CRS από τον κύριο χάρτη.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Holding shift while drawing polyline/polygon constrains line angles
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Το πάτημα του shift κατά τη σχεδίαση πολυγραμμής/πολυγώνου περιορίζει τις γωνίες γραμμής
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: More data definable controls
-Item **frame** and **background colors** Data defined **svg colors and outline width for composer picture items** (Especially useful when the picture is showing a north arrow!) Data defined **legend titles and column count** Data defined **scalebar colors and line width**
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Περισσότερα στοιχεία ελέγχου καθοριζόμενα από δεδομένα
+**Πλαίσιο** στοιχείου και **χρώματα παρασκηνίου** καθοριζόμενα από δεδομένα **χρώματα svg και πλάτος περιγράμματος για στοιχεία εικόνας του συνθέτη** (Ιδιαίτερα χρήσιμο όταν η εικόνα εμφανίζει ένα βέλος βορρά!) Καθοριζόμενα από δεδομένα **τίτλοι υπομνήματος και πλήθος στηλών** Καθοριζόμενα από δεδομένα **χρώματα μπάρας κλίμακας και πλάτος γραμμής**
 
-This feature was funded by QGIS Grant Program
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το Πρόγραμμα Επιχορηγήσεων QGIS
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Map Composer Overhaul
-This is a major rework to how compositions are managed in the code of QGIS.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Πλήρης ανασχεδιασμός του Map Composer
+Αυτή είναι μια σημαντική αναθεώρηση του τρόπου διαχείρισης των συνθέσεων στον κώδικα του QGIS.
 
-Highlights are:
-- A new QgsLayoutManager class which is used for storage and serializing/deserializing of compositions. A QgsLayoutManager is attached to QgsProject. This allows core code to access the compositions attached to a project. All handling of compositions has been moved from app to core, making it easy for server (and other non-app based projects. QField/roam?) to access project compositions without resorting to fragile xml parsing.
-- Composer windows are created on demand and destroyed on close. This avoids the heavy requirement of creating all composer windows and widgets for every single composer item when loading projects. **It was the main reason loading projects with compositions were so slow previously**. Now, composer windows are created only when the window is opened and destroyed when the window is closed. Composer item configuration widgets are also only created on demand (when an item is selected) instead of precreating all widgets.
-- A side benefit of destroying composer windows on close is that **we now no longer suffer from a Qt bug** which blocked use of floating docks in composer windows. Now you can float the item/composition/etc panels! Much nicer for full screen working with compositions on multi-monitor setups.
-- **Reworked API for working with composers through iface**. Since composer windows don\'t exist unless they are currently open, all the iface methods for interacting with composers have been redone to make it clear that they only apply to open windows. Additionally, a simple composer interface which provides a stable API for plugins and scripts to work with composer windows has been added. Very basic for now, but in future we can extend with more hooks to allow plugins to interact with composer windows.
-- Lots of code cleanups and removal
+Τα κύρια σημεία είναι:
+- Μια νέα κλάση QgsLayoutManager που χρησιμοποιείται για την αποθήκευση και τη σειριοποίηση/αποσειριοποίηση των συνθέσεων. Ένα στιγμιότυπο της QgsLayoutManager επισυνάπτεται στο QgsProject. Αυτό επιτρέπει στον βασικό κώδικα να έχει πρόσβαση στις συνθέσεις που επισυνάπτονται σε ένα έργο. Όλος ο χειρισμός των συνθέσεων μεταφέρθηκε από το app στο core, διευκολύνοντας το server (και άλλα έργα που δεν βασίζονται σε app, όπως QField/roam) να έχει πρόσβαση στις συνθέσεις του έργου χωρίς να καταφεύγει σε εύθραυστη ανάλυση xml.
+- Τα παράθυρα του συνθέτη δημιουργούνται κατ' απαίτηση και καταστρέφονται κατά το κλείσιμο. Αυτό αποφεύγει τη βαριά απαίτηση δημιουργίας όλων των παραθύρων και widget του συνθέτη για κάθε μεμονωμένο στοιχείο συνθέτη κατά τη φόρτωση έργων. **Ήταν ο κύριος λόγος που η φόρτωση έργων με συνθέσεις ήταν τόσο αργή προηγουμένως**. Πλέον, τα παράθυρα του συνθέτη δημιουργούνται μόνο όταν ανοίγει το παράθυρο και καταστρέφονται όταν κλείνει το παράθυρο. Τα widget διαμόρφωσης στοιχείων του συνθέτη δημιουργούνται επίσης μόνο κατ' απαίτηση (όταν επιλέγεται ένα στοιχείο) αντί να προδημιουργούνται όλα τα widget.
+- Ένα επιπλέον όφελος της καταστροφής των παραθύρων του συνθέτη κατά το κλείσιμο είναι ότι **δεν υποφέρουμε πλέον από ένα σφάλμα της Qt** που εμπόδιζε τη χρήση αιωρούμενων docks στα παράθυρα του συνθέτη. Πλέον μπορείτε να κάνετε αιωρούμενα τα πλαίσια στοιχείου/σύνθεσης/κ.λπ.! Πολύ πιο ευχάριστο για εργασία πλήρους οθόνης με συνθέσεις σε ρυθμίσεις πολλαπλών οθονών.
+- **Αναθεωρημένο API για εργασία με συνθέτες μέσω iface**. Επειδή τα παράθυρα του συνθέτη δεν υπάρχουν εκτός αν είναι ανοικτά, όλες οι μέθοδοι iface για αλληλεπίδραση με συνθέτες επανασχεδιάστηκαν ώστε να είναι σαφές ότι ισχύουν μόνο για ανοικτά παράθυρα. Επιπλέον, προστέθηκε μια απλή διεπαφή συνθέτη που παρέχει ένα σταθερό API για πρόσθετα και scripts ώστε να εργάζονται με παράθυρα συνθέτη. Προς το παρόν πολύ βασική, αλλά στο μέλλον μπορεί να επεκταθεί με περισσότερα hooks ώστε τα πρόσθετα να αλληλεπιδρούν με παράθυρα συνθέτη.
+- Πολλές εκκαθαρίσεις κώδικα και αφαιρέσεις
 
-More info at <https://north-road.com/qgis-layout-and-reporting-engine-campaign/>
+Περισσότερες πληροφορίες στο <https://north-road.com/qgis-layout-and-reporting-engine-campaign/>
 
 ![image103](images/entries/fa298be4fea348f58b9bd2f4bea30f2e7f1c2ee5.png.400x300_q85_crop.webp)
 
-This feature was funded by The Swiss QGIS User Group and many more!
+Αυτή η δυνατότητα χρηματοδοτήθηκε από την Ελβετική Ομάδα Χρηστών QGIS και πολλούς ακόμη!
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Analysis Tools
-### Feature: Raster unique values count for processing
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+## Εργαλεία ανάλυσης
+### Δυνατότητα: Καταμέτρηση μοναδικών τιμών raster για το Processing
 <http://imhere-asia.com/blog/post/qgis-raster-layer-unique-values-count>
 
-This feature was developed by <http://imhere-asia.com/>
+Αυτή η δυνατότητα αναπτύχθηκε από <http://imhere-asia.com/>
 ## Επεξεργασία
-### Feature: New algorithm for offsetting lines
-This feature was funded by [North Road](https://north-road.com/)
+### Δυνατότητα: Νέος αλγόριθμος για μετατόπιση γραμμών
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New algorithm for single sided buffers
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέος αλγόριθμος για ζώνες μίας πλευράς
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add choice of simplification method to simplify
-This change allows users to choose which method to use when running the simplify geometries algorithm, with choices of the existing distance based (Douglas Peucker) algorithm, area based (Visvalingam) algorithm and snap-to-grid.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προσθήκη επιλογής μεθόδου απλοποίησης στο simplify
+Αυτή η αλλαγή επιτρέπει στους χρήστες να επιλέγουν ποια μέθοδο θα χρησιμοποιήσουν κατά την εκτέλεση του αλγορίθμου simplify geometries, με επιλογές τον υπάρχοντα αλγόριθμο βασισμένο στην απόσταση (Douglas Peucker), τον αλγόριθμο βασισμένο στο εμβαδόν (Visvalingam) και το snap-to-grid.
 
-Visvaligam in particular usually results in more cartographically pleasing simplification over the standard distance based methods.
+Το Visvaligam ιδιαίτερα δίνει συνήθως πιο χαρτογραφικά ευχάριστη απλοποίηση σε σχέση με τις τυπικές μεθόδους βασισμένες στην απόσταση.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: support for output geometry types in models
-Model child algorithm inputs are now filtered to only those which generate applicable geometry types for the input to another child algorithm
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: υποστήριξη για τύπους γεωμετρίας εξόδου σε μοντέλα
+Οι είσοδοι των θυγατρικών αλγορίθμων του μοντέλου φιλτράρονται πλέον μόνο σε εκείνες που παράγουν εφαρμόσιμους τύπους γεωμετρίας για την είσοδο σε έναν άλλο θυγατρικό αλγόριθμο
 
-This feature was developed by Alexander Bruy
-### Feature: Angle threshold for smooth algorithm
-Add option to QgsGeometry::smooth to not smooth segments shorter than a certain threshold or sharp corners with an angle exceeding a threshold
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Όριο γωνίας για τον αλγόριθμο smooth
+Προσθήκη επιλογής στο QgsGeometry::smooth ώστε να μην εξομαλύνονται τμήματα μικρότερα από ένα ορισμένο όριο ή απότομες γωνίες με γωνία που υπερβαίνει ένα όριο.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Better support for Z/M dimensions and curved geometries
-Many more algorithms now respect Z/M values and do not discard this information, and additionally many algorithms now correctly maintain curved geometries without forced segmentization of these geometries.
-### Feature: Raster analysis algorithms added to Processing
-The following algorithms were added to Processing from the Raster Analysis plugin:
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Καλύτερη υποστήριξη για διαστάσεις Z/M και καμπύλες γεωμετρίες
+Πολλοί περισσότεροι αλγόριθμοι λαμβάνουν πλέον υπόψη τις τιμές Z/M και δεν απορρίπτουν αυτές τις πληροφορίες, και επιπλέον πολλοί αλγόριθμοι διατηρούν πλέον σωστά τις καμπύλες γεωμετρίες χωρίς αναγκαστική τμηματοποίηση αυτών των γεωμετριών.
+### Δυνατότητα: Αλγόριθμοι ανάλυσης raster προστέθηκαν στο Processing
+Οι ακόλουθοι αλγόριθμοι προστέθηκαν στο Processing από το πρόσθετο Raster Analysis:
 - Όψη
 - Κλίση
 - Τραχύτητα
 - Λοφοσκιά
 - Ανάγλυφο
 
-Now these algorithms can be used in scripts, models and for batch processing.
+Πλέον αυτοί οι αλγόριθμοι μπορούν να χρησιμοποιηθούν σε scripts, μοντέλα και για μαζική επεξεργασία.
 
 ![image104](images/entries/f5980f4840b9c822e5a228ec03da59168cd9c5e9.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: New algorithm to extract specific nodes
-This algorithm allows you to extract specific nodes from geometries. Eg you can extract the first or last node in the geometry.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Νέος αλγόριθμος για εξαγωγή συγκεκριμένων κόμβων
+Αυτός ο αλγόριθμος σας επιτρέπει να εξάγετε συγκεκριμένους κόμβους από γεωμετρίες. Π.χ. μπορείτε να εξάγετε τον πρώτο ή τον τελευταίο κόμβο της γεωμετρίας.
 
-The algorithm accepts a comma separated list of node indices to extract, eg 0 = first node, 1 = second node, etc. Negative indices can be used to extract nodes from the end of the geometry. Eg -1 = last node, -2 = second last node.
+Ο αλγόριθμος δέχεται μια λίστα διαχωρισμένη με κόμματα με ευρετήρια κόμβων προς εξαγωγή, π.χ. 0 = πρώτος κόμβος, 1 = δεύτερος κόμβος, κ.λπ. Μπορούν να χρησιμοποιηθούν αρνητικά ευρετήρια για εξαγωγή κόμβων από το τέλος της γεωμετρίας. Π.χ. -1 = τελευταίος κόμβος, -2 = προτελευταίος κόμβος.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Expose zonal statistics from Zonal statistics plugin in toolbox
-This feature was developed by Alexander Bruy
-### Feature: Add a spatialite execute SQL algorithm
-This feature was developed by Mathieu Pellerin
-### Feature: New algorithm to extend lines
-Allows extending linestrings by a set distance at the start and end of the line
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Έκθεση ζωνικών στατιστικών από το πρόσθετο Zonal statistics στην εργαλειοθήκη
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Προσθήκη αλγορίθμου εκτέλεσης SQL σε spatialite
+Αυτή η δυνατότητα αναπτύχθηκε από τον Mathieu Pellerin
+### Δυνατότητα: Νέος αλγόριθμος για επέκταση γραμμών
+Επιτρέπει την επέκταση πολυγραμμών κατά μια καθορισμένη απόσταση στην αρχή και στο τέλος της γραμμής
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New extract by expression algorithm
-Filters an input layer by expression
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέος αλγόριθμος εξαγωγής βάσει έκφρασης
+Φιλτράρει ένα επίπεδο εισόδου βάσει έκφρασης
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add import into spatialite algorithm
-This feature was developed by Mathieu Pellerin
-### Feature: Interpolation algorithms
-Expose IDW and TIN interpolation from Interpolation plugin in toolbox
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προσθήκη αλγορίθμου εισαγωγής σε spatialite
+Αυτή η δυνατότητα αναπτύχθηκε από τον Mathieu Pellerin
+### Δυνατότητα: Αλγόριθμοι παρεμβολής
+Έκθεση της παρεμβολής IDW και TIN από το πρόσθετο Interpolation στην εργαλειοθήκη
 
-Interpolation plugin has been removed as a result
+Το πρόσθετο Interpolation αφαιρέθηκε ως αποτέλεσμα
 
-This feature was developed by Alexander Bruy
-### Feature: New algorithm to compute geometry by expression
-This algorithm updates existing geometries (or creates new geometries) for input features by use of a QGIS expression. This allows complex geometry modifications which can utilise all the flexibility of the QGIS expression engine to manipulate and create geometries for output features.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Νέος αλγόριθμος υπολογισμού γεωμετρίας βάσει έκφρασης
+Αυτός ο αλγόριθμος ενημερώνει υπάρχουσες γεωμετρίες (ή δημιουργεί νέες γεωμετρίες) για χαρακτηριστικά εισόδου με χρήση μιας έκφρασης QGIS. Αυτό επιτρέπει σύνθετες τροποποιήσεις γεωμετρίας που μπορούν να αξιοποιήσουν όλη την ευελιξία της μηχανής εκφράσεων QGIS για τον χειρισμό και τη δημιουργία γεωμετριών για χαρακτηριστικά εξόδου.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Snap geometries to layer algorithm
-Port the Geometry Snapper plugin to processing
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Αλγόριθμος προσκόλλησης γεωμετριών σε επίπεδο
+Μεταφορά του πρόσθετου Geometry Snapper στο processing
 
-Snap geometries algorithm allows snapping to other layer types, supports point/line layers
+Ο αλγόριθμος Snap geometries επιτρέπει προσκόλληση σε άλλους τύπους επιπέδων και υποστηρίζει επίπεδα σημείων/γραμμών
 
-Snap to layer algorithm accepts a mode parameter. With a new option to prefer to snap to closest point on geometry. The old behaviour was to prefer to snap to nodes, even if a node was further from the input geometry than a segment. The new option allows you to snap geometries to the closest point, regardless of whether it\'s a node or segment.
+Ο αλγόριθμος Snap to layer δέχεται μια παράμετρο mode. Με μια νέα επιλογή προτίμησης προσκόλλησης στο πλησιέστερο σημείο της γεωμετρίας. Η παλιά συμπεριφορά προτιμούσε προσκόλληση σε κόμβους, ακόμη κι αν ένας κόμβος ήταν πιο μακριά από τη γεωμετρία εισόδου σε σχέση με ένα τμήμα. Η νέα επιλογή σας επιτρέπει να προσκολλάτε γεωμετρίες στο πλησιέστερο σημείο, ανεξάρτητα από το αν πρόκειται για κόμβο ή τμήμα.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New input type for expressions
-This adds a new input type for expression inputs. Expression inputs can be linked to a parent layer so that the builder shows the correct fields and layer variables.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέος τύπος εισόδου για εκφράσεις
+Αυτό προσθέτει έναν νέο τύπο εισόδου για εισόδους εκφράσεων. Οι είσοδοι εκφράσεων μπορούν να συνδεθούν με ένα γονικό επίπεδο ώστε το εργαλείο δημιουργίας να εμφανίζει τα σωστά πεδία και τις μεταβλητές επιπέδου.
 
-It\'s designed to be used when an algorithm specifically requires an expression, eg Select by Expression and Extract by Expression.
+Έχει σχεδιαστεί για χρήση όταν ένας αλγόριθμος απαιτεί συγκεκριμένα μια έκφραση, π.χ. Select by Expression και Extract by Expression.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: SplitWithLines
-Rename algorithm SplitLinesWithLines to SplitWithLines Accept polygon as input, too Use only selected lines to split with (if processing is set to use selection only) Issue log message if trying to split multi geometries Update help
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: SplitWithLines
+Μετονομασία του αλγορίθμου SplitLinesWithLines σε SplitWithLines Αποδοχή πολυγώνου ως εισόδου επίσης Χρήση μόνο των επιλεγμένων γραμμών για διαίρεση (αν το processing έχει οριστεί να χρησιμοποιεί μόνο επιλογή) Εμφάνιση μηνύματος καταγραφής αν επιχειρείται διαίρεση πολλαπλών γεωμετριών Ενημέρωση βοήθειας
 
-This feature was developed by Bernhard Ströbl
-### Feature: Pole of inaccessibility algorithm
-Implements a processing algorithm to calculate the pole of inaccessibility for a surface, which is the most distant internal point from the boundary of the surface. This function uses the \'polylabel\' algorithm (Vladimir Agafonkin, 2016), which is an iterative approach guaranteed to find the true pole of inaccessibility within a specified tolerance. More precise tolerances require more iterations and will take longer to calculate.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Bernhard Ströbl
+### Δυνατότητα: Αλγόριθμος πόλου απροσιτότητας
+Υλοποιεί έναν αλγόριθμο processing για τον υπολογισμό του πόλου απροσιτότητας για μια επιφάνεια, ο οποίος είναι το πιο απομακρυσμένο εσωτερικό σημείο από το όριο της επιφάνειας. Η συνάρτηση χρησιμοποιεί τον αλγόριθμο «polylabel» (Vladimir Agafonkin, 2016), ο οποίος είναι μια επαναληπτική προσέγγιση που εγγυάται την εύρεση του πραγματικού πόλου απροσιτότητας εντός καθορισμένης ανοχής. Οι πιο ακριβείς ανοχές απαιτούν περισσότερες επαναλήψεις και θα χρειαστούν περισσότερο χρόνο για τον υπολογισμό.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Extract by attribute can extract for null/notnull values
-Adds support for filtering where an attribute value is null or not null
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Η εξαγωγή βάσει ιδιότητας μπορεί να εξάγει για τιμές null/notnull
+Προσθέτει υποστήριξη για φιλτράρισμα όπου μια τιμή ιδιότητας είναι null ή not null
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Create attribute index algorithm
-Allows creation of an index on an attribute in a layer for faster attribute based filtering
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Αλγόριθμος δημιουργίας ευρετηρίου ιδιότητας
+Επιτρέπει τη δημιουργία ευρετηρίου σε μια ιδιότητα ενός επιπέδου για ταχύτερο φιλτράρισμα βάσει ιδιοτήτων
 
-Support depends on the underlying data provider for the layer
+Η υποστήριξη εξαρτάται από τον υποκείμενο πάροχο δεδομένων για το επίπεδο
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New \'drop geometries\' algorithm
-Simply removes any geometries from an input layer and returns the features with attributes only
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέος αλγόριθμος «drop geometries»
+Αφαιρεί απλώς οποιεσδήποτε γεωμετρίες από ένα επίπεδο εισόδου και επιστρέφει τα χαρακτηριστικά μόνο με ιδιότητες
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New universal \'basic stats for field\' algorithm
-Replaces the existing \'Basic Stats for Numeric Fields\' and \'Basic Stats for String Fields\' algorithms and adds support for date/time/datetime fields.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέος καθολικός αλγόριθμος «basic stats for field»
+Αντικαθιστά τους υπάρχοντες αλγορίθμους «Basic Stats for Numeric Fields» και «Basic Stats for String Fields» και προσθέτει υποστήριξη για πεδία date/time/datetime.
 
-Having a single unified algorithm allows more flexible models where a field type may not be known in advance.
+Η χρήση ενός ενιαίου αλγορίθμου επιτρέπει πιο ευέλικτα μοντέλα όπου ο τύπος πεδίου μπορεί να μην είναι γνωστός εκ των προτέρων.
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Port heatmap plugin to processing algorithm
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Μεταφορά του πρόσθετου heatmap σε αλγόριθμο processing
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New algorithm to orthagonalize geometries
-Adds a new algorithm which tries to make angles in geometries either right angles or straight lines
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέος αλγόριθμος για ορθογονοποίηση γεωμετριών
+Προσθέτει έναν νέο αλγόριθμο που προσπαθεί να κάνει τις γωνίες στις γεωμετρίες είτε ορθές γωνίες είτε ευθείες γραμμές
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Network analysis algorithms
-add shortest path and service area algorithms to Processing
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Αλγόριθμοι ανάλυσης δικτύου
+προσθήκη αλγορίθμων συντομότερης διαδρομής και περιοχής εξυπηρέτησης στο Processing
 
-also allow calculating shortest path from a point to all points in a layer, or from all points in a layer to an end point. And creating service areas for all points in a layer.
+επιτρέπουν επίσης τον υπολογισμό συντομότερης διαδρομής από ένα σημείο σε όλα τα σημεία ενός επιπέδου ή από όλα τα σημεία ενός επιπέδου σε ένα τελικό σημείο. Και τη δημιουργία περιοχών εξυπηρέτησης για όλα τα σημεία ενός επιπέδου.
 
-Roadgraph plugin has been removed as a result.
+Το πρόσθετο Roadgraph αφαιρέθηκε ως αποτέλεσμα.
 
-This feature was developed by Alexander Bruy
-### Feature: Export processing models as PDF/SVG
-In addition to exporting processing models as bitmap images, it is now possible to export processing models as resolution-independent PDFs and SVGs. This allows for high-resolution export of models which can be embedded into papers and books being published.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Εξαγωγή μοντέλων processing ως PDF/SVG
+Εκτός από την εξαγωγή μοντέλων processing ως εικόνες bitmap, πλέον είναι δυνατό να εξάγονται μοντέλα processing ως αρχεία PDF και SVG ανεξάρτητα από ανάλυση. Αυτό επιτρέπει εξαγωγή μοντέλων σε υψηλή ανάλυση, τα οποία μπορούν να ενσωματωθούν σε εργασίες και βιβλία που εκδίδονται.
 
 ![image105](images/entries/0ad81df99f01b91d2421263ad35fdc4430c483e0.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: New algorithm to truncate tables
-Irretrievably deletes all features from a table\... use with caution!
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Νέος αλγόριθμος για περικοπή πινάκων
+Διαγράφει ανεπιστρεπτί όλα τα χαρακτηριστικά από έναν πίνακα\... χρησιμοποιήστε με προσοχή!
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Added 'invalid feature handling' option
-This feature was developed by Victor Olaya
-### Feature: Algorithm to fix invalid geometries using native makeValid() implementation
-This feature was developed by Alexander Bruy
-### Feature: Add search to Get Scripts and Models dialog
-This feature was developed by Alexander Bruy
-### Feature: Generic centroid algorithm
-Reworked centroid algorithm which handles non-polygon layers
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Προστέθηκε επιλογή «invalid feature handling»
+Η δυνατότητα αυτή αναπτύχθηκε από τον Victor Olaya
+### Δυνατότητα: Αλγόριθμος για διόρθωση μη έγκυρων γεωμετριών με την εγγενή υλοποίηση makeValid()
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Προσθήκη αναζήτησης στο παράθυρο διαλόγου Get Scripts and Models
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Δυνατότητα: Γενικός αλγόριθμος κεντροειδούς
+Αναθεωρημένος αλγόριθμος κεντροειδούς που χειρίζεται επίπεδα μη πολυγώνων
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Improved Extract nodes algorithm
-Extract nodes algorithm now saves node index, distance along line and angle at node
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Βελτιωμένος αλγόριθμος Extract nodes
+Ο αλγόριθμος Extract nodes αποθηκεύει πλέον το ευρετήριο κόμβου, την απόσταση κατά μήκος της γραμμής και τη γωνία στον κόμβο
 
-This feature was funded by Andreas Neumann
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τον Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: New algorithm for translating (moving) points
-Allows geometries to be shifted by a x/y displacement
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Νέος αλγόριθμος για μεταφορά (μετακίνηση) σημείων
+Επιτρέπει τη μετακίνηση γεωμετριών κατά μια απόσταση x/y
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Improved processing modeler window
-The processing modeler window has received a lot of attention for this release. Improvements include: - zoom controls in the window\'s toolbar - customization of inputs and algorithms panels\' location - panels can now float above the processing window
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Βελτιωμένο παράθυρο μοντελοποίησης processing
+Το παράθυρο μοντελοποίησης processing έλαβε μεγάλη προσοχή για αυτή την έκδοση. Οι βελτιώσεις περιλαμβάνουν: - στοιχεία ελέγχου ζουμ στη γραμμή εργαλείων του παραθύρου - προσαρμογή της θέσης των πλαισίων εισόδων και αλγορίθμων - τα πλαίσια μπορούν πλέον να αιωρούνται πάνω από το παράθυρο processing
 
 ![image106](images/entries/d7d74d9113516f51289380755f1862324c83feb5.png.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: New raster unique values report algorithm
-A new algorithm was added to processing which returns the count and area of each unique value within a given raster layer.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Νέος αλγόριθμος αναφοράς μοναδικών τιμών raster
+Προστέθηκε ένας νέος αλγόριθμος στο processing που επιστρέφει το πλήθος και το εμβαδόν κάθε μοναδικής τιμής μέσα σε ένα δοθέν επίπεδο raster.
 
 ![image107](images/entries/096af77b050265c85d7ee203c2ab4d974b8be126.jpg.400x300_q85_crop.webp)
 
-This feature was developed by [Mathieu Pellerin](http://www.imhere-asia.com/)
-### Feature: Remove TauDEM provider from core Processing
-We have removed the TauDEM provider from processing.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Mathieu Pellerin](http://www.imhere-asia.com/)
+### Δυνατότητα: Αφαίρεση του παρόχου TauDEM από τον πυρήνα του Processing
+Αφαιρέσαμε τον πάροχο TauDEM από το processing.
 
 ![image108](images/entries/c48a25965a147b866502d10771bea3e831a4d28e.jpeg.400x300_q85_crop.webp)
-### Feature: Download a file from Processing
-Download a file from Processing. Query a remote API to get a geojson
+### Δυνατότητα: Λήψη αρχείου από το Processing
+Λήψη ενός αρχείου από το Processing. Υποβολή ερωτήματος σε απομακρυσμένο API για λήψη geojson
 
-This feature was developed by [Etienne Trimaille](https://github.com/Gustry)
-### Feature: Optimised points along geometry algorithm
-Supports also polygon geometries, handles null geometries, and records the original line angle along with the distance for each point.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Etienne Trimaille](https://github.com/Gustry)
+### Δυνατότητα: Βελτιστοποιημένος αλγόριθμος σημείων κατά μήκος γεωμετρίας
+Υποστηρίζει επίσης γεωμετρίες πολυγώνων, χειρίζεται γεωμετρίες null και καταγράφει την αρχική γωνία γραμμής μαζί με την απόσταση για κάθε σημείο.
 
 ![image109](images/entries/9b24dc337e4896a8be9b0e651e32b3dc9cb11593.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τον Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Sort by expression algorithm
-This feature was funded by [DFAT/DMI](http://dfat.gov.au/pages/default.aspx)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Δυνατότητα: Αλγόριθμος ταξινόμησης βάσει έκφρασης
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [DFAT/DMI](http://dfat.gov.au/pages/default.aspx)
 
-This feature was developed by [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
-## Application and Project Options
-### Feature: New zipped project file format .qgz
-A long time ago on the developper\'s mailing list, we discussed of a container storing the xml file and other ressources. This is now possible, though it remains optional. The auxiliary storage feature takes advantage of that by storing the associated .qgd sqlite database. We hope that in next versions land support for embedding other resources like SVG, color ramps, datasources, images, etc\...
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
+## Επιλογές εφαρμογής και έργου
+### Δυνατότητα: Νέα συμπιεσμένη μορφή αρχείου έργου .qgz
+Πριν από πολύ καιρό στη λίστα αλληλογραφίας των προγραμματιστών, συζητήσαμε για ένα container που αποθηκεύει το αρχείο xml και άλλους πόρους. Αυτό είναι πλέον δυνατό, αν και παραμένει προαιρετικό. Η δυνατότητα βοηθητικής αποθήκευσης το αξιοποιεί αποθηκεύοντας τη συσχετισμένη βάση δεδομένων .qgd sqlite. Ελπίζουμε ότι στις επόμενες εκδόσεις θα προστεθεί υποστήριξη για ενσωμάτωση άλλων πόρων όπως SVG, χρωματικές διαβαθμίσεις, πηγές δεδομένων, εικόνες, κ.λπ\...
 
 ![image110](images/entries/b954811defffce51a7375ae24c640e0d1dcf88da.png.400x300_q85_crop.webp)
 
-This feature was funded by [French ministry of Ecology and Sustainable Developpement](https://www.ecologique-solidaire.gouv.fr/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το [Γαλλικό υπουργείο Οικολογίας και Βιώσιμης Ανάπτυξης](https://www.ecologique-solidaire.gouv.fr/)
 
-This feature was developed by [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
-### Feature: Add support for user profiles
-All user settings/plugins, etc are now loaded from the app data location for each platform and no longer .qgis3/2. Settings and plugins in each profile are now isolated from each other.
+Αυτή η δυνατότητα αναπτύχθηκε από την [OSLANDIA - Paul Blottiere](https://github.com/pblottiere)
+### Δυνατότητα: Προσθήκη υποστήριξης για προφίλ χρηστών
+Όλες οι ρυθμίσεις/τα πρόσθετα του χρήστη κ.λπ. φορτώνονται πλέον από τη θέση δεδομένων της εφαρμογής για κάθε πλατφόρμα και όχι πλέον από .qgis3/2. Οι ρυθμίσεις και τα πρόσθετα σε κάθε προφίλ είναι πλέον απομονωμένα μεταξύ τους.
 
-This allows for different runtime setups depending on what the user needs, e.g test, prod, demo, etc
+Αυτό επιτρέπει διαφορετικές ρυθμίσεις χρόνου εκτέλεσης ανάλογα με τις ανάγκες του χρήστη, π.χ. test, prod, demo, κ.λπ.
 
-Profile menu allows for switching between profiles or creating new ones.
+Το μενού προφίλ επιτρέπει την εναλλαγή μεταξύ προφίλ ή τη δημιουργία νέων.
 
 ![image111](images/entries/82d90b2a02b84584279b5e2b75774631a0cd4a44.jpeg.400x300_q85_crop.webp)
 
-This feature was developed by [Nathan Woodrow](https://github.com/NathanW2)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nathan Woodrow](https://github.com/NathanW2)
 ## Εξερεύνηση
-### Feature: Drag\'n\'drop layers from layer tree view to browser dock
-Makes it easy to e.g. store your temporary layers in PostGIS
+### Δυνατότητα: Μεταφορά και απόθεση επιπέδων από την προβολή δέντρου επιπέδων στο dock του περιηγητή
+Διευκολύνει για παράδειγμα την αποθήκευση των προσωρινών επιπέδων σας στο PostGIS
 
-This feature was developed by Martin Dobias
-### Feature: Standalone QGIS Browser application removed
-We have removed the standalone QGIS Browser application that shipped with QGIS 2.x. This application had poor user uptake and represented a maintenance overhead that we do not wish to continue with in the 3.0 code base.
-## Data Providers
-### Feature: New unified \'add layer\' dialog
-You can now use a single dialog to add a huge variety of data formats to QGIS.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Martin Dobias
+### Δυνατότητα: Αφαίρεση της αυτόνομης εφαρμογής QGIS Browser
+Αφαιρέσαμε την αυτόνομη εφαρμογή QGIS Browser που συνοδευόταν με το QGIS 2.x. Η εφαρμογή αυτή είχε χαμηλή αποδοχή από τους χρήστες και αντιπροσώπευε επιβάρυνση συντήρησης την οποία δεν επιθυμούμε να συνεχίσουμε στη βάση κώδικα 3.0.
+## Πάροχοι δεδομένων
+### Δυνατότητα: Νέο ενοποιημένο παράθυρο διαλόγου «add layer»
+Πλέον μπορείτε να χρησιμοποιήσετε ένα ενιαίο παράθυρο διαλόγου για να προσθέσετε μια τεράστια ποικιλία μορφών δεδομένων στο QGIS.
 
 ![image114](images/entries/d81a5fba0df198b53ef60293ade556125499e5e8.png.400x300_q85_crop.webp)
 
-This feature was developed by [Alessandro Pasotti](https://www.itopen.it)
-### Feature: GeoPackage
-- processing uses pkg by default
-- save as uses pkg by default
-- create new layer uses pkg by default
-- browser drag and drop import layers
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Alessandro Pasotti](https://www.itopen.it)
+### Δυνατότητα: GeoPackage
+- το processing χρησιμοποιεί pkg από προεπιλογή
+- η αποθήκευση ως χρησιμοποιεί pkg από προεπιλογή
+- η δημιουργία νέου επιπέδου χρησιμοποιεί pkg από προεπιλογή
+- εισαγωγή επιπέδων με μεταφορά και απόθεση στον περιηγητή
 
-This feature was developed by Alessandro Pasotti
-### Feature: Support all GDAL writable raster formats for \'Save as\' dialog on raster layers
-This feature was developed by Nyall Dawson
-### Feature: Support for Z/M geometries in gpkg, spatialite and memory layer provider
-Support for Z dimension and M values was added to QGIS\' gpkg, spatialite and memory layer provider. the option to add Z and M dimensions has also been added to the \"create new layer\" dialogs
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alessandro Pasotti
+### Δυνατότητα: Υποστήριξη όλων των εγγράψιμων μορφών raster GDAL για το παράθυρο διαλόγου «Save as» σε επίπεδα raster
+Αυτή η δυνατότητα αναπτύχθηκε από τον Nyall Dawson
+### Δυνατότητα: Υποστήριξη για γεωμετρίες Z/M σε gpkg, spatialite και πάροχο επιπέδων memory
+Προστέθηκε υποστήριξη για τη διάσταση Z και τις τιμές M στους παρόχους επιπέδων gpkg, spatialite και memory του QGIS. Προστέθηκε επίσης η επιλογή προσθήκης διαστάσεων Z και M στα παράθυρα διαλόγου «create new layer»
 
 ![image115](images/entries/63c518b689c749b106944c9d48826abba90887f0.jpg.400x300_q85_crop.webp)
 
-This feature was funded by [QWAT group, http://www.imhere-asia.com/](http://www.qwat.org)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [ομάδα QWAT, http://www.imhere-asia.com/](http://www.qwat.org)
 
-This feature was developed by Mathieu Pellerin, Alexander Bury, Paul Blottiere
-### Feature: Unique and not-null constraint handling
-Automatic detection of provider-side unique and not-null constraints implemented for postgres, spatialite, ogr provider
+Αυτή η δυνατότητα αναπτύχθηκε από τους Mathieu Pellerin, Alexander Bury, Paul Blottiere
+### Δυνατότητα: Χειρισμός περιορισμών μοναδικότητας και not-null
+Υλοποιήθηκε αυτόματος εντοπισμός από την πλευρά του παρόχου των περιορισμών μοναδικότητας και not-null για postgres, spatialite και ogr.
 
-Client side unique and not-null constraints can be set within QGIS.
+Οι περιορισμοί μοναδικότητας και not-null από την πλευρά του πελάτη μπορούν να οριστούν μέσα στο QGIS.
 
-Unique constraints are enforced in attribute form
+Οι περιορισμοί μοναδικότητας επιβάλλονται στη φόρμα ιδιοτήτων
 
-This feature was funded by OpenGIS.ch
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το OpenGIS.ch
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: GeoNode integration
-[GeoNode](http://geonode.org) is an open source geospatial content management system that makes it easy to publish geospatial data on the web. QGIS 3.0 includes new functionality that will allow you to very easily add a GeoNode instance to the browser tree and add any layers from that site to your project as WMS, WFS or XYZ. There is no need to dig around trying to figure out WMS/WFS end points, QGIS will do everything for you. When using WMS and XYZ Tiled layers, the style of the published GeoNode layer will be used.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Λειτουργία: Ενσωμάτωση GeoNode
+[GeoNode](http://geonode.org) είναι ένα σύστημα διαχείρισης γεωχωρικού περιεχομένου ανοικτού κώδικα που διευκολύνει τη δημοσίευση γεωχωρικών δεδομένων στον ιστό. Το QGIS 3.0 περιλαμβάνει νέα λειτουργικότητα που θα σας επιτρέψει να προσθέσετε πολύ εύκολα ένα στιγμιότυπο GeoNode στο δέντρο του περιηγητή και να προσθέσετε τυχόν επίπεδα από αυτόν τον ιστότοπο στο έργο σας ως WMS, WFS ή XYZ. Δεν χρειάζεται να ψάχνετε για να βρείτε τα τελικά σημεία WMS/WFS, το QGIS θα κάνει τα πάντα για εσάς. Όταν χρησιμοποιείτε επίπεδα WMS και XYZ Tiled, θα χρησιμοποιείται το στυλ του δημοσιευμένου επιπέδου GeoNode.
 
-If the GeoNode instance uses the QGIS Server backend rather than a GeoServer backed, you can copy and paste styles from the server and apply them to your local layer so that your WFS layer renders exactly as it does on the server (as shown in the animated GIF here).
+Εάν το στιγμιότυπο GeoNode χρησιμοποιεί το υπόβαθρο QGIS Server αντί για υπόβαθρο GeoServer, μπορείτε να αντιγράψετε και να επικολλήσετε στυλ από τον διακομιστή και να τα εφαρμόσετε στο τοπικό σας επίπεδο, ώστε το επίπεδο WFS σας να αποδίδεται ακριβώς όπως στον διακομιστή (όπως φαίνεται στο κινούμενο GIF εδώ).
 
-There are also python bindings so that you can add GeoServer layers to QGIS from your plugins. If you are interested in running your own GeoNode with QGIS Server backend please see [this site](https://github.com/kartoza/kartoza-rancher-catalogue/blob/master/README.md) for details on how you can do that using docker and rancher.
+Υπάρχουν επίσης συνδέσεις python ώστε να μπορείτε να προσθέσετε επίπεδα GeoServer στο QGIS από τα πρόσθετά σας. Εάν σας ενδιαφέρει να εκτελείτε το δικό σας GeoNode με υπόβαθρο QGIS Server, δείτε [αυτόν τον ιστότοπο](https://github.com/kartoza/kartoza-rancher-catalogue/blob/master/README.md) για λεπτομέρειες σχετικά με το πώς μπορείτε να το κάνετε χρησιμοποιώντας docker και rancher.
 
 ![image116](images/entries/8f23a63a25a4ad14c8a35ccf52029aa8f8c96379.gif)
 
-This feature was funded by [WorldBank/GFDRR](https://www.gfdrr.org)
+Αυτή η λειτουργία χρηματοδοτήθηκε από το [WorldBank/GFDRR](https://www.gfdrr.org)
 
-This feature was developed by [Kartoza](http://kartoza.com)
-### Feature: Detect literal default values for spatialite provider
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η λειτουργία αναπτύχθηκε από την [Kartoza](http://kartoza.com)
+### Λειτουργία: Ανίχνευση κυριολεκτικών προεπιλεγμένων τιμών για τον πάροχο spatialite
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Create attribute index support for spatialite provider
-Allows creation of attribute indexes for spatialite layers
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Λειτουργία: Υποστήριξη δημιουργίας ευρετηρίου χαρακτηριστικών για τον πάροχο spatialite
+Επιτρέπει τη δημιουργία ευρετηρίων χαρακτηριστικών για επίπεδα spatialite
 
-This feature was funded by [North Road](https://north-road.com/)
+Αυτή η δυνατότητα χρηματοδοτήθηκε από [North Road](https://north-road.com/)
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: Add support for arrays
-Supported by postgres, spatialite
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Λειτουργία: Προσθήκη υποστήριξης για πίνακες
+Υποστηρίζεται από postgres, spatialite
 
-This feature was developed by Patrick Valsecchi
-### Feature: Support for HStore in PostGIS data provider
-### Feature: Add auto-discovery of relations for PostgresQL
-This feature was developed by Patrick Valsecchi
-### Feature: Data dependencies between layers
-This allows to declare data dependencies between layers. A data dependency occurs when a data modification in a layer, not by direct user manipulation may modify data of other layers. This is the case for instance when geometry of a layer is updated by a database trigger after modification of another layer\'s geometry.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Patrick Valsecchi
+### Λειτουργία: Υποστήριξη HStore στον πάροχο δεδομένων PostGIS
+### Λειτουργία: Προσθήκη αυτόματης ανίχνευσης σχέσεων για το PostgresQL
+Αυτή η δυνατότητα αναπτύχθηκε από τον Patrick Valsecchi
+### Λειτουργία: Εξαρτήσεις δεδομένων μεταξύ επιπέδων
+Αυτό επιτρέπει τη δήλωση εξαρτήσεων δεδομένων μεταξύ επιπέδων. Μια εξάρτηση δεδομένων προκύπτει όταν μια τροποποίηση δεδομένων σε ένα επίπεδο, όχι μέσω άμεσης παρέμβασης του χρήστη, μπορεί να τροποποιήσει δεδομένα άλλων επιπέδων. Αυτό συμβαίνει για παράδειγμα όταν η γεωμετρία ενός επιπέδου ενημερώνεται από ένα έναυσμα (trigger) βάσης δεδομένων μετά την τροποποίηση της γεωμετρίας ενός άλλου επιπέδου.
 
-This feature was developed by Hugo Mercier
-### Feature: dxf export: support reprojection
-This feature was developed by Juergen E. Fischer
-### Feature: Load/save style in database for GPKG and Spatialite
-This feature was developed by Even Rouault
-### Feature: Improved handling of defaults
-Improve handling of defaults (inc provider default clauses, literal defaults, and QGIS expression defaults) and automatically handle unique value constraints on layers
+Αυτή η λειτουργία αναπτύχθηκε από τον Hugo Mercier
+### Λειτουργία: εξαγωγή dxf: υποστήριξη αναπροβολής
+Αυτή η λειτουργία αναπτύχθηκε από τον Juergen E. Fischer
+### Λειτουργία: Φόρτωση/αποθήκευση στυλ στη βάση δεδομένων για GPKG και Spatialite
+Αυτή η δυνατότητα αναπτύχθηκε από τον Even Rouault
+### Λειτουργία: Βελτιωμένος χειρισμός προεπιλογών
+Βελτίωση του χειρισμού προεπιλογών (συμπεριλαμβανομένων ρητρών προεπιλογής παρόχου, κυριολεκτικών προεπιλογών και προεπιλογών εκφράσεων QGIS) και αυτόματος χειρισμός των περιορισμών μοναδικών τιμών στα επίπεδα
 
-Any fields with unique value constraints will be guaranteed to have a value which is unique to the field.
+Τα πεδία με περιορισμούς μοναδικών τιμών θα εγγυώνται ότι έχουν μια τιμή που είναι μοναδική για το πεδίο.
 
-This also means that after certain editing operations (e.g. copy-paste, split features etc.) attributes will now be set to their default value, if applicable.
+Αυτό σημαίνει επίσης ότι μετά από ορισμένες ενέργειες επεξεργασίας (π.χ. αντιγραφή-επικόλληση, διαίρεση στοιχείων κ.λπ.) τα χαρακτηριστικά θα ορίζονται πλέον στην προεπιλεγμένη τους τιμή, όπου εφαρμόζεται.
 
-This feature was funded by Canton of Zug and the QGEP project
+Αυτή η λειτουργία χρηματοδοτήθηκε από το Καντόνι της Ζούγκ και το έργο QGEP
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
 ## QGIS Εξυπηρετητής
-### Feature: QGIS Server overhaul
-As you may know, QGIS is jumping to a new major version (yes!). Doing so was made necessary because of the need to switch to python 3, QT5, but also because we needed to break the QGIS API in several places. (<http://blog.qgis.org/2016/02/10/qgis-3-0-plans/>)
+### Λειτουργία: Ριζική ανανέωση του QGIS Server
+Όπως ίσως γνωρίζετε, το QGIS μεταβαίνει σε μια νέα κύρια έκδοση (ναι!). Αυτό κατέστη απαραίτητο λόγω της ανάγκης μετάβασης σε python 3, QT5, αλλά και επειδή έπρεπε να σπάσουμε το QGIS API σε πολλά σημεία. (<http://blog.qgis.org/2016/02/10/qgis-3-0-plans/>)
 
-A year ago, a tiny troll from switzerland rang a bell about the strong need for love server code base required. Indeed, the API was locked by some old methods of QGIS server. In short, QGIS server was reparsing the qgs project file in his own way, and created dependencies to part of QGIS we needed to drop.
+Πριν από ένα χρόνο, ένα μικρό τρολ από την Ελβετία χτύπησε καμπανάκι για την έντονη ανάγκη που είχε ο κώδικας του διακομιστή. Πράγματι, το API ήταν δεσμευμένο από μερικές παλιές μεθόδους του διακομιστή QGIS. Εν συντομία, ο διακομιστής QGIS ξανα-αναλύε το αρχείο έργου qgs με τον δικό του τρόπο και δημιουργούσε εξαρτήσεις από τμήματα του QGIS που έπρεπε να εγκαταλείψουμε.
 
-As outsourcing the server code base was not an option, so we had to refactor it. The involved parties decided to get engaged in a code sprint in the city of Lyon, France dedicated to sharing their vision, planning the work and finally making all the following happen:
+Επειδή η εξωτερική ανάθεση του κώδικα του διακομιστή δεν ήταν επιλογή, έπρεπε να τον αναδιαμορφώσουμε. Οι εμπλεκόμενοι αποφάσισαν να δεσμευτούν σε ένα code sprint στην πόλη της Λυών, στη Γαλλία, αφιερωμένο στην ανταλλαγή του οράματός τους, στον προγραμματισμό της εργασίας και τελικά στην υλοποίηση όλων των παρακάτω:
 
-Higher level refactoring
+Αναδιαμόρφωση υψηλότερου επιπέδου
 
-All services (WMS GetMap, WFS GetFeature, GetLegendGraphics, WCS, GetPrint etc..) have been rewritten. Some like WMS were entirely rewritten. Kudos to the devs!
+Όλες οι υπηρεσίες (WMS GetMap, WFS GetFeature, GetLegendGraphics, WCS, GetPrint κ.λπ.) ξαναγράφτηκαν. Μερικές όπως το WMS ξαναγράφτηκαν εξ ολοκλήρου. Συγχαρητήρια στους προγραμματιστές!
 
-New features
-- Multi-thread rendering like in the desktop
-- A new option to trust layer metadata and thus speed up project loading
-- WFS 1.1 support <https://github.com/qgis/QGIS/pull/5297>
-- Full Python bindings for the server API
-- Server Services as plugins like providers
+Νέες δυνατότητες
+- Απόδοση πολλαπλών νημάτων όπως στην έκδοση επιφάνειας εργασίας
+- Μια νέα επιλογή εμπιστοσύνης των μεταδεδομένων επιπέδου και επομένως επιτάχυνσης της φόρτωσης του έργου
+- Υποστήριξη WFS 1.1 <https://github.com/qgis/QGIS/pull/5297>
+- Πλήρεις συνδέσεις Python για το API του διακομιστή
+- Υπηρεσίες διακομιστή ως πρόσθετα, όπως οι πάροχοι
 
-Deep, complex and unrewarding tasks
-- Remove all singleton calls
-- Cut all the dependencies to the old QGIS project file parser
-- Minimize dependencies to GUI library. Since fonts are necessary to render maps, totally removing them was not feasable.
+Βαθιές, σύνθετες και μη ανταποδοτικές εργασίες
+- Αφαίρεση όλων των κλήσεων singleton
+- Διακοπή όλων των εξαρτήσεων από τον παλιό αναλυτή αρχείου έργου QGIS
+- Ελαχιστοποίηση των εξαρτήσεων από τη βιβλιοθήκη GUI. Δεδομένου ότι οι γραμματοσειρές είναι απαραίτητες για την απόδοση χαρτών, η πλήρης αφαίρεσή τους δεν ήταν εφικτή.
 
-Infrastructure tasks
-- Build a OGC compliancy platform and integrate it to a continuous integration platform. Conformity reports are now pushed to tests.qgis.org
-- Add unit tests \... and again more unit tests
-- Stress QGIS server against security leaks (SQL injections and other malicious attacks)
-- Start profiling and bench marking performances. This work still need some love - and funding - to be achieved
+Εργασίες υποδομής
+- Δημιουργία πλατφόρμας συμμόρφωσης OGC και ενσωμάτωσή της σε μια πλατφόρμα συνεχούς ένταξης. Οι αναφορές συμμόρφωσης πλέον αποστέλλονται στο tests.qgis.org
+- Προσθήκη unit tests \... και πάλι περισσότερα unit tests
+- Δοκιμή του διακομιστή QGIS έναντι διαρροών ασφαλείας (ενέσεις SQL και άλλες κακόβουλες επιθέσεις)
+- Έναρξη καταγραφής προφίλ και συγκριτικής αξιολόγησης των επιδόσεων. Αυτή η εργασία χρειάζεται ακόμα λίγη αγάπη - και χρηματοδότηση - για να ολοκληρωθεί
 
-A presentation was given at FOSS4G-EU in July.
+Δόθηκε μια παρουσίαση στο FOSS4G-EU τον Ιούλιο.
 
-This feature was funded by QGIS.ORG Donors
-### Feature: Possibility to segmentize feature info geometry in server
-Many web clients can\'t display circular arcs in geometries. To allow such clients to still display a feature\'s geometry (e.g. for highlighting the feature), a new per project QGIS server option was introduced (Menu \"Project\" -\> \"Project Properties\" -\> \"QGIS Server\") to segmentize the geometry before sending it to the client in a GetFeatureInfo response.
+Αυτή η λειτουργία χρηματοδοτήθηκε από τους Δωρητές του QGIS.ORG
+### Δυνατότητα: Δυνατότητα τμηματοποίησης της γεωμετρίας πληροφοριών στοιχείου στον διακομιστή
+Πολλοί πελάτες web δεν μπορούν να εμφανίσουν κυκλικά τόξα στις γεωμετρίες. Για να μπορούν τέτοιοι πελάτες να εμφανίζουν ακόμη τη γεωμετρία ενός στοιχείου (π.χ. για την επισήμανση του στοιχείου), εισήχθη μια νέα ανά έργο επιλογή του διακομιστή QGIS (Μενού \"Έργο\" -\> \"Ιδιότητες έργου\" -\> \"QGIS Server\") για την τμηματοποίηση της γεωμετρίας πριν από την αποστολή της στον πελάτη σε μια απόκριση GetFeatureInfo.
 
 ![image117](images/entries/c6e36e36b5dc6fb0f5534ef11cb773781db4bf8c.png.400x300_q85_crop.webp)
 
-This feature was funded by [Kanton of Zug](https://geo.zg.ch/)
+Αυτή η λειτουργία χρηματοδοτήθηκε από το [Kanton of Zug](https://geo.zg.ch/)
 
-This feature was developed by [Marco Hugentobler](https://www.sourcepole.ch/)
+Αυτή η λειτουργία αναπτύχθηκε από τον [Marco Hugentobler](https://www.sourcepole.ch/)
 ## Πρόσθετα
-### Feature: Remove trusted status from Plugin Manager
+### Λειτουργία: Αφαίρεση της κατάστασης εμπιστοσύνης από τη Διαχείριση Προσθέτων
 <https://github.com/qgis/QGIS/pull/5272>
-### Feature: Offline editing: Add flag to only copy selected features
-This extends the offline editing possibilities to only work on subset of large layers
+### Λειτουργία: Επεξεργασία εκτός σύνδεσης: Προσθήκη σημαίας για αντιγραφή μόνο των επιλεγμένων στοιχείων
+Αυτό επεκτείνει τις δυνατότητες επεξεργασίας εκτός σύνδεσης ώστε να λειτουργούν μόνο σε υποσύνολο μεγάλων επιπέδων
 
-This feature was funded by DB Fahrwegdienste GmbH
+Η δυνατότητα αυτή χρηματοδοτήθηκε από DB Fahrwegdienste GmbH
 
-This feature was developed by Matthias Kuhn
-### Feature: GDALTools moved to Processing
-GDALTools plugin has been removed.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Matthias Kuhn
+### Λειτουργία: Τα GDALTools μεταφέρθηκαν στο Processing
+Το πρόσθετο GDALTools έχει αφαιρεθεί.
 
-All functions previously available through the GDALTools plugin were moved to the QGIS Processing framework, allowing to use these tools in scripts, models and execute them in batch processes. Additionaly we updated the algorithms with new parameters, introduced in latest GDAL versions and improved overall UI/UX by exposing some advanced parameters like creation options, NODATA value settings etc.
+Όλες οι συναρτήσεις που ήταν προηγουμένως διαθέσιμες μέσω του προσθέτου GDALTools μεταφέρθηκαν στο πλαίσιο Processing του QGIS, επιτρέποντας τη χρήση αυτών των εργαλείων σε σενάρια, μοντέλα και την εκτέλεσή τους σε διαδικασίες παρτίδας. Επιπλέον ενημερώσαμε τους αλγορίθμους με νέες παραμέτρους, που εισήχθησαν στις τελευταίες εκδόσεις GDAL, και βελτιώσαμε τη συνολική UI/UX εκθέτοντας ορισμένες προηγμένες παραμέτρους όπως επιλογές δημιουργίας, ρυθμίσεις τιμής NODATA κ.λπ.
 
 ![image118](images/entries/ee1c51737225b6dac80a044f272319534fee2832.png.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: allow installing plugins from local ZIP packages
-It is now more easy to install plugins manually without having to unzip them in the user profile directory by hand.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Λειτουργία: δυνατότητα εγκατάστασης προσθέτων από τοπικά πακέτα ZIP
+Τώρα είναι πιο εύκολο να εγκαταστήσετε πρόσθετα μη αυτόματα χωρίς να χρειάζεται να τα αποσυμπιέσετε με το χέρι στον κατάλογο προφίλ χρήστη.
 
 ![image119](images/entries/b0311613cf73564f4dc104772abfab551c391dad.jpg.400x300_q85_crop.webp)
 
-This feature was developed by Alexander Bruy
-### Feature: Plugins can provide a custom help in Expression window
-Plugins which are providing expressions can add a custom help made with HTML strings.
+Αυτή η δυνατότητα αναπτύχθηκε από τον Alexander Bruy
+### Λειτουργία: Τα πρόσθετα μπορούν να παρέχουν προσαρμοσμένη βοήθεια στο παράθυρο Εκφράσεων
+Τα πρόσθετα που παρέχουν εκφράσεις μπορούν να προσθέσουν προσαρμοσμένη βοήθεια φτιαγμένη με συμβολοσειρές HTML.
 
 ![image120](images/entries/ef610ef1efd507e9bf0ee905d8f8d24a40c753e5.png.400x300_q85_crop.webp)
 
-This feature was funded by [DFAT/DMI](http://dfat.gov.au)
+Αυτή η λειτουργία χρηματοδοτήθηκε από το [DFAT/DMI](http://dfat.gov.au)
 
-This feature was developed by [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
-## Programmability
-### Feature: Geometry class updates
-There has been a major overhaul of the geometry classes in QGIS. The old classes have been renamed (as per the table below). New geometry classes will properly preserve Z and M attributes if present.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Etienne Trimaille (Kartoza)](http://www.kartoza.com)
+## Προγραμματιστικότητα
+### Λειτουργία: Ενημερώσεις κλάσεων γεωμετρίας
+Έγινε ριζική ανανέωση των κλάσεων γεωμετρίας στο QGIS. Οι παλιές κλάσεις μετονομάστηκαν (σύμφωνα με τον παρακάτω πίνακα). Οι νέες κλάσεις γεωμετρίας θα διατηρούν σωστά τα χαρακτηριστικά Z και M εάν υπάρχουν.
 
-References [https://github.com/qgis/qgis3.0\\\_api/issues/11](https://github.com/qgis/qgis3.0\_api/issues/11)
+Αναφορές [https://github.com/qgis/qgis3.0\\\_api/issues/11](https://github.com/qgis/qgis3.0\_api/issues/11)
 
-This finally brings back a consistent state in naming within the geometry API
-### Renames
+Αυτό επαναφέρει επιτέλους μια συνεπή κατάσταση στην ονοματολογία εντός του API γεωμετρίας
+### Μετονομασίες
 | QGIS 2 | QGIS 3 |
 | --- | --- |
 | QgsPolygon | QgsPolygonXY |
@@ -1162,42 +1162,42 @@ This finally brings back a consistent state in naming within the geometry API
 | QgsMultiPolylineV2 | QgsMultiPolyline |
 | QgsMultiPolygonV2 | QgsMultiPolygon |
 
-See also <https://github.com/qgis/QGIS/pull/5491>
+Δείτε επίσης <https://github.com/qgis/QGIS/pull/5491>
 
-This feature was developed by Matthias, Nyall and others
-### Feature: Task manager
-Introduces a framework for creating background tasks, which are interacted with through a centralised manager
+Αυτή η λειτουργία αναπτύχθηκε από τους Matthias, Nyall και άλλους
+### Λειτουργία: Διαχειριστής εργασιών
+Εισάγει ένα πλαίσιο για τη δημιουργία εργασιών παρασκηνίου, με τις οποίες αλληλεπιδράτε μέσω ενός κεντρικού διαχειριστή
 
-Adds new classes: - QgsTask. An interface for long-running background tasks - QgsTaskManager. Handles groups of tasks - also available as a QgsApplication member for tracking application wide tasks
+Προσθέτει νέες κλάσεις: - QgsTask. Ένα interface για μακροχρόνιες εργασίες παρασκηνίου - QgsTaskManager. Χειρίζεται ομάδες εργασιών - επίσης διαθέσιμο ως μέλος QgsApplication για την παρακολούθηση εργασιών σε όλη την εφαρμογή
 
-Add simple python method QgsTask.fromFunction for creation of tasks from a function without having to create a QgsTask subclass
+Προσθήκη απλής μεθόδου python QgsTask.fromFunction για τη δημιουργία εργασιών από μια συνάρτηση χωρίς να χρειάζεται να δημιουργήσετε υποκλάση QgsTask
 
-Support for dependent tasks
+Υποστήριξη για εξαρτώμενες εργασίες
 
-Cancelling a task on which others depend leads to all these other tasks getting cancelled as well.
+Η ακύρωση μιας εργασίας από την οποία εξαρτώνται άλλες οδηγεί και στην ακύρωση όλων αυτών των άλλων εργασιών.
 
-Add handling of dependent layers to task manager
+Προσθήκη χειρισμού εξαρτώμενων επιπέδων στον διαχειριστή εργασιών
 
-If a task has dependent layers which are about to be removed, the task will automatically be cancelled
+Εάν μια εργασία έχει εξαρτώμενα επίπεδα που πρόκειται να αφαιρεθούν, η εργασία θα ακυρώνεται αυτόματα
 
-QgsTasks can have subtasks
+Τα QgsTasks μπορούν να έχουν υποεργασίες
 
-Now, a QgsTask can have subtask QgsTasks set by calling QgsTask::addSubTask. Sub tasks can have their own set of dependent tasks.
+Τώρα, ένα QgsTask μπορεί να έχει υποεργασίες QgsTasks που ορίζονται με κλήση του QgsTask::addSubTask. Οι υποεργασίες μπορούν να έχουν το δικό τους σύνολο εξαρτώμενων εργασιών.
 
-Subtasks are not visible to users, and users only see the overall progress and status of the parent task.
+Οι υποεργασίες δεν είναι ορατές στους χρήστες και οι χρήστες βλέπουν μόνο τη συνολική πρόοδο και κατάσταση της γονικής εργασίας.
 
-This allows creation of tasks which are themselves built off many smaller component tasks. The task manager will still handle firing up and scheduling the subtasks, so eg subtasks can run in parallel (if their dependancies allow this).
+Αυτό επιτρέπει τη δημιουργία εργασιών που αποτελούνται οι ίδιες από πολλές μικρότερες συνιστώσες εργασίες. Ο διαχειριστής εργασιών θα χειρίζεται ακόμη την εκκίνηση και τον προγραμματισμό των υποεργασιών, ώστε π.χ. οι υποεργασίες να μπορούν να εκτελούνται παράλληλα (εάν οι εξαρτήσεις τους το επιτρέπουν).
 
-Subtasks can themselves have subtasks.
+Οι υποεργασίες μπορούν οι ίδιες να έχουν υποεργασίες.
 
-This change is designed to allow the processing concept of algorithms and modeller algorithms to be translatable directly to the task manager architecture.
+Αυτή η αλλαγή έχει σχεδιαστεί ώστε να επιτρέπει τη μεταφορά της έννοιας επεξεργασίας των αλγορίθμων και των αλγορίθμων μοντελοποιητή απευθείας στην αρχιτεκτονική του διαχειριστή εργασιών.
 
-This feature was funded by QGIS Grant Program
+Αυτή η δυνατότητα χρηματοδοτήθηκε από το Πρόγραμμα Επιχορηγήσεων QGIS
 
-This feature was developed by [Nyall Dawson (North Road)](https://north-road.com/)
-### Feature: API to allow drag\'n\'drop of custom browser items
-QgsDataItem implementations may provide hasDragEnabled(), mimeUri() and QgsCustomDropHandler implementation to deal with drop of custom items.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](https://north-road.com/)
+### Λειτουργία: API για drag'n'drop προσαρμοσμένων στοιχείων περιηγητή
+Οι υλοποιήσεις QgsDataItem μπορεί να παρέχουν hasDragEnabled(), mimeUri() και υλοποίηση QgsCustomDropHandler για τον χειρισμό της απόθεσης προσαρμοσμένων στοιχείων.
 
-This feature was developed by Martin Dobias
+Αυτή η δυνατότητα αναπτύχθηκε από τον Martin Dobias
 
 {{<content-end >}}

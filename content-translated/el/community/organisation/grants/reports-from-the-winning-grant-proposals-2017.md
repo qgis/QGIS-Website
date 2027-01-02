@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2018-05-08'
-description: While we are waiting for this year’s grant proposals to come in, it is
-  time to look back at last…
+description: Ενώ περιμένουμε τις φετινές προτάσεις επιχορήγησης να υποβληθούν, ήρθε
+  η ώρα να κοιτάξουμε πίσω στο περασμένο…
 externalLink: https://blog.qgis.org/2018/05/08/reports-from-the-winning-grant-proposals-2017/
-title: Reports from the winning grant proposals 2017
+title: Αναφορές από τις νικήτριες προτάσεις επιχορήγησης 2017
 
 ---

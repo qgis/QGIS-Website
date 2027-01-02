@@ -25,7 +25,7 @@ type: page
 
 {{<paragraph-start textClasses="is-size-7 has-text-weight-medium" >}}
 
-Donations to QGIS might be tax-deductible in some countries. Please refer to your local tax office for details. If you want to tax-deduct as a German company or organization, please donate through the [German QGIS user group](https://qgis.de/doku.php/verein/spenden). They can issue a payment confirmation as a tax-exempt German association.
+Οι δωρεές στο QGIS μπορεί να εκπίπτουν από τον φόρο σε ορισμένες χώρες. Ανατρέξτε στην τοπική σας εφορία για λεπτομέρειες. Εάν θέλετε να κάνετε φορολογική έκπτωση ως γερμανική εταιρεία ή οργανισμός, παρακαλούμε κάντε δωρεά μέσω της [γερμανικής ομάδας χρηστών QGIS](https://qgis.de/doku.php/verein/spenden). Μπορούν να εκδώσουν επιβεβαίωση πληρωμής ως γερμανικό σωματείο απαλλασσόμενο από φόρο.
 
 {{<paragraph-end >}}
 
@@ -51,9 +51,9 @@ Donations to QGIS might be tax-deductible in some countries. Please refer to you
 ## macOS
 {{<download-macos >}}
 
-Official All-in-one, signed and notarized installers for macOS. [Learn more]({{< ref "resources/installation-guide#binary-packages-installers" >}}).
+Επίσημα όλα-σε-ένα, υπογεγραμμένα και επικυρωμένα προγράμματα εγκατάστασης για macOS. [Μάθετε περισσότερα]({{< ref "resources/installation-guide#binary-packages-installers" >}}).
 
-Alternatively, it is also possible to install QGIS via MacPorts, see the [MacPorts Installing Instructions]({{< ref "resources/installation-guide/#macports" >}})
+Εναλλακτικά, είναι επίσης δυνατή η εγκατάσταση του QGIS μέσω MacPorts, δείτε τις [Οδηγίες Εγκατάστασης MacPorts]({{< ref "resources/installation-guide/#macports" >}})
 
 {{<platform-content-end >}}
 
@@ -61,7 +61,7 @@ Alternatively, it is also possible to install QGIS via MacPorts, see the [MacPor
 
 {{<platform-content-start platform="linux" >}}
 ## Linux
-GNU/Linux is a Free operating system built on the same principles that QGIS is built on. We provide installers for many flavors of GNU/Linux binary packages (including rpm and deb packages). Please select your choice of distro below:
+Το GNU/Linux είναι ένα ελεύθερο λειτουργικό σύστημα βασισμένο στις ίδιες αρχές πάνω στις οποίες βασίζεται το QGIS. Παρέχουμε προγράμματα εγκατάστασης για πολλές διανομές δυαδικών πακέτων GNU/Linux (συμπεριλαμβανομένων πακέτων rpm και deb). Επιλέξτε παρακάτω τη διανομή της επιλογής σας:
 - [Debian/Ubuntu]({{< ref "resources/installation-guide#debian--ubuntu" >}})
 - [Fedora]({{< ref "resources/installation-guide#fedora" >}})
 - [NixOS]({{< ref "resources/installation-guide#nixos" >}})
@@ -72,42 +72,42 @@ GNU/Linux is a Free operating system built on the same principles that QGIS is b
 - [Flatpak]({{< ref "resources/installation-guide#flatpak" >}})
 - [Spack]({{< ref "resources/installation-guide#spack" >}})
 
-[Linux Installation Instructions]({{< ref "resources/installation-guide#linux" >}})
+[Οδηγίες Εγκατάστασης Linux]({{< ref "resources/installation-guide#linux" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="bsd" >}}
 ## BSD
-[BSD Installation Instructions]({{< ref "resources/installation-guide#freebsd" >}})
+[Οδηγίες Εγκατάστασης BSD]({{< ref "resources/installation-guide#freebsd" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="container" >}}
-## Container Images
-[Container Images Installation Instructions]({{< ref "resources/installation-guide#container-images" >}})
+## Εικόνες Container
+[Οδηγίες εγκατάστασης εικόνων Container]({{< ref "resources/installation-guide#container-images" >}})
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="mobile" >}}
-## Mobile and tablet
+## Κινητά και tablet
 {{<mobile-downloads >}}
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="source" >}}
-## Source Code
-QGIS is open source software available under the terms of the **GNU General Public License** meaning that its source code can be downloaded through 'tarballs' or the git repository.
+## Πηγαίος Κώδικας
+Το QGIS είναι λογισμικό ανοιχτού κώδικα διαθέσιμο υπό τους όρους της **GNU General Public License**, πράγμα που σημαίνει ότι ο πηγαίος κώδικάς του μπορεί να ληφθεί μέσω 'tarballs' ή του αποθετηρίου git.
 
-QGIS Source Code is available [here (latest release)](/downloads/qgis-latest.tar.bz2) and [here (long term release)](/downloads/qgis-latest-ltr.tar.bz2)
+Ο Πηγαίος Κώδικας του QGIS είναι διαθέσιμος [εδώ (πρόσφατη έκδοση)](/downloads/qgis-latest.tar.bz2) και [εδώ (έκδοση μακράς υποστήριξης)](/downloads/qgis-latest-ltr.tar.bz2)
 
 Ανατρέξτε στον οδηγό εγκατάστασης για το πώς να μεταγλωττίσετε το QGIS από τον πηγαίο κώδικα για τις διαφορετικές πλατφόρμες: [εδώ](https://github.com/qgis/QGIS/blob/master/INSTALL.md)
 
-You can also obtain the source code by cloning or forking our [GitHub repository](https://github.com/qgis/QGIS).
+Μπορείτε επίσης να αποκτήσετε τον πηγαίο κώδικα κάνοντας clone ή fork του [αποθετηρίου μας στο GitHub](https://github.com/qgis/QGIS).
 
 {{<platform-content-end >}}
 
 {{<platform-content-start platform="example" >}}
-## Example Datasets
+## Παραδείγματα συνόλων δεδομένων
 Για σκοπούς δοκιμής και μάθησης, [ένα δείγμα συνόλου δεδομένων είναι διαθέσιμο](https://docs.qgis.org/latest/en/docs/user_manual/introduction/getting_started.html#downloading-sample-data), το οποίο περιέχει συλλογές δεδομένων από διαφορετικές πηγές και σε διαφορετικές μορφές.
 
 {{<platform-content-end >}}

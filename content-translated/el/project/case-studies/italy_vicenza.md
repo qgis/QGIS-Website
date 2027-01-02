@@ -7,66 +7,66 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/italy_vicenza1.png
-title: Using QGIS for urban planning in the municipality of Montecchio Maggiore, Vicenza,
-  Italy
+title: Χρήση του QGIS για πολεοδομικό σχεδιασμό στον δήμο του Montecchio Maggiore,
+  Vicenza, Ιταλία
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS for urban planning in the municipality of Montecchio Maggiore, Vicenza, Italy
+# Χρήση του QGIS για πολεοδομικό σχεδιασμό στον δήμο του Montecchio Maggiore, Vicenza, Ιταλία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>May 01, 2012</span>
+  <span>01 Μαΐου 2012</span>
 </p>
 
-Montecchio Maggiore is a small town in the middle west of Vicenza (about 24.000 population). And as many other italian municipality it manages the town planning; in particular the urban planning and what we call "recovery plan" aka PDR —— Piani Di Recupero. This urbanistic tool is dedicated to the historical area in the center of the town and it requires a specific study: building state of conservation, intended use, particular historical notice via survey and restitution to produce planimetric and prospectus graphics. For this purpose it has used QGIS in addition to Postgresql/Postgis database, PHP code and Libreoffice suite, QCAD (LibreCAD).
-## The task
+Το Montecchio Maggiore είναι μια μικρή πόλη στα κεντροδυτικά της Vicenza (περίπου 24.000 κάτοικοι). Και όπως πολλοί άλλοι ιταλικοί δήμοι διαχειρίζεται τον πολεοδομικό σχεδιασμό· συγκεκριμένα τον αστικό σχεδιασμό και αυτό που ονομάζουμε "recovery plan" aka PDR —— Piani Di Recupero. Αυτό το πολεοδομικό εργαλείο αφιερώνεται στην ιστορική περιοχή στο κέντρο της πόλης και απαιτεί μια συγκεκριμένη μελέτη: κατάσταση διατήρησης των κτιρίων, προβλεπόμενη χρήση, ιδιαίτερη ιστορική τεκμηρίωση μέσω αποτύπωσης και απόδοσης για την παραγωγή πλανομετρικών και προοπτικών γραφικών. Για αυτόν τον σκοπό έχει χρησιμοποιήσει το QGIS επιπλέον της βάσης δεδομένων Postgresql/Postgis, κώδικα PHP και της σουίτας Libreoffice, QCAD (LibreCAD).
+## Η εργασία
 <figure>
 <img src="../images/italy_vicenza1.png" class="align-right" alt="italy_vicenza1.png" />
-<figcaption>Workflow Schema</figcaption>
+<figcaption>Σχήμα Ροής Εργασίας</figcaption>
 </figure>
 
-A schema will clarify the workflow:
+Ένα σχήμα θα διευκρινίσει τη ροή εργασίας:
 
-Every building data was retrieved via survey and written in paper schedule. Once in office the data were inputed into the Postgresql/Postgis database via PHP form using canonical web browser (Firefox, Iceweasel as well). In a second moment the shape of every building was draw with QGIS and linked to the survey table via id key field (PostgreSQL/Postgis view).
+Τα δεδομένα κάθε κτιρίου συλλέχθηκαν μέσω αποτύπωσης και καταγράφηκαν σε έντυπο δελτίο. Μόλις στο γραφείο τα δεδομένα εισήχθησαν στη βάση δεδομένων Postgresql/Postgis μέσω φόρμας PHP χρησιμοποιώντας κανονικό πρόγραμμα περιήγησης web (Firefox, Iceweasel επίσης). Σε δεύτερο χρόνο το σχήμα κάθε κτιρίου σχεδιάστηκε με το QGIS και συνδέθηκε με τον πίνακα της αποτύπωσης μέσω του πεδίου-κλειδιού id (προβολή PostgreSQL/Postgis).
 
-At the same time the facades of buildings were designed using QCAD (LibreCAD).
+Ταυτόχρονα οι προσόψεις των κτιρίων σχεδιάστηκαν χρησιμοποιώντας το QCAD (LibreCAD).
 
-The PDR (piani di recupero) must follow strict rules that require specific graphics:
-- Present state
-- Project state
-- Intended use (present)
-- Intended use (project)
-- Type of intervention admitted
+Το PDR (piani di recupero) πρέπει να ακολουθεί αυστηρούς κανόνες που απαιτούν συγκεκριμένα γραφικά:
+- Παρούσα κατάσταση
+- Κατάσταση έργου
+- Προβλεπόμενη χρήση (παρούσα)
+- Προβλεπόμενη χρήση (έργου)
+- Τύπος εγκεκριμένης παρέμβασης
 
-For every graphic thematic maps were produced using the attribute and data retrieve during the survey (for the present state) and data modified during the study and design fase.
+Για κάθε γραφικό παρήχθησαν θεματικοί χάρτες χρησιμοποιώντας τα χαρακτηριστικά και τα δεδομένα που συλλέχθηκαν κατά την αποτύπωση (για την παρούσα κατάσταση) και δεδομένα που τροποποιήθηκαν κατά τη φάση μελέτης και σχεδιασμού.
 
-Thus a photo was linked to every building facilitating the design and analisys in the gis project (using the "action" feature). The SQL tools (pgquery, postgis manager, dbmanager et al.) allowed to obtain very sophisticated query immediately viewable in the map canvas such as: volume calculation split by building intended use, standards area calculation in percentage of the total planning area and other minor queries. All useful items for the design and planning study otherwise not possible without a very strength tool like gis (and QGIS in particular).
+Έτσι μια φωτογραφία συνδέθηκε με κάθε κτίριο διευκολύνοντας τον σχεδιασμό και την ανάλυση στο έργο gis (χρησιμοποιώντας τη λειτουργία "action"). Τα εργαλεία SQL (pgquery, postgis manager, dbmanager κ.λπ.) επέτρεψαν την απόκτηση πολύ εξελιγμένων ερωτημάτων άμεσα ορατών στον καμβά του χάρτη όπως: υπολογισμός όγκου κατανεμημένος ανά προβλεπόμενη χρήση κτιρίου, υπολογισμός επιφάνειας προτύπων σε ποσοστό της συνολικής περιοχής σχεδιασμού και άλλα μικρότερα ερωτήματα. Όλα χρήσιμα στοιχεία για τη μελέτη σχεδιασμού και πολεοδομικού σχεδιασμού που διαφορετικά δεν θα ήταν δυνατά χωρίς ένα τόσο ισχυρό εργαλείο όπως το gis (και το QGIS συγκεκριμένα).
 
 <figure>
 <img src="../images/italy_vicenza2.png" class="align-right" alt="italy_vicenza2.png" />
-<figcaption>QGIS project with building data viewing</figcaption>
+<figcaption>Έργο QGIS με προβολή δεδομένων κτιρίων</figcaption>
 </figure>
 
-Finally a synthesis report for every building were produced using libreoffice suite. The report consists in a schedule summarise with photo, cartography extract which localize the building in the contest and data of the present state.
+Τέλος παρήχθη μια σύνθετη αναφορά για κάθε κτίριο χρησιμοποιώντας τη σουίτα libreoffice. Η αναφορά αποτελείται από ένα συνοπτικό δελτίο με φωτογραφία, απόσπασμα χαρτογραφίας που εντοπίζει το κτίριο στο πλαίσιο και δεδομένα της παρούσας κατάστασης.
 
 <figure>
 <img src="../images/italy_vicenza3.png" class="align-right" alt="italy_vicenza3.png" />
-<figcaption>QGIS print composer for final graphic layout</figcaption>
+<figcaption>Συνθέτης εκτύπωσης QGIS για την τελική γραφική διάταξη</figcaption>
 </figure>
 
-## Conclusion
-The strength of QGIS is the very user friendly interface coupled with the several tools it offers. The connection with vary data formats (shape files, spatialite db, postgresql/postgis db,\...) facilitates and increases the interoperability between different worlds. And thus the freedom offered by the free software (QGIS, PHP, Libreoffice, QCAD) stimulates and open new horizons.
+## Συμπέρασμα
+Η δύναμη του QGIS είναι η πολύ φιλική προς τον χρήστη διεπαφή σε συνδυασμό με τα διάφορα εργαλεία που προσφέρει. Η σύνδεση με διάφορες μορφές δεδομένων (shape files, spatialite db, postgresql/postgis db,\...) διευκολύνει και αυξάνει τη διαλειτουργικότητα μεταξύ διαφορετικών κόσμων. Και έτσι η ελευθερία που προσφέρει το ελεύθερο λογισμικό (QGIS, PHP, Libreoffice, QCAD) διεγείρει και ανοίγει νέους ορίζοντες.
 
-And last but not least: we worked on different platform (Windows 7 64 bit, Windows xp 32 bit, Debian server and Debian client) but we never encountered insurmountable problems.
+Και τελευταίο αλλά όχι λιγότερο σημαντικό: εργαστήκαμε σε διαφορετικές πλατφόρμες (Windows 7 64 bit, Windows xp 32 bit, Debian server και Debian client) αλλά δεν συναντήσαμε ποτέ ανυπέρβλητα προβλήματα.
 ## Συντάκτης
 <figure>
 <img src="../images/italy_vicenzaaut.png" class="align-left" height="200" alt="italy_vicenzaaut.png" />
 <figcaption>Flavio Rigolon</figcaption>
 </figure>
 
-This article was contributed May 2012 by Flavio Rigolon. He lives in Vicenza (Italy) and works in Montecchio Maggiore municipality as SIT manager. He has migrated almost all the gis data from proprietary to free platform (QGIS, Postgresql/Postgis, Spatialite). He is a member of GFOSS.it (Associazione Italiana per l\'Informazione Geografica Libera) since 2007 and was a member of the GFOSS.it board from 2010 to 2012.
+Το άρθρο αυτό συνεισφέρθηκε τον Μάιο του 2012 από τον Flavio Rigolon. Ζει στη Vicenza (Ιταλία) και εργάζεται στον δήμο του Montecchio Maggiore ως υπεύθυνος SIT. Έχει μεταναστεύσει σχεδόν όλα τα δεδομένα gis από ιδιόκτητη σε ελεύθερη πλατφόρμα (QGIS, Postgresql/Postgis, Spatialite). Είναι μέλος του GFOSS.it (Associazione Italiana per l\'Informazione Geografica Libera) από το 2007 και ήταν μέλος του διοικητικού συμβουλίου του GFOSS.it από το 2010 έως το 2012.
 
 {{<content-end >}}

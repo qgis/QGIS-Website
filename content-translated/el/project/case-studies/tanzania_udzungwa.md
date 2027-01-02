@@ -7,41 +7,41 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/tanzania_udzungwa1.jpg
-title: Using QGIS for wildlife training in Tanzania
+title: Χρήση του QGIS για εκπαίδευση σε θέματα άγριας ζωής στην Τανζανία
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS for wildlife training in Tanzania
+# Χρήση του QGIS για εκπαίδευση σε θέματα άγριας ζωής στην Τανζανία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2012</span>
+  <span>01 Μαρτίου 2012</span>
 </p>
 
 ## Εισαγωγή
-Working in southern Tanzania, the Udzungwa Elephant Project (UEP) is using QGIS for its training in wildlife research and conservation. In February 2012, it held a two-day workshop for the Ecology and Protection (anti-poaching) staff of the Udzungwa Mountains National Park, along with members of the Udzungwa Ecological Monitoring Centre.
-## About the Training
-Trainees used their own laptops and were provided with the installer for QGIS 1.7.3 along with key data layers covering the National Park: protected area boundaries, scanned topographic maps, a DEM, roads, ranger posts, and habitat types.
+Εργαζόμενο στη νότια Τανζανία, το Udzungwa Elephant Project (UEP) χρησιμοποιεί το QGIS για την εκπαίδευσή του στην έρευνα και διατήρηση της άγριας ζωής. Τον Φεβρουάριο του 2012, διοργάνωσε ένα διήμερο σεμινάριο για το προσωπικό Οικολογίας και Προστασίας (κατά της λαθροθηρίας) του Εθνικού Πάρκου των Ορέων Udzungwa, καθώς και για μέλη του Κέντρου Οικολογικής Παρακολούθησης Udzungwa.
+## Σχετικά με την εκπαίδευση
+Οι εκπαιδευόμενοι χρησιμοποίησαν τα δικά τους laptop και τους παρέχθηκε το πρόγραμμα εγκατάστασης για το QGIS 1.7.3 μαζί με βασικά στρώματα δεδομένων που καλύπτουν το Εθνικό Πάρκο: όρια προστατευόμενων περιοχών, σαρωμένους τοπογραφικούς χάρτες, ένα DEM, δρόμους, σταθμούς φύλαξης και τύπους ενδιαιτημάτων.
 
 <figure>
 <img src="../images/tanzania_udzungwa1.jpg" class="align-right" alt="tanzania_udzungwa1.jpg" />
 <figcaption>QGIS Udzungwa</figcaption>
 </figure>
 
-By the end of the two days, everyone was able to add GPS download data, create and edit new layers, save map projects, design print composers, and save graphics files for inclusion in reports and presentations —— this last feature is specially useful in using GIS to help in normal workflows. Even during the course, National Park staff were using the GIS to view the GPS locations of new-reported elephant carcass locations —— the result of poaching —— and to start planning responses.
+Μέχρι το τέλος των δύο ημερών, όλοι είχαν καταφέρει να προσθέσουν δεδομένα λήψης GPS, να δημιουργήσουν και να επεξεργαστούν νέα στρώματα, να αποθηκεύσουν έργα χαρτών, να σχεδιάσουν συνθέτες εκτύπωσης και να αποθηκεύσουν αρχεία γραφικών για ένταξη σε αναφορές και παρουσιάσεις —— αυτή η τελευταία δυνατότητα είναι ιδιαίτερα χρήσιμη στη χρήση GIS για τη βοήθεια σε κανονικές ροές εργασίας. Ακόμα και κατά τη διάρκεια του μαθήματος, το προσωπικό του Εθνικού Πάρκου χρησιμοποιούσε το GIS για να προβάλλει τις τοποθεσίες GPS νεοαναφερθέντων θέσεων πτωμάτων ελεφάντων —— το αποτέλεσμα της λαθροθηρίας —— και να ξεκινήσει τον σχεδιασμό αντιδράσεων.
 
-QGIS offered us several attractions: not only is it completely free, but its open source nature makes it responsive to particular development needs; it runs well on older computers and has a relatively small installer; and in general we have found it user-friendly for newcomers to GIS.
+Το QGIS μας πρόσφερε αρκετά πλεονεκτήματα: όχι μόνο είναι εντελώς δωρεάν, αλλά η φύση του ανοιχτού κώδικα το καθιστά ανταποκρινόμενο σε συγκεκριμένες αναπτυξιακές ανάγκες· εκτελείται καλά σε παλαιότερους υπολογιστές και έχει σχετικά μικρό πρόγραμμα εγκατάστασης· και γενικά το βρήκαμε φιλικό προς τους νέους χρήστες GIS.
 
-The Udzungwa Elephant Project is based next to Tanzania\'s Udzungwa Mountains National Park, a range of evergreen forested mountains reaching over 2,500 metres. It studies the ecology of elephants in and around the mountains, with the aim of understanding how elephants move between different Tanzanian parks and reserves, and how such corridors might be maintained while reducing crop damage caused by elephants. More widely, elephants are a \"flagship species\" for the conservation of the incredible wildlife and landscapes of southern Tanzania.
+Το Udzungwa Elephant Project εδρεύει δίπλα στο Εθνικό Πάρκο των Ορέων Udzungwa της Τανζανίας, μια οροσειρά αειθαλών δασωμένων βουνών που ξεπερνά τα 2.500 μέτρα. Μελετά την οικολογία των ελεφάντων εντός και γύρω από τα βουνά, με στόχο την κατανόηση του τρόπου με τον οποίο οι ελέφαντες κινούνται μεταξύ διαφορετικών πάρκων και καταφυγίων της Τανζανίας, και του πώς θα μπορούσαν να διατηρηθούν τέτοιοι διάδρομοι μειώνοντας παράλληλα τις ζημιές στις καλλιέργειες που προκαλούν οι ελέφαντες. Ευρύτερα, οι ελέφαντες αποτελούν ένα \"flagship species\" για τη διατήρηση της απίθανης άγριας ζωής και των τοπίων της νότιας Τανζανίας.
 
 <figure>
 <img src="../images/tanzania_udzungwa2.jpg" class="align-right" alt="tanzania_udzungwa2.jpg" />
 <figcaption>QGIS Udzungwa 2</figcaption>
 </figure>
 
-Special thanks to the US Fish and Wildlife Service African Elephant Fund for supporting this training.
+Ιδιαίτερες ευχαριστίες στο African Elephant Fund της US Fish and Wildlife Service για την υποστήριξη αυτής της εκπαίδευσης.
 ## Σύνδεσμοι
 - <http://www.facebook.com/pages/Udzungwa-Elephant-Project/157164174392263>
 - <http://udzungwa.wildlifedirect.org/2012/02/10/qgis-training-for-park-staff/>
@@ -53,6 +53,6 @@ Special thanks to the US Fish and Wildlife Service African Elephant Fund for sup
 <figcaption>Nick McWilliam</figcaption>
 </figure>
 
-This article was contributed in March 2012 by Nick McWilliam. UK-based, he has been visiting Tanzania since 1996 to work with GIS in National parks and Game Reserves, with an emphasis on training, low-cost systems, and using GIS to help in applied research, management and conservation. He also volunteers with the NGO MapAction, providing GIS support to humanitarian organisations in emergencies, and previously worked with the British Antarctic Survey, United Nations, Royal Geographical Society, and as a GIS Lecturer.
+Αυτό το άρθρο συνεισφέρθηκε τον Μάρτιο του 2012 από τον Nick McWilliam. Με έδρα το Ηνωμένο Βασίλειο, επισκέπτεται την Τανζανία από το 1996 για να εργαστεί με GIS σε εθνικά πάρκα και κυνηγετικά καταφύγια, με έμφαση στην εκπαίδευση, στα συστήματα χαμηλού κόστους και στη χρήση GIS για τη βοήθεια στην εφαρμοσμένη έρευνα, τη διαχείριση και τη διατήρηση. Είναι επίσης εθελοντής στην ΜΚΟ MapAction, παρέχοντας υποστήριξη GIS σε ανθρωπιστικούς οργανισμούς σε καταστάσεις έκτακτης ανάγκης, και προηγουμένως εργάστηκε με την British Antarctic Survey, τα Ηνωμένα Έθνη, τη Royal Geographical Society και ως λέκτορας GIS.
 
 {{<content-end >}}

@@ -4,269 +4,269 @@ draft: false
 releaseDate: '2016-10-21'
 section: έργο
 sidebar: true
-title: Changelog for QGIS 2.18
+title: Ιστορικό αλλαγών για το QGIS 2.18
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.18{#changelog218 }
-![image1](images/projects/ac3b0a08203e87505a823b0d8a0895d44489f916.png)
+# Ιστορικό αλλαγών για το QGIS 2.18{#changelog218 }
+![εικόνα1](images/projects/ac3b0a08203e87505a823b0d8a0895d44489f916.png)
 
-Release date: 2016-10-21
+Ημερομηνία έκδοσης: 2016-10-21
 
-This is the last release in the 2.x series. The current Long Term Release (LTR) remains version 2.14.x. This release provides incremental improvements over our previous release. The majority of activity is currently focussed towards the development of QGIS 3.0 which is our next generation release planned for the end of the first quarter of 2017.
+Αυτή είναι η τελευταία έκδοση της σειράς 2.x. Η τρέχουσα Έκδοση Μακροχρόνιας Υποστήριξης (LTR) παραμένει η έκδοση 2.14.x. Αυτή η έκδοση παρέχει σταδιακές βελτιώσεις σε σχέση με την προηγούμενη έκδοσή μας. Η περισσότερη δραστηριότητα επικεντρώνεται αυτή τη στιγμή στην ανάπτυξη του QGIS 3.0, που είναι η έκδοση της επόμενης γενιάς μας και προγραμματίζεται για το τέλος του πρώτου τριμήνου του 2017.
 
-**Thanks**
+**Ευχαριστίες**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so). From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Θα θέλαμε να ευχαριστήσουμε τους προγραμματιστές, τους τεκμηριωτές, τους δοκιμαστές και όλους τους πολλούς ανθρώπους εκεί έξω που προσφέρουν εθελοντικά τον χρόνο και την προσπάθειά τους (ή χρηματοδοτούν ανθρώπους για να το κάνουν). Από την κοινότητα του QGIS ελπίζουμε να απολαύσετε αυτή την έκδοση! Εάν θέλετε να δωρίσετε χρόνο, χρήματα ή με άλλον τρόπο να συμμετάσχετε στο να γίνει το QGIS πιο εκπληκτικό, παρακαλούμε περάστε από το [qgis.org](https://qgis.org) και βοηθήστε!
 
-QGIS is supported by donors and sponsors. A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts. A complete list of current sponsors is provided below - our very great thank you to all of our sponsors!
+Το QGIS υποστηρίζεται από δωρητές και χορηγούς. Μια τρέχουσα λίστα δωρητών που έχουν κάνει μικρές και μεγάλες οικονομικές συνεισφορές στο έργο είναι διαθέσιμη στη [λίστα δωρητών](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Αν θέλετε να γίνετε επίσημος χορηγός του έργου, επισκεφθείτε [τη σελίδα χορηγίας μας](https://qgis.org/en/site/about/sponsorship.html#sponsorship) για λεπτομέρειες. Η χορηγία του QGIS μας βοηθά να χρηματοδοτούμε τις εξαμηνιαίες συναντήσεις προγραμματιστών, να συντηρούμε την υποδομή του έργου και να χρηματοδοτούμε τις προσπάθειες διόρθωσης σφαλμάτων. Παρακάτω παρέχεται μια πλήρης λίστα τρεχόντων χορηγών - ένα πολύ μεγάλο ευχαριστώ σε όλους τους χορηγούς μας!
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+Το QGIS είναι ελεύθερο λογισμικό και δεν έχετε καμία υποχρέωση να πληρώσετε τίποτα για να το χρησιμοποιήσετε - στην πραγματικότητα θέλουμε να ενθαρρύνουμε ανθρώπους παντού να το χρησιμοποιούν ανεξάρτητα από την οικονομική ή κοινωνική τους κατάσταση - πιστεύουμε ότι η ενδυνάμωση των ανθρώπων με εργαλεία χωρικής λήψης αποφάσεων θα οδηγήσει σε μια καλύτερη κοινωνία για όλη την ανθρωπότητα.
 
 {{<table-of-contents >}}
-## Sponsors for QGIS version 2.18.0
-Annually we also receive support from various organisations who appreciate the work we do and would like to facilitate the sustained development effort that goes into the project. These sponsors are listed below with our thanks!
+## Χορηγοί για την έκδοση QGIS 2.18.0
+Ετησίως λαμβάνουμε επίσης υποστήριξη από διάφορους οργανισμούς που εκτιμούν τη δουλειά μας και θα ήθελαν να διευκολύνουν τη συνεχή προσπάθεια ανάπτυξης που γίνεται στο έργο. Αυτοί οι χορηγοί παρατίθενται παρακάτω με τις ευχαριστίες μας!
 
 {{<fund type="changelog" relativeImgPath=true >}}
 ## Γενικά
-### Feature: Automatic links in identify results
-Any `http` or `mailto` links within attribute values will now automatically be converted to clickable links within the identify results panel.
+### Δυνατότητα: Αυτόματοι σύνδεσμοι στα αποτελέσματα ταυτοποίησης
+Όλοι οι σύνδεσμοι `http` ή `mailto` εντός τιμών χαρακτηριστικών θα μετατρέπονται πλέον αυτόματα σε συνδέσμους με δυνατότητα κλικ στο πάνελ αποτελεσμάτων ταυτοποίησης.
 
-![image58](images/entries/eab95eb0acb92a68edeee71a13ea23d77b88d307.png.400x300_q85_crop.webp)
+![εικόνα58](images/entries/eab95eb0acb92a68edeee71a13ea23d77b88d307.png.400x300_q85_crop.webp)
 
-This feature was developed by [Sandro Mani (Sourcepole)](https://sourcepole.ch/)
-### Feature: Mouse wheel over color dialog sliders
-In QGIS 2.18 you can now scroll the mouse wheel over any of the sliders within the color picker dialog to increment the value by small amounts. This is a handy shortcut for small tweaks to color components.
+Η δυνατότητα αυτή αναπτύχθηκε από [Sandro Mani (Sourcepole)](https://sourcepole.ch/)
+### Δυνατότητα: Ροδέλα ποντικιού πάνω από τα ρυθμιστικά του διαλόγου χρώματος
+Στο QGIS 2.18 μπορείτε πλέον να κυλάτε τη ροδέλα του ποντικιού πάνω από οποιοδήποτε από τα ρυθμιστικά στο διάλογο επιλογέα χρώματος για να αυξάνετε την τιμή κατά μικρά ποσά. Αυτή είναι μια βολική συντόμευση για μικρές ρυθμίσεις των συνιστωσών χρώματος.
 
-![image59](images/entries/ab472e2c8270ba64bee64bbbf8c9f5104edc79de.gif)
+![εικόνα59](images/entries/ab472e2c8270ba64bee64bbbf8c9f5104edc79de.gif)
 
-This feature was funded by [Nyall Dawson (North Road)](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [Nyall Dawson (North Road)](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Add custom color schemes to color button drop down menu
-QGIS 2.18 adds the ability for users to set whether a user created color scheme should show up in the color button drop-down menus. This setting is controlled through the color picker dialog, on the lists tab. Just add a new color scheme, then from the scheme menu tick the new \"show in buttons\" option. It\'s a handy shortcut if you have sets of common palettes and want them to be instantly available through the color menu.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Προσθήκη προσαρμοσμένων σχημάτων χρωμάτων στο αναπτυσσόμενο μενού του κουμπιού χρώματος
+Το QGIS 2.18 προσθέτει τη δυνατότητα οι χρήστες να ορίζουν αν ένα σχήμα χρωμάτων που δημιουργήθηκε από τον χρήστη θα εμφανίζεται στα αναπτυσσόμενα μενού του κουμπιού χρώματος. Αυτή η ρύθμιση ελέγχεται μέσω του διαλόγου επιλογέα χρώματος, στην καρτέλα λιστών. Απλώς προσθέστε ένα νέο σχήμα χρωμάτων και, στη συνέχεια, από το μενού σχημάτων ενεργοποιήστε τη νέα επιλογή «show in buttons». Είναι μια βολική συντόμευση αν έχετε σύνολα κοινών παλετών και θέλετε να είναι άμεσα διαθέσιμα μέσω του μενού χρώματος.
 
-![image60](images/entries/9453954d199c4950d7aecf153b6d5e53f820ff19.PNG.400x300_q85_crop.webp)
+![εικόνα60](images/entries/9453954d199c4950d7aecf153b6d5e53f820ff19.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
 ## Σύμβολα
-### Feature: Color picker is now embedded in layer style panel
-In QGIS 2.18 clicking a color button inside the layer style panel causes the color picker dialog to be opened inside the style panel itself rather than as a separate dialog. This allows for interactive modification of colors with immediate preview of the result.
+### Δυνατότητα: Ο επιλογέας χρώματος είναι πλέον ενσωματωμένος στο πάνελ στυλ στρώματος
+Στο QGIS 2.18, το κλικ σε ένα κουμπί χρώματος μέσα στο πάνελ στυλ στρώματος ανοίγει τον διάλογο επιλογέα χρώματος μέσα στο ίδιο το πάνελ στυλ, αντί για ξεχωριστό διάλογο. Αυτό επιτρέπει τη διαδραστική τροποποίηση χρωμάτων με άμεση προεπισκόπηση του αποτελέσματος.
 
-![image42](images/entries/3af7533f5148810d0c26a221d7acdccaf1d7a835.png.400x300_q85_crop.webp)
+![εικόνα42](images/entries/3af7533f5148810d0c26a221d7acdccaf1d7a835.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Labelling
-### Feature: Substitution list support for labeling
-Adds the ability to specify a list of text substitutes to make which apply to label text. Eg abbrevating street types.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+## Ετικετοποίηση
+### Δυνατότητα: Υποστήριξη λίστας υποκαταστάσεων για ετικετοποίηση
+Προσθέτει τη δυνατότητα καθορισμού μιας λίστας υποκαταστάσεων κειμένου που εφαρμόζονται στο κείμενο των ετικετών. Π.χ. συντομογραφία των τύπων οδών.
 
-Users can export and import lists of substitutes to make reuse and sharing easier.
+Οι χρήστες μπορούν να εξάγουν και να εισάγουν λίστες υποκαταστάσεων για ευκολότερη επαναχρησιμοποίηση και κοινή χρήση.
 
-![image43](images/entries/a73aec5fad4c5e39800e462bbac6dd2597f98cba.png.400x300_q85_crop.webp)
+![εικόνα43](images/entries/a73aec5fad4c5e39800e462bbac6dd2597f98cba.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Improved line label placement algorithm
-The parallel labeling mode for line layers has been greatly improved, with a new algorithm which avoids placing labels over jagged parts of the feature geometries.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Βελτιωμένος αλγόριθμος τοποθέτησης ετικετών γραμμής
+Η παράλληλη λειτουργία ετικετοποίησης για στρώματα γραμμών βελτιώθηκε σημαντικά, με νέο αλγόριθμο που αποφεύγει την τοποθέτηση ετικετών πάνω από οδοντωτά τμήματα των γεωμετριών των στοιχείων.
 
-![image44](images/entries/5b77d12263e0dabfb0649f27d92188613796f409.png.400x300_q85_crop.webp)
+![εικόνα44](images/entries/5b77d12263e0dabfb0649f27d92188613796f409.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τον Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Label polygons using curved labels along perimeter
-This adds a new mode for labeling polygons where the perimeter of the polygon is labeled using curved labeling.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Ετικετοποίηση πολυγώνων με καμπύλες ετικέτες κατά μήκος της περιμέτρου
+Αυτό προσθέτει μια νέα λειτουργία για ετικετοποίηση πολυγώνων όπου η περίμετρος του πολυγώνου ετικετοποιείται με χρήση καμπύλων ετικετών.
 
-![image45](images/entries/c7a28cf09a0f1646210faaae85a56c2209ee15e9.PNG.400x300_q85_crop.webp)
+![εικόνα45](images/entries/c7a28cf09a0f1646210faaae85a56c2209ee15e9.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
 ## Απόδοση
-### Feature: Preview of raster tiles (WMTS and XYZ layers)
-In previous versions of QGIS, users had to wait until download of all tiles of a layer has finished in order to view the resulting map. This has now been fixed and the tiles show up in map canvas immediately as they get downloaded, improving the user experience by greatly lowering the time until something is shown. Moreover, previously downloaded tiles from lower or higher resolutions may be used for the preview functionality in the areas where the tiles with correct resolution have not been downloaded yet.
+### Δυνατότητα: Προεπισκόπηση ψηφίδων raster (στρώματα WMTS και XYZ)
+Σε προηγούμενες εκδόσεις του QGIS, οι χρήστες έπρεπε να περιμένουν μέχρι να ολοκληρωθεί η λήψη όλων των ψηφίδων ενός στρώματος για να δουν τον προκύπτοντα χάρτη. Αυτό έχει πλέον διορθωθεί και οι ψηφίδες εμφανίζονται στον καμβά του χάρτη αμέσως μόλις ληφθούν, βελτιώνοντας την εμπειρία χρήστη με σημαντική μείωση του χρόνου μέχρι να εμφανιστεί κάτι. Επιπλέον, ψηφίδες που έχουν ληφθεί προηγουμένως από χαμηλότερες ή υψηλότερες αναλύσεις μπορούν να χρησιμοποιηθούν για την προεπισκόπηση στις περιοχές όπου δεν έχουν ληφθεί ακόμη οι ψηφίδες με τη σωστή ανάλυση.
 
-![image46](images/entries/007bf6d09a1f67e0c0c4ee71d48081185c0c5c84.gif)
+![εικόνα46](images/entries/007bf6d09a1f67e0c0c4ee71d48081185c0c5c84.gif)
 
-This feature was funded by [Land Information New Zealand](http://www.linz.govt.nz/)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [Land Information New Zealand](http://www.linz.govt.nz/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
-### Feature: Cancellable rendering of rasters (WMS, WMTS, WCS and XYZ layers)
-This enhancement improves user experience when working with raster layers coming from remote servers. Previously one would need to wait until downloads are fully complete in order to be able to zoom or pan the map again, because the user interface would stay frozen in the meanwhile. This is now fixed by the fact that the rendering of raster layers can be cancelled any time.
+Η δυνατότητα αυτή αναπτύχθηκε από [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+### Δυνατότητα: Δυνατότητα ακύρωσης της απόδοσης raster (στρώματα WMS, WMTS, WCS και XYZ)
+Αυτή η βελτίωση βελτιώνει την εμπειρία χρήστη κατά την εργασία με στρώματα raster που προέρχονται από απομακρυσμένους διακομιστές. Προηγουμένως, κάποιος έπρεπε να περιμένει μέχρι να ολοκληρωθούν πλήρως οι λήψεις για να μπορέσει να μεγεθύνει ή να μετακινήσει ξανά τον χάρτη, επειδή το περιβάλλον χρήστη παρέμενε παγωμένο εν τω μεταξύ. Αυτό έχει πλέον διορθωθεί, καθώς η απόδοση των στρωμάτων raster μπορεί να ακυρωθεί οποιαδήποτε στιγμή.
 
-This feature was funded by [Land Information New Zealand](http://www.linz.govt.nz/)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [Land Information New Zealand](http://www.linz.govt.nz/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
-## Data Management
-### Feature: Add flag to only copy selected features
-The offline editing plugins is a default plugin that ships with QGIS and allows you to offline a remote dataset (e.g. from a database), edit it in the field, and then resynchonise it when you get back to your office. This extends the offline editing possibilities to only work on subset of large layers.
+Η δυνατότητα αυτή αναπτύχθηκε από [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+## Διαχείριση Δεδομένων
+### Δυνατότητα: Προσθήκη σημαίας για αντιγραφή μόνο των επιλεγμένων στοιχείων
+Το πρόσθετο offline editing είναι ένα προεπιλεγμένο πρόσθετο που περιλαμβάνεται στο QGIS και σας επιτρέπει να μεταφέρετε εκτός σύνδεσης ένα απομακρυσμένο σύνολο δεδομένων (π.χ. από μια βάση δεδομένων), να το επεξεργαστείτε στο πεδίο και στη συνέχεια να το συγχρονίσετε ξανά όταν επιστρέψετε στο γραφείο σας. Αυτό επεκτείνει τις δυνατότητες επεξεργασίας εκτός σύνδεσης ώστε να λειτουργούν μόνο σε υποσύνολο μεγάλων στρωμάτων.
 
-![image47](images/entries/ec977674f356d5376d19be49534818a4cc830c64.png.400x300_q85_crop.webp)
+![εικόνα47](images/entries/ec977674f356d5376d19be49534818a4cc830c64.png.400x300_q85_crop.webp)
 
-This feature was funded by DB Fahrwegdienste GmbH
+Η δυνατότητα αυτή χρηματοδοτήθηκε από DB Fahrwegdienste GmbH
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-## Forms and Widgets
-### Feature: Allow controlling labels for individual edit widgets
-Allow controlling labels for individual edit widgets in a form. In the drag and drop designer, a double click on an item will allow controlling if the label should be shown for each item individually.
+Η δυνατότητα αυτή αναπτύχθηκε από [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+## Φόρμες και widgets
+### Δυνατότητα: Έλεγχος των ετικετών για μεμονωμένα widgets επεξεργασίας
+Επιτρέπει τον έλεγχο των ετικετών για μεμονωμένα widgets επεξεργασίας σε μια φόρμα. Στον σχεδιαστή drag and drop, ένα διπλό κλικ σε ένα στοιχείο επιτρέπει τον έλεγχο του αν η ετικέτα θα εμφανίζεται για κάθε στοιχείο ξεχωριστά.
 
-In addition it is possible to configure if the link/unlink buttons are shown in relation reference widget, which is useful to hide in 1:n relations where a child can\'t exist without its parents.
+Επιπλέον, είναι δυνατό να διαμορφωθεί αν εμφανίζονται τα κουμπιά σύνδεσης/αποσύνδεσης στο widget αναφοράς σχέσης, κάτι που είναι χρήσιμο για απόκρυψη σε σχέσεις 1:n όπου ένα παιδί δεν μπορεί να υπάρξει χωρίς τους γονείς του.
 
-![image48](images/entries/6d827c6b286f137ec9de1d97a15c745764494d0a.png.400x300_q85_crop.webp)
+![εικόνα48](images/entries/6d827c6b286f137ec9de1d97a15c745764494d0a.png.400x300_q85_crop.webp)
 
-This feature was funded by [Kanton Zug, GIS-Fachstelle](http://geo.zg.ch/)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [Kanton Zug, GIS-Fachstelle](http://geo.zg.ch/)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Feature: Conditional visibility for tabs and group boxes
-This adds a new configuration option to conditionally show or hide tabs and groupboxes in drag and drop designer forms.
+Η δυνατότητα αυτή αναπτύχθηκε από [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+### Δυνατότητα: Υπό συνθήκη ορατότητα για καρτέλες και πλαίσια ομάδων
+Αυτό προσθέτει μια νέα επιλογή διαμόρφωσης για υπό συνθήκη εμφάνιση ή απόκρυψη καρτελών και πλαισίων ομάδων σε φόρμες του σχεδιαστή drag and drop.
 
-Configuration is done via a double click in the designer tree in the fields configuration interface.
+Η διαμόρφωση γίνεται με διπλό κλικ στο δέντρο του σχεδιαστή στο περιβάλλον διαμόρφωσης πεδίων.
 
-An expression can be entered to control the visibility. The expression will be re-evaluated everytime values in the form change and the tab or groupbox shown/hidden accordingly.
+Μπορεί να εισαχθεί μια έκφραση για τον έλεγχο της ορατότητας. Η έκφραση θα επαναξιολογείται κάθε φορά που αλλάζουν τιμές στη φόρμα και η καρτέλα ή το πλαίσιο ομάδας θα εμφανίζεται/αποκρύπτεται ανάλογα.
 
-![image49](images/entries/8adda1d639ba9b46b15f8a70b38c6cfd407d2515.png.400x300_q85_crop.webp)
+![εικόνα49](images/entries/8adda1d639ba9b46b15f8a70b38c6cfd407d2515.png.400x300_q85_crop.webp)
 
-This feature was developed by [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
-### Feature: Client side default field values
-Allows an expression to be set for a vector layer field which is used to evaluate a default value for this field. Default value expressions can utilise properties of the feature which exist at the time of calling, such as digitized geometries. Expression variables can also be used in default value expressions, making it easy to eg insert a user\'s name, the current datetime, project path, etc.
+Η δυνατότητα αυτή αναπτύχθηκε από [Matthias Kuhn (OPENGIS.ch)](http://www.opengis.ch/)
+### Δυνατότητα: Προεπιλεγμένες τιμές πεδίου στην πλευρά του πελάτη
+Επιτρέπει τον ορισμό μιας έκφρασης για ένα πεδίο διανυσματικού στρώματος η οποία χρησιμοποιείται για την αξιολόγηση μιας προεπιλεγμένης τιμής για αυτό το πεδίο. Οι εκφράσεις προεπιλεγμένης τιμής μπορούν να χρησιμοποιούν ιδιότητες του στοιχείου που υπάρχουν τη στιγμή της κλήσης, όπως ψηφιοποιημένες γεωμετρίες. Μεταβλητές έκφρασης μπορούν επίσης να χρησιμοποιηθούν σε εκφράσεις προεπιλεγμένης τιμής, διευκολύνοντας π.χ. την εισαγωγή του ονόματος του χρήστη, της τρέχουσας datetime, της διαδρομής έργου, κ.λπ.
 
-![image50](images/entries/49a9d8a5c38f04d96cf37ad190a97dd4dc4b5025.png.400x300_q85_crop.webp)
+![εικόνα50](images/entries/49a9d8a5c38f04d96cf37ad190a97dd4dc4b5025.png.400x300_q85_crop.webp)
 
-This feature was funded by DB Fahrwegdienste GmbH
+Η δυνατότητα αυτή χρηματοδοτήθηκε από DB Fahrwegdienste GmbH
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Map Composer
-### Feature: True North Arrows
-QGIS 2.18 adds support for orienting north arrows in the composer to True North. Previously all arrows were aligned to grid north, which is unsuitable for polar regions or non-north up projections (such as some South African projection systems). Now, you can choose to orient arrows to either grid north or true north. There\'s also an optional offset angle, which can be used to specify a grid convergence to make your arrows orient to magnetic north!
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+## Συνθέτης Χαρτών
+### Δυνατότητα: Βέλη αληθινού βορρά (True North)
+Το QGIS 2.18 προσθέτει υποστήριξη για προσανατολισμό των βελών βορρά στον συνθέτη προς τον αληθινό βορρά (True North). Προηγουμένως όλα τα βέλη ευθυγραμμίζονταν με τον βορρά του πλέγματος, κάτι που είναι ακατάλληλο για πολικές περιοχές ή προβολές όπου ο βορράς δεν είναι στο πάνω μέρος (όπως ορισμένα νοτιοαφρικανικά συστήματα προβολής). Πλέον μπορείτε να επιλέξετε προσανατολισμό των βελών είτε προς τον βορρά του πλέγματος είτε προς τον αληθινό βορρά. Υπάρχει επίσης προαιρετική γωνία offset, η οποία μπορεί να χρησιμοποιηθεί για να καθορίσει μια σύγκλιση πλέγματος ώστε τα βέλη σας να προσανατολίζονται προς τον μαγνητικό βορρά!
 
-![image51](images/entries/b36b83066c2361e4a9647ee830b55b01a04ce4c5.png.400x300_q85_crop.webp)
+![εικόνα51](images/entries/b36b83066c2361e4a9647ee830b55b01a04ce4c5.png.400x300_q85_crop.webp)
 
-This feature was funded by [Norwegian Polar Institute\'s Quantarctica project](http://quantarctica.npolar.no)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από το έργο [Quantarctica του Norwegian Polar Institute](http://quantarctica.npolar.no)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
 ## Επεξεργασία
-### Feature: Point on surface algorithm
-This new algorithm is similar to the centroids algorithm, but where a centroid may fall outside its corresponding feature the \'Point on surface\' algorithm is guaranteed to create a point which is inside the corresponding polygon feature (or touching the corresponding line feature for line layers).
+### Δυνατότητα: Αλγόριθμος «Point on surface»
+Ο νέος αυτός αλγόριθμος είναι παρόμοιος με τον αλγόριθμο κεντροειδών, αλλά ενώ ένα κεντροειδές μπορεί να πέσει εκτός του αντίστοιχου στοιχείου, ο αλγόριθμος «Point on surface» εγγυάται τη δημιουργία ενός σημείου που βρίσκεται μέσα στο αντίστοιχο πολυγωνικό στοιχείο (ή εφάπτεται του αντίστοιχου στοιχείου γραμμής για στρώματα γραμμών).
 
-![image52](images/entries/133a854441e2ade7bec91a48e9a1f1d4b1d012ac.png.400x300_q85_crop.webp)
+![εικόνα52](images/entries/133a854441e2ade7bec91a48e9a1f1d4b1d012ac.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Processing dissolve algorithm accepts multiple fields
-The dissolve algorithm now allows you to dissolve based on more than one field value. In previous QGIS versions a dissolve could only group features by a single field value.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Ο αλγόριθμος dissolve του Processing δέχεται πολλαπλά πεδία
+Ο αλγόριθμος dissolve επιτρέπει πλέον τη διάλυση με βάση περισσότερες από μία τιμές πεδίου. Σε προηγούμενες εκδόσεις του QGIS, μια διάλυση μπορούσε να ομαδοποιήσει στοιχεία μόνο με βάση μία τιμή πεδίου.
 
-![image53](images/entries/a75b372f431c98592bdaccbc0bf4e90654969fa2.PNG.400x300_q85_crop.webp)
+![εικόνα53](images/entries/a75b372f431c98592bdaccbc0bf4e90654969fa2.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Optimised processing clip algorithm
-The processing clip algorithm has been optimised for common use scenarios, resulting in dramatic speedups for clipping operations. For example:
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Βελτιστοποιημένος αλγόριθμος clip του processing
+Ο αλγόριθμος clip του processing βελτιστοποιήθηκε για συνήθεις περιπτώσεις χρήσης, με αποτέλεσμα δραματικές αυξήσεις ταχύτητας στις λειτουργίες αποκοπής. Για παράδειγμα:
 
-**Clipping a roads layer with 1 million lines against 2 polygons**
+**Αποκοπή ενός στρώματος οδών με 1 εκατομμύριο γραμμές με 2 πολύγωνα**
 
-| **Earlier versions:** 5 mins 30 seconds | **QGIS 2.18:** 10 seconds
+| **Προηγούμενες εκδόσεις:** 5 λεπτά 30 δευτερόλεπτα | **QGIS 2.18:** 10 δευτερόλεπτα
 
-**Clipping a 5 million point address layer against 2 polygons**
+**Αποκοπή ενός στρώματος διευθύνσεων 5 εκατομμυρίων σημείων με 2 πολύγωνα**
 
-| **Earlier versions:** 50 minutes | **QGIS 2.18:** 30 seconds
+| **Προηγούμενες εκδόσεις:** 50 λεπτά | **QGIS 2.18:** 30 δευτερόλεπτα
 
-![image54](images/entries/f975cb641b319e952264dc1e706deafdfd2b7496.png.400x300_q85_crop.webp)
+![εικόνα54](images/entries/f975cb641b319e952264dc1e706deafdfd2b7496.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Bounding boxes algorithm
-This new algorithm calculates the bounding box (envelope) of each feature in the input layer.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Αλγόριθμος οριοθετημένων πλαισίων
+Ο νέος αυτός αλγόριθμος υπολογίζει το οριοθετημένο πλαίσιο (περίβλημα) κάθε στοιχείου στο στρώμα εισόδου.
 
-![image55](images/entries/398557f0cfe897a227fea70ceef700f9ab048e2d.png.400x300_q85_crop.webp)
+![εικόνα55](images/entries/398557f0cfe897a227fea70ceef700f9ab048e2d.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Merge connected lines algorithm
-This algorithm joins all the connected parts of MultiLineString geometries into single LineString geometries. If any parts of the input MultiLineString geometries are not connected, the resultant geometry will be a MultiLineString containing any lines which could be merged and any non-connected line parts.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Αλγόριθμος συγχώνευσης συνδεδεμένων γραμμών
+Ο αλγόριθμος αυτός ενώνει όλα τα συνδεδεμένα τμήματα γεωμετριών MultiLineString σε μεμονωμένες γεωμετρίες LineString. Αν κάποια τμήματα των γεωμετριών MultiLineString εισόδου δεν είναι συνδεδεμένα, η προκύπτουσα γεωμετρία θα είναι ένα MultiLineString που περιέχει τυχόν γραμμές που μπορούσαν να συγχωνευτούν και τυχόν μη συνδεδεμένα τμήματα γραμμών.
 
-![image56](images/entries/7ebf10a71a1c3f28d48a2c19f7ad1f08ca75bf80.PNG.400x300_q85_crop.webp)
+![εικόνα56](images/entries/7ebf10a71a1c3f28d48a2c19f7ad1f08ca75bf80.PNG.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-### Feature: Geometry boundary algorithm
-This new algorithm returns the closure of the combinatorial boundary of the input geometries (ie the topological boundary of the geometry). For instance, a polygon geometry will have a boundary consisting of the linestrings for each ring in the polygon, and a line geometry will have a boundary consisting of the start and end points of the line. This algorithm is only valid for polygon or line layers.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+### Δυνατότητα: Αλγόριθμος ορίου γεωμετρίας
+Ο νέος αυτός αλγόριθμος επιστρέφει το κλείσιμο του συνδυαστικού ορίου των γεωμετριών εισόδου (δηλ. το τοπολογικό όριο της γεωμετρίας). Για παράδειγμα, μια πολυγωνική γεωμετρία θα έχει όριο που αποτελείται από τις γραμμές κάθε δακτυλίου του πολυγώνου, και μια γραμμική γεωμετρία θα έχει όριο που αποτελείται από τα σημεία έναρξης και λήξης της γραμμής. Ο αλγόριθμος αυτός είναι έγκυρος μόνο για στρώματα πολυγώνων ή γραμμών.
 
-![image57](images/entries/907b7b5c36af36547f10f33f65e9655a5cbe5a67.png.400x300_q85_crop.webp)
+![εικόνα57](images/entries/907b7b5c36af36547f10f33f65e9655a5cbe5a67.png.400x300_q85_crop.webp)
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Data Providers
-### Feature: Native support of XYZ tile layers
-Raster tiles in XYZ format are now natively supported within WMS data providers, allowing users to display basemaps from other sources without requiring third-party plugins like QuickMapServices or OpenLayers anymore.
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+## Πάροχοι δεδομένων
+### Δυνατότητα: Εγγενής υποστήριξη στρωμάτων ψηφίδων XYZ
+Οι ψηφίδες raster σε μορφή XYZ υποστηρίζονται πλέον εγγενώς στους παρόχους δεδομένων WMS, επιτρέποντας στους χρήστες να εμφανίζουν βασικούς χάρτες από άλλες πηγές χωρίς να απαιτούνται πλέον πρόσθετα τρίτων όπως QuickMapServices ή OpenLayers.
 
-To add connections to XYZ layers, just open browser dock widget, look for item called \"Tile Server (XYZ)\" and right click it to get a popup menu with \"New connection\" action. You will be asked for URL, in which `{x}`, `{y}`, `{z}` will be replaced by the actual tile numbers according to the current map view. For example, to add OpenStreetMap base map, one may use this URL: `http://c.tile.openstreetmap.org/{z}/{x}/{y}.png`
+Για να προσθέσετε συνδέσεις σε στρώματα XYZ, απλώς ανοίξτε το widget dock του browser, αναζητήστε το στοιχείο «Tile Server (XYZ)» και κάντε δεξί κλικ σε αυτό για να εμφανιστεί ένα αναδυόμενο μενού με την ενέργεια «New connection». Θα σας ζητηθεί μια διεύθυνση URL, στην οποία τα `{x}`, `{y}`, `{z}` θα αντικαθίστανται από τους πραγματικούς αριθμούς ψηφίδων σύμφωνα με την τρέχουσα προβολή χάρτη. Για παράδειγμα, για να προσθέσετε βασικό χάρτη OpenStreetMap, μπορείτε να χρησιμοποιήσετε αυτή τη διεύθυνση URL: `http://c.tile.openstreetmap.org/{z}/{x}/{y}.png`
 
-The data provider also supports encoding of XYZ tile numbers into \"quadkeys\" used by Bing. Simply use `{q}` instead of `{x}`, `{y}` and `{z}` in the URL.
+Ο πάροχος δεδομένων υποστηρίζει επίσης την κωδικοποίηση των αριθμών ψηφίδων XYZ σε «quadkeys» που χρησιμοποιούνται από το Bing. Απλώς χρησιμοποιήστε `{q}` αντί για `{x}`, `{y}` και `{z}` στη διεύθυνση URL.
 
-![image61](images/entries/f69a3601e9201e38f9a561d40807512035da2298.gif)
+![εικόνα61](images/entries/f69a3601e9201e38f9a561d40807512035da2298.gif)
 
-This feature was funded by [Lutra Consulting](http://www.lutraconsulting.co.uk/)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [Lutra Consulting](http://www.lutraconsulting.co.uk/)
 
-This feature was developed by [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
+Η δυνατότητα αυτή αναπτύχθηκε από [Martin Dobias (Lutra Consulting)](http://www.lutraconsulting.co.uk/)
 ## QGIS Εξυπηρετητής
-### Feature: Possibility to segmentize feature info geometry in server
-Necessary for geometries that contain curves (CircularArc, CompoundCurve, CurvePolygon), but the web client (e.g. QGIS Web Client) can\'t handle the display of these geometry types.
+### Δυνατότητα: Δυνατότητα τμηματοποίησης της γεωμετρίας πληροφοριών στοιχείου στον διακομιστή
+Απαραίτητο για γεωμετρίες που περιέχουν καμπύλες (CircularArc, CompoundCurve, CurvePolygon), αλλά ο πελάτης web (π.χ. QGIS Web Client) δεν μπορεί να χειριστεί την εμφάνιση αυτών των τύπων γεωμετρίας.
 
-This feature can be enabled in the \"OWS server\" tab in the \"Project Properties\" dialogue.
+Αυτή η δυνατότητα μπορεί να ενεργοποιηθεί στην καρτέλα «OWS server» του διαλόγου «Project Properties».
 
-![image62](images/entries/f4b9cf3ba10669b933eb3f3a5c401f675ad76533.png.400x300_q85_crop.webp)
+![εικόνα62](images/entries/f4b9cf3ba10669b933eb3f3a5c401f675ad76533.png.400x300_q85_crop.webp)
 
-This feature was funded by Andreas Neumann
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τον Andreas Neumann
 
-This feature was developed by [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
+Η δυνατότητα αυτή αναπτύχθηκε από [Marco Hugentobler (Sourcepole)](http://www.sourcepole.ch/)
 ## Πρόσθετα
-### Feature: DB Manager: Add the ability to update SQL Layer
-With this feature the user can update the layer datasource if it\'s based on an SQL request.
+### Δυνατότητα: DB Manager: Προσθήκη δυνατότητας ενημέρωσης SQL Layer
+Με αυτή τη δυνατότητα ο χρήστης μπορεί να ενημερώσει την πηγή δεδομένων του στρώματος αν βασίζεται σε αίτηση SQL.
 
-This feature was funded by [Ifremer](http://wwz.ifremer.fr)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [Ifremer](http://wwz.ifremer.fr)
 
-This feature was developed by [3Liz](http://3liz.com)
-## Programmability
-### Feature: Expose GEOS linear referencing function to QgsGeometry
-A new function `QgsGeometry::lineLocatePoint()` has been added for retrieving the distance along a linestring to the nearest position on the linestring to a given point.
+Αυτή η δυνατότητα αναπτύχθηκε από την [3Liz](http://3liz.com)
+## Προγραμματιστικότητα
+### Δυνατότητα: Έκθεση της συνάρτησης γραμμικής αναφοράς GEOS στο QgsGeometry
+Προστέθηκε μια νέα συνάρτηση `QgsGeometry::lineLocatePoint()` για την ανάκτηση της απόστασης κατά μήκος μιας γραμμής μέχρι την πλησιέστερη θέση στη γραμμή προς ένα δεδομένο σημείο.
 
-This feature was funded by [North Road](http://north-road.com)
+Η δυνατότητα αυτή χρηματοδοτήθηκε από [North Road](http://north-road.com)
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
-## Feature: New PyQGIS classes in 2.18
-### New core classes
-- [QgsAnnotation](https://qgis.org/api/classQgsAnnotation.html) - an interface for annotation items which are drawn over a map
-- [QgsFeedback](https://qgis.org/api/classQgsFeedback.html) - a base class for feedback objects to be used for cancellation of something running in a worker thread
-- [QgsOptionalExpression](https://qgis.org/api/classQgsOptionalExpression.html) - an expression with an additional enabled flag
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
+## Δυνατότητα: Νέες κλάσεις PyQGIS στο 2.18
+### Νέες κλάσεις πυρήνα
+- [QgsAnnotation](https://qgis.org/api/classQgsAnnotation.html) - διασύνδεση για στοιχεία σχολιασμού που σχεδιάζονται πάνω από έναν χάρτη
+- [QgsFeedback](https://qgis.org/api/classQgsFeedback.html) - βασική κλάση για αντικείμενα ανατροφοδότησης που χρησιμοποιούνται για ακύρωση μιας εκτέλεσης σε νήμα εργασίας
+- [QgsOptionalExpression](https://qgis.org/api/classQgsOptionalExpression.html) - μια έκφραση με πρόσθετη σημαία ενεργοποίησης
 
-### New GUI classes, Reusable widgets
-- [QgsExpressionLineEdit](https://qgis.org/api/classQgsExpressionLineEdit.html) - includes a line edit for entering expressions together with a button to open the expression creation dialog. This widget is designed for use in contexts where no layer fields are available for use in an expression and space is constrained.
-- [QgsTabWidget](https://qgis.org/api/classQgsTabWidget.html) - similar to QTabWidget but with additional methods to temporarily hide/show tabs
+### Νέες κλάσεις GUI, Επαναχρησιμοποιήσιμα widgets
+- [QgsExpressionLineEdit](https://qgis.org/api/classQgsExpressionLineEdit.html) - περιλαμβάνει μια γραμμή επεξεργασίας για εισαγωγή εκφράσεων μαζί με ένα κουμπί για άνοιγμα του διαλόγου δημιουργίας έκφρασης. Το widget αυτό είναι σχεδιασμένο για χρήση σε περιβάλλοντα όπου δεν υπάρχουν πεδία στρώματος διαθέσιμα για χρήση σε έκφραση και ο χώρος είναι περιορισμένος.
+- [QgsTabWidget](https://qgis.org/api/classQgsTabWidget.html) - παρόμοιο με QTabWidget αλλά με πρόσθετες μεθόδους για προσωρινή απόκρυψη/εμφάνιση καρτελών
 
-## Feature: New expression functions
-QGIS 2.18 adds several new expression functions, including functions for angle/distance interpolation.
-- `line_merge`: merges a MultiLineString geometry into connected LineStrings
-- `boundary`: returns a geometry\'s topological boundary, ie for polygons this is a MultiLineString representing the polygon\'s rings
-- `angle_at_vertex`: returns the average (bisector) angle to a geometry at a specified vertex index
-- `distance_to_vertex`: returns distance along geometry to a specified vertex index
-- `line_interpolate_angle`: calculates the angle parallel to a geometry at the specified distance along the geometry
-- `line_interpolate_point`: returns a point on line at distance
-- `line_locate_point`: returns distance along line to nearest line location closest to specified point
+## Δυνατότητα: Νέες συναρτήσεις εκφράσεων
+Το QGIS 2.18 προσθέτει αρκετές νέες συναρτήσεις εκφράσεων, συμπεριλαμβανομένων συναρτήσεων παρεμβολής γωνίας/απόστασης.
+- `line_merge`: συγχωνεύει μια γεωμετρία MultiLineString σε συνδεδεμένα LineStrings
+- `boundary`: επιστρέφει το τοπολογικό όριο μιας γεωμετρίας, δηλ. για πολύγωνα αυτό είναι ένα MultiLineString που αναπαριστά τους δακτυλίους του πολυγώνου
+- `angle_at_vertex`: επιστρέφει τη μέση γωνία (διχοτόμου) προς μια γεωμετρία σε έναν καθορισμένο δείκτη κορυφής
+- `distance_to_vertex`: επιστρέφει την απόσταση κατά μήκος της γεωμετρίας έως έναν καθορισμένο δείκτη κορυφής
+- `line_interpolate_angle`: υπολογίζει τη γωνία παράλληλα προς μια γεωμετρία στην καθορισμένη απόσταση κατά μήκος της γεωμετρίας
+- `line_interpolate_point`: επιστρέφει ένα σημείο στη γραμμή σε δεδομένη απόσταση
+- `line_locate_point`: επιστρέφει την απόσταση κατά μήκος της γραμμής έως την πλησιέστερη θέση γραμμής που είναι πιο κοντά στο καθορισμένο σημείο
 
-This feature was funded by Andreas Neumann
+Αυτή η δυνατότητα χρηματοδοτήθηκε από τον Andreas Neumann
 
-This feature was developed by [Nyall Dawson (North Road)](http://north-road.com)
+Αυτή η δυνατότητα αναπτύχθηκε από τον [Nyall Dawson (North Road)](http://north-road.com)
 
 {{<content-end >}}

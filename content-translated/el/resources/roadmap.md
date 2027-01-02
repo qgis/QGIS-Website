@@ -11,10 +11,10 @@ type: page
 {{<rich-box-start id="binary-availability" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-#### About these dates and binary availability
-The dates below are **source code** release dates. Binary installers are built by the platform maintainers and normally follow soon after, usually within a few days.
+#### Σχετικά με αυτές τις ημερομηνίες και τη διαθεσιμότητα δυαδικών
+Οι παρακάτω ημερομηνίες είναι ημερομηνίες έκδοσης **πηγαίου κώδικα**. Οι δυαδικοί εγκαταστάτες δημιουργούνται από τους συντηρητές της πλατφόρμας και συνήθως ακολουθούν σύντομα μετά, συνήθως εντός λίγων ημερών.
 
-Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{< param "release" >}}**. Please see the [download page]({{< ref "download" >}}).
+Επί του παρόντος διαθέσιμα δυαδικά: **LTR {{< param "ltrrelease" >}}** και **Latest {{< param "release" >}}**. Δείτε τη [σελίδα λήψης]({{< ref "download" >}}).
 
 {{<rich-content-end >}}
 
@@ -52,7 +52,7 @@ Currently available binaries: **LTR {{< param "ltrrelease" >}}** and **Latest {{
 
 Μόλις κάποια πακέτα είναι διαθέσιμα, η έκδοση μπορεί να ανακοινωθεί και ο ιστότοπος ενημερώνεται αναλόγως.
 ## Χρονοδιάγραμμα εκδόσεων
-The schedule is aligned to produce roughly the same dates for each year given our four-monthly releases with LTRs entering the LTR repo in late february.
+Το χρονοδιάγραμμα είναι ευθυγραμμισμένο ώστε να παράγει περίπου τις ίδιες ημερομηνίες κάθε χρόνο, δεδομένων των τετράμηνων εκδόσεών μας με τα LTR να εισέρχονται στο αποθετήριο LTR στα τέλη φεβρουαρίου.
 
 Από την 2.12 και μετά, η φάση ανάπτυξης διαρκεί πάντα 12 εβδομάδες και η φάση παγώματος τουλάχιστον 5 εβδομάδες. Τα υπόλοιπα χρησιμοποιούνται για την παράταση της φάσης παγώματος των εκδόσεων LTR.
 
@@ -71,8 +71,8 @@ The schedule is aligned to produce roughly the same dates for each year given ou
 | FF | Πάγωμα λειτουργιών, τέλος φάσης ανάπτυξης |
 | PR | Ενδιάμεση έκδοση του τελευταίου κλαδιού έκδοσης και LTR |
 | EPR | Επιπλέον ενδιάμεση έκδοση |
-| <span class="rm-current"> current </span> | <span class="rm-current"> currently supported releases: {{< param "ltrrelease" >}} and {{< param "release" >}} </span> |
-| <span class="rm-next"> next </span> | <span class="rm-next"> next releases </span> |
+| <span class="rm-current"> τρέχουσα </span> | <span class="rm-current"> επί του παρόντος υποστηριζόμενες εκδόσεις: {{< param "ltrrelease" >}} και {{< param "release" >}} </span> |
+| <span class="rm-next"> επόμενη </span> | <span class="rm-next"> επόμενες εκδόσεις </span> |
 
 ## Θέση των προεκδόσεων / νυχτερινών builds{#qgis-prereleases }
 | Πλατφόρμα | Τοποθεσια |

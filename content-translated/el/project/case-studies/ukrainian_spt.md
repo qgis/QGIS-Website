@@ -7,65 +7,65 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/ukraine_spt1.png
-title: Ukrainian open initiative of creating tools for spatial planning in the QGIS
-  environment
+title: Ουκρανική ανοιχτή πρωτοβουλία δημιουργίας εργαλείων χωρικού σχεδιασμού στο
+  περιβάλλον QGIS
 type: case-study
 
 ---
 {{<content-start >}}
-# Ukrainian open initiative of creating tools for spatial planning in the QGIS environment
+# Ουκρανική ανοιχτή πρωτοβουλία δημιουργίας εργαλείων χωρικού σχεδιασμού στο περιβάλλον QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2022</span>
+  <span>31 Δεκεμβρίου 2022</span>
 </p>
 
 ## Εισαγωγή
-Formed in 2018, Julie\'s Data is a Ukrainian consulting agency delivering open-source solutions to broad public use. We focus mainly on strategic environmental assessment with GIS, urban planning, creating and teaching QGIS courses, and running the crowdsourcing project described below.
+Ιδρυμένη το 2018, η Julie\'s Data είναι μια ουκρανική συμβουλευτική εταιρεία που παρέχει λύσεις ανοιχτού κώδικα για ευρεία δημόσια χρήση. Επικεντρωνόμαστε κυρίως στη στρατηγική περιβαλλοντική εκτίμηση με GIS, στον πολεοδομικό σχεδιασμό, στη δημιουργία και διδασκαλία μαθημάτων QGIS και στη διαχείριση του έργου crowdsourcing που περιγράφεται παρακάτω.
 
-Working with local communities for the past few years, Julie\'s Data formed the concept of solving a particular array of public administration problems dictated by the lack of modern geodata management tools. One such problem - is the lack of high-quality, accessible, and legal local geospatial data from cadasters which enables communities to appear on the world investment map and allows them to form a healthy competition of proposals for sustainable development.
+Δουλεύοντας με τις τοπικές κοινότητες τα τελευταία χρόνια, η Julie\'s Data διαμόρφωσε την έννοια της επίλυσης ενός συγκεκριμένου συνόλου προβλημάτων δημόσιας διοίκησης που υπαγορεύεται από την έλλειψη σύγχρονων εργαλείων διαχείρισης γεωχωρικών δεδομένων. Ένα τέτοιο πρόβλημα - είναι η έλλειψη υψηλής ποιότητας, προσβάσιμων και νόμιμων τοπικών γεωχωρικών δεδομένων από κτηματολόγια, που επιτρέπει στις κοινότητες να εμφανίζονται στον παγκόσμιο επενδυτικό χάρτη και τους επιτρέπει να διαμορφώνουν έναν υγιή ανταγωνισμό προτάσεων για βιώσιμη ανάπτυξη.
 
-In February 2022, two days before the full-scale Russian aggression, the Ukrainian government adopted a decree defining the mandatory structure of spatial planning databases - the primary source of filling and running cadastral systems.
+Τον Φεβρουάριο του 2022, δύο ημέρες πριν από την πλήρους κλίμακας ρωσική επιθετικότητα, η ουκρανική κυβέρνηση υιοθέτησε ένα διάταγμα που όριζε την υποχρεωτική δομή των βάσεων δεδομένων χωρικού σχεδιασμού - την κύρια πηγή τροφοδότησης και λειτουργίας των κτηματολογικών συστημάτων.
 
-Following its open source attitude, at the beginning of June, Julie\'s Data (<https://juliesdata.com/>) launched a crowdsourcing initiative aimed to implement the above mentioned structure with open source tools and called to join everyone to the development of GIS-applied tools for spatial planning using QGIS.
-## Bringing spatial planning tools into life
-The initiative received significant feedback from the community - more than 100 applications from those who willed to join from various regions of Ukraine, including Kherson, Zaporizhzhia, Kharkiv, Chernihiv, Kyiv, Lviv, Ivano-Frankivsk, Poltava, and Vinnytsia regions.
+Ακολουθώντας τη φιλοσοφία ανοιχτού κώδικα, στις αρχές Ιουνίου, η Julie\'s Data (<https://juliesdata.com/>) ξεκίνησε μια πρωτοβουλία crowdsourcing με στόχο την υλοποίηση της προαναφερθείσας δομής με εργαλεία ανοιχτού κώδικα και κάλεσε όλους να συμμετάσχουν στην ανάπτυξη εργαλείων GIS για χωρικό σχεδιασμό με χρήση QGIS.
+## Θέτοντας σε ζωή τα εργαλεία χωρικού σχεδιασμού
+Η πρωτοβουλία έλαβε σημαντική ανταπόκριση από την κοινότητα - περισσότερες από 100 αιτήσεις από όσους ήθελαν να συμμετάσχουν από διάφορες περιοχές της Ουκρανίας, συμπεριλαμβανομένων των περιφερειών Kherson, Zaporizhzhia, Kharkiv, Chernihiv, Kyiv, Lviv, Ivano-Frankivsk, Poltava και Vinnytsia.
 
-As a result, a group of 62 participants of various specialties was formed - architects, geodesists, surveyors, cartographers, GIS specialists, ecologists, scientists, representatives of local government, and others. The participants set a goal to create high-quality spatial planning tools (SPT for convenience) based on the approved geodatabase structure so that every interested person can use them freely and without unnecessary operational costs for solving their tasks - in professional urban planning, scientific, educational, or public activity. Therefore, it was decided to distribute future SPT under the terms of the CC BY-SA license.
+Ως αποτέλεσμα, σχηματίστηκε μια ομάδα 62 συμμετεχόντων διαφόρων ειδικοτήτων - αρχιτέκτονες, γεωδαιστές, τοπογράφοι, χαρτογράφοι, ειδικοί GIS, οικολόγοι, επιστήμονες, εκπρόσωποι της τοπικής αυτοδιοίκησης και άλλοι. Οι συμμετέχοντες έθεσαν ως στόχο τη δημιουργία υψηλής ποιότητας εργαλείων χωρικού σχεδιασμού (SPT για συντομία) με βάση την εγκεκριμένη δομή της γεωβάσης, ώστε κάθε ενδιαφερόμενος να μπορεί να τα χρησιμοποιεί ελεύθερα και χωρίς περιττά λειτουργικά κόστη για την επίλυση των εργασιών του - σε επαγγελματικό πολεοδομικό σχεδιασμό, επιστημονική, εκπαιδευτική ή δημόσια δραστηριότητα. Επομένως, αποφασίστηκε η διανομή των μελλοντικών SPT υπό τους όρους της άδειας CC BY-SA.
 
-For the SPT implementation, QGIS was chosen, as it satisfies the two main requirements of the participants: firstly - to ensure each participant has the opportunity to join the work without obstacles, and the second - to give everyone the ability to use the developed SPT without unnecessary barriers and costs. Most of the participants got acquainted with QGIS for the first time during the project and began to use QGIS in their professional work.
+Για την υλοποίηση των SPT επιλέχθηκε το QGIS, καθώς ικανοποιεί τις δύο κύριες απαιτήσεις των συμμετεχόντων: πρώτον - να διασφαλιστεί ότι κάθε συμμετέχων έχει την ευκαιρία να ενταχθεί στην εργασία χωρίς εμπόδια, και δεύτερον - να δοθεί σε όλους η δυνατότητα να χρησιμοποιούν τα αναπτυγμένα SPT χωρίς περιττά εμπόδια και κόστη. Οι περισσότεροι από τους συμμετέχοντες γνώρισαν το QGIS για πρώτη φορά κατά τη διάρκεια του έργου και άρχισαν να χρησιμοποιούν το QGIS στην επαγγελματική τους εργασία.
 
-The initiative group was coordinated by its organizers, with regular meetings where tasks, proposals, questions, and problems that arose during the work were discussed. Most of the communication was in the messenger chat, where constructive discussions were held between the participants in search of the truth.
+Η ομάδα της πρωτοβουλίας συντονιζόταν από τους διοργανωτές της, με τακτικές συναντήσεις όπου συζητούνταν εργασίες, προτάσεις, ερωτήσεις και προβλήματα που προέκυπταν κατά τη διάρκεια της εργασίας. Το μεγαλύτερο μέρος της επικοινωνίας γινόταν στο chat του messenger, όπου διεξάγονταν εποικοδομητικές συζητήσεις μεταξύ των συμμετεχόντων σε αναζήτηση της αλήθειας.
 
-The working group successfully implemented the database in PostgreSQL and GeoPackage formats and created forms for the classes (layers), including the rules for data integrity approved by requirements for the geospatial database, which were set up in QGIS. The symbol library with the rule-based symbology for each class (layers) was set up in the .qgs project file. Layer style settings for each layer were tested and saved into the geospatial database of the SPT.
+Η ομάδα εργασίας υλοποίησε με επιτυχία τη βάση δεδομένων σε μορφές PostgreSQL και GeoPackage και δημιούργησε φόρμες για τις κλάσεις (στρώματα), συμπεριλαμβανομένων των κανόνων ακεραιότητας δεδομένων που εγκρίθηκαν από τις απαιτήσεις για τη γεωχωρική βάση δεδομένων, οι οποίοι ρυθμίστηκαν στο QGIS. Η βιβλιοθήκη συμβόλων με την βασισμένη σε κανόνες συμβολολογία για κάθε κλάση (στρώματα) ρυθμίστηκε στο αρχείο έργου .qgs. Οι ρυθμίσεις στυλ στρώματος για κάθε στρώμα δοκιμάστηκαν και αποθηκεύτηκαν στη γεωχωρική βάση δεδομένων των SPT.
 
 <figure>
 <img src="../images/ukraine_spt1.png" class="align-left" alt="ukraine_spt1.png" />
-<figcaption><em>An example of the symbol library</em></figcaption>
+<figcaption><em>Ένα παράδειγμα της βιβλιοθήκης συμβόλων</em></figcaption>
 </figure>
 
-Current developments of the initiative group were presented on October 19, 2022, at the open webinar \"Free tools for the urban planning documentation development. Presentation of the first stage\", which gathered a broad audience of specialists and community representatives from all over Ukraine.
+Οι τρέχουσες εξελίξεις της ομάδας της πρωτοβουλίας παρουσιάστηκαν στις 19 Οκτωβρίου 2022, στο ανοιχτό webinar \"Δωρεάν εργαλεία για την ανάπτυξη της πολεοδομικής τεκμηρίωσης. Παρουσίαση του πρώτου σταδίου\", το οποίο συγκέντρωσε ένα ευρύ κοινό ειδικών και εκπροσώπων της κοινότητας από όλη την Ουκρανία.
 
-During webinar project members shared their experience not only about participating in the project but also their own experience of using QGIS and their first achievements of urban planning documentation development with the help of created tools.
+Κατά τη διάρκεια του webinar τα μέλη του έργου μοιράστηκαν την εμπειρία τους όχι μόνο από τη συμμετοχή στο έργο αλλά και τη δική τους εμπειρία χρήσης του QGIS και τα πρώτα τους επιτεύγματα στην ανάπτυξη πολεοδομικής τεκμηρίωσης με τη βοήθεια των δημιουργημένων εργαλείων.
 
 <figure>
 <img src="../images/ukraine_spt2.png" class="align-left" alt="ukraine_spt2.png" />
-<figcaption><em>An example of urban plan created with SPT</em></figcaption>
+<figcaption><em>Ένα παράδειγμα πολεοδομικού σχεδίου που δημιουργήθηκε με SPT</em></figcaption>
 </figure>
 
-We understand that for the broad implementation of GIS into governance, Ukraine needs a solid open-source community. So, among other participants, we invited Anita Grazer, who shared her thoughts on how open-source solutions are used by the Austrian local governments and how they form a sustainable, resistant to challenges society.
+Κατανοούμε ότι για την ευρεία ενσωμάτωση του GIS στη διακυβέρνηση, η Ουκρανία χρειάζεται μια στιβαρή κοινότητα ανοιχτού κώδικα. Έτσι, μεταξύ άλλων συμμετεχόντων, προσκαλέσαμε την Anita Grazer, η οποία μοιράστηκε τις σκέψεις της για το πώς χρησιμοποιούνται οι λύσεις ανοιχτού κώδικα από τις αυστριακές τοπικές κυβερνήσεις και πώς διαμορφώνουν μια βιώσιμη κοινωνία, ανθεκτική στις προκλήσεις.
 
-The opinions expressed at the webinar resonated with the listeners, as evidenced by more than 600 requests for obtaining an SPT from architects, land managers, representatives of local authorities, university teachers, and scientists. Anyone can get the current SPT by submitting a web form here: <https://juliesdata.com/form/zapit-na-otrimannya-bgd-mistobud>. The video recording of the webinar is available on YouTube (<https://youtu.be/ZRX1nI5Tkv0/>).
-## Conclusions
-Our initiative continues its life and we invite everyone who wants to join it. The most important questions for the next stage are relationships between classes of the geospatial database, tools for topology rules verification, which are required by law, and also to develop a minimum set of SPT functionality for effective work with spatial documentation for local communities.
+Οι απόψεις που εκφράστηκαν στο webinar βρήκαν απήχηση στους ακροατές, όπως αποδεικνύεται από περισσότερες από 600 αιτήσεις για απόκτηση SPT από αρχιτέκτονες, διαχειριστές γης, εκπροσώπους τοπικών αρχών, πανεπιστημιακούς διδασκάλους και επιστήμονες. Ο καθένας μπορεί να αποκτήσει το τρέχον SPT υποβάλλοντας μια διαδικτυακή φόρμα εδώ: <https://juliesdata.com/form/zapit-na-otrimannya-bgd-mistobud>. Η βιντεοσκόπηση του webinar είναι διαθέσιμη στο YouTube (<https://youtu.be/ZRX1nI5Tkv0/>).
+## Συμπεράσματα
+Η πρωτοβουλία μας συνεχίζει τη ζωή της και προσκαλούμε όλους όσους θέλουν να συμμετάσχουν. Τα πιο σημαντικά ερωτήματα για το επόμενο στάδιο είναι οι σχέσεις μεταξύ των κλάσεων της γεωχωρικής βάσης δεδομένων, τα εργαλεία επαλήθευσης κανόνων τοπολογίας, τα οποία απαιτούνται από τον νόμο, και επίσης η ανάπτυξη ενός ελάχιστου συνόλου λειτουργικότητας SPT για αποτελεσματική εργασία με χωρική τεκμηρίωση για τις τοπικές κοινότητες.
 
-In these times of drastic changes, we see the fragility of societies built upon a centralized data infrastructure when the being of communities depends on the will of infrastructure owners.
+Σε αυτούς τους καιρούς ριζικών αλλαγών, βλέπουμε την ευθραυστότητα των κοινωνιών που είναι χτισμένες πάνω σε μια συγκεντρωτική υποδομή δεδομένων, όταν η ύπαρξη των κοινοτήτων εξαρτάται από τη θέληση των ιδιοκτητών της υποδομής.
 
-We believe that our SPT will become one of the applied tools for freedom to explore, create spatial data, and be engaged in political decision-making.
-## Authors
-Yuliia Maksymova, candidate of technical sciences, assistant at the geoinformatics and photogrammetry department of KNUBA, co-founder and GIS specialist in Julie\'s Data, facebook page <https://www.facebook.com/profile.php?id=100006853998055>. email: <office@juliesdata.com>
+Πιστεύουμε ότι το SPT μας θα γίνει ένα από τα εφαρμοσμένα εργαλεία για την ελευθερία εξερεύνησης, δημιουργίας χωρικών δεδομένων και συμμετοχής στη λήψη πολιτικών αποφάσεων.
+## Συγγραφείς
+Yuliia Maksymova, υποψήφια τεχνικών επιστημών, βοηθός στο τμήμα γεωπληροφορικής και φωτογραμμετρίας του KNUBA, συνιδρύτρια και ειδικός GIS στην Julie\'s Data, σελίδα facebook <https://www.facebook.com/profile.php?id=100006853998055>. email: <office@juliesdata.com>
 
-Oleksii Boiko, GIS specialist, co-founder at Julie\'s Data, email: <contact@juliesdata.com>.
+Oleksii Boiko, ειδικός GIS, συνιδρυτής στην Julie\'s Data, email: <contact@juliesdata.com>.
 
 {{<content-end >}}

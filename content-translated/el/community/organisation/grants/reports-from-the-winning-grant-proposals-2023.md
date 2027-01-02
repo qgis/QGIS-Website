@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2024-05-04'
-description: With the QGIS Grant Programme 2023, we were able to support four proposals
-  in the first round and an additional…
+description: Με το Πρόγραμμα Επιχορηγήσεων QGIS 2023, καταφέραμε να υποστηρίξουμε
+  τέσσερις προτάσεις στον πρώτο γύρο και μια επιπλέον…
 externalLink: https://blog.qgis.org/2024/05/04/reports-from-the-winning-grant-proposals-2023/
-title: Reports from the winning grant proposals 2023
+title: Αναφορές από τις νικήτριες προτάσεις επιχορήγησης 2023
 
 ---

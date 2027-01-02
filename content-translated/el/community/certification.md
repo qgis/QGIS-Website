@@ -11,12 +11,12 @@ type: page
 ---
 {{<content-start >}}
 # Πρόγραμμα Πιστοποίησης
-## QGIS Certificate
-Are you looking for courses with the official QGIS certificate? At the [QGIS Certification Programme website](https://certification.qgis.org/), you can explore an interactive map to locate organisations in your country that offer certified QGIS training and find upcoming courses that provide an official QGIS certificate.
+## Πιστοποιητικό QGIS
+Αναζητάτε μαθήματα με το επίσημο πιστοποιητικό QGIS; Στον [ιστότοπο του Προγράμματος Πιστοποίησης QGIS](https://certification.qgis.org/), μπορείτε να εξερευνήσετε έναν διαδραστικό χάρτη για να εντοπίσετε οργανισμούς στη χώρα σας που προσφέρουν πιστοποιημένη εκπαίδευση QGIS και να βρείτε επερχόμενα μαθήματα που παρέχουν επίσημο πιστοποιητικό QGIS.
 
 ![Φοιτητές με πιστοποιητικό](../students_with_certificate.webp "Φοιτητές με πιστοποιητικό")
 ## Γίνετε πιστοποιημένος εκπαιδευτικός οργανισμός QGIS
-Does your organisation participate actively in the QGIS community and offer high-quality training courses with QGIS? Then consider applying for the **QGIS Certification Programme**. As a member, you'll be able to issue the official QGIS certificate to participants of your courses, workshops and training. Each certificate contributes €20 to QGIS.
+Συμμετέχει ο οργανισμός σας ενεργά στην κοινότητα του QGIS και προσφέρει υψηλής ποιότητας μαθήματα κατάρτισης με το QGIS; Τότε εξετάστε το ενδεχόμενο να υποβάλετε αίτηση για το **Πρόγραμμα Πιστοποίησης QGIS**. Ως μέλος, θα μπορείτε να εκδίδετε το επίσημο πιστοποιητικό QGIS στους συμμετέχοντες των μαθημάτων, των εργαστηρίων και της κατάρτισης σας. Κάθε πιστοποιητικό συνεισφέρει €20 στο QGIS.
 ### Διαδικασία Πιστοποίησης
 #### Απαιτήσεις
 Το Πρόγραμμα Πιστοποίησης QGIS έχει σχεδιαστεί για να προωθεί τόσο τη συμμετοχή της κοινότητας στο έργο QGIS όσο και την ποιοτική εκπαίδευση για το λογισμικό QGIS. Η διαδικασία αίτησης απαιτεί από τους αιτούντες να αναλύσουν τις συνεισφορές τους στο έργο QGIS και να διαθέσουν το εκπαιδευτικό τους υλικό για αναθεώρηση. Οι συνεισφορές στο έργο QGIS περιλαμβάνουν δραστηριότητες όπως:
@@ -40,6 +40,6 @@ Does your organisation participate actively in the QGIS community and offer high
 
 Αν εγκριθεί, απαιτείται να πληρώσετε ένα **παράβολο πιστοποίησης 20€** στο έργο QGIS για κάθε πιστοποιητικό που εκδίδετε. Αυτό δημιουργεί έναν μηχανισμό οικονομικής υποστήριξης του έργου. Οι πληρωμές για πιστοποιητικά γίνονται είτε με ηλεκτρονικές συναλλαγές πιστωτικής κάρτας είτε κατόπιν αιτήματος με κανονικό τιμολόγιο και τραπεζική μεταφορά SEPA. Οι πληρωμές μπορούν να διαχειριστούν σε παρτίδες για πολλά πιστοποιητικά ταυτόχρονα.
 
-You can apply through the [QGIS Certification Programme website](https://certification.qgis.org/).
+Μπορείτε να υποβάλετε αίτηση μέσω του [ιστότοπου του Προγράμματος Πιστοποίησης QGIS](https://certification.qgis.org/).
 
 {{<content-end >}}

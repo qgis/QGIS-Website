@@ -30,13 +30,13 @@ type: page
 
 {{<column-start >}}
 
-![QGIS hoodie](img/hoodie.jpg)
+![QGIS μπλούζα με κουκούλα](img/hoodie.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS tshirt](img/qgis-heart-logo.jpg)
+![QGIS μπλουζάκι](img/qgis-heart-logo.jpg)
 
 {{<column-end >}}
 
@@ -46,19 +46,19 @@ type: page
 
 {{<column-start >}}
 
-![QGIS mugs](img/qgis-q-logo.jpg)
+![QGIS κούπες](img/qgis-q-logo.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS thermos](img/thermos.jpg)
+![QGIS θερμός](img/thermos.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS sign](img/qgis-q.jpg)
+![Πινακίδα QGIS](img/qgis-q.jpg)
 
 {{<column-end >}}
 
@@ -84,13 +84,13 @@ type: page
 
 {{<column-start >}}
 
-![QGIS hoodie](img/redbubble1.jpg)
+![QGIS μπλούζα με κουκούλα](img/redbubble1.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS tshirt](img/redbubble2.jpg)
+![QGIS μπλουζάκι](img/redbubble2.jpg)
 
 {{<column-end >}}
 
@@ -100,19 +100,19 @@ type: page
 
 {{<column-start >}}
 
-![QGIS mugs](img/redbubble3.jpg)
+![QGIS κούπες](img/redbubble3.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS thermos](img/redbubble4.jpg)
+![QGIS θερμός](img/redbubble4.jpg)
 
 {{<column-end >}}
 
 {{<column-start >}}
 
-![QGIS sign](img/redbubble5.jpg)
+![Πινακίδα QGIS](img/redbubble5.jpg)
 
 {{<column-end >}}
 

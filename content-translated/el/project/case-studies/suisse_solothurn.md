@@ -7,69 +7,69 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/suisse_solothurn1.png
-title: QGIS in the governmental FOSSGIS stack of the Canton of Solothurn in Switzerland
+title: QGIS στο κυβερνητικό πακέτο FOSSGIS του καντονιού του Solothurn στην Ελβετία
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS in the governmental FOSSGIS stack of the Canton of Solothurn in Switzerland
+# QGIS στο κυβερνητικό πακέτο FOSSGIS του καντονιού του Solothurn στην Ελβετία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>May 01, 2009</span>
+  <span>01 Μαΐου 2009</span>
 </p>
 
 ![](../images/suisse_solothurn1.png)
 
-The Canton of Solothurn provides services and infrastructure to 250,000 Solothurn citizens. In the year 2001 the State Parliament decided to migrate from Windows to Linux. The motivations were to be independent from one particular vendor, to encourage free enterprise and reduce license costs. As a result SO!GIS department of the Canton of Solothurn started to deliver the GIS-requirements of more than 3500 employees with a FOSSGIS strategy.
+Το καντόνι του Solothurn παρέχει υπηρεσίες και υποδομές σε 250.000 πολίτες του Solothurn. Το έτος 2001 το Κρατικό Κοινοβούλιο αποφάσισε τη μετάβαση από τα Windows στο Linux. Τα κίνητρα ήταν η ανεξαρτησία από έναν συγκεκριμένο προμηθευτή, η ενθάρρυνση της ελεύθερης επιχειρηματικότητας και η μείωση του κόστους αδειών. Ως αποτέλεσμα, το τμήμα SO!GIS του καντονιού του Solothurn άρχισε να καλύπτει τις απαιτήσεις GIS περισσότερων από 3500 υπαλλήλων με μια στρατηγική FOSSGIS.
 
-The first step we took was the introduction of UMN MapServer and the creation of a SO!MAP client that offers an easy to use WebGIS client for all the 3500 employees. The second step was the migration of all our geospatial data from Shapefiles to the PostGIS spatial database engine. The introduction was very successful, but an easy to use desktop GIS was lacking.
+Το πρώτο βήμα που κάναμε ήταν η εισαγωγή του UMN MapServer και η δημιουργία ενός πελάτη SO!MAP που προσφέρει έναν εύχρηστο πελάτη WebGIS για όλους τους 3500 υπαλλήλους. Το δεύτερο βήμα ήταν η μετεγκατάσταση όλων των γεωχωρικών μας δεδομένων από shapefiles στη μηχανή χωρικής βάσης δεδομένων PostGIS. Η εισαγωγή ήταν πολύ επιτυχημένη, αλλά έλειπε ένα εύχρηστο desktop GIS.
 
-After an evaluation of different Desktop GIS we decided to use QGIS in conjunction with GRASS, replacing ESRI ArcInfo and ArcView3 in the 2006.
+Μετά από αξιολόγηση διαφορετικών Desktop GIS αποφασίσαμε να χρησιμοποιήσουμε το QGIS σε συνδυασμό με το GRASS, αντικαθιστώντας τα ESRI ArcInfo και ArcView3 το 2006.
 
-The decision was driven by the following aspects:
-- Due to our use of desktop GIS in a Linux Terminal Server environment, Java wasn\'t an option.
-- OSGeo Project-Organisation
-- GUI translated in German language
-- Documentation written in German language
-- An Active developer (Marco Hugentobler) near Solothurn in Switzerland.
-- We could contract Marco Hugentobler to implement missing / lacking features like Digitizing and Mapcomposing.
-- Application and Plugin developement with Python
-- Growing user community
-- Very active developer community
-- Independence from a single operating system
+Η απόφαση καθοδηγήθηκε από τις ακόλουθες πτυχές:
+- Λόγω της χρήσης desktop GIS σε περιβάλλον Linux Terminal Server, η Java δεν ήταν επιλογή.
+- Οργάνωση του έργου OSGeo
+- GUI μεταφρασμένο στα γερμανικά
+- Τεκμηρίωση γραμμένη στα γερμανικά
+- Ένας ενεργός προγραμματιστής (Marco Hugentobler) κοντά στο Solothurn της Ελβετίας.
+- Μπορέσαμε να αναθέσουμε στον Marco Hugentobler την υλοποίηση δυνατοτήτων που έλειπαν, όπως η ψηφιοποίηση και η σύνθεση χαρτών.
+- Ανάπτυξη εφαρμογών και προσθέτων με Python
+- Αναπτυσσόμενη κοινότητα χρηστών
+- Πολύ ενεργή κοινότητα προγραμματιστών
+- Ανεξαρτησία από ένα μόνο λειτουργικό σύστημα
 
-## Where do we use QGIS
-In contrast to the interactive maps served by UMN MapServer, the desktop GIS has to offer a flexible view at the geospatial data of Solothurn. QGIS Desktop GIS is in use by more than 50 users for their daily work. But many of them are not GIS experts. They want to visualize and/or capture geospatial data with an intuitive user interface.
+## Πού χρησιμοποιούμε το QGIS
+Σε αντίθεση με τους διαδραστικούς χάρτες που σερβίρει το UMN MapServer, το desktop GIS πρέπει να προσφέρει μια ευέλικτη προβολή των γεωχωρικών δεδομένων του Solothurn. Το QGIS Desktop GIS χρησιμοποιείται από περισσότερους από 50 χρήστες για την καθημερινή τους εργασία. Αλλά πολλοί από αυτούς δεν είναι ειδικοί GIS. Θέλουν να οπτικοποιούν και/ή να συλλαμβάνουν γεωχωρικά δεδομένα με μια διαισθητική διεπαφή χρήστη.
 
-One of the most important Desktop GIS issues is the question: \"How do I get the information from the PostGIS geodata repository I need?\". Since our end users are unfamiliar with data models and the underlying structures of our spatial database, offering the users a raw connection to the PostGIS DB was not an option. We have a metadata database that stores the descriptions of all production data called \'SO!DATA\'.
+Μια από τις πιο σημαντικές απαιτήσεις του Desktop GIS είναι το ερώτημα: \"Πώς θα λάβω την πληροφορία που χρειάζομαι από το αποθετήριο γεωχωρικών δεδομένων του PostGIS;\". Επειδή οι τελικοί μας χρήστες δεν είναι εξοικειωμένοι με τα μοντέλα δεδομένων και τις υποκείμενες δομές της χωρικής μας βάσης, η προσφορά μιας ακατέργαστης σύνδεσης στη βάση PostGIS δεν ήταν επιλογή. Διαθέτουμε μια βάση μεταδεδομένων που αποθηκεύει τις περιγραφές όλων των δεδομένων παραγωγής και ονομάζεται \'SO!DATA\'.
 
-SO!DATA contains a human readable inventory of the data models and the non-GIS-Expert user is able to use this database to discover the information they need.
+Το SO!DATA περιέχει ένα ανθρώπινα αναγνώσιμο ευρετήριο των μοντέλων δεδομένων και ο χρήστης που δεν είναι ειδικός GIS μπορεί να χρησιμοποιήσει αυτή τη βάση για να ανακαλύψει τις πληροφορίες που χρειάζεται.
 
 <figure>
 <img src="../images/suisse_solothurn2.png" class="align-right" alt="suisse_solothurn2.png" />
-<figcaption>"SO!GIS Layer" plugin developed at the Canton of Solothurn</figcaption>
+<figcaption>"SO!GIS Layer" πρόσθετο που αναπτύχθηκε στο καντόνι του Solothurn</figcaption>
 </figure>
 
-To remove the need for end users to interact directly with PostGIS connections and table selection dialogs, a plugin has been developed in python. The plugin is called \"SO!GIS Layer\" (see Figure 1). The plugin connects to the SO!GIS PostGIS repository, gets the information of all published geospatial data layers from SO!DATA and offers the user a GUI to find the data layers they need. With this infrastructure in place, our users are happy —— they can prepare for geoprocessing, editing and map composing in an individual way.
+Για να μην χρειάζεται οι τελικοί χρήστες να αλληλεπιδρούν απευθείας με συνδέσεις PostGIS και διαλόγους επιλογής πινάκων, αναπτύχθηκε ένα πρόσθετο σε python. Το πρόσθετο ονομάζεται \"SO!GIS Layer\" (βλέπε Εικόνα 1). Το πρόσθετο συνδέεται στο αποθετήριο SO!GIS PostGIS, λαμβάνει τις πληροφορίες όλων των δημοσιευμένων στρωμάτων γεωχωρικών δεδομένων από το SO!DATA και προσφέρει στον χρήστη ένα GUI για να βρει τα στρώματα δεδομένων που χρειάζεται. Με αυτή την υποδομή στη θέση της, οι χρήστες μας είναι ευχαριστημένοι —— μπορούν να προετοιμάζονται για γεωεπεξεργασία, επεξεργασία και σύνθεση χαρτών με εξατομικευμένο τρόπο.
 
 <figure>
 <img src="../images/suisse_solothurn3.png" class="align-right" alt="suisse_solothurn3.png" />
-<figcaption>"SO!GIS Suche" plugin developed at the Canton of Solothurn</figcaption>
+<figcaption>"SO!GIS Suche" πρόσθετο που αναπτύχθηκε στο καντόνι του Solothurn</figcaption>
 </figure>
 
-Another required QGIS plugin we created is called \'SO!GIS Suche\'. This provides the possibility to search for locations like townships, addresses or cadastral parcels (see Figure 2). As a result the user is able to navigate very easily to an area of interest.
+Ένα άλλο απαραίτητο πρόσθετο QGIS που δημιουργήσαμε ονομάζεται \'SO!GIS Suche\'. Αυτό παρέχει τη δυνατότητα αναζήτησης τοποθεσιών όπως δήμοι, διευθύνσεις ή κτηματολογικά τεμάχια (βλέπε Εικόνα 2). Ως αποτέλεσμα, ο χρήστης μπορεί να πλοηγηθεί πολύ εύκολα σε μια περιοχή ενδιαφέροντος.
 
-At the moment many other plugins are under development. These will support data manipulation, analysis or mapping for different projects. Our in-development plugins cover topics such as nature reserves, soil conservation, cadastral data verification, crisis management, abandoned sites and so on.
-## Conclusion
-Today we can say that using QGIS was the right decision for us. QGIS offers most of the features requested by our users. The Canton of Solothurn subcontracts the creation of features that QGIS lacks to commercial support providers. With PyQgis and PyQt there are excellent options for easy in-house application development based on QGIS. One huge benefit is the unlimited number of installations. Everyone who needs to use QGIS can use it without any limitations. To push the development of QGIS the Canton of Solothurn has invested approximately \$30,000 into QGIS every year since 2007. This is much more efficient and target-oriented than the payment of support into the black box of our former software provider. Apart from using FOSSGIS, the Canton of Solothurn also provides public geodata free of charge via the SO!ONLINE web portal.
+Προς το παρόν πολλά άλλα πρόσθετα βρίσκονται υπό ανάπτυξη. Αυτά θα υποστηρίζουν τον χειρισμό δεδομένων, την ανάλυση ή τη χαρτογράφηση για διαφορετικά έργα. Τα υπό ανάπτυξη πρόσθετά μας καλύπτουν θέματα όπως φυσικά καταφύγια, διατήρηση εδαφών, επαλήθευση κτηματολογικών δεδομένων, διαχείριση κρίσεων, εγκαταλελειμμένες τοποθεσίες και ούτω καθεξής.
+## Συμπέρασμα
+Σήμερα μπορούμε να πούμε ότι η χρήση του QGIS ήταν η σωστή απόφαση για εμάς. Το QGIS προσφέρει τις περισσότερες δυνατότητες που ζητούν οι χρήστες μας. Το καντόνι του Solothurn αναθέτει υπεργολαβικά σε εμπορικούς παρόχους υποστήριξης τη δημιουργία δυνατοτήτων που λείπουν από το QGIS. Με τα PyQgis και PyQt υπάρχουν εξαιρετικές επιλογές για εύκολη εσωτερική ανάπτυξη εφαρμογών βασισμένων στο QGIS. Ένα τεράστιο όφελος είναι ο απεριόριστος αριθμός εγκαταστάσεων. Όποιος χρειάζεται να χρησιμοποιήσει το QGIS μπορεί να το χρησιμοποιήσει χωρίς κανέναν περιορισμό. Για να προωθήσει την ανάπτυξη του QGIS, το καντόνι του Solothurn έχει επενδύσει περίπου \$30,000 στο QGIS κάθε χρόνο από το 2007. Αυτό είναι πολύ πιο αποδοτικό και στοχευμένο από την πληρωμή υποστήριξης στο μαύρο κουτί του προηγούμενου παρόχου λογισμικού μας. Εκτός από τη χρήση FOSSGIS, το καντόνι του Solothurn παρέχει επίσης δημόσια γεωχωρικά δεδομένα δωρεάν μέσω της διαδικτυακής πύλης SO!ONLINE.
 ## Συντάκτης
 <figure>
 <img src="../images/suisse_solothurnaut.jpg" class="align-left" height="200" alt="suisse_solothurnaut.jpg" />
 <figcaption>Horst Düster</figcaption>
 </figure>
 
-This article was contributed in May 2009 by Dr. Horst Düster. He is GIS coordinator at the Department of Geoinformation in the Canton of Solothurn, Switzerland.
+Αυτό το άρθρο συνεισφέρθηκε τον Μάιο του 2009 από τον Dr. Horst Düster. Είναι συντονιστής GIS στο Τμήμα Γεωπληροφορικής του καντονιού του Solothurn της Ελβετίας.
 
 {{<content-end >}}

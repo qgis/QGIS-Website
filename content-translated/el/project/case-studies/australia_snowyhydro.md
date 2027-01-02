@@ -7,88 +7,88 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/australia_snowyhydro1.jpg
-title: Using the processing toolbox to automate snow classification
+title: Χρήση της εργαλειοθήκης επεξεργασίας για αυτοματοποίηση της ταξινόμησης χιονιού
 type: case-study
 
 ---
 {{<content-start >}}
-# Using the processing toolbox to automate snow classification
+# Χρήση της εργαλειοθήκης επεξεργασίας για αυτοματοποίηση της ταξινόμησης χιονιού
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>August 01, 2014</span>
+  <span>1 Αυγούστου 2014</span>
 </p>
 
-Snowy Hydro Limited (SHL) is a peak electricity generator based in the Snowy Mountains of New South Wales, Australia. Despite owning a variety of generation assets across the country, Snowy Hydro Limited is best known for the custodianship of an iconic piece of Australian infrastructure, the Snowy Mountains Hydro Electric Scheme.
+Η Snowy Hydro Limited (SHL) είναι ένας παραγωγός ηλεκτρικής ενέργειας αιχμής με έδρα στα Snowy Mountains της Νέας Νότιας Ουαλίας, Αυστραλία. Παρά το γεγονός ότι διαθέτει μια ποικιλία περιουσιακών στοιχείων παραγωγής σε όλη τη χώρα, η Snowy Hydro Limited είναι περισσότερο γνωστή για την επιμέλεια ενός εμβληματικού κομματιού αυστραλιανής υποδομής, του Snowy Mountains Hydro Electric Scheme.
 
-The Snowy Mountains Hydro Electric Scheme, is made possible by seasonal snow falls in the New South Wales alpine region. Water from the spring snow melt is used to generate electricity addressing peak demand in the national electricity market, while also diverting water to the drier inland areas of South Eastern Australia for irrigation and agriculture.
+Το Snowy Mountains Hydro Electric Scheme καθίσταται δυνατό χάρη στις εποχικές χιονοπτώσεις στην αλπική περιοχή της Νέας Νότιας Ουαλίας. Το νερό από την ανοιξιάτικη τήξη του χιονιού χρησιμοποιείται για την παραγωγή ηλεκτρικής ενέργειας που καλύπτει την αιχμή ζήτησης στην εθνική αγορά ηλεκτρικής ενέργειας, ενώ παράλληλα εκτρέπει νερό προς τις ξηρότερες ενδότερες περιοχές της Νοτιοανατολικής Αυστραλίας για άρδευση και γεωργία.
 
-Classifying snow cover over the winter months allows SHL to monitor the life cycle of the snow covered area, archive coverage areas for historical records, and provide coverage statistics to the hydrographic services team for water yield and storage forecasts.
+Η ταξινόμηση της χιονοκάλυψης κατά τους χειμερινούς μήνες επιτρέπει στην SHL να παρακολουθεί τον κύκλο ζωής της χιονοκαλυμμένης περιοχής, να αρχειοθετεί περιοχές κάλυψης για ιστορικά αρχεία και να παρέχει στατιστικά κάλυψης στην ομάδα υδρογραφικών υπηρεσιών για προβλέψεις απόδοσης και αποθήκευσης νερού.
 
 <figure>
 <img src="../images/australia_snowyhydro1.jpg" class="align-center" height="43400" alt="images/australia_snowyhydro1.jpg" />
-<figcaption>Map 1.1 Snowy Water Catchment Map</figcaption>
+<figcaption>Χάρτης 1.1 Χάρτης Λεκάνης Snowy Water</figcaption>
 </figure>
 
 ## Φόντο
-Each year during the winter months (1st June to the 31st October) SHL obtains as many cloud free images as possible from the MODIS Terra (EOS AM) satellite. These images are then ingested into an algorithm known as the Normalised Difference Snow Index (NDSI), which is used to indicate areas where snow is present. While this algorithm is not unique to any one particular sensor, the MODIS instrument was chosen due to its adequate spatial resolution and daily coverage of the project area (Map 1.1 Snowy Water Catchment).
-## Aim
-The aim of this project is to automate the NDSI workflow as a model in the QGIS processing toolbox. The required output is a vector polygon showing the snow covered extent within the Snowy Water Catchment, along with attribution describing the total area covered in square kilometres.
+Κάθε χρόνο κατά τους χειμερινούς μήνες (1η Ιουνίου έως 31η Οκτωβρίου) η SHL αποκτά όσες το δυνατόν περισσότερες εικόνες χωρίς νέφη από τον δορυφόρο MODIS Terra (EOS AM). Αυτές οι εικόνες στη συνέχεια εισάγονται σε έναν αλγόριθμο γνωστό ως Normalised Difference Snow Index (NDSI), ο οποίος χρησιμοποιείται για την ένδειξη περιοχών όπου υπάρχει χιόνι. Ενώ αυτός ο αλγόριθμος δεν είναι μοναδικός για κάποιον συγκεκριμένο αισθητήρα, το όργανο MODIS επιλέχθηκε λόγω της επαρκούς χωρικής του ανάλυσης και της καθημερινής κάλυψης της περιοχής του έργου (Χάρτης 1.1 Snowy Water Catchment).
+## Στόχος
+Στόχος αυτού του έργου είναι η αυτοματοποίηση της ροής εργασίας NDSI ως μοντέλο στην εργαλειοθήκη επεξεργασίας QGIS. Η απαιτούμενη έξοδος είναι ένα διανυσματικό πολύγωνο που δείχνει την έκταση χιονοκάλυψης εντός της Λεκάνης Snowy Water, μαζί με απόδοση που περιγράφει τη συνολική έκταση που καλύπτεται σε τετραγωνικά χιλιόμετρα.
 ## Μέθοδος
-The NDSI algorithm itself is quite simple (show below in Formula 1.1 - Normalised Difference Snow Index (NDSI)) and the subsequent steps required to extract snow cover in a vector format also lends itself nicely to a processing toolbox model.
+Ο αλγόριθμος NDSI καθαυτός είναι αρκετά απλός (φαίνεται παρακάτω στον Τύπο 1.1 - Normalised Difference Snow Index (NDSI)) και τα επόμενα βήματα που απαιτούνται για την εξαγωγή της χιονοκάλυψης σε διανυσματική μορφή προσφέρονται επίσης ωραία για ένα μοντέλο εργαλειοθήκης επεξεργασίας.
 
 <figure>
 <img src="../images/australia_snowyhydro8.png" alt="australia_snowyhydro8.png" />
-<figcaption>Formula 1.1 - Normalised Difference Snow Index (NDSI)</figcaption>
+<figcaption>Τύπος 1.1 - Normalised Difference Snow Index (NDSI)</figcaption>
 </figure>
 
-This NDSI algorithm will return results between -1 and 1, with the threshold for snow typically being values greater than 0.4. An example of the NDSI output is shown below (Map 1.3 - NDSI output), alongside a natural colour image (Map 1.2 - MODIS true colour) for the 13th July 2014. As seen from these images the NDSI output is very good at discriminating snow covered areas from other land cover types and clouds. It can however misclassify portions of large water bodies as snow, caused by water having absorption characteristics in the Near Infrared part of the spectrum. This characteristic of the NDSI indicates the need to incorporate a water mask at some stage in the model.
+Αυτός ο αλγόριθμος NDSI θα επιστρέψει αποτελέσματα μεταξύ -1 και 1, με το όριο για το χιόνι να είναι συνήθως τιμές μεγαλύτερες από 0,4. Ένα παράδειγμα της εξόδου NDSI φαίνεται παρακάτω (Χάρτης 1.3 - έξοδος NDSI), μαζί με μια εικόνα φυσικού χρώματος (Χάρτης 1.2 - MODIS true colour) για την 13η Ιουλίου 2014. Όπως φαίνεται από αυτές τις εικόνες, η έξοδος NDSI είναι πολύ καλή στη διάκριση χιονοκαλυμμένων περιοχών από άλλους τύπους κάλυψης γης και νέφη. Ωστόσο μπορεί να ταξινομήσει εσφαλμένα τμήματα μεγάλων υδάτινων σωμάτων ως χιόνι, λόγω του ότι το νερό έχει χαρακτηριστικά απορρόφησης στο τμήμα Εγγύς Υπέρυθρου του φάσματος. Αυτό το χαρακτηριστικό του NDSI υποδεικνύει την ανάγκη ενσωμάτωσης μιας μάσκας νερού σε κάποιο στάδιο του μοντέλου.
 
 <figure>
 <img src="../images/australia_snowyhydro2.jpg" class="align-left" width="300" alt="australia_snowyhydro2.jpg" />
-<figcaption>Map 1.2 - MODIS true colour</figcaption>
+<figcaption>Χάρτης 1.2 - MODIS true colour</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro3.jpg" class="align-center" width="300" alt="australia_snowyhydro3.jpg" />
-<figcaption>Map 1.3 - NDSI output</figcaption>
+<figcaption>Χάρτης 1.3 - Έξοδος NDSI</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro4.jpg" class="align-left" width="300" alt="australia_snowyhydro4.jpg" />
-<figcaption>Map 1.4 - Recoded "Snow" vs "Non snow"</figcaption>
+<figcaption>Χάρτης 1.4 - Επανακωδικοποιημένο "Snow" vs "Non snow"</figcaption>
 </figure>
 
-The NDSI output is created with some very simple band map by using the GRASS module \"r.mapcalculator\". Once the NDSI grid was available the NDSI threshold of 0.4 needed to be applied and this would result in a boolean grid depicting \"Snow\" and \"Non snow\" areas. To get that classification another GRASS module \"r.recode\" was used and produced the result shown above in Map 1.4 Recoded 'Snow' vs 'Non Snow'.
+Η έξοδος NDSI δημιουργείται με έναν πολύ απλό χάρτη ζωνών χρησιμοποιώντας το module GRASS \"r.mapcalculator\". Μόλις το πλέγμα NDSI ήταν διαθέσιμο, έπρεπε να εφαρμοστεί το όριο NDSI του 0,4 και αυτό θα είχε ως αποτέλεσμα ένα boolean πλέγμα που απεικονίζει περιοχές \"Snow\" και \"Non snow\". Για να επιτευχθεί αυτή η ταξινόμηση χρησιμοποιήθηκε ένα άλλο module GRASS \"r.recode\" και παρήγαγε το αποτέλεσμα που φαίνεται παραπάνω στον Χάρτη 1.4 Recoded 'Snow' vs 'Non Snow'.
 
-The recoded grid was then converted to a vector polygon dataset and the snow covered areas were extracted (shown below, Map 1.5 - Extracted snow). The snow covered areas were then clipped to the Snowy Water Catchment (shown below, Map - 1.6 Snow inside the SWC), then the large water bodies are masked out (shown below, Map 1.7 - Final snow covered area), and finally the area statistics for the snow covered area is generated.
+Το επανακωδικοποιημένο πλέγμα στη συνέχεια μετατράπηκε σε σύνολο δεδομένων διανυσματικού πολυγώνου και εξήχθησαν οι χιονοκαλυμμένες περιοχές (φαίνονται παρακάτω, Χάρτης 1.5 - Εξαγόμενο χιόνι). Οι χιονοκαλυμμένες περιοχές στη συνέχεια κόπηκαν στη Λεκάνη Snowy Water (φαίνεται παρακάτω, Χάρτης 1.6 - Χιόνι εντός της SWC), έπειτα τα μεγάλα υδάτινα σώματα καλύπτονται με μάσκα (φαίνεται παρακάτω, Χάρτης 1.7 - Τελική χιονοκαλυμμένη περιοχή) και τέλος δημιουργούνται τα στατιστικά έκτασης για τη χιονοκαλυμμένη περιοχή.
 
 <figure>
 <img src="../images/australia_snowyhydro5.jpg" class="align-left" width="300" alt="australia_snowyhydro5.jpg" />
-<figcaption>Map 1.5 - Extracted Snow</figcaption>
+<figcaption>Χάρτης 1.5 - Εξαγόμενο Χιόνι</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro6.jpg" class="align-center" width="300" alt="australia_snowyhydro6.jpg" />
-<figcaption>Map 1.6 - Snow inside the SWC</figcaption>
+<figcaption>Χάρτης 1.6 - Χιόνι εντός της SWC</figcaption>
 </figure>
 
 <figure>
 <img src="../images/australia_snowyhydro7.jpg" class="align-left" width="300" alt="australia_snowyhydro7.jpg" />
-<figcaption>Map 1.7 - Final snow covered area</figcaption>
+<figcaption>Χάρτης 1.7 - Τελική χιονοκαλυμμένη περιοχή</figcaption>
 </figure>
 
-The output from the model is a vector polygon showing the snow covered area within the Snowy Water Catchment. The attributes of the polygon include the area covered by the snow and the percentage of the catchment that is covered. The model in its entirety can be seen below in \"Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model\".
+Η έξοδος από το μοντέλο είναι ένα διανυσματικό πολύγωνο που δείχνει τη χιονοκαλυμμένη περιοχή εντός της Λεκάνης Snowy Water. Τα χαρακτηριστικά του πολυγώνου περιλαμβάνουν την έκταση που καλύπτεται από το χιόνι και το ποσοστό της λεκάνης που καλύπτεται. Το μοντέλο στο σύνολό του φαίνεται παρακάτω στην \"Εικόνα 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model\".
 
 <figure>
 <img src="../images/australia_snowyhydro.png" class="align-center" width="600" alt="australia_snowyhydro.png" />
-<figcaption>Image 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model</figcaption>
+<figcaption>Εικόνα 1.1 - Normalised Difference Snow Index (NDSI) QGIS processing toolbox model</figcaption>
 </figure>
 
-## Results/Conclusion
-The QGIS processing toolbox is a powerful way to automate a workflow such as this snow classification. The model shown above successfully automates the snow classification process, and delivers a GIS dataset that can be used for visualisation and input into further statistical applications. It successfully removes subjective user error associated with previous methods used by SHL, while providing a repeatable and consistent classification tool. Some seasonal results can be viewed here.
+## Αποτελέσματα/Συμπέρασμα
+Η εργαλειοθήκη επεξεργασίας QGIS είναι ένας ισχυρός τρόπος αυτοματοποίησης μιας ροής εργασίας όπως αυτή η ταξινόμηση χιονιού. Το μοντέλο που φαίνεται παραπάνω αυτοματοποιεί επιτυχώς τη διαδικασία ταξινόμησης χιονιού και παραδίδει ένα σύνολο δεδομένων GIS που μπορεί να χρησιμοποιηθεί για απεικόνιση και εισαγωγή σε περαιτέρω στατιστικές εφαρμογές. Αφαιρεί επιτυχώς το υποκειμενικό σφάλμα χρήστη που σχετίζεται με προηγούμενες μεθόδους που χρησιμοποιήθηκαν από την SHL, παρέχοντας παράλληλα ένα επαναλήψιμο και συνεπές εργαλείο ταξινόμησης. Μερικά εποχικά αποτελέσματα μπορούν να προβληθούν εδώ.
 ### Συντάκτης
-Andrew Jeffrey is a GIS Analyst with Snowy Hydro Limited based in Cooma NSW, Australia. He graduated from Charles Sturt University in Wagga Wagga with a Bachelor of Science (Bsc) majoring in Spatial Information Systems in 2004. While at Snowy Hydro Limited he has been able to provide spatial support to exciting projects such as the Cloud Seeding experiment, and day to day operations within the organisation.
+Ο Andrew Jeffrey είναι Αναλυτής GIS στην Snowy Hydro Limited με έδρα στο Cooma NSW, Αυστραλία. Αποφοίτησε από το Πανεπιστήμιο Charles Sturt στο Wagga Wagga με πτυχίο Bachelor of Science (Bsc) με ειδίκευση στα Συστήματα Χωρικών Πληροφοριών το 2004. Όσο βρισκόταν στην Snowy Hydro Limited μπόρεσε να παρέχει χωρική υποστήριξη σε συναρπαστικά έργα όπως το πείραμα Cloud Seeding και στις καθημερινές επιχειρήσεις εντός του οργανισμού.
 
 {{<content-end >}}

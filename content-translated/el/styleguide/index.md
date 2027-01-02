@@ -76,7 +76,7 @@ type: page
 ```
 <link rel="stylesheet" media="screen" href="https://fontlibrary.org/face/trueno" type="text/css"/>
 ```
-in the site header
+στην κεφαλίδα της ιστοσελίδας
 
 {{<table >}}
 
@@ -85,13 +85,13 @@ in the site header
 {{</table >}}
 ## Χρώμα
 ### Κύρια χρώματα
-**Dark Green**
+**Σκούρο Πράσινο**
 
 {{<columns-start >}}
 
 {{<column-start class="is-one-third" >}}
 
-![Dark green](visual/dark_green.png)
+![Σκούρο πράσινο](visual/dark_green.png)
 
 {{<column-end >}}
 
@@ -105,13 +105,13 @@ HEX: #589632<br />RGB: 88, 150, 50<br />CMYK: 70.53, 18.84, 100, 3.7
 
 Το QGIS Σκούρο Πράσινο χρώμα που πρέπει να χρησιμοποιείται για κάθε στοιχείο του λογοτύπου στην μονοχρωματική έκδοση. Μπορεί επίσης να χρησιμοποιηθεί ως χρώμα φόντου, κύριου τίτλου ή κειμένου.
 
-**Light Green**
+**Ανοιχτό Πράσινο**
 
 {{<columns-start >}}
 
 {{<column-start class="is-one-third" >}}
 
-![Light green](visual/light_green.png)
+![Ανοιχτό πράσινο](visual/light_green.png)
 
 {{<column-end >}}
 
@@ -141,7 +141,7 @@ HEX: #93b023<br />RGB: 147, 176, 35<br />CMYK: 50.62, 12.6, 100, 0.86
 
 {{<column-start class="is-one-third" >}}
 
-![Lemon](visual/lemon.png)
+![Λεμόνι](visual/lemon.png)
 
 {{<column-end >}}
 
@@ -159,7 +159,7 @@ HEX: #f0e64a<br />RGB: 240, 230, 74<br />CMYK: 11, 0, 79, 0
 
 {{<column-start class="is-one-third" >}}
 
-![Orange](visual/orange.png)
+![Πορτοκαλί](visual/orange.png)
 
 {{<column-end >}}
 

@@ -7,68 +7,68 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/usa_polczynski_table1.png
-title: Historical Gazetteer of the Crimea
+title: Ιστορικό Gazetteer της Κριμαίας
 type: case-study
 
 ---
 {{<content-start >}}
-# Historical Gazetteer of the Crimea
+# Ιστορικό Gazetteer της Κριμαίας
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>December 31, 2017</span>
+  <span>31 Δεκεμβρίου 2017</span>
 </p>
 
-Every day, Ottomanists around the world generate valuable materials as components of their scholarly research, but these materials may not be readily available to scholars with similar interests. The purpose of the OpenOttoman (Amy Singer, OpenOttoman: A Collaborative Platform for Digital Scholarship, https://networks.hnet.org/node/11419/discussions/166360/openottoman-collaborative-platform-digital-scholarship, 2017) is to stimulate generation of such materials and provide open and convenient access to these materials. The OpenOttoman Portal (http://www.openottoman.org) (OOP) is one vehicle for accessing these materials. Materials made available through the OOP include databases, with a prime example being gazetteers of Ottoman world places. Here, we describe the Historical Gazetteer of the Crimea (HGC), a prototype OOP gazetteer that includes populated places, districts, and provinces of Crimea in existence at the end of the Crimean Khanate.
+Κάθε μέρα, Οθωμανολόγοι σε όλο τον κόσμο παράγουν πολύτιμα υλικά ως στοιχεία της επιστημονικής τους έρευνας, αλλά αυτά τα υλικά μπορεί να μην είναι άμεσα διαθέσιμα σε μελετητές με παρόμοια ενδιαφέροντα. Σκοπός του OpenOttoman (Amy Singer, OpenOttoman: A Collaborative Platform for Digital Scholarship, https://networks.hnet.org/node/11419/discussions/166360/openottoman-collaborative-platform-digital-scholarship, 2017) είναι να διεγείρει τη δημιουργία τέτοιων υλικών και να παρέχει ανοιχτή και βολική πρόσβαση σε αυτά. Το OpenOttoman Portal (http://www.openottoman.org) (OOP) είναι ένα όχημα για την πρόσβαση σε αυτά τα υλικά. Τα υλικά που διατίθενται μέσω του OOP περιλαμβάνουν βάσεις δεδομένων, με κύριο παράδειγμα τα gazetteers τοποθεσιών του οθωμανικού κόσμου. Εδώ, περιγράφουμε το Historical Gazetteer of the Crimea (HGC), ένα πρωτότυπο gazetteer OOP που περιλαμβάνει κατοικημένες τοποθεσίες, διαμερίσματα και επαρχίες της Κριμαίας που υπήρχαν στο τέλος του Χανάτου της Κριμαίας.
 
-The primary source of data for the HGC databases is Jankowski's dictionary of pre-Russian places in Crimea (Henryk Jankowski, Historical-Etymological Dictionary of Pre-Russian Habitation Names of the Crimea, Brill, Leiden, 2006). This source contains a map showing the locations of 137 populated places, 99 of which have been associated with existing places contained in the GeoNames database. These are the populated place entries in the HGC, with latitude and longitude for these entries being taken from the GeoNames database.
+Η κύρια πηγή δεδομένων για τις βάσεις δεδομένων του HGC είναι το λεξικό του Jankowski για προ-ρωσικές τοποθεσίες στην Κριμαία (Henryk Jankowski, Historical-Etymological Dictionary of Pre-Russian Habitation Names of the Crimea, Brill, Leiden, 2006). Αυτή η πηγή περιέχει έναν χάρτη που δείχνει τις τοποθεσίες 137 κατοικημένων τόπων, 99 από τους οποίους έχουν συσχετιστεί με υπάρχουσες τοποθεσίες που περιέχονται στη βάση δεδομένων GeoNames. Αυτές είναι οι εγγραφές κατοικημένων τόπων στο HGC, με το γεωγραφικό πλάτος και μήκος για αυτές τις εγγραφές να λαμβάνονται από τη βάση δεδομένων GeoNames.
 
-Jankowski's map also shows boundaries for six provinces and 43 districts. HGC locations for these features are region centroids approximated using boundaries shown on Jankowski's map. The HGC contains entries for 14 of the 16 rivers shown on Jankowski's map plus 61 additional rivers included to aid in locating populated places and district and province boundaries.
+Ο χάρτης του Jankowski δείχνει επίσης όρια για έξι επαρχίες και 43 διαμερίσματα. Οι τοποθεσίες HGC για αυτά τα χαρακτηριστικά είναι κεντροειδή περιοχών που προσεγγίστηκαν χρησιμοποιώντας τα όρια που φαίνονται στον χάρτη του Jankowski. Το HGC περιέχει εγγραφές για 14 από τα 16 ποτάμια που φαίνονται στον χάρτη του Jankowski συν 61 επιπλέον ποτάμια που περιλαμβάνονται για να βοηθήσουν στον εντοπισμό κατοικημένων τόπων και των ορίων διαμερισμάτων και επαρχιών.
 
-Terrain elevation data (Shuttle Radar Topography Mission (SRTM) data, available at <https://lta.cr.usgs.gov/SRTM1Arc>) was incorporated into a base map of the region covered by Jankowski's map. District and province boundaries were approximated using Jankowski's map plus terrain features such as rivers, ridge lines, and valleys where boundaries on Jankowski' map were difficult to trace. Gazetteer locations for rivers are river mouth latitude and longitude taken from the GeoNames database. Per Table 1, the HGC includes three separate sets of databases which can be accessed at <http://epublications.marquette.edu/ottoman_crimea/>. This website also provides access to a project named HGC-QGIS-Project.qgs. Opening the project in QGIS yields the result shown in Figure 1. For the KML and shape file rivers databases, rivers were traced in QGIS using the Google Maps physical map.
+Τα δεδομένα υψομέτρου εδάφους (δεδομένα Shuttle Radar Topography Mission (SRTM), διαθέσιμα στο <https://lta.cr.usgs.gov/SRTM1Arc>) ενσωματώθηκαν σε έναν βασικό χάρτη της περιοχής που καλύπτεται από τον χάρτη του Jankowski. Τα όρια διαμερισμάτων και επαρχιών προσεγγίστηκαν χρησιμοποιώντας τον χάρτη του Jankowski συν χαρακτηριστικά εδάφους όπως ποτάμια, γραμμές κορυφογραμμών και κοιλάδες όπου τα όρια στον χάρτη του Jankowski ήταν δύσκολο να ιχνηλατηθούν. Οι τοποθεσίες gazetteer για τα ποτάμια είναι το γεωγραφικό πλάτος και μήκος των εκβολών των ποταμών που λαμβάνονται από τη βάση δεδομένων GeoNames. Σύμφωνα με τον Πίνακα 1, το HGC περιλαμβάνει τρία ξεχωριστά σύνολα βάσεων δεδομένων στα οποία μπορείτε να αποκτήσετε πρόσβαση στο <http://epublications.marquette.edu/ottoman_crimea/>. Αυτός ο ιστότοπος παρέχει επίσης πρόσβαση σε ένα έργο με το όνομα HGC-QGIS-Project.qgs. Το άνοιγμα του έργου σε QGIS δίνει το αποτέλεσμα που φαίνεται στην Εικόνα 1. Για τις βάσεις δεδομένων ποταμών KML και shape file, τα ποτάμια ιχνηλατήθηκαν σε QGIS χρησιμοποιώντας τον φυσικό χάρτη του Google Maps.
 
 <figure>
 <img src="../images/usa_polczynski_table1.png" class="align-right" alt="usa_polczynski_table1.png" />
-<figcaption>Table 1: Gazetteer databases</figcaption>
+<figcaption>Πίνακας 1: Βάσεις δεδομένων gazetteer</figcaption>
 </figure>
 
-Opening the project in QGIS yields the result shown in Figure 1. For the KML and shape file rivers databases, rivers were traced in QGIS using the Google Maps physical map.
+Το άνοιγμα του έργου σε QGIS δίνει το αποτέλεσμα που φαίνεται στην Εικόνα 1. Για τις βάσεις δεδομένων ποταμών KML και shape file, τα ποτάμια ιχνηλατήθηκαν σε QGIS χρησιμοποιώντας τον φυσικό χάρτη του Google Maps.
 
 <figure>
 <img src="../images/usa_polczynski_figure1.png" class="align-right" alt="usa_polczynski_figure1.png" />
-<figcaption>Figure 1: HGC-QGIS-Project.qgs opened in QGIS.</figcaption>
+<figcaption>Εικόνα 1: HGC-QGIS-Project.qgs ανοιχτό σε QGIS.</figcaption>
 </figure>
 
-Table 2 shows the HGC database fields. Note the manner in which a unique ID is assigned to each place in the database. Since each Jankowski place is associated with a place in the GeoNames database, and since each place in the GeoNames database has a unique ID given as a URL, the GeoNames URL for the place serves as a unique identifier for the HGC place.
+Ο Πίνακας 2 δείχνει τα πεδία της βάσης δεδομένων HGC. Σημειώστε τον τρόπο με τον οποίο εκχωρείται ένα μοναδικό ID σε κάθε τόπο στη βάση δεδομένων. Δεδομένου ότι κάθε τόπος του Jankowski συσχετίζεται με έναν τόπο στη βάση δεδομένων GeoNames και δεδομένου ότι κάθε τόπος στη βάση δεδομένων GeoNames έχει ένα μοναδικό ID που δίνεται ως URL, το URL GeoNames για τον τόπο χρησιμεύει ως μοναδικό αναγνωριστικό για τον τόπο HGC.
 
 <figure>
 <img src="../images/usa_polczynski_table2.png" class="align-right" alt="usa_polczynski_table2.png" />
-<figcaption>Table 2: HGC database fields.</figcaption>
+<figcaption>Πίνακας 2: Πεδία βάσης δεδομένων HGC.</figcaption>
 </figure>
 
-Note that the ID can be opened in a web browser, thereby automatically displaying a GeoNames map with the populated place at its center, as shown in Figure 2.
+Σημειώστε ότι το ID μπορεί να ανοιχτεί σε ένα web browser, εμφανίζοντας έτσι αυτόματα έναν χάρτη GeoNames με τον κατοικημένο τόπο στο κέντρο του, όπως φαίνεται στην Εικόνα 2.
 
 <figure>
 <img src="../images/usa_polczynski_figure2.png" class="align-right" alt="usa_polczynski_figure2.png" />
-<figcaption>Figure 2: Opening the URL ID for Qarağy in a web browser.</figcaption>
+<figcaption>Εικόνα 2: Άνοιγμα του URL ID για το Qarağy σε ένα web browser.</figcaption>
 </figure>
 
-Per Table 2, the fields for the district, province, and river databases are the same as the fields for populated places except that the Page field is left blank, since districts, provinces, and rivers do not appear as entries in Jankowski's dictionary. Districts, provinces, and rivers are assigned URL IDs in the same way that they are assigned for populated places. Thus, in Table 2 the Part of field for the populated place Qarağy is the GeoNames URL for Tarɣan, the district in which this place is located. The Code and Class fields use the nomenclature employed in the GeoNames database. Per the example, the P code applies generally to populated places, and the PPLH class (sub-code) applies to historical populated places that no longer exists.
+Σύμφωνα με τον Πίνακα 2, τα πεδία για τις βάσεις δεδομένων διαμερίσματος, επαρχίας και ποταμού είναι τα ίδια με τα πεδία για τους κατοικημένους τόπους, εκτός από το πεδίο Page που αφήνεται κενό, δεδομένου ότι τα διαμερίσματα, οι επαρχίες και τα ποτάμια δεν εμφανίζονται ως εγγραφές στο λεξικό του Jankowski. Στα διαμερίσματα, τις επαρχίες και τα ποτάμια εκχωρούνται URL ID με τον ίδιο τρόπο που εκχωρούνται για τους κατοικημένους τόπους. Έτσι, στον Πίνακα 2 το πεδίο Part of για τον κατοικημένο τόπο Qarağy είναι το URL GeoNames για το Tarɣan, το διαμέρισμα στο οποίο βρίσκεται αυτός ο τόπος. Τα πεδία Code και Class χρησιμοποιούν την ονοματολογία που χρησιμοποιείται στη βάση δεδομένων GeoNames. Σύμφωνα με το παράδειγμα, ο κωδικός P ισχύει γενικά για κατοικημένους τόπους και η κλάση PPLH (υπο-κωδικός) ισχύει για ιστορικούς κατοικημένους τόπους που δεν υπάρχουν πλέον.
 
-The Confidence field reflects the confidence level of the data captured in a particular database entry. Because all populated places in the HGC can be associated with existing places in the GeoNames database, they are assigned a confidence level of 1. Rivers are also assigned a confidence level of 1, since they have been traced directly from Google Maps.
+Το πεδίο Confidence αντανακλά το επίπεδο εμπιστοσύνης των δεδομένων που καταγράφηκαν σε μια συγκεκριμένη εγγραφή βάσης δεδομένων. Επειδή όλοι οι κατοικημένοι τόποι στο HGC μπορούν να συσχετιστούν με υπάρχουσες τοποθεσίες στη βάση δεδομένων GeoNames, τους εκχωρείται επίπεδο εμπιστοσύνης 1. Στα ποτάμια εκχωρείται επίσης επίπεδο εμπιστοσύνης 1, δεδομένου ότι έχουν ιχνηλατηθεί απευθείας από το Google Maps.
 
-While providing a useful gazetteer, a primary purpose of the HGC was to serve as a test bed and use case for how other Ottoman world gazetteers could be incorporated into the OOP. Based on experience gained through this project, a new project has been initiated to geolocate approximately 3,000 populated places, rivers, river fords, rapids, islands, forests, mountains, and valleys found on a set of 17th century maps of Ukraine produced by Guillaume Le Vasseur, sieur de Beauplan. This project directly supports one of the principal investigator's research on the Polish-Lithuanian Commonwealth /Ottoman Empire frontier. More generally, this work responds to the need for gazetteers of the Ottoman world as expressed by the OpenOttoman initiative (<http://openottoman.org>).
-## Authors
-Figure 3: Michael and Mark Polczynski
+Παρέχοντας ένα χρήσιμο gazetteer, ένας κύριος σκοπός του HGC ήταν να χρησιμεύσει ως δοκιμαστική βάση και περίπτωση χρήσης για το πώς άλλα gazetteers του οθωμανικού κόσμου θα μπορούσαν να ενσωματωθούν στο OOP. Με βάση την εμπειρία που αποκτήθηκε μέσω αυτού του έργου, έχει ξεκινήσει ένα νέο έργο για τη γεωεντόπιση περίπου 3.000 κατοικημένων τόπων, ποταμών, περασμάτων ποταμών, καταρρακτών, νησιών, δασών, βουνών και κοιλάδων που βρίσκονται σε ένα σύνολο χαρτών του 17ου αιώνα της Ουκρανίας που παρήγαγε ο Guillaume Le Vasseur, sieur de Beauplan. Αυτό το έργο υποστηρίζει άμεσα μια από τις έρευνες του κύριου ερευνητή για τα σύνορα της Πολωνο-Λιθουανικής Κοινοπολιτείας /Οθωμανικής Αυτοκρατορίας. Πιο γενικά, αυτή η εργασία ανταποκρίνεται στην ανάγκη για gazetteers του οθωμανικού κόσμου όπως εκφράζεται από την πρωτοβουλία OpenOttoman (<http://openottoman.org>).
+## Συγγραφείς
+Εικόνα 3: Michael and Mark Polczynski
 
 <figure>
 <img src="../images/usa_polczynski_authors.jpg" class="align-left" alt="usa_polczynski_authors.jpg" />
 <figcaption>Michael and Mark Polczynski</figcaption>
 </figure>
 
-Michael Polczynski (<Michael.Polczynski@georgetown.edu>) lectures at Georgetown University, where his work focuses on early modern Ottoman and East/Central European history, frontier history, historical geography, diplomacy, and intellectual history. Michael also studies Late Medieval Eurasian history and 19th century European Emigres in the Ottoman Empire and works extensively with historical GIS and manage several on-line academic communities.
+Ο Michael Polczynski (<Michael.Polczynski@georgetown.edu>) διδάσκει στο Georgetown University, όπου η εργασία του επικεντρώνεται στην πρώιμη νεότερη οθωμανική και ανατολικο/κεντροευρωπαϊκή ιστορία, την ιστορία συνόρων, την ιστορική γεωγραφία, τη διπλωματία και την πνευματική ιστορία. Ο Michael μελετά επίσης την ύστερη μεσαιωνική ευρασιατική ιστορία και τους ευρωπαίους Emigres του 19ου αιώνα στην Οθωμανική Αυτοκρατορία και εργάζεται εκτενώς με ιστορικό GIS και διαχειρίζεται αρκετές διαδικτυακές ακαδημαϊκές κοινότητες.
 
-Mark Polczynski (<mark.polczynski@marquette.edu>) is retired from Marquette University's College of Engineering, and currently provides technical assistance to the OpenOttoman (openottoman.org), a developing transnational digital collaborative for scholarship and public history focused on the Ottoman world.
+Ο Mark Polczynski (<mark.polczynski@marquette.edu>) είναι συνταξιούχος από το College of Engineering του Marquette University και παρέχει επί του παρόντος τεχνική βοήθεια στο OpenOttoman (openottoman.org), μια αναπτυσσόμενη διακρατική ψηφιακή συνεργασία για την επιστήμη και τη δημόσια ιστορία με επίκεντρο τον οθωμανικό κόσμο.
 
 {{<content-end >}}

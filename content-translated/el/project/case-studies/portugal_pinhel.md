@@ -7,58 +7,58 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/portugal_pinhel1.jpg
-title: QGIS and Forest Fire Risk Mapping in Portugal
+title: QGIS και Χαρτογράφηση Κινδύνου Δασικών Πυρκαγιών στην Πορτογαλία
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and Forest Fire Risk Mapping in Portugal
+# QGIS και Χαρτογράφηση Κινδύνου Δασικών Πυρκαγιών στην Πορτογαλία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2015</span>
+  <span>1 Ιανουαρίου 2015</span>
 </p>
 
-Portugal has been affected by large wildfires causing huge losses, not only environmental, but also economic and social losses. To face this risk, the portuguese government, through the National Forest Authority (AFN), decided, a few years ago, to create technical offices allocated to local governments which, among other skills, must prepare Municipal Plans for Forest Fire Protection and Operational Response.
+Η Πορτογαλία έχει πληγεί από μεγάλες δασικές πυρκαγιές που προκαλούν τεράστιες απώλειες, όχι μόνο περιβαλλοντικές, αλλά και οικονομικές και κοινωνικές. Για την αντιμετώπιση αυτού του κινδύνου, η πορτογαλική κυβέρνηση, μέσω της Εθνικής Δασικής Αρχής (AFN), αποφάσισε, πριν από μερικά χρόνια, να δημιουργήσει τεχνικά γραφεία κατανεμημένα στις τοπικές αυτοδιοικήσεις τα οποία, μεταξύ άλλων αρμοδιοτήτων, πρέπει να προετοιμάζουν Δημοτικά Σχέδια για την Προστασία από Δασικές Πυρκαγιές και Επιχειρησιακή Ανταπόκριση.
 
-In order to support the elaboration of these documents, the AFN provided technical guides with a methodology for calculating and mapping the Forest Fire Hazard and Risk. Moreover, tutorials have been offered to follow this methodology, using Proprietary Software. However, the acquisition and licensing costs of that software are unaffordable for most of the smaller local administrations and so, it was decided to create and make available a guide with a methodology for developing Hazard and Risk cartography using only Free and Open Source Software \[<http://goo.gl/TSv2E>\].
+Προκειμένου να υποστηριχθεί η σύνταξη αυτών των εγγράφων, η AFN παρείχε τεχνικούς οδηγούς με μια μεθοδολογία για τον υπολογισμό και τη χαρτογράφηση της Επικινδυνότητας και του Κινδύνου Δασικών Πυρκαγιών. Επιπλέον, έχουν προσφερθεί tutorials για την παρακολούθηση αυτής της μεθοδολογίας, χρησιμοποιώντας ιδιόκτητο λογισμικό. Ωστόσο, το κόστος απόκτησης και αδειοδότησης αυτού του λογισμικού είναι απρόσιτο για τις περισσότερες μικρότερες τοπικές διοικήσεις και έτσι, αποφασίστηκε να δημιουργηθεί και να διατεθεί ένας οδηγός με μια μεθοδολογία για την ανάπτυξη χαρτογραφίας Επικινδυνότητας και Κινδύνου χρησιμοποιώντας μόνο Ελεύθερο και Ανοικτό Λογισμικό \[<http://goo.gl/TSv2E>\].
 
-It was proposed to use the following set of software: QGIS, GRASS GIS, gvSIG and GDAL/OGR libraries. That guide describes all the geoprocessing tasks necessary for the elaboration of the plans for Forest Fire Protection and Operational Response, according to the AFN methodology. A large part of the tasks were developed with QGIS, and spatial analysis in raster model was developed with GRASS. gvSIG was used for network analysis, with its Network Analysis extension, and GDAL/OGR libraries were used for transformations between coordinate reference systems.
+Προτάθηκε να χρησιμοποιηθεί το ακόλουθο σύνολο λογισμικού: QGIS, GRASS GIS, gvSIG και βιβλιοθήκες GDAL/OGR. Αυτός ο οδηγός περιγράφει όλες τις εργασίες γεωεπεξεργασίας που είναι απαραίτητες για τη σύνταξη των σχεδίων για την Προστασία από Δασικές Πυρκαγιές και την Επιχειρησιακή Ανταπόκριση, σύμφωνα με τη μεθοδολογία της AFN. Μεγάλο μέρος των εργασιών αναπτύχθηκε με QGIS, και η χωρική ανάλυση σε μοντέλο raster αναπτύχθηκε με GRASS. Το gvSIG χρησιμοποιήθηκε για ανάλυση δικτύου, με την επέκτασή του Network Analysis, και οι βιβλιοθήκες GDAL/OGR χρησιμοποιήθηκαν για μετασχηματισμούς μεταξύ συστημάτων αναφοράς συντεταγμένων.
 
-After an extensive suite of tests to the methodology, and three years of real application in the preparation of the Operational Plan for the municipality of Pinhel, it can be said that the proposed alternatives allow to replace, with many advantages, Proprietary Software that is usually used to carry out this task. The validation of the results shows that, despite the relative simplicity of the conceptual model, its predictive ability is quite good, and that the model implementation in Open Source Software does not interfere negatively with the results, quite the opposite.
+Μετά από μια εκτενή σειρά δοκιμών της μεθοδολογίας, και τρία χρόνια πραγματικής εφαρμογής στην προετοιμασία του Επιχειρησιακού Σχεδίου για τον δήμο του Pinhel, μπορεί να ειπωθεί ότι οι προτεινόμενες εναλλακτικές επιτρέπουν την αντικατάσταση, με πολλά πλεονεκτήματα, του ιδιόκτητου λογισμικού που συνήθως χρησιμοποιείται για την εκτέλεση αυτής της εργασίας. Η επαλήθευση των αποτελεσμάτων δείχνει ότι, παρά τη σχετική απλότητα του εννοιολογικού μοντέλου, η προγνωστική του ικανότητα είναι αρκετά καλή, και ότι η υλοποίηση του μοντέλου σε Λογισμικό Ανοικτού Κώδικα δεν παρεμβαίνει αρνητικά στα αποτελέσματα, μάλλον το αντίθετο.
 > ![](../images/portugal_pinhel1.jpg)
 
 <figure>
 <img src="../images/portugal_pinhel2.jpg" class="align-right" alt="portugal_pinhel2.jpg" />
-<figcaption>Forest Fire Hazard and Risk Maps of Pinhel, implemented with Open Source Software.</figcaption>
+<figcaption>Χάρτες Επικινδυνότητας και Κινδύνου Δασικών Πυρκαγιών του Pinhel, υλοποιημένοι με Λογισμικό Ανοικτού Κώδικα.</figcaption>
 </figure>
 
-In a second phase, it was tried to speed up this process, using models to establish a workflow that perform a wide set of tasks, almost without human intervention. This second stage consisted essentially in the automation of the entire procedure described in practical guide which resulted from the first phase. Such automation could mean a reduction of several hours of intense work on the part of the technician who intends to produce annually Forest Defense Plans, for just a few minutes, in which the human intervention boils down to the selection of input data and the indication of the place where we intend to keep the output data.
+Σε μια δεύτερη φάση, επιχειρήθηκε να επιταχυνθεί αυτή η διαδικασία, χρησιμοποιώντας μοντέλα για την καθιέρωση μιας ροής εργασίας που εκτελεί ένα ευρύ σύνολο εργασιών, σχεδόν χωρίς ανθρώπινη παρέμβαση. Αυτό το δεύτερο στάδιο συνίστατο ουσιαστικά στην αυτοματοποίηση ολόκληρης της διαδικασίας που περιγράφεται στον πρακτικό οδηγό που προέκυψε από την πρώτη φάση. Μια τέτοια αυτοματοποίηση θα μπορούσε να σημαίνει μείωση αρκετών ωρών έντονης εργασίας από την πλευρά του τεχνικού που σκοπεύει να παράγει ετησίως Σχέδια Δασικής Άμυνας, σε μόλις λίγα λεπτά, στα οποία η ανθρώπινη παρέμβαση περιορίζεται στην επιλογή των δεδομένων εισόδου και την υπόδειξη του μέρους όπου σκοπεύουμε να διατηρήσουμε τα δεδομένα εξόδου.
 
 <figure>
 <img src="../images/portugal_pinhel3.png" class="align-right" alt="portugal_pinhel3.png" />
-<figcaption>Interface of the Sextante Model to calculate the Probability of the Forest Fire Hazard.</figcaption>
+<figcaption>Διεπαφή του Μοντέλου Sextante για τον υπολογισμό της Πιθανότητας της Επικινδυνότητας Δασικών Πυρκαγιών.</figcaption>
 </figure>
 
-In furtherance of this second phase, we used the Python version of Sextante software, that works integrated into QGIS and adds a broad set of independent applications (GRASS GIS, SAGA GIS, OTB, R, GDAL/OGR, Pymorph, LASTools, Python scrips, etc..) in a single interface, providing a huge geoprocessing toolbox to QGIS users. Besides the integration of these applications in QGIS, Sextante has a tool for creating models, taking advantage of the modules offered by any of those softwares which aggregates. So, we\'ve created a model to automate the process of producing Forest Fire Hazard and Risk maps, using GRASS, SAGA, fTools and MMQGIS tools.
+Προς προώθηση αυτής της δεύτερης φάσης, χρησιμοποιήσαμε την έκδοση Python του λογισμικού Sextante, που λειτουργεί ενσωματωμένο στο QGIS και προσθέτει ένα ευρύ σύνολο ανεξάρτητων εφαρμογών (GRASS GIS, SAGA GIS, OTB, R, GDAL/OGR, Pymorph, LASTools, scripts Python, κ.λπ.) σε μια ενιαία διεπαφή, παρέχοντας μια τεράστια εργαλειοθήκη γεωεπεξεργασίας στους χρήστες QGIS. Εκτός από την ενσωμάτωση αυτών των εφαρμογών στο QGIS, το Sextante διαθέτει ένα εργαλείο για τη δημιουργία μοντέλων, αξιοποιώντας τα modules που προσφέρονται από οποιοδήποτε από αυτά τα λογισμικά που συγκεντρώνει. Έτσι, δημιουργήσαμε ένα μοντέλο για την αυτοματοποίηση της διαδικασίας παραγωγής χαρτών Επικινδυνότητας και Κινδύνου Δασικών Πυρκαγιών, χρησιμοποιώντας εργαλεία GRASS, SAGA, fTools και MMQGIS.
 
 <figure>
 <img src="../images/portugal_pinhel4.png" class="align-right" alt="portugal_pinhel4.png" />
-<figcaption>Part of the model developed for automation of the production of cartography for Forest Fire Hazard and Risk.</figcaption>
+<figcaption>Μέρος του μοντέλου που αναπτύχθηκε για την αυτοματοποίηση της παραγωγής χαρτογραφίας Επικινδυνότητας και Κινδύνου Δασικών Πυρκαγιών.</figcaption>
 </figure>
 
-The results obtained so far are very promising, as already can be automatically achieved the creation of the Hazard and Risk Maps \[2\]. Taking into account that the Python version of Sextante is still very recent and is in heavy construction, there are some problems that must be corrected so that the models may be completed, which certainly will happen very soon, given the momentum that Sextante project presents. As future work, we intend to apply, also automatically, the symbology to the results as well as provide the final layouts in QGIS Composer, ready for export and/or print. Upon completion of the second phase and the realization of a sufficient set of tests that can validate the results obtained, it is our intention to provide the model free and openly.
-## Conclusions
-The alternatives studied proved to be of enormous quality, allowing all operations recommended in the National Forest Authority technical guides, in many ways, more efficiently than with Proprietary Software. In terms of ease of use, it was observed that this type of software is not, in any way, more complex than the proprietary software, requiring only more technical knowledge of the models and algorithms implemented which, however, allow a higher degree of freedom, making possible to explore and fine tune the models to each particular situation. The process of producing Forest Fire Hazard and Risk cartography using, exclusively, Open Source Software is fully consolidated, after several years of testing and application in the municipality of Pinhel.
+Τα αποτελέσματα που έχουν ληφθεί μέχρι στιγμής είναι πολύ υποσχόμενα, καθώς μπορεί ήδη να επιτευχθεί αυτόματα η δημιουργία των Χαρτών Επικινδυνότητας και Κινδύνου \[2\]. Λαμβάνοντας υπόψη ότι η έκδοση Python του Sextante είναι ακόμη πολύ πρόσφατη και βρίσκεται σε έντονη κατασκευή, υπάρχουν κάποια προβλήματα που πρέπει να διορθωθούν ώστε να ολοκληρωθούν τα μοντέλα, κάτι που σίγουρα θα συμβεί πολύ σύντομα, δεδομένης της δυναμικής που παρουσιάζει το έργο Sextante. Ως μελλοντική εργασία, σκοπεύουμε να εφαρμόσουμε, επίσης αυτόματα, τη συμβολογία στα αποτελέσματα καθώς και να παρέχουμε τις τελικές διατάξεις στο QGIS Composer, έτοιμες για εξαγωγή και/ή εκτύπωση. Μετά την ολοκλήρωση της δεύτερης φάσης και την πραγματοποίηση ενός επαρκούς συνόλου δοκιμών που μπορούν να επαληθεύσουν τα αποτελέσματα που λήφθηκαν, είναι πρόθεσή μας να παρέχουμε το μοντέλο δωρεάν και ανοικτά.
+## Συμπεράσματα
+Οι εναλλακτικές που μελετήθηκαν αποδείχθηκαν τεράστιας ποιότητας, επιτρέποντας όλες τις εργασίες που συνιστώνται στους τεχνικούς οδηγούς της Εθνικής Δασικής Αρχής, σε πολλές περιπτώσεις, πιο αποδοτικά από ό,τι με ιδιόκτητο λογισμικό. Όσον αφορά την ευκολία χρήσης, παρατηρήθηκε ότι αυτός ο τύπος λογισμικού δεν είναι, σε καμία περίπτωση, πιο πολύπλοκος από το ιδιόκτητο λογισμικό, απαιτώντας μόνο περισσότερες τεχνικές γνώσεις των υλοποιημένων μοντέλων και αλγορίθμων οι οποίοι, ωστόσο, επιτρέπουν υψηλότερο βαθμό ελευθερίας, καθιστώντας δυνατή την εξερεύνηση και την λεπτομερή ρύθμιση των μοντέλων σε κάθε ιδιαίτερη κατάσταση. Η διαδικασία παραγωγής χαρτογραφίας Επικινδυνότητας και Κινδύνου Δασικών Πυρκαγιών χρησιμοποιώντας, αποκλειστικά, Λογισμικό Ανοικτού Κώδικα είναι πλήρως εδραιωμένη, μετά από αρκετά χρόνια δοκιμών και εφαρμογής στον δήμο του Pinhel.
 
-The fact that Open Source Software is based on standards and support most of the open data formats, allows the complete interoperability between software, allowing the user to opt for the most suitable in each moment. Despite our proposal point to a specific set of software, nothing prevents to be replaced by any of the existing alternatives in the wide range of proposals for Free and Open Source Software for Geospatial. However, QGIS increasingly presents itself as the most complete, stable and easy to use FOSS4G solution, and whose project is more dynamic, with rapid correction of bugs and with almost daily implementation of new plugins that adds specific functionalities to the most diverse areas of activities.
+Το γεγονός ότι το Λογισμικό Ανοικτού Κώδικα βασίζεται σε πρότυπα και υποστηρίζει τις περισσότερες ανοικτές μορφές δεδομένων, επιτρέπει την πλήρη διαλειτουργικότητα μεταξύ λογισμικών, επιτρέποντας στον χρήστη να επιλέξει το καταλληλότερο σε κάθε στιγμή. Παρά το ότι η πρότασή μας δείχνει ένα συγκεκριμένο σύνολο λογισμικού, τίποτα δεν εμποδίζει να αντικατασταθεί από οποιαδήποτε από τις υπάρχουσες εναλλακτικές στο ευρύ φάσμα προτάσεων για Ελεύθερο και Ανοικτό Λογισμικό για Γεωχωρικά. Ωστόσο, το QGIS παρουσιάζεται ολοένα και περισσότερο ως η πληρέστερη, σταθερή και εύκολη στη χρήση λύση FOSS4G, και του οποίου το έργο είναι πιο δυναμικό, με ταχεία διόρθωση σφαλμάτων και με σχεδόν καθημερινή υλοποίηση νέων plugins που προσθέτουν συγκεκριμένες λειτουργικότητες στις πιο ποικίλες περιοχές δραστηριοτήτων.
 ## Συντάκτης
 <figure>
 <img src="../images/portugal_pinhelaut.png" class="align-left" height="200" alt="portugal_pinhelaut.png" />
 <figcaption>Pedro Venâncio</figcaption>
 </figure>
 
-Pedro Venâncio B.Sc. in Geology, Postgraduate in Free Software and M.Sc. in Geographic Information Systems. He was a researcher at the Centre for Geophysics of the University of Coimbra, at the National Laboratory for Civil Engineering and is currently responsible for the service of Cartography and Geographic Information Systems at the Municipality of Pinhel.
+Ο Pedro Venâncio B.Sc. στη Γεωλογία, Μεταπτυχιακό στο Ελεύθερο Λογισμικό και M.Sc. στα Γεωγραφικά Συστήματα Πληροφοριών. Ήταν ερευνητής στο Κέντρο Γεωφυσικής του Πανεπιστημίου της Coimbra, στο Εθνικό Εργαστήριο Πολιτικών Μηχανικών και είναι σήμερα υπεύθυνος της υπηρεσίας Χαρτογραφίας και Γεωγραφικών Συστημάτων Πληροφοριών του Δήμου του Pinhel.
 
 {{<content-end >}}

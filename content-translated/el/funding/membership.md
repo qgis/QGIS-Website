@@ -37,7 +37,7 @@ type: page
 
 {{<rich-content-start themeClass="coloring-2" >}}
 ### € 27,000+
-Flagship Member (e.g. for companies larger than 100 employees, federal governmental organizations)
+Εμβληματικό Μέλος (π.χ. για εταιρείες με περισσότερους από 100 υπαλλήλους, ομοσπονδιακούς κυβερνητικούς οργανισμούς)
 
 {{<rich-content-end >}}
 
@@ -51,7 +51,7 @@ Flagship Member (e.g. for companies larger than 100 employees, federal governmen
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 9,000+
-Large Member (e.g. for larger cities, provinces or companies up to 100 employees)
+Μεγάλο Μέλος (π.χ. για μεγαλύτερες πόλεις, επαρχίες ή εταιρείες έως 100 υπαλλήλους)
 
 {{<rich-content-end >}}
 
@@ -65,7 +65,7 @@ Large Member (e.g. for larger cities, provinces or companies up to 100 employees
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 3,000+
-Medium Member (e.g. for universities, medium size cities or companies up to 50 employees)
+Μεσαίο Μέλος (π.χ. για πανεπιστήμια, μεσαίου μεγέθους πόλεις ή εταιρείες έως 50 υπαλλήλους)
 
 {{<rich-content-end >}}
 
@@ -79,7 +79,7 @@ Medium Member (e.g. for universities, medium size cities or companies up to 50 e
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ### € 500+
-Small Member (e.g. for smaller cities or companies up to 10 employees)
+Μικρό Μέλος (π.χ. για μικρότερες πόλεις ή εταιρείες έως 10 υπαλλήλους)
 
 {{<rich-content-end >}}
 
@@ -125,7 +125,7 @@ Small Member (e.g. for smaller cities or companies up to 10 employees)
 
 {{<rich-content-start themeClass="coloring-4 rich-content-text" >}}
 #### Βελτιωμένη Ποιότητα Λογισμικού
-Contributions from sustaining memberships aid in resolving bugs and issues promptly, resulting in a better user experience.
+Οι συνεισφορές από τις υποστηρικτικές μελότητες βοηθούν στην άμεση επίλυση σφαλμάτων και προβλημάτων, με αποτέλεσμα μια καλύτερη εμπειρία χρήστη.
 
 {{<rich-content-end >}}
 
@@ -161,7 +161,7 @@ Contributions from sustaining memberships aid in resolving bugs and issues promp
 
 {{<rich-content-start themeClass="coloring-4" >}}
 #### Προβολή στις Ενημερώσεις Λογισμικού
-Sustaining members are highlighted in the visual changelogs of QGIS software releases, showcasing their ongoing commitment to supporting the project.
+Τα υποστηρικτικά μέλη αναδεικνύονται στα οπτικά αρχεία αλλαγών (changelogs) των εκδόσεων του λογισμικού QGIS, προβάλλοντας τη διαρκή δέσμευσή τους στην υποστήριξη του έργου.
 
 {{<rich-content-end >}}
 
@@ -297,7 +297,7 @@ Sustaining members are highlighted in the visual changelogs of QGIS software rel
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Εφάπαξ πληρωμές
-Donations can be of any amount, via direct transfers to our bank account (SEPA payment), credit card payment (through stripe.com) or Paypal (information available at [Donations]({{< ref "/funding/donate.md" >}}) page). Even a small donation can make a difference and help us to reach important project goals!
+Οι δωρεές μπορεί να είναι οποιουδήποτε ποσού, μέσω άμεσων μεταφορών στον τραπεζικό μας λογαριασμό (πληρωμή SEPA), πληρωμής με πιστωτική κάρτα (μέσω stripe.com) ή Paypal (πληροφορίες διαθέσιμες στη σελίδα [Δωρεές]({{< ref "/funding/donate.md" >}})). Ακόμη και μια μικρή δωρεά μπορεί να κάνει τη διαφορά και να μας βοηθήσει να επιτύχουμε σημαντικούς στόχους του έργου!
 
 {{<rich-content-end >}}
 
@@ -307,7 +307,7 @@ Donations can be of any amount, via direct transfers to our bank account (SEPA p
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ##### Σχετικά με τη ‘στοχευμένη’ χρηματοδότηση
-We regret that we do not accept ‘earmarked’ funding as it creates many administrative issues. If you are interested in funding specific aspects of QGIS development, we encourage you to allocate additional human resources to the project, e.g. hiring a developer, or participating in our bug fixing initiative.
+Λυπούμαστε που δεν δεχόμαστε «στοχευμένη» χρηματοδότηση, καθώς δημιουργεί πολλά διοικητικά ζητήματα. Εάν ενδιαφέρεστε να χρηματοδοτήσετε συγκεκριμένες πτυχές της ανάπτυξης του QGIS, σας ενθαρρύνουμε να διαθέσετε πρόσθετους ανθρώπινους πόρους στο έργο, π.χ. προσλαμβάνοντας έναν προγραμματιστή ή συμμετέχοντας στην πρωτοβουλία μας για διόρθωση σφαλμάτων.
 
 {{<rich-content-end >}}
 
@@ -317,7 +317,7 @@ We regret that we do not accept ‘earmarked’ funding as it creates many admin
 
 {{<rich-content-start themeClass="coloring-6" >}}
 ##### Προειδοποίηση
-Acceptance of sustaining membership applications is at the discretion of the QGIS PSC. We reserve the right to decline offers of sustaining members if the membership organisation or party seems to be at odds with the ethos of our project. For example offers from marketing companies that have nothing to do with GIS / spatial services, or offers where we have reason to believe the presence of the sustaining member logo and marketing materials on our site and other materials will degrade the experience of our users will be declined.
+Η αποδοχή αιτήσεων υποστηρικτικής μελότητας είναι στην κρίση της PSC του QGIS. Διατηρούμε το δικαίωμα να απορρίψουμε προσφορές υποστηρικτικών μελών εάν ο οργανισμός ή το μέρος της μελότητας φαίνεται να έρχεται σε αντίθεση με το ήθος του έργου μας. Για παράδειγμα, θα απορρίπτονται προσφορές από εταιρείες μάρκετινγκ που δεν έχουν καμία σχέση με GIS / χωρικές υπηρεσίες ή προσφορές για τις οποίες έχουμε λόγο να πιστεύουμε ότι η παρουσία του λογοτύπου και του υλικού μάρκετινγκ του υποστηρικτικού μέλους στον ιστότοπό μας και σε άλλα υλικά θα υποβαθμίσει την εμπειρία των χρηστών μας.
 
 {{<rich-content-end >}}
 

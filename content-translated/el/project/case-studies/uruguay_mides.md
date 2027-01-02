@@ -7,58 +7,58 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/uruguay_mides1.png
-title: Use of QGIS at the Ministry of Social Development of Uruguay (MIDES)
+title: Χρήση του QGIS στο Υπουργείο Κοινωνικής Ανάπτυξης της Ουρουγουάης (MIDES)
 type: case-study
 
 ---
 {{<content-start >}}
-# Use of QGIS at the Ministry of Social Development of Uruguay (MIDES)
+# Χρήση του QGIS στο Υπουργείο Κοινωνικής Ανάπτυξης της Ουρουγουάης (MIDES)
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2016</span>
+  <span>01 Μαρτίου 2016</span>
 </p>
 
 ## Εισαγωγή
-The Ministry of Social Development of Uruguay ([MIDES,](http://www.mides.gub.uy/innovaportal/v/4376/3/innova.front/mision) , for its acronym in Spanish) is responsible for the national social policies. MIDES is also accountable for the coordination -at both sectoral and territorial levels- articulation, monitoring, supervision and evaluation of plans, programs and projects, within the areas of its competence, aiming at the consolidation of a progressive redistributive social policy.
+Το Υπουργείο Κοινωνικής Ανάπτυξης της Ουρουγουάης ([MIDES,](http://www.mides.gub.uy/innovaportal/v/4376/3/innova.front/mision) , για το ακρωνύμιό του στα ισπανικά) είναι υπεύθυνο για τις εθνικές κοινωνικές πολιτικές. Το MIDES είναι επίσης υπόλογο για τον συντονισμό -σε τομεακό και εδαφικό επίπεδο- την άρθρωση, την παρακολούθηση, την εποπτεία και την αξιολόγηση σχεδίων, προγραμμάτων και έργων, εντός των πεδίων αρμοδιότητάς του, με στόχο την εδραίωση μιας προοδευτικής αναδιανεμητικής κοινωνικής πολιτικής.
 
-The National Division of Evaluation and Monitoring ([DINEM](http://dinem.mides.gub.uy/innovaportal/v/25948/11/innova.front/mision-y-cometidos) ) is a section of MIDES that oversees the monitoring and evaluation of plans, programs, actions, devices and social projects through the national territory. DINEM also produces and manages necessary information to improve their design and implementation.
+Η Εθνική Διεύθυνση Αξιολόγησης και Παρακολούθησης ([DINEM](http://dinem.mides.gub.uy/innovaportal/v/25948/11/innova.front/mision-y-cometidos) ) είναι ένα τμήμα του MIDES που επιβλέπει την παρακολούθηση και αξιολόγηση σχεδίων, προγραμμάτων, δράσεων, μέτρων και κοινωνικών έργων σε όλη την εθνική επικράτεια. Το DINEM παράγει επίσης και διαχειρίζεται τις απαραίτητες πληροφορίες για τη βελτίωση του σχεδιασμού και της υλοποίησής τους.
 
-The [Department of Geography of DINEM](http://dinem.mides.gub.uy/innovaportal/v/25507/11/innova.front/departamento-de-geografia) is responsible for the production, management and analysis of geographical information,
-## QGIS at the Department of Geography of the DINEM
-Ever since the consolidation of the Department of Geography in 2012, we have tried to incorporate open source software to fulfill our duties. In particular, the management of an extensive field work, consisting in the annual implementation of approximately 40,000 visits to socially vulnerable households throughout the country. The objective was to conform a thorough georeferenced database of target households, in order to improve social policies implementation. Particularly, data was collected to enhance the scope of monetary transfer programs ([\"Asignaciones Familiares -- Plan de Equidad\"](https://www.bps.gub.uy/3540/plan-de-equidad.html) and [\"Tarjeta Uruguay Social\"](http://www.mides.gub.uy/innovaportal/v/55480/3/innova.front/tarjeta-uruguay-social-tus)). The survey form applied contemplates social, housing, and environmental aspects.
+Το [Τμήμα Γεωγραφίας του DINEM](http://dinem.mides.gub.uy/innovaportal/v/25507/11/innova.front/departamento-de-geografia) είναι υπεύθυνο για την παραγωγή, διαχείριση και ανάλυση γεωγραφικών πληροφοριών,
+## QGIS στο Τμήμα Γεωγραφίας του DINEM
+Από την εδραίωση του Τμήματος Γεωγραφίας το 2012, προσπαθούμε να ενσωματώσουμε λογισμικό ανοιχτού κώδικα για την εκπλήρωση των καθηκόντων μας. Συγκεκριμένα, τη διαχείριση μιας εκτεταμένης εργασίας πεδίου, που συνίσταται στην ετήσια πραγματοποίηση περίπου 40.000 επισκέψεων σε κοινωνικά ευάλωτα νοικοκυριά σε όλη τη χώρα. Στόχος ήταν η δημιουργία μιας πλήρους γεωαναφερόμενης βάσης δεδομένων των νοικοκυριών-στόχων, προκειμένου να βελτιωθεί η εφαρμογή των κοινωνικών πολιτικών. Συγκεκριμένα, συλλέχθηκαν δεδομένα για την ενίσχυση του εύρους των προγραμμάτων νομισματικών μεταβιβάσεων ([\"Asignaciones Familiares -- Plan de Equidad\"](https://www.bps.gub.uy/3540/plan-de-equidad.html) και [\"Tarjeta Uruguay Social\"](http://www.mides.gub.uy/innovaportal/v/55480/3/innova.front/tarjeta-uruguay-social-tus)). Το ερωτηματολόγιο που εφαρμόστηκε περιλαμβάνει κοινωνικές, στεγαστικές και περιβαλλοντικές πτυχές.
 
-Logistics to viabilize such fieldwork involved using statistical packages to manage the database generated, together with an intensive use of GIS to organize field trips and georeference relieved data.
+Η εφοδιαστική για να καταστεί βιώσιμη μια τέτοια εργασία πεδίου περιλάμβανε τη χρήση στατιστικών πακέτων για τη διαχείριση της παραγόμενης βάσης δεδομένων, μαζί με μια εντατική χρήση GIS για την οργάνωση των μεταβάσεων πεδίου και τη γεωαναφορά των δεδομένων που συλλέχθηκαν.
 
 <figure>
 <img src="../images/uruguay_mides1.png" class="align-center" alt="uruguay_mides1.png" />
-<figcaption>QGIS at work: identifying houses on informal settlements to implement fieldwork</figcaption>
+<figcaption>QGIS εν δράσει: εντοπισμός σπιτιών σε άτυπους οικισμούς για την υλοποίηση εργασίας πεδίου</figcaption>
 </figure>
 
-Although proprietary software was implemented when the working process started, the development of the tasks themselves gradually demanded it to be converted to open source software. As the process as a whole became more computerized -incorporating a workflow engine and a PostGIS geospatial database-, license requirements and benefits offered by free and open source software (FOSS) options encouraged us to make the change. In that way, as the QGIS project was refined (fewer bugs and more functionalities), we were able to satisfy our needs using QGIS. PostGIS associated tools allowed the workgroup to rapidly coordinate the tasks needed to viabilize daily field trips, together with subsequent analysis tasks on the same data fieldwork generated, shortly after it was relieved and digitized.
+Αν και όταν ξεκίνησε η διαδικασία εργασίας εφαρμόστηκε ιδιόκτητο λογισμικό, η εξέλιξη των ίδιων των εργασιών απαίτησε σταδιακά τη μετατροπή του σε λογισμικό ανοιχτού κώδικα. Καθώς η διαδικασία στο σύνολό της έγινε πιο μηχανογραφημένη -ενσωματώνοντας μια μηχανή ροής εργασίας και μια γεωχωρική βάση δεδομένων PostGIS-, οι απαιτήσεις αδειών και τα οφέλη που προσέφεραν οι επιλογές ελεύθερου και ανοιχτού κώδικα λογισμικού (FOSS) μας ενθάρρυναν να κάνουμε την αλλαγή. Με αυτόν τον τρόπο, καθώς το έργο QGIS βελτιωνόταν (λιγότερα σφάλματα και περισσότερες λειτουργίες), μπορέσαμε να ικανοποιήσουμε τις ανάγκες μας χρησιμοποιώντας QGIS. Τα εργαλεία που σχετίζονται με το PostGIS επέτρεψαν στην ομάδα εργασίας να συντονίσει γρήγορα τις εργασίες που απαιτούνταν για να καταστούν βιώσιμες οι καθημερινές μεταβάσεις πεδίου, μαζί με τις επακόλουθες εργασίες ανάλυσης στα ίδια δεδομένα που παρήγαγε η εργασία πεδίου, λίγο μετά τη συλλογή και την ψηφιοποίησή τους.
 
 <figure>
 <img src="../images/uruguay_mides2.png" class="align-center" alt="uruguay_mides2.png" />
-<figcaption>QGIS at work: Montevideo, Uruguay’s capital and most populated city, overlayed with PostGIS layer showing to-do visits (mostly composed of socially vulnerable households, in the outskirts of the city)</figcaption>
+<figcaption>QGIS εν δράσει: Μοντεβιδέο, η πρωτεύουσα και πιο πυκνοκατοικημένη πόλη της Ουρουγουάης, με επικάλυψη στρώματος PostGIS που δείχνει τις προς-πραγματοποίηση επισκέψεις (κυρίως αποτελούμενες από κοινωνικά ευάλωτα νοικοκυριά, στα περίχωρα της πόλης)</figcaption>
 </figure>
 
-In addition to information management and field work implementation, we constantly use QGIS typical geospatial tools to produce tematic cartography, and in spatial analysis tasks. This last, as much about the data that the fieldwork generates, as with other ministry programs information, and frequently even to aid interinstitutional projects. With [\"qgis2web\"](https://plugins.qgis.org/plugins/qgis2web/) we were able to produce interactive maps, which have become the main way to communicate the results of such investigations. They allow human resources within other programs and agencies to easily and effectively manage higher amounts of information than with a collection of static maps, even when these resources are not used to reading spatial data.
-## Conclusion
-QGIS has become a fundamental software to the Department of Geography at DINEM. It presents an excellent performance to work with heavy files and to interact with PostGIS and with our workflow engine. This allows us to have an excellent management of geographic data, which also makes for the production of basemaps and thematic cartographies of superior quality.
+Εκτός από τη διαχείριση πληροφοριών και την υλοποίηση εργασίας πεδίου, χρησιμοποιούμε συνεχώς τα τυπικά γεωχωρικά εργαλεία του QGIS για την παραγωγή θεματικής χαρτογραφίας και σε εργασίες χωρικής ανάλυσης. Αυτά τα τελευταία, τόσο για τα δεδομένα που παράγει η εργασία πεδίου, όσο και με τις πληροφορίες άλλων προγραμμάτων του υπουργείου, και συχνά ακόμη και για τη βοήθεια δια-ιδρυματικών έργων. Με το [\"qgis2web\"](https://plugins.qgis.org/plugins/qgis2web/) μπορέσαμε να παράγουμε διαδραστικούς χάρτες, οι οποίοι έχουν γίνει ο κύριος τρόπος επικοινωνίας των αποτελεσμάτων τέτοιων ερευνών. Επιτρέπουν στο ανθρώπινο δυναμικό εντός άλλων προγραμμάτων και φορέων να διαχειρίζεται εύκολα και αποτελεσματικά μεγαλύτερους όγκους πληροφοριών από ό,τι με μια συλλογή στατικών χαρτών, ακόμη και όταν αυτοί οι πόροι δεν είναι συνηθισμένοι στην ανάγνωση χωρικών δεδομένων.
+## Συμπέρασμα
+Το QGIS έχει γίνει ένα θεμελιώδες λογισμικό για το Τμήμα Γεωγραφίας του DINEM. Παρουσιάζει εξαιρετική απόδοση για εργασία με βαριά αρχεία και για αλληλεπίδραση με το PostGIS και με τη μηχανή ροής εργασίας μας. Αυτό μας επιτρέπει να έχουμε εξαιρετική διαχείριση γεωγραφικών δεδομένων, κάτι που επίσης οδηγεί στην παραγωγή βασικών χαρτών και θεματικών χαρτογραφήσεων ανώτερης ποιότητας.
 
-At the same time, extra features that are incorporated through plugins are of great value to us. For instance, the possibility of exporting \"leaflet\" map viewers, as well as incorporating high resolution satellite imagery directly into the GIS work area through "OpenLayers" to manually vectorize information, among others.
+Ταυτόχρονα, οι επιπλέον δυνατότητες που ενσωματώνονται μέσω προσθέτων έχουν μεγάλη αξία για εμάς. Για παράδειγμα, η δυνατότητα εξαγωγής προγραμμάτων προβολής χαρτών \"leaflet\", καθώς και η ενσωμάτωση δορυφορικών εικόνων υψηλής ανάλυσης απευθείας στην περιοχή εργασίας GIS μέσω του "OpenLayers" για χειροκίνητη διανυσματοποίηση πληροφοριών, μεταξύ άλλων.
 
-This variety of options is precisely what has allowed us to develop the specific and at the same time very different technical solutions that programs and agencies have been needing through past years.As mentioned in this article, we can state that QGIS meets the necessary requirements to be used in public administration as desktop GIS software. Also it has been a cornerstone in helping this institution to set up a web map, offering general population much information about social issues ([SIG MIDES](https://mapas.mides.gub.uy/), OpenLayers based WEB GIS developed by the IT division).
-## Authors
-Guillermo D\'Angelo - Head of the Geography Department (DINEM-MIDES, Uruguay). Degree in Geography.
+Αυτή η ποικιλία επιλογών είναι ακριβώς αυτό που μας έχει επιτρέψει να αναπτύξουμε τις συγκεκριμένες και ταυτόχρονα πολύ διαφορετικές τεχνικές λύσεις που χρειάζονταν τα προγράμματα και οι φορείς τα περασμένα χρόνια. Όπως αναφέρεται σε αυτό το άρθρο, μπορούμε να δηλώσουμε ότι το QGIS πληροί τις απαραίτητες απαιτήσεις για χρήση στη δημόσια διοίκηση ως λογισμικό desktop GIS. Αποτελεί επίσης ακρογωνιαίο λίθο στη βοήθεια αυτού του ιδρύματος να στήσει έναν διαδικτυακό χάρτη, προσφέροντας στο κοινό πολλές πληροφορίες για κοινωνικά θέματα ([SIG MIDES](https://mapas.mides.gub.uy/), WEB GIS βασισμένο σε OpenLayers που αναπτύχθηκε από τη division IT).
+## Συγγραφείς
+Guillermo D\'Angelo - Επικεφαλής του Τμήματος Γεωγραφίας (DINEM-MIDES, Ουρουγουάη). Πτυχίο Γεωγραφίας.
 
-Richard Detomasi - Adviser in Spatial Analysis Section of Geography Department (DINEM-MIDES, Uruguay). Ph.D. student in Social Sciences, Population Studies. Magister in Contemporary Studies of Latin America. Degree in Anthropological Sciences.
+Richard Detomasi - Σύμβουλος στο Τμήμα Χωρικής Ανάλυσης του Τμήματος Γεωγραφίας (DINEM-MIDES, Ουρουγουάη). Υποψήφιος διδάκτορας στις Κοινωνικές Επιστήμες, Πληθυσμιακές Μελέτες. Magister σε Σύγχρονες Σπουδές Λατινικής Αμερικής. Πτυχίο Ανθρωπολογικών Επιστημών.
 
-Martín Hahn - Adviser in Spatial Analysis Section of Geography Department (DINEM-MIDES, Uruguay). Bach. currently coursing Geography Degree.
+Martín Hahn - Σύμβουλος στο Τμήμα Χωρικής Ανάλυσης του Τμήματος Γεωγραφίας (DINEM-MIDES, Ουρουγουάη). Bach. παρακολουθεί επί του παρόντος το πτυχίο Γεωγραφίας.
 
-Despite the fact that the present article was written by the three above mentioned, there are more than a hundred people involved in the process described in it, so this work belongs mainly to them.
+Παρά το γεγονός ότι το παρόν άρθρο γράφτηκε από τους τρεις προαναφερθέντες, περισσότεροι από εκατό άνθρωποι εμπλέκονται στη διαδικασία που περιγράφεται σε αυτό, οπότε αυτή η εργασία ανήκει κυρίως σε αυτούς.
 
-Contact: <mapas@mides.gub.uy>
+Επικοινωνία: <mapas@mides.gub.uy>
 
 {{<content-end >}}

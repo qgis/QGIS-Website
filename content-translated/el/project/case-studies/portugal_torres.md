@@ -7,47 +7,47 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/portugal_torres1.jpg
-title: QGIS and GRASS applied to paleontological survey in Western Portugal
+title: QGIS και GRASS εφαρμοσμένα σε παλαιοντολογική έρευνα στη Δυτική Πορτογαλία
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS applied to paleontological survey in Western Portugal
+# QGIS και GRASS εφαρμοσμένα σε παλαιοντολογική έρευνα στη Δυτική Πορτογαλία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>November 01, 2010</span>
+  <span>1 Νοεμβρίου 2010</span>
 </p>
 
-The Associação Leonel Trindade -- Sociedade de História Natural (ALT-SHN) is a non profit institution headquarted in Torres Vedras, Portugal, specialized in paleontology. The institution manages a large fossil collection, mainly from Upper Jurassic. One of the key issues in paleontological management is to assess spatial context of the sites from where the fossils are retrieved -- hundreds of sites representing thousands of different specimens.
-## The Project
+Η Associação Leonel Trindade -- Sociedade de História Natural (ALT-SHN) είναι μη κερδοσκοπικό ίδρυμα με έδρα το Torres Vedras, Πορτογαλία, εξειδικευμένο στην παλαιοντολογία. Το ίδρυμα διαχειρίζεται μια μεγάλη συλλογή απολιθωμάτων, κυρίως από το Άνω Ιουρασικό. Ένα από τα βασικά ζητήματα στην παλαιοντολογική διαχείριση είναι η αξιολόγηση του χωρικού πλαισίου των τοποθεσιών από όπου ανακτώνται τα απολιθώματα -- εκατοντάδες τοποθεσίες που αντιπροσωπεύουν χιλιάδες διαφορετικά δείγματα.
+## Το Έργο
 ![](../images/portugal_torres1.jpg)
 
-Back in 2008, we came up with the idea of exploring GIS technologies to support the investigation and get a more holistic perspective on the heritage we were dealing. This idea boosted SIGAP Project (GIS applied to paleontology) \[2\]. The project, supported by public and private entities -- mainly the Municipalty, Digiterra.hu and the Army\'s Geographic Institute (IGeoE), aimed three goals:
-- Field Survey with Differencial GPS to gather the coordinates of the sites;
-- Build a Risk Model to identify hazards towards paleontological heritage and thus prevent them through regular field surveys;
-- Build a Geographic Database to handle all the information and start the collection inventory.
+Πίσω στο 2008, μας ήρθε η ιδέα να εξερευνήσουμε τεχνολογίες GIS για την υποστήριξη της έρευνας και να αποκτήσουμε μια πιο ολιστική προοπτική για την κληρονομιά με την οποία ασχολούμασταν. Αυτή η ιδέα ενίσχυσε το Έργο SIGAP (GIS εφαρμοσμένο στην παλαιοντολογία) \[2\]. Το έργο, υποστηριζόμενο από δημόσιους και ιδιωτικούς φορείς -- κυρίως τον Δήμο, τη Digiterra.hu και το Γεωγραφικό Ινστιτούτο του Στρατού (IGeoE), είχε τρεις στόχους:
+- Επιτόπια Έρευνα με Διαφορικό GPS για τη συλλογή των συντεταγμένων των τοποθεσιών·
+- Κατασκευή Μοντέλου Κινδύνου για τον εντοπισμό κινδύνων προς την παλαιοντολογική κληρονομιά και έτσι την πρόληψή τους μέσω τακτικών επιτόπιων ερευνών·
+- Κατασκευή Γεωγραφικής Βάσης Δεδομένων για τη διαχείριση όλων των πληροφοριών και την έναρξη της απογραφής της συλλογής.
 
-## Software we used
-QGIS was the mainframe of all the project. Data was dumped directly to QGIS, and then edited and manipulated in order to achieve the desired outputs. The GRASS interface provided by QGIS allowed us to conduct complex spatial analyis on rasters in order to obtain the risk model we needed to plan our field work and future prospection. Furthermore it allowed us to import PostGIS layers and visualize them on QGIS.
+## Λογισμικό που χρησιμοποιήσαμε
+Το QGIS ήταν ο κεντρικός υπολογιστής όλου του έργου. Τα δεδομένα απορρίφθηκαν απευθείας στο QGIS και στη συνέχεια επεξεργάστηκαν και χειραγωγήθηκαν προκειμένου να επιτευχθούν τα επιθυμητά αποτελέσματα. Η διεπαφή GRASS που παρέχεται από το QGIS μας επέτρεψε να διεξάγουμε σύνθετες χωρικές αναλύσεις σε rasters προκειμένου να αποκτήσουμε το μοντέλο κινδύνου που χρειαζόμασταν για να σχεδιάσουμε την επιτόπια εργασία μας και τη μελλοντική εξερεύνηση. Επιπλέον μας επέτρεψε να εισάγουμε επίπεδα PostGIS και να τα απεικονίσουμε στο QGIS.
 
 <figure>
 <img src="../images/portugal_torres2.jpg" class="align-right" alt="portugal_torres2.jpg" />
-<figcaption>Vector point data editing and visualization</figcaption>
+<figcaption>Επεξεργασία και απεικόνιση διανυσματικών σημειακών δεδομένων</figcaption>
 </figure>
 
-The choice for QGIS was also encouraged by the multi platform support. The institution has three distinct facilities, and each of those facilities has different systems — we have Mac, Windows PC and Linux PC, therefore it\'s of extreme importance that we have the freedom to install the software on any machine we want so we don\'t get stuck to a particular computer.
+Η επιλογή του QGIS ενθαρρύνθηκε επίσης από την υποστήριξη πολλαπλών πλατφορμών. Το ίδρυμα διαθέτει τρεις διακριτές εγκαταστάσεις, και κάθε μία από αυτές έχει διαφορετικά συστήματα — έχουμε Mac, Windows PC και Linux PC, επομένως είναι εξαιρετικής σημασίας να έχουμε την ελευθερία να εγκαταστήσουμε το λογισμικό σε οποιοδήποτε μηχάνημα θέλουμε ώστε να μην κολλήσουμε σε έναν συγκεκριμένο υπολογιστή.
 
 <figure>
 <img src="../images/portugal_torres3.jpg" class="align-right" alt="portugal_torres3.jpg" />
-<figcaption>Paleontological Risk Map</figcaption>
+<figcaption>Χάρτης Παλαιοντολογικού Κινδύνου</figcaption>
 </figure>
 
-## Conclusion
-The overall experience with QGIS can only be rated has being very good and recommendable. From our point of view, the main advantage of QGIS is that it\'s not just a GIS software — it\'s a productivity suite for spatial data. It allowed us to take advantage of other powerful tools within a single work environment. From QGIS you can work with GRASS, with PostGIS, with GPS data, with webservices and with tens of useful plug-ins developed by users worldwide. The user friendly interface is also a big advantage, especially if you have to train first time users has we\'ve done. The easyness of the interface makes production of maps an everyday task and brought people closer to spatial approaches \[3\].
+## Συμπέρασμα
+Η συνολική εμπειρία με το QGIS μπορεί μόνο να αξιολογηθεί ως πολύ καλή και συνιστώμενη. Από τη δική μας οπτική, το κύριο πλεονέκτημα του QGIS είναι ότι δεν είναι απλώς ένα λογισμικό GIS — είναι μια σουίτα παραγωγικότητας για χωρικά δεδομένα. Μας επέτρεψε να εκμεταλλευτούμε άλλα ισχυρά εργαλεία μέσα σε ένα ενιαίο περιβάλλον εργασίας. Από το QGIS μπορείς να εργαστείς με GRASS, με PostGIS, με δεδομένα GPS, με webservices και με δεκάδες χρήσιμα plug-ins που αναπτύχθηκαν από χρήστες παγκοσμίως. Η φιλική προς τον χρήστη διεπαφή είναι επίσης μεγάλο πλεονέκτημα, ειδικά αν πρέπει να εκπαιδεύσεις χρήστες για πρώτη φορά όπως κάναμε εμείς. Η ευκολία της διεπαφής κάνει την παραγωγή χαρτών καθημερινή εργασία και έφερε τους ανθρώπους πιο κοντά σε χωρικές προσεγγίσεις \[3\].
 ## Αναφορές
-- \[1\] www.alt-shn.org (portuguese only)
+- \[1\] www.alt-shn.org (μόνο στα πορτογαλικά)
 - \[2\] MANO, André. (2009) -- Sistema de Informação Geográfica Aplicado à Paleontologia. Paleolusitana: Revista de Paleontologia e Paleoecologia, Torres Vedras: Alt-Sociedade de História Natural. ISSN 1647-2756, n.º 1, p. 245-250.
 - \[3\] Mano, André. (2010) -- Projecto SIGAP, Trabalho de Projecto apresentado como requisito parcial para a obtenção do grau de Mestre em Ciência e Sistemas de Informação Geográfica. ISEGI -- UNL, Lisboa, 2010
 
@@ -57,6 +57,6 @@ The overall experience with QGIS can only be rated has being very good and recom
 <figcaption>André Mano</figcaption>
 </figure>
 
-This article was contributed in November 2010 by André Mano. He is responsible for the Geopraphic Department of Associação Leonel Trindade -- Sociedade de História Natural. His area of interest is focused on geotechnology applications to the fields of paleontology, archeology and cultural heritage.
+Το άρθρο αυτό συνεισφέρθηκε τον Νοέμβριο του 2010 από τον André Mano. Είναι υπεύθυνος για το Γεωγραφικό Τμήμα της Associação Leonel Trindade -- Sociedade de História Natural. Ο τομέας ενδιαφέροντός του επικεντρώνεται σε εφαρμογές γεωτεχνολογίας στους τομείς της παλαιοντολογίας, της αρχαιολογίας και της πολιτιστικής κληρονομιάς.
 
 {{<content-end >}}

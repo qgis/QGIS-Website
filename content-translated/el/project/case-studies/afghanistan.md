@@ -7,41 +7,41 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/afghanistan1.png
-title: Danish Demining Group using QGIS in Afghanistan
+title: Danish Demining Group με χρήση QGIS στο Αφγανιστάν
 type: case-study
 
 ---
 {{<content-start >}}
-# Danish Demining Group using QGIS in Afghanistan
+# Danish Demining Group με χρήση QGIS στο Αφγανιστάν
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>April 1, 2015</span>
+  <span>1 Απριλίου 2015</span>
 </p>
 
-The Danish Demining Group (DDG), the specialised mine action unit of the Danish Refugee Council, has been working in Afghanistan since 1999, undertaking humanitarian mineclearance, unexploded ordnance (UXO) disposal and mine risk education. DDG Afghanistan delivers humanitarian mine action to save life, strengthen the sense of safety through risk education and help remove obstacles to the productive use of resources, helping to realise Afghanistan's development potential. Since the start of operations in Afghanistan, DDG has removed over 24,000 landmines and over 940,000 pieces of UXO. Currently, DDG is working in the northern provinces of Balkh and Samangan, and the central provinces of Kabul, Parwan and Panjshir.
+Η Danish Demining Group (DDG), η εξειδικευμένη μονάδα δράσης κατά των ναρκών του Δανικού Συμβουλίου Προσφύγων, εργάζεται στο Αφγανιστάν από το 1999, αναλαμβάνοντας ανθρωπιστική αποναρκοθέτηση, εξουδετέρωση εκρηκτικών μηχανισμών που δεν έχουν εκραγεί (UXO) και εκπαίδευση για τον κίνδυνο από νάρκες. Η DDG Αφγανιστάν παρέχει ανθρωπιστική δράση κατά των ναρκών για να σώσει ζωές, να ενισχύσει το αίσθημα ασφάλειας μέσω εκπαίδευσης για τους κινδύνους και να βοηθήσει στην άρση των εμποδίων για την παραγωγική χρήση των πόρων, συμβάλλοντας στην αξιοποίηση του αναπτυξιακού δυναμικού του Αφγανιστάν. Από την έναρξη των επιχειρήσεων στο Αφγανιστάν, η DDG έχει αφαιρέσει πάνω από 24.000 νάρκες ξηράς και πάνω από 940.000 τεμάχια UXO. Επί του παρόντος, η DDG εργάζεται στις βόρειες επαρχίες Balkh και Samangan και στις κεντρικές επαρχίες Kabul, Parwan και Panjshir.
 
-In Afghanistan, mineclearance activities are coordinated through the Mine Action Coordination Centre for Afghanistan (MACCA), who collect and disseminate geospatial information on known hazards (minefields, battlefields, 'spot' UXO tasks), and update this information as clearance progresses. New shapefiles of these 'hazard polygons' are issued by the MACCA on a regular basis, and mineclearance organisations can use these to assess the situation of mineclearance in their areas of operation. DDG is trialling the use of QGIS within the organization to replace the expensive commercial softwares it has used in the past.
+Στο Αφγανιστάν, οι δραστηριότητες αποναρκοθέτησης συντονίζονται μέσω του Κέντρου Συντονισμού Δράσης κατά των Ναρκών για το Αφγανιστάν (MACCA), το οποίο συλλέγει και διαδίδει γεωχωρικές πληροφορίες για γνωστούς κινδύνους (ναρκοπέδια, πεδία μαχών, εργασίες 'spot' UXO) και ενημερώνει αυτές τις πληροφορίες καθώς προχωρά η αποναρκοθέτηση. Νέα shapefile αυτών των 'πολυγώνων κινδύνου' εκδίδονται από το MACCA σε τακτική βάση και οι οργανισμοί αποναρκοθέτησης μπορούν να τα χρησιμοποιήσουν για να εκτιμήσουν την κατάσταση της αποναρκοθέτησης στις περιοχές επιχειρήσεών τους. Η DDG δοκιμάζει τη χρήση του QGIS εντός του οργανισμού για να αντικαταστήσει τα ακριβά εμπορικά λογισμικά που έχει χρησιμοποιήσει στο παρελθόν.
 
 <figure>
 <img src="../images/afghanistan1.png" class="align-right" alt="afghanistan1.png" />
-<figcaption>Digital elevation models allow DDG to get an idea of the location of a minefield</figcaption>
+<figcaption>Τα ψηφιακά μοντέλα υψομέτρου επιτρέπουν στην DDG να έχει μια ιδέα για τη θέση ενός ναρκοπεδίου</figcaption>
 </figure>
 
-The use of geospatial data is most useful in the planning and survey phases. In Afghanistan, security problems and rugged terrain mean that physical re-survey of known sites is not always easy. Instead, the use of a mixture of data — satellite or aerial photography underlays, digitized Soviet-era topographic maps, hazard shapefiles and digital elevation models — allow DDG to get an idea of the location of a minefield in relation to the terrain and surrounding natural and physical features before sending in a survey team. QGIS plugins add useful capabilities, like the ability to visualise terrain in 3D. The attached screenshot above — made using the plugin Qgis2threejs —— shows an area just south of the Darulaman Palace in Kabul, with active minefields (along the ridgelines on the left) shown in red over a Soviet topographic raster layer combined with SRTM data. Minefields already cleared show as light green.
+Η χρήση γεωχωρικών δεδομένων είναι πιο χρήσιμη στις φάσεις σχεδιασμού και έρευνας. Στο Αφγανιστάν, τα προβλήματα ασφάλειας και το δύσβατο έδαφος σημαίνουν ότι η φυσική επανέρευνα γνωστών τοποθεσιών δεν είναι πάντα εύκολη. Αντίθετα, η χρήση ενός μείγματος δεδομένων — υποβάθρα δορυφορικής ή αεροφωτογραφίας, ψηφιοποιημένοι τοπογραφικοί χάρτες της σοβιετικής εποχής, shapefile κινδύνων και ψηφιακά μοντέλα υψομέτρου — επιτρέπει στην DDG να έχει μια ιδέα για τη θέση ενός ναρκοπεδίου σε σχέση με το έδαφος και τα περιβάλλοντα φυσικά χαρακτηριστικά πριν στείλει μια ομάδα έρευνας. Τα plugins του QGIS προσθέτουν χρήσιμες δυνατότητες, όπως η απεικόνιση εδάφους σε 3D. Το συνημμένο στιγμιότυπο οθόνης παραπάνω — δημιουργημένο με το plugin Qgis2threejs —— δείχνει μια περιοχή ακριβώς νότια του Παλατιού Darulaman στην Kabul, με ενεργά ναρκοπέδια (κατά μήκος των κορυφογραμμών στα αριστερά) να εμφανίζονται με κόκκινο πάνω από ένα σοβιετικό τοπογραφικό στρώμα ράστερ σε συνδυασμό με δεδομένα SRTM. Τα ναρκοπέδια που έχουν ήδη καθαριστεί εμφανίζονται με ανοιχτό πράσινο.
 
 <figure>
 <img src="../images/afghanistan2.jpg" class="align-right" alt="afghanistan2.jpg" />
-<figcaption>Active hazardous areas shown in red. Hazardous areas already cleared show as light green.</figcaption>
+<figcaption>Ενεργές επικίνδυνες περιοχές που εμφανίζονται με κόκκινο. Οι επικίνδυνες περιοχές που έχουν ήδη καθαριστεί εμφανίζονται με ανοιχτό πράσινο.</figcaption>
 </figure>
 
-Kabul University's campus is still contaminated with suspected hazardous areas — thought to comprise of air-dropped bombs or similar ordnance. While not posing any immediate threat to students or staff, these hazards will require eventual clearance to allow future construction within an educational institution vital to Afghanistan's future development. The hazards are also notable as among the last significant remaining hazardous areas in the Kabul metropolitan area. By using QGIS to combine the hazard polygons from earlier surveys with highly accurate aerial photography provided by the USGS, discrepancies can be noted — e.g. where the polygons do not match the shape of the buildings, as evident in the northwest part of the campus —— which can direct survey teams to places to first conduct a more accurate re-survey.
+Η πανεπιστημιούπολη του Πανεπιστημίου της Kabul εξακολουθεί να είναι μολυσμένη με ύποπτες επικίνδυνες περιοχές — που θεωρείται ότι περιλαμβάνουν βόμβες αέρος ή παρόμοια πυρομαχικά. Αν και δεν αποτελούν άμεση απειλή για φοιτητές ή προσωπικό, αυτοί οι κίνδυνοι θα απαιτήσουν τελικά καθαρισμό για να επιτραπεί μελλοντική κατασκευή εντός ενός εκπαιδευτικού ιδρύματος ζωτικής σημασίας για τη μελλοντική ανάπτυξη του Αφγανιστάν. Οι κίνδυνοι είναι επίσης αξιοσημείωτοι ως από τις τελευταίες σημαντικές εναπομείνασες επικίνδυνες περιοχές στην μητροπολιτική περιοχή της Kabul. Χρησιμοποιώντας το QGIS για τον συνδυασμό των πολυγώνων κινδύνου από προηγούμενες έρευνες με αεροφωτογραφία υψηλής ακρίβειας που παρέχεται από το USGS, μπορούν να εντοπιστούν αποκλίσεις — π.χ. όπου τα πολύγωνα δεν ταιριάζουν με το σχήμα των κτιρίων, όπως είναι εμφανές στο βορειοδυτικό μέρος της πανεπιστημιούπολης —— κάτι που μπορεί να κατευθύνει τις ομάδες έρευνας σε μέρη όπου θα διεξάγουν πρώτα μια πιο ακριβή επανέρευνα.
 
-QGIS also syncs well with data collected from field operations using handheld Garmin GPS, allowing clearance maps to be made with the locations of mines found and destroyed.
+Το QGIS συγχρονίζεται επίσης καλά με δεδομένα που συλλέγονται από επιχειρήσεις πεδίου με χρήση φορητών Garmin GPS, επιτρέποντας τη δημιουργία χαρτών καθαρισμού με τις τοποθεσίες ναρκών που βρέθηκαν και καταστράφηκαν.
 
-The use of QGIS, along with a renewed interest in data analysis, has spurred new ways of looking at the data available, and combining it with other data sources to better target mineclearance activities. It is also driving improved mapping capabilities within the organisation, and an ability to better communicate the impact of its work to international donors. In a part of the world where 'formal' GIS training is difficult to acquire, the collaborative nature of the QGIS user community is greatly appreciated, as technical problems can often be solved by consulting online forums. In short, QGIS is playing a role in working towards ridding Afghanistan of landmines and UXO.
-## Link
+Η χρήση του QGIS, μαζί με ένα ανανεωμένο ενδιαφέρον για την ανάλυση δεδομένων, έχει δώσει ώθηση σε νέους τρόπους εξέτασης των διαθέσιμων δεδομένων και συνδυασμού τους με άλλες πηγές δεδομένων για καλύτερη στόχευση των δραστηριοτήτων αποναρκοθέτησης. Οδηγεί επίσης σε βελτιωμένες δυνατότητες χαρτογράφησης εντός του οργανισμού και σε δυνατότητα καλύτερης επικοινωνίας του αντίκτυπου του έργου του σε διεθνείς δωρητές. Σε ένα μέρος του κόσμου όπου η «επίσημη» εκπαίδευση GIS είναι δύσκολο να αποκτηθεί, η συνεργατική φύση της κοινότητας χρηστών του QGIS εκτιμάται ιδιαίτερα, καθώς τα τεχνικά προβλήματα μπορούν συχνά να λυθούν με συμβουλευτική σε διαδικτυακά φόρουμ. Εν ολίγοις, το QGIS διαδραματίζει ρόλο στην προσπάθεια απαλλαγής του Αφγανιστάν από νάρκες ξηράς και UXO.
+## Σύνδεσμος
 - Danish Demining Group <http://www.danishdemininggroup.dk/>
 
 ## Συντάκτης
@@ -50,6 +50,6 @@ The use of QGIS, along with a renewed interest in data analysis, has spurred new
 <figcaption>Edward Crowther</figcaption>
 </figure>
 
-Edward Crowther is Deputy Country Director at Danish Demining Group Afghanistan. Prior to joining DDG in Afghanistan, Edward worked with the humanitarian mineclearance agency The HALO Trust in Angola and Sri Lanka. He holds an MSc in Development Studies from the University of London's School of Oriental and African Studies.
+Ο Edward Crowther είναι Αναπληρωτής Διευθυντής Χώρας στη Danish Demining Group Αφγανιστάν. Πριν ενταχθεί στην DDG στο Αφγανιστάν, ο Edward εργάστηκε με τον ανθρωπιστικό οργανισμό αποναρκοθέτησης The HALO Trust στην Αγκόλα και τη Σρι Λάνκα. Διαθέτει MSc στις Σπουδές Ανάπτυξης από τη School of Oriental and African Studies του Πανεπιστημίου του Λονδίνου.
 
 {{<content-end >}}

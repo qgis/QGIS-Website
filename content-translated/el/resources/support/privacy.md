@@ -8,34 +8,34 @@ type: page
 ---
 {{<content-start >}}
 # Η Πολιτική Απορρήτου μας
-## QGIS Feed and Analytics Dashboard
-The **QGIS Feed Analytics Dashboard** ([https://analytics.qgis.org](https://analytics.qgis.org)) collects minimal, non-identifiable usage data to help improve the QGIS project. When QGIS checks for news updates from the [QGIS Feed Website](https://feed.qgis.org), the following information is recorded:
-- **Date of request** (rounded to the nearest day)
-- **QGIS version** in use
-- **User's country** (determined from the IP address, which is immediately discarded)
-- **Operating system platform**
+## QGIS Feed και Πίνακας Αναλυτικών (Analytics Dashboard)
+Ο **QGIS Feed Analytics Dashboard** ([https://analytics.qgis.org](https://analytics.qgis.org)) συλλέγει ελάχιστα, μη αναγνωρίσιμα δεδομένα χρήσης για να βοηθήσει στη βελτίωση του έργου QGIS. Όταν το QGIS ελέγχει για ενημερώσεις ειδήσεων από τον [QGIS Feed Website](https://feed.qgis.org), καταγράφονται οι ακόλουθες πληροφορίες:
+- **Ημερομηνία αιτήματος** (στρογγυλοποιημένη στην πλησιέστερη ημέρα)
+- **Έκδοση QGIS** σε χρήση
+- **Χώρα χρήστη** (προσδιορίζεται από τη διεύθυνση IP, η οποία απορρίπτεται αμέσως)
+- **Λειτουργικό σύστημα πλατφόρμας**
 
-No persistent or personally identifiable information is stored or shared. The IP address is used only to determine the country and is not retained. Data is aggregated hourly into summary tables by date, country, QGIS version, and platform. This helps the QGIS team understand usage patterns and prioritize development efforts.
+Δεν αποθηκεύονται ή κοινοποιούνται μόνιμα ή προσωπικά αναγνωρίσιμα δεδομένα. Η διεύθυνση IP χρησιμοποιείται μόνο για τον προσδιορισμό της χώρας και δεν διατηρείται. Τα δεδομένα συγκεντρώνονται ανά ώρα σε συνοπτικούς πίνακες ανά ημερομηνία, χώρα, έκδοση QGIS και πλατφόρμα. Αυτό βοηθά την ομάδα του QGIS να κατανοήσει τα πρότυπα χρήσης και να ιεραρχήσει τις προσπάθειες ανάπτυξης.
 
-**Participation is optional:** Users can disable the news feed feature in QGIS at any time.
+**Η συμμετοχή είναι προαιρετική:** Οι χρήστες μπορούν να απενεργοποιήσουν ανά πάσα στιγμή τη λειτουργία ροής ειδήσεων στο QGIS.
 
-For questions or concerns, please contact the QGIS Project Steering Committee at [info@qgis.org](mailto:info@qgis.org).
+Για ερωτήσεις ή ανησυχίες, επικοινωνήστε με την Συντονιστική Επιτροπή του Έργου QGIS στο [info@qgis.org](mailto:info@qgis.org).
 ## QGIS Plugins Analytics Dashboard
-The **QGIS Plugins Analytics Dashboard** ([https://plugins-analytics.qgis.org](https://plugins-analytics.qgis.org)) collects minimal, non-identifiable data whenever a plugin is downloaded from the QGIS Plugins Manager or the [QGIS Plugins Website](https://plugins.qgis.org). The following information is recorded:
-- **Date of download** (rounded to the nearest day)
-- **Plugin version** downloaded
-- **User's country** (determined from the IP address, which is immediately discarded)
+Το **QGIS Plugins Analytics Dashboard** ([https://plugins-analytics.qgis.org](https://plugins-analytics.qgis.org)) συλλέγει ελάχιστα, μη ταυτοποιήσιμα δεδομένα κάθε φορά που ένα πρόσθετο κατεβαίνει από τη Διαχείριση Πρόσθετων QGIS ή από τον [Ιστότοπο Πρόσθετων QGIS](https://plugins.qgis.org). Καταγράφονται οι παρακάτω πληροφορίες:
+- **Ημερομηνία λήψης** (στρογγυλοποιημένη στην πλησιέστερη ημέρα)
+- **Έκδοση πρόσθετου** που κατεβάστηκε
+- **Χώρα χρήστη** (προσδιορίζεται από τη διεύθυνση IP, η οποία απορρίπτεται αμέσως)
 
-No persistent or personally identifiable information is stored or shared. The IP address is used only to determine the country and is not retained.
-- **Download activity** has been recorded since **16 July 2024**
-- **Per-country statistics** have been collected since **30 May 2024**
+Δεν αποθηκεύονται ή κοινοποιούνται μόνιμα ή προσωπικά αναγνωρίσιμα δεδομένα. Η διεύθυνση IP χρησιμοποιείται μόνο για τον προσδιορισμό της χώρας και δεν διατηρείται.
+- **Η δραστηριότητα λήψης** καταγράφεται από τις **16 Ιουλίου 2024**
+- **Στατιστικά ανά χώρα** συλλέγονται από τις **30 Μαΐου 2024**
 
-Plugin popularity is calculated using the formula:
+Η δημοτικότητα των πρόσθετων υπολογίζεται με τον τύπο:
 ```
 downloads * (1 + (rating_score / (rating_votes + 0.01) / 3))
 ```
-This data helps the QGIS team understand plugin usage and improve the plugin ecosystem.
+Αυτά τα δεδομένα βοηθούν την ομάδα του QGIS να κατανοήσει τη χρήση των πρόσθετων και να βελτιώσει το οικοσύστημα πρόσθετων.
 
-For any questions or concerns, please contact the QGIS Project Steering Committee at [info@qgis.org](mailto:info@qgis.org).
+Για οποιεσδήποτε ερωτήσεις ή ανησυχίες, επικοινωνήστε με την Συντονιστική Επιτροπή του Έργου QGIS στο [info@qgis.org](mailto:info@qgis.org).
 
 {{<content-end >}}

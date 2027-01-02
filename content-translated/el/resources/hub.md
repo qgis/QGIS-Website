@@ -31,11 +31,11 @@ type: page
 
 {{<language-select >}}
 
-{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS |version|" tab3="QGIS testing (>|version|)" tab4="Αρχειοθετημένες εκδόσεις" tab5="Προστασία δεδομένων" >}}
+{{<tabs tab1="QGIS |ltrversion|" tab2="QGIS |version|" tab3="Δοκιμές QGIS (>|version|)" tab4="Αρχειοθετημένες εκδόσεις" tab5="Προστασία δεδομένων" >}}
 
 {{<tab-content-start tab="1" >}}
 
-**For users (QGIS {{< param "ltrversion" >}}):**
+**Για χρήστες (QGIS {{< param "ltrversion" >}}):**
 
 {{<rich-list listLink="https://docs.qgis.org/|ltrversion|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Οδηγός χρήσης επιφάνειας εργασίας — <lang>" >}}
 
@@ -69,7 +69,7 @@ type: page
 
 {{<tab-content-start tab="2" >}}
 
-**For users (QGIS {{< param "version" >}}):**
+**Για χρήστες (QGIS {{< param "version" >}}):**
 
 {{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/user_manual" layoutClass="inline-block link-with-language" listTitle="Οδηγός χρήσης επιφάνειας εργασίας — <lang>" >}}
 
@@ -79,11 +79,11 @@ type: page
 
 {{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/server_manual" layoutClass="inline-block link-with-language" listTitle="Οδηγός διακομιστή — <lang>" >}}
 
-**For documentation writers (QGIS {{< param "version" >}}):**
+**Για συγγραφείς τεκμηρίωσης (QGIS {{< param "version" >}}):**
 
 {{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/documentation_guidelines" layoutClass="inline-block link-with-language" listTitle="Κατευθυντήριες οδηγίες τεκμηρίωσης" >}}
 
-**For developers (QGIS {{< param "version" >}}):**
+**Για προγραμματιστές (QGIS {{< param "version" >}}):**
 
 {{<rich-list listLink="https://docs.qgis.org/|version|/<lang>/docs/pyqgis_developer_cookbook" layoutClass="inline-block link-with-language" listTitle="Βιβλίο συνταγών PyQGIS (για πρόσθετα και scripting) — <lang>" >}}
 
@@ -93,7 +93,7 @@ type: page
 
 {{<rich-list listLink="https://github.com/qgis/QGIS/blob/release-|version|/INSTALL.md" layoutClass="inline-block" listTitle="Μεταγλώττιση του QGIS από τον πηγαίο κώδικα" >}}
 
-**For download (QGIS {{< param "version" >}}):**
+**Για λήψη (QGIS {{< param "version" >}}):**
 
 {{<rich-list listLink="https://docs.qgis.org/|version|/pdf" layoutClass="inline-block" listTitle="PDF των εγχειριδίων" >}}
 
@@ -139,7 +139,7 @@ type: page
 
 {{<tab-content-start tab="4" >}}
 
-{{<rich-list listLink="https://docs.qgis.org/3.40/<lang>" layoutClass="inline-block link-with-language" listTitle="QGIS 3.40 Documentation — <lang>" >}}
+{{<rich-list listLink="https://docs.qgis.org/3.40/<lang>" layoutClass="inline-block link-with-language" listTitle="Τεκμηρίωση QGIS 3.40 — <lang>" >}}
 
 {{<rich-list listLink="https://docs.qgis.org/3.34/<lang>" layoutClass="inline-block link-with-language" listTitle="Τεκμηρίωση QGIS 3.34 — <lang>" >}}
 

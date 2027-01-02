@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2025-04-24'
-description: We are extremely pleased to announce the six funded proposals for our
-  2025 QGIS.ORG grant programme. Funding for the programme…
+description: Είμαστε εξαιρετικά στην ευχάριστη θέση να ανακοινώσουμε τις έξι χρηματοδοτούμενες
+  προτάσεις για το πρόγραμμα επιχορηγήσεων QGIS.ORG 2025. Η χρηματοδότηση του προγράμματος…
 externalLink: https://blog.qgis.org/2025/04/24/qgis-grant-programme-2025-results/
-title: QGIS Grant Programme 2025 Results
+title: Αποτελέσματα Προγράμματος Επιχορηγήσεων QGIS 2025
 
 ---

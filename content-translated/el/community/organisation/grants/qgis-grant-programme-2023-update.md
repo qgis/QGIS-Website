@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2023-09-20'
-description: Thanks to our generous donors and sustaining members, we are in the wonderful
-  position to be able to further extend…
+description: Χάρη στους γενναιόδωρους δωρητές και τα υποστηρικτικά μέλη μας, βρισκόμαστε
+  στην θαυμάσια θέση να μπορούμε να επεκτείνουμε περαιτέρω…
 externalLink: https://blog.qgis.org/2023/09/20/qgis-grant-programme-2023-update/
-title: QGIS Grant Programme 2023 Update
+title: Ενημέρωση Προγράμματος Επιχορηγήσεων QGIS 2023
 
 ---

@@ -7,63 +7,63 @@ featured: true
 section: έργο
 sidebar: true
 thumbnail: images/thumbnail_openko.webp
-title: Free KOSTRA Data on openko.de
+title: Δωρεάν Δεδομένα KOSTRA στο openko.de
 type: case-study
 
 ---
 {{<content-start >}}
-# Free KOSTRA Data on openko.de
-This article presents the project [openko.de](https://www.openko.de/), which provides **KOSTRA data in a structured and user-friendly way, free of charge**. The platform content was largely implemented using QGIS.
-## About KOSTRA
-KOSTRA (also known as KOSTRA-DWD) is a heavy rainfall catalogue published by the German Meteorological Service ("Deutscher Wetterdienst" in German, DWD). The acronym stands for *Coordinated Heavy Precipitation Regionalization and Evaluation* ("Koordinierte Starkniederschlagsregionalisierung und -auswertung" in German).
+# Δωρεάν Δεδομένα KOSTRA στο openko.de
+Αυτό το άρθρο παρουσιάζει το έργο [openko.de](https://www.openko.de/), το οποίο παρέχει **δεδομένα KOSTRA με δομημένο και φιλικό προς τον χρήστη τρόπο, δωρεάν**. Το περιεχόμενο της πλατφόρμας υλοποιήθηκε σε μεγάλο βαθμό χρησιμοποιώντας το QGIS.
+## Σχετικά με το KOSTRA
+Το KOSTRA (γνωστό και ως KOSTRA-DWD) είναι ένας κατάλογος έντονων βροχοπτώσεων που δημοσιεύεται από την Γερμανική Μετεωρολογική Υπηρεσία ("Deutscher Wetterdienst" στα γερμανικά, DWD). Το ακρωνύμιο σημαίνει *Coordinated Heavy Precipitation Regionalization and Evaluation* ("Koordinierte Starkniederschlagsregionalisierung und -auswertung" στα γερμανικά).
 
-The catalogue contains raster data on precipitation heights and intensities depending on rainfall duration and return period. The dataset covers the entire territory of Germany.
+Ο κατάλογος περιέχει δεδομένα raster για τα ύψη και τις εντάσεις βροχόπτωσης ανάλογα με τη διάρκεια της βροχόπτωσης και την περίοδο επαναφοράς. Το σύνολο δεδομένων καλύπτει ολόκληρη την επικράτεια της Γερμανίας.
 
-For decades, KOSTRA data was only available from the DWD for a fee. Following an amendment to the DWD Act in 2017, these datasets were made freely accessible.
+Για δεκαετίες, τα δεδομένα KOSTRA ήταν διαθέσιμα μόνο από το DWD έναντι αμοιβής. Μετά από τροποποίηση του νόμου DWD το 2017, αυτά τα σύνολα δεδομένων κατέστησαν ελεύθερα προσβάσιμα.
 
-Although the data is available both with and without spatial reference, its structure is not particularly user-friendly and requires experienced users. Well-structured PDF tables summarizing precipitation values are still only available for a fee, currently €70 (net) per grid cell.
-## What is openko.de?
-Since 2022, the website openko.de has offered over **21,000 alternative PDF tables and maps** for free download. In addition to the tabular data, each PDF includes a map showing the location of the corresponding grid cell.
+Αν και τα δεδομένα είναι διαθέσιμα τόσο με όσο και χωρίς χωρική αναφορά, η δομή τους δεν είναι ιδιαίτερα φιλική προς τον χρήστη και απαιτεί έμπειρους χρήστες. Οι καλά δομημένοι πίνακες PDF που συνοψίζουν τις τιμές βροχόπτωσης εξακολουθούν να είναι διαθέσιμοι μόνο έναντι αμοιβής, επί του παρόντος 70 € (καθαρά) ανά κελί πλέγματος.
+## Τι είναι το openko.de;
+Από το 2022, η ιστοσελίδα openko.de προσφέρει πάνω από **21.000 εναλλακτικούς πίνακες PDF και χάρτες** για δωρεάν λήψη. Εκτός από τα δεδομένα σε μορφή πίνακα, κάθε PDF περιλαμβάνει έναν χάρτη που δείχνει τη θέση του αντίστοιχου κελιού πλέγματος.
 
-![Example excerpt of a KOSTRA PDF table including a map](../images/screenshot_pdf_example_table_and_map.webp)
+![Παράδειγμα αποσπάσματος πίνακα KOSTRA PDF που περιλαμβάνει χάρτη](../images/screenshot_pdf_example_table_and_map.webp)
 
-Navigation to the appropriate KOSTRA grid cell is provided via a web map ([Interactive Map KOSTRA-DWD-2020](https://www.openko.de/kostra-dwd-2020-tabellen-kostenlos-herunterladen/)) with integrated address search (Click on "Interaktive Karte KOSTRA-DWD-2020" to reach the map).
+Η πλοήγηση στο κατάλληλο κελί πλέγματος KOSTRA παρέχεται μέσω ενός web χάρτη ([Διαδραστικός Χάρτης KOSTRA-DWD-2020](https://www.openko.de/kostra-dwd-2020-tabellen-kostenlos-herunterladen/)) με ενσωματωμένη αναζήτηση διεύθυνσης (Κάντε κλικ στο "Interaktive Karte KOSTRA-DWD-2020" για να μεταβείτε στον χάρτη).
 
-![Selection of grid cells via web map](../images/screenshot_qgis2web_raster_selection.webp)
+![Επιλογή κελιών πλέγματος μέσω web χάρτη](../images/screenshot_qgis2web_raster_selection.webp)
 
-The project has been very well received. Its users mainly include engineering consultancies, construction companies, and public authorities that require KOSTRA data for the design and verification of hydraulic infrastructure. Universities also use openko.de to provide students with easy access to KOSTRA data.
+Το έργο έχει γίνει πολύ θετικά δεκτό. Οι χρήστες του περιλαμβάνουν κυρίως τεχνικά γραφεία μελετών, κατασκευαστικές εταιρείες και δημόσιες αρχές που απαιτούν δεδομένα KOSTRA για τον σχεδιασμό και την επαλήθευση υδραυλικών υποδομών. Τα πανεπιστήμια χρησιμοποιούν επίσης το openko.de για να παρέχουν στους φοιτητές εύκολη πρόσβαση στα δεδομένα KOSTRA.
 
-The success of the project can also be expressed quantitatively: since its launch in July 2022 to March 2026, more than **200,000 tables have been downloaded**. At €70 per table (the DWD price), this corresponds to a **total value of over 14,000,000 euros**!
-## How openko.de was created and the role of QGIS
-The tables were created using **QGIS Print Layout** and demonstrate how standard QGIS functionality can transform raw data into well-structured and visually appealing outputs.
+Η επιτυχία του έργου μπορεί επίσης να εκφραστεί ποσοτικά: από την έναρξή του τον Ιούλιο του 2022 έως τον Μάρτιο του 2026, έχουν ληφθεί περισσότεροι από **200.000 πίνακες**. Με 70 € ανά πίνακα (η τιμή του DWD), αυτό αντιστοιχεί σε **συνολική αξία άνω των 14.000.000 ευρώ**!
+## Πώς δημιουργήθηκε το openko.de και ο ρόλος του QGIS
+Οι πίνακες δημιουργήθηκαν χρησιμοποιώντας το **QGIS Print Layout** και αποδεικνύουν πώς η τυπική λειτουργικότητα του QGIS μπορεί να μετατρέψει ακατέργαστα δεδομένα σε καλά δομημένα και οπτικά ελκυστικά αποτελέσματα.
 
-For easier processing in QGIS, precipitation tables were first merged into a single CSV file using a Python script. The result is a dataset of more than 45 MB, **containing 351,759 rows and over 10.2 million data entries**.
+Για ευκολότερη επεξεργασία στο QGIS, οι πίνακες βροχόπτωσης συγχωνεύτηκαν αρχικά σε ένα ενιαίο αρχείο CSV χρησιμοποιώντας ένα script Python. Το αποτέλεσμα είναι ένα σύνολο δεδομένων μεγέθους άνω των 45 MB, **που περιέχει 351.759 γραμμές και πάνω από 10,2 εκατομμύρια εγγραφές δεδομένων**.
 
-Each row contains a grid cell ID, allowing the data to be assigned accordingly. In the layout, precipitation values and uncertainty information are combined into tables.
+Κάθε γραμμή περιέχει ένα ID κελιού πλέγματος, επιτρέποντας την ανάλογη αντιστοίχιση των δεδομένων. Στην διάταξη, οι τιμές βροχόπτωσης και οι πληροφορίες αβεβαιότητας συνδυάζονται σε πίνακες.
 
-While this approach worked well for the smaller KOSTRA-DWD-2010 dataset, performance issues arose with KOSTRA-DWD-2020. Generating the **atlas** required excessive processing time, as data had to be reloaded for each grid cell. A rough estimate indicated that creating approximately 16,000 tables would take around 11 days.
+Ενώ αυτή η προσέγγιση λειτούργησε καλά για το μικρότερο σύνολο δεδομένων KOSTRA-DWD-2010, προέκυψαν ζητήματα απόδοσης με το KOSTRA-DWD-2020. Η δημιουργία του **atlas** απαιτούσε υπερβολικό χρόνο επεξεργασίας, καθώς τα δεδομένα έπρεπε να επαναφορτώνονται για κάθε κελί πλέγματος. Μια πρόχειρη εκτίμηση έδειξε ότι η δημιουργία περίπου 16.000 πινάκων θα διαρκούσε περίπου 11 ημέρες.
 
-The solution was simple: the dataset was split into four parts, and tables were generated simultaneously using four parallel QGIS instances. This reduced the total processing time to about one day.
+Η λύση ήταν απλή: το σύνολο δεδομένων χωρίστηκε σε τέσσερα μέρη και οι πίνακες δημιουργήθηκαν ταυτόχρονα χρησιμοποιώντας τέσσερις παράλληλες εμφανίσεις του QGIS. Αυτό μείωσε τον συνολικό χρόνο επεξεργασίας σε περίπου μία ημέρα.
 
-Additional Python scripts were developed for:
-- Generating HTML-formatted download pages including metadata such as municipalities, federal states, and postal codes
-- Uploading preview images and PDF files via the WordPress API
+Αναπτύχθηκαν επιπρόσθετα script Python για:
+- Δημιουργία σελίδων λήψης με μορφοποίηση HTML που περιλαμβάνουν μεταδεδομένα όπως δήμοι, ομόσπονδα κρατίδια και ταχυδρομικοί κώδικες
+- Μεταφόρτωση εικόνων προεπισκόπησης και αρχείων PDF μέσω του WordPress API
 
-The web map was created using the [qgis2web plugin](https://plugins.qgis.org/plugins/qgis2web/). It contains only two layers: a topographic base map and the raster grid.
+Ο web χάρτης δημιουργήθηκε χρησιμοποιώντας το [πρόσθετο qgis2web](https://plugins.qgis.org/plugins/qgis2web/). Περιέχει μόνο δύο επίπεδα: έναν τοπογραφικό χάρτη βάσης και το πλέγμα raster.
 
-Download links are generated systematically based on grid cell IDs, allowing each feature to include a direct link to its corresponding download page. Clicking on a grid cell opens a popup with the correct link leading to the download page.
+Οι σύνδεσμοι λήψης δημιουργούνται συστηματικά βάσει των ID των κελιών πλέγματος, επιτρέποντας σε κάθε στοιχείο να περιλαμβάνει έναν άμεσο σύνδεσμο προς την αντίστοιχη σελίδα λήψης. Κάνοντας κλικ σε ένα κελί πλέγματος ανοίγει ένα αναδυόμενο παράθυρο με τον σωστό σύνδεσμο που οδηγεί στη σελίδα λήψης.
 ## Πηγές δεδομένων
-The following open data sources were used:
-- KOSTRA data from the DWD:<br />https://opendata.dwd.de/climate_environment/CDC/grids_germany/return_periods/precipitation/KOSTRA/
-- Topographic base map TopPlusOpen from the Federal Agency for Cartography and Geodesy ("Bundesamt für Kartographie und Geodäsie" in German):<br />https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/Datenquellen_TopPlusOpen.html
+Χρησιμοποιήθηκαν οι ακόλουθες πηγές ανοικτών δεδομένων:
+- Δεδομένα KOSTRA από το DWD:<br />https://opendata.dwd.de/climate_environment/CDC/grids_germany/return_periods/precipitation/KOSTRA/
+- Τοπογραφικός χάρτης βάσης TopPlusOpen από την Ομοσπονδιακή Υπηρεσία Χαρτογραφίας και Γεωδαισίας ("Bundesamt für Kartographie und Geodäsie" στα γερμανικά):<br />https://sgx.geodatenzentrum.de/web_public/gdz/datenquellen/Datenquellen_TopPlusOpen.html
 
-## Outlook
-A REST API ([REST API](https://www.openko.de/rest-api-kostra-dwd-2020/)) has recently been developed to provide access to KOSTRA data. It is currently available as a beta version and operates reliably.
+## Προοπτικές
+Ένα REST API ([REST API](https://www.openko.de/rest-api-kostra-dwd-2020/)) αναπτύχθηκε πρόσφατα για την παροχή πρόσβασης στα δεδομένα KOSTRA. Επί του παρόντος είναι διαθέσιμο ως beta έκδοση και λειτουργεί αξιόπιστα.
 
-The official release is planned for July 2026, coinciding with the fourth anniversary of openko.de. This release will be part of a complete website redesign, which will also **introduce additional data formats** alongside the existing PDF outputs.
+Η επίσημη κυκλοφορία προγραμματίζεται για τον Ιούλιο του 2026, συμπίπτοντας με την τέταρτη επέτειο του openko.de. Αυτή η κυκλοφορία θα αποτελέσει μέρος ενός πλήρους επανασχεδιασμού της ιστοσελίδας, ο οποίος θα **εισαγάγει επίσης επιπρόσθετες μορφές δεδομένων** παράλληλα με τα υπάρχοντα αποτελέσματα PDF.
 ## Συντάκτης
 ![Alexander Altnöder](../images/alexander_altnoeder.webp)
 
-Alexander Altnöder is an engineering geologist based in the Ruhr Area, Germany. He works extensively with GIS and programming, both professionally and privately.
+Ο Alexander Altnöder είναι γεωλόγος μηχανικός με έδρα την περιοχή του Ruhr, Γερμανία. Εργάζεται εκτενώς με GIS και προγραμματισμό, τόσο επαγγελματικά όσο και ιδιωτικά.
 
 {{<content-end >}}

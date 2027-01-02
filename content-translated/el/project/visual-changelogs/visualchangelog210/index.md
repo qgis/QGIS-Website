@@ -4,88 +4,88 @@ draft: false
 releaseDate: '2015-06-26'
 section: έργο
 sidebar: true
-title: Changelog for QGIS 2.10
+title: Changelog για QGIS 2.10
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.10{#changelog210 }
-Release date: 2015-06-26
+# Changelog για QGIS 2.10{#changelog210 }
+Ημερομηνία κυκλοφορίας: 2015-06-26
 
-This is the change log for the next release of QGIS - version 2.10.0 \' Pisa\' - host city to our developer meet up in March 2010.
+Αυτό είναι το changelog για την επόμενη έκδοση του QGIS - έκδοση 2.10.0 \' Pisa\' - πόλη φιλοξενίας της συνάντησης των προγραμματιστών μας τον Μάρτιο του 2010.
 
-**Latest Release**
+**Τελευταία Έκδοση**
 
-This is the next release in our 4-monthly release series. It gives you early access to the new features we have been working on and represents the \'cutting edge\' of QGIS development. If you are working in a production environment where you wish to be more conservative about rolling out new features to your users, we also provide a Long Term Release (LTR) version of QGIS. The current LTR is version 2.8.2 and is available at [download.qgis.org](http://download.qgis.org). LTR releases will be supported with backported bug fixes for one year, and will be in permanent feature freeze (i.e. no new features will be added, only bug fixes and trivial updates). The features provided in QGIS 2.10 \'Pisa\' will be included in the next LTR release (slated for release in 2016), so using this release provides you with an excellent opportunity to test new features that will make their way into the next LTR.
+Αυτή είναι η επόμενη έκδοση στη σειρά εκδόσεων μας κάθε 4 μήνες. Σας δίνει έγκαιρη πρόσβαση στις νέες δυνατότητες πάνω στις οποίες εργαζόμαστε και αντιπροσωπεύει το \'cutting edge\' της ανάπτυξης του QGIS. Αν εργάζεστε σε περιβάλλον παραγωγής όπου θέλετε να είστε πιο συντηρητικοί σχετικά με τη διάθεση νέων δυνατοτήτων στους χρήστες σας, παρέχουμε επίσης μια έκδοση Long Term Release (LTR) του QGIS. Η τρέχουσα LTR είναι η έκδοση 2.8.2 και είναι διαθέσιμη στο [download.qgis.org](http://download.qgis.org). Οι εκδόσεις LTR θα υποστηρίζονται με διορθώσεις σφαλμάτων backported για ένα χρόνο και θα βρίσκονται σε μόνιμο πάγωμα δυνατοτήτων (δηλ. δεν θα προστεθούν νέες δυνατότητες, μόνο διορθώσεις σφαλμάτων και ασήμαντες ενημερώσεις). Οι δυνατότητες που παρέχονται στο QGIS 2.10 \'Pisa\' θα περιλαμβάνονται στην επόμενη έκδοση LTR (προγραμματισμένη για κυκλοφορία το 2016), οπότε η χρήση αυτής της έκδοσης σας δίνει μια εξαιρετική ευκαιρία να δοκιμάσετε νέες δυνατότητες που θα βρουν τον δρόμο τους στην επόμενη LTR.
 
-**New Features in QGIS 2.10 \'Pisa\'**
+**Νέες δυνατότητες στο QGIS 2.10 \'Pisa\'**
 
-QGIS 2.10.0 includes many great new features, tweaks and enhancements to make the most popular Free desktop GIS even more feature filled and useful. Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+Το QGIS 2.10.0 περιλαμβάνει πολλές εξαιρετικές νέες δυνατότητες, βελτιώσεις και ενισχύσεις για να κάνουν το πιο δημοφιλές δωρεάν desktop GIS ακόμα πιο πλούσιο σε δυνατότητες και χρήσιμο. Όταν προστίθενται νέες δυνατότητες σε λογισμικό εισάγουν την πιθανότητα νέων σφαλμάτων - αν αντιμετωπίσετε προβλήματα με αυτή την έκδοση, παρακαλούμε υποβάλετε ένα ticket [στο QGIS Bug Tracker](http://hub.qgis.org).
 
-**Thanks**
+**Ευχαριστίες**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Θα θέλαμε να ευχαριστήσουμε τους προγραμματιστές, τους τεκμηριωτές, τους δοκιμαστές και όλους τους πολλούς ανθρώπους εκεί έξω που προσφέρουν εθελοντικά τον χρόνο και την προσπάθειά τους (ή χρηματοδοτούν ανθρώπους για να το κάνουν).
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Από την κοινότητα του QGIS ελπίζουμε να απολαύσετε αυτή την έκδοση! Αν θέλετε να δωρίσετε χρόνο, χρήμα ή να εμπλακείτε αλλιώς κάνοντας το QGIS πιο καταπληκτικό, παρακαλούμε περάστε από το [qgis.org](https://qgis.org) και βοηθήστε!
 
-Finally we would like to thank our official sponsors for the invaluable financial support they provide to this project:
-- **GOLD Sponsor:** [Asia Air Survey, Japan,](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- SILVER Sponsor: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
-- SILVER Sponsor: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
-- BRONZE Sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
-- BRONZE Sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
-- BRONZE Sponsor: [MappingGIS, Spain](http://www.mappinggis.com/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [ADLARES GmbH, Germany](http://www.adlares.com/)
-- BRONZE Sponsor: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
-- BRONZE Sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
-- BRONZE Sponsor: [Gaia3D, South Korea](http://www.gaia3d.com/)
-- BRONZE Sponsor: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
-- BRONZE Sponsor: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
-- BRONZE Sponsor: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
-- BRONZE Sponsor: [GIS-Support, Poland](http://www.gis-support.com/)
-- BRONZE Sponsor: [GIS3W, italy](http://www.gis3w.it/)
-- BRONZE Sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
-- BRONZE Sponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
+Τέλος θα θέλαμε να ευχαριστήσουμε τους επίσημους χορηγούς μας για την ανεκτίμητη οικονομική υποστήριξη που παρέχουν σε αυτό το έργο:
+- **ΧΟΡΗΓΟΣ ΧΡΥΣΟΥ:** [Asia Air Survey, Japan,](http://www.asiaairsurvey.com/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.molitec.it, Italy](http://www.molitec.it/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.argusoft.de, Germany](http://www.argusoft.de)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.openrunner.com, France](http://www.openrunner.com)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Customer Analytics, USA](http://www.customeranalytics.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Urbsol, Australia](http://www.urbsol.com.au/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [MappingGIS, Spain](http://www.mappinggis.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [ADLARES GmbH, Germany](http://www.adlares.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Gaia3D, South Korea](http://www.gaia3d.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GIS-Support, Poland](http://www.gis-support.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GIS3W, italy](http://www.gis3w.it/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Μια τρέχουσα λίστα δωρητών που έχουν κάνει οικονομικές συνεισφορές μεγάλες και μικρές στο έργο μπορεί να φανεί στη [λίστα δωρητών](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Αν θέλετε να γίνετε επίσημος χορηγός του έργου, παρακαλούμε επισκεφθείτε [τη σελίδα χορηγίας μας](https://qgis.org/en/site/about/sponsorship.html#sponsorship) για λεπτομέρειες. Η χορηγία του QGIS μας βοηθά να χρηματοδοτήσουμε τις εξαμηνιαίες συναντήσεις προγραμματιστών, να συντηρήσουμε την υποδομή του έργου και να χρηματοδοτήσουμε προσπάθειες διόρθωσης σφαλμάτων.
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+Το QGIS είναι ελεύθερο λογισμικό και δεν έχετε καμία υποχρέωση να πληρώσετε τίποτα για να το χρησιμοποιήσετε - στην πραγματικότητα θέλουμε να ενθαρρύνουμε ανθρώπους παντού να το χρησιμοποιούν ανεξάρτητα από την οικονομική ή κοινωνική τους κατάσταση - πιστεύουμε ότι η ενδυνάμωση των ανθρώπων με εργαλεία χωρικής λήψης αποφάσεων θα οδηγήσει σε μια καλύτερη κοινωνία για όλη την ανθρωπότητα.
 
 {{<table-of-contents >}}
 ## Γενικά
-### Feature: Join parameters can now be edited
-It is now possible to edit join parameters (such as join prefix or columns to join) after a join has been created. Prior to this change one had to delete and recreate the whole join.
+### Δυνατότητα: Οι παράμετροι join μπορούν πλέον να επεξεργαστούν
+Τώρα είναι δυνατό να επεξεργαστείτε τις παραμέτρους join (όπως πρόθεμα join ή στήλες προς join) αφού δημιουργηθεί ένα join. Πριν από αυτή την αλλαγή έπρεπε να διαγράψετε και να αναδημιουργήσετε ολόκληρο το join.
 
 ![image14](images/entries/bb09241b7b997dfa07942ee5172ad466ebb777f7.webp)
-### Feature: Layers with joins can now be filtered
-Prior to version 2.10 a layer couldn\'t be filtered if it had at least one join. Now it is still filterable, but only using columns of the original master table.
+### Δυνατότητα: Τα στρώματα με joins μπορούν πλέον να φιλτραριστούν
+Πριν από την έκδοση 2.10 ένα στρώμα δεν μπορούσε να φιλτραριστεί αν είχε τουλάχιστον ένα join. Τώρα εξακολουθεί να είναι φιλτράσιμο, αλλά μόνο χρησιμοποιώντας στήλες του αρχικού κύριου πίνακα.
 
 ![image15](images/entries/a2a93d4e621c1a2cfd976f3b0ec9673739aafda3.webp)
-### Feature: General improvements
-As well as the numerous items listed below, the following improvements have been made:
-- Support for Pointcloud layers in PostGIS
-- Improved icon bars and icons in dockable widgets to occupy less screen real estate and for improved OSX appearance
-- Improvements to the GRASS plugin / provider
-- Support for non-latin scripts for curved labels
-- Greatly improved and more robust raster calculator and georeferencer tools
-- Improved UI and workflow for the data defined label properties window
+### Δυνατότητα: Γενικές βελτιώσεις
+Εκτός από τα πολυάριθμα στοιχεία που αναφέρονται παρακάτω, έχουν γίνει οι ακόλουθες βελτιώσεις:
+- Υποστήριξη για στρώματα Pointcloud στο PostGIS
+- Βελτιωμένες μπάρες εικονιδίων και εικονίδια σε dockable widgets για να καταλαμβάνουν λιγότερο χώρο οθόνης και για βελτιωμένη εμφάνιση OSX
+- Βελτιώσεις στο πρόσθετο / πάροχο GRASS
+- Υποστήριξη για μη λατινικά συστήματα γραφής για καμπύλες ετικέτες
+- Σημαντικά βελτιωμένα και πιο στιβαρά εργαλεία αριθμομηχανής raster και γεωαναφοράς
+- Βελτιωμένο UI και ροή εργασίας για το παράθυρο ιδιοτήτων ετικέτας που ορίζονται από δεδομένα
 
 ![image16](images/entries/db0cb94196fd524d93236131418f6e5f3bbf6f25.webp)
-### Feature: Improved handling of potential project file overwrites
-QGIS 2.10 will now warn you when attempting to save you project if last modification date of a loaded project has changed. This is useful if more than one user or session has the same project file open and are both attempting to save edits to the project file.
+### Δυνατότητα: Βελτιωμένος χειρισμός πιθανών αντικαταστάσεων αρχείου έργου
+Το QGIS 2.10 θα σας προειδοποιεί πλέον όταν επιχειρείτε να αποθηκεύσετε το έργο σας αν έχει αλλάξει η ημερομηνία τελευταίας τροποποίησης ενός φορτωμένου έργου. Αυτό είναι χρήσιμο αν περισσότεροι από ένας χρήστες ή συνεδρίες έχουν ανοιχτό το ίδιο αρχείο έργου και επιχειρούν και οι δύο να αποθηκεύσουν επεξεργασίες στο αρχείο έργου.
 
-**This feature was developed by:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
 
 ![image17](images/entries/c30c07afc9123db564b766339daefe53af3cd348.webp)
-### Feature: New geometry engine
-QGIS 2.10 has a new geometry engine. In general you won\'t see many differences on the user interface yet, but this lays the foundation for a much richer set of geospatial capabilities that we will be able to support in the future. The new implementation supports curved geometry types (so for example you can represent a traffic roundabout as a circle rather than a segmented polygon made to look like a circle) and has backend support for z/m values in geometries. To use curves in QGIS you will need to use PostGIS or a similar datastore that is able to express curvilinear geometries. If you want to have a play you can try a simple exercise like this in your PostGIS database:
+### Δυνατότητα: Νέα μηχανή γεωμετρίας
+Το QGIS 2.10 έχει μια νέα μηχανή γεωμετρίας. Γενικά δεν θα δείτε πολλές διαφορές στη διεπαφή χρήστη ακόμα, αλλά αυτό θέτει τα θεμέλια για ένα πολύ πιο πλούσιο σύνολο γεωχωρικών δυνατοτήτων που θα μπορούμε να υποστηρίξουμε στο μέλλον. Η νέα υλοποίηση υποστηρίζει καμπύλους τύπους γεωμετρίας (έτσι για παράδειγμα μπορείτε να αναπαραστήσετε έναν κυκλικό κόμβο κυκλοφορίας ως κύκλο αντί για ένα τμηματοποιημένο πολύγωνο που φαίνεται σαν κύκλος) και έχει υποστήριξη backend για τιμές z/m στις γεωμετρίες. Για να χρησιμοποιήσετε καμπύλες στο QGIS θα χρειαστεί να χρησιμοποιήσετε PostGIS ή ένα παρόμοιο datastore που είναι ικανό να εκφράσει καμπυλόγραμμες γεωμετρίες. Αν θέλετε να παίξετε μπορείτε να δοκιμάσετε μια απλή άσκηση όπως αυτή στην βάση δεδομένων PostGIS σας:
 
     -- Table: curves DROP TABLE curves;
     CREATE TABLE curves (
@@ -98,55 +98,55 @@ QGIS 2.10 has a new geometry engine. In general you won\'t see many differences 
     INSERT INTO curves VALUES ( 1, st_geomfromtext(
        'CURVEPOLYGON(CIRCULARSTRING(1 1,1 2, 2 2, 2 1, 1 1))', 4326), 'test');
     
-Then add the layer `curves` to your project.
+Στη συνέχεια προσθέστε το στρώμα `curves` στο έργο σας.
 
-**This feature was developed by:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [KantonSolothurn, Switzerland](http://www.sogis.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [KantonSolothurn, Switzerland](http://www.sogis.ch/)
 
 ![image18](images/entries/4f070e4075b4703edb40d8cb91d5fb527d1d3a93.webp)
-## Analysis tools
-### Feature: New statistical summary dock widget
-Can display summary statistics (e.g. mean, standard deviation, \...) for a field or expression from a vector layer or selection. This is provided by means of a new dock panel that you can activate from the `View -> Panels -> Statistics` menu. Please note that you will only be able to generate statistics on **vector layers** that have a **numeric column**.
+## Εργαλεία ανάλυσης
+### Δυνατότητα: Νέο dock widget στατιστικής περίληψης
+Μπορεί να εμφανίσει στατιστικά περίληψης (π.χ. μέσο όρο, τυπική απόκλιση, \...) για ένα πεδίο ή έκφραση από ένα διανυσματικό στρώμα ή επιλογή. Αυτό παρέχεται μέσω ενός νέου πάνελ dock που μπορείτε να ενεργοποιήσετε από το μενού `View -> Panels -> Statistics`. Παρακαλούμε σημειώστε ότι θα μπορείτε να δημιουργήσετε στατιστικά μόνο σε **διανυσματικά στρώματα** που έχουν **αριθμητική στήλη**.
 
 ![image1](images/entries/7d52fdffac5546ea3f39ee4dac5dbe19f961703a.webp)
-### Feature: Use logarithmic functions in the raster calculator
-The raster calculator (`Raster -> Raster Calculator` in the QGIS menu) is a tool that allows you to perform matrix operations on one or more raster layers. With QGIS 2.10 you can now use `LN` and `LOG10` functions in the raster calculator.
+### Δυνατότητα: Χρήση λογαριθμικών συναρτήσεων στην αριθμομηχανή raster
+Η αριθμομηχανή raster (`Raster -> Raster Calculator` στο μενού QGIS) είναι ένα εργαλείο που σας επιτρέπει να εκτελέσετε πράξεις πινάκων σε ένα ή περισσότερα στρώματα raster. Με το QGIS 2.10 μπορείτε πλέον να χρησιμοποιήσετε τις συναρτήσεις `LN` και `LOG10` στην αριθμομηχανή raster.
 
 ![image2](images/entries/13c65100ab57ed8f97fa23b08704ca726a7c33da.webp)
-### Feature: New zonal statistics features
-Zonal statistics provide a way to extract aggregate values for the pixels underlying a polygon. The following new features have been added to our zonal statistics tool:
-- you can now select which statistics to calculate
-- extra statistics have been added (median, standard dev, min, max, range, minority, majority and variety)
-- ability to select the raster band to use for statistics extraction
+### Δυνατότητα: Νέες δυνατότητες ζωνικών στατιστικών
+Οι ζωνικές στατιστικές παρέχουν έναν τρόπο εξαγωγής συγκεντρωτικών τιμών για τα pixel που βρίσκονται κάτω από ένα πολύγωνο. Οι ακόλουθες νέες δυνατότητες έχουν προστεθεί στο εργαλείο ζωνικών στατιστικών μας:
+- μπορείτε πλέον να επιλέξετε ποιες στατιστικές να υπολογίσετε
+- επιπλέον στατιστικές έχουν προστεθεί (median, standard dev, min, max, range, minority, majority and variety)
+- δυνατότητα επιλογής της ζώνης raster που θα χρησιμοποιηθεί για την εξαγωγή στατιστικών
 
-Note that zonal stats is a \'core plugin\' (a plugin that ships with your QGIS installer), but is disabled by default. You need to enable it in the plugin manager and then a menu entry for zonal statistics will appear in the `Raster` menu.
+Σημειώστε ότι τα ζωνικά στατιστικά είναι ένα \'core plugin\' (ένα πρόσθετο που συνοδεύει τον εγκαταστάτη QGIS σας), αλλά είναι απενεργοποιημένο από προεπιλογή. Πρέπει να το ενεργοποιήσετε στον διαχειριστή προσθέτων και στη συνέχεια μια καταχώρηση μενού για ζωνικά στατιστικά θα εμφανιστεί στο μενού `Raster`.
 
 ![image3](images/entries/d86b8eb8a72d26a0fcb0bf043c9189e14a4ae125.webp)
 ## Εξερεύνηση
-### Feature: New browser properties widget
-When using the QGIS Browser dock panels (`View -> Panels -> Browser`), you and now enable a properties widget at the bottom of the file system tree. Any data source that you click on will have its properties shown in this panel. This makes it quick and convenient to see basic information about the dataset you have selected. To toggle the properties view, you should use the `i` icon at the top of the browser panel.
+### Δυνατότητα: Νέο widget ιδιοτήτων browser
+Όταν χρησιμοποιείτε τα πάνελ dock του QGIS Browser (`View -> Panels -> Browser`), μπορείτε πλέον να ενεργοποιήσετε ένα widget ιδιοτήτων στο κάτω μέρος του δέντρου συστήματος αρχείων. Οποιαδήποτε πηγή δεδομένων κάνετε κλικ θα έχει τις ιδιότητές της εμφανισμένες σε αυτό το πάνελ. Αυτό κάνει γρήγορη και βολική την προβολή βασικών πληροφοριών για το σύνολο δεδομένων που έχετε επιλέξει. Για εναλλαγή της προβολής ιδιοτήτων, θα πρέπει να χρησιμοποιήσετε το εικονίδιο `i` στο πάνω μέρος του πάνελ browser.
 
 ![image4](images/entries/2f3fed9a32d761418704da2a7da378ba172164da.webp)
-### Feature: New browser icon
-The QGIS Browser is a separate, standalone application that allows you to browse and view the GIS datasets available to you (from your file system, database connections, web service connections etc.) In previous releases of QGIS we used a very similar icon to the QGIS application itself which has been the source of confusion for many users. In order to reduce the likeliness of opening the wrong application, we have created a new icon for QGIS Browser.
+### Δυνατότητα: Νέο εικονίδιο browser
+Το QGIS Browser είναι μια ξεχωριστή, αυτόνομη εφαρμογή που σας επιτρέπει να περιηγηθείτε και να προβάλετε τα σύνολα δεδομένων GIS που είναι διαθέσιμα σε εσάς (από το σύστημά αρχείων σας, συνδέσεις βάσεων δεδομένων, συνδέσεις web υπηρεσιών κ.λπ.) Σε προηγούμενες εκδόσεις του QGIS χρησιμοποιούσαμε ένα πολύ παρόμοιο εικονίδιο με την ίδια την εφαρμογή QGIS που ήταν πηγή σύγχυσης για πολλούς χρήστες. Προκειμένου να μειώσουμε την πιθανότητα ανοίγματος της λάθος εφαρμογής, δημιουργήσαμε ένα νέο εικονίδιο για το QGIS Browser.
 
 ![image5](images/entries/e76e98dffc99404f3cad540c42baebb434a696fe.webp)
-## Data Providers
-### Feature: DXF Export Improvements
-The DXF export was continuously improved in the last three QGIS versions. This version introduces an improved SVG or simple marker to DXF block conversion, fixes a few bugs and issues that resulted in incomplete (unreadable) DXF files. In the Screenshot you can see the original view in QGIS on the left and the rendering of the exported DXF file in Autodesk TrueView on the right.
+## Πάροχοι δεδομένων
+### Δυνατότητα: Βελτιώσεις εξαγωγής DXF
+Η εξαγωγή DXF βελτιωνόταν συνεχώς στις τελευταίες τρεις εκδόσεις QGIS. Αυτή η έκδοση εισάγει μια βελτιωμένη μετατροπή SVG ή απλού δείκτη σε μπλοκ DXF, διορθώνει μερικά σφάλματα και προβλήματα που είχε ως αποτέλεσμα ατελή (μη αναγνώσιμα) αρχεία DXF. Στο Screenshot μπορείτε να δείτε την αρχική προβολή σε QGIS στα αριστερά και την απόδοση του εξαγόμενου αρχείου DXF στο Autodesk TrueView στα δεξιά.
 
-See also [this article on qgis.ch](http://www.qgis.ch/en/projects/dxf-export) explaining what is supported and what not.
+Δείτε επίσης [αυτό το άρθρο στο qgis.ch](http://www.qgis.ch/en/projects/dxf-export) που εξηγεί τι υποστηρίζεται και τι όχι.
 
-**This feature was developed by:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Jürgen Fischer (norBIT)](http://www.norbit.de/)
 
-**This feature was funded by:** Communities of Morges, Uster, Vevey and SIGE
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** Κοινότητες Morges, Uster, Vevey και SIGE
 
 ![image6](images/entries/b5ee8bd7a3412e429782a5e56954dabee05c36ff.webp)
-### Feature: PostGIS provider side expression filters
-In QGIS 2.10 you can now filter features on the database server side. Only supported expressions will be sent to the database. Expressions using unsupported operators or functions will gracefully fallback to local evaluation.
+### Δυνατότητα: Φίλτρα εκφράσεων πλευράς παρόχου PostGIS
+Στο QGIS 2.10 μπορείτε πλέον να φιλτράρετε features στην πλευρά του διακομιστή βάσης δεδομένων. Μόνο οι υποστηριζόμενες εκφράσεις θα σταλούν στη βάση δεδομένων. Οι εκφράσεις που χρησιμοποιούν μη υποστηριζόμενους τελεστές ή συναρτήσεις θα επιστρέψουν με χάρη σε τοπική αξιολόγηση.
 
-To make use of this feature you need to enable it in `Settings -> Options -> data sources`. If your filter expression is PostgreSQL compliant it will automatically be run on the server side. You can also make use of this feature when using the python API for example when using these calls.
+Για να κάνετε χρήση αυτής της δυνατότητας πρέπει να την ενεργοποιήσετε στο `Settings -> Options -> data sources`. Αν η έκφραση φίλτρου σας είναι συμβατή με PostgreSQL θα εκτελεστεί αυτόματα στην πλευρά του διακομιστή. Μπορείτε επίσης να κάνετε χρήση αυτής της δυνατότητας όταν χρησιμοποιείτε το python API για παράδειγμα όταν χρησιμοποιείτε αυτές τις κλήσεις.
 
 `QgsFeatureRequest().setFilterExpression( expression )`
 
@@ -155,157 +155,157 @@ To make use of this feature you need to enable it in `Settings -> Options -> dat
 `QgsVectorLayer::getFeatures( expression )`
 
 ![image7](images/entries/4d4076579ecc0b5aace30fa2743f616a9b691a02.webp)
-## Data management
-### Feature: Virtual fields are now updatable
-Prior to version 2.8 you had to delete and recreate virtual fields if you wanted to change the expression for calculating the virtual field. In 2.10 you can now go to the `Fields` tab and press the small `Expression` button to open the expression editor and update the expression used for the virtual field.
+## Διαχείριση δεδομένων
+### Δυνατότητα: Τα εικονικά πεδία είναι πλέον ενημερώσιμα
+Πριν από την έκδοση 2.8 έπρεπε να διαγράψετε και να αναδημιουργήσετε εικονικά πεδία αν θέλατε να αλλάξετε την έκφραση για τον υπολογισμό του εικονικού πεδίου. Στην 2.10 μπορείτε πλέον να πάτε στην καρτέλα `Fields` και να πατήσετε το μικρό κουμπί `Expression` για να ανοίξετε τον επεξεργαστή εκφράσεων και να ενημερώσετε την έκφραση που χρησιμοποιείται για το εικονικό πεδίο.
 
-**This feature was developed by:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
 
-**This feature was funded by:** [City of Uster, Switzerland](http://gis.uster.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [City of Uster, Switzerland](http://gis.uster.ch/)
 
 ![image8](images/entries/f45d5a4447f28d96a2c5c4cc6c27b84285096a02.webp)
-### Feature: Line edit with auto-completer for ValueRelation edit widget
-The value relation edit widget for vector layers (`Layer -> Properties -> Fields -> Edit Widget -> Value Relation`) can now be set to autocomplete as you start typing in the input box it creates on the feature form.
+### Δυνατότητα: Επεξεργασία γραμμής με αυτόματη συμπλήρωση για το widget επεξεργασίας ValueRelation
+Το widget επεξεργασίας value relation για διανυσματικά στρώματα (`Layer -> Properties -> Fields -> Edit Widget -> Value Relation`) μπορεί πλέον να ρυθμιστεί σε αυτόματη συμπλήρωση καθώς αρχίζετε να πληκτρολογείτε στο πλαίσιο εισαγωγής που δημιουργεί στη φόρμα feature.
 
 ![image9](images/entries/4610dc0ab64a85ae020aeb22b4cbfcc8d45d0df3.webp)
-### Feature: Improvements to DB Manager
-There are two new features in the DB Manager :
+### Δυνατότητα: Βελτιώσεις στο DB Manager
+Υπάρχουν δύο νέες δυνατότητες στο DB Manager :
 
-**Query as layer does not need a unique integer column anymore**
+**Το Query as layer δεν χρειάζεται πλέον μοναδική ακέραια στήλη**
 
-A column with unique integer column is not needed anymore to load an SQL query as a QGIS layer. An auto-incremented value will be used in place.
+Μια στήλη με μοναδική ακέραια τιμή δεν χρειάζεται πλέον για τη φόρτωση ενός ερωτήματος SQL ως στρώμα QGIS. Θα χρησιμοποιηθεί μια αυτόματα αυξανόμενη τιμή στη θέση της.
 
-**Integration of an SQL query builder**
+**Ενσωμάτωση δημιουργού ερωτημάτων SQL**
 
-A new window in DB Manager helps the creation of SQL queries by means of widgets where table names, column names and functions can be selected by the user. It has been ported from the QSpatialite plugin and works for PostGIS and Spatialite providers.
+Ένα νέο παράθυρο στο DB Manager βοηθά τη δημιουργία ερωτημάτων SQL μέσω widgets όπου ονόματα πινάκων, ονόματα στηλών και συναρτήσεις μπορούν να επιλεγούν από τον χρήστη. Έχει μεταφερθεί από το πρόσθετο QSpatialite και λειτουργεί για παρόχους PostGIS και Spatialite.
 
-**These features were funded by**: MEDDE (French Ministry of Sustainable Development)
+**Αυτές οι δυνατότητες χρηματοδοτήθηκαν από**: MEDDE (Γαλλικό Υπουργείο Αειφόρου Ανάπτυξης)
 
-**These features were developed by**: Hugo Mercier / Oslandia
+**Αυτές οι δυνατότητες αναπτύχθηκαν από**: Hugo Mercier / Oslandia
 
 ![image10](images/entries/f5ad9f81ac37ff4dcfa754f83d23c2700ad4c9f8.webp)
-### Feature: Filter chaining for relation reference widget
-To select linked entries from other tables one can use the relation reference widgets. One can either select elements graphically by selecting them in the map, if the linked feature has a geometry attached or choose an element by the linked id. To facilitate the non-spatial selection it is now possible to narrow the available options with filters (chained or unchained). If the filters are unchained their choices are combined with \"AND\" to define the available options. If chained is checked, a drill-down mode for the filters is activated so each filter only shows the entries which correspond to the previous filter. This is useful for selecting from hierarchical data like City -\> Street -\> Number.
+### Δυνατότητα: Αλυσίδωση φίλτρων για το widget αναφοράς σχέσης
+Για την επιλογή συνδεδεμένων καταχωρήσεων από άλλους πίνακες μπορεί κανείς να χρησιμοποιήσει τα widgets αναφοράς σχέσης. Μπορεί κανείς είτε να επιλέξει στοιχεία γραφικά επιλέγοντάς τα στον χάρτη, αν το συνδεδεμένο feature έχει γεωμετρία, είτε να επιλέξει ένα στοιχείο με το συνδεδεμένο id. Για να διευκολυνθεί η μη χωρική επιλογή είναι πλέον δυνατό να περιοριστούν οι διαθέσιμες επιλογές με φίλτρα (αλυσιδωτά ή μη). Αν τα φίλτρα είναι μη αλυσιδωτά οι επιλογές τους συνδυάζονται με \"AND\" για τον ορισμό των διαθέσιμων επιλογών. Αν το chained είναι επιλεγμένο, ενεργοποιείται μια λειτουργία drill-down για τα φίλτρα ώστε κάθε φίλτρο να δείχνει μόνο τις καταχωρήσεις που αντιστοιχούν στο προηγούμενο φίλτρο. Αυτό είναι χρήσιμο για επιλογή από ιεραρχικά δεδομένα όπως City -\> Street -\> Number.
 
-**This feature was developed by:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Matthias Kuhn (OpenGIS)](http://www.opengis.ch/)
 
-**This feature was funded by:** [SIGE](http://www.sige.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [SIGE](http://www.sige.ch/)
 
 ![image11](images/entries/fd0d2e726135033e8e5a61b8a718535074a2ac0c.webp)
 ## Διαγράμματα
-### Feature: Diagram improvements
-The diagram functionality in QGIS allows you to overlay small pie charts or histograms over features on the map. In this release we have made the following improvements to diagramming support:
-- Diagrams can be disabled without losing settings
-- Add checkbox to always show diagrams for a layer
-- Diagrams user interface has been refreshed to simplify the dialog and make it more user friendly
-- Diagram classes are now shown in the layer\'s legend
+### Δυνατότητα: Βελτιώσεις διαγραμμάτων
+Η λειτουργικότητα διαγραμμάτων στο QGIS σας επιτρέπει να επικαλύπτετε μικρά κυκλικά διαγράμματα ή ιστογράμματα πάνω από features στον χάρτη. Σε αυτή την έκδοση κάναμε τις ακόλουθες βελτιώσεις στην υποστήριξη διαγραμμάτων:
+- Τα διαγράμματα μπορούν να απενεργοποιηθούν χωρίς απώλεια ρυθμίσεων
+- Προσθήκη πλαισίου ελέγχου για πάντα εμφάνιση διαγραμμάτων για ένα στρώμα
+- Η διεπαφή χρήστη διαγραμμάτων έχει ανανεωθεί για απλοποίηση του διαλόγου και για να γίνει πιο φιλική προς τον χρήστη
+- Οι κλάσεις διαγραμμάτων εμφανίζονται πλέον στη λεζάντα του στρώματος
 
 ![image12](images/entries/cc5753de0538c89e3231f18c7ce62c7bc0afa5e8.webp)
-## Digitising
-### Feature: Improved geometry rotation tool
-The geometry rotation tool is an advanced digitising tool that allows you to arbitrarily rotate a feature\'s geometry. The following improvements have been made to the rotation tool:
-- you can now use numerical input in rotation map tool
-- you can use a combo box to set the angles
-- added support for snapping to angles (directly enabled when `using`shift + click\`\`)
-- rotation anchor is defined on `CTRL+click` and not on mouse move
+## Ψηφιοποίηση
+### Δυνατότητα: Βελτιωμένο εργαλείο περιστροφής γεωμετρίας
+Το εργαλείο περιστροφής γεωμετρίας είναι ένα προηγμένο εργαλείο ψηφιοποίησης που σας επιτρέπει να περιστρέψετε αυθαίρετα τη γεωμετρία ενός feature. Οι ακόλουθες βελτιώσεις έχουν γίνει στο εργαλείο περιστροφής:
+- μπορείτε πλέον να χρησιμοποιήσετε αριθμητική εισαγωγή στο εργαλείο χάρτη περιστροφής
+- μπορείτε να χρησιμοποιήσετε ένα combo box για να ορίσετε τις γωνίες
+- προστέθηκε υποστήριξη για σύλληψη σε γωνίες (άμεσα ενεργοποιημένη όταν `using`shift + click\`\`)
+- το άγκυρο περιστροφής ορίζεται στο `CTRL+click` και όχι στην κίνηση του ποντικιού
 
 ![image13](images/entries/7ff32dd8c7ead358f9ffab4576dff33503154eb2.webp)
-## Labelling
-### Feature: \"Follow point\" alignment for multiline labels
-When set to this mode, text alignment for labels are dependent on the final placement of the label relative to the point. Eg, if the label is placed to the left of the point then the label will be right aligned, and if it is placed to the right of the point then the label will be left aligned. This greatly improves the appearance of multiline labels for point layers.
+## Ετικετοποίηση
+### Δυνατότητα: \"Follow point\" στοίχιση για πολυγραμμικές ετικέτες
+Όταν οριστεί σε αυτή τη λειτουργία, η στοίχιση κειμένου για ετικέτες εξαρτάται από την τελική τοποθέτηση της ετικέτας σε σχέση με το σημείο. Π.χ., αν η ετικέτα τοποθετηθεί στα αριστερά του σημείου τότε η ετικέτα θα είναι δεξιά στοιχισμένη, και αν τοποθετηθεί στα δεξιά του σημείου τότε η ετικέτα θα είναι αριστερά στοιχισμένη. Αυτό βελτιώνει σημαντικά την εμφάνιση πολυγραμμικών ετικετών για στρώματα σημείων.
 
 ![image19](images/entries/851e7234a9509e2452dee69939d9de933a8bb90a.webp)
-## Map Composer
-### Feature: Add scalebar sizing mode to fit a desired scalebar width
-In previous QGISversions it was hard to use graphical scalebars when the range of potential scales was big. The scalebar would either be quickly too wide or too narrow and one had to manually adapt the segment sizes (units per segment) after each scale change. It also meant that graphical scalebars couldn\'t be really used in Atlas serial printing or with QGISserver when the final map scale was unknown. With QGIS2.10 one can now set min/max sizes for one segment length in mm and QGISwould automatically adapt the units per segment while still keeping round values.
+## Συνθέτης Χαρτών
+### Δυνατότητα: Προσθήκη λειτουργίας μεγέθους scalebar για προσαρμογή σε επιθυμητό πλάτος scalebar
+Σε προηγούμενες εκδόσεις QGIS ήταν δύσκολο να χρησιμοποιηθούν γραφικές scalebars όταν το εύρος πιθανών κλιμάκων ήταν μεγάλο. Η scalebar θα ήταν είτε γρήγορα πολύ φαρδιά είτε πολύ στενή και έπρεπε να προσαρμόσετε χειροκίνητα τα μεγέθη τμημάτων (μονάδες ανά τμήμα) μετά από κάθε αλλαγή κλίμακας. Σημαίνει επίσης ότι οι γραφικές scalebars δεν μπορούσαν πραγματικά να χρησιμοποιηθούν σε σειριακή εκτύπωση Atlas ή με QGISserver όταν η τελική κλίμακα χάρτη ήταν άγνωστη. Με το QGIS2.10 μπορείτε πλέον να ορίσετε min/max μεγέθη για το μήκος ενός τμήματος σε mm και το QGIS θα προσαρμόζει αυτόματα τις μονάδες ανά τμήμα διατηρώντας παράλληλα στρογγυλές τιμές.
 
-Don\'t forget to also set the alignment of the scalebar, esp. if you want it to be centered or right-aligned!
+Μην ξεχάσετε να ορίσετε επίσης τη στοίχιση της scalebar, ειδικά αν θέλετε να είναι κεντραρισμένη ή δεξιά στοιχισμένη!
 
-**This feature was developed by:** [Sandro Mani (Sourcepole AG)](http://www.sourcepole.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Sandro Mani (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Kanton Glarus, Switzerland](http://geo.gl.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Kanton Glarus, Switzerland](http://geo.gl.ch/)
 
 ![image20](images/entries/d435d4f94cf3d70a97c8d373aa08c28f8685defd.webp)
-## Programmability
-### Feature: Improvements for programmers
-We have made a number of changes and improvements that will be of interest to developers:
-- We have upped the minimum requirement for Qt4 to version 4.8. Qt4 is one of the main C++ toolkits / libraries we use to create QGIS.
-- New `QgsStatisticalSummary` class for calculating statistics from a list of numbers.
-- Allow changing vector layer data source.
-- Implicit sharing of classes : `QgsField`, `QgsFields`, `QgsDataDefined`, `QgsFeature`, `QgsGeometry`.
-- Plugins can now create their own entries in the browser widget with two new classes : `QgsDataItemProvider` and `QgsDataItemProviderRegistry`.
+## Προγραμματιστικότητα
+### Δυνατότητα: Βελτιώσεις για προγραμματιστές
+Έχουμε κάνει μια σειρά αλλαγών και βελτιώσεων που θα ενδιαφέρουν τους προγραμματιστές:
+- Αυξήσαμε την ελάχιστη απαίτηση για Qt4 στην έκδοση 4.8. Το Qt4 είναι ένα από τα κύρια C++ toolkits / βιβλιοθήκες που χρησιμοποιούμε για τη δημιουργία QGIS.
+- Νέα κλάση `QgsStatisticalSummary` για τον υπολογισμό στατιστικών από μια λίστα αριθμών.
+- Δυνατότητα αλλαγής πηγής δεδομένων διανυσματικού στρώματος.
+- Implicit sharing κλάσεων : `QgsField`, `QgsFields`, `QgsDataDefined`, `QgsFeature`, `QgsGeometry`.
+- Τα πρόσθετα μπορούν πλέον να δημιουργήσουν τις δικές τους καταχωρήσεις στο widget browser με δύο νέες κλάσεις : `QgsDataItemProvider` και `QgsDataItemProviderRegistry`.
 
 ![image21](images/entries/c702d89260cbab35323c052a15ab5c5728fc7115.webp)
 ## QGIS Εξυπηρετητής
-### Feature: Support for tolerance parameter in WMS GetFeatureInfo requests
-When using WMS layers served by QGIS Server, you can now specify the tolerance for how far from the click origin GetFeatureInfo requests should be considered. This is important for mobile devices where it is harder to exactly point to features. Before this new feature, it was practically impossible to identify point or line features on a mobile device with QGIS server. You can add the following parameters to your GetFeatureInfo requests:
+### Δυνατότητα: Υποστήριξη παραμέτρου ανοχής σε αιτήματα WMS GetFeatureInfo
+Κατά τη χρήση επιπέδων WMS που εξυπηρετούνται από το QGIS Server, μπορείτε πλέον να καθορίσετε την ανοχή για το πόσο μακριά από το σημείο του κλικ θα θεωρούνται τα αιτήματα GetFeatureInfo. Αυτό είναι σημαντικό για φορητές συσκευές, όπου είναι δυσκολότερο να δείξετε με ακρίβεια τα στοιχεία. Πριν από αυτή τη νέα δυνατότητα, ήταν πρακτικά αδύνατο να αναγνωριστούν σημειακά ή γραμμικά στοιχεία σε μια φορητή συσκευή με τον εξυπηρετητή QGIS. Μπορείτε να προσθέσετε τις ακόλουθες παραμέτρους στα αιτήματα GetFeatureInfo:
 
 FI_POINT_TOLERANCE=16&FI_LINE_TOLERANCE=8&FI_POLYGON_TOLERANCE=4
 
-and change the tolerance values (in pixels) to suit your needs.
+και αλλάξτε τις τιμές ανοχής (σε pixel) ώστε να ταιριάζουν στις ανάγκες σας.
 
-**This feature was developed by:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Marco Hugentobler (Sourcepole AG)](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [City of Uster, Switzerland](http://gis.uster.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [City of Uster, Switzerland](http://gis.uster.ch/)
 
 ![image22](images/entries/29470cc51906dffe3a96d3e17a7e8c83b4504a18.webp)
 ## Σύμβολα
-### Feature: Match categories to existing styles
-Add options under categorised renderer advanced menu to set categories to symbols with a matching name from the style library or an XML style file.
+### Δυνατότητα: Αντιστοίχιση κατηγοριών με υπάρχοντα στυλ
+Προστίθενται επιλογές στο προηγμένο μενού του κατηγοριοποιημένου αποδότη, για να οριστούν κατηγορίες σε σύμβολα με αντίστοιχο όνομα από τη βιβλιοθήκη στυλ ή από ένα αρχείο στυλ XML.
 
 ![image23](images/entries/c3fe0d0389c267271cbd47b8c44f52ac079961d7.webp)
-### Feature: Vary symbol sizes using the graduated renderer
-Renderers are the subsystem of QGIS that allow you to create rich cartographical representations of your data. A graduated renderer varies the symbology based on a continuously changing value in a vector layer. In previous versions of QGIS you could only vary the colour (e.g. by using a colour along a colour ramp). In QGIS 2.10, the graduated symbol renderer now allows you to to vary size *or* the colour. For point layers you can vary the point size, for lines you can vary the line width. Polygon layers retain only the ability to vary by colour, line width is not yet supported.
+### Δυνατότητα: Μεταβολή των μεγεθών συμβόλων με τον διαβαθμισμένο αποδότη
+Οι αποδότες είναι το υποσύστημα του QGIS που σας επιτρέπει να δημιουργείτε πλούσιες χαρτογραφικές αναπαραστάσεις των δεδομένων σας. Ένας διαβαθμισμένος αποδότης μεταβάλλει τη συμβολογία με βάση μια συνεχώς μεταβαλλόμενη τιμή σε ένα διανυσματικό επίπεδο. Σε προηγούμενες εκδόσεις του QGIS μπορούσατε να μεταβάλλετε μόνο το χρώμα (π.χ. χρησιμοποιώντας ένα χρώμα κατά μήκος μιας χρωματικής κλίμακας). Στο QGIS 2.10, ο διαβαθμισμένος αποδότης συμβόλων σας επιτρέπει πλέον να μεταβάλλετε το μέγεθος *ή* το χρώμα. Για τα σημειακά επίπεδα μπορείτε να μεταβάλλετε το μέγεθος του σημείου, για τις γραμμές μπορείτε να μεταβάλλετε το πλάτος της γραμμής. Τα πολυγωνικά επίπεδα διατηρούν μόνο τη δυνατότητα μεταβολής κατά χρώμα, ενώ το πλάτος γραμμής δεν υποστηρίζεται ακόμη.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
 ![image24](images/entries/1d170efe9ca0c76e971cfe0f1d0adb7c4e14f08f.webp)
-### Feature: New option for preventing the automatic clipping of features to the map extent
-This option (located under the symbol advanced menu) disables the automatic clipping of lines/polygons to the canvas extent. In some cases this clipping results in unfavourable symbology (eg centroid fills where the centroid must always be the actual feature\'s centroid).
+### Δυνατότητα: Νέα επιλογή για την αποτροπή του αυτόματου κοψίματος των στοιχείων στο εύρος του χάρτη
+Αυτή η επιλογή (που βρίσκεται στο προηγμένο μενού του συμβόλου) απενεργοποιεί το αυτόματο κόψιμο γραμμών/πολυγώνων στο εύρος του καμβά. Σε ορισμένες περιπτώσεις αυτό το κόψιμο οδηγεί σε δυσμενή συμβολογία (π.χ. γεμίσματα κεντροειδούς, όπου το κεντροειδές πρέπει πάντα να είναι το πραγματικό κεντροειδές του στοιχείου - feature\'s centroid).
 
 ![image25](images/entries/ecd30b6893fd93d65c95df8f069cc3c3e0fff7be.webp)
-### Feature: Size scale and rotation have been removed from the advanced menu
-We have removed `SizeScale` and `Rotation` from `` `Layer -> Properties -> Symbology tab -> Advanced Menu ``. You should rather set rotation on a *per-symbol layer basis* using an expression or field. The expressions used in old projects are converted to symbol level **data defined size and angle** properties.
+### Δυνατότητα: Το μέγεθος κλίμακας και η περιστροφή αφαιρέθηκαν από το προηγμένο μενού
+Αφαιρέσαμε τα `SizeScale` και `Rotation` από το `` `Layer -> Properties -> Symbology tab -> Advanced Menu ``. Θα πρέπει αντίθετα να ορίζετε την περιστροφή ανά *επίπεδο συμβόλου* χρησιμοποιώντας μια έκφραση ή ένα πεδίο. Οι εκφράσεις που χρησιμοποιούνταν σε παλιά έργα μετατρέπονται σε ιδιότητες επιπέδου συμβόλου **μέγεθος και γωνία καθοριζόμενα από τα δεδομένα**.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
 ![image26](images/entries/2e02fb11f0f967b1ea17331d9af3d5a22a63fed1.webp)
-### Feature: Data defined properties for font marker
-Most properties of the font marker can now be data defined, including marker size, rotation and character.
+### Δυνατότητα: Ιδιότητες καθοριζόμενες από δεδομένα για το font marker
+Οι περισσότερες ιδιότητες του font marker μπορούν πλέον να καθορίζονται από δεδομένα, συμπεριλαμβανομένων του μεγέθους του δείκτη, της περιστροφής και του χαρακτήρα.
 
 ![image27](images/entries/9ffd9d3284adcc85d6434f0b97f2db8974a7f647.webp)
-### Feature: Visualise and modify the graduated renderer using a histogram
-A new histogram tab has been added to the graduated renderer, which shows an interactive histogram of the values from the assigned field or expression. Class breaks can be moved or added using the histogram.
+### Δυνατότητα: Οπτικοποίηση και τροποποίηση του διαβαθμισμένου αποδότη με ιστόγραμμα
+Μια νέα καρτέλα ιστογράμματος προστέθηκε στον διαβαθμισμένο αποδότη, η οποία εμφανίζει ένα διαδραστικό ιστόγραμμα των τιμών από το εκχωρημένο πεδίο ή την έκφραση. Τα όρια κλάσεων μπορούν να μετακινηθούν ή να προστεθούν χρησιμοποιώντας το ιστόγραμμα.
 
-**This feature was funded by:** [ADUGA](http://www.aduga.org)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [ADUGA](http://www.aduga.org)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image28](images/entries/b519e61b5b50de563203adf8ef35a7c037536332.webp)
-### Feature: Size, rotation and stroke-width expressions at the symbollist level
-Size and Rotation can be defined by an expression for all symbol levels composing a marker. Width can be defined by an expression for all symbols composing a line.
+### Δυνατότητα: Εκφράσεις μεγέθους, περιστροφής και πλάτους γραμμής στο επίπεδο της λίστας συμβόλων
+Το μέγεθος και η περιστροφή μπορούν να οριστούν με έκφραση για όλα τα επίπεδα συμβόλων που συνθέτουν έναν δείκτη. Το πλάτος μπορεί να οριστεί με έκφραση για όλα τα σύμβολα που συνθέτουν μια γραμμή.
 
-For symbols, a legend is generated for varying sizes. This allows multivariate analysis legend in the case of classified/graduated colors.
+Για τα σύμβολα δημιουργείται υπόμνημα για τα μεταβαλλόμενα μεγέθη. Αυτό επιτρέπει υπόμνημα πολυμεταβλητής ανάλυσης στην περίπτωση ταξινομημένων/διαβαθμισμένων χρωμάτων.
 
-An assistant, with preview, is accessible through the data defined button to help the user define the size expression. Three methods are available: Flannery, Area and Radius.
+Ένας βοηθός, με προεπισκόπηση, είναι προσβάσιμος μέσω του κουμπιού δεδομένων για να βοηθήσει τον χρήστη να ορίσει την έκφραση μεγέθους. Τρεις μέθοδοι είναι διαθέσιμες: Flannery, Area και Radius.
 
-**This feature was developed by:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Vincent Mora (Oslandia)](http://www.oslandia.com/)
 
-**This feature was funded by:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Agence de l\'eau Adour-Garonne](http://www.eau-adour-garonne.fr/)
 
 ![image29](images/entries/30f4392583400a0ed2fbdae3468265b91f39e675.webp)
-### Feature: Live layer effects for layers and symbol layers
-Live layer effects add to the already extensive cartographic capabilities of QGIS by adding the ability to add various render effects into the render chain. With live effects you can do things like placing drop shadows under your symbol, skewing and shearing the rendered symbol. You can also layer these effects one on top of each other and set whether the effect should be progressive (i.e. apply itself to the rendered state thus far) or discrete (by re-injecting the source geometry back into the render chain).
+### Δυνατότητα: Ζωντανά εφέ επιπέδου για επίπεδα και επίπεδα συμβόλων
+Τα ζωντανά εφέ επιπέδου επεκτείνουν τις ήδη εκτεταμένες χαρτογραφικές δυνατότητες του QGIS προσθέτοντας τη δυνατότητα ένταξης διαφόρων εφέ απόδοσης στην αλυσίδα απόδοσης. Με τα ζωντανά εφέ μπορείτε να τοποθετείτε π.χ. πτωτικές σκιές κάτω από το σύμβολό σας, να λοξοτομείτε και να διατμίζετε το αποδιδόμενο σύμβολο. Μπορείτε επίσης να στρώνετε αυτά τα εφέ το ένα πάνω στο άλλο και να ορίζετε αν το εφέ θα είναι προοδευτικό (δηλ. να εφαρμόζεται στην έως τώρα αποδοθείσα κατάσταση) ή διακριτό (επανεισάγοντας την πηγαία γεωμετρία πίσω στην αλυσίδα απόδοσης).
 
-**Note**: This is functionality for advanced users and we should note that overuse of this feature can significantly slow down render times, so you may want to consider having different symbology profiles for your layer - one for generation of production quality maps and one for draft mode.
+**Σημείωση**: Αυτή είναι λειτουργικότητα για προχωρημένους χρήστες και πρέπει να σημειώσουμε ότι η υπερβολική χρήση αυτής της δυνατότητας μπορεί να επιβραδύνει σημαντικά τους χρόνους απόδοσης, οπότε ίσως θελήσετε να εξετάσετε διαφορετικά προφίλ συμβολογίας για το επίπεδό σας - ένα για τη δημιουργία χαρτών παραγωγικής ποιότητας και ένα για πρόχειρη λειτουργία.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [a crowd-funding initiative](https://www.kickstarter.com/projects/41633306/a-christmas-gift-for-qgis-live-layer-effects-for-q)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [μια πρωτοβουλία συγχρηματοδότησης](https://www.kickstarter.com/projects/41633306/a-christmas-gift-for-qgis-live-layer-effects-for-q)
 
 ![image30](images/entries/2ce331bd884c14764989c1bc5e3c4d1f80ec588c.webp)
 

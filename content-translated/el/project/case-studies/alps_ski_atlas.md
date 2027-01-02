@@ -7,41 +7,41 @@ featured: true
 section: έργο
 sidebar: true
 thumbnail: images/alps_ski_atlas_1.webp
-title: Ski Atlas of the Alps
+title: Άτλας Σκι των Άλπεων
 type: case-study
 
 ---
 {{<content-start >}}
-# Ski Atlas of the Alps
-As a ski enthusiast, I have repeatedly accessed and studied ski area maps, as provided by various resorts, in order to plan my downhills or to understand the features of the various resorts. Maps have always fascinated me, in the rich, clear and immersive manner in which they provide various levels of information. So, when the time came to decide on an MYP (Middle Year Project) topic in high school, I looked for a project on mapping. I resorted to researching online and asking experienced professionals in the field. I learned that GIS is the technology used to create maps and I quickly combined this with my love for skiing. At this point, I had only a general idea of the content I wanted to create. However, a GIS professional told me about a website that collects geographical data about ski resorts, including pistes and lift facilities, rich with data like areas, lengths, types, etc. So, I decided to create a ski map atlas, showing resort details.
-## Research
-Initially, I tried to learn as much as I can about GIS technology. Learning what GIS is, data formats, projections, tools, symbols was very demanding, but also absolutely fascinating. I then looked for suitable software options. Discovering QGIS was a milestone for me and I quickly decided to use it for my work, since it combined everything I needed. Learning how to use it was also a huge step, I used available tutorials and asked for guidance from professionals. The data website that I used is www.opensnowmap.org, an impressive work! This site holds and presents ski facilities' data and offers them for download in geojson format. So, now I had both the tools and the data.
-## Project work
-I downloaded the data and started exploring their nature. I concluded that I could create a map atlas of resorts, every map presenting a separate resort. To complete the map, I would present them with statistical data about the resort facilities. This would also require some spreadsheet work, to create statistics from the data. This planning and testing consumed a great deal of my project work and was very demanding, however things were made easier by using QGIS, with its friendly GUI and its abundance of tools. The full world dataset is very large, and I quickly realized that I would have to reduce my geographical extent of work. I chose the Alps area and decided to pick the largest 100 resorts, using the total ski pistes' length as my criterion.
+# Άτλας Σκι των Άλπεων
+Ως λάτρης του σκι, έχω επανειλημμένα αποκτήσει πρόσβαση και μελετήσει χάρτες περιοχών σκι, όπως παρέχονται από διάφορα θέρετρα, προκειμένου να σχεδιάσω τις καταβάσεις μου ή να κατανοήσω τα χαρακτηριστικά των διαφόρων θερέτρων. Οι χάρτες με έχουν γοητεύσει πάντα, με τον πλούσιο, σαφή και καθηλωτικό τρόπο με τον οποίο παρέχουν διάφορα επίπεδα πληροφοριών. Έτσι, όταν ήρθε η ώρα να αποφασίσω για ένα θέμα MYP (Middle Year Project) στο λύκειο, αναζήτησα ένα έργο σχετικά με τη χαρτογράφηση. Κατέφυγα σε διαδικτυακή έρευνα και σε ερωτήσεις προς έμπειρους επαγγελματίες του κλάδου. Έμαθα ότι το GIS είναι η τεχνολογία που χρησιμοποιείται για τη δημιουργία χαρτών και σύνδεσα γρήγορα αυτό με την αγάπη μου για το σκι. Σε αυτό το σημείο, είχα μόνο μια γενική ιδέα για το περιεχόμενο που ήθελα να δημιουργήσω. Ωστόσο, ένας επαγγελματίας GIS μου μίλησε για έναν ιστότοπο που συλλέγει γεωγραφικά δεδομένα για θέρετρα σκι, συμπεριλαμβανομένων πιστών και εγκαταστάσεων λιφτ, πλούσιο σε δεδομένα όπως εκτάσεις, μήκη, τύπους κ.λπ. Έτσι, αποφάσισα να δημιουργήσω έναν άτλαντα χαρτών σκι, που δείχνει λεπτομέρειες των θερέτρων.
+## Έρευνα
+Αρχικά, προσπάθησα να μάθω όσο περισσότερα μπορούσα για την τεχνολογία GIS. Η εκμάθηση του τι είναι το GIS, των μορφών δεδομένων, των προβολών, των εργαλείων, των συμβόλων ήταν πολύ απαιτητική, αλλά και απολύτως συναρπαστική. Στη συνέχεια αναζήτησα κατάλληλες επιλογές λογισμικού. Η ανακάλυψη του QGIS ήταν ένα ορόσημο για εμένα και αποφάσισα γρήγορα να το χρησιμοποιήσω για τη δουλειά μου, καθώς συνδύαζε όλα όσα χρειαζόμουν. Η εκμάθηση του τρόπου χρήσης του ήταν επίσης ένα τεράστιο βήμα, χρησιμοποίησα διαθέσιμα tutorial και ζήτησα καθοδήγηση από επαγγελματίες. Ο ιστότοπος δεδομένων που χρησιμοποίησα είναι το www.opensnowmap.org, ένα εντυπωσιακό έργο! Αυτός ο ιστότοπος διατηρεί και παρουσιάζει δεδομένα εγκαταστάσεων σκι και τα προσφέρει για λήψη σε μορφή geojson. Έτσι, τώρα είχα τόσο τα εργαλεία όσο και τα δεδομένα.
+## Εργασία έργου
+Κατέβασα τα δεδομένα και άρχισα να εξερευνώ τη φύση τους. Κατέληξα στο συμπέρασμα ότι θα μπορούσα να δημιουργήσω έναν άτλαντα χαρτών θερέτρων, με κάθε χάρτη να παρουσιάζει ένα ξεχωριστό θέρετρο. Για να ολοκληρώσω τον χάρτη, θα τα παρουσίαζα με στατιστικά δεδομένα για τις εγκαταστάσεις του θέρετρου. Αυτό θα απαιτούσε επίσης κάποια εργασία με υπολογιστικά φύλλα, για τη δημιουργία στατιστικών από τα δεδομένα. Αυτός ο σχεδιασμός και οι δοκιμές κατανάλωσαν μεγάλο μέρος της εργασίας του έργου μου και ήταν πολύ απαιτητικά, ωστόσο τα πράγματα έγιναν ευκολότερα με τη χρήση του QGIS, με το φιλικό GUI του και την αφθονία εργαλείων του. Το πλήρες παγκόσμιο σύνολο δεδομένων είναι πολύ μεγάλο και σύντομα συνειδητοποίησα ότι θα έπρεπε να μειώσω τη γεωγραφική έκταση της εργασίας μου. Επέλεξα την περιοχή των Άλπεων και αποφάσισα να διαλέξω τα 100 μεγαλύτερα θέρετρα, χρησιμοποιώντας ως κριτήριο το συνολικό μήκος των πιστών σκι.
 
-The major tasks in my work were:
-- Research for software, data, tools
-- Geographical data manipulation with QGIS
-- Managing descriptive data, in order to create statistics
-- Designing the presentation of the maps and data
-- Automated creation of multiple maps, including the statistical data
-- Creating a single map atlas file, including text and instructions
-- Combining everything into a publication file
+Οι κύριες εργασίες στη δουλειά μου ήταν:
+- Έρευνα για λογισμικό, δεδομένα, εργαλεία
+- Χειρισμός γεωγραφικών δεδομένων με QGIS
+- Διαχείριση περιγραφικών δεδομένων, προκειμένου να δημιουργηθούν στατιστικά
+- Σχεδιασμός της παρουσίασης των χαρτών και των δεδομένων
+- Αυτοματοποιημένη δημιουργία πολλαπλών χαρτών, συμπεριλαμβανομένων των στατιστικών δεδομένων
+- Δημιουργία ενός ενιαίου αρχείου άτλαντα χαρτών, συμπεριλαμβανομένου κειμένου και οδηγιών
+- Συνδυασμός όλων σε ένα αρχείο δημοσίευσης
 
 ![alps_ski_atlas_1](../images/alps_ski_atlas_1.webp)
-### QGIS working setup
+### Ρύθμιση εργασίας QGIS
 ![alps_ski_atlas_2](../images/alps_ski_atlas_2.webp)
-### The Layout setup for the atlas
+### Η ρύθμιση Layout για τον άτλαντα
 ![alps_ski_atlas_3](../images/alps_ski_atlas_3.webp)
-## My Inspiration
-My statement in the final outcome of my work sums up my inspiration and my work: "The Alps, renowned for their breathtaking scenery and extensive skiing opportunities, have long been a magnet for winter sports enthusiasts. Understanding the spatial distribution, characteristics, and accessibility of ski areas within this mountainous region requires a nuanced approach to data collection and mapping symbols, colors, and labels were employed to represent various attributes, such as difficulty levels of slopes, amenities, and the size of ski areas.
+## Η Έμπνευσή Μου
+Η δήλωσή μου στο τελικό αποτέλεσμα της εργασίας μου συνοψίζει την έμπνευσή μου και τη δουλειά μου: "Οι Άλπεις, γνωστές για το εκπληκτικό τους τοπίο και τις εκτεταμένες δυνατότητες σκι, αποτελούν εδώ και καιρό πόλο έλξης για τους λάτρεις των χειμερινών σπορ. Η κατανόηση της χωρικής κατανομής, των χαρακτηριστικών και της προσβασιμότητας των περιοχών σκι εντός αυτής της ορεινής περιοχής απαιτεί μια λεπτή προσέγγιση στη συλλογή δεδομένων και χαρτογράφησης· σύμβολα, χρώματα και ετικέτες χρησιμοποιήθηκαν για την αναπαράσταση διαφόρων ιδιοτήτων, όπως επίπεδα δυσκολίας πλαγιών, παροχές και το μέγεθος των περιοχών σκι.
 
-Being so amazed by the beauty and the unique shapes of the Mountains in the Alps, I created this book, which like the subtitle says, includes maps of the Top 100 biggest Ski Areas in the Alps. The book, not only contains the maps of these top 100 Ski areas, but it also contains some statistical data on each of the Ski Areas. Statistical data consist of the length, the maximum height, as well as the amount of runs and lifts that the Ski Area has. To create these maps, I researched and found information in different sources on the internet, and also learned how to use QGIS at a certain level. The biggest part of the book is created with QGIS, so learning how to use it is of utmost importance.
+Όντας τόσο έκπληκτος από την ομορφιά και τα μοναδικά σχήματα των Βουνών στις Άλπεις, δημιούργησα αυτό το βιβλίο, το οποίο, όπως λέει ο υπότιτλος, περιλαμβάνει χάρτες των 100 μεγαλύτερων Περιοχών Σκι στις Άλπεις. Το βιβλίο όχι μόνο περιέχει τους χάρτες αυτών των 100 κορυφαίων περιοχών σκι, αλλά περιέχει επίσης μερικά στατιστικά δεδομένα για κάθε μία από τις Περιοχές Σκι. Τα στατιστικά δεδομένα αποτελούνται από το μήκος, το μέγιστο ύψος, καθώς και τον αριθμό των διαδρομών και των λιφτ που έχει η Περιοχή Σκι. Για να δημιουργήσω αυτούς τους χάρτες, ερεύνησα και βρήκα πληροφορίες σε διαφορετικές πηγές στο διαδίκτυο και επίσης έμαθα να χρησιμοποιώ το QGIS σε ένα ορισμένο επίπεδο. Το μεγαλύτερο μέρος του βιβλίου δημιουργείται με QGIS, οπότε η εκμάθηση του τρόπου χρήσης του είναι ύψιστης σημασίας.
 
-As a result, this book was created, to work as a guide for each and every individual that might sometime need it, and help with presenting some of the most interesting and wonderful information about the Largest Ski areas in Europe."
-## Download the Atlas
-The Atlas is available at the following link (72MB). Please, download and have a look! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
-## Authors
-My name is Nikos Michas, I am a final year high school student (2025-26). I live in Athens, Greece. I love technology, machines, computers, games. I love nature, sports music, as much as maths and physics. I inspire to become an engineer.
+Ως αποτέλεσμα, δημιουργήθηκε αυτό το βιβλίο, για να λειτουργήσει ως οδηγός για κάθε άτομο που μπορεί κάποια στιγμή να το χρειαστεί και να βοηθήσει στην παρουσίαση μερικών από τις πιο ενδιαφέρουσες και υπέροχες πληροφορίες για τις Μεγαλύτερες περιοχές σκι στην Ευρώπη."
+## Λήψη του Άτλαντα
+Ο Άτλαντας είναι διαθέσιμος στον παρακάτω σύνδεσμο (72MB). Παρακαλώ, κατεβάστε τον και ρίξτε μια ματιά! https://drive.google.com/file/d/17Rx3tnvqpgqpx3IxezT4LmLoWUxrRBdu/view?usp=share_link
+## Συγγραφείς
+Ονομάζομαι Nikos Michas, είμαι μαθητής της τελευταίας τάξης λυκείου (2025-26). Ζω στην Αθήνα, Ελλάδα. Αγαπώ την τεχνολογία, τις μηχανές, τους υπολογιστές, τα παιχνίδια. Αγαπώ τη φύση, τα σπορ, τη μουσική, όσο και τα μαθηματικά και τη φυσική. Φιλοδοξώ να γίνω μηχανικός.
 
 {{<content-end >}}

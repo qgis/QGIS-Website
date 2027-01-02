@@ -7,55 +7,55 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/india_assam1.png
-title: QGIS for monitoring tigers (using camera traps in Nameri Tiger Reserve, Assam,
-  India Sonitpur District)
+title: QGIS για παρακολούθηση τίγρεων (με χρήση παγίδων καμερών στο Καταφύγιο Τίγρεων
+  Nameri, Assam, Περιοχή Sonitpur, Ινδία)
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS for monitoring tigers (using camera traps in Nameri Tiger Reserve, Assam, India Sonitpur District)
+# QGIS για παρακολούθηση τίγρεων (με χρήση παγίδων καμερών στο Καταφύγιο Τίγρεων Nameri, Assam, Περιοχή Sonitpur, Ινδία)
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2013</span>
+  <span>1 Μαρτίου 2013</span>
 </p>
 
-Nameri Tiger Reserve (NTR) is one of the 3 tiger reserves of Assam and it is situated in the northern part of Sonitpur District of Assam along the foothills of Eastern Himalayas. Spread over an area of 344 sq km, NTR boasts rich diversity of flora and fauna. The core area of the reserve which constitutes the "Nameri National Park" is bound by River Jia-Bhoreli on the west and River Bor-Dikorai in the east. To the north of the Nameri lies the Pakke Tiger Reserve of Arunachal Pradesh.
+Το Καταφύγιο Τίγρεων Nameri (NTR) είναι ένα από τα 3 καταφύγια τίγρεων του Assam και βρίσκεται στο βόρειο τμήμα της Περιοχής Sonitpur του Assam κατά μήκος των πρόποδων των Ανατολικών Ιμαλαΐων. Εκτεινόμενο σε έκταση 344 τετραγωνικών χιλιομέτρων, το NTR διαθέτει πλούσια ποικιλότητα χλωρίδας και πανίδας. Η κύρια περιοχή του καταφυγίου που αποτελεί το "Εθνικό Πάρκο Nameri" οριοθετείται από τον Ποταμό Jia-Bhoreli στα δυτικά και τον Ποταμό Bor-Dikorai στα ανατολικά. Βόρεια του Nameri βρίσκεται το Καταφύγιο Τίγρεων Pakke του Arunachal Pradesh.
 
 ![](../images/india_assam1.png)
 
-Within this landscape, the principal species of conservation importance are the Royal Bengal Tiger, Asian Elephant, Indian bison, Common leopard, clouded leopard, Wild dog, Sambar deer, barking deer, hog deer, wild boar and several other species. The bird diversity of NTR is also quite impressive and more than 370 bird species have been identified so far. The reserve is managed by the Assam Forest Department, Government of Assam.
-## Application of QGIS for designing camera trap study
-Starting with the year 2011, the National Tiger Conservation Authority (NTCA) of India has made it mandatory for the all the tiger reserves of the country to monitor tigers by using camera traps. Under this new protocol, 25 pairs of cameras will be installed for 100 sq km of tiger reserve and the sampling period is 40-60 days. This new tiger monitoring protocol relies heavily on the GIS.
+Εντός αυτού του τοπίου, τα κύρια είδη συντηρητικού ενδιαφέροντος είναι η Βασιλική Τίγρη της Βεγγάλης, ο Ασιατικός Ελέφαντας, ο Ινδικός βίσωνας, ο Κοινός λεοπάρδαλης, ο νεφελώδης λεοπάρδαλης, ο Άγριος σκύλος, το ελάφι Sambar, το γαύγιον ελάφι, το ελάφι των χοίρων, ο αγριόχοιρος και αρκετά άλλα είδη. Η ποικιλότητα πτηνών του NTR είναι επίσης αρκετά εντυπωσιακή και περισσότερα από 370 είδη πτηνών έχουν εντοπιστεί μέχρι τώρα. Το καταφύγιο διαχειρίζεται η Δασική Υπηρεσία του Assam, Κυβέρνηση του Assam.
+## Εφαρμογή QGIS για τον σχεδιασμό μελέτης παγίδων καμερών
+Ξεκινώντας από το έτος 2011, η Εθνική Αρχή Διατήρησης Τίγρεων (NTCA) της Ινδίας κατέστησε υποχρεωτικό για όλα τα καταφύγια τίγρεων της χώρας να παρακολουθούν τίγρεις χρησιμοποιώντας παγίδες καμερών. Σύμφωνα με αυτό το νέο πρωτόκολλο, 25 ζεύγη καμερών θα εγκατασταθούν για 100 τετραγωνικά χιλιόμετρα καταφυγίου τίγρεων και η περίοδος δειγματοληψίας είναι 40-60 ημέρες. Αυτό το νέο πρωτόκολλο παρακολούθησης τίγρεων βασίζεται σε μεγάλο βαθμό στο GIS.
 
 <figure>
 <img src="../images/india_assam2.png" class="align-right" alt="india_assam2.png" />
-<figcaption>Picture of a male tiger that was captured in one of the camera traps</figcaption>
+<figcaption>Φωτογραφία αρσενικής τίγρης που καταγράφηκε σε μία από τις παγίδες καμερών</figcaption>
 </figure>
 
-During 2012-13, we implemented this new tiger monitoring protocol in NTR by using QGIS. To begin with, we digitized the NTR boundary in QGIS and saved it as polygon. This boundary polygon was exported to GPS for navigation purpose during the field surveys. We conducted an extensive sign survey in NTR for evidences of tiger presence such pugmarks, scratch marks and scats. GPS coordinates of tiger signs as well as suitable locations for camera traps were recorded. After completion of the survey, the data was transferred to QGIS using GPS tools for further processing and for finalizing camera trap locations. A shape file containing the tiger signs and probable camera trap locations was prepared.
+Κατά την περίοδο 2012-13, υλοποιήσαμε αυτό το νέο πρωτόκολλο παρακολούθησης τίγρεων στο NTR χρησιμοποιώντας QGIS. Για αρχή, ψηφιοποιήσαμε το όριο του NTR σε QGIS και το αποθηκεύσαμε ως πολύγωνο. Αυτό το οριακό πολύγωνο εξήχθη σε GPS για σκοπούς πλοήγησης κατά τις επιτόπιες έρευνες. Διεξάγαμε εκτεταμένη έρευνα σημαδιών στο NTR για ενδείξεις παρουσίας τίγρεων όπως πατημασιές, γρατσουνιές και περιττώματα. Καταγράφηκαν οι συντεταγμένες GPS των σημαδιών τίγρεων καθώς και κατάλληλες τοποθεσίες για παγίδες καμερών. Μετά την ολοκλήρωση της έρευνας, τα δεδομένα μεταφέρθηκαν σε QGIS χρησιμοποιώντας εργαλεία GPS για περαιτέρω επεξεργασία και για οριστικοποίηση των τοποθεσιών παγίδων καμερών. Προετοιμάστηκε ένα αρχείο shape που περιέχει τα σημάδια τίγρεων και τις πιθανές τοποθεσίες παγίδων καμερών.
 
 <figure>
 <img src="../images/india_assam3.png" alt="india_assam3.png" />
-<figcaption>Block wise distribution of camera trap locations and assigning camera traps to different forest camps by using voronoi polygons &amp; hub distance.</figcaption>
+<figcaption>Κατά μπλοκ κατανομή των τοποθεσιών παγίδων καμερών και εκχώρηση παγίδων καμερών σε διαφορετικά δασικά κατασκηνώματα χρησιμοποιώντας πολύγωνα voronoi &amp; απόσταση hub.</figcaption>
 </figure>
 
-Next we prepared 4 sq km grid layer using mmqgis plugin. The shape file containing results of sign survey was overlaid on the 4 sq grid to visualise the distribution of camera traps in NTR. Distance matrix option under vector analysis tools was quite handy for determining the inter camera distance. Camera locations having less than 1.8 km inter distance were removed to comply with the monitoring protocol. Due to lack of sufficient cameras to monitor the entire reserve area in one go, we decided to divide the reserve area into 2 blocks of 100 sq km each. Boundaries of these blocks were digitised and saved as separate shape files for both the blocks. Using RGB composition plugin, a false color composite of the reserve was created and the sign survey shape file overlaid to assess the habitat types used by the tiger. During the study period, the camera traps have to be monitored intensively by the field staff. To ensure smooth functioning of monitoring process, we used Voronoi polygon feature of Geometry tools and hub distance of mmqgis plugin for planning logistic requirements. The geographic coordinates of camera traps are required for estimating the tiger density and occupancy modelling of other species. These coordinate details were easily generated from camera trap shape files by using the "Export/ add geometry columns" feature of vector Geometry tools.
+Στη συνέχεια προετοιμάσαμε ένα επίπεδο πλέγματος 4 τετραγωνικών χιλιομέτρων χρησιμοποιώντας το plugin mmqgis. Το αρχείο shape που περιείχε τα αποτελέσματα της έρευνας σημαδιών επικαλύφθηκε στο πλέγμα 4 τετραγωνικών για την απεικόνιση της κατανομής των παγίδων καμερών στο NTR. Η επιλογή πίνακα αποστάσεων στα εργαλεία διανυσματικής ανάλυσης ήταν αρκετά βολική για τον καθορισμό της ενδιάμεσης απόστασης καμερών. Οι τοποθεσίες καμερών με ενδιάμεση απόσταση μικρότερη του 1,8 km αφαιρέθηκαν για συμμόρφωση με το πρωτόκολλο παρακολούθησης. Λόγω έλλειψης επαρκών καμερών για παρακολούθηση ολόκληρης της περιοχής του καταφυγίου με τη μία, αποφασίσαμε να χωρίσουμε την περιοχή του καταφυγίου σε 2 μπλοκ των 100 τετραγωνικών χιλιομέτρων το καθένα. Τα όρια αυτών των μπλοκ ψηφιοποιήθηκαν και αποθηκεύτηκαν ως ξεχωριστά αρχεία shape και για τα δύο μπλοκ. Χρησιμοποιώντας το plugin RGB composition, δημιουργήθηκε μια ψευδοέγχρωμη σύνθεση του καταφυγίου και επικαλύφθηκε το αρχείο shape της έρευνας σημαδιών για την αξιολόγηση των τύπων ενδιαιτήματος που χρησιμοποιεί η τίγρη. Κατά την περίοδο της μελέτης, οι παγίδες καμερών πρέπει να παρακολουθούνται εντατικά από το προσωπικό πεδίου. Για να διασφαλιστεί η ομαλή λειτουργία της διαδικασίας παρακολούθησης, χρησιμοποιήσαμε τη δυνατότητα πολυγώνου Voronoi των εργαλείων Geometry και την απόσταση hub του plugin mmqgis για τον σχεδιασμό των λογιστικών απαιτήσεων. Οι γεωγραφικές συντεταγμένες των παγίδων καμερών απαιτούνται για την εκτίμηση της πυκνότητας τίγρεων και τη μοντελοποίηση κατάληψης άλλων ειδών. Αυτές οι λεπτομέρειες συντεταγμένων δημιουργήθηκαν εύκολα από τα αρχεία shape των παγίδων καμερών χρησιμοποιώντας τη δυνατότητα "Export/ add geometry columns" των διανυσματικών εργαλείων Geometry.
 
 <figure>
 <img src="../images/india_assam4.png" class="align-right" alt="india_assam4.png" />
-<figcaption>Survey grids with tiger presence</figcaption>
+<figcaption>Πλέγματα έρευνας με παρουσία τίγρεων</figcaption>
 </figure>
 
-## Conclusion
-For the first time in the history of this small tiger reserve of North East India, it was possible to monitor tigers by using camera traps mainly because of QGIS. Results of this monitoring exercise indicate the presence of 8-15 tigers in this landscape. In addition to the tigers, several elusive species have also been photographically documented. Apart from tiger monitoring, we are also using QGIS for activities such as planning habitat management works, revising patrolling schedules, and designing maps for visitors. The user-friendly interface, rich features, in-depth documentation, on-line support and the free/open source philosophy are the few qualities of QGIS that made us to select it over other proprietary software. We believe that QGIS has great potential for empowering individuals/institutions/ involved in conserving endangered wildlife in the developing world by offering GIS technology at little or no cost.
+## Συμπέρασμα
+Για πρώτη φορά στην ιστορία αυτού του μικρού καταφυγίου τίγρεων της Βορειοανατολικής Ινδίας, κατέστη δυνατή η παρακολούθηση τίγρεων με χρήση παγίδων καμερών κυρίως χάρη στο QGIS. Τα αποτελέσματα αυτής της άσκησης παρακολούθησης υποδεικνύουν την παρουσία 8-15 τίγρεων σε αυτό το τοπίο. Εκτός από τις τίγρεις, αρκετά δυσνόητα είδη έχουν επίσης τεκμηριωθεί φωτογραφικά. Εκτός από την παρακολούθηση τίγρεων, χρησιμοποιούμε επίσης QGIS για δραστηριότητες όπως ο σχεδιασμός έργων διαχείρισης ενδιαιτήματος, η αναθεώρηση προγραμμάτων περιπολίας και ο σχεδιασμός χαρτών για επισκέπτες. Το φιλικό προς τον χρήστη περιβάλλον, τα πλούσια χαρακτηριστικά, η εις βάθος τεκμηρίωση, η διαδικτυακή υποστήριξη και η φιλοσοφία δωρεάν/ανοιχτού κώδικα είναι οι λίγες ποιότητες του QGIS που μας έκαναν να το επιλέξουμε έναντι άλλων ιδιόκτητων λογισμικών. Πιστεύουμε ότι το QGIS έχει μεγάλο δυναμικό για την ενδυνάμωση ατόμων/ιδρυμάτων που ασχολούνται με τη διατήρηση απειλούμενης άγριας ζωής στον αναπτυσσόμενο κόσμο προσφέροντας τεχνολογία GIS με μικρό ή μηδενικό κόστος.
 ## Συντάκτης
 <figure>
 <img src="../images/india_assamaut.png" class="align-left" height="200" alt="india_assamaut.png" />
 <figcaption>Rajendra Garawad</figcaption>
 </figure>
 
-This article was contributed by Rajendra G. Garawad in March 2013. He is the Field Director of Nameri Tiger Reserve, Assam, India. He holds Master Degrees in Forestry Science and Conservation & Land Management.
+Αυτό το άρθρο συνεισφέρθηκε από τον Rajendra G. Garawad τον Μάρτιο του 2013. Είναι ο Διευθυντής Πεδίου του Καταφυγίου Τίγρεων Nameri, Assam, Ινδία. Διαθέτει μεταπτυχιακά διπλώματα στην Επιστήμη Δασολογίας και Διατήρηση & Διαχείριση Γης.
 
 {{<content-end >}}

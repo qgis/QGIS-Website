@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2017-04-04'
-description: In February this year, we put out a call for applications for the second
-  (yay!) round of the QGIS grant…
+description: Τον Φεβρουάριο φέτος, δημοσιεύσαμε μια πρόσκληση για αιτήσεις για τον
+  δεύτερο (ζήτω!) γύρο των επιχορηγήσεων QGIS…
 externalLink: https://blog.qgis.org/2017/04/04/update-on-the-qgis-grant-applications/
-title: Update on the QGIS Grant Applications
+title: Ενημέρωση για τις Αιτήσεις Επιχορήγησης QGIS
 
 ---

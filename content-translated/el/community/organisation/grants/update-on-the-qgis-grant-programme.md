@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2016-09-25'
-description: At the beginning of August this year, we put out a call for applications
-  in our newly launched grant programme.…
+description: Στις αρχές Αυγούστου φέτος, δημοσιεύσαμε μια πρόσκληση για αιτήσεις στο
+  νεοσύστατο πρόγραμμα επιχορηγήσεών μας.…
 externalLink: https://blog.qgis.org/2016/09/25/update-on-the-qgis-grant-programme/
-title: Update on the QGIS Grant Programme
+title: Ενημέρωση για το Πρόγραμμα Επιχορηγήσεων QGIS
 
 ---

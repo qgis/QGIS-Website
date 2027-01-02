@@ -7,53 +7,53 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/mexico_jalisco1.jpg
-title: Working with QGIS in a spatial data infrastructure of Jalisco in Mexico
+title: Εργασία με QGIS σε μια υποδομή χωρικών δεδομένων του Jalisco στο Μεξικό
 type: case-study
 
 ---
 {{<content-start >}}
-# Working with QGIS in a spatial data infrastructure of Jalisco in Mexico
+# Εργασία με QGIS σε μια υποδομή χωρικών δεδομένων του Jalisco στο Μεξικό
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2010</span>
+  <span>01 Ιουλίου 2010</span>
 </p>
 
-The Instituto de Información Territorial del Estado de Jalisco is a government organization which was founded in 1998 to share geographical information between the government agencies of Jalisco in México.
+Το Instituto de Información Territorial del Estado de Jalisco είναι ένας κυβερνητικός οργανισμός που ιδρύθηκε το 1998 για την κοινοποίηση γεωγραφικών πληροφοριών μεταξύ των κυβερνητικών υπηρεσιών του Jalisco στο Μεξικό.
 
 <figure>
 <img src="../images/mexico_jalisco1.jpg" class="align-right" alt="mexico_jalisco1.jpg" />
-<figcaption>Exploring the data with its online viewer</figcaption>
+<figcaption>Εξερεύνηση των δεδομένων με τον διαδικτυακό του προβολέα</figcaption>
 </figure>
 
-Within the years, the institution has gathered loads of information in several formats such as SHP, DWG, DXF, GeoTIFF and ECW, among others. So, what we wanted was to have all this information available, organized and in a common format with the purpose of being able to provide and display it over the Internet.
+Με τα χρόνια, το ίδρυμα έχει συγκεντρώσει πλήθος πληροφοριών σε διάφορες μορφές όπως SHP, DWG, DXF, GeoTIFF και ECW, μεταξύ άλλων. Έτσι, αυτό που θέλαμε ήταν να έχουμε όλες αυτές τις πληροφορίες διαθέσιμες, οργανωμένες και σε κοινή μορφή με σκοπό να μπορούμε να τις παρέχουμε και να τις προβάλλουμε μέσω του Διαδικτύου.
 
 <figure>
 <img src="../images/mexico_jalisco2.jpg" class="align-right" alt="mexico_jalisco2.jpg" />
-<figcaption>Connecting to the Spatial Data Infrastructure with WMS</figcaption>
+<figcaption>Σύνδεση με την Υποδομή Χωρικών Δεδομένων με WMS</figcaption>
 </figure>
 
-That\'s how it was developed the Sistema de Información Territorial Estatal en Línea, with the main target to build a spatial data infrastructure which allows our government agencies to share this kind of information to be included in their own projects as health, security or mobility.
-## Decision for QGIS
-I decided to use Mapserver and PostgreSQL with PostGIS extension to be able to deliver our satellite imagery, orthopothos, digital elevation models and vector information with Web Map Services, thinking that any application will consume our services. But the problem was that many of the commercial and free applications don't work with OGC standards, specially with WFS. After exploring many geographic information systems, I realized that QGIS was the only one which can connect to WMS, WCS and WFS successfully.
-## What we use QGIS for
-Internally, we use QGIS to check the raster and vector data of the agencies before publishing it, and after its integration, we used it again to test the Web services that we've created. Also, we have done many spatial analysis with QGIS pulling the data directly from our PostgreSQL spatial database, then, we export the results as shape files.
+Έτσι αναπτύχθηκε το Sistema de Información Territorial Estatal en Línea, με κύριο στόχο την κατασκευή μιας υποδομής χωρικών δεδομένων που επιτρέπει στις κυβερνητικές μας υπηρεσίες να κοινοποιούν αυτού του είδους τις πληροφορίες για να περιλαμβάνονται στα δικά τους έργα όπως υγεία, ασφάλεια ή κινητικότητα.
+## Απόφαση για QGIS
+Αποφάσισα να χρησιμοποιήσω Mapserver και PostgreSQL με επέκταση PostGIS για να μπορώ να παρέχω την δορυφορική μας απεικόνιση, ορθοφωτογραφίες, ψηφιακά μοντέλα υψομέτρου και διανυσματικές πληροφορίες με Web Map Services, σκεπτόμενος ότι οποιαδήποτε εφαρμογή θα καταναλώσει τις υπηρεσίες μας. Αλλά το πρόβλημα ήταν ότι πολλές από τις εμπορικές και δωρεάν εφαρμογές δεν λειτουργούν με τα πρότυπα OGC, ειδικά με WFS. Αφού εξερεύνησα πολλά συστήματα γεωγραφικών πληροφοριών, συνειδητοποίησα ότι το QGIS ήταν το μόνο που μπορεί να συνδεθεί με WMS, WCS και WFS με επιτυχία.
+## Για τι χρησιμοποιούμε το QGIS
+Εσωτερικά, χρησιμοποιούμε το QGIS για να ελέγξουμε τα δεδομένα raster και vector των υπηρεσιών πριν από τη δημοσίευσή τους, και μετά την ενσωμάτωσή τους, το χρησιμοποιήσαμε ξανά για να δοκιμάσουμε τις Web υπηρεσίες που δημιουργήσαμε. Επίσης, έχουμε κάνει πολλές χωρικές αναλύσεις με το QGIS αντλώντας τα δεδομένα απευθείας από τη χωρική μας βάση δεδομένων PostgreSQL, και στη συνέχεια εξάγουμε τα αποτελέσματα ως shape files.
 
 <figure>
 <img src="../images/mexico_jalisco3.jpg" class="align-right" alt="mexico_jalisco3.jpg" />
-<figcaption>Connecting to the Spatial Data Infrastructure with WFS</figcaption>
+<figcaption>Σύνδεση με την Υποδομή Χωρικών Δεδομένων με WFS</figcaption>
 </figure>
 
-We're encouraging our users to download QGIS and link directly with our Sistema de Información Territorial Estatal en Línea, mainly because it fully supports OGC standards and has many interesting features like geoprocessing tools, which allow them to make analysis of their interest, and all this absolutely for free.
-## Conclusion
-This project understood as the technological component of a Spatial Data Infrastructure, has been considered as a PostGIS case study, and I have to say that working with open source in all of our system's cycle, has been satisfactory and trustworthy, the best choice that we have found to share our geographic information.
+Ενθαρρύνουμε τους χρήστες μας να κατεβάσουν το QGIS και να συνδεθούν απευθείας με το Sistema de Información Territorial Estatal en Línea, κυρίως επειδή υποστηρίζει πλήρως τα πρότυπα OGC και διαθέτει πολλά ενδιαφέροντα χαρακτηριστικά όπως εργαλεία γεωεπεξεργασίας, που τους επιτρέπουν να κάνουν αναλύσεις του ενδιαφέροντός τους, και όλα αυτά απολύτως δωρεάν.
+## Συμπέρασμα
+Αυτό το έργο, νοούμενο ως το τεχνολογικό συστατικό μιας Υποδομής Χωρικών Δεδομένων, έχει θεωρηθεί ως μελέτη περίπτωσης PostGIS, και πρέπει να πω ότι η εργασία με ανοικτό κώδικα σε όλο τον κύκλο του συστήματός μας, ήταν ικανοποιητική και αξιόπιστη, η καλύτερη επιλογή που βρήκαμε για να κοινοποιήσουμε τις γεωγραφικές μας πληροφορίες.
 ## Συντάκτης
 <figure>
 <img src="../images/mexico_jaliscoaut.jpg" class="align-left" height="200" alt="mexico_jaliscoaut.jpg" />
 <figcaption>Carlos Ruiz</figcaption>
 </figure>
 
-This article was contributed in July 2010 by IC Carlos Ruiz. He works as project\'s coordinator at the Instituto de Información Territorial del Estado de Jalisco, Mexico.
+Το άρθρο αυτό συνεισφέρθηκε τον Ιούλιο του 2010 από τον IC Carlos Ruiz. Εργάζεται ως συντονιστής έργου στο Instituto de Información Territorial del Estado de Jalisco, Μεξικό.
 
 {{<content-end >}}

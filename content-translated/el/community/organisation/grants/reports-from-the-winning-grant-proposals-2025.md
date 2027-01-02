@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2026-03-15'
-description: With the QGIS Grant Programme 2025, we were able to support 6 enhancement
-  proposals that improve the QGIS project. The…
+description: Με το Πρόγραμμα Επιχορηγήσεων QGIS 2025, καταφέραμε να υποστηρίξουμε
+  6 προτάσεις βελτίωσης που βελτιώνουν το έργο QGIS. Οι…
 externalLink: https://blog.qgis.org/2026/03/15/reports-from-the-winning-grant-proposals-2025/
-title: Reports from the winning grant proposals 2025
+title: Αναφορές από τις νικήτριες προτάσεις επιχορήγησης 2025
 
 ---

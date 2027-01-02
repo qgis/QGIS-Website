@@ -4,127 +4,127 @@ draft: false
 releaseDate: '2014-06-27'
 section: έργο
 sidebar: true
-title: Changelog for QGIS 2.4
+title: Ιστορικό αλλαγών για το QGIS 2.4
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.4{#changelog24 }
-Release date: 2014-06-27
+# Ιστορικό αλλαγών για το QGIS 2.4{#changelog24 }
+Ημερομηνία έκδοσης: 2014-06-27
 
-Change log for the next release of QGIS 2.4.0. The emphasis on this release has been very much on polish and performance - we have added many new features, tweaks and enhancements to make the user interface more consistent and professional looking (and hopefully easier to use). The composer (used for creating print ready maps) has had a lot of work done to it to make it a more viable platform for creating great cartographic outputs.
+Καταγραφή αλλαγών για την επόμενη έκδοση του QGIS 2.4.0. Η έμφαση σε αυτή την έκδοση δόθηκε πολύ στην τελειοποίηση και την απόδοση - προσθέσαμε πολλές νέες δυνατότητες, βελτιώσεις και ενισχύσεις για να κάνουμε το περιβάλλον χρήστη πιο συνεπές και επαγγελματικό (και ελπίζουμε ευκολότερο στη χρήση). Ο συνθέτης (που χρησιμοποιείται για τη δημιουργία έτοιμων προς εκτύπωση χαρτών) έχει δεχθεί πολλή δουλειά ώστε να αποτελέσει μια πιο βιώσιμη πλατφόρμα για τη δημιουργία εξαιρετικών χαρτογραφικών εξόδων.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org).
+Όποτε προστίθενται νέες δυνατότητες σε ένα λογισμικό εισάγουν την πιθανότητα νέων σφαλμάτων - εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα με αυτή την έκδοση, παρακαλούμε υποβάλετε ένα ticket [στο QGIS Bug Tracker](http://hub.qgis.org).
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Θα θέλαμε να ευχαριστήσουμε τους προγραμματιστές, τους τεκμηριωτές, τους δοκιμαστές και όλους τους πολλούς ανθρώπους εκεί έξω που προσφέρουν εθελοντικά τον χρόνο και την προσπάθειά τους (ή χρηματοδοτούν ανθρώπους για να το κάνουν).
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Από την κοινότητα του QGIS ελπίζουμε να απολαύσετε αυτή την έκδοση! Αν θέλετε να δωρίσετε χρόνο, χρήμα ή να εμπλακείτε αλλιώς κάνοντας το QGIS πιο καταπληκτικό, παρακαλούμε περάστε από το [qgis.org](https://qgis.org) και βοηθήστε!
 
-Finally we would like to thank our official sponsors for the invaluable financial support they provide to this project:
-- GOLD Sponsor: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [G.A.I.A. mbH, Germany](http://www.gaia-mbh.de/)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [www.openrunner.com, France](http://www.openrunner.com)
-- BRONZE Sponsor: [www.eschenlaub.de, Germany](http://www.eschenlaub.de)
+Τέλος θα θέλαμε να ευχαριστήσουμε τους επίσημους χορηγούς μας για την ανεκτίμητη οικονομική υποστήριξη που παρέχουν σε αυτό το έργο:
+- Χορηγός GOLD: [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
+- Χορηγός SILVER: [G.A.I.A. mbH, Germany](http://www.gaia-mbh.de/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.molitec.it, Italy](http://www.molitec.it/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.argusoft.de, Germany](http://www.argusoft.de)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.openrunner.com, France](http://www.openrunner.com)
+- Χορηγός BRONZE: [www.eschenlaub.de, Germany](http://www.eschenlaub.de)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
+Μια τρέχουσα λίστα δωρητών που έχουν κάνει μικρές και μεγάλες οικονομικές συνεισφορές στο έργο είναι διαθέσιμη στη [λίστα δωρητών](https://qgis.org/en/site/about/sponsorship.html#list-of-donors).
 
-If you would like to make a donation or sponsor our project, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. QGIS is Free software and you are under no obligation to do so. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Αν θέλετε να κάνετε μια δωρεά ή να χορηγήσετε το έργο μας, επισκεφθείτε [τη σελίδα χορηγίας μας](https://qgis.org/en/site/about/sponsorship.html#sponsorship) για λεπτομέρειες. Το QGIS είναι ελεύθερο λογισμικό και δεν έχετε καμία υποχρέωση να το κάνετε. Η χορηγία του QGIS μας βοηθά να χρηματοδοτούμε τις εξαμηνιαίες συναντήσεις προγραμματιστών, να συντηρούμε την υποδομή του έργου και να χρηματοδοτούμε τις προσπάθειες διόρθωσης σφαλμάτων.
 
 {{<table-of-contents >}}
 ## Γενικά
-### Feature: Generate band name with NetCDF EXTRA_DIM
-The NetCDF provided extra dimensional information. This information provides metadata on each band. These metadata can be used to explain the name of each band. For example, the bands of a NetCDF file represents the temperature at a given depth. For the user, it is easier to select a band with depth information, rather than only the band number.
+### Δυνατότητα: Δημιουργία ονόματος ζώνης με NetCDF EXTRA_DIM
+Το NetCDF παρείχε πρόσθετες πληροφορίες διαστάσεων. Αυτές οι πληροφορίες παρέχουν μεταδεδομένα για κάθε ζώνη. Αυτά τα μεταδεδομένα μπορούν να χρησιμοποιηθούν για να εξηγήσουν το όνομα κάθε ζώνης. Για παράδειγμα, οι ζώνες ενός αρχείου NetCDF αναπαριστούν τη θερμοκρασία σε ένα δεδομένο βάθος. Για τον χρήστη, είναι ευκολότερο να επιλέξει μια ζώνη με πληροφορίες βάθους αντί μόνο τον αριθμό ζώνης.
 
-![image1](images/entries/becafd815f152b53503b33048beb8bc95cdfdaf6.webp)
-### Feature: Applying scale and offset to raster data
-In some raster datasources, data are stored as interger with a scale and an offset in the metadata. The scale and offset can be used to get the right data. QGIS applies its to raster data to provider to users right information for legend, histogram and identify.
+![εικόνα1](images/entries/becafd815f152b53503b33048beb8bc95cdfdaf6.webp)
+### Δυνατότητα: Εφαρμογή κλίμακας και offset στα δεδομένα raster
+Σε ορισμένες πηγές δεδομένων raster, τα δεδομένα αποθηκεύονται ως ακέραιοι με μια κλίμακα και ένα offset στα μεταδεδομένα. Η κλίμακα και το offset μπορούν να χρησιμοποιηθούν για τη λήψη των σωστών δεδομένων. Το QGIS τα εφαρμόζει στα δεδομένα raster ώστε να παρέχει στους χρήστες σωστές πληροφορίες για υπόμνημα, ιστόγραμμα και ταυτοποίηση.
 
-![image2](images/entries/9ec1681e4318f92a886405cf8215ec98068cf8ba.webp)
-### Feature: Quick field field calc bar in attribute table
-We have a great new feature for those working with calculated fields in vector attribute tables. The new quick calculation bar lets you update the values in a column in the attribute table quickly and easily.
+![εικόνα2](images/entries/9ec1681e4318f92a886405cf8215ec98068cf8ba.webp)
+### Δυνατότητα: Γρήγορη γραμμή υπολογισμού πεδίου στον πίνακα χαρακτηριστικών
+Έχουμε μια εξαιρετική νέα δυνατότητα για όσους εργάζονται με υπολογιζόμενα πεδία σε πίνακες χαρακτηριστικών διανυσματικών στρωμάτων. Η νέα γραμμή γρήγορου υπολογισμού σας επιτρέπει να ενημερώνετε τις τιμές σε μια στήλη του πίνακα χαρακτηριστικών γρήγορα και εύκολα.
 
-![image3](images/entries/386f372e4b7be45426a62005813c8d58a9a2cb43.webp)
-### Feature: Colour preview modes in composer and map canvas
-A really innovative feature that has been added to 2.4 is support for grayscale and colour blindness previews. This allows you to visualise how people with colour blindness will perceive your cartography and map layout, or how your map will look if it\'s printed in grayscale. You can read more about this new feature [here](http://nyalldawson.net/2014/05/colour-blindness-and-grayscale-previews-in-qgis-2-4/).
+![εικόνα3](images/entries/386f372e4b7be45426a62005813c8d58a9a2cb43.webp)
+### Δυνατότητα: Λειτουργίες προεπισκόπησης χρώματος στον συνθέτη και τον καμβά χάρτη
+Μια πραγματικά καινοτόμα δυνατότητα που προστέθηκε στην έκδοση 2.4 είναι η υποστήριξη προεπισκοπήσεων σε κλίμακα του γκρι και αχρωματοψίας. Αυτό σας επιτρέπει να οπτικοποιήσετε πώς θα αντιλαμβάνονται οι άνθρωποι με αχρωματοψία την χαρτογραφία και τη διάταξη του χάρτη σας, ή πώς θα φαίνεται ο χάρτης σας αν εκτυπωθεί\' σε κλίμακα του γκρι. Μπορείτε να διαβάσετε περισσότερα για αυτή τη νέα δυνατότητα [εδώ](http://nyalldawson.net/2014/05/colour-blindness-and-grayscale-previews-in-qgis-2-4/).
 
 ![image4](images/entries/d3d6193f1a37c8201c9be786ef798c5419eb4c79.webp)
-### Feature: QLR QGIS Layer files
-Added support for QGIS Layer Definition files or simply QLR (see <http://nathanw.net/2014/03/12/qgis-qlr/>). QLR file is a file that points to the data, contains all the styling, and other information. You can then just add this file and it will do all the other magic for you. QLR makes it easy to add same layer to multiple map documents, inheriting all of the properties which have been set and works with any layer supported in QGIS, expect special plugin layers.
-### Feature: New expression functions
-We have some new functions available in the expression builder.
-- bounding box (bounds)
-- bounding box width & height (bounds_width/bounds_height)
-- min/max x/y coordinates (xmin/xmax/ymin/ymax)
-- new wordwrap function that returns a string wrapped to a maximum/minimum number of characters
+### Δυνατότητα: Αρχεία επιπέδων QLR του QGIS
+Προστέθηκε υποστήριξη για αρχεία ορισμού επιπέδων QGIS ή απλά QLR (δείτε <http://nathanw.net/2014/03/12/qgis-qlr/>). Το αρχείο QLR είναι ένα αρχείο που δείχνει στα δεδομένα, περιέχει όλη τη μορφοποίηση και άλλες πληροφορίες. Στη συνέχεια μπορείτε απλά να προσθέσετε αυτό το αρχείο και θα κάνει όλα τα υπόλοιπα «μαγικά» για εσάς. Το QLR διευκολύνει την προσθήκη του ίδιου επιπέδου σε πολλαπλά έγγραφα χαρτών, κληρονομώντας όλες τις ιδιότητες που έχουν οριστεί, και λειτουργεί με οποιοδήποτε επίπεδο υποστηρίζεται στο QGIS, εκτός από ειδικά επίπεδα προσθέτων.
+### Δυνατότητα: Νέες συναρτήσεις εκφράσεων
+Υπάρχουν μερικές νέες συναρτήσεις διαθέσιμες στον συντάκτη εκφράσεων.
+- οριοθετικό πλαίσιο (bounds)
+- πλάτος & ύψος οριοθετικού πλαισίου (bounds_width/bounds_height)
+- ελάχιστες/μέγιστες συντεταγμένες x/y (xmin/xmax/ymin/ymax)
+- νέα συνάρτηση wordwrap που επιστρέφει μια συμβολοσειρά αναδιπλωμένη σε μέγιστο/ελάχιστο αριθμό χαρακτήρων
 
 ![image5](images/entries/b8f4b0adf2c8f7ba8303f5aa6df8d2294a0b4c7b.webp)
-### Feature: Copy, paste and drag and drop colours
-You can now copy, paste, drag and drop colours between any colour input widget in QGIS. See this [article](http://nyalldawson.net/2014/05/colour-shortcuts-in-qgis-2-4/) for more information on how this new feature works. Hex color codes and rgb strings can also be pasted on to colour buttons to allow importing colours from outside of QGIS.
+### Δυνατότητα: Αντιγραφή, επικόλληση και μεταφορά με απόθεση χρωμάτων
+Τώρα μπορείτε να αντιγράφετε, να επικολλάτε και να μεταφέρετε με απόθεση χρώματα μεταξύ οποιουδήποτε widget εισαγωγής χρώματος στο QGIS. Δείτε αυτό το [άρθρο](http://nyalldawson.net/2014/05/colour-shortcuts-in-qgis-2-4/) για περισσότερες πληροφορίες σχετικά με τον τρόπο λειτουργίας αυτής της νέας δυνατότητας. Οι δεκαεξαδικοί κωδικοί χρώματος και οι συμβολοσειρές rgb μπορούν επίσης να επικολληθούν σε κουμπιά χρώματος, επιτρέποντας την εισαγωγή χρωμάτων από εκτός QGIS.
 
 ![image6](images/entries/d2e1cdce5ed643c88f1630fa36b667e53ec8e4de.webp)
-### Feature: Multi-threaded rendering
-This is one feature we simply cannot do justice to with a screenshot -QGIS now supports multi-threaded rendering! What this means is that when drawing the map, QGIS will split the drawing work between all of the cores in your CPU, making the process more efficient and responsive. By **responsive** we mean that you no longer need to wait for the map view to update before you can pan or zoom again. Also the map display updates incrementally allowing you to see if the map is positioned correctly early on in the drawing process. Take a look at [this article](http://www.lutraconsulting.co.uk/casestudies/qgis-multi-threaded-rendering) for a more detailed overview of the multi-threaded rendering system. You will find some options in the QGIS settings dialog that allow you to manage the behaviour of multi-threaded rendering.
+### Δυνατότητα: Απόδοση με πολλαπλά νήματα
+Αυτή είναι μια δυνατότητα που απλά δεν μπορούμε να αποδώσουμε με ένα στιγμιότυπο οθόνης - το QGIS υποστηρίζει τώρα απόδοση με πολλαπλά νήματα! Αυτό σημαίνει ότι κατά τη σχεδίαση του χάρτη, το QGIS θα μοιράσει τη εργασία σχεδίασης μεταξύ όλων των πυρήνων του επεξεργαστή σας, κάνοντας τη διαδικασία πιο αποδοτική και με καλύτερη απόκριση. Με τον όρο **ανταποκρινόμενη** εννοούμε ότι δεν χρειάζεται πλέον να περιμένετε να ενημερωθεί η προβολή του χάρτη πριν μπορέσετε ξανά να μετακινηθείτε ή να κάνετε ζουμ. Επίσης, η προβολή του χάρτη ενημερώνεται σταδιακά, επιτρέποντάς σας να δείτε αν ο χάρτης είναι τοποθετημένος σωστά από νωρίς στη διαδικασία σχεδίασης. Ρίξτε μια ματιά σε [αυτό το άρθρο](http://www.lutraconsulting.co.uk/casestudies/qgis-multi-threaded-rendering) για μια πιο λεπτομερή επισκόπηση του συστήματος απόδοσης πολλαπλών νημάτων. Θα βρείτε μερικές επιλογές στο παράθυρο διαλόγου ρυθμίσεων του QGIS που σας επιτρέπουν να διαχειριστείτε τη συμπεριφορά της απόδοσης πολλαπλών νημάτων.
 
 ![image7](images/entries/ebcacf7c2623f7ea3e87c929d77bfe4113c75549.webp)
-## Labelling
-### Feature: Label features multiple times
-Long lines (such as contour lines or roads) can now be repeatedly labeled at regular intervals. One can choose between mm and map units for specifying the repetition interval. At the time of the release there is still an issue with \"merge connected lines to avoid duplicate\" setting.
+## Ετικετοποίηση
+### Δυνατότητα: Ετικετοποίηση στοιχείων πολλαπλές φορές
+Οι μακριές γραμμές (όπως ισοϋψείς καμπύλες ή δρόμοι) μπορούν τώρα να επισημαίνονται επανειλημμένα σε τακτά διαστήματα. Μπορείτε να επιλέξετε μεταξύ mm και μονάδων χάρτη για τον καθορισμό του διαστήματος επανάληψης. Κατά τη στιγμή της έκδοσης υπάρχει ακόμη ένα πρόβλημα με τη ρύθμιση \"συγχώνευση συνδεδεμένων γραμμών για αποφυγή διπλοτύπων\".
 
 ![image8](images/entries/4b996cdf33f0d18a5266e6b6053ab88d4dca9372.webp)
-## Map Composer
-### Feature: Improvements to composer picture items
-The image item in composer is now \'atlas friendly\' - you can use an **expression to define which image** should be shown for each atlas page. You can also now set the **resize mode** (zoom, clip, stretch etc.) for the image in relation to its frame size and dimensions. You can also specify the placement of the image relative to its frame using the new **placement** item property.
+## Συνθέτης Χαρτών
+### Δυνατότητα: Βελτιώσεις στα στοιχεία εικόνας του συνθέτη
+Το στοιχείο εικόνας στον συνθέτη είναι τώρα \'φιλικό προς το atlas\' - μπορείτε να χρησιμοποιήσετε μια **έκφραση για να ορίσετε ποια εικόνα** θα εμφανίζεται για κάθε σελίδα του atlas. Μπορείτε επίσης τώρα να ορίσετε τη **λειτουργία αλλαγής μεγέθους** (ζουμ, περικοπή, τέντωμα κ.λπ.) για την εικόνα σε σχέση με το μέγεθος και τις διαστάσεις του πλαισίου της. Μπορείτε επίσης να καθορίσετε την τοποθέτηση της εικόνας σε σχέση με το πλαίσιο χρησιμοποιώντας τη νέα ιδιότητα στοιχείου **τοποθέτηση**.
 
 ![image9](images/entries/59c029be33ba4cbdf7fb48879350e699cf5f9897.webp)
-### Feature: Predefined scales mode for atlas maps
-When working with atlas map items, you can now specify a predefined scale mode for the map. It will use the best fitting option from the list of predefined scales in you your project properties settings (see Project -\> Project Properties -\> General -\> Project Scales to configure these predefined scales).
+### Δυνατότητα: Λειτουργία προκαθορισμένων κλιμάκων για χάρτες atlas
+Όταν εργάζεστε με στοιχεία χαρτών atlas, μπορείτε τώρα να καθορίσετε μια λειτουργία προκαθορισμένης κλίμακας για τον χάρτη. Θα χρησιμοποιηθεί η καλύτερα ταιριαστή επιλογή από τη λίστα προκαθορισμένων κλιμάκων στις ρυθμίσεις ιδιοτήτων του έργου σας (δείτε Έργο -\> Ιδιότητες έργου -\> Γενικά -\> Κλίμακες έργου για να διαμορφώσετε αυτές τις προκαθορισμένες κλίμακες).
 
 ![image10](images/entries/45aa708b7c1ba7dd42bd71e3ee293349262853f7.webp)
-### Feature: Improved attribute tables in composer
-We have made a number of improvements to the ability to display tables in your composer layouts:
-- Support has been added for reordering columns within a table
-- Added support for expression based columns
-- You can now set the alignment of individual table columns, and also specify the alignment for the table\'s header cells
-- Table contents can be filtered by an expression
+### Δυνατότητα: Βελτιωμένοι πίνακες χαρακτηριστικών στον συνθέτη
+Κάναμε μια σειρά βελτιώσεων στη δυνατότητα εμφάνισης πινάκων στις διατάξεις του συνθέτη σας:
+- Προστέθηκε υποστήριξη για αναδιάταξη στηλών εντός ενός πίνακα
+- Προστέθηκε υποστήριξη για στήλες βασισμένες σε εκφράσεις
+- Τώρα μπορείτε να ορίσετε τη στοίχιση μεμονωμένων στηλών του πίνακα, και επίσης να καθορίσετε τη στοίχιση για τα κελιά κεφαλίδας του\' πίνακα
+- Τα περιεχόμενα του πίνακα μπορούν να φιλτραριστούν με μια έκφραση
 
 ![image11](images/entries/e39937a4b6533c14856b12d4a1064425eac52a31.webp)
-### Feature: General composer improvements
-There are a number of additions to the map composer to make life easier while working in map composition mode:
-- Added button to view current map item extent in main map canvas
-- Ability to export SVG images from composer with layers
-- Set line join and cap style for scalebars
-- Support for setting the line join style for item frames
+### Δυνατότητα: Γενικές βελτιώσεις του συνθέτη
+Υπάρχουν αρκετές προσθήκες στον συνθέτη χαρτών για να διευκολυνθεί η εργασία σας σε λειτουργία σύνθεσης χαρτών:
+- Προστέθηκε κουμπί για προβολή της τρέχουσας έκτασης του στοιχείου χάρτη στον κύριο καμβά χάρτη
+- Δυνατότητα εξαγωγής εικόνων SVG από τον συνθέτη με επίπεδα
+- Ορισμός στυλ ένωσης και άκρου γραμμής για γραμμές κλίμακας
+- Υποστήριξη για τον ορισμό του στυλ ένωσης γραμμών για πλαίσια στοιχείων
 
 ![image12](images/entries/cff24f3259e286e405ca13c94fcf5e19dbe98c64.webp)
-### Feature: Improvements to HTML frames
-HTML Frames in the composer have been improved. There is a new **add frame** button which can be used to manually create multiple linked frames. We have also improved our page break logic making it less likely that you will get page breaks that cut through the middle of lines of text when paginating HTML frames.
+### Δυνατότητα: Βελτιώσεις σε πλαίσια HTML
+Τα πλαίσια HTML στον συνθέτη έχουν βελτιωθεί. Υπάρχει ένα νέο κουμπί **προσθήκη πλαισίου** που μπορεί να χρησιμοποιηθεί για τη χειροκίνητη δημιουργία πολλαπλών συνδεδεμένων πλαισίων. Βελτιώσαμε επίσης τη λογική αλλαγής σελίδας, καθιστώντας λιγότερο πιθανό να προκύψουν αλλαγές σελίδας που κόβουν στη μέση γραμμές κειμένου κατά τη σελιδοποίηση πλαισίων HTML.
 
 ![image13](images/entries/792d6c3cfc682d2132caec8b6be0ce30c855e39f.webp)
 ## Πρόσθετα
-### Feature: MetaSearch Catalogue Client Plugin
-MetaSearch is a QGIS plugin to interact with metadata catalogue services, supporting the OGC Catalogue Service for the Web (CSW) standard. This plugin provides an easy and intuitive approach and user-friendly interface to searching metadata catalogues within QGIS and now ships by default with the QGIS core product.
+### Δυνατότητα: Πρόσθετο πελάτη καταλόγου MetaSearch
+Το MetaSearch είναι ένα πρόσθετο του QGIS για αλληλεπίδραση με υπηρεσίες καταλόγου μεταδεδομένων, υποστηρίζοντας το πρότυπο OGC Catalogue Service for the Web (CSW). Αυτό το πρόσθετο παρέχει μια εύκολη και διαισθητική προσέγγιση και μια φιλική προς τον χρήστη διεπαφή για την αναζήτηση καταλόγων μεταδεδομένων εντός του QGIS και πλέον περιλαμβάνεται από προεπιλογή στο βασικό προϊόν του QGIS.
 
 ![image14](images/entries/a80155cfd652a9e83c5f2564e371357a92ae115f.webp)
 ## Σύμβολα
-### Feature: Shapeburst fill style
-We have a great new render in QGIS 2.4. The shapeburst renderer will allow you to fill polygons with a gradient extending from the line edge towards the polygon interior. You can read more about **shapeburst** [here](http://nyalldawson.net/2014/06/shapeburst-fill-styles-in-qgis-2-4/?utm_source=rss&utm_medium=rss&utm_campaign=shapeburst-fill-styles-in-qgis-2-4).
+### Δυνατότητα: Στυλ γέμισματος Shapeburst
+Έχουμε μια νέα εξαιρετική απόδοση στο QGIS 2.4. Ο αποδότης shapeburst θα σας επιτρέψει να γεμίσετε πολύγωνα με μια διαβάθμιση που εκτείνεται από την άκρη της γραμμής προς το εσωτερικό του πολυγώνου. Μπορείτε να διαβάσετε περισσότερα για το **shapeburst** [εδώ](http://nyalldawson.net/2014/06/shapeburst-fill-styles-in-qgis-2-4/?utm_source=rss&utm_medium=rss&utm_campaign=shapeburst-fill-styles-in-qgis-2-4).
 
 ![image15](images/entries/1d85daf70119e7a58d5ef18ae5a0ac2daf18ff4f.webp)
-### Feature: Option to shift marker line placement
-When using a marker line along a line or polygon edge, you can now specify an **offset** so that the marker line starts a set distance from the beginning of the line. If a marker line is set to \"first vertex\" or \"last vertex\" mode, than this offset will control how far along the line from the vertex the marker is placed.
+### Δυνατότητα: Επιλογή μετατόπισης της τοποθέτησης γραμμής δεικτών
+Όταν χρησιμοποιείτε μια γραμμή δεικτών κατά μήκος μιας γραμμής ή μιας ακμής πολυγώνου, μπορείτε τώρα να καθορίσετε μια **μετατόπιση** ώστε η γραμμή δεικτών να ξεκινά σε καθορισμένη απόσταση από την αρχή της γραμμής. Εάν μια γραμμή δεικτών έχει οριστεί σε λειτουργία \"πρώτη κορυφή\" ή \"τελευταία κορυφή\", τότε αυτή η μετατόπιση θα ελέγχει πόσο μακριά κατά μήκος της γραμμής από την κορυφή τοποθετείται ο δείκτης.
 
 ![image16](images/entries/884f1735cee30abc7024f6fc21756b8609770173.webp)
-### Feature: New Inverted Polygon renderer
-A new renderer has been added for polygon features, allowing you to style everything **outside** your polygons. This can be useful for highlighting areas, or for creating cartographic masks. When used with new shapeburst style, you can now produce output as shown in the image for this entry.
+### Δυνατότητα: Νέος αποδότης ανεστραμμένων πολυγώνων
+Ένας νέος αποδότης έχει προστεθεί για πολυγωνικά στοιχεία, επιτρέποντάς σας να διαμορφώσετε τα πάντα **εκτός** των πολυγώνων σας. Αυτό μπορεί να είναι χρήσιμο για την επισήμανση περιοχών, ή για τη δημιουργία χαρτογραφικών μασκών. Όταν χρησιμοποιείται με το νέο στυλ shapeburst, μπορείτε τώρα να παράγετε έξοδο όπως φαίνεται στην εικόνα αυτής της καταχώρησης.
 
-**Note:** The new version of plugin mask helps to easily create mask layers from the current selection, label features only in those areas, and generate an automatic mask in Atlas map generation.
+**Σημείωση:** Η νέα έκδοση του προσθέτου mask βοηθά στην εύκολη δημιουργία επιπέδων μάσκας από την τρέχουσα επιλογή, στην επισήμανση στοιχείων μόνο σε αυτές τις περιοχές, και στη δημιουργία αυτόματης μάσκας κατά τη δημιουργία χαρτών Atlas.
 
 ![image17](images/entries/b58dd06d363524d112de7a40748f599730c4276e.webp)
-### Feature: Saving and recovering styles with Spatialite layers
-In the previous version was possible to save style with postgres layers, now will be possible for Spatialite layers too. This functions allow to embed different styles inside a spatialite container simplifying sharing data and their presentation. A video tutorial of this funcionality can be found here <http://pvanb.wordpress.com/2014/05/15/saving-layer-styles-to-your-spatialite-database/>
+### Δυνατότητα: Αποθήκευση και ανάκτηση στυλ με επίπεδα Spatialite
+Στην προηγούμενη έκδοση ήταν δυνατό να αποθηκευτεί στυλ με επίπεδα postgres, τώρα θα είναι δυνατό και για επίπεδα Spatialite. Αυτές οι συναρτήσεις επιτρέπουν την ενσωμάτωση διαφορετικών στυλ μέσα σε ένα δοχείο spatialite απλοποιώντας την κοινή χρήση δεδομένων και της παρουσίασής τους. Ένα βίντεο με οδηγό για αυτή τη λειτουργικότητα μπορεί να βρεθεί εδώ <http://pvanb.wordpress.com/2014/05/15/saving-layer-styles-to-your-spatialite-database/>
 
 ![image18](images/entries/b52c9d3fab8a6281c0e8869702328521a2445994.webp)
 

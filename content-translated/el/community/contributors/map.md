@@ -3,7 +3,7 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Explore our global community of QGIS individual contributors
+subtitle: Εξερευνήστε την παγκόσμια κοινότητα των μεμονωμένων συνεισφερόντων του QGIS
 title: Χάρτης συνεισφερόντων
 type: page
 
@@ -11,19 +11,19 @@ type: page
 {{<content-start >}}
 
 {{<contributors-map >}}
-## About This Map
-This interactive map displays the geographic distribution of QGIS contributors around the world. Each marker represents a contributor, with the size indicating their level of contribution to the project.
+## Σχετικά με αυτόν τον Χάρτη
+Αυτός ο διαδραστικός χάρτης εμφανίζει τη γεωγραφική κατανομή των συνεισφερόντων του QGIS σε όλο τον κόσμο. Κάθε δείκτης αντιπροσωπεύει έναν συνεισφέροντα, με το μέγεθός του να υποδηλώνει το επίπεδο συνεισφοράς του στο έργο.
 ### Αντικείμενα
-- **3D Globe View**: An animated, rotating globe that gradually reveals contributors
-- **Interactive Markers**: Click on any contributor to see detailed contribution statistics
-- **Contribution Categories**: View contributions broken down by thematic areas (Core, Documentation, Websites)
+- **Προβολή 3D Υδρογείου**: Ένα κινούμενο, περιστρεφόμενο υδρόγειο που αποκαλύπτει σταδιακά τους συνεισφέροντες
+- **Διαδραστικοί Δείκτες**: Κάντε κλικ σε οποιονδήποτε συνεισφέροντα για να δείτε λεπτομερή στατιστικά στοιχεία συνεισφοράς
+- **Κατηγορίες Συνεισφοράς**: Δείτε τις συνεισφορές κατανεμημένες ανά θεματικές περιοχές (Core, Documentation, Websites)
 
 ### Πηγή δεδομένων
-Contributor data is automatically generated from GitHub repositories and includes contributions to:
+Τα δεδομένα των συνεισφερόντων δημιουργούνται αυτόματα από τα αποθετήρια του GitHub και περιλαμβάνουν συνεισφορές σε:
 - QGIS Core
 - Τεκμηρίωση QGIS
-- QGIS Websites and related projects
+- QGIS Websites και σχετικά έργα
 
-*Note: Only contributors with publicly available location data are shown on the map.*
+*Σημείωση: Στον χάρτη εμφανίζονται μόνο οι συνεισφέροντες με δημόσια διαθέσιμα δεδομένα τοποθεσίας.*
 
 {{<content-end >}}

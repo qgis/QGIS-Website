@@ -15,7 +15,7 @@ type: page
 
 Στηριζόμαστε σε χορηγίες και δωρεές για το μεγαλύτερο μέρος της χρηματοδότησής μας. Αν επιθυμείτε να μας υποστηρίξετε, οι δωρεές είναι πολύ ευπρόσδεκτες. Οι δωρεές μπορούν να γίνουν με ηλεκτρονική μεταφορά κεφαλαίων, με πιστωτική κάρτα ή μέσω PayPal.
 
-Donations to QGIS might be tax-deductible in some countries. Please refer to your local tax office for details. If you want to tax-deduct as a german company or organization, please donate through the [German QGIS user group](https://qgis.de/doku.php/verein/spenden). They can issue a payment confirmation as a tax-exempt german association.
+Οι δωρεές στο QGIS μπορεί να εκπίπτουν από τον φόρο σε ορισμένες χώρες. Ανατρέξτε στην τοπική σας εφορία για λεπτομέρειες. Εάν θέλετε να κάνετε φορολογική έκπτωση ως γερμανική εταιρεία ή οργανισμός, παρακαλούμε κάντε δωρεά μέσω της [γερμανικής ομάδας χρηστών QGIS](https://qgis.de/doku.php/verein/spenden). Μπορούν να εκδώσουν επιβεβαίωση πληρωμής ως γερμανικό σωματείο απαλλασσόμενο από φόρο.
 
 {{<rich-box-start layoutClass="mt-6" >}}
 
@@ -32,8 +32,8 @@ Donations to QGIS might be tax-deductible in some countries. Please refer to you
 {{<rich-box-start layoutClass="has-right mt-6" mode="html" >}}
 
 {{<rich-content-start themeClass="coloring-2" >}}
-## Stripe Donation
-We use the [stripe.com](https://stripe.com) service to receive credit card donations. Note that the payment fees at Stripe are substantially lower than at Paypal - so we would appreciate it, if you could use Stripe instead of PayPal. No signup needed.
+## Δωρεά μέσω Stripe
+Χρησιμοποιούμε την υπηρεσία [stripe.com](https://stripe.com) για να λαμβάνουμε δωρεές με πιστωτική κάρτα. Λάβετε υπόψη ότι τα τέλη πληρωμής στο Stripe είναι σημαντικά χαμηλότερα από ό,τι στο Paypal - οπότε θα το εκτιμούσαμε εάν μπορούσατε να χρησιμοποιήσετε το Stripe αντί για το PayPal. Δεν απαιτείται εγγραφή.
 
 {{<rich-content-end >}}
 
@@ -49,7 +49,7 @@ We use the [stripe.com](https://stripe.com) service to receive credit card donat
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Δωρεά μέσω Payrexx
-We also use the [payrexx.com](https://payrexx.com) service to receive credit card donations. Note that the payment fees at Payrexx are substantially lower than at Paypal - so we would appreciate it, if you could use [Stripe](#stripe-donation) or Payrexx instead of PayPal. No signup needed.
+Χρησιμοποιούμε επίσης την υπηρεσία [payrexx.com](https://payrexx.com) για να λαμβάνουμε δωρεές με πιστωτική κάρτα. Λάβετε υπόψη ότι τα τέλη πληρωμής στο Payrexx είναι σημαντικά χαμηλότερα από ό,τι στο Paypal - οπότε θα το εκτιμούσαμε εάν μπορούσατε να χρησιμοποιήσετε το [Stripe](#stripe-donation) ή το Payrexx αντί για το PayPal. Δεν απαιτείται εγγραφή.
 
 {{<rich-content-end >}}
 
@@ -65,7 +65,7 @@ We also use the [payrexx.com](https://payrexx.com) service to receive credit car
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Τραπεζικό έμβασμα
-Use the details below to make a donation via international money transfer:
+Χρησιμοποιήστε τα παρακάτω στοιχεία για να κάνετε μια δωρεά μέσω διεθνούς τραπεζικής μεταφοράς:
 
 {{<rich-content-end >}}
 
@@ -73,7 +73,7 @@ Use the details below to make a donation via international money transfer:
 
 {{<pre-block textClasses="donatbox" >}}
 
-Account name: QGIS.ORG Address: Via Geinas 2 CH-7031 Laax BIC/SWIFT: POFICHBEXXX IBAN: CH09 0900 0000 9146 3839 8 Reference: Donation QGIS Currency: EUR Bank name: PostFinance AG Bank address: Mingerstrasse 20 3030 Berne Switzerland VAT-number: CHE-489.853.176
+Όνομα λογαριασμού: QGIS.ORG Διεύθυνση: Via Geinas 2 CH-7031 Laax BIC/SWIFT: POFICHBEXXX IBAN: CH09 0900 0000 9146 3839 8 Αναφορά: Donation QGIS Νόμισμα: EUR Όνομα τράπεζας: PostFinance AG Διεύθυνση τράπεζας: Mingerstrasse 20 3030 Berne Switzerland Αριθμός ΦΠΑ: CHE-489.853.176
 
 {{</pre-block >}}
 
@@ -85,7 +85,7 @@ Account name: QGIS.ORG Address: Via Geinas 2 CH-7031 Laax BIC/SWIFT: POFICHBEXXX
 
 {{<rich-content-start themeClass="coloring-1" >}}
 ## Δωρεά μέσω PayPal
-You can use Paypal to donate using your own credit card (but we prefer to use [Payrexx](#payrexx-donation) for that). The payment is processed by PayPal but you don't need to have a PayPal account or sign-up for one if you are paying by credit card.
+Μπορείτε να χρησιμοποιήσετε το Paypal για να κάνετε δωρεά με τη δική σας πιστωτική κάρτα (αλλά προτιμούμε να χρησιμοποιήσετε το [Payrexx](#payrexx-donation) για αυτό). Η πληρωμή διεκπεραιώνεται από την PayPal αλλά δεν χρειάζεται να έχετε λογαριασμό PayPal ούτε να εγγραφείτε εάν πληρώνετε με πιστωτική κάρτα.
 
 Μπορείτε επίσης να χρησιμοποιήσετε τον δικό σας λογαριασμό Paypal για να κάνετε μια δωρεά.
 
@@ -117,7 +117,7 @@ You can use Paypal to donate using your own credit card (but we prefer to use [P
 #### Συντήρηση Βασικής Υποδομής
 * Ο επίσημος ιστότοπος QGIS.org, ένα κεντρικό σημείο αναφοράς για όλα τα θέματα που αφορούν το QGIS.
 * Το σύστημά μας παρακολούθησης ζητημάτων για την αποτελεσματική αναφορά σφαλμάτων και νέων λειτουργιών.
-* The continuous integration system, ensuring code quality and stability through automated tests.
+* Το σύστημα συνεχούς ενσωμάτωσης, που διασφαλίζει την ποιότητα του κώδικα και τη σταθερότητα μέσω αυτοματοποιημένων δοκιμών.
 
 {{<rich-content-end >}}
 
@@ -129,7 +129,7 @@ You can use Paypal to donate using your own credit card (but we prefer to use [P
 #### Ανάπτυξη Λογισμικού & Διασφάλιση Ποιότητας
 * Συνεχής βελτίωση και πακετάρισμα του QGIS για διάφορα λειτουργικά συστήματα, καθιστώντας το προσβάσιμο σε περισσότερους χρήστες παγκοσμίως.
 * Άμεση αντιμετώπιση σφαλμάτων και άλλων ζητημάτων, βελτιώνοντας την εμπειρία χρήστη.
-* Manage pull requests and conduct thorough code reviews, ensuring the highest standards of software development.
+* Διαχείριση αιτημάτων έλξης (pull requests) και διεξαγωγή ενδελεχών ελέγχων κώδικα, διασφαλίζοντας τα υψηλότερα πρότυπα ανάπτυξης λογισμικού.
 
 {{<rich-content-end >}}
 
@@ -153,7 +153,7 @@ You can use Paypal to donate using your own credit card (but we prefer to use [P
 #### Ενδυνάμωση των εθελοντών μας
 * Καθοδήγηση νέων συνεισφερόντων, καλλιεργώντας μια φιλόξενη και παραγωγική κοινότητα.
 * Μετάφραση του QGIS σε πολλές γλώσσες, καθιστώντας το λογισμικό πραγματικά παγκόσμιο.
-* Running the QGIS grant system, enabling focused work on significant improvements and innovations that are often challenging for volunteers to undertake on their own.
+* Διαχείριση του συστήματος επιχορηγήσεων QGIS, επιτρέποντας στοχευμένη εργασία σε σημαντικές βελτιώσεις και καινοτομίες που συχνά είναι δύσκολο για εθελοντές να αναλάβουν μόνοι τους.
 
 {{<rich-content-end >}}
 
@@ -163,7 +163,7 @@ You can use Paypal to donate using your own credit card (but we prefer to use [P
 
 {{<rich-content-start themeClass="coloring-1" >}}
 #### Προώθηση της Συνεργασίας & της Κοινοποίησης Γνώσης
-* Organizing and supporting contributor meetings and QGIS conferences, essential for knowledge exchange, collaboration, and the collective advancement of the QGIS project.
+* Οργάνωση και υποστήριξη συναντήσεων συντελεστών και συνεδρίων QGIS, απαραίτητων για την ανταλλαγή γνώσεων, τη συνεργασία και τη συλλογική πρόοδο του έργου QGIS.
 
 {{<rich-content-end >}}
 

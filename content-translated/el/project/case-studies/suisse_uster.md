@@ -7,57 +7,57 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/suisse_uster1.png
-title: The use of QGIS in the Geodata Infrastructure of the City of Uster
+title: Η χρήση του QGIS στην Υποδομή Γεωχωρικών Δεδομένων της Πόλης του Uster
 type: case-study
 
 ---
 {{<content-start >}}
-# The use of QGIS in the Geodata Infrastructure of the City of Uster
+# Η χρήση του QGIS στην Υποδομή Γεωχωρικών Δεδομένων της Πόλης του Uster
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>April 01, 2011</span>
+  <span>01 Απριλίου 2011</span>
 </p>
 
-The City of Uster has been using QGIS since 2007. Encouraged by the decision of the Kanton of Solothurn to use QGIS as a Desktop GIS replacement for ArcView, Uster decided to also give it a try. The city joined the effort for the further development of the QGIS application, by suggesting and testing new features and by financially supporting the development. In return Uster receives a rapidly evolving and platform independent Desktop GIS and WebGIS solution backed by a worldwide user and development community.
+Η Πόλη του Uster χρησιμοποιεί το QGIS από το 2007. Ενθαρρυμένη από την απόφαση του καντονιού του Solothurn να χρησιμοποιήσει το QGIS ως αντικαταστάτη του ArcView σε Desktop GIS, η πόλη του Uster αποφάσισε επίσης να το δοκιμάσει. Η πόλη συμμετείχε στην προσπάθεια για την περαιτέρω ανάπτυξη της εφαρμογής QGIS, προτείνοντας και δοκιμάζοντας νέες δυνατότητες και υποστηρίζοντας οικονομικά την ανάπτυξη. Σε αντάλλαγμα, το Uster λαμβάνει μια ταχέως εξελισσόμενη και ανεξάρτητη από πλατφόρμα λύση Desktop GIS και WebGIS, υποστηριζόμενη από μια παγκόσμια κοινότητα χρηστών και προγραμματιστών.
 
 ![](../images/suisse_uster1.png)
 
-Postgis/PostgreSQL is used as a central geodata warehouse. Other databases and data sources are replicated into PostgreSQL at a regular interval, using tools such as OGR and FME. In the beginning QGIS was mainly used as a viewer. The first QGIS user was a farmer who had the task of supervising the declarations made by local farmers for receiving agricultural subsidies. Later, QGIS was also introduced as a data editor and map publishing platform, along with the improvements of the editing tools and the print composer. Together with other Swiss QGIS users (Solothurn, Thun and CDE (University of Berne)) we coordinate and sponsor the improvements of these tools, along with some improvements in data driven symbolization, automated labeling, attribute handling and forms.
+Το Postgis/PostgreSQL χρησιμοποιείται ως κεντρική αποθήκη γεωχωρικών δεδομένων. Άλλες βάσεις δεδομένων και πηγές δεδομένων αντιγράφονται στο PostgreSQL σε τακτά διαστήματα, χρησιμοποιώντας εργαλεία όπως το OGR και το FME. Στην αρχή το QGIS χρησιμοποιούνταν κυρίως ως πρόγραμμα προβολής. Ο πρώτος χρήστης του QGIS ήταν ένας αγρότης που είχε την ευθύνη της επίβλεψης των δηλώσεων που υπέβαλλαν οι τοπικοί αγρότες για τη λήψη αγροτικών επιδοτήσεων. Αργότερα, το QGIS εισήχθη επίσης ως πρόγραμμα επεξεργασίας δεδομένων και πλατφόρμα δημοσίευσης χαρτών, μαζί με τις βελτιώσεις των εργαλείων επεξεργασίας και του συνθέτη εκτύπωσης. Μαζί με άλλους Ελβετούς χρήστες του QGIS (Solothurn, Thun και CDE (Πανεπιστήμιο της Βέρνης)) συντονίζουμε και χορηγούμε τις βελτιώσεις αυτών των εργαλείων, καθώς και ορισμένες βελτιώσεις στην καθοδηγούμενη από τα δεδομένα συμβολοποίηση, την αυτοματοποιημένη ετικετοποίηση, τον χειρισμό ιδιοτήτων και τις φόρμες.
 
 ![](../images/suisse_uster2.png)
 
-The city administration also uses commercial GIS software: Autodesk Topobase, for the capturing and editing of cadastral and waste-water infrastructure data, and GE Smallworld for the management of gas, water and electricity networks. However, these are expert systems in use by specially trained staff. All other GIS projects and the viewing of all data is handled by QGIS.
+Η δημοτική διοίκηση χρησιμοποιεί επίσης εμπορικό λογισμικό GIS: Autodesk Topobase, για τη συλλογή και επεξεργασία δεδομένων κτηματολογικής υποδομής και υποδομής αποχέτευσης, και GE Smallworld για τη διαχείριση δικτύων αερίου, νερού και ηλεκτρισμού. Ωστόσο, αυτά είναι εξειδικευμένα συστήματα που χρησιμοποιούνται από ειδικά εκπαιδευμένο προσωπικό. Όλα τα άλλα έργα GIS και η προβολή όλων των δεδομένων χειρίζονται από το QGIS.
 
-In the second half of 2010, first tests with QGIS server were carried out. In 2011 we introduced a new WebGIS system based on the QGIS WMS server and GeoExt/OpenLayers as the web client. The main reasons for the decision to use QGIS server were the considerable time savings made possible by re-using the existing QGIS desktop project configurations, rather than having to manage parallel Web project configurations. Additional advantages are the rich set of symbolization and labeling options and the consistent map rendering between the Desktop GIS application and the Web-GIS. The QGIS webclient can be tested and used at <http://gis.uster.ch/>
+Στο δεύτερο μισό του 2010 πραγματοποιήθηκαν οι πρώτες δοκιμές με τον QGIS server. Το 2011 εισαγάγαμε ένα νέο σύστημα WebGIS βασισμένο στον διακομιστή QGIS WMS και στο GeoExt/OpenLayers ως πελάτη web. Οι κύριοι λόγοι για την απόφαση χρήσης του QGIS server ήταν οι σημαντικές εξοικονομήσεις χρόνου που επέτρεψε η επαναχρησιμοποίηση των υπαρχουσών διαμορφώσεων έργων QGIS desktop, αντί να πρέπει να διαχειριζόμαστε παράλληλες διαμορφώσεις έργων Web. Πρόσθετα πλεονεκτήματα είναι το πλούσιο σύνολο επιλογών συμβολοποίησης και ετικετοποίησης και η συνεπής απόδοση των χαρτών μεταξύ της εφαρμογής Desktop GIS και του Web-GIS. Ο QGIS webclient μπορεί να δοκιμαστεί και να χρησιμοποιηθεί στο <http://gis.uster.ch/>
 
 ![](../images/suisse_uster3.png)
 
-Today, QGIS is used for the following GIS projects:
-- viewing of waste-water data, integration of additional databases and direct access to canal videos and inspection protocols
-- viewing and editing for monitoring and the environmental and urban planning of the waste water and hydrology systems (german: Genereller Entwässerungsplan)
-- viewing of underground cadastral data (waste water, water, gas and electricity networks, later also telecommunication) (german: Leitungskataster)
-- viewing of cadastral and survey data
-- viewing and editing of the communal inventory of protected natural sites
-- viewing and editing of urban and regional planning data
-- viewing and editing of road infrastructure data
-- viewing statistics generated directly from the database of current and past residents
-- planning and visualization for energy planning (gas supply regions, heat use from waste water, near-surface geothermal energy, block heating stations, etc.)
+Σήμερα, το QGIS χρησιμοποιείται για τα ακόλουθα έργα GIS:
+- προβολή δεδομένων αποχέτευσης, ενσωμάτωση πρόσθετων βάσεων δεδομένων και άμεση πρόσβαση σε βίντεο καναλιών και πρωτόκολλα επιθεώρησης
+- προβολή και επεξεργασία για την παρακολούθηση και τον περιβαλλοντικό και πολεοδομικό σχεδιασμό των συστημάτων αποχέτευσης και υδρολογίας (γερμανικά: Genereller Entwässerungsplan)
+- προβολή υπόγειων κτηματολογικών δεδομένων (δίκτυα αποχέτευσης, νερού, αερίου και ηλεκτρισμού, αργότερα και τηλεπικοινωνιών) (γερμανικά: Leitungskataster)
+- προβολή κτηματολογικών και τοπογραφικών δεδομένων
+- προβολή και επεξεργασία του δημοτικού απογράφου προστατευόμενων φυσικών τοποθεσιών
+- προβολή και επεξεργασία δεδομένων πολεοδομικού και περιφερειακού σχεδιασμού
+- προβολή και επεξεργασία δεδομένων οδικής υποδομής
+- προβολή στατιστικών που παράγονται απευθείας από τη βάση δεδομένων τωρινών και παλαιών κατοίκων
+- σχεδιασμός και οπτικοποίηση για ενεργειακό σχεδιασμό (περιοχές παροχής αερίου, αξιοποίηση θερμότητας από τα απόνερα, επιφανειακή γεωθερμική ενέργεια, σταθμοί τηλεθέρμανσης οικοδομικών τετραγώνων κ.λπ.)
 
-Additional further projects are currently under development.
+Πρόσθετα περαιτέρω έργα βρίσκονται αυτή τη στιγμή υπό ανάπτυξη.
 
 ![](../images/suisse_uster4.png)
 
-In 2007 it was not entirely clear at what pace QGIS would be further developed and how both community and commercial support would evolve. Today it can be stated that the speed of development and the improvements made by the QGIS community exceeded our expectations. Community and commercial support from the companies Sourcepole and Norbit is excellent. There is a direct communication with developers without being shielded away by a product management or sales team. The developers of these two companies are also lead developers of the QGIS project and have excellent knowledge of the code base.
+Το 2007 δεν ήταν απολύτως σαφές με τι ρυθμό θα αναπτυσσόταν περαιτέρω το QGIS και πώς θα εξελισσόταν τόσο η κοινοτική όσο και η εμπορική υποστήριξη. Σήμερα μπορεί να δηλωθεί ότι η ταχύτητα ανάπτυξης και οι βελτιώσεις που έκανε η κοινότητα του QGIS ξεπέρασαν τις προσδοκίες μας. Η κοινοτική και εμπορική υποστήριξη από τις εταιρείες Sourcepole και Norbit είναι εξαιρετική. Υπάρχει άμεση επικοινωνία με τους προγραμματιστές χωρίς να παρεμβάλλεται μια ομάδα διαχείρισης προϊόντος ή πωλήσεων. Οι προγραμματιστές αυτών των δύο εταιρειών είναι επίσης κύριοι προγραμματιστές του έργου QGIS και έχουν εξαιρετική γνώση της βάσης κώδικα.
 
-Bugs are often fixed within hours or days after reporting and new developments are implemented in a short time frame. New features can be tested immediately after development and deployed to the users whenever the quality is good enough for the end user. There is no need to wait for official software releases. We enjoy the freedom of being able to influence the project and to install the software on as many computers we like without having to deal with licensing management. We are looking forward to future collaboration with the QGIS community and our commercial supporters for the advancement of the QGIS project.
+Τα σφάλματα συχνά διορθώνονται μέσα σε ώρες ή ημέρες από την αναφορά τους και οι νέες εξελίξεις υλοποιούνται σε σύντομο χρονικό διάστημα. Οι νέες δυνατότητες μπορούν να δοκιμαστούν αμέσως μετά την ανάπτυξη και να αναπτυχθούν στους χρήστες όποτε η ποιότητα είναι αρκετά καλή για τον τελικό χρήστη. Δεν χρειάζεται να περιμένουμε επίσημες εκδόσεις του λογισμικού. Απολαμβάνουμε την ελευθερία να μπορούμε να επηρεάζουμε το έργο και να εγκαθιστούμε το λογισμικό σε όσους υπολογιστές θέλουμε χωρίς να χρειάζεται να ασχολούμαστε με τη διαχείριση αδειών. Προσβλέπουμε σε μελλοντική συνεργασία με την κοινότητα του QGIS και τους εμπορικούς μας υποστηρικτές για την πρόοδο του έργου QGIS.
 ## Συντάκτης
 <figure>
 <img src="../images/suisse_usteraut.jpg" class="align-left" height="200" alt="suisse_usteraut.jpg" />
 <figcaption>Andreas Neumann</figcaption>
 </figure>
 
-This article was contributed in April 2011 by Dr. Andreas Neumann. He is GIS coordinator at the City of Uster, Switzerland.
+Αυτό το άρθρο συνεισφέρθηκε τον Απρίλιο του 2011 από τον Dr. Andreas Neumann. Είναι συντονιστής GIS στην Πόλη του Uster της Ελβετίας.
 
 {{<content-end >}}

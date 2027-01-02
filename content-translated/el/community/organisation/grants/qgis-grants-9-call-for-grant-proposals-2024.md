@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2024-02-15'
-description: Dear QGIS Community, We are very pleased to announce that this year’s
-  round of grants is now available. The call…
+description: Αγαπητή Κοινότητα QGIS, Είμαστε πολύ στην ευχάριστη θέση να ανακοινώσουμε
+  ότι ο φετινός γύρος επιχορηγήσεων είναι πλέον διαθέσιμος. Η πρόσκληση…
 externalLink: https://blog.qgis.org/2024/02/15/qgis-grants-%239-call-for-grant-proposals-2024/
-title: 'QGIS Grants #9: Call for Grant Proposals 2024'
+title: 'Επιχορηγήσεις QGIS #9: Πρόσκληση για Προτάσεις Επιχορήγησης 2024'
 
 ---

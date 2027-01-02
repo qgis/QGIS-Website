@@ -7,58 +7,58 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/czech_brno1.jpg
-title: QGIS as major GIS software in the Laboratory on Experimental and Applied Geography
+title: QGIS ως κύριο λογισμικό GIS στο Εργαστήριο Πειραματικής και Εφαρμοσμένης Γεωγραφίας
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS as major GIS software in the Laboratory on Experimental and Applied Geography
+# QGIS ως κύριο λογισμικό GIS στο Εργαστήριο Πειραματικής και Εφαρμοσμένης Γεωγραφίας
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>November 01, 2010</span>
+  <span>1 Νοεμβρίου 2010</span>
 </p>
 
 ## Εισαγωγή
-Laboratory on Experimental and Applied Geography (LEAG) is part of College of Hotel and Business Management, Ltd. In Brno, Czech Republic (Vysoká škola obchodní a hotelová, s.r.o.) which offers higher education at tourism, business and hotel management. LEAG is focused on modeling socio-economic spatial processes, analyzing spatial patterns, describing and monitoring the reality of localities and regions.
+Το Εργαστήριο Πειραματικής και Εφαρμοσμένης Γεωγραφίας (LEAG) αποτελεί μέρος του College of Hotel and Business Management, Ltd. στο Brno της Τσεχικής Δημοκρατίας (Vysoká škola obchodní a hotelová, s.r.o.) το οποίο προσφέρει τριτοβάθμια εκπαίδευση στον τουρισμό, τις επιχειρήσεις και τη διαχείριση ξενοδοχείων. Το LEAG εστιάζει στη μοντελοποίηση κοινωνικο-οικονομικών χωρικών διεργασιών, την ανάλυση χωρικών προτύπων, την περιγραφή και παρακολούθηση της πραγματικότητας των τοποθεσιών και των περιοχών.
 
 <figure>
 <img src="../images/czech_brno1.jpg" class="align-right" alt="czech_brno1.jpg" />
-<figcaption>QGIS while modeling 3D objects (interpolation), terrain analysis</figcaption>
+<figcaption>QGIS κατά τη μοντελοποίηση 3D αντικειμένων (παρεμβολή), ανάλυση εδάφους</figcaption>
 </figure>
 
-LEAG plays important role in academic research held in College of Business and Hotel Management. The need of spatial modeling requires also excellent software. The philosophy of minimum cost and maximum efficiency led to choice of open source solutions. This step resulted in using core open source SW such as LibreOffice, GIMP, Inkscape and QGIS. QGIS does not stand alone — we use MapWindow, OpenJump, gvSIG, SAGA and others. But QGIS plays the major role.
-## Use of QGIS
-QGIS is the leading software and stands in current versions (because of the "experimental" character of LEAG we are using the latest unstable releases instead of LTS versions) for several reasons:
-- Graphical User Interface (close to commercial products)
-- Quick development and integrating user-wanted features
-- Stability and interoperability (we are using Windows and Ubuntu Linux platforms)
-- Others (mentioned e.g. in the case study written by Dr. Horst Düster)
+Το LEAG διαδραματίζει σημαντικό ρόλο στην ακαδημαϊκή έρευνα που διεξάγεται στο College of Business and Hotel Management. Η ανάγκη χωρικής μοντελοποίησης απαιτεί επίσης εξαιρετικό λογισμικό. Η φιλοσοφία του ελάχιστου κόστους και της μέγιστης απόδοσης οδήγησε στην επιλογή λύσεων ανοιχτού κώδικα. Αυτό το βήμα είχε ως αποτέλεσμα τη χρήση βασικού λογισμικού ανοιχτού κώδικα όπως LibreOffice, GIMP, Inkscape και QGIS. Το QGIS δεν στέκεται μόνο του — χρησιμοποιούμε MapWindow, OpenJump, gvSIG, SAGA και άλλα. Αλλά το QGIS διαδραματίζει τον κύριο ρόλο.
+## Χρήση του QGIS
+Το QGIS είναι το κορυφαίο λογισμικό και παραμένει στις τρέχουσες εκδόσεις (λόγω του "πειραματικού" χαρακτήρα του LEAG χρησιμοποιούμε τις πιο πρόσφατες ασταθείς εκδόσεις αντί για εκδόσεις LTS) για αρκετούς λόγους:
+- Γραφικό Περιβάλλον Χρήστη (κοντά σε εμπορικά προϊόντα)
+- Γρήγορη ανάπτυξη και ενσωμάτωση χαρακτηριστικών που θέλουν οι χρήστες
+- Σταθερότητα και διαλειτουργικότητα (χρησιμοποιούμε πλατφόρμες Windows και Ubuntu Linux)
+- Άλλα (αναφέρονται π.χ. στη μελέτη περίπτωσης που γράφτηκε από τον Δρ. Horst Düster)
 
-Spatial analysis are done mainly using basic geoprocessing functions and Python-based plugins. Recent projects where QGIS was used:
-- Modeling patterns between spatial location and inhabitants
-- Creating 3D models for terrain visualization (and further use as hill-shadowing)
-- Storing, creating and editing database of small and medium enterprises (+ further visualization)
-- Homogenizing of free-to-use geodata and creation of "geo-data-bank" for students and researchers at College of Business and Hotel Management
+Οι χωρικές αναλύσεις γίνονται κυρίως χρησιμοποιώντας βασικές συναρτήσεις γεωεπεξεργασίας και plugins βασισμένα σε Python. Πρόσφατα έργα όπου χρησιμοποιήθηκε QGIS:
+- Μοντελοποίηση προτύπων μεταξύ χωρικής τοποθεσίας και κατοίκων
+- Δημιουργία 3D μοντέλων για απεικόνιση εδάφους (και περαιτέρω χρήση ως hill-shadowing)
+- Αποθήκευση, δημιουργία και επεξεργασία βάσης δεδομένων μικρών και μεσαίων επιχειρήσεων (+ περαιτέρω απεικόνιση)
+- Ομογενοποίηση ελεύθερων προς χρήση γεωδεδομένων και δημιουργία "geo-data-bank" για φοιτητές και ερευνητές στο College of Business and Hotel Management
 
-QGIS is used with synergy to other open source products. For example the final layout is mostly create using Inkscape or GIMP (less in LibreOffice Draw). Web-based maps are editing using Inkscape (after SVG export) and raster maps are pre-edited using GIMP.
+Το QGIS χρησιμοποιείται σε συνέργεια με άλλα προϊόντα ανοιχτού κώδικα. Για παράδειγμα η τελική διάταξη δημιουργείται κυρίως με Inkscape ή GIMP (λιγότερο σε LibreOffice Draw). Οι χάρτες που βασίζονται σε web επεξεργάζονται χρησιμοποιώντας Inkscape (μετά από εξαγωγή SVG) και οι χάρτες ράστερ προ-επεξεργάζονται χρησιμοποιώντας GIMP.
 
-QGIS is also great educational tool. College of Business and Hotel Management offers students subjects like "Geographical Information Systems I. and II." or "Selected chapters from geoinformatic literacy" where QGIS is used as main platform for teaching students how to use GIS and how to produce high-quality maps. Recently, the QGIS was used as main product during GIS Day held at our school on November 2010.
+Το QGIS είναι επίσης εξαιρετικό εκπαιδευτικό εργαλείο. Το College of Business and Hotel Management προσφέρει στους φοιτητές μαθήματα όπως "Geographical Information Systems I. and II." ή "Selected chapters from geoinformatic literacy" όπου το QGIS χρησιμοποιείται ως κύρια πλατφόρμα για τη διδασκαλία των φοιτητών πώς να χρησιμοποιούν GIS και πώς να παράγουν χάρτες υψηλής ποιότητας. Πρόσφατα, το QGIS χρησιμοποιήθηκε ως κύριο προϊόν κατά τη διάρκεια της Ημέρας GIS που πραγματοποιήθηκε στο σχολείο μας τον Νοέμβριο του 2010.
 
 <figure>
 <img src="../images/czech_brno2.jpg" class="align-right" alt="czech_brno2.jpg" />
-<figcaption>Using diagrams comparing population between two censuses</figcaption>
+<figcaption>Χρήση διαγραμμάτων που συγκρίνουν τον πληθυσμό μεταξύ δύο απογραφών</figcaption>
 </figure>
 
-## Conclusion
-With no cost and high efficiency the Laboratory on Experimental and Applied Geography produces high-quality analysis, maps and visualizations. Using QGIS large databases are being created and further testing of new functions are being done. Finally, one of the highest impact of using QGIS could be seen in education —— QGIS is the first software, which is presented to students. During regular workshops students learn how to legally work with QGIS and how to create their own maps.
+## Συμπέρασμα
+Με μηδενικό κόστος και υψηλή απόδοση το Εργαστήριο Πειραματικής και Εφαρμοσμένης Γεωγραφίας παράγει αναλύσεις, χάρτες και απεικονίσεις υψηλής ποιότητας. Χρησιμοποιώντας QGIS δημιουργούνται μεγάλες βάσεις δεδομένων και διεξάγονται περαιτέρω δοκιμές νέων συναρτήσεων. Τέλος, ένας από τους μεγαλύτερους αντίκτυπους της χρήσης QGIS μπορεί να φανεί στην εκπαίδευση —— το QGIS είναι το πρώτο λογισμικό που παρουσιάζεται στους φοιτητές. Κατά τη διάρκεια τακτικών εργαστηρίων οι φοιτητές μαθαίνουν πώς να εργάζονται νόμιμα με QGIS και πώς να δημιουργούν τους δικούς τους χάρτες.
 ## Συντάκτης
 <figure>
 <img src="../images/czech_brnoaut.jpg" class="align-left" height="200" alt="czech_brnoaut.jpg" />
 <figcaption>Jakub Trojan</figcaption>
 </figure>
 
-This article was contributed in November 2010 by Jakub Trojan. He is an academic researcher at College of Business and Hotel Management, Ltd. (Brno, CZ) where he founded and leads Laboratory on Experimental and Applied Geography. He is also a doctoral student at Institute of Geography, Faculty of Science, Masaryk university (Brno, CZ).
+Αυτό το άρθρο συνεισφέρθηκε τον Νοέμβριο του 2010 από τον Jakub Trojan. Είναι ακαδημαϊκός ερευνητής στο College of Business and Hotel Management, Ltd. (Brno, CZ) όπου ίδρυσε και διευθύνει το Εργαστήριο Πειραματικής και Εφαρμοσμένης Γεωγραφίας. Είναι επίσης υποψήφιος διδάκτορας στο Ινστιτούτο Γεωγραφίας, Σχολή Θετικών Επιστημών, Πανεπιστήμιο Masaryk (Brno, CZ).
 
 {{<content-end >}}

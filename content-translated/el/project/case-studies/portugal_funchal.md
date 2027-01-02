@@ -7,47 +7,47 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/portugal_funchal1.jpg
-title: 'Using a free GIS at Jaime Moniz Secondary School: QGIS'
+title: 'Χρήση ενός ελεύθερου GIS στο Δευτεροβάθμιο Σχολείο Jaime Moniz: QGIS'
 type: case-study
 
 ---
 {{<content-start >}}
-# Using a free GIS at Jaime Moniz Secondary School: QGIS
+# Χρήση ενός ελεύθερου GIS στο Δευτεροβάθμιο Σχολείο Jaime Moniz: QGIS
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>March 01, 2011</span>
+  <span>01 Μαρτίου 2011</span>
 </p>
 
-There will be democratic teaching in our schools or education communities when we generalize the use of Open Source software. This demands not only a change in people\'s way of thinking (sometimes molded by advertising), but also a sustainable management of expenses and, indirectly, fighting against software piracy. These advantages which are inherent to the philosophy of the Open Source software will be the model to follow if we want a quality education without boundaries or dependencies of any kind. From this perspective, class 35 of the 12th grade belonging to the technological course of territory and environment at Jaime Moniz Secondary School, uses QGIS to develop activities proposed in Geographical Information Systems, Applied Information Systems and during their training period. Within the range of options of free GIS, there were three underlying reasons for the choice of Open Source selection: the user friendly and intuitive approach, supported by online information provided by forums; the several software plug-ins and the quality of the product in its final stage. (One should bear in mind that these academic works were done by students who belong to a very young age group.)
-## The Project —— Expectation
-Expectation was the most dominating feeling in the firth lessons! The group of students had only a theoretical and somewhat vague knowledge about the issue of GIS. It was, therefore, necessary to link practical activities to that theoretical knowledge - at first, through the gathering of geographical information by using a support map, within the school\'s perimeter, and later, by using a GPS, concerning the area surrounding the school. In figures 1 and 2 it is possible to view some of the activities developed in class.
+Θα υπάρχει δημοκρατική διδασκαλία στα σχολεία μας ή στις εκπαιδευτικές κοινότητες όταν γενικεύσουμε τη χρήση λογισμικού Ανοικτού Κώδικα. Αυτό απαιτεί όχι μόνο μια αλλαγή στον τρόπο σκέψης των ανθρώπων (μερικές φορές διαμορφωμένο από τη διαφήμιση), αλλά επίσης μια βιώσιμη διαχείριση των εξόδων και, έμμεσα, την καταπολέμηση της πειρατείας λογισμικού. Αυτά τα πλεονεκτήματα που είναι εγγενή στη φιλοσοφία του λογισμικού Ανοικτού Κώδικα θα αποτελέσουν το μοντέλο προς μίμηση εάν θέλουμε μια ποιοτική εκπαίδευση χωρίς όρια ή εξαρτήσεις οποιουδήποτε είδους. Από αυτή την προοπτική, η τάξη 35 της 12ης τάξης που ανήκει στο τεχνολογικό μάθημα εδάφους και περιβάλλοντος στο Δευτεροβάθμιο Σχολείο Jaime Moniz, χρησιμοποιεί QGIS για την ανάπτυξη δραστηριοτήτων που προτείνονται στα Γεωγραφικά Συστήματα Πληροφοριών, στα Εφαρμοσμένα Συστήματα Πληροφοριών και κατά την περίοδο της πρακτικής τους. Μέσα στο φάσμα των επιλογών ελεύθερου GIS, υπήρχαν τρεις υποκείμενοι λόγοι για την επιλογή του Ανοικτού Κώδικα: η φιλική προς τον χρήστη και διαισθητική προσέγγιση, υποστηριζόμενη από διαδικτυακές πληροφορίες που παρέχονται από forums· τα διάφορα plug-ins λογισμικού και η ποιότητα του προϊόντος στο τελικό του στάδιο. (Πρέπει να ληφθεί υπόψη ότι αυτές οι ακαδημαϊκές εργασίες έγιναν από μαθητές που ανήκουν σε πολύ νεαρή ηλικιακή ομάδα.)
+## Το Έργο —— Προσδοκία
+Η προσδοκία ήταν το πιο κυρίαρχο συναίσθημα στα πρώτα μαθήματα! Η ομάδα των μαθητών είχε μόνο μια θεωρητική και κάπως ασαφή γνώση σχετικά με το θέμα του GIS. Ήταν, επομένως, απαραίτητο να συνδεθούν πρακτικές δραστηριότητες με αυτή τη θεωρητική γνώση - αρχικά, μέσω της συγκέντρωσης γεωγραφικών πληροφοριών χρησιμοποιώντας έναν υποστηρικτικό χάρτη, εντός της περιμέτρου του σχολείου, και αργότερα, χρησιμοποιώντας ένα GPS, σχετικά με την περιοχή που περιβάλλει το σχολείο. Στις εικόνες 1 και 2 είναι δυνατό να προβληθούν μερικές από τις δραστηριότητες που αναπτύχθηκαν στην τάξη.
 
 <figure>
 <img src="../images/portugal_funchal1.jpg" class="align-right" alt="portugal_funchal1.jpg" />
-<figcaption>Distribution of dustbins (green) and garden benches (yellow) at Jaime Moniz Secondary School</figcaption>
+<figcaption>Κατανομή κάδων απορριμμάτων (πράσινο) και πάγκων κήπου (κίτρινο) στο Δευτεροβάθμιο Σχολείο Jaime Moniz</figcaption>
 </figure>
 
-At present, some students are still using the QGIS to make different work plans during their training period. In figure 3, a student\'s work stands out: it is related to the distribution regarding the number of the inhabitants of Santo António, including a placement proposal for recycle containers, in a parish of Funchal.
+Προς το παρόν, μερικοί μαθητές εξακολουθούν να χρησιμοποιούν το QGIS για να κάνουν διαφορετικά σχέδια εργασίας κατά την περίοδο της πρακτικής τους. Στην εικόνα 3, ξεχωρίζει μια εργασία μαθητή: σχετίζεται με την κατανομή σχετικά με τον αριθμό των κατοίκων του Santo António, συμπεριλαμβανομένης μιας πρότασης τοποθέτησης για κάδους ανακύκλωσης, σε μια ενορία του Funchal.
 
 <figure>
 <img src="../images/portugal_funchal2.jpg" class="align-right" alt="portugal_funchal2.jpg" />
-<figcaption>Functional map of an area in the old part of the town of Funchal, surrounding Jaime Moniz Secondary School</figcaption>
+<figcaption>Λειτουργικός χάρτης μιας περιοχής στο παλιό μέρος της πόλης του Funchal, που περιβάλλει το Δευτεροβάθμιο Σχολείο Jaime Moniz</figcaption>
 </figure>
 
-## Decision for QGIS
-Generally speaking, QGIS allured the students: "to accomplish basic functions of GIS through exercise associations of graphic and non-graphic elements"; "to upload alphanumeric data"; "use functions of spacial analysis"; "to make thematic maps"; "to make a Digital Elevation Model" and, last but not least, "to recognize the relevance of a free GIS for the analysis of geographical information, as well for the sustainable management of the territory". These theoretical and practical purposes are achieved together along with other goals, extremely important in the education context, such as: "creating a diversified educational experience"; "being in contact with local reality" and "developing a constructive, positive and critical mind".
-## From the class room to the education community
-The idea of creating a website: <http://www.sig-na-jaime-moniz.webnode.pt> implied two main purposes: "spreading the word about project works done by the students" and, simultaneously, "show the importance of Open Source QGIS for the accomplishment of these school works". At present, the website is a motivation source for the follow up of the whole teaching process.
+## Απόφαση για QGIS
+Γενικά μιλώντας, το QGIS γοήτευσε τους μαθητές: "να πραγματοποιήσουν βασικές λειτουργίες GIS μέσω ασκήσεων συσχετίσεων γραφικών και μη γραφικών στοιχείων"· "να μεταφορτώσουν αλφαριθμητικά δεδομένα"· "να χρησιμοποιήσουν λειτουργίες χωρικής ανάλυσης"· "να δημιουργήσουν θεματικούς χάρτες"· "να δημιουργήσουν ένα Ψηφιακό Μοντέλο Υψομέτρου" και, τελευταίο αλλά όχι λιγότερο σημαντικό, "να αναγνωρίσουν τη σημασία ενός ελεύθερου GIS για την ανάλυση γεωγραφικών πληροφοριών, καθώς και για τη βιώσιμη διαχείριση του εδάφους". Αυτοί οι θεωρητικοί και πρακτικοί σκοποί επιτυγχάνονται μαζί με άλλους στόχους, εξαιρετικά σημαντικούς στο εκπαιδευτικό πλαίσιο, όπως: "δημιουργία μιας διαφοροποιημένης εκπαιδευτικής εμπειρίας"· "επαφή με την τοπική πραγματικότητα" και "ανάπτυξη ενός εποικοδομητικού, θετικού και κριτικού πνεύματος".
+## Από την τάξη στην εκπαιδευτική κοινότητα
+Η ιδέα δημιουργίας μιας ιστοσελίδας: <http://www.sig-na-jaime-moniz.webnode.pt> συνεπάγονταν δύο κύριους σκοπούς: "διάδοση των έργων που έγιναν από τους μαθητές" και, ταυτόχρονα, "δείξτε τη σημασία του Open Source QGIS για την πραγματοποίηση αυτών των σχολικών εργασιών". Προς το παρόν, η ιστοσελίδα αποτελεί πηγή κινήτρου για την παρακολούθηση ολόκληρης της διδακτικής διαδικασίας.
 
 <figure>
 <img src="../images/portugal_funchal3.jpg" class="align-right" alt="portugal_funchal3.jpg" />
-<figcaption>Placement proposal for recycle containers in the parish of Santo António</figcaption>
+<figcaption>Πρόταση τοποθέτησης για κάδους ανακύκλωσης στην ενορία του Santo António</figcaption>
 </figure>
 
-## Conclusion
-In a flashback analysis of the whole process, I feel that the idea of using QGIS, as a tool, to accomplish some teaching purposes, was an excellent choice. At first, its use involved a lot of expectation. I had never used GIS before and, therefore, I was learning and teaching at the same time. The fact that the GIS turned out to be extremely user friendly together, with the information available online, was a blessing for me. Moreover, the school did not have to pay for another software license nor it was dependent on license renewals, which substantially improved the teaching quality, without any extra expenses. At present, students use QGIS almost on their own to accomplish their different work plans. I hope the final result shows the amount of effort involved in the whole learning process.
+## Συμπέρασμα
+Σε μια αναδρομική ανάλυση ολόκληρης της διαδικασίας, νιώθω ότι η ιδέα χρήσης του QGIS, ως εργαλείου, για την πραγματοποίηση ορισμένων διδακτικών σκοπών, ήταν μια εξαιρετική επιλογή. Αρχικά, η χρήση του συνεπάγονταν πολύ προσδοκία. Δεν είχα χρησιμοποιήσει ποτέ GIS πριν και, επομένως, μάθαινα και δίδασκα ταυτόχρονα. Το γεγονός ότι το GIS αποδείχθηκε εξαιρετικά φιλικό προς τον χρήστη μαζί με τις πληροφορίες που είναι διαθέσιμες διαδικτυακά, ήταν μια ευλογία για μένα. Επιπλέον, το σχολείο δεν χρειάστηκε να πληρώσει για άλλη άδεια λογισμικού ούτε ήταν εξαρτημένο από ανανεώσεις αδειών, κάτι που βελτίωσε ουσιαστικά την ποιότητα της διδασκαλίας, χωρίς επιπρόσθετα έξοδα. Προς το παρόν, οι μαθητές χρησιμοποιούν το QGIS σχεδόν μόνοι τους για να πραγματοποιήσουν τα διαφορετικά τους σχέδια εργασίας. Ελπίζω το τελικό αποτέλεσμα να δείχνει το ποσό της προσπάθειας που εμπλέκεται σε ολόκληρη τη μαθησιακή διαδικασία.
 ## Αναφορές
 - <http://sitio.dgidc.min-edu.pt>
 - <http://www.sres.pt/?page=drgc_loc_atend&separador=6&buttons=1>
@@ -59,6 +59,6 @@ In a flashback analysis of the whole process, I feel that the idea of using QGIS
 <figcaption>Fátima Vale</figcaption>
 </figure>
 
-This article was elaborated in March 2011 by Fátima Vale with the support of Luís Antunes (supervisor of the students in the DRIGOT). In that moment, she is teacher in the Jaime Moniz Secondary School and supervisor teacher during the training period of students in the different Institutions.
+Αυτό το άρθρο συντάχθηκε τον Μάρτιο του 2011 από την Fátima Vale με την υποστήριξη του Luís Antunes (επόπτη των μαθητών στο DRIGOT). Εκείνη την περίοδο, είναι καθηγήτρια στο Δευτεροβάθμιο Σχολείο Jaime Moniz και επόπτρια καθηγήτρια κατά την περίοδο πρακτικής των μαθητών σε διαφορετικά Ιδρύματα.
 
 {{<content-end >}}

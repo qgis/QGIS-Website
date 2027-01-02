@@ -1,11 +1,12 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2022-03-12'
-description: We are extremely pleased to announce the four funded proposals for our
-  2022 QGIS.ORG grant programme. Funding for the programme…
+description: Είμαστε εξαιρετικά στην ευχάριστη θέση να ανακοινώσουμε τις τέσσερις
+  χρηματοδοτούμενες προτάσεις για το πρόγραμμα επιχορηγήσεων QGIS.ORG 2022. Η χρηματοδότηση
+  του προγράμματος…
 externalLink: https://blog.qgis.org/2022/03/12/qgis-grant-programme-2022-results/
-title: QGIS Grant Programme 2022 Results
+title: Αποτελέσματα Προγράμματος Επιχορηγήσεων QGIS 2022
 
 ---

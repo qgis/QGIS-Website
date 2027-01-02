@@ -7,52 +7,53 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/india_pune1.png
-title: Use of python console to prepare offline map from WMS (tile downloader)
+title: Χρήση της κονσόλας python για την προετοιμασία χάρτη εκτός σύνδεσης από WMS
+  (tile downloader)
 type: case-study
 
 ---
 {{<content-start >}}
-# Use of python console to prepare offline map from WMS (tile downloader)
+# Χρήση της κονσόλας python για την προετοιμασία χάρτη εκτός σύνδεσης από WMS (tile downloader)
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>May 01, 2014</span>
+  <span>01 Μαΐου 2014</span>
 </p>
 
-This study explains how to prepare offline maps from WMS/WFS or any map loaded in QGIS map view by downloading tiles with the help of a script in python console. The skript also generates a mosaic of all tiles for further use.
+Αυτή η μελέτη εξηγεί πώς να προετοιμάσετε χάρτες εκτός σύνδεσης από WMS/WFS ή οποιονδήποτε χάρτη φορτωμένο στην προβολή χάρτη του QGIS, με λήψη πλακιδίων με τη βοήθεια ενός script στην κονσόλα python. Το script δημιουργεί επίσης ένα μωσαϊκό όλων των πλακιδίων για περαιτέρω χρήση.
 
-Accessing raster/vector maps through Web Mapping Service (WMS) service is very common and efficient. It has several advantages such as security, centralized and flexible map styles. Example is Google maps, Yahoo, Bing, MODIS, Landsat, maps published by NASA, NRSC (India). The disadvantage/limitation of WMS is it works via internet or intranet. It may not be possible to get internet connection always especially in the field during survey. Also WMS works slow, compared to any offline image format such as GeoTiff, jpg, img etc.
-## Use of QGIS
-QGIS provides a tool to connect/access any WMS service. WMS connection is based on simple URL and once connection is established map can be seen on QGIS mapview. If we save the map of visible extent from QGIS mapview as jpg (File \> Save as Image) it creates world file which has the geographic coordinate information of particular region E.g. sample.jpg is the map and sample.jpgw have the coordinates. That means the downloaded image is georeferenced. We can download tiles in grid format manually and use later offline. Manual downloading is possible if the area is very small or low resolution images are fine.
+Η πρόσβαση σε χάρτες raster/vector μέσω της υπηρεσίας Web Mapping Service (WMS) είναι πολύ συνηθισμένη και αποδοτική. Έχει πολλά πλεονεκτήματα όπως ασφάλεια, συγκεντρωτικά και ευέλικτα στυλ χαρτών. Παραδείγματα είναι τα Google maps, Yahoo, Bing, MODIS, Landsat, χάρτες που δημοσιεύονται από τη NASA, το NRSC (Ινδία). Το μειονέκτημα/περιορισμός του WMS είναι ότι λειτουργεί μέσω internet ή intranet. Μπορεί να μην είναι πάντα δυνατή η σύνδεση στο internet, ειδικά στο πεδίο κατά τη διάρκεια της έρευνας. Επίσης το WMS λειτουργεί αργά, σε σύγκριση με οποιαδήποτε μορφή εικόνας εκτός σύνδεσης όπως GeoTiff, jpg, img κ.λπ.
+## Χρήση του QGIS
+Το QGIS παρέχει ένα εργαλείο για σύνδεση/πρόσβαση σε οποιαδήποτε υπηρεσία WMS. Η σύνδεση WMS βασίζεται σε ένα απλό URL και μόλις εγκατασταθεί η σύνδεση ο χάρτης μπορεί να προβληθεί στην προβολή χάρτη του QGIS. Εάν αποθηκεύσουμε τον χάρτη της ορατής έκτασης από την προβολή χάρτη του QGIS ως jpg (File \> Save as Image) δημιουργείται ένα world file που περιέχει την πληροφορία των γεωγραφικών συντεταγμένων της συγκεκριμένης περιοχής. Π.χ. το sample.jpg είναι ο χάρτης και το sample.jpgw περιέχει τις συντεταγμένες. Αυτό σημαίνει ότι η ληφθείσα εικόνα είναι γεωαναφερμένη. Μπορούμε να κατεβάσουμε πλακίδια σε μορφή πλέγματος χειροκίνητα και να τα χρησιμοποιήσουμε αργότερα εκτός σύνδεσης. Η χειροκίνητη λήψη είναι δυνατή εάν η περιοχή είναι πολύ μικρή ή εάν αρκούν εικόνες χαμηλής ανάλυσης.
 
 <figure>
 <img src="../images/india_pune1.png" class="align-left" alt="india_pune1.png" />
-<figcaption>QGIS with WMS tiles</figcaption>
+<figcaption>QGIS με πλακίδια WMS</figcaption>
 </figure>
 
 ## Python Κονσόλα
-A short script was written in "Python Console" with help available on QGIS official website in PyQGIS Developer Cookbook. Script consists of basically 4 components as following,
-1. X,Y coordinate (top left and bottom right) of first tile
-2. Size of tile to be downloaded (e.g. 0.001 X 0.001 degrees)
-3. No of tiles to download (calculated based on full extent of map and size of tile)
-4. Output directory to store the output tiles/files
+Ένα σύντομο script γράφτηκε στην "Python Console" με τη βοήθεια που είναι διαθέσιμη στην επίσημη ιστοσελίδα του QGIS, στο PyQGIS Developer Cookbook. Το script αποτελείται βασικά από 4 συστατικά ως εξής,
+1. Συντεταγμένες X,Y (πάνω αριστερά και κάτω δεξιά) του πρώτου πλακιδίου
+2. Μέγεθος του πλακιδίου προς λήψη (π.χ. 0.001 X 0.001 μοίρες)
+3. Αριθμός πλακιδίων προς λήψη (υπολογίζεται βάσει της πλήρους έκτασης του χάρτη και του μεγέθους του πλακιδίου)
+4. Κατάλογος εξόδου για την αποθήκευση των πλακιδίων/αρχείων εξόδου
 
-The script works in two simple for loops first which defines the extent of map in QGIS map view and run row/columns. Once the map extent is set then map is loaded in QGIS. The delay of 3 seconds (depends on internet connection) was introduced before saving map as jpg in user defined directory. Once the script is executed all the tiles created in directory can be directly loaded in QGIS or single mosaic is prepared from Raster \> Miscellaneous \> Merge or Build Virtual Raster (Catalog). Both tools generates mosaic but basic difference in Merge creates an image independent of tiles whereas Virtual raster generates a link in all individual tiles (tiles are required).
+Το script λειτουργεί με δύο απλούς βρόχους for, ο πρώτος από τους οποίους ορίζει την έκταση του χάρτη στην προβολή χάρτη του QGIS και εκτελεί γραμμές/στήλες. Μόλις οριστεί η έκταση του χάρτη, ο χάρτης φορτώνεται στο QGIS. Μια καθυστέρηση 3 δευτερολέπτων (εξαρτάται από τη σύνδεση internet) εισήχθη πριν από την αποθήκευση του χάρτη ως jpg σε κατάλογο που ορίζει ο χρήστης. Μόλις εκτελεστεί το script, όλα τα πλακίδια που δημιουργήθηκαν στον κατάλογο μπορούν να φορτωθούν απευθείας στο QGIS ή να προετοιμαστεί ένα ενιαίο μωσαϊκό από Raster \> Miscellaneous \> Merge ή Build Virtual Raster (Catalog). Και τα δύο εργαλεία δημιουργούν μωσαϊκό, αλλά η βασική διαφορά είναι ότι το Merge δημιουργεί μια εικόνα ανεξάρτητη από τα πλακίδια, ενώ το Virtual raster δημιουργεί έναν σύνδεσμο προς όλα τα επιμέρους πλακίδια (τα πλακίδια απαιτούνται).
 
 <figure>
 <img src="../images/india_pune2.png" class="align-left" alt="india_pune2.png" />
-<figcaption>Python script and directory where tiles are stored</figcaption>
+<figcaption>Script Python και κατάλογος όπου αποθηκεύονται τα πλακίδια</figcaption>
 </figure>
 
-The method has limitation that, changes in map at server end will not reflect in offline (downloaded map). In this case user will have to repeat the process and generate new offline map. Second limitation is the offline map created will be image format; it cannot be used for thematic mapping or image classification. With some extra efforts some landuse maps can be converted to vector with some data loss.
+Η μέθοδος έχει το περιορισμό ότι οι αλλαγές στον χάρτη στην πλευρά του διακομιστή δεν θα αντικατοπτρίζονται στον χάρτη εκτός σύνδεσης (ληφθέντα χάρτη). Σε αυτή την περίπτωση ο χρήστης θα πρέπει να επαναλάβει τη διαδικασία και να δημιουργήσει νέο χάρτη εκτός σύνδεσης. Δεύτερος περιορισμός είναι ότι ο χάρτης εκτός σύνδεσης που δημιουργείται θα είναι σε μορφή εικόνας· δεν μπορεί να χρησιμοποιηθεί για θεματική χαρτογράφηση ή ταξινόμηση εικόνας. Με κάποια επιπλέον προσπάθεια, ορισμένοι χάρτες χρήσεων γης μπορούν να μετατραπούν σε διανυσματικούς με κάποια απώλεια δεδομένων.
 ## Πεδίο εφαρμογής
-The generated mosaic is pure image even if it is downloaded from thematic map (7-8 color). Using advance tool like reclassification, layer/band stacking this raster can be converted to polygon vector. WMS has several requests such as getcapabilities, getmap, getfeatureinfo etc. Using the getgeatureinfo attribute information for each polygon can be retrieved. The script can be converted to plugin so that anyone without scripting knowledge will be able to use the script.
-## Conclusion
-The above experiences shows that QGIS can be used at any advanced level. With basic programming skills one can write a small script or a plug-in to improve the quality of work and save time. Within QGIS, access to a repository of plug-ins developed worldwide is the best of QGIS. The PyQGIS Developer Cookbook is a great resource to write a script and raster data processing is much easy now with help of GDAL tools.
-## Authors
-This article was contributed May 2014 by Prashant Kadgi, based in Pune (India) and currently works as consultant in GIS APP Consultancy Services. Since 2009 he is using GIS & RS in NRM, forestry, e-governance, software development projects in different regions of India and the world.
-- Contact: <kadgiprashant@gmail.com>
-- Website www.gisappco.com (under construction)
+Το μωσαϊκό που δημιουργείται είναι καθαρή εικόνα ακόμη και αν έχει ληφθεί από θεματικό χάρτη (7-8 χρώματα). Χρησιμοποιώντας προηγμένα εργαλεία όπως αναταξινόμηση, στοίβαξη επιπέδων/μπαντών, αυτό το raster μπορεί να μετατραπεί σε πολυγωνικό διάνυσμα. Το WMS διαθέτει διάφορα αιτήματα όπως getcapabilities, getmap, getfeatureinfo κ.λπ. Χρησιμοποιώντας το getfeatureinfo μπορούν να ανακτηθούν οι πληροφορίες χαρακτηριστικών για κάθε πολύγωνο. Το script μπορεί να μετατραπεί σε πρόσθετο, ώστε να μπορεί να το χρησιμοποιήσει οποιοσδήποτε χωρίς γνώσεις scripting.
+## Συμπέρασμα
+Οι παραπάνω εμπειρίες δείχνουν ότι το QGIS μπορεί να χρησιμοποιηθεί σε οποιοδήποτε προηγμένο επίπεδο. Με βασικές δεξιότητες προγραμματισμού μπορεί κανείς να γράψει ένα μικρό script ή ένα πρόσθετο για να βελτιώσει την ποιότητα της εργασίας και να εξοικονομήσει χρόνο. Εντός του QGIS, η πρόσβαση σε ένα αποθετήριο προσθέτων που έχουν αναπτυχθεί παγκοσμίως είναι το καλύτερο χαρακτηριστικό του QGIS. Το PyQGIS Developer Cookbook είναι ένας εξαιρετικός πόρος για τη συγγραφή ενός script και η επεξεργασία δεδομένων raster είναι πλέον πολύ πιο εύκολη με τη βοήθεια των εργαλείων GDAL.
+## Συγγραφείς
+Το άρθρο αυτό συνεισφέρθηκε τον Μάιο του 2014 από τον Prashant Kadgi, με έδρα το Pune (Ινδία), ο οποίος εργάζεται σήμερα ως σύμβουλος στην GIS APP Consultancy Services. Από το 2009 χρησιμοποιεί GIS & RS σε NRM, δασοκομία, ηλεκτρονική διακυβέρνηση και έργα ανάπτυξης λογισμικού σε διαφορετικές περιοχές της Ινδίας και του κόσμου.
+- Επικοινωνία: <kadgiprashant@gmail.com>
+- Ιστοσελίδα www.gisappco.com (υπό κατασκευή)
 
 {{<content-end >}}

@@ -4,313 +4,313 @@ draft: false
 releaseDate: '2013-09-09'
 section: έργο
 sidebar: true
-title: Changelog for QGIS 2.0
+title: Changelog για QGIS 2.0
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.0{#changelog20 }
-Release date: 2013-09-09
+# Changelog για QGIS 2.0{#changelog20 }
+Ημερομηνία κυκλοφορίας: 2013-09-09
 
 {{<table-of-contents >}}
-## Analysis tools
-### Feature: Processing Commander
-For quick access to geoprocessing functionality, just launch the processing commander (Ctrl + Alt + M) and start typing the name of the tool you are looking for. Commander will show you the available options and launch them for you. No more searching through menus to find tools. They are now right at your fingertips.
+## Εργαλεία ανάλυσης
+### Δυνατότητα: Processing Commander
+Για γρήγορη πρόσβαση στη λειτουργικότητα γεωεπεξεργασίας, απλώς εκκινήστε τον processing commander (Ctrl + Alt + M) και αρχίστε να πληκτρολογείτε το όνομα του εργαλείου που αναζητάτε. Ο Commander θα σας δείξει τις διαθέσιμες επιλογές και θα τις εκκινήσει για εσάς. Όχι πια αναζήτηση στα μενού για εύρεση εργαλείων. Τώρα είναι ακριβώς στα δάχτυλά σας.
 
 ![image1](images/processing_commander_2.png)
-### Feature: Heatmap Plugin Improvements
-The heatmap plugin has seen numerous improvements and optimisations, resulting in much faster creation of heatmaps. Additionally, you now have the choice of which kernel function is used to create the heatmap.
+### Δυνατότητα: Βελτιώσεις πρόσθετου Heatmap
+Το πρόσθετο heatmap έχει δεχτεί πολλές βελτιώσεις και βελτιστοποιήσεις, με αποτέλεσμα πολύ πιο γρήγορη δημιουργία heatmaps. Επιπλέον, τώρα έχετε την επιλογή ποια συνάρτηση kernel χρησιμοποιείται για τη δημιουργία του heatmap.
 
 ![image2](images/Selection_027.png)
-### Feature: Processing Support
-The SEXTANTE project has been ported to and incorporated into QGIS as core functionality. SEXTANTE has been renamed to \'Processing\' and introduces a new menu in QGIS from where you can access a rich toolbox of spatial analysis tools. The processing toolbox has incredibly rich functionality - with a python programming API allowing you to easily add new tools, and hooks to provide access to analysis capabilities of many popular open source tools such as GRASS, OTB, SAGA etc.
+### Δυνατότητα: Υποστήριξη Processing
+Το έργο SEXTANTE έχει μεταφερθεί και ενσωματωθεί στο QGIS ως βασική λειτουργικότητα. Το SEXTANTE μετονομάστηκε σε \'Processing\' και εισάγει ένα νέο μενού στο QGIS από όπου μπορείτε να αποκτήσετε πρόσβαση σε μια πλούσια εργαλειοθήκη χωρικής ανάλυσης. Η εργαλειοθήκη επεξεργασίας έχει απίστευτα πλούσια λειτουργικότητα - με ένα API προγραμματισμού python που σας επιτρέπει να προσθέτετε εύκολα νέα εργαλεία και hooks για πρόσβαση στις δυνατότητες ανάλυσης πολλών δημοφιλών εργαλείων ανοιχτού κώδικα όπως GRASS, OTB, SAGA κ.λπ.
 
 ![image3](images/Selection_028.png)
-### Feature: Processing Modeller
-One of the great features of the new processing framework is the ability to combine the tools graphically. Using the **Processing Modeller**, you can build up complex analysis from a series of small single purpose modules. You can save these models and then use them as building blocks in even more complex models. Awesome power integrated right into QGIS and very easy to use!
+### Δυνατότητα: Processing Modeller
+Ένα από τα μεγάλα χαρακτηριστικά του νέου πλαισίου επεξεργασίας είναι η δυνατότητα συνδυασμού των εργαλείων γραφικά. Χρησιμοποιώντας το **Processing Modeller**, μπορείτε να δημιουργήσετε σύνθετες αναλύσεις από μια σειρά μικρών μονάδων ενός σκοπού. Μπορείτε να αποθηκεύσετε αυτά τα μοντέλα και στη συνέχεια να τα χρησιμοποιήσετε ως δομικά στοιχεία σε ακόμα πιο σύνθετα μοντέλα. Απίστευτη δύναμη ενσωματωμένη απευθείας στο QGIS και πολύ εύκολη στη χρήση!
 
 ![image4](images/Processing_modeler_029.png)
-## Application and Project Options
-### Feature: Define default startup project and project templates
-With QGIS 2.0 you can specify what QGIS should do when it starts: `New Project` (legacy behaviour, starts with a blank project), `Most recent` (when you start QGIS it will load the last project you worked on), `Specific` (always load a specific project when QGIS starts). You can use the project template directory to specify where your template projects should be stored. Any project that you store in that directory will be available for use as a template when invoking the `Project --> New from template` menu.
+## Επιλογές εφαρμογής και έργου
+### Δυνατότητα: Ορισμός προεπιλεγμένου έργου εκκίνησης και προτύπων έργου
+Με το QGIS 2.0 μπορείτε να καθορίσετε τι πρέπει να κάνει το QGIS όταν ξεκινά: `New Project` (παλαιά συμπεριφορά, ξεκινά με ένα κενό έργο), `Most recent` (όταν ξεκινάτε το QGIS θα φορτώσει το τελευταίο έργο στο οποίο εργαστήκατε), `Specific` (να φορτώνει πάντα ένα συγκεκριμένο έργο όταν ξεκινά το QGIS). Μπορείτε να χρησιμοποιήσετε τον κατάλογο προτύπων έργων για να καθορίσετε πού πρέπει να αποθηκεύονται τα πρότυπα έργα σας. Οποιοδήποτε έργο αποθηκεύσετε σε αυτόν τον κατάλογο θα είναι διαθέσιμο για χρήση ως πρότυπο κατά την κλήση του μενού `Project --> New from template`.
 
 ![image5](images/Screen_Shot_2013-09-12_at_11.23.02_PM.png)
-### Feature: System environment variables
-Current system environment variables can now be viewed and many configured within the application Options dialog. Useful for platforms, such as Mac, where a GUI application does not necessarily inherit the user\'s shell environment. Also useful for setting/viewing environment variables for the external tool sets controlled by the processing toolbox, e.g. SAGA, GRASS; and, for turning on debugging output for specific sections of the source code.
+### Δυνατότητα: Μεταβλητές περιβάλλοντος συστήματος
+Οι τρέχουσες μεταβλητές περιβάλλοντος συστήματος μπορούν πλέον να προβληθούν και πολλές να διαμορφωθούν εντός του διαλόγου Options της εφαρμογής. Χρήσιμο για πλατφόρμες, όπως Mac, όπου μια εφαρμογή GUI δεν κληρονομεί απαραίτητα το κέλυφος περιβάλλον του χρήστη. Επίσης χρήσιμο για τη ρύθμιση/προβολή μεταβλητών περιβάλλοντος για τα εξωτερικά σύνολα εργαλείων που ελέγχονται από την εργαλειοθήκη επεξεργασίας, π.χ. SAGA, GRASS· και για την ενεργοποίηση εξόδου εντοπισμού σφαλμάτων για συγκεκριμένα τμήματα του πηγαίου κώδικα.
 
 ![image6](images/changelog-2.0_sys-env-options.png)
-### Feature: User-defined zoom scales
-A listing of zoom scales can now be configured for the application and optionally overridden per project. The list will show up in the `Scale` popup combo box in the main window status bar, allowing for quick access to known scales for efficiently viewing and working with the current data sources. Defined scales can be exported to an XML file that can be imported into other projects or another QGIS application.
+### Δυνατότητα: Κλίμακες zoom ορισμένες από τον χρήστη
+Μια λίστα κλιμάκων zoom μπορεί πλέον να διαμορφωθεί για την εφαρμογή και προαιρετικά να παρακαμφθεί ανά έργο. Η λίστα θα εμφανιστεί στο αναδυόμενο combo box `Scale` στη γραμμή κατάστασης του κύριου παραθύρου, επιτρέποντας γρήγορη πρόσβαση σε γνωστές κλίμακες για αποδοτική προβολή και εργασία με τις τρέχουσες πηγές δεδομένων. Οι ορισμένες κλίμακες μπορούν να εξαχθούν σε ένα αρχείο XML που μπορεί να εισαχθεί σε άλλα έργα ή σε άλλη εφαρμογή QGIS.
 
 ![image7](images/changelog-2.0_predefined-scales.png)
 ## Εξερεύνηση
-### Feature: Improvements to in-app browser panel
-- Directories can be filtered by wildcard or regex expressions
-- New `Project home` (parent directory of current project)
-- View `Properties` of the selected directory in a dialog
-- Choose which directories to `Fast scan`
-- Choose to `Add a directory` directly to `Favourites` via filesystem browse dialog
-- New `/Volumes` on Mac (hidden directory for access to external drives)
-- New `OWS` group (collation of available map server connections)
-- Open a second browser (`View -> Panels -> Browser (2)`) for drag-n-drop interactions between browser panels
-- Icons now sorted by item group type (filesystem, databases, map servers)
-- Layer `Properties` now have better visual layout
+### Δυνατότητα: Βελτιώσεις στο πάνελ browser εντός της εφαρμογής
+- Οι κατάλογοι μπορούν να φιλτραριστούν με εκφράσεις wildcard ή regex
+- Νέο `Project home` (γονικός κατάλογος του τρέχοντος έργου)
+- Προβολή `Properties` του επιλεγμένου καταλόγου σε ένα διάλογο
+- Επιλέξτε ποιους καταλόγους να σαρώνονται με `Fast scan`
+- Επιλέξτε `Add a directory` απευθείας στα `Favourites` μέσω του διαλόγου περιήγησης συστήματος αρχείων
+- Νέο `/Volumes` σε Mac (κρυφός κατάλογος για πρόσβαση σε εξωτερικούς δίσκους)
+- Νέα ομάδα `OWS` (συλλογή διαθέσιμων συνδέσεων διακομιστή χαρτών)
+- Ανοίξτε ένα δεύτερο browser (`View -> Panels -> Browser (2)`) για αλληλεπιδράσεις drag-n-drop μεταξύ των πάνελ browser
+- Τα εικονίδια ταξινομούνται πλέον κατά τύπο ομάδας στοιχείου (σύστημα αρχείων, βάσεις δεδομένων, διακομιστές χαρτών)
+- Τα `Properties` στρώματος έχουν πλέον καλύτερη οπτική διάταξη
 
 ![image8](images/changelog-2.0_browser.png)
-## Data Providers
-### Feature: Raster Data Provider overhaul
-The raster data provider system has been completely overhauled. One of the best new features stemming from this work is the ability to \'Layer -\> Save As\...\' to save any raster layer as a new layer. In the process you can clip, resample, and reproject the layer to a new Coordinate Reference System. You can also save a raster layer as a rendered image so if you for example have single band raster that you have applied a colour palette to, you can save the rendered layer out to a georeferenced RGB layer.
+## Πάροχοι δεδομένων
+### Δυνατότητα: Πλήρης ανανέωση παρόχου δεδομένων Raster
+Το σύστημα παρόχου δεδομένων raster έχει ανανεωθεί πλήρως. Μια από τις καλύτερες νέες δυνατότητες που προκύπτουν από αυτή την εργασία είναι η δυνατότητα \'Layer -\> Save As\...\' για αποθήκευση οποιουδήποτε στρώματος raster ως νέου στρώματος. Κατά τη διαδικασία μπορείτε να κόψετε, να δειγματοληπτήσετε ξανά και να επαναπροβάλετε το στρώμα σε ένα νέο Σύστημα Συντεταγμένων Αναφοράς. Μπορείτε επίσης να αποθηκεύσετε ένα στρώμα raster ως αποδοσμένη εικόνα, οπότε αν για παράδειγμα έχετε ένα raster μονής ζώνης στο οποίο έχετε εφαρμόσει μια παλέτα χρωμάτων, μπορείτε να εξάγετε το αποδοσμένο στρώμα σε ένα γεωαναφερόμενο στρώμα RGB.
 
 ![image9](images/Selection_017.png)
-### Feature: Oracle Spatial support
-QGIS 2.0 now includes Oracle Spatial support.
+### Δυνατότητα: Υποστήριξη Oracle Spatial
+Το QGIS 2.0 περιλαμβάνει πλέον υποστήριξη Oracle Spatial.
 
 ![image10](images/oracle.png)
-### Feature: Web Coverage Service provider added
-QGIS now provides native support for Web Coverage Service layers - the process for adding WCS is similar to adding a WMS layer or WFS layer.
-### Feature: Raster 2% cumulative cut by default
-Many raster imagery products have a large number of outliers which result in images having a washed out appearance. QGIS 2.0 intoduces much more fine grained control over the rendering behaviour of rasters, including using a 2% - 98% percent cumulative cut by default when determining the colour space for the image. The image here shows QGIS 1.8 (left) versus QGIS 2.0 (right) when rendering the same image with default settings.
+### Δυνατότητα: Προστέθηκε πάροχος Web Coverage Service
+Το QGIS παρέχει πλέον εγγενή υποστήριξη για στρώματα Web Coverage Service - η διαδικασία προσθήκης WCS είναι παρόμοια με την προσθήκη στρώματος WMS ή WFS.
+### Δυνατότητα: Raster με αθροιστικό cut 2% από προεπιλογή
+Πολλά προϊόντα απεικόνισης raster έχουν μεγάλο αριθμό ακραίων τιμών που οδηγούν σε εικόνες με ξεθωριασμένη εμφάνιση. Το QGIS 2.0 εισάγει πολύ πιο λεπτομερή έλεγχο της συμπεριφοράς απόδοσης των rasters, συμπεριλαμβανομένης της χρήσης ενός αθροιστικού cut 2% - 98% από προεπιλογή κατά τον καθορισμό του χρωματικού χώρου για την εικόνα. Η εικόνα εδώ δείχνει QGIS 1.8 (αριστερά) έναντι QGIS 2.0 (δεξιά) κατά την απόδοση της ίδιας εικόνας με προεπιλεγμένες ρυθμίσεις.
 
 ![image11](images/Selection_023.png)
-### Feature: WMS identify format
-It is now possible to select the format of the identify tool result for WMS layers if multiple known formats are supported by the server. The supported formats are HTML, feature (GML) and plain text. If the feature (GML) format is selected, the result is in the same form as for vector layers, the geometry may be highlighted and the feature including attributes and geometry may be copied to clipboard and pasted to another layer.
+### Δυνατότητα: Μορφή identify WMS
+Τώρα είναι δυνατό να επιλέξετε τη μορφή του αποτελέσματος του εργαλείου identify για στρώματα WMS εάν ο διακομιστής υποστηρίζει πολλαπλές γνωστές μορφές. Οι υποστηριζόμενες μορφές είναι HTML, feature (GML) και απλό κείμενο. Εάν επιλεγεί η μορφή feature (GML), το αποτέλεσμα είναι στην ίδια μορφή όπως για τα διανυσματικά στρώματα, η γεωμετρία μπορεί να επισημανθεί και το feature συμπεριλαμβανομένων χαρακτηριστικών και γεωμετρίας μπορεί να αντιγραφεί στο πρόχειρο και να επικολληθεί σε άλλο στρώμα.
 
 ![image12](images/wms-identify.png)
-### Feature: WMTS Support
-The WMS client in QGIS now supports WMTS (Web Mapping Tile Service) including selection of sub-datasets such as time slices. When adding a WMS layer from a compliant server, you will be prompted to select the time slice to display.
+### Δυνατότητα: Υποστήριξη WMTS
+Ο πελάτης WMS στο QGIS υποστηρίζει πλέον WMTS (Web Mapping Tile Service) συμπεριλαμβανομένης της επιλογής υπο-συνόλων δεδομένων όπως φέτες χρόνου. Κατά την προσθήκη ενός στρώματος WMS από έναν συμβατό διακομιστή, θα σας ζητηθεί να επιλέξετε τη φέτα χρόνου προς εμφάνιση.
 
 ![image13](images/Selection_035.png)
 ## Γενικά
-### Feature: Quantum GIS is now known only as \'QGIS\'
-The \'Quantum\' in \'Quantum GIS\' never had any particular significance and the duality of referring to our project as both `Quantum GIS` and `QGIS` caused some confusion. We are streamlining our project and as part of that process we are officially dropping the use of the word `Quantum` - henceforth we will be known only as `QGIS` (spelled with all letters in upper case). We will be updating all our code and publicity material to reflect this.
+### Δυνατότητα: Το Quantum GIS είναι πλέον γνωστό μόνο ως \'QGIS\''
+Το \'Quantum\' στο \'Quantum GIS\' δεν είχε ποτέ ιδιαίτερη σημασία και η δυαδικότητα της αναφοράς στο έργο μας ως τόσο `Quantum GIS` όσο και `QGIS` προκάλεσε κάποια σύγχυση. Εξορθολογίζουμε το έργο μας και ως μέρος αυτής της διαδικασίας καταργούμε επίσημα τη χρήση της λέξης `Quantum` - από εδώ και στο εξής θα είμαστε γνωστοί μόνο ως `QGIS` (γραμμένο με όλα τα γράμματα κεφαλαία). Θα ενημερώσουμε όλο τον κώδικα και το υλικό δημοσιότητας μας για να αντικατοπτρίζει αυτό.
 
 ![image14](images/qgis.png)
-## Labelling
-### Feature: New labelling system
-The labelling system has been totally overhauled - it now includes many new features such as drop shadows, \'highway shields\', many more data bound options, and various performance enhancements. We are slowly doing away with the \'old labels\' system, although you will still find that functionality available for this release, you should expect that it will disappear in a follow up release.
+## Ετικετοποίηση
+### Δυνατότητα: Νέο σύστημα ετικετοποίησης
+Το σύστημα ετικετοποίησης έχει ανανεωθεί πλήρως - περιλαμβάνει πλέον πολλές νέες δυνατότητες όπως drop shadows, \'highway shields\', πολλές περισσότερες επιλογές δεσμευμένες σε δεδομένα και διάφορες βελτιώσεις απόδοσης. Σταδιακά καταργούμε το σύστημα \'old labels\', αν και θα βρείτε ακόμα αυτή τη λειτουργικότητα διαθέσιμη σε αυτή την έκδοση, θα πρέπει να περιμένετε ότι θα εξαφανιστεί σε μια επόμενη έκδοση.
 
 ![image15](images/Layer_labeling_settings_003_1.png)
-### Feature: Expression based label properties
-The full power of normal label and rule expressions can now be used for label properties. Nearly every property can be defined with an expression or field value giving you more control over the label result. Expressions can refer to a field (e.g. set the font size to the value of the field \'font\') or can include more complex logic.
+### Δυνατότητα: Ιδιότητες ετικέτας βασισμένες σε εκφράσεις
+Η πλήρης δύναμη των κανονικών εκφράσεων ετικέτας και κανόνα μπορεί πλέον να χρησιμοποιηθεί για τις ιδιότητες ετικέτας. Σχεδόν κάθε ιδιότητα μπορεί να οριστεί με μια έκφραση ή τιμή πεδίου δίνοντάς σας περισσότερο έλεγχο στο αποτέλεσμα της ετικέτας. Οι εκφράσεις μπορούν να αναφέρονται σε ένα πεδίο (π.χ. ορίστε το μέγεθος γραμματοσειράς στην τιμή του πεδίου \'font\') ή μπορούν να περιλαμβάνουν πιο σύνθετη λογική.
 
-Examples of bindable properties include:
+Παραδείγματα δεσμεύσιμων ιδιοτήτων περιλαμβάνουν:
 - Γραμματοσειρά
 - Μέγεθος
 - Στυλ
 - Μέγεθος ζώνης επιρροής
 
 ![image16](images/2013-09-05_09_44_59-qgis-dev-bin.png)
-### Feature: Older labelling engine deprecated
-Use of the older labelling engine available in QGIS \<= 1.8 is now discouraged (i.e. deprecated), but has not been removed. This is to allow users to migrate existing projects from the old to new labelling engine.
+### Δυνατότητα: Η παλαιότερη μηχανή ετικετοποίησης αποσύρεται
+Η χρήση της παλαιότερης μηχανής ετικετοποίησης που είναι διαθέσιμη σε QGIS \<= 1.8 αποθαρρύνεται πλέον (δηλ. έχει αποσυρθεί), αλλά δεν έχει αφαιρεθεί. Αυτό γίνεται για να επιτραπεί στους χρήστες να μεταναστεύσουν υπάρχοντα έργα από την παλιά στη νέα μηχανή ετικετοποίησης.
 
-The following guidelines for working with the older engine in QGIS 2.0 apply:
-- Deprecated labelling tab is removed from vector layer properties dialog for new projects or older opened projects that don\'t use that labelling engine.
-- Deprecated tab remains active for older opened projects, if any layer uses them, and does not go away even if saving the project with no layers having the older labelling engine enabled.
+Ισχύουν οι ακόλουθες οδηγίες για εργασία με την παλαιότερη μηχανή στο QGIS 2.0:
+- Η απαρχαιωμένη καρτέλα ετικετοποίησης αφαιρείται από τον διάλογο ιδιοτήτων διανυσματικού στρώματος για νέα έργα ή παλαιότερα ανοιχτά έργα που δεν χρησιμοποιούν αυτή τη μηχανή ετικετοποίησης.
+- Η απαρχαιωμένη καρτέλα παραμένει ενεργή για παλαιότερα ανοιχτά έργα, εάν οποιοδήποτε στρώμα τις χρησιμοποιεί, και δεν εξαφανίζεται ακόμα και αν αποθηκεύσετε το έργο χωρίς στρώματα με την παλαιότερη μηχανή ετικετοποίησης ενεργοποιημένη.
 
-Deprecated labelling tab can be enabled/disabled for the current project, via Python console commands, e.g.:
+Η απαρχαιωμένη καρτέλα ετικετοποίησης μπορεί να ενεργοποιηθεί/απενεργοποιηθεί για το τρέχον έργο, μέσω εντολών κονσόλας Python, π.χ.:
 
     >>> QgsProject.instance().writeEntry('DeprecatedLabels', '/Enabled', True | False)
     # or
     >>> QgsProject.instance().removeEntry('DeprecatedLabels', '/')
     
-**NOTE**: There is a *very high likelihood* the deprecated labelling engine will be completely removed prior to the next stable release of QGIS. Please migrate older projects.
+**ΣΗΜΕΙΩΣΗ**: Υπάρχει *πολύ μεγάλη πιθανότητα* η απαρχαιωμένη μηχανή ετικετοποίησης να αφαιρεθεί πλήρως πριν από την επόμενη σταθερή έκδοση του QGIS. Παρακαλούμε μεταναστεύστε παλαιότερα έργα.
 
 ![image17](images/changelog-2.0_labels-deprecated.png)
 ## Υπόμνημα επιπέδου
-### Feature: Legend visual feedback and options
-- Total count for features in layer, as well as per symbol
-- Vector layers in edit mode now have a red pencil to indicate uncommitted (unsaved) edits
-- Active layer is now underlined, to indicate it in multi-layer selections or when there is no selection
-- Clicking in non-list-item whitespace now clears the selection
-- `Right-clicks` are now treated as `left-clicks` prior to showing the contextual menu, allowing for one click instead of two
-- Groups and layers can optionally be in a bold font style
-- Raster layer generated preview icons can now be turned off, for projects where such rendering may be slow
+### Δυνατότητα: Οπτική ανάδραση και επιλογές λεζάντας
+- Συνολική καταμέτρηση για features σε στρώμα, καθώς και ανά σύμβολο
+- Τα διανυσματικά στρώματα σε λειτουργία επεξεργασίας έχουν πλέον ένα κόκκινο μολύβι για να υποδεικνύουν μη δεσμευμένες (μη αποθηκευμένες) επεξεργασίες
+- Το ενεργό στρώμα είναι πλέον υπογραμμισμένο, για να υποδεικνύεται σε πολλαπλές επιλογές στρωμάτων ή όταν δεν υπάρχει επιλογή
+- Το κλικ σε κενό χώρο μη-στοιχείου λίστας καθαρίζει πλέον την επιλογή
+- Τα `Right-clicks` αντιμετωπίζονται πλέον ως `left-clicks` πριν από την εμφάνιση του μενού περιβάλλοντος, επιτρέποντας ένα κλικ αντί για δύο
+- Οι ομάδες και τα στρώματα μπορούν προαιρετικά να είναι σε έντονη γραμματοσειρά
+- Τα εικονίδια προεπισκόπησης που παράγονται από στρώμα raster μπορούν πλέον να απενεργοποιηθούν, για έργα όπου μια τέτοια απόδοση μπορεί να είναι αργή
 
 ![image18](images/changelog-2.0_visual-options.png)
-### Feature: Duplicate existing map layer
-Duplicate selected vector and raster layers in the map layer legend. Similar to importing the same data source again, as a separate layer, then copy/pasting style and symbology attributes.
+### Δυνατότητα: Διπλότυπο υπάρχοντος στρώματος χάρτη
+Δημιουργία διπλότυπου των επιλεγμένων διανυσματικών και raster στρωμάτων στη λεζάντα στρωμάτων χάρτη. Παρόμοιο με την εκ νέου εισαγωγή της ίδιας πηγής δεδομένων, ως ξεχωριστού στρώματος, και στη συνέχεια αντιγραφή/επικόλληση χαρακτηριστικών στυλ και συμβολολογίας.
 
 ![image19](images/changelog-2.0_dup-layer_1.png)
-### Feature: Multi-layer toggle editing commands
-User can now select multiple layers in legend and, if any of those are vector layers in edit mode, choose to save, rollback, or cancel current uncommitted edits. User can also choose to apply those actions across all layers, regardless of selection.
+### Δυνατότητα: Εντολές εναλλαγής επεξεργασίας πολλαπλών στρωμάτων
+Ο χρήστης μπορεί πλέον να επιλέξει πολλαπλά στρώματα στη λεζάντα και, αν κάποια από αυτά είναι διανυσματικά στρώματα σε λειτουργία επεξεργασίας, να επιλέξει αποθήκευση, επαναφορά ή ακύρωση των τρεχουσών μη δεσμευμένων επεξεργασιών. Ο χρήστης μπορεί επίσης να επιλέξει να εφαρμόσει αυτές τις ενέργειες σε όλα τα στρώματα, ανεξάρτητα από την επιλογή.
 
 ![image20](images/changelog-2.0_current-edits.png)
-## Map Composer
-### Feature: HTML Map Items
-You can now place html elements onto your map.
+## Συνθέτης Χαρτών
+### Δυνατότητα: Στοιχεία χάρτη HTML
+Μπορείτε πλέον να τοποθετήσετε στοιχεία html στον χάρτη σας.
 
 ![image21](images/Composer_1_006.png)
-### Feature: Multipage support
-A single composer window can now contain more then one page.
+### Δυνατότητα: Υποστήριξη πολλαπλών σελίδων
+Ένα μεμονωμένο παράθυρο συνθέτη μπορεί πλέον να περιέχει περισσότερες από μία σελίδες.
 
 ![image22](images/2013-09-08_22_31_33-Composer_1.png)
-### Feature: Expressions in composer labels
-The composer label item in 1.8 was quite limited and only allowed a single token \$CURRENT_DATE to be used. In 2.0 full expression support has been added too greater power and control of the final labels.
+### Δυνατότητα: Εκφράσεις σε ετικέτες συνθέτη
+Η ετικέτα του συνθέτη στην έκδοση 1.8 ήταν αρκετά περιορισμένη και επέτρεπε μόνο ένα μεμονωμένο token \$CURRENT_DATE για χρήση. Στην 2.0 προστέθηκε πλήρης υποστήριξη εκφράσεων για μεγαλύτερη δύναμη και έλεγχο των τελικών ετικετών.
 
-A label with an expression such as:
+Μια ετικέτα με μια έκφραση όπως:
 
     This was printed on: [% format_date( $now, 'dd.MM.yyyy')%]
     
-will be evaluated at print time (and display time) to generate:
+θα αξιολογηθεί κατά την εκτύπωση (και την εμφάνιση) για να παραγάγει:
 
     This was printed on: 06.09.2013
     
-When atlas generation is enabled the currently active features\' attribute values will also be accessible in the expressions allowing such things as:
+Όταν η δημιουργία atlas είναι ενεργοποιημένη, οι τιμές χαρακτηριστικών των τρεχόντων ενεργών features θα είναι επίσης προσβάσιμες στις εκφράσεις επιτρέποντας πράγματα όπως:
 
     Asset ID [% "ID" %] and the Tree Type is [% "TreeType" %]
     
 ![image23](images/2013-09-06_09_53_30-Composer_1.png)
-### Feature: Auto snap lines
-Having nicely align map items is critical to making nice printed maps. Auto snapping lines have been added to allow for easy composer object alignment by simply dragging an object close to another.
+### Δυνατότητα: Αυτόματες γραμμές σύλληψης
+Η καλή ευθυγράμμιση των στοιχείων χάρτη είναι κρίσιμη για τη δημιουργία όμορφων εκτυπωμένων χαρτών. Προστέθηκαν αυτόματες γραμμές σύλληψης για εύκολη ευθυγράμμιση αντικειμένων συνθέτη απλώς σύροντας ένα αντικείμενο κοντά σε άλλο.
 
 ![image24](images/2013-09-05_10_05_01-Composer_1.png)
-### Feature: Manual Snap Lines
-Sometimes you need to align objects a curtain distance on the composer. With the new manual snapping lines you are able to add manual snap lines which allow for better align objects using a common alignment. Simply drag from the top or side ruler to add new guide line.
+### Δυνατότητα: Χειροκίνητες γραμμές σύλληψης
+Μερικές φορές χρειάζεται να ευθυγραμμίσετε αντικείμενα σε μια συγκεκριμένη απόσταση στον συνθέτη. Με τις νέες χειροκίνητες γραμμές σύλληψης μπορείτε να προσθέσετε χειροκίνητες γραμμές σύλληψης που επιτρέπουν καλύτερη ευθυγράμμιση αντικειμένων χρησιμοποιώντας μια κοινή ευθυγράμμιση. Απλώς σύρετε από τον πάνω ή τον πλευρικό χάρακα για να προσθέσετε νέα γραμμή οδηγό.
 
 ![image25](images/2013-09-05_10_09_41-Composer_1.png)
-### Feature: Map series generation
-Ever needed to generate a map series? Of course you have. The composer now includes built in map series generation using the atlas feature. Coverage layers can be points, lines, polygons, and the current feature attribute data is available in labels for on the fly value replacement.
+### Δυνατότητα: Δημιουργία σειρών χαρτών
+Χρειάστηκε ποτέ να δημιουργήσετε μια σειρά χαρτών; Φυσικά ναι. Ο συνθέτης περιλαμβάνει πλέον ενσωματωμένη δημιουργία σειρών χαρτών χρησιμοποιώντας τη δυνατότητα atlas. Τα στρώματα κάλυψης μπορούν να είναι σημεία, γραμμές, πολύγωνα και τα δεδομένα χαρακτηριστικών του τρέχοντος feature είναι διαθέσιμα στις ετικέτες για άμεση αντικατάσταση τιμών.
 
 ![image26](images/Picture1.png)
-### Feature: Automatic overview support in map frame
-Need to show the current area of the main map frame in a smaller overview window. Now you can. The map frame now contains the ability to show the extents of other and will update when moved. Using this with the atlas generation feature now core in the composer allows for some slick map generation. Overview frame style uses the same styling as a normal map polygon object so your creativity is never restricted.
+### Δυνατότητα: Αυτόματη υποστήριξη επισκόπησης σε πλαίσιο χάρτη
+Χρειάζεται να εμφανίσετε την τρέχουσα περιοχή του κύριου πλαισίου χάρτη σε ένα μικρότερο παράθυρο επισκόπησης. Τώρα μπορείτε. Το πλαίσιο χάρτη περιέχει πλέον τη δυνατότητα να εμφανίζει τις εκτάσεις άλλων και θα ενημερώνεται όταν μετακινείται. Η χρήση αυτού με τη δυνατότητα δημιουργίας atlas που είναι πλέον βασική στον συνθέτη επιτρέπει την παραγωγή εντυπωσιακών χαρτών. Το στυλ πλαισίου επισκόπησης χρησιμοποιεί την ίδια μορφοποίηση με ένα κανονικό αντικείμενο πολυγώνου χάρτη, οπότε η δημιουργικότητά σας δεν περιορίζεται ποτέ.
 
 ![image27](images/Picture1_1.png)
-### Feature: Layer blending
-Layer blending makes it possible to combine layers in new and exciting ways. While in older versions, all you could do was to make the layer transparent, you can now choose between much more advanced options such as \"multiply\", \"darken only\", and many more.
+### Δυνατότητα: Ανάμειξη στρωμάτων
+Η ανάμειξη στρωμάτων καθιστά δυνατή τη συνδυασμό στρωμάτων με νέους και συναρπαστικούς τρόπους. Ενώ σε παλαιότερες εκδόσεις, το μόνο που μπορούσατε να κάνετε ήταν να κάνετε το στρώμα διαφανές, τώρα μπορείτε να επιλέξετε μεταξύ πολύ πιο προηγμένων επιλογών όπως \"multiply\", \"darken only\" και πολλές άλλες.
 
-Blending can be used in the normal map view as well as in print composer. For a short tutorial on how to use blending in print composer to make the most out of background images, see [\"Vintage map design using QGIS\"](http://anitagraser.com/2013/07/29/vintage-map-design-using-qgis/).
+Η ανάμειξη μπορεί να χρησιμοποιηθεί στην κανονική προβολή χάρτη καθώς και στον συνθέτη εκτύπωσης. Για ένα σύντομο σεμινάριο σχετικά με το πώς να χρησιμοποιήσετε την ανάμειξη στον συνθέτη εκτύπωσης για να αξιοποιήσετε στο έπακρο τις εικόνες υποβάθρου, δείτε [\"Vintage map design using QGIS\"](http://anitagraser.com/2013/07/29/vintage-map-design-using-qgis/).
 
 ![image28](images/printcomposer_blending_1.png)
-### Feature: HTML Label support
-HTML support has been added map composer label item to give you even more control over your final maps. HTML labels support full css styles sheets, html, and even javascript if you are that way inclined.
+### Δυνατότητα: Υποστήριξη ετικετών HTML
+Προστέθηκε υποστήριξη HTML στο στοιχείο ετικέτας του συνθέτη χάρτη για να σας δώσει ακόμα περισσότερο έλεγχο στους τελικούς σας χάρτες. Οι ετικέτες HTML υποστηρίζουν πλήρη φύλλα στυλ css, html και ακόμα javascript αν έχετε τέτοιες τάσεις.
 
 ![image29](images/html.png)
-### Feature: Multicolumn composer legend
-The composer legend now supports multiple columns. Splitting of a single layer with many classes into multiple columns is optional. Single symbol layers are now added by default as single line item. Three different styles may be assigned to layer/group title: Group, Subgroup or Hidden. Title styles allow arbitrary visual grouping of items. For example, a single symbol layer may be displayed as single line item or with layer title (like in 1.8), symbols from multiple following layers may be grouped into a single group (hiding titles) etc. Feature counts may be added to labels.
+### Δυνατότητα: Λεζάντα συνθέτη πολλών στηλών
+Η λεζάντα του συνθέτη υποστηρίζει πλέον πολλαπλές στήλες. Ο διαχωρισμός ενός μεμονωμένου στρώματος με πολλές κλάσεις σε πολλαπλές στήλες είναι προαιρετικός. Τα στρώματα μεμονωμένου συμβόλου προστίθενται πλέον από προεπιλογή ως στοιχείο μίας γραμμής. Τρία διαφορετικά στυλ μπορούν να εκχωρηθούν στον τίτλο στρώματος/ομάδας: Group, Subgroup ή Hidden. Τα στυλ τίτλου επιτρέπουν αυθαίρετη οπτική ομαδοποίηση στοιχείων. Για παράδειγμα, ένα στρώμα μεμονωμένου συμβόλου μπορεί να εμφανιστεί ως στοιχείο μίας γραμμής ή με τίτλο στρώματος (όπως στην 1.8), σύμβολα από πολλαπλά επόμενα στρώματα μπορούν να ομαδοποιηθούν σε μια μεμονωμένη ομάδα (κρύβοντας τίτλους) κ.λπ. Μετρήσεις features μπορούν να προστεθούν στις ετικέτες.
 
 ![image30](images/multicolumn-legend.png)
-### Feature: Updates to map composer management
-The following improvements have been made to map composer management:
-- Composer name can now be defined upon creation, optionally choosing to start from other composer names
-- Composers can now be duplicated
-- `New from Template` and from `Specific` (in Composer Manager) creates a composer from a template located anywhere on the filesystem
-- Parent project can now be saved directly from the composer work space
-- All composer management actions now accessible directly from the composer work space
+### Δυνατότητα: Ενημερώσεις στη διαχείριση συνθέτη χάρτη
+Οι ακόλουθες βελτιώσεις έχουν γίνει στη διαχείριση του συνθέτη χάρτη:
+- Το όνομα του συνθέτη μπορεί πλέον να οριστεί κατά τη δημιουργία, επιλέγοντας προαιρετικά να ξεκινήσετε από άλλα ονόματα συνθετών
+- Οι συνθέτες μπορούν πλέον να διπλασιαστούν
+- Τα `New from Template` και `Specific` (στο Composer Manager) δημιουργούν έναν συνθέτη από ένα πρότυπο που βρίσκεται οπουδήποτε στο σύστημα αρχείων
+- Το γονικό έργο μπορεί πλέον να αποθηκευτεί απευθείας από τον χώρο εργασίας του συνθέτη
+- Όλες οι ενέργειες διαχείρισης συνθέτη είναι πλέον προσβάσιμες απευθείας από τον χώρο εργασίας του συνθέτη
 
 ![image31](images/changelog-2.0_composer-mngmnt.png)
 ## Πρόσθετα
-### Feature: Revamped plugin manager
-In QGIS 1.x managing plugins was somewhat confusing with two interfaces - one for managing already installed plugins and one for fetching python plugins from an only plugin repository. In QGIS 2.0 we introduce **a new, unified, plugin manager** which provides a *one stop shop* for downloading, enabling/disabling and generally managing you plugins. Oh, and the user interface is gorgeous too with side tabs and easy to recognise icons!
+### Δυνατότητα: Ανανεωμένος διαχειριστής προσθέτων
+Στο QGIS 1.x η διαχείριση προσθέτων ήταν κάπως μπερδεμένη με δύο διεπαφές - μία για τη διαχείριση ήδη εγκατεστημένων προσθέτων και μία για τη λήψη προσθέτων python από ένα μόνο αποθετήριο προσθέτων. Στο QGIS 2.0 εισάγουμε **έναν νέο, ενοποιημένο διαχειριστή προσθέτων** που παρέχει ένα *κεντρικό σημείο εξυπηρέτησης* για λήψη, ενεργοποίηση/απενεργοποίηση και γενική διαχείριση των προσθέτων σας. Ω, και η διεπαφή χρήστη είναι επίσης πανέμορφη με πλευρικές καρτέλες και εύκολα αναγνωρίσιμα εικονίδια!
 
 ![image32](images/Plugin_Manager_024.png)
-## Programmability
-### Feature: New Python Console
-The new Python console gives you even more power. Now the with auto complete support, syntax highlighting, adjustable font settings. The side code editor allows for easier entry of larger blocks of code with the ability to open and run any Python file in the QGIS session.
+## Προγραμματιστικότητα
+### Δυνατότητα: Νέα κονσόλα Python
+Η νέα κονσόλα Python σας δίνει ακόμα περισσότερη δύναμη. Τώρα με υποστήριξη αυτόματης συμπλήρωσης, επισήμανση σύνταξης, ρυθμιζόμενες ρυθμίσεις γραμματοσειράς. Ο πλευρικός επεξεργαστής κώδικα επιτρέπει πιο εύκολη εισαγωγή μεγαλύτερων μπλοκ κώδικα με τη δυνατότητα ανοίγματος και εκτέλεσης οποιουδήποτε αρχείου Python στη συνεδρία QGIS.
 
 ![image33](images/pyconsole.png)
-### Feature: Even more expression functions
-With the expression engine being used more and more though out QGIS to allow for things like expression based labels and symbol, many more functions have been added to the expression builder and are all accessible though the expression builder. All functions include comprehensive help and usage guides for ease of use.
+### Δυνατότητα: Ακόμα περισσότερες συναρτήσεις εκφράσεων
+Καθώς η μηχανή εκφράσεων χρησιμοποιείται όλο και περισσότερο σε όλο το QGIS για πράγματα όπως ετικέτες και σύμβολα βασισμένα σε εκφράσεις, πολλές περισσότερες συναρτήσεις έχουν προστεθεί στον δημιουργό εκφράσεων και είναι όλες προσβάσιμες μέσω του δημιουργού εκφράσεων. Όλες οι συναρτήσεις περιλαμβάνουν ολοκληρωμένη βοήθεια και οδηγούς χρήσης για ευκολία χρήσης.
 
 ![image34](images/2013-09-06_09_10_49-Expression_based_label.png)
-### Feature: Custom expression functions
-If the expression engine doesn\'t have the function that you need. Not to worry. New functions can be added via a plugin using a simple Python API.
+### Δυνατότητα: Προσαρμοσμένες συναρτήσεις εκφράσεων
+Αν η μηχανή εκφράσεων δεν έχει τη συνάρτηση που χρειάζεστε. Μην ανησυχείτε. Νέες συναρτήσεις μπορούν να προστεθούν μέσω ενός προσθέτου χρησιμοποιώντας ένα απλό Python API.
 
 ![image35](images/2013-09-06_09_14_58-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
-### Feature: New cleaner Python API
-The Python API has been revamped to allow for a more cleaner, more pythonic, programming experience. The QGIS 2.0 API uses SIP V2 which removes the messy toString(), toInt() logic that was needed when working with values. Types are now converted into native Python types making for a much nicer API. Attributes access is now done on the feature itself using a simple key lookup, no more index lookup and attribute maps.
+### Δυνατότητα: Νέο πιο καθαρό Python API
+Το Python API έχει ανανεωθεί για να επιτρέπει μια πιο καθαρή, πιο pythonic, εμπειρία προγραμματισμού. Το API του QGIS 2.0 χρησιμοποιεί SIP V2 που αφαιρεί τη μπερδεμένη λογική toString(), toInt() που ήταν απαραίτητη κατά την εργασία με τιμές. Οι τύποι μετατρέπονται πλέον σε εγγενείς τύπους Python κάνοντας το API πολύ πιο ευχάριστο. Η πρόσβαση στα χαρακτηριστικά γίνεται πλέον στο ίδιο το feature χρησιμοποιώντας μια απλή αναζήτηση κλειδιού, όχι πια αναζήτηση με δείκτη και χάρτες χαρακτηριστικών.
 
     >>> feature['mycolumn'] = 10
     >>> feature['mycolumn']
     10
     
-The way features are read from a layer has also been improved allowing for multithreading in the future versions.
+Ο τρόπος με τον οποίο διαβάζονται τα features από ένα στρώμα έχει επίσης βελτιωθεί επιτρέποντας multithreading σε μελλοντικές εκδόσεις.
 
     for feature in layer.getFeatures():
            print feature['mycolumn']
     
 ![image36](images/2013-09-06_09_28_08-untitled__routing_-_Sublime_Text_UNREGISTERED.png)
-### Feature: Code compatibility with version 1.x releases
-As this is a major release, it is not completely API compatible with previous 1.x releases. In most cases porting your code should be fairly straightforward - you can use [this guide](https://github.com/qgis/QGIS/wiki/Python_plugin_API_changes_from_18_to_20) to get started. Please use the developer mailing list if you need further help.
+### Δυνατότητα: Συμβατότητα κώδικα με εκδόσεις 1.x
+Καθώς πρόκειται για μια σημαντική έκδοση, δεν είναι πλήρως συμβατή API με προηγούμενες εκδόσεις 1.x. Στις περισσότερες περιπτώσεις η μεταφορά του κώδικά σας θα πρέπει να είναι αρκετά απλή - μπορείτε να χρησιμοποιήσετε [αυτόν τον οδηγό](https://github.com/qgis/QGIS/wiki/Python_plugin_API_changes_from_18_to_20) για να ξεκινήσετε. Παρακαλούμε χρησιμοποιήστε τη λίστα αλληλογραφίας προγραμματιστών αν χρειάζεστε περαιτέρω βοήθεια.
 
 ![image37](images/Selection_021.png)
-### Feature: Python project macros
-A Python module, saved into a project.qgs file, can be loaded and have specific functions run on the following project events:
+### Δυνατότητα: Μακροεντολές έργου Python
+Ένα module Python, αποθηκευμένο σε ένα αρχείο project.qgs, μπορεί να φορτωθεί και να εκτελέσει συγκεκριμένες συναρτήσεις στα ακόλουθα συμβάντα έργου:
 - `openProject()`
 - `saveProject()`
 - `closeProject()`
 
-Whether the macros are run can be configured in the application options.
+Το αν εκτελούνται οι μακροεντολές μπορεί να διαμορφωθεί στις επιλογές της εφαρμογής.
 
 ![image38](images/changelog-2.0_project-macros_w-setttings.png)
 ## Σύμβολα
-### Feature: Data defined properties
-With the new data defined properties, it is possible to control symbol type, size, color, rotation, and many other properties through feature attributes.
+### Δυνατότητα: Ιδιότητες ορισμένες από δεδομένα
+Με τις νέες ιδιότητες που ορίζονται από δεδομένα, είναι δυνατό να ελέγξετε τον τύπο συμβόλου, το μέγεθος, το χρώμα, την περιστροφή και πολλές άλλες ιδιότητες μέσω των χαρακτηριστικών των features.
 
 ![image39](images/datadefinedproperties2.png)
-### Feature: Improved symbol layer management
-The new symbol layer overview uses a clear, tree-structured layout which allows for easy and fast access to all symbol layers.
+### Δυνατότητα: Βελτιωμένη διαχείριση στρωμάτων συμβόλων
+Η νέα επισκόπηση στρωμάτων συμβόλων χρησιμοποιεί μια καθαρή, δενδρική διάταξη που επιτρέπει εύκολη και γρήγορη πρόσβαση σε όλα τα στρώματα συμβόλων.
 
 ![image40](images/symbollayertree.png)
-### Feature: Support for transparency in colour definitions
-In most places where you select colours, QGIS now allows you to specify the alpha channel (which determins how transparent the colour should be). This allows you to create great looking maps and to hide data easily that you don\'t want users to see.
+### Δυνατότητα: Υποστήριξη διαφάνειας στους ορισμούς χρωμάτων
+Στα περισσότερα μέρη όπου επιλέγετε χρώματα, το QGIS σας επιτρέπει πλέον να καθορίσετε το κανάλι alpha (το οποίο καθορίζει πόσο διαφανές πρέπει να είναι το χρώμα). Αυτό σας επιτρέπει να δημιουργείτε εντυπωσιακούς χάρτες και να κρύβετε εύκολα δεδομένα που δεν θέλετε να βλέπουν οι χρήστες.
 
 ![image41](images/Layer_Properties_-_nat_026_1.png)
-### Feature: Color Control for Raster Layers
-QGIS 2.0 allows you to precisely control exactly how you\'d like raster layers to appear. You now have complete control over the brightness, contrast and saturation of raster layers. There\'s even options to allow display of rasters in grayscale or by colorising with a specified color.
+### Δυνατότητα: Έλεγχος χρώματος για στρώματα Raster
+Το QGIS 2.0 σας επιτρέπει να ελέγχετε με ακρίβεια ακριβώς πώς θέλετε να εμφανίζονται τα στρώματα raster. Έχετε πλέον πλήρη έλεγχο της φωτεινότητας, της αντίθεσης και του κορεσμού των στρωμάτων raster. Υπάρχουν ακόμα επιλογές για εμφάνιση rasters σε κλίμακα του γκρι ή με χρωματισμό με ένα καθορισμένο χρώμα.
 
 ![image42](images/Layer_Properties_-_blue_marble_032.png)
-### Feature: Copy symbology between layers
-Its now super easy to copy symbology from one layer to another layer. If you are working with several similar layer, you can simply `right-click` on one layer, choose `Copy Style` from the context menu and then `right-click` on another layer and choose `Paste-Style`.
+### Δυνατότητα: Αντιγραφή συμβολολογίας μεταξύ στρωμάτων
+Τώρα είναι υπερ-εύκολο να αντιγράψετε συμβολολογία από ένα στρώμα σε άλλο. Αν εργάζεστε με πολλά παρόμοια στρώματα, μπορείτε απλώς να κάνετε `right-click` σε ένα στρώμα, να επιλέξετε `Copy Style` από το μενού περιβάλλοντος και στη συνέχεια να κάνετε `right-click` σε ένα άλλο στρώμα και να επιλέξετε `Paste-Style`.
 
 ![image43](images/Selection_034.png)
-### Feature: Save styles in your database
-If you are using a database vector data store, you can now store the layer style definitions directly in the database. This makes it easy to share styled layers in an enterprise or multi-user environment.
+### Δυνατότητα: Αποθήκευση στυλ στη βάση δεδομένων σας
+Αν χρησιμοποιείτε ένα αποθετήριο διανυσματικών δεδομένων βάσης δεδομένων, μπορείτε πλέον να αποθηκεύσετε τους ορισμούς στυλ στρώματος απευθείας στη βάση δεδομένων. Αυτό καθιστά εύκολη την κοινή χρήση στυλιζαρισμένων στρωμάτων σε εταιρικό ή πολλαπλών χρηστών περιβάλλον.
 
 ![image44](images/Selection_037.png)
-### Feature: Colour ramp support
-Colour ramps are now available in many places in QGIS symbology settings and QGIS ships with a rich, extensible set of colour ramps. You can also design your own and many [cpt-city](http://soliton.vm.bytemark.co.uk/pub/cpt-city/) themes are included in QGIS now \'out of the box\'. Color ramps even have full support for transparency!
+### Δυνατότητα: Υποστήριξη χρωματικών διαβαθμίσεων
+Οι χρωματικές διαβαθμίσεις είναι πλέον διαθέσιμες σε πολλά μέρη των ρυθμίσεων συμβολολογίας QGIS και το QGIS συνοδεύεται από ένα πλούσιο, επεκτάσιμο σύνολο χρωματικών διαβαθμίσεων. Μπορείτε επίσης να σχεδιάσετε τις δικές σας και πολλά θέματα [cpt-city](http://soliton.vm.bytemark.co.uk/pub/cpt-city/) περιλαμβάνονται πλέον στο QGIS \'out of the box\'. Οι χρωματικές διαβαθμίσεις έχουν ακόμα πλήρη υποστήριξη για διαφάνεια!
 
 ![image45](images/Selection_038.png)
-### Feature: Set custom default styles for all layer types
-Now QGIS lets you control how new layers will be drawn when they do not have an existing `.qml` style defined. You can also set the default transparency level for new layers and whether symbols should have random colours assigned to them.
+### Δυνατότητα: Ορισμός προσαρμοσμένων προεπιλεγμένων στυλ για όλους τους τύπους στρωμάτων
+Τώρα το QGIS σας επιτρέπει να ελέγχετε πώς θα σχεδιάζονται τα νέα στρώματα όταν δεν έχουν ορισμένο υπάρχον στυλ `.qml`. Μπορείτε επίσης να ορίσετε το προεπιλεγμένο επίπεδο διαφάνειας για νέα στρώματα και αν τα σύμβολα πρέπει να έχουν τυχαία χρώματα εκχωρημένα σε αυτά.
 
 ![image46](images/Screen_Shot_2013-09-12_at_11.18.52_PM.png)
-## User Interface
-### Feature: New icon theme
-We have updated out icon theme to use the \'GIS\' theme which introduces an improved level of consistency and professionalism to the QGIS user interface.
+## Διεπαφή Χρήστη
+### Δυνατότητα: Νέο θέμα εικονιδίων
+Έχουμε ενημερώσει το θέμα εικονιδίων μας ώστε να χρησιμοποιεί το θέμα \'GIS\' το οποίο εισάγει ένα βελτιωμένο επίπεδο συνέπειας και επαγγελματισμού στη διεπαφή χρήστη του QGIS.
 
 ![image47](images/Selection_001_1.png)
-### Feature: Side tabs, collapsable groups
-We have standardised the layout of tabs and introduced collapsible group boxes into many of our dialogs to make navigating the various options more easy, and to make better use of screen real estate.
+### Δυνατότητα: Πλευρικές καρτέλες, αναδιπλούμενες ομάδες
+Τυποποιήσαμε τη διάταξη των καρτελών και εισάγαμε αναδιπλούμενα πλαίσια ομάδων σε πολλά από τα διαλόγους μας για να κάνουμε την πλοήγηση στις διάφορες επιλογές πιο εύκολη και για καλύτερη χρήση του χώρου οθόνης.
 
 ![image48](images/Selection_005.png)
-### Feature: Soft notifications
-In many cases we want to tell you something, but we don\'t want to stop your work or get in your way. With the new notification system QGIS can let you know about important information via a yellow message bar that appears at the top of the map canvas but doesn\'t force you to deal with it if you are busy doing something else. Programmers can create these notification (e.g. from a plugin) too using our python API.
+### Δυνατότητα: Ήπιες ειδοποιήσεις
+Σε πολλές περιπτώσεις θέλουμε να σας πούμε κάτι, αλλά δεν θέλουμε να σταματήσουμε την εργασία σας ή να μπαίνουμε στη μέση. Με το νέο σύστημα ειδοποιήσεων το QGIS μπορεί να σας ενημερώσει για σημαντικές πληροφορίες μέσω μιας κίτρινης μπάρας μηνυμάτων που εμφανίζεται στο πάνω μέρος του καμβά χάρτη αλλά δεν σας αναγκάζει να την αντιμετωπίσετε αν είστε απασχολημένοι με κάτι άλλο. Οι προγραμματιστές μπορούν να δημιουργήσουν επίσης αυτές τις ειδοποιήσεις (π.χ. από ένα πρόσθετο) χρησιμοποιώντας το python API μας.
 
 ![image49](images/Selection_030.png)
-### Feature: Application custom font and Qt stylesheet
-The system font used for the application\'s user interface can now be set. Any C++ or Python plugin that is a child of the QGIS GUI application or has copied/applied the application\'s GUI stylesheet can inherit its styling, which is useful for GUI fixes across platforms and when using custom QGIS Qt widgets, like `QgsCollapsibleGroupBox`.
+### Δυνατότητα: Προσαρμοσμένη γραμματοσειρά εφαρμογής και φύλλο στυλ Qt
+Η γραμματοσειρά συστήματος που χρησιμοποιείται για τη διεπαφή χρήστη της εφαρμογής μπορεί πλέον να οριστεί. Οποιοδήποτε πρόσθετο C++ ή Python που είναι παιδί της εφαρμογής GUI QGIS ή έχει αντιγράψει/εφαρμόσει το φύλλο στυλ GUI της εφαρμογής μπορεί να κληρονομήσει τη μορφοποίησή του, κάτι που είναι χρήσιμο για διορθώσεις GUI σε πλατφόρμες και κατά τη χρήση προσαρμοσμένων widget Qt QGIS, όπως το `QgsCollapsibleGroupBox`.
 
-The generated QGIS GUI application stylesheet for the current platform can be accessed after launching with (in PyQGIS):
+Το παραγόμενο φύλλο στυλ της εφαρμογής GUI QGIS για την τρέχουσα πλατφόρμα μπορεί να προσπελαστεί μετά την εκκίνηση με (στο PyQGIS):
 
     qgis.utils.iface.mainWindow().styleSheet()
     
 ![image50](images/changelog-2.0_app-font.png)
-### Feature: Live color chooser dialogs and buttons
-Every color chooser button throughout the interface has been updated to give visual feedback on whether the current color has a transparent, or \'alpha,\' component. The color chooser opened by the new color buttons will now always be the default for the operating system. If the user has `Use live-updating color chooser dialogs` checked under `Options -> General -> Application`, any change in the color chooser will immediately be shown in the color button and for any item currently being edited, where applicable.
+### Δυνατότητα: Διάλογοι και κουμπιά ζωντανού επιλογέα χρώματος
+Κάθε κουμπί επιλογέα χρώματος σε όλη τη διεπαφή έχει ενημερωθεί για να δίνει οπτική ανάδραση σχετικά με το αν το τρέχον χρώμα έχει διαφανές ή \'alpha,\' στοιχείο. Ο επιλογέας χρώματος που ανοίγει από τα νέα κουμπιά χρώματος θα είναι πλέον πάντα ο προεπιλεγμένος για το λειτουργικό σύστημα. Αν ο χρήστης έχει το `Use live-updating color chooser dialogs` επιλεγμένο κάτω από το `Options -> General -> Application`, οποιαδήποτε αλλαγή στον επιλογέα χρώματος θα εμφανίζεται αμέσως στο κουμπί χρώματος και για οποιοδήποτε στοιχείο επεξεργάζεται αυτή τη στιγμή, όπου εφαρμόζεται.
 
 ![image51](images/changelog-2.0_live-color-dlgs.png)
-### Feature: SVG Annotations
-With QGIS 2.0 you can now add SVG annotations to your map - either pinned to a specific place or in a relative position over the map canvas.
+### Δυνατότητα: Σχολιασμοί SVG
+Με το QGIS 2.0 μπορείτε πλέον να προσθέσετε σχολιασμούς SVG στον χάρτη σας - είτε καρφιτσωμένους σε μια συγκεκριμένη τοποθεσία είτε σε σχετική θέση πάνω από τον καμβά χάρτη.
 
 ![image52](images/Screen_Shot_2013-09-14_at_9.39.11_AM.png)
-### Feature: Drag and drop form builder
-QGIS 2.0 supports a great new system for creating data entry forms. With the drag and drop form designer you can create smart looking forms with tabs to group common fields together. Now it is much easier to control the data entry experience for your users.
+### Δυνατότητα: Δημιουργός φορμών με drag and drop
+Το QGIS 2.0 υποστηρίζει ένα εξαιρετικό νέο σύστημα για τη δημιουργία φορμών εισαγωγής δεδομένων. Με τον σχεδιαστή φορμών drag and drop μπορείτε να δημιουργήσετε έξυπνες φόρμες με καρτέλες για ομαδοποίηση κοινών πεδίων. Τώρα είναι πολύ πιο εύκολο να ελέγξετε την εμπειρία εισαγωγής δεδομένων για τους χρήστες σας.
 
 ![image53](images/Screen_Shot_2013-09-14_at_2.17.27_PM.png)
-### Feature: Default action tool
-If you are a user of vector layer actions (small tasks that can run when you click on a feature), you will love the new action tool on the toolbar. With it you can select an active action and then click on your features to invoke that action.
+### Δυνατότητα: Προεπιλεγμένο εργαλείο ενέργειας
+Αν είστε χρήστης ενεργειών διανυσματικού στρώματος (μικρές εργασίες που μπορούν να εκτελεστούν όταν κάνετε κλικ σε ένα feature), θα λατρέψετε το νέο εργαλείο ενέργειας στη γραμμή εργαλείων. Με αυτό μπορείτε να επιλέξετε μια ενεργή ενέργεια και στη συνέχεια να κάνετε κλικ στα features σας για να την καλέσετε.
 
 ![image54](images/Screen_Shot_2013-09-14_at_2.27.03_PM.png)
 

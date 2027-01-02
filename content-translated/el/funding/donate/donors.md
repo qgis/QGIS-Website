@@ -8,11 +8,11 @@ type: page
 ---
 {{<content-start >}}
 # Δωρητές
-Donations can be of any amount, via our bank account, Stripe or Paypal (information available at [Donations]({{< ref "/funding/donate.md" >}}) page). Even a small donation can make a difference and help to reach important project goals!
+Οι δωρεές μπορεί να είναι οποιουδήποτε ποσού, μέσω του τραπεζικού μας λογαριασμού, Stripe ή Paypal (πληροφορίες διαθέσιμες στη σελίδα [Δωρεές]({{< ref "/funding/donate.md" >}})). Ακόμη και μια μικρή δωρεά μπορεί να κάνει τη διαφορά και να βοηθήσει στην επίτευξη σημαντικών στόχων του έργου!
 
-If you wish to send us a larger donation, you are strongly encouraged to use the bank account or stripe (if you want to do credit card payments) rather than PayPal (they have higher payment fees and an unnecessary currency conversion is involved). Please contact [finance@qgis.org](mailto:finance@qgis.org) if you want to pay larger amounts with credit cards through Stripe. We can send you a payment link and/or invoice.
+Εάν επιθυμείτε να μας στείλετε μια μεγαλύτερη δωρεά, σας συνιστούμε ανεπιφύλακτα να χρησιμοποιήσετε τον τραπεζικό λογαριασμό ή το stripe (εάν θέλετε να κάνετε πληρωμές με πιστωτική κάρτα) αντί για το PayPal (έχουν υψηλότερα τέλη πληρωμής και εμπλέκεται μια περιττή μετατροπή νομίσματος). Επικοινωνήστε με το [finance@qgis.org](mailto:finance@qgis.org) εάν θέλετε να πληρώσετε μεγαλύτερα ποσά με πιστωτικές κάρτες μέσω Stripe. Μπορούμε να σας στείλουμε έναν σύνδεσμο πληρωμής και/ή τιμολόγιο.
 
-Donations to QGIS are tax-deductible in several countries. Please refer to your local tax office for details.
+Οι δωρεές στο QGIS εκπίπτουν από τον φόρο σε αρκετές χώρες. Ανατρέξτε στην τοπική σας εφορία για λεπτομέρειες.
 
 {{<donors >}}
 

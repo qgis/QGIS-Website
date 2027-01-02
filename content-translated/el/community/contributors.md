@@ -3,7 +3,7 @@ HasBanner: true
 draft: false
 heroImage: img/involve.jpg
 sidebar: true
-subtitle: Recognizing the amazing people and organizations that make QGIS possible
+subtitle: Αναγνώριση των εκπληκτικών ανθρώπων και οργανισμών που κάνουν το QGIS δυνατό
 title: Συνεισφέροντες QGIS
 type: page
 
@@ -13,10 +13,10 @@ type: page
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Sol Katz Award Recipients
-Celebrating QGIS contributors who received the prestigious Sol Katz Award for exceptional leadership and contributions to geospatial open source software.
+## Παραλήπτες του Βραβείου Sol Katz
+Τιμούμε τους συνεισφέροντες του QGIS που έλαβαν το έγκριτο Βραβείο Sol Katz για την εξαιρετική ηγεσία και τις συνεισφορές τους στο γεωχωρικό λογισμικό ανοιχτού κώδικα.
 
-{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="View recipients" >}}
+{{<button class="is-success" link="/community/contributors/sol-katz-award/" text="Δείτε τους παραλήπτες" >}}
 
 {{<rich-content-end >}}
 
@@ -31,10 +31,10 @@ Celebrating QGIS contributors who received the prestigious Sol Katz Award for ex
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Contributing Organizations
-Organizations making meaningful contributions to the QGIS project through development and collaboration
+## Συνεισφέροντες Οργανισμοί
+Οργανισμοί που συνεισφέρουν ουσιαστικά στο έργο QGIS μέσω της ανάπτυξης και της συνεργασίας
 
-{{<button class="is-success" link="/community/contributors/organisations/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/organisations/" text="Δείτε τη λίστα" >}}
 
 {{<rich-content-end >}}
 
@@ -49,10 +49,10 @@ Organizations making meaningful contributions to the QGIS project through develo
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Individual Contributors
-Celebrating the developers and contributors who help build QGIS through their code contributions and collaborative efforts.
+## Μεμονωμένοι Συνεισφέροντες
+Τιμούμε τους προγραμματιστές και τους συνεισφέροντες που βοηθούν στη δημιουργία του QGIS μέσω των συνεισφορών τους σε κώδικα και των συνεργατικών προσπαθειών.
 
-{{<button class="is-success" link="/community/contributors/individuals/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/individuals/" text="Δείτε τη λίστα" >}}
 
 {{<rich-content-end >}}
 
@@ -67,10 +67,10 @@ Celebrating the developers and contributors who help build QGIS through their co
 {{<rich-box-start layoutClass="has-right rounded" >}}
 
 {{<rich-content-start themeClass="coloring-1" >}}
-## Supporting Contributors
-Recognizing valuable contributions beyond code commits—community support, outreach, and behind-the-scenes efforts.
+## Υποστηρικτικοί Συνεισφέροντες
+Αναγνώριση πολύτιμων συνεισφορών πέρα από τα commits κώδικα—υποστήριξη της κοινότητας, διάδοση και προσπάθειες παρασκηνίου.
 
-{{<button class="is-success" link="/community/contributors/supporting/" text="View list" >}}
+{{<button class="is-success" link="/community/contributors/supporting/" text="Δείτε τη λίστα" >}}
 
 {{<rich-content-end >}}
 

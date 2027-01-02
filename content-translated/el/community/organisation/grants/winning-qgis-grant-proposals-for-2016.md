@@ -1,11 +1,12 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2016-10-04'
-description: We are extremely pleased to announce the winning proposals for our 2016
-  QGIS.ORG grant programme. Funding for the programme was…
+description: Είμαστε εξαιρετικά στην ευχάριστη θέση να ανακοινώσουμε τις νικήτριες
+  προτάσεις για το πρόγραμμα επιχορηγήσεων QGIS.ORG 2016. Η χρηματοδότηση του προγράμματος
+  ήταν…
 externalLink: https://blog.qgis.org/2016/10/04/winning-qgis-grant-proposals-for-2016/
-title: Winning QGIS Grant Proposals for 2016
+title: Νικήτριες Προτάσεις Επιχορήγησης QGIS για το 2016
 
 ---

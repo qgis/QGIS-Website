@@ -55,10 +55,10 @@ QGIS.ORG Via Geinas 2, CH-7031 Laax
 * Harrissou Sant-anna \[από 5.2020\]
 * Nyall Dawson \[από 5.2020\]
 
-### Voting Members
-According to our statutes, for each user group that is formed, that group will select a QGIS User Group Voting Member to represent their interests. These voting members are listed [here]({{< ref "/community/groups.md" >}}) . Please email [trademark@qgis.org](mailto:trademark@qgis.org) if you have registered a new user group, or have changed your user group representative.
+### Ψηφίζοντα Μέλη
+Σύμφωνα με το καταστατικό μας, για κάθε ομάδα χρηστών που σχηματίζεται, η ομάδα αυτή θα επιλέξει ένα Ψηφίζον Μέλος Ομάδας Χρηστών QGIS για να εκπροσωπεί τα συμφέροντά της. Αυτά τα ψηφίζοντα μέλη αναφέρονται [εδώ]({{< ref "/community/groups.md" >}}) . Παρακαλούμε στείλτε email στο [trademark@qgis.org](mailto:trademark@qgis.org) εάν έχετε καταχωρήσει μια νέα ομάδα χρηστών ή έχετε αλλάξει τον εκπρόσωπο της ομάδας χρηστών σας.
 ### Μέλη με Δικαίωμα Ψήφου από την Κοινότητα
-According to our statutes, one member from the broader community can be elected for each voting member. The following list includes the current community voting members:
+Σύμφωνα με το καταστατικό μας, ένα μέλος από την ευρύτερη κοινότητα μπορεί να εκλεγεί για κάθε ψηφίζον μέλος. Η παρακάτω λίστα περιλαμβάνει τα τρέχοντα ψηφίζοντα μέλη της κοινότητας:
 * Martin Dobias, Σλοβακία
 * Nathan Woodrow, Αυστραλία
 * Matthias Kuhn, Ελβετία
@@ -67,21 +67,21 @@ According to our statutes, one member from the broader community can be elected 
 * Giovanni Manghi, Πορτογαλία
 * Denis Rouzaud, Ελβετία
 * Alexander Bruy, Ουκρανία
-* Regis Haubourg, France (_suspended while serving as a PSC member_)
+* Regis Haubourg, Γαλλία (_σε αναστολή όσο υπηρετεί ως μέλος της PSC_)
 * Even Rouault, Γαλλία
 * Werner Macho, Αυστρία
 * Vincent Picavet, Γαλλία
 * Yves Jacolin, Γαλλία
 
 Προστέθηκε το 2017
-* Alessandro Pasotti, Italy (_suspended while serving as a PSC member_)
+* Alessandro Pasotti, Ιταλία (_σε αναστολή όσο υπηρετεί ως μέλος της PSC_)
 * Victor Olaya, Γαλλία/Ισπανία
 * Lene Fischer, Δανία
 * Paul Blottiere, Γαλλία
 * Mathieu Pellerin, Ινδονησία
 * Luigi Pirelli, Ισπανία
 * Alexandre Neto, Πορτογαλία
-* Tom Chadwin, United Kingdom
+* Tom Chadwin, Ηνωμένο Βασίλειο
 * Marco Hugentobler, Ελβετία
 
 Προστέθηκε το 2018
@@ -91,7 +91,7 @@ According to our statutes, one member from the broader community can be elected 
 * Κανένα (Δεν δημιουργήθηκαν νέες ομάδες χρηστών)
 
 Προστέθηκε το 2020
-* David Signer, Switzerland
+* David Signer, Ελβετία
 * Enrico Ferreguti, Ιταλία
 * Etienne Trimaille, Γαλλία
 * Pedro Venâncio, Πορτογαλία
@@ -103,15 +103,15 @@ According to our statutes, one member from the broader community can be elected 
 
 Προστέθηκε το 2022
 * Adelcides Varela, Πράσινο Ακρωτήριο
-* Germán Carrillo, Colombia
+* Germán Carrillo, Κολομβία
 
-Added 2024
-* Stefanos Natsis, Greece
-* Isabel Kiefer, Switzerland
-* Damiano Lombardi, Switzerland
+Προστέθηκε 2024
+* Stefanos Natsis, Ελλάδα
+* Isabel Kiefer, Ελβετία
+* Damiano Lombardi, Ελβετία
 
-Added 2026
-* Lova Andriarimalala, Madagascar
+Προστέθηκε 2026
+* Lova Andriarimalala, Μαδαγασκάρη
 
 ### OSGEO Μέλος με Δικαίωμα Ψήφου
 * Michael Smith [από το 2015/16]
@@ -123,7 +123,7 @@ Added 2026
 ### Ομάδα Πακεταρίσματος
 Το QGIS πακετάρεται για διαφορετικούς τύπους λειτουργικών συστημάτων. Τα άτομα που είναι υπεύθυνα για αυτά τα πακέτα είναι τα εξής:
 * Ομάδα Windows: Jürgen E. Fischer
-* MacOS Team: Matthias Kuhn, OPENGIS.ch
+* Ομάδα MacOS: Matthias Kuhn, OPENGIS.ch
 * Ομάδα Linux:
   * Διαχειριστής OpenSuSE RPM: Angelos Tzotsos
   * Διαχειριστής Fedora RPM: Daniel Viganò

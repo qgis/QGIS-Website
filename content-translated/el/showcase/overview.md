@@ -17,18 +17,18 @@ type: page
 
 {{<button fullwidth="true" icon="fa-solid fa-calendar" class="is-success" link="showcase/user-group-events" text="Νέα Ομάδων Χρηστών" >}}
 
-| User events around the world. |
+| Γεγονότα χρηστών σε όλο τον κόσμο. |
 
 {{<button fullwidth="true" icon="fa-solid fa-person" class="is-success" link="showcase/case-studies/" text="Μελέτες Περίπτωσης" >}}
 
-| Case studies of QGIS being applied to real world problems. |
+| Μελέτες περίπτωσης εφαρμογής του QGIS σε πραγματικά προβλήματα. |
 
 {{<button fullwidth="true" icon="fa-solid fa-map" class="is-success" link="showcase/maps/" text="Χάρτες" >}}
 
-| Amazing maps created using QGIS. |
+| Θαυμάσιοι χάρτες που δημιουργήθηκαν με QGIS. |
 
 {{<button fullwidth="true" icon="fa-solid fa-display" class="is-success" link="showcase/screenshots/" text="Στιγμιότυπα οθόνης" >}}
 
-| Screenshots of QGIS in action. |
+| Στιγμιότυπα οθόνης του QGIS σε δράση. |
 
 {{<content-end >}}

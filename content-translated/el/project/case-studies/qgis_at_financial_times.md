@@ -7,145 +7,145 @@ featured: true
 section: έργο
 sidebar: true
 thumbnail: images/ft_europe_migration_balkan-route.png
-title: Use of QGIS at the Financial Times Graphics Team
+title: Χρήση του QGIS στην Ομάδα Γραφικών των Financial Times
 type: case-study
 
 ---
 {{<content-start >}}
-# Use of QGIS at the Financial Times Graphics Team
+# Χρήση του QGIS στην Ομάδα Γραφικών των Financial Times
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>April 01, 2016</span>
+  <span>01 Απριλίου 2016</span>
 </p>
 
-## Interview with Steven Bernard (Interactive Design Editor)
-Steven is an Interactive Design Editor at Financial Times. You can find him on [Twitter](https://twitter.com/sdbernard). He also publishes useful [HOWTO Videos on Youtube](https://t.co/6aTE6G8h0T) for certain cartographic tasks in QGIS.
+## Συνέντευξη με τον Steven Bernard (Interactive Design Editor)
+Ο Steven είναι Interactive Design Editor στους Financial Times. Μπορείτε να τον βρείτε στο [Twitter](https://twitter.com/sdbernard). Δημοσιεύει επίσης χρήσιμα [βίντεο HOWTO στο Youtube](https://t.co/6aTE6G8h0T) για ορισμένες χαρτογραφικές εργασίες στο QGIS.
 
-**QGIS**: Steven, What is the name of the team you work at FT? Can you provide us a little bit of background about what your team at FT is doing?
+**QGIS**: Steven, ποιο είναι το όνομα της ομάδας στην οποία εργάζεσαι στο FT; Μπορείς να μας δώσεις λίγο υπόβαθρο σχετικά με το τι κάνει η ομάδα σου στο FT;
 
-**Steve**: Our team is in a transition period at the moment, we have a new data visualisation editor, Alan Smith OBE (formerly of the ONS) who is shaking things up and creating a single graphics team. Traditionally we had a web graphics team and print graphics team. The print team would be responsible for all the newspaper graphics as well as creating web-friendly versions of them. My team was responsible for all the web-only content, as well as working closely with the interactive producers/developers in designing interactive graphics.
+**Steve**: Η ομάδα μας βρίσκεται σε μεταβατική περίοδο αυτή τη στιγμή, έχουμε έναν νέο επεξεργαστή οπτικοποίησης δεδομένων, τον Alan Smith OBE (πρώην της ONS) ο οποίος αναταράσσει τα πράγματα και δημιουργεί μια ενιαία ομάδα γραφικών. Παραδοσιακά είχαμε μια ομάδα γραφικών web και μια ομάδα γραφικών εκτύπωσης. Η ομάδα εκτύπωσης ήταν υπεύθυνη για όλα τα γραφικά της εφημερίδας καθώς και για τη δημιουργία φιλικών προς το web εκδόσεών τους. Η ομάδα μου ήταν υπεύθυνη για όλο το περιεχόμενο μόνο-web, καθώς και για τη στενή συνεργασία με τους παραγωγούς/προγραμματιστές interactive στη σχεδίαση διαδραστικών γραφικών.
 
-The newly formed team will allow for a lot more cross-over of skills between the different media.
+Η νεοσυσταθείσα ομάδα θα επιτρέψει πολύ περισσότερη διασταύρωση δεξιοτήτων μεταξύ των διαφορετικών μέσων.
 
-Alan has introduced a single digital workflow for our team, including using d3 to help create a larger graphic vocabulary and cutting down the time it takes to create the visuals.
+Ο Alan έχει εισαγάγει μια ενιαία ψηφιακή ροή εργασίας για την ομάδα μας, συμπεριλαμβανομένης της χρήσης d3 για να βοηθήσει στη δημιουργία ενός μεγαλύτερου γραφικού λεξιλογίου και στη μείωση του χρόνου που απαιτείται για τη δημιουργία των οπτικών.
 
 ![](../images/ft_europe_migration_balkan-route.png)
 
-*Example: Migrant flows. Western Balkans route.*
+*Παράδειγμα: Ροές μεταναστών. Διαδρομή Δυτικών Βαλκανίων.*
 
-**QGIS**: How many co-workers are there in your team?
+**QGIS**: Πόσοι συνεργάτες υπάρχουν στην ομάδα σου;
 
-**Steven**: Including all the designers, developers, producers and statisticians we have a team of 24
+**Steven**: Συμπεριλαμβανομένων όλων των σχεδιαστών, προγραμματιστών, παραγωγών και στατιστικών έχουμε μια ομάδα 24 ατόμων
 
-**QGIS**: What\'s your specific role within the team?
+**QGIS**: Ποιος είναι ο συγκεκριμένος σου ρόλος μέσα στην ομάδα;
 
-**Steven**: We are a multi-disciplinary department so I don't have a specific role as such. My role includes producing responsive designs for interactive graphics as well as doing the front-end development on the less complicated interactives (e.g. [Inside Isis Inc: The journey of a barrel of oil](http://ig.ft.com/sites/2015/isis-oil/)). I also produce the standard news related charts and maps on a daily basis. Over the past two years I have been concentrating on developing our cartographic offerings at the FT. QGIS has been instrumental in changing how we produce maps, and in conjunction with other tools such Blender have helped me to be more creative with how we approach maps.
+**Steven**: Είμαστε ένα πολυεπιστημονικό τμήμα οπότε δεν έχω συγκεκριμένο ρόλο ως τέτοιο. Ο ρόλος μου περιλαμβάνει την παραγωγή responsive σχεδίων για διαδραστικά γραφικά καθώς και την front-end ανάπτυξη στα λιγότερο πολύπλοκα interactives (π.χ. [Inside Isis Inc: The journey of a barrel of oil](http://ig.ft.com/sites/2015/isis-oil/)). Παράγω επίσης τα τυπικά γραφήματα και χάρτες που σχετίζονται με ειδήσεις σε καθημερινή βάση. Τα τελευταία δύο χρόνια επικεντρώνομαι στην ανάπτυξη των χαρτογραφικών μας προσφορών στο FT. Το QGIS υπήρξε καθοριστικό στην αλλαγή του τρόπου που παράγουμε χάρτες, και σε συνδυασμό με άλλα εργαλεία όπως το Blender με βοήθησαν να είμαι πιο δημιουργικός στον τρόπο που προσεγγίζω τους χάρτες.
 
 ![](../images/ft_nigeria-migration_animation.gif)
 
-*Example: Animation of Dora\'s journey from Nigeria to Sicily - one of thousands by trafficked women each year.*
+*Παράδειγμα: Κινούμενη εικόνα του ταξιδιού της Dora από τη Νιγηρία στη Σικελία - μία από τις χιλιάδες γυναίκες θύματα trafficking κάθε χρόνο.*
 
-**QGIS**: Can you tell us a bit about yourself? What\'s your educational background? What did you do before joining the data visualization team at FT?
+**QGIS**: Μπορείς να μας πεις λίγα λόγια για σένα; Ποιο είναι το εκπαιδευτικό σου υπόβαθρο; Τι έκανες πριν ενταχθείς στην ομάδα οπτικοποίησης δεδομένων στο FT;
 
 ![](../images/ft_gotthard-tunnel.png)
 
-*Example: Gotthard rail and road tunnel in the Swiss Alps.*
+*Παράδειγμα: Σιδηροδρομική και οδική σήραγγα Gotthard στις Ελβετικές Άλπεις.*
 
-**Steven**: I am traditionally trained as scientific illustrator. What's that I hear you ask? It involves producing illustrations for medical journals, natural history publications anything where you are trying to convey information visually where a photograph can't. Think of diagrams showing the human circulatory system, or showing a procedure to fix a broken bone. Sadly there wasn't much call for that kind of work when I left university and I basically fell into the job at the FT. I have always been good at maths, which I think is important when working with data visualisations, it has certainly helped me with my coding as well.
+**Steven**: Έχω κλασική εκπαίδευση ως επιστημονικός εικονογράφος. Τι εννοώ, ακούω να ρωτάς; Περιλαμβάνει την παραγωγή εικονογραφήσεων για ιατρικά περιοδικά, εκδόσεις φυσικής ιστορίας οτιδήποτε όπου προσπαθείς να μεταδώσεις πληροφορίες οπτικά όπου μια φωτογραφία δεν μπορεί. Σκέψου διαγράμματα που δείχνουν το ανθρώπινο κυκλοφορικό σύστημα, ή που δείχνουν μια διαδικασία για την αποκατάσταση ενός σπασμένου οστού. Δυστυχώς δεν υπήρχε μεγάλη ζήτηση για αυτό το είδος εργασίας όταν άφησα το πανεπιστήμιο και βασικά κατέληξα στη δουλειά στο FT. Ήμουν πάντα καλός στα μαθηματικά, κάτι που νομίζω ότι είναι σημαντικό όταν εργάζεσαι με οπτικοποιήσεις δεδομένων, σίγουρα με βοήθησε και στον προγραμματισμό μου.
 
-**QGIS**: How did you discover QGIS?
+**QGIS**: Πώς ανακάλυψες το QGIS;
 
-**Steven**: I came across QGIS in 2013 when we were working on a [project mapping the ethnicity of the Middle East](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html)
+**Steven**: Συνάντησα το QGIS το 2013 όταν εργαζόμασταν σε ένα [έργο χαρτογράφησης της εθνότητας της Μέσης Ανατολής](http://ig.ft.com/features/2013-07-19_middleeast_religion_map/dist/index.html)
 
-We used it to georeference maps that were created by a professor at Columbia University. At first I found it really tricky using the add feature drawing tool, probably because it was unlike anything I'd used in Adobe Illustrator for 17 years prior! I also found it frustrating that you had to save things twice, once when done editing the shapefile, then again to save the project. However, this was just down to inexperience with the program and in the end it did exactly what we needed, which was to produce shapefiles that we could add to a Mapbox base map.
+Το χρησιμοποιήσαμε για τη γεωαναφορά χαρτών που δημιουργήθηκαν από έναν καθηγητή στο Πανεπιστήμιο Columbia. Αρχικά το βρήκα πραγματικά δύσκολο στη χρήση του εργαλείου σχεδίασης add feature, πιθανώς επειδή ήταν διαφορετικό από οτιδήποτε είχα χρησιμοποιήσει στο Adobe Illustrator για 17 χρόνια πριν! Βρήκα επίσης απογοητευτικό το γεγονός ότι έπρεπε να αποθηκεύεις τα πράγματα δύο φορές, μία όταν ολοκλήρωνες την επεξεργασία του shapefile, και μετά ξανά για να αποθηκεύσεις το έργο. Ωστόσο, αυτό οφειλόταν απλώς στην απειρία με το πρόγραμμα και στο τέλος έκανε ακριβώς αυτό που χρειαζόμασταν, που ήταν να παράγει shapefiles που μπορούσαμε να προσθέσουμε σε έναν χάρτη βάσης Mapbox.
 
-**QGIS**: What\'s the role of QGIS within your usual workflows?
+**QGIS**: Ποιος είναι ο ρόλος του QGIS στις συνήθεις ροές εργασίας σου;
 
-**Steven**: QGIS is now an integral part of our mapping workflow. I don't use any other GIS tool to create our maps. Although a few members of our team also use Map Publisher as they feel more comfortable staying within Adobe Illustrator. I would say 80% of our maps are now produced in QGIS.
+**Steven**: Το QGIS είναι πλέον αναπόσπαστο μέρος της ροής εργασίας χαρτογράφησής μας. Δεν χρησιμοποιώ κανένα άλλο εργαλείο GIS για τη δημιουργία των χαρτών μας. Αν και μερικά μέλη της ομάδας μας χρησιμοποιούν επίσης το Map Publisher, καθώς νιώθουν πιο άνετα παραμένοντας στο Adobe Illustrator. Θα έλεγα ότι το 80% των χαρτών μας παράγεται πλέον με QGIS.
 
 ![](../images/ft_blm-federal-land-map.png)
 
-*Example: Public Lands in the US.*
+*Παράδειγμα: Δημόσιες γαίες στις ΗΠΑ.*
 
-**QGIS**: What other tools do you use besides QGIS and how do you combine these?
+**QGIS**: Ποια άλλα εργαλεία χρησιμοποιείτε εκτός από το QGIS και πώς τα συνδυάζετε αυτά;
 
-**Steven**: If it is just a straightforward locator map 95% of the work is done in QGIS, with the final polishing done in Adobe Illustrator.
+**Steven**: Αν πρόκειται απλώς για έναν απλό χάρτη εντοπισμού, το 95% της εργασίας γίνεται στο QGIS, με την τελική επεξεργασία να γίνεται στο Adobe Illustrator.
 
-If I am doing a relief map, then the process is a lot more complex. I will retrieve DEM files from Nasa Earth Explorer, and bring them into QGIS to crop to size. I will then take the cropped DEM into Blender to create a 3D render. If I am using a satellite overlay on the hillshading then I will download a BlueMarble image from Nasa and take this into Blender as well. The exported render from Blender is then brought back into QGIS to use as a background layer. I may tweak it in Photoshop beforehand if necessary.
+Αν φτιάχνω έναν ανάγλυφο χάρτη, τότε η διαδικασία είναι πολύ πιο σύνθετη. Θα ανακτήσω αρχεία DEM από το Nasa Earth Explorer και θα τα εισαγάγω στο QGIS για να τα κόψω στο επιθυμητό μέγεθος. Στη συνέχεια θα πάρω το κομμένο DEM στο Blender για να δημιουργήσω μια τρισδιάστατη απόδοση. Αν χρησιμοποιώ δορυφορική επικάλυψη πάνω στη σκίαση του αναγλύφου, τότε θα κατεβάσω μια εικόνα BlueMarble από τη Nasa και θα την πάω επίσης στο Blender. Η εξαγόμενη απόδοση από το Blender επιστρέφει στη συνέχεια στο QGIS για χρήση ως στρώμα υποβάθρου. Μπορεί να την προσαρμόσω στο Photoshop εκ των προτέρων, αν χρειαστεί.
 
-For responsive maps like those in the [Isis oil story](http://ig.ft.com/sites/2015/isis-oil/), I used all of the above tools but the final step is to use an open source Adobe Illustrator script developed by the New York Times' Archie Tse. This allows me to create responsive versions of my maps that work on all devices.
+Για ανταποκρινόμενους χάρτες όπως εκείνους στην [ιστορία για το πετρέλαιο του ISIS](http://ig.ft.com/sites/2015/isis-oil/), χρησιμοποίησα όλα τα παραπάνω εργαλεία, αλλά το τελικό βήμα είναι η χρήση ενός script ανοιχτού κώδικα για το Adobe Illustrator που αναπτύχθηκε από τον Archie Tse των New York Times. Αυτό μου επιτρέπει να δημιουργώ ανταποκρινόμενες εκδόσεις των χαρτών μου που λειτουργούν σε όλες τις συσκευές.
 
-Another tool that is useful is Google My Maps which allows reporters around the world to mark locations on a map and then we can download them as a kmz file and import them straight into QGIS.
+Ένα άλλο χρήσιμο εργαλείο είναι το Google My Maps, το οποίο επιτρέπει σε δημοσιογράφους σε όλο τον κόσμο να σημειώνουν τοποθεσίες σε έναν χάρτη και στη συνέχεια μπορούμε να τις κατεβάσουμε ως αρχείο kmz και να τις εισαγάγουμε απευθείας στο QGIS.
 
-The final tool I use is Adobe After Effects as I have recently got into animating my maps to take the user on a journey. As used in the Land Rush series recently:
-- [Land Rush Ethiopia](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
-- [Land Rush Myanmar](https://ig.ft.com/sites/land-rush-investment/myanmar/)
-- [Land Rush Indonesia](https://ig.ft.com/sites/land-rush-investment/indonesia/)
+Το τελικό εργαλείο που χρησιμοποιώ είναι το Adobe After Effects, καθώς τελευταία έχω ασχοληθεί με την κινούμενη απεικόνιση των χαρτών μου για να ταξιδεύω τον χρήστη. Όπως χρησιμοποιήθηκε πρόσφατα στη σειρά Land Rush:
+- [Land Rush Αιθιοπία](https://ig.ft.com/sites/land-rush-investment/ethiopia/)
+- [Land Rush Μιανμάρ](https://ig.ft.com/sites/land-rush-investment/myanmar/)
+- [Land Rush Ινδονησία](https://ig.ft.com/sites/land-rush-investment/indonesia/)
 
-**QGIS**: Do you use other spatial tools or GIS besides QGIS, and if yes, which ones?
+**QGIS**: Χρησιμοποιείτε άλλα χωρικά εργαλεία ή GIS εκτός από το QGIS; Αν ναι, ποια;
 
-**Steven**: QGIS all the way for me, but as mentioned above some of my colleagues use Map Publisher as well.
+**Steven**: Για μένα QGIS σε όλα, αλλά όπως ανέφερα παραπάνω κάποιοι συνάδελφοί μου χρησιμοποιούν επίσης το Map Publisher.
 
 ![](../images/ft_isis-air-strikes_febupdate.png)
 
-*Example: Strikes on Syria in February 2016.*
+*Παράδειγμα: Πλήγματα στη Συρία τον Φεβρουάριο του 2016.*
 
-**QGIS**: Can you describe the strengths and weaknesses of QGIS regarding the tasks you have to do?
+**QGIS**: Μπορείτε να περιγράψετε τα δυνατά και τα αδύνατα σημεία του QGIS όσον αφορά τις εργασίες που πρέπει να κάνετε;
 
-**Steven**: When I first used QGIS I saw it as a specialist tool, fit for only dealing with specific tasks. I really didn't see it a production tool. In late 2014 two of my colleagues went on a QGIS course held by Alasdair Rae at Sheffield University. They both enthused about how good QGIS was, so I took it upon myself to evaluate it as a tool that could be used to produce all our maps.
+**Steven**: Όταν πρωτοχρησιμοποίησα το QGIS, το θεώρησα ένα εξειδικευμένο εργαλείο, κατάλληλο μόνο για συγκεκριμένες εργασίες. Πραγματικά δεν το έβλεπα ως εργαλείο παραγωγής. Στα τέλη του 2014 δύο συνάδελφοί μου παρακολούθησαν ένα σεμινάριο QGIS που διεξήγαγε ο Alasdair Rae στο Πανεπιστήμιο του Sheffield. Και οι δύο ενθουσιάστηκαν με το πόσο καλό ήταν το QGIS, οπότε ανέλαβα προσωπικά να το αξιολογήσω ως εργαλείο που θα μπορούσε να χρησιμοποιηθεί για την παραγωγή όλων των χαρτών μας.
 
-Within about two weeks I was convinced that it would be viable. The main selling point was the ability to set up style guides for everything including zoom level styling for street-level maps.
+Μέσα σε περίπου δύο εβδομάδες πείστηκα ότι θα ήταν βιώσιμο. Το κύριο πλεονέκτημα ήταν η δυνατότητα δημιουργίας οδηγών στυλ για τα πάντα, συμπεριλαμβανομένου του στιλ ανά επίπεδο zoom για χάρτες επιπέδου δρόμου.
 
-I have a system set up where we have sets of Google sheets with columns for name, lat, long, marker-icon, fontweight, fontsize and whether you want the marker visible or not.
+Έχω στήσει ένα σύστημα όπου διαθέτουμε σύνολα φύλλων Google με στήλες για name, lat, long, marker-icon, fontweight, fontsize και για το αν θέλετε ο δείκτης να είναι ορατός ή όχι.
 
-The marker icon is a dropdown connected to a vLookUp table which fills in all the details for that marker.
+Το εικονίδιο του δείκτη είναι ένα αναπτυσσόμενο μενού συνδεδεμένο με έναν πίνακα vLookUp που συμπληρώνει όλες τις λεπτομέρειες για τον συγκεκριμένο δείκτη.
 
-So all I have to do is download the csv, import it into QGIS, apply a style and I have a map that is 95% ready to go.
+Οπότε το μόνο που έχω να κάνω είναι να κατεβάσω το csv, να το εισαγάγω στο QGIS, να εφαρμόσω ένα στυλ και έχω έναν χάρτη έτοιμο κατά 95%.
 
-To be perfectly honest I can't think of any weaknesses, there are a couple of things that I would like to see or be able to do but, I don't see that as a weakness, just a missing feature.
+Για να είμαι απόλυτα ειλικρινής, δεν μπορώ να σκεφτώ καμία αδυναμία. Υπάρχουν ένα-δύο πράγματα που θα ήθελα να βλέπω ή να μπορώ να κάνω, αλλά δεν το θεωρώ αδυναμία, απλώς μια δυνατότητα που λείπει.
 
 ![](../images/ft_chinaMigration.png)
 
-*Example: Urban Attraction and Migration within China.*
+*Παράδειγμα: Αστική έλξη και μετανάστευση εντός της Κίνας.*
 
-**QGIS**: What are the concepts or features you like the most in QGIS?
+**QGIS**: Ποιες έννοιες ή δυνατότητες σας αρέσουν περισσότερο στο QGIS;
 
-**Steven**: There are numerous features that I would class as life savers! But primarily Quick OSM and Georeferencer have saved me so much time, this is absolutely essential when deadlines are tight. Which, when working for a news organisation, is usually 90% of the time.
+**Steven**: Υπάρχουν πολλές δυνατότητες που θα χαρακτήριζα σωτήριες! Αλλά κυρίως το Quick OSM και το Georeferencer μου έχουν εξοικονομήσει τόσο πολύ χρόνο· αυτό είναι απολύτως απαραίτητο όταν οι προθεσμίες είναι ασφυκτικές. Πράγμα που, όταν εργάζεσαι για έναν ειδησεογραφικό οργανισμό, συμβαίνει συνήθως στο 90% του χρόνου.
 
 ![](../images/ft_china_henanGuangdong.png)
 
-*Example: Urban Attraction and Migration within China. Detail views.*
+*Παράδειγμα: Αστική έλξη και μετανάστευση εντός της Κίνας. Λεπτομερείς προβολές.*
 
-**QGIS**: What features or functionality in QGIS do you miss the most? Do you have a list of missing features that would help you a lot if implemented?
+**QGIS**: Ποιες δυνατότητες ή λειτουργικότητα του QGIS σας λείπουν περισσότερο; Έχετε μια λίστα με δυνατότητες που λείπουν και θα σας βοηθούσαν πολύ αν υλοποιούνταν;
 
-**Steven**: A couple of things I would like to see in future versions are\...
+**Steven**: Μερικά πράγματα που θα ήθελα να δω σε μελλοντικές εκδόσεις είναι\...
 
-Bezier curve support, this would be particularly useful in conjunction with Georeferencer. I know there is a spline plugin but it doesn't give you the full control a bezier curve would.
+Υποστήριξη καμπυλών Bezier, κάτι που θα ήταν ιδιαίτερα χρήσιμο σε συνδυασμό με το Georeferencer. Γνωρίζω ότι υπάρχει ένα πρόσθετο spline, αλλά δεν παρέχει τον πλήρη έλεγχο που θα έδινε μια καμπύλη Bezier.
 
-Being able to save as image at larger file sizes. Currently this is the only way I can create a georeferenced crop of a DEM file to take into Blender. But it is limited to the size of your screen. If I had an 8,000 pixel DEM file loaded into QGIS I would like to be able to export the crop at a larger size than my screen for use in HD video for example.
+Δυνατότητα αποθήκευσης ως εικόνα σε μεγαλύτερα μεγέθη αρχείου. Προς το παρόν αυτός είναι ο μόνος τρόπος με τον οποίο μπορώ να δημιουργήσω μια γεωαναφερόμενη περικοπή ενός αρχείου DEM για να τη μεταφέρω στο Blender. Αλλά περιορίζεται στο μέγεθος της οθόνης σας. Αν είχα φορτώσει ένα αρχείο DEM 8.000 pixel στο QGIS, θα ήθελα να μπορώ να εξάγω την περικοπή σε μεγαλύτερο μέγεθος από την οθόνη μου, για χρήση σε βίντεο HD για παράδειγμα.
 
-**QGIS**: If you miss certain features in QGIS that would help you - would you consider improving QGIS yourself (with coding in QGIS core or Python plugins), or would you consider to hire a QGIS developer to implement the missing feature for you? Or would you instead look for other tools to fill in that gap?
+**QGIS**: Αν σας λείπουν ορισμένες δυνατότητες στο QGIS που θα σας βοηθούσαν, θα εξετάζατε το ενδεχόμενο να βελτιώσετε το QGIS μόνοι σας (με κώδικα στον πυρήνα του QGIS ή σε πρόσθετα Python) ή θα εξετάζατε το ενδεχόμενο να προσλάβετε έναν προγραμματιστή QGIS για να υλοποιήσει για εσάς τη δυνατότητα που λείπει; Ή μήπως θα αναζητούσατε αντίθετα άλλα εργαλεία για να καλύψετε αυτό το κενό;
 
-**Steven**: I certainly don't have the necessary skills to do the coding myself, I'm fairly proficient in Javascript but would struggle with Python. I would love to hire a developer to get features implemented but unfortunately I'm not in control of any budgets, so I use other tools to get around this.
+**Steven**: Σίγουρα δεν έχω τις απαραίτητες δεξιότητες για να γράψω εγώ τον κώδικα· είμαι αρκετά ικανός στη Javascript, αλλά θα δυσκολευόμουν με την Python. Θα μου άρεσε πολύ να προσλάβω έναν προγραμματιστή για να υλοποιήσει δυνατότητες, αλλά δυστυχώς δεν ελέγχω κανέναν προϋπολογισμό, οπότε χρησιμοποιώ άλλα εργαλεία για να το παρακάμψω αυτό.
 
 ![](../images/ft_us_broadband_internet_subscription.png)
 
-*Example: Percentage of households with a broadband internet subscription in the US.*
+*Παράδειγμα: Ποσοστό νοικοκυριών με συνδρομή ευρυζωνικού internet στις ΗΠΑ.*
 
-**QGIS**: Let\'s talk about user experience - the QGIS team is aware that there are various places in the UI (dialogs, panels, etc) that could be improved a lot. Can you tell us a little bit where in the UI you see the biggest potential for a UI overhaul?
+**QGIS**: Ας μιλήσουμε για την εμπειρία χρήστη - η ομάδα του QGIS γνωρίζει ότι υπάρχουν διάφορα σημεία στο UI (διάλογοι, πάνελ κ.λπ.) που θα μπορούσαν να βελτιωθούν πολύ. Μπορείτε να μας πείτε λίγο πού στο UI βλέπετε το μεγαλύτερο περιθώριο για μια πλήρη ανανέωση του UI;
 
-**Steven**: I think the main tools are fine as they are, once you are familiar with them they're pretty obvious. However, one thing I do find a little frustrating is trying to hunt down a plugin once it's been installed. They either create their own menu (MMQGIS), live under one of the menus (Georeferencer) or create their own icon (threejs). It would be handy to have a plugin window that has all installed plugins in it. Again this isn't a deal breaker but would make it easier than hunting in several different locations.
+**Steven**: Νομίζω ότι τα κύρια εργαλεία είναι εντάξει ως έχουν· μόλις εξοικειωθείτε μαζί τους είναι αρκετά προφανή. Ωστόσο, ένα πράγμα που βρίσκω λίγο εκνευριστικό είναι να προσπαθώ να εντοπίσω ένα πρόσθετο αφού εγκατασταθεί. Είτε δημιουργούν το δικό τους μενού (MMQGIS), είτε βρίσκονται κάτω από ένα από τα μενού (Georeferencer) είτε δημιουργούν το δικό τους εικονίδιο (threejs). Θα ήταν βολικό να υπάρχει ένα παράθυρο προσθέτων που να περιέχει όλα τα εγκατεστημένα πρόσθετα. Πάλι, αυτό δεν είναι κάτι καταστροφικό, αλλά θα έκανε τα πράγματα πιο εύκολα από το να ψάχνω σε πολλές διαφορετικές τοποθεσίες.
 
-**QGIS**: Thank you for your time and the work you do for promoting and documenting workflows in QGIS!
+**QGIS**: Σας ευχαριστούμε για τον χρόνο σας και για τη δουλειά που κάνετε για την προώθηση και την τεκμηρίωση των ροών εργασίας στο QGIS!
 
 ![](../images/ft_potrait_steve_bernard.jpg)
 
-*Portrait of Steve Bernard. Interactive Design Editor at Financial Times.*
+*Πορτρέτο του Steve Bernard. Επιμελητής Διαδραστικού Σχεδιασμού στους Financial Times.*
 
-**Steven**: A pleasure, I'm almost evangelical about QGIS! Hence the [31 video tutorials](https://t.co/6aTE6G8h0T) and always happy to spread the word.
+**Steven**: Χαρά μου, είμαι σχεδόν ευαγγελιστής του QGIS! Εξού και τα [31 βίντεο-μαθήματα](https://t.co/6aTE6G8h0T) και πάντα χαίρομαι να διαδίδω τα νέα.
 
-Interview questions by A. Neumann and T. Sutton. April 2016.
+Ερωτήσεις συνέντευξης από τους A. Neumann και T. Sutton. Απρίλιος 2016.
 
 {{<content-end >}}

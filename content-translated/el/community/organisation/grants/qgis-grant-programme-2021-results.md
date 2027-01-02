@@ -1,11 +1,11 @@
 ---
 build:
-  list: local
+  list: τοπικό
   render: σύνδεσμος
 date: '2021-05-04'
-description: We are extremely pleased to announce the 8 winning proposals for our
-  2021 QGIS.ORG grant programme. Funding for the programme…
+description: Είμαστε εξαιρετικά στην ευχάριστη θέση να ανακοινώσουμε τις 8 νικήτριες
+  προτάσεις για το πρόγραμμα επιχορηγήσεων QGIS.ORG 2021. Η χρηματοδότηση του προγράμματος…
 externalLink: https://blog.qgis.org/2021/05/04/qgis-grant-programme-2021-results/
-title: QGIS Grant Programme 2021 Results
+title: Αποτελέσματα Προγράμματος Επιχορηγήσεων QGIS 2021
 
 ---

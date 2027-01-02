@@ -1,16 +1,16 @@
 ---
 author: ''
 categories:
-- Case studies
+- Μελέτες περίπτωσης
 date: '2015-04-01'
-description: Stories from our users around the world.
+description: Ιστορίες από τους χρήστες μας σε όλο τον κόσμο.
 draft: 'true'
 heroImage: ''
 tags:
 - case-study
 - showcase
 thumbnail: ''
-title: QGIS Case Studies
+title: QGIS Μελέτες περίπτωσης
 type: showcase
 
 ---

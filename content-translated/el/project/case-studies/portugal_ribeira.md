@@ -7,59 +7,60 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/portugal_ribeira1.png
-title: QGIS and GRASS for modelling ecological corridors for wolves in North Portugal
+title: QGIS και GRASS για τη μοντελοποίηση οικολογικών διαδρόμων για λύκους στη Βόρεια
+  Πορτογαλία
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS for modelling ecological corridors for wolves in North Portugal
+# QGIS και GRASS για τη μοντελοποίηση οικολογικών διαδρόμων για λύκους στη Βόρεια Πορτογαλία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2012</span>
+  <span>01 Ιουλίου 2012</span>
 </p>
 
-The Iberian wolf is a sub-species of the gray wolf that exists only in north of Portugal and Spain, with small isolated groups in the south of Douro river. During the last century, it suffered a high regression, being a "vulnerable" species in Spain and "endangered" in Portugal. Nowadays, there are only around 300 wolves in Portugal, due to the high persecution, destruction and fragmentation of the habitat.
+Ο ιβηρικός λύκος είναι ένα υποείδος του γκρίζου λύκου που υπάρχει μόνο στο βορρά της Πορτογαλίας και της Ισπανίας, με μικρές απομονωμένες ομάδες στο νότο του ποταμού Douro. Κατά τη διάρκεια του τελευταίου αιώνα, υπέστη υψηλή υποχώρηση, όντας ένα "ευάλωτο" είδος στην Ισπανία και "απειλούμενο" στην Πορτογαλία. Σήμερα, υπάρχουν μόνο περίπου 300 λύκοι στην Πορτογαλία, λόγω της έντονης δίωξης, καταστροφής και κατάτμησης του ενδιαιτήματος.
 
 <figure>
 <img src="../images/portugal_ribeira1.png" class="align-right" alt="portugal_ribeira1.png" />
-<figcaption>Study area in Portugal</figcaption>
+<figcaption>Περιοχή μελέτης στην Πορτογαλία</figcaption>
 </figure>
 
-Ribeira de Pena is a municipality in the Vila Real district in the north of Portugal. It is a rural municipality, characterized by agriculture, grazing livestock, forest, mountains, valleys and diverse fauna, along with low human density, that provides shelter and food for wolves. Located in a zone of transition between the harsh and mountainous Trás-os-Montes and the verdant Minho, Ribeira de Pena is one of the municipalities that can work like an ecological corridor between areas with higher wolf concentration in the north with lower concentration in the south.
+Η Ribeira de Pena είναι δήμος στην περιφέρεια Vila Real στο βορρά της Πορτογαλίας. Είναι αγροτικός δήμος, που χαρακτηρίζεται από γεωργία, κτηνοτροφία, δάση, βουνά, κοιλάδες και ποικίλη πανίδα, μαζί με χαμηλή ανθρώπινη πυκνότητα, που παρέχει καταφύγιο και τροφή για λύκους. Βρίσκεται σε μια ζώνη μετάβασης μεταξύ του τραχύ και ορεινού Trás-os-Montes και του καταπράσινου Minho, η Ribeira de Pena είναι ένας από τους δήμους που μπορούν να λειτουργήσουν σαν οικολογικός διάδρομος μεταξύ περιοχών με μεγαλύτερη συγκέντρωση λύκων στο βορρά και μικρότερη συγκέντρωση στο νότο.
 
-I started using GIS software during my biology course, and more often during my master thesis. At that time I used mainly proprietary software. After I finished my master degree, I lost access to the proprietary software.
+Άρχισα να χρησιμοποιώ λογισμικό GIS κατά τη διάρκεια του μαθήματος βιολογίας μου, και πιο συχνά κατά τη διάρκεια της μεταπτυχιακής μου διατριβής. Εκείνη την εποχή χρησιμοποιούσα κυρίως ιδιόκτητο λογισμικό. Αφού ολοκλήρωσα το μεταπτυχιακό μου, έχασα την πρόσβαση στο ιδιόκτητο λογισμικό.
 
-Meanwhile, I entered in the new world of Linux. After that I was contacted to help some researchers to model ecological corridors for wolves in Ribeira de Pena, using GIS, since they never worked with this kind of software. Because I was already using Linux instead of windows, my first problem was which software to use. Then I heard about QGIS and decided to give it a try, although it seemed very simplistic and incomplete, when compared to what I already knew. I quickly realized how mistaken I was, and got really enthusiastic with the analytical capabilities QGIS provided, specially with GRASS integration.
+Εν τω μεταξύ, μπήκα στον νέο κόσμο του Linux. Μετά από αυτό επικοινώνησαν μαζί μου για να βοηθήσω μερικούς ερευνητές να μοντελοποιήσουν οικολογικούς διαδρόμους για λύκους στη Ribeira de Pena, χρησιμοποιώντας GIS, αφού δεν είχαν εργαστεί ποτέ με αυτό το είδος λογισμικού. Επειδή χρησιμοποιούσα ήδη Linux αντί για windows, το πρώτο μου πρόβλημα ήταν ποιο λογισμικό να χρησιμοποιήσω. Στη συνέχεια άκουσα για το QGIS και αποφάσισα να το δοκιμάσω, αν και φαινόταν πολύ απλοϊκό και ελλιπές, σε σύγκριση με ό,τι ήξερα ήδη. Κατάλαβα γρήγορα πόσο λάθος είχα, και ενθουσιάστηκα πραγματικά με τις αναλυτικές δυνατότητες που παρείχε το QGIS, ειδικά με την ενσωμάτωση GRASS.
 
-To model the ecological corridors, we used the QGIS along with the GRASS plugin. We used several geographic information along with presence data of the species to model the ecological corridors. Here are some of the functions of both QGIS and GRASS used in this case, just to name a few:
-- plugin Interpolation in QGIS: to create a Digital Elevation Model
-- r.watershed in GRASS: to create water streams from DEM
-- r.grow.distance in GRASS: generates a raster map layer of distance to features in input layer
-- r.reclass in GRASS: to reclassify map layers
-- r.slope.aspect.slope in GRASS: to calculate the slope from the DEM
-- r.mapcalculator in GRASS: to calculate some simple map algebra
-- r.cost.coord in GRASS: creates a raster map showing the cumulative cost of moving between different geographic locations on an input raster map whose cell category values represent cost
-- r.drain in GRASS: Traces a flow through an elevation model on a raster map — the one used to create the corridors
+Για τη μοντελοποίηση των οικολογικών διαδρόμων, χρησιμοποιήσαμε το QGIS μαζί με το πρόσθετο GRASS. Χρησιμοποιήσαμε διάφορες γεωγραφικές πληροφορίες μαζί με δεδομένα παρουσίας του είδους για τη μοντελοποίηση των οικολογικών διαδρόμων. Εδώ είναι μερικές από τις λειτουργίες τόσο του QGIS όσο και του GRASS που χρησιμοποιήθηκαν σε αυτή την περίπτωση, απλώς για να αναφέρουμε μερικές:
+- πρόσθετο Interpolation στο QGIS: για τη δημιουργία Ψηφιακού Μοντέλου Υψομέτρου
+- r.watershed στο GRASS: για τη δημιουργία υδατορευμάτων από DEM
+- r.grow.distance στο GRASS: δημιουργεί ένα επίπεδο raster χάρτη απόστασης προς στοιχεία στο επίπεδο εισόδου
+- r.reclass στο GRASS: για την αναταξινόμηση επιπέδων χάρτη
+- r.slope.aspect.slope στο GRASS: για τον υπολογισμό της κλίσης από το DEM
+- r.mapcalculator στο GRASS: για τον υπολογισμό μερικής απλής αλγεβρας χαρτών
+- r.cost.coord στο GRASS: δημιουργεί έναν raster χάρτη που δείχνει το αθροιστικό κόστος μετακίνησης μεταξύ διαφορετικών γεωγραφικών τοποθεσιών σε έναν raster χάρτη εισόδου του οποίου οι τιμές κατηγορίας κελιών αντιπροσωπεύουν κόστος
+- r.drain στο GRASS: Ιχνηλατεί μια ροή μέσω ενός μοντέλου υψομέτρου σε έναν raster χάρτη — αυτός που χρησιμοποιήθηκε για τη δημιουργία των διαδρόμων
 
-With this work we obtained a map with the potential ecological corridors for wolf in Ribeira de Pena municipality. These are areas to be considered by the city council technicians when planning conservation measures for the species. These corridors are of extreme importance because they can connect the fragile wolf packs in Vila Real in the south with those in the north, which are continuous with those from Peneda-Gerês and Spain far more stable. It is from particular importance those corridors that cross human settlements, like small villages, cities and roads. These areas must be considered critical for wolf conservation, and applied measures to reduce human impact in this species.
+Με αυτή την εργασία αποκτήσαμε έναν χάρτη με τους πιθανούς οικολογικούς διαδρόμους για λύκο στο δήμο Ribeira de Pena. Αυτές είναι περιοχές που πρέπει να ληφθούν υπόψη από τους τεχνικούς του δημοτικού συμβουλίου κατά τον σχεδιασμό μέτρων διατήρησης για το είδος. Αυτοί οι διάδρομοι είναι εξαιρετικής σημασίας επειδή μπορούν να συνδέσουν τις εύθραυστες αγέλες λύκων στο Vila Real στο νότο με αυτές στο βορρά, οι οποίες είναι συνεχείς με αυτές από το Peneda-Gerês και την Ισπανία πολύ πιο σταθερές. Ιδιαίτερης σημασίας είναι εκείνοι οι διάδρομοι που διασχίζουν ανθρώπινους οικισμούς, όπως μικρά χωριά, πόλεις και δρόμους. Αυτές οι περιοχές πρέπει να θεωρηθούν κρίσιμες για τη διατήρηση του λύκου, και να εφαρμοστούν μέτρα για τη μείωση της ανθρώπινης επίδρασης σε αυτό το είδος.
 
 <figure>
 <img src="../images/portugal_ribeira2.png" class="align-right" style="width:100.0%" alt="portugal_ribeira2.png" />
-<figcaption>Ecological corridors and critical conservation areas for wolves in northern Portugal.</figcaption>
+<figcaption>Οικολογικοί διάδρομοι και κρίσιμες περιοχές διατήρησης για λύκους στη βόρεια Πορτογαλία.</figcaption>
 </figure>
 
-## Conclusion
-Both QGIS and plugin GRASS are very intuitive with user-friendly interface, with all essential functions to perform most analysis. For what I could see, QGIS and GRASS perform equally as well as the proprietary programs I was most familiar with from college days, with the big advantage of free open-source software, usable in every computer or notebook without licenses, constant upgrades and the ultimate advantage to contribute to it\'s improvement and/or tip the developers about some essential function.
+## Συμπέρασμα
+Τόσο το QGIS όσο και το πρόσθετο GRASS είναι πολύ διαισθητικά με φιλική προς τον χρήστη διεπαφή, με όλες τις ουσιώδεις λειτουργίες για την εκτέλεση των περισσότερων αναλύσεων. Από ό,τι μπόρεσα να δω, το QGIS και το GRASS αποδίδουν εξίσου καλά με τα ιδιόκτητα προγράμματα με τα οποία ήμουν πιο εξοικειωμένος από τις ημέρες του κολεγίου, με το μεγάλο πλεονέκτημα του δωρεάν λογισμικού ανοικτού κώδικα, χρησιμοποιήσιμου σε κάθε υπολογιστή ή notebook χωρίς άδειες, συνεχείς αναβαθμίσεις και το απόλυτο πλεονέκτημα να συμβάλλεις στη βελτίωσή του και/ή να ενημερώνεις τους προγραμματιστές για κάποια ουσιώδη λειτουργία.
 
-Changing to Linux and then to QGIS and GRASS was one of my best calls, and although there can be some missing issues, easily resolved in the future with the developers, I don\'t regret my decision and advise everyone to use them.
+Η αλλαγή σε Linux και στη συνέχεια σε QGIS και GRASS ήταν μια από τις καλύτερές μου αποφάσεις, και αν και μπορεί να υπάρχουν κάποια ελλιπή ζητήματα, που επιλύονται εύκολα στο μέλλον με τους προγραμματιστές, δεν μετανιώνω για την απόφασή μου και συμβουλεύω όλους να τα χρησιμοποιήσουν.
 ## Συντάκτης
 <figure>
 <img src="../images/portugal_ribeiraaut.png" class="align-left" height="200" alt="portugal_ribeiraaut.png" />
 <figcaption>Monica Almeida</figcaption>
 </figure>
 
-This article was contributed in July 2012 by Monica Almeida. She is conservation biologist working in an non-governmental organization in the preservation of wolf in Portugal.
+Το άρθρο αυτό συνεισφέρθηκε τον Ιούλιο του 2012 από τη Monica Almeida. Είναι βιολόγος διατήρησης που εργάζεται σε μη κυβερνητικό οργανισμό για τη διατήρηση του λύκου στην Πορτογαλία.
 
 {{<content-end >}}

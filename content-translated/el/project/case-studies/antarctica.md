@@ -7,48 +7,48 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/quantarctica.jpg
-title: 'Quantarctica: An Antarctic GIS package'
+title: 'Quantarctica: Ένα πακέτο GIS για την Ανταρκτική'
 type: case-study
 
 ---
 {{<content-start >}}
-# Quantarctica: An Antarctic GIS package
+# Quantarctica: Ένα πακέτο GIS για την Ανταρκτική
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>August 01, 2013</span>
+  <span>1 Αυγούστου 2013</span>
 </p>
 
-Quantarctica is a collection of Antarctic geographical datasets, such as base maps, satellite imagery, glaciology and geophysics data from data centres around the world, prepared for viewing in QGIS. The package is developed by the Norwegian Polar Institute, as a tool for the research community, for classrooms and for operational use in Antarctica — freely available for non-commercial purposes.
-## About the project
+Το Quantarctica είναι μια συλλογή αντιρκτικών γεωγραφικών συνόλων δεδομένων, όπως βασικοί χάρτες, δορυφορικές εικόνες, δεδομένα παγετολογίας και γεωφυσικής από κέντρα δεδομένων σε όλο τον κόσμο, προετοιμασμένα για προβολή σε QGIS. Το πακέτο αναπτύσσεται από το Νορβηγικό Πολικό Ινστιτούτο, ως εργαλείο για την ερευνητική κοινότητα, για τάξεις και για επιχειρησιακή χρήση στην Ανταρκτική — διαθέσιμο δωρεάν για μη εμπορικούς σκοπούς.
+## Σχετικά με το έργο
 <figure>
 <img src="../images/quantarctica.jpg" class="align-right" alt="quantarctica.jpg" />
-<figcaption>Screenshot from Quantarctica, showing one of the subglacial lakes datasets.</figcaption>
+<figcaption>Στιγμιότυπο από το Quantarctica, που δείχνει ένα από τα σύνολα δεδομένων υποπαγετικών λιμνών.</figcaption>
 </figure>
 
-Quantarctica (QGIS + Antarctica) was first developed for in-house use at the Norwegian Polar Institute, as a tool for our glaciologists. There was a need for a low or no cost complete GIS with essential datasets — ready-to-use, easy-to-use, functionality rich and with offline capabilities. QGIS seemed to be a perfect choice of GIS for the collected datasets.
+Το Quantarctica (QGIS + Antarctica) αναπτύχθηκε αρχικά για εσωτερική χρήση στο Νορβηγικό Πολικό Ινστιτούτο, ως εργαλείο για τους παγετολόγους μας. Υπήρχε ανάγκη για ένα πλήρες GIS χαμηλού ή μηδενικού κόστους με βασικά σύνολα δεδομένων — έτοιμα προς χρήση, εύχρηστα, πλούσια σε λειτουργικότητα και με δυνατότητες εκτός σύνδεσης. Το QGIS φαινόταν να είναι μια τέλεια επιλογή GIS για τα συλλεγμένα σύνολα δεδομένων.
 
-Quantarctica has been used to examine geographical data from continental to local scales, for viewing scientific project data on top of base maps or with other scientific datasets, and to prepare maps for publications and proposals. Quantarctica has so far proven to be a great tool, and a very good alternative and supplement to other software used by the researchers. It has provided new opportunities for our researchers in their daily work.
+Το Quantarctica έχει χρησιμοποιηθεί για την εξέταση γεωγραφικών δεδομένων από ηπειρωτική έως τοπική κλίμακα, για την προβολή δεδομένων επιστημονικών έργων πάνω από βασικούς χάρτες ή με άλλα επιστημονικά σύνολα δεδομένων και για την προετοιμασία χαρτών για δημοσιεύσεις και προτάσεις. Το Quantarctica έχει αποδειχθεί μέχρι τώρα ένα εξαιρετικό εργαλείο και μια πολύ καλή εναλλακτική και συμπληρωματική λύση σε άλλα λογισμικά που χρησιμοποιούν οι ερευνητές. Έχει προσφέρει νέες δυνατότητες στους ερευνητές μας στην καθημερινή τους εργασία.
 
 <figure>
 <img src="../images/quantarctica2.jpg" class="align-left" style="width:100.0%" alt="quantarctica2.jpg" />
-<figcaption>Quantarctica is also useful when navigating on the Antarctic ice shelves thanks to the GPS tracking capabilities within QGIS.</figcaption>
+<figcaption>Το Quantarctica είναι επίσης χρήσιμο κατά την πλοήγηση στις αντιρκτικές παγοκρηπίδες χάρη στις δυνατότητες παρακολούθησης GPS εντός του QGIS.</figcaption>
 </figure>
 
-Since Quantarctica first came in use by our glaciologists three years ago, there has been many requests in the research community outside the institute to share this product, and we started to develop a public and improved version to replace the in-house version. Following Antarctic field testing, and adding new relevant datasets, Quantarctica version 1.0 was finally completed and made available for download in July 2013.
+Από τότε που το Quantarctica τέθηκε για πρώτη φορά σε χρήση από τους παγετολόγους μας πριν από τρία χρόνια, υπήρξαν πολλές αιτήσεις στην ερευνητική κοινότητα εκτός του ινστιτούτου για κοινοποίηση αυτού του προϊόντος και ξεκινήσαμε να αναπτύσσουμε μια δημόσια και βελτιωμένη έκδοση για να αντικαταστήσει την εσωτερική έκδοση. Μετά από δοκιμές πεδίου στην Ανταρκτική και προσθήκη νέων σχετικών συνόλων δεδομένων, η έκδοση 1.0 του Quantarctica ολοκληρώθηκε τελικά και διατέθηκε για λήψη τον Ιούλιο του 2013.
 
-Quantarctica is to be all about community effort. With contributions we aim to expand with data from other disciplines, such as oceanography, atmospheric sciences, geology and biology, and hope and believe that this tool can be useful for the Antarctic community — as a complete Antarctic GIS package.
+Το Quantarctica αφορά αποκλειστικά τη συλλογική προσπάθεια. Με συνεισφορές στοχεύουμε να επεκταθούμε με δεδομένα από άλλους κλάδους, όπως ωκεανογραφία, ατμοσφαιρικές επιστήμες, γεωλογία και βιολογία, και ελπίζουμε και πιστεύουμε ότι αυτό το εργαλείο μπορεί να είναι χρήσιμο για την αντιρκτική κοινότητα — ως ένα πλήρες πακέτο GIS για την Ανταρκτική.
 ## Σύνδεσμοι
-- Quantarctica website: <https://www.npolar.no/quantarctica/>
-- Norwegian Polar Institute: <https://www.npolar.no/en/>
+- Ιστότοπος Quantarctica: <https://www.npolar.no/quantarctica/>
+- Νορβηγικό Πολικό Ινστιτούτο: <https://www.npolar.no/en/>
 
-## Authors
+## Συγγραφείς
 <figure>
 <img src="../images/quantarctica3.jpg" class="align-left" height="220" alt="quantarctica3.jpg" />
 <figcaption>Anders Skoglund and Kenichi Matsuoka</figcaption>
 </figure>
 
-This article was contributed in August 2013 by Anders Skoglund (left), GIS specialist, and Kenichi Matsuoka (right), glaciologist, both at the Norwegian Polar Institute.
+Αυτό το άρθρο συνεισφέρθηκε τον Αύγουστο του 2013 από τον Anders Skoglund (αριστερά), ειδικό GIS, και τον Kenichi Matsuoka (δεξιά), παγετολόγο, και οι δύο στο Νορβηγικό Πολικό Ινστιτούτο.
 
 {{<content-end >}}

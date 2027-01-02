@@ -7,50 +7,50 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/australia_queens1.jpg
-title: QGIS and GRASS in Local Government Bushfire Hazard Mapping
+title: QGIS και GRASS στη Χαρτογράφηση Κινδύνου Δασικών Πυρκαγιών σε Τοπική Αυτοδιοίκηση
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS and GRASS in Local Government Bushfire Hazard Mapping
+# QGIS και GRASS στη Χαρτογράφηση Κινδύνου Δασικών Πυρκαγιών σε Τοπική Αυτοδιοίκηση
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2011</span>
+  <span>1 Ιανουαρίου 2011</span>
 </p>
 
 ## Εισαγωγή
-The Southern Downs Regional Council (SDRC) is a small-to-medium sized local government in south east Queensland, Australia. The council region, mainly the southern part, suffers from major bushfires. Bushfire is a real and present concern for the residents and landowners in the Southern Downs Region, and has resulted in the loss of life and property.
+Το Περιφερειακό Συμβούλιο Southern Downs (SDRC) είναι μια μικρού-μεσαίου μεγέθους τοπική αυτοδιοίκηση στο νοτιοανατολικό Queensland της Αυστραλίας. Η περιοχή του συμβουλίου, κυρίως το νότιο τμήμα, υποφέρει από μεγάλες δασικές πυρκαγιές. Η δασική πυρκαγιά είναι μια πραγματική και παρούσα ανησυχία για τους κατοίκους και τους ιδιοκτήτες γης στην Περιοχή Southern Downs και έχει οδηγήσει σε απώλεια ζωών και περιουσίας.
 
-This project will allow the council and the people of the region to be more aware of the risk and to allow for better decision making in the future.
+Αυτό το έργο θα επιτρέψει στο συμβούλιο και στους ανθρώπους της περιοχής να είναι πιο ενήμεροι για τον κίνδυνο και να επιτρέψει καλύτερη λήψη αποφάσεων στο μέλλον.
 
 ![](../images/australia_queens1.jpg)
-## The Project
-As bushfire is not only a problem for SDRC but also for the whole of Queensland, the state government requires that each local government identifies the bushfire hazard in their area via the State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. This kind of job would normally be done using consultants but was instead done by the council itself using a combination of QGIS and GRASS.
+## Το Έργο
+Καθώς η δασική πυρκαγιά δεν είναι μόνο πρόβλημα για το SDRC αλλά και για ολόκληρο το Queensland, η πολιτειακή κυβέρνηση απαιτεί από κάθε τοπική αυτοδιοίκηση να προσδιορίζει τον κίνδυνο δασικής πυρκαγιάς στην περιοχή της μέσω της State Planning Policy 1/03 Mitigating the Adverse Impacts of Flood, Bushfire and Landslide \[1\]. Αυτού του είδους η εργασία κανονικά θα γινόταν με χρήση συμβούλων αλλά έγινε αντίθετα από το ίδιο το συμβούλιο χρησιμοποιώντας έναν συνδυασμό QGIS και GRASS.
 
-The GIS side of the project project was broken down into 6 main steps
-- Slope assessment and mapping
-- Aspect assessment and mapping
-- Vegetation assessment and mapping
-- Combining scores to identify the severity of bushfire hazard
-- Field verification and qualitative assessment
-- Final Maps
+Η πλευρά GIS του έργου χωρίστηκε σε 6 κύρια βήματα
+- Αξιολόγηση και χαρτογράφηση κλίσης
+- Αξιολόγηση και χαρτογράφηση έκθεσης
+- Αξιολόγηση και χαρτογράφηση βλάστησης
+- Συνδυασμός βαθμολογιών για τον προσδιορισμό της σοβαρότητας του κινδύνου δασικής πυρκαγιάς
+- Επαλήθευση πεδίου και ποιοτική αξιολόγηση
+- Τελικοί Χάρτες
 
-## The use of QGIS and GRASS
+## Η χρήση QGIS και GRASS
 ![](../images/australia_queens2.jpg)
 
-QGIS, using the GRASS plugin, was selected as it provided the tools needed to complete the job and the interaction between QGIS and GRASS made it easy to process the raster maps and present them in a meaningful way to users. SDRC uses MapInfo for its main GIS system, however MapInfo's addons were not as powerful as GRASS GIS for raster processing.
+Το QGIS, χρησιμοποιώντας το plugin GRASS, επιλέχθηκε καθώς παρείχε τα εργαλεία που χρειάζονταν για την ολοκλήρωση της εργασίας και η αλληλεπίδραση μεταξύ QGIS και GRASS έκανε εύκολη την επεξεργασία των χαρτών ράστερ και την παρουσίασή τους με ουσιαστικό τρόπο στους χρήστες. Το SDRC χρησιμοποιεί το MapInfo για το κύριο σύστημα GIS του, ωστόσο τα addons του MapInfo δεν ήταν τόσο ισχυρά όσο το GRASS GIS για επεξεργασία ράστερ.
 
-The QGIS GRASS plugin was used to import 5 meter contours of the whole region into GRASS which were then converted into a contour raster map using r.surf.contour. A slope and aspect map were then generated using r.slope.aspect from the raster contour map. Categories were assigned to different slope and aspect ranges and given a hazard risk sore. Vegetation areas were also given different risk scores. All the resulting raster maps were then combined using mapcalc and given a final risk hazard score. The risk scores are then divided into three main categories: high; medium; and low.
+Το plugin QGIS GRASS χρησιμοποιήθηκε για την εισαγωγή ισοϋψών καμπυλών 5 μέτρων ολόκληρης της περιοχής στο GRASS, οι οποίες στη συνέχεια μετατράπηκαν σε χάρτη ράστερ ισοϋψών χρησιμοποιώντας το r.surf.contour. Στη συνέχεια δημιουργήθηκαν χάρτης κλίσης και έκθεσης χρησιμοποιώντας το r.slope.aspect από τον χάρτη ράστερ ισοϋψών. Εκχωρήθηκαν κατηγορίες σε διαφορετικά εύρη κλίσης και έκθεσης και δόθηκε μια βαθμολογία κινδύνου. Στις περιοχές βλάστησης δόθηκαν επίσης διαφορετικές βαθμολογίες κινδύνου. Όλοι οι προκύπτοντες χάρτες ράστερ συνδυάστηκαν στη συνέχεια χρησιμοποιώντας το mapcalc και δόθηκε μια τελική βαθμολογία κινδύνου. Οι βαθμολογίες κινδύνου χωρίζονται στη συνέχεια σε τρεις κύριες κατηγορίες: υψηλή· μεσαία· και χαμηλή.
 
-The final part of the process was field verification via the rural fire service. After the review process, QGIS was used to print the final maps for presentation.
+Το τελικό μέρος της διαδικασίας ήταν η επαλήθευση πεδίου μέσω της υπηρεσίας αγροτικών πυρκαγιών. Μετά τη διαδικασία αναθεώρησης, το QGIS χρησιμοποιήθηκε για την εκτύπωση των τελικών χαρτών για παρουσίαση.
 
-As all GRASS commands can be run from the command line, all the commands that were needed to generate the bushfire hazard maps were recorded, for documentation purposes and for if the maps needed to be regenerated some time in the future.
-## Conclusion
-Overall QGIS, together with the GRASS plugin, provided a great experience and a great final outcome for the council doing their own bushfire hazard mapping. The GRASS plugin provides a very easy to use interface to GRASS through QGIS. As QGIS is able to open the GRASS raster format natively, integration is very seamless and maps can be made with ease.
+Καθώς όλες οι εντολές GRASS μπορούν να εκτελεστούν από τη γραμμή εντολών, όλες οι εντολές που χρειάστηκαν για τη δημιουργία των χαρτών κινδύνου δασικής πυρκαγιάς καταγράφηκαν, για σκοπούς τεκμηρίωσης και σε περίπτωση που οι χάρτες χρειαστεί να αναδημιουργηθούν κάποια στιγμή στο μέλλον.
+## Συμπέρασμα
+Συνολικά, το QGIS, μαζί με το plugin GRASS, παρείχε μια εξαιρετική εμπειρία και ένα εξαιρετικό τελικό αποτέλεσμα για το συμβούλιο που έκανε τη δική του χαρτογράφηση κινδύνου δασικής πυρκαγιάς. Το plugin GRASS παρέχει ένα πολύ εύχρηστο περιβάλλον διεπαφής με το GRASS μέσω του QGIS. Καθώς το QGIS μπορεί να ανοίξει εγγενώς τη μορφή ράστερ GRASS, η ενσωμάτωση είναι πολύ απρόσκοπτη και οι χάρτες μπορούν να δημιουργηθούν με ευκολία.
 
-The project won an encouragement award at the Queensland Planning Institute of Australia state planning awards in 2010 \[2\]
+Το έργο κέρδισε ένα βραβείο ενθάρρυνσης στα πολιτειακά βραβεία σχεδιασμού του Queensland Planning Institute of Australia το 2010 \[2\]
 ## Αναφορές
 - \[1\] <http://www.emergency.qld.gov.au/publications/spp/>
 - \[2\] <http://digital.crowtherblayne.com.au/default.aspx?xml=crowther_pia.xml>
@@ -61,6 +61,6 @@ The project won an encouragement award at the Queensland Planning Institute of A
 <figcaption>Nathan Woodrow</figcaption>
 </figure>
 
-This article was contributed in January 2011 by Nathan Woodrow. Nathan is a GIS officer at the Southern Downs Regional Council and is studying an associates degree in Spatial Science at University of Souther Queensland
+Αυτό το άρθρο συνεισφέρθηκε τον Ιανουάριο του 2011 από τον Nathan Woodrow. Ο Nathan είναι υπάλληλος GIS στο Περιφερειακό Συμβούλιο Southern Downs και σπουδάζει για ένα associates degree στην Επιστήμη Χώρου στο Πανεπιστήμιο του Souther Queensland
 
 {{<content-end >}}

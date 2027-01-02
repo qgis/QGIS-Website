@@ -7,53 +7,53 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/italy_turin1.jpg
-title: The Research Institute for Geo-hydrological Protection of Turin —— Aerial photo
-  archive management
+title: Το Ερευνητικό Ινστιτούτο Γεω-υδρολογικής Προστασίας του Τορίνο —— Διαχείριση
+  αρχείου αεροφωτογραφιών
 type: case-study
 
 ---
 {{<content-start >}}
-# The Research Institute for Geo-hydrological Protection of Turin —— Aerial photo archive management
+# Το Ερευνητικό Ινστιτούτο Γεω-υδρολογικής Προστασίας του Τορίνο —— Διαχείριση αρχείου αεροφωτογραφιών
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2013</span>
+  <span>1 Ιανουαρίου 2013</span>
 </p>
 
-The Research Institute for Geo-hydrological Protection of Turin (IRPI), member of the Italian National Research Council (CNR), started its activities in 1970. The skills gathered since its foundation concern various following investigation sectors, e.g. the study of geological and hydrogeological features of the Alpine-Po river system (Northern Italy) or the monitoring, prediction and prevention of natural disasters. These tasks are carried out by the employment of a multidisciplinary approach including hearth sciences, engineering and geomatic.
+Το Ερευνητικό Ινστιτούτο Γεω-υδρολογικής Προστασίας του Τορίνο (IRPI), μέλος του Ιταλικού Εθνικού Συμβουλίου Έρευνας (CNR), ξεκίνησε τις δραστηριότητές του το 1970. Οι δεξιότητες που συγκεντρώθηκαν από την ίδρυσή του αφορούν διάφορους τομείς έρευνας, π.χ. τη μελέτη των γεωλογικών και υδρογεωλογικών χαρακτηριστικών του αλπικο-ποτάμιου συστήματος του Po (Βόρεια Ιταλία) ή την παρακολούθηση, πρόβλεψη και πρόληψη φυσικών καταστροφών. Αυτές οι εργασίες εκτελούνται με τη χρήση μιας διεπιστημονικής προσέγγισης που περιλαμβάνει γεωεπιστήμες, μηχανική και γεωπληροφορική.
 
-In order to carry out exhaustive researches and studies, in addition to field survey, modelling and historical records analysis, aerial photograms are employed. Their use varies, from "simple" visual analyses to complex processing as stereoplotting or image segmentation.
+Προκειμένου να διεξαχθούν εξαντλητικές έρευνες και μελέτες, εκτός από την επιτόπια αποτύπωση, τη μοντελοποίηση και την ανάλυση ιστορικών αρχείων, χρησιμοποιούνται αεροφωτογράμματα. Η χρήση τους ποικίλλει, από "απλές" οπτικές αναλύσεις έως σύνθετες επεξεργασίες όπως στερεοαπόδοση ή κατάτμηση εικόνας.
 
-The institute, for the explained purposes, keeps in its archive about 170000, recent and historical, photograms —— the oldest one dating back to 1920s (Figure 1) —— covering, in different years, the Po basin or part of it. Some photograms cover other basins in northern Italy. In addition the archives keeps flight plans of the described photograms (Figure 1).
+Το ινστιτούτο, για τους προαναφερθέντες σκοπούς, διατηρεί στο αρχείο του περίπου 170000, πρόσφατα και ιστορικά, φωτογράμματα —— το παλαιότερο χρονολογείται από τη δεκαετία του 1920 (Εικόνα 1) —— που καλύπτουν, σε διαφορετικά έτη, τη λεκάνη του Po ή μέρος αυτής. Μερικά φωτογράμματα καλύπτουν άλλες λεκάνες της βόρειας Ιταλίας. Επιπλέον το αρχείο διατηρεί τα σχέδια πτήσης των περιγραφόμενων φωτογραμμάτων (Εικόνα 1).
 
 <figure>
 <img src="../images/italy_turin1.jpg" class="align-left" alt="italy_turin1.jpg" />
-<figcaption>1929 photogram (left) and 1954 flight plan (right).</figcaption>
+<figcaption>Φωτογράφημα 1929 (αριστερά) και σχέδιο πτήσης 1954 (δεξιά).</figcaption>
 </figure>
 
-## Archive management
-In order to cope with such amount of data a GIS approach was adopted. First each flight plan, showing photograms' footprints, was scanned, georeferenced and digitized in shapefile format. Then photograms were scanned, at 600 DpI, and files were named according to a code including map sheet, year of acquisition, strip number, photogram's serial number and code of property (IRPI's or external).
+## Διαχείριση αρχείου
+Προκειμένου να αντιμετωπιστεί τέτοιος όγκος δεδομένων υιοθετήθηκε μια προσέγγιση GIS. Αρχικά κάθε σχέδιο πτήσης, που δείχνει τα αποτυπώματα των φωτογραμμάτων, σαρώθηκε, γεωαναφέρθηκε και ψηφιοποιήθηκε σε μορφή shapefile. Στη συνέχεια τα φωτογράμματα σαρώθηκαν, στα 600 DpI, και τα αρχεία ονομάστηκαν σύμφωνα με έναν κωδικό που περιλαμβάνει το φύλλο χάρτη, το έτος απόκτησης, τον αριθμό λωρίδας, τον σειριακό αριθμό του φωτογράμματος και τον κωδικό ιδιοκτησίας (του IRPI ή εξωτερικό).
 
-Each footprint in digitized flight plan was provided, in its attributes, with the previous codes in order to link shapefile to scanned photograms, by the use of eVis plugin (Horning et al, 2009), and to allow a user friendly interface to search and refer to (Figure 2). Data concerning photogram code were stored in attribute table fields than, by field calculator, a "Link" field was created storing photograms' file paths.
+Κάθε αποτύπωμα στο ψηφιοποιημένο σχέδιο πτήσης εφοδιάστηκε, στα χαρακτηριστικά του, με τους προηγούμενους κωδικούς προκειμένου να συνδεθεί το shapefile με τα σαρωμένα φωτογράμματα, με τη χρήση του πρόσθετου eVis (Horning et al, 2009), και να επιτραπεί μια φιλική προς τον χρήστη διεπαφή για αναζήτηση και παραπομπή (Εικόνα 2). Τα δεδομένα που αφορούσαν τον κωδικό φωτογράμματος αποθηκεύτηκαν σε πεδία του πίνακα χαρακτηριστικών και στη συνέχεια, με τον υπολογιστή πεδίων, δημιουργήθηκε ένα πεδίο "Link" που αποθήκευε τις διαδρομές των αρχείων των φωτογραμμάτων.
 
 <figure>
 <img src="../images/italy_turin2.jpg" class="align-left" alt="italy_turin2.jpg" />
-<figcaption>Photogram display (eVis Plugin)</figcaption>
+<figcaption>Εμφάνιση φωτογράμματος (πρόσθετο eVis)</figcaption>
 </figure>
 
-Moreover, due to the amount of searchable data a geographical search interface was developed. Thanks to the graphical modeler (in Processing, formerly SEXTANTE, plugin) capabilities, the developed tool, by different selection masks and input boxes, allows the user to select among three layers (administrative boundaries, map sheets and rivers), find a feature by querying its table and employ it to spatially query a digitized flight plan with the purpose of selecting photograms' footprints intersecting the selected feature (Figure 3). With this procedure, is then possible to point out selected photogram and simply display them with the previously described tool or extract, by their filenames and path, photograms' files for further processing.
+Επιπλέον, λόγω του όγκου των δεδομένων προς αναζήτηση αναπτύχθηκε μια γεωγραφική διεπαφή αναζήτησης. Χάρη στις δυνατότητες του graphical modeler (στο Processing, παλαιότερα SEXTANTE, πρόσθετο), το αναπτυγμένο εργαλείο, μέσω διαφορετικών μασκών επιλογής και πλαισίων εισόδου, επιτρέπει στον χρήστη να επιλέξει μεταξύ τριών επιπέδων (διοικητικά όρια, φύλλα χάρτη και ποτάμια), να βρει ένα στοιχείο υποβάλλοντας ερώτημα στον πίνακά του και να το χρησιμοποιήσει για χωρικό ερώτημα σε ένα ψηφιοποιημένο σχέδιο πτήσης με σκοπό την επιλογή των αποτυπωμάτων φωτογραμμάτων που τέμνουν το επιλεγμένο στοιχείο (Εικόνα 3). Με αυτή τη διαδικασία, είναι στη συνέχεια δυνατό να επισημανθεί το επιλεγμένο φωτογράφημα και απλά να προβληθούν με το προηγουμένως περιγραφόμενο εργαλείο ή να εξαχθούν, μέσω των ονομάτων αρχείων και των διαδρομών τους, τα αρχεία των φωτογραμμάτων για περαιτέρω επεξεργασία.
 
 <figure>
 <img src="../images/italy_turin3.jpg" class="align-left" alt="italy_turin3.jpg" />
-<figcaption>Graphic modeler scheme used in the selection tool (in background: purple polygons-map sheets; labeled orange polygons-photogram footprints; brown polygons-municipalities administrative borders)</figcaption>
+<figcaption>Σχήμα γραφικού μοντέλου που χρησιμοποιήθηκε στο εργαλείο επιλογής (στο παρασκήνιο: μωβ πολύγωνα-φύλλα χάρτη· επισημασμένα πορτοκαλί πολύγωνα-αποτυπώματα φωτογραμμάτων· καφέ πολύγωνα-διοικητικά όρια δήμων)</figcaption>
 </figure>
 
-The photogram collection is of great interest both in research (e.g. Godone et al, 2014) and professional environments (Figure 4). Now thanks to the described procedures and tools the collection is fully accessible and since 2009 the photograms were employed in several projects both internal and external to the Institute. QGIS features and plugins allowed developing tools and procedures to optimize photogram archive both in the implementation of its management and in its exploitation.
+Η συλλογή φωτογραμμάτων παρουσιάζει μεγάλο ενδιαφέρον τόσο στην έρευνα (π.χ. Godone et al, 2014) όσο και σε επαγγελματικά περιβάλλοντα (Εικόνα 4). Τώρα χάρη στις περιγραφόμενες διαδικασίες και εργαλεία η συλλογή είναι πλήρως προσβάσιμη και από το 2009 τα φωτογράμματα χρησιμοποιήθηκαν σε αρκετά έργα τόσο εσωτερικά όσο και εξωτερικά του Ινστιτούτου. Οι δυνατότητες και τα πρόσθετα του QGIS επέτρεψαν την ανάπτυξη εργαλείων και διαδικασιών για τη βελτιστοποίηση του αρχείου φωτογραμμάτων τόσο στην υλοποίηση της διαχείρισής του όσο και στην αξιοποίησή του.
 
 <figure>
 <img src="../images/italy_turin4.jpg" class="align-left" alt="italy_turin4.jpg" />
-<figcaption>Pie chart showing different area of interest employing photograms in year 2013</figcaption>
+<figcaption>Κυκλικό διάγραμμα που δείχνει διαφορετικές περιοχές ενδιαφέροντος με χρήση φωτογραμμάτων το έτος 2013</figcaption>
 </figure>
 
 ## Αναφορές
@@ -61,21 +61,21 @@ The photogram collection is of great interest both in research (e.g. Godone et a
 - Horning N., Koy K., Ersts P. (2009) "eVis (v1.1.0) User\'s Guide. American Museum of Natural History, Center for Biodiversity and Conservation" Available from <http://biodiversityinformatics.amnh.org/>
 
 ## Σύνδεσμοι
-- Aerial photo archive website: <http://www.irpi.to.cnr.it/index_en.php?page=aerofototeca_en>
+- Ιστοσελίδα αρχείου αεροφωτογραφιών: <http://www.irpi.to.cnr.it/index_en.php?page=aerofototeca_en>
 
-## Authors
+## Συγγραφείς
 <figure>
 <img src="../images/italy_turinaut1.jpg" class="align-left" height="120" alt="italy_turinaut1.jpg" />
 <figcaption>Danilo Godone</figcaption>
 </figure>
 
-Danilo Godone is a Postdoc grant holder, at Turin University, studying geomatic contribution in landslide, glacier and, more generally, natural disasters monitoring. He is a member of NATRISK —— Research Centre on Natural Risks in Mountain and Hilly Environments, in the same University. He acts as a freelance consultant in the same topics, too.
+Ο Danilo Godone είναι κάτοχος μεταδιδακτορικής υποτροφίας στο Πανεπιστήμιο του Τορίνο, μελετώντας τη συμβολή της γεωπληροφορικής στην παρακολούθηση κατολισθήσεων, παγετώνων και, γενικότερα, φυσικών καταστροφών. Είναι μέλος του NATRISK —— Κέντρου Έρευνας Φυσικών Κινδύνων σε Ορεινά και Λοφώδη Περιβάλλοντα, στο ίδιο Πανεπιστήμιο. Ενεργεί επίσης ως ελεύθερος επαγγελματίας σύμβουλος στα ίδια θέματα.
 
 <figure>
 <img src="../images/italy_turinaut2.jpg" class="align-left" width="120" alt="italy_turinaut2.jpg" />
 <figcaption>Franco Godone</figcaption>
 </figure>
 
-Franco Godone is a specialized technician at Research Institute for Geo-hydrological Protection of Turin (IRPI-CNR) since 1972. He is involved in topographical and aerophotogrammetrical surveys and data analysis in the alpine regions.
+Ο Franco Godone είναι εξειδικευμένος τεχνικός στο Ερευνητικό Ινστιτούτο Γεω-υδρολογικής Προστασίας του Τορίνο (IRPI-CNR) από το 1972. Ασχολείται με τοπογραφικές και αεροφωτογραμμετρικές αποτυπώσεις και ανάλυση δεδομένων στις αλπικές περιοχές.
 
 {{<content-end >}}

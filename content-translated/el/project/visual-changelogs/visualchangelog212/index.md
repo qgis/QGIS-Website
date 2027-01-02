@@ -4,410 +4,410 @@ draft: false
 releaseDate: '2015-10-23'
 section: έργο
 sidebar: true
-title: Changelog for QGIS 2.12
+title: Αρχείο αλλαγών για το QGIS 2.12
 type: visual-changelog
 
 ---
 {{<content-start >}}
-# Changelog for QGIS 2.12{#changelog212 }
+# Αρχείο αλλαγών για το QGIS 2.12{#changelog212 }
 ![image1](images/projects/3648539707d0789903fdfedac3705584f12fa6ac.png)
 
-Release date: 2015-10-23
+Ημερομηνία κυκλοφορίας: 2015-10-23
 
-This is the change log for the next release of QGIS - version 2.12.0 \'Lyon\' - host city to our developer meet up in April 2012.
+Αυτό είναι το αρχείο αλλαγών για την επόμενη έκδοση του QGIS - έκδοση 2.12.0 \'Lyon\' - πόλη φιλοξενίας της συνάντησης των προγραμματιστών μας τον Απρίλιο του 2012.
 
-**New Features in QGIS 2.12 \'Lyon\'**
+**Νέες δυνατότητες στο QGIS 2.12 \'Lyon\'**
 
-This is the next release in our 4-monthly release series. It gives you access to the new features we have been working on and represents the \'cutting edge\' of QGIS development.
+Αυτή είναι η επόμενη έκδοση στη σειρά εκδόσεών μας ανά 4 μήνες. Σας δίνει πρόσβαση στις νέες δυνατότητες πάνω στις οποίες εργαζόμαστε και αντιπροσωπεύει την \'αιχμή\' της ανάπτυξης του QGIS.
 
-QGIS \'Lyon\' is jam-packed with awesome new features. Special highlights are support for rule based labelling, rule based styling of attribute tables, and advanced geometry checker, support for digitising curve based geometries, better authentication management and much, much more! QGIS 2.12 also has many bug fixes and memory leaks addressed. The features provided in QGIS 2.12 will be included in the next LTR release (slated for release in 2016), so using this release provides you with an excellent opportunity to test new features that will make their way into the next LTR.
+Το QGIS \'Lyon\' είναι γεμάτο με εκπληκτικές νέες δυνατότητες. Τα ιδιαίτερα σημεία είναι η υποστήριξη για ετικετοποίηση βάσει κανόνων, η στοιχειοθέτηση βάσει κανόνων των πινάκων χαρακτηριστικών και ο προηγμένος ελεγκτής γεωμετρίας, η υποστήριξη για ψηφιοποίηση γεωμετριών βάσει καμπυλών, η καλύτερη διαχείριση ταυτοποίησης και πολλά, πολλά ακόμη! Το QGIS 2.12 περιλαμβάνει επίσης πολλές διορθώσεις σφαλμάτων και διαρροών μνήμης. Οι δυνατότητες που παρέχονται στο QGIS 2.12 θα περιλαμβάνονται στην επόμενη έκδοση LTR (προγραμματισμένη για κυκλοφορία το 2016), οπότε η χρήση αυτής της έκδοσης σας δίνει μια εξαιρετική ευκαιρία να δοκιμάσετε νέες δυνατότητες που θα ενταχθούν στην επόμενη LTR.
 
-Whenever new features are added to software they introduce the possibility of new bugs - if you encounter any problems with this release, please file a ticket [on the QGIS Bug Tracker](http://hub.qgis.org). If you are working in a production environment where you wish to be more conservative about rolling out new features to your users, we also provide a Long Term Release (LTR) version of QGIS. The current LTR is version 2.8.3 and is available at [download.qgis.org](http://download.qgis.org).
+Όποτε προστίθενται νέες δυνατότητες σε ένα λογισμικό, εισάγουν την πιθανότητα νέων σφαλμάτων - εάν αντιμετωπίσετε οποιοδήποτε πρόβλημα με αυτή την έκδοση, παρακαλούμε υποβάλετε ένα ticket [στο QGIS Bug Tracker](http://hub.qgis.org). Εάν εργάζεστε σε περιβάλλον παραγωγής όπου επιθυμείτε να είστε πιο συντηρητικοί στη διάθεση νέων δυνατοτήτων στους χρήστες σας, παρέχουμε επίσης μια έκδοση Long Term Release (LTR) του QGIS. Η τρέχουσα LTR είναι η έκδοση 2.8.3 και είναι διαθέσιμη στο [download.qgis.org](http://download.qgis.org).
 
-**Thanks**
+**Ευχαριστίες**
 
-We would like to thank the developers, documenters, testers and all the many folks out there who volunteer their time and effort (or fund people to do so).
+Θα θέλαμε να ευχαριστήσουμε τους προγραμματιστές, τους τεκμηριωτές, τους δοκιμαστές και όλους τους πολλούς ανθρώπους εκεί έξω που προσφέρουν εθελοντικά τον χρόνο και την προσπάθειά τους (ή χρηματοδοτούν ανθρώπους για να το κάνουν).
 
-From the QGIS community we hope you enjoy this release! If you wish to donate time, money or otherwise get involved in making QGIS more awesome, please wander along to [qgis.org](https://qgis.org) and lend a hand!
+Από την κοινότητα του QGIS ελπίζουμε να απολαύσετε αυτή την έκδοση! Αν θέλετε να δωρίσετε χρόνο, χρήμα ή να εμπλακείτε αλλιώς κάνοντας το QGIS πιο καταπληκτικό, παρακαλούμε περάστε από το [qgis.org](https://qgis.org) και βοηθήστε!
 
-Finally we would like to thank our official sponsors for the invaluable financial support they provide to this project:
-- **GOLD Sponsor:** [Asia Air Survey, Japan](http://www.asiaairsurvey.com/)
-- SILVER Sponsor: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
-- SILVER Sponsor: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
-- SILVER Sponsor: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
-- SILVER Sponsor: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
-- BRONZE Sponsor: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
-- BRONZE Sponsor: [WhereGroup GmbH & Co. KG, Germany](http://wheregroup.com/)
-- BRONZE Sponsor: [Nicholas Pearson Associates, UK](http://www.npaconsult.co.uk/)
-- BRONZE Sponsor: [QGIS Poland, Poland](http://qgis-polska.org/)
-- BRONZE Sponsor: [www.terrelogiche.com, Italy](http://www.terrelogiche.com/)
-- BRONZE Sponsor: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
-- BRONZE Sponsor: [Gaia3D, South Korea](http://www.gaia3d.com/)
-- BRONZE Sponsor: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
-- BRONZE Sponsor: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
-- BRONZE Sponsor: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
-- BRONZE Sponsor: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
-- BRONZE Sponsor: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
-- BRONZE Sponsor: [GIS-Support, Poland](http://www.gis-support.com/)
-- BRONZE Sponsor: [ADLARES GmbH, Germany](http://www.adlares.com/)
-- BRONZE Sponsor: [www.molitec.it, Italy](http://www.molitec.it/)
-- BRONZE Sponsor: [www.argusoft.de, Germany](http://www.argusoft.de)
-- BRONZE Sponsor: [Customer Analytics, USA](http://www.customeranalytics.com/)
-- BRONZE Sponsor: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
-- BRONZE Sponsor: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
-- BRONZE Sponsor: [Urbsol, Australia](http://www.urbsol.com.au/)
-- BRONZE Sponsor: [MappingGIS, Spain](http://www.mappinggis.com/)
-- BRONZE Sponsor: [GIS3W, italy](http://www.gis3w.it/)
+Τέλος θα θέλαμε να ευχαριστήσουμε τους επίσημους χορηγούς μας για την ανεκτίμητη οικονομική υποστήριξη που παρέχουν σε αυτό το έργο:
+- **Χορηγός GOLD:** [Asia Air Survey, Ιαπωνία](http://www.asiaairsurvey.com/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [AGH University of Science and Technology, Krakow, Poland](http://www.agh.edu.pl/en)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [State of Vorarlberg, Austria](http://www.vorarlberg.at/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [Office of Public Works, Ireland, Ireland](http://www.opw.ie/)
+- ΧΟΡΗΓΟΣ ΑΡΓΥΡΟΥ: [Sourcepole AG, Switzerland](http://www.sourcepole.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Lutra Consulting, UK](http://www.lutraconsulting.co.uk/)
+- Χορηγός BRONZE: [WhereGroup GmbH & Co. KG, Γερμανία](http://wheregroup.com/)
+- Χορηγός BRONZE: [Nicholas Pearson Associates, Ηνωμένο Βασίλειο](http://www.npaconsult.co.uk/)
+- Χορηγός BRONZE: [QGIS Poland, Πολωνία](http://qgis-polska.org/)
+- Χορηγός BRONZE: [www.terrelogiche.com, Ιταλία](http://www.terrelogiche.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GeoSynergy, Australia](http://www.geosynergy.com.au/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Gaia3D, South Korea](http://www.gaia3d.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Royal Borough of Windsor and Maidenhead, UK](http://www.rbwm.gov.uk/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Chartwell Consultants Ltd, Canada](http://www.chartwell-consultants.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Trage Wegen vzw, Belgium](http://www.tragewegen.be/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GFI - Gesellschaft fr Informations technologie mbH, Germany](http://www.gfi-gis.de/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GKG Kassel,(Dr.-Ing. Claas Leiner), Germany](http://www.gkg-kassel.de/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GIS-Support, Poland](http://www.gis-support.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [ADLARES GmbH, Germany](http://www.adlares.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.molitec.it, Italy](http://www.molitec.it/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [www.argusoft.de, Germany](http://www.argusoft.de)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Customer Analytics, USA](http://www.customeranalytics.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Avioportolano Italia, Italy](http://www.avioportolano.it/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Faculty of Geology, Geophysics and Environmental Protection, AGH, University of Science and Technology, Poland](http://www.wggios.agh.edu.pl/en)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [Urbsol, Australia](http://www.urbsol.com.au/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [MappingGIS, Spain](http://www.mappinggis.com/)
+- ΧΟΡΗΓΟΣ ΧΑΛΚΟΥ: [GIS3W, italy](http://www.gis3w.it/)
 
-A current list of donors who have made financial contributions large and small to the project can be seen on our [donors list](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). If you would like to become and official project sponsor, please visit [our sponsorship page](https://qgis.org/en/site/about/sponsorship.html#sponsorship) for details. Sponsoring QGIS helps us to fund our six monthly developer meetings, maintain project infrastructure and fund bug fixing efforts.
+Μια τρέχουσα λίστα δωρητών που έχουν κάνει οικονομικές συνεισφορές μεγάλες και μικρές στο έργο μπορεί να φανεί στη [λίστα δωρητών](https://qgis.org/en/site/about/sponsorship.html#list-of-donors). Αν θέλετε να γίνετε επίσημος χορηγός του έργου, παρακαλούμε επισκεφθείτε [τη σελίδα χορηγίας μας](https://qgis.org/en/site/about/sponsorship.html#sponsorship) για λεπτομέρειες. Η χορηγία του QGIS μας βοηθά να χρηματοδοτήσουμε τις εξαμηνιαίες συναντήσεις προγραμματιστών, να συντηρήσουμε την υποδομή του έργου και να χρηματοδοτήσουμε προσπάθειες διόρθωσης σφαλμάτων.
 
-QGIS is Free software and you are under no obligation to pay anything to use it - in fact we want to encourage people far and wide to use it regardless of what your financial or social status is - we believe empowering people with spatial decision making tools will result in a better society for all of humanity.
+Το QGIS είναι ελεύθερο λογισμικό και δεν έχετε καμία υποχρέωση να πληρώσετε τίποτα για να το χρησιμοποιήσετε - στην πραγματικότητα θέλουμε να ενθαρρύνουμε ανθρώπους παντού να το χρησιμοποιούν ανεξάρτητα από την οικονομική ή κοινωνική τους κατάσταση - πιστεύουμε ότι η ενδυνάμωση των ανθρώπων με εργαλεία χωρικής λήψης αποφάσεων θα οδηγήσει σε μια καλύτερη κοινωνία για όλη την ανθρωπότητα.
 
 {{<table-of-contents >}}
 ## Γενικά
-### Feature: New welcome screen
-Instead of simply showing a blank, white canvas, QGIS will now show you a list of your most recent projects, along with thumbnails to make it quick and easy to dive back into the work you left off in your last session.
+### Δυνατότητα: Νέα οθόνη καλωσορίσματος
+Αντί να εμφανίζει απλά έναν κενό, λευκό καμβά, το QGIS θα σας δείχνει πλέον μια λίστα με τα πιο πρόσφατα έργα σας, μαζί με μικρογραφίες, ώστε να συνεχίσετε γρήγορα και εύκολα τη δουλειά που αφήσατε στην τελευταία σας συνεδρία.
 
-**This feature was developed by:** Matthias Kuhn at [OPENGIS.ch](http://www.opengis.ch)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Matthias Kuhn στο [OPENGIS.ch](http://www.opengis.ch)
 
 ![image11](images/entries/30f2ab32f4ae0d135a26b6a6ddb6705f0f6dd74a.webp)
-### Feature: Ongoing improvements to code quality
-Through the use of the address sanitizer library, hundreds of memory leaks have been identified and fixed. Automated code scans using Coverity Scan have been regularly used to identify potential issues, and our Coverity defect density is now impressively low at just 0.02 defects per 1000 lines of code. The library of automated unit tests has also grown significantly during 2.12, resulting in more regressions being identified and fixed immediately. In 2.12 we also added continuous testing on OSX, so that every commit is tested against the unit test suite on both Linux and OSX platforms.
+### Δυνατότητα: Συνεχείς βελτιώσεις στην ποιότητα του κώδικα
+Μέσω της χρήσης της βιβλιοθήκης address sanitizer, εντοπίστηκαν και διορθώθηκαν εκατοντάδες διαρροές μνήμης. Οι αυτοματοποιημένες σαρώσεις κώδικα με το Coverity Scan χρησιμοποιούνταν τακτικά για τον εντοπισμό πιθανών προβλημάτων, και η πυκνότητα σφαλμάτων Coverity είναι πλέον εντυπωσιακά χαμηλή, μόλις 0.02 σφάλματα ανά 1000 γραμμές κώδικα. Η βιβλιοθήκη αυτοματοποιημένων unit tests αυξήθηκε επίσης σημαντικά κατά τη διάρκεια του 2.12, με αποτέλεσμα να εντοπίζονται και να διορθώνονται άμεσα περισσότερες παλινδρομήσεις. Στο 2.12 προσθέσαμε επίσης συνεχή δοκιμή στο OSX, ώστε κάθε commit να δοκιμάζεται στο σύνολο unit tests τόσο σε Linux όσο και σε OSX.
 
 ![image12](images/entries/774d1839283f357009c64811bd000e2f8ad97c7a.webp)
-### Feature: Advanced settings editor
-A new panel has been added to the settings dialog that lets you edit any of the options already defined in your your profile. This is intended for power users only as you could experience unexpected behaviour in QGIS if you change these settings without fully understanding what you are doing.
+### Δυνατότητα: Προηγμένος επεξεργαστής ρυθμίσεων
+Ένα νέο πλαίσιο προστέθηκε στο διάλογο ρυθμίσεων που σας επιτρέπει να επεξεργαστείτε οποιαδήποτε από τις επιλογές που είναι ήδη ορισμένες στο προφίλ σας. Αυτό προορίζεται μόνο για προχωρημένους χρήστες, καθώς θα μπορούσατε να αντιμετωπίσετε απρόβλεπτη συμπεριφορά στο QGIS εάν αλλάξετε αυτές τις ρυθμίσεις χωρίς να κατανοείτε πλήρως τι κάνετε.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Matthias Kuhn στο [OpenGIS](http://www.opengis.ch/)
 
 ![image13](images/entries/6d59988bf11726192579915cff18f2b81e3f9c8f.webp)
-### Feature: Mutually exclusive layer tree groups
-With this feature, you can create layer groups where only one layer in the group may be visible at any time. The feature can be toggled individually for groups in layer tree view context menu.
+### Δυνατότητα: Αμοιβαία αποκλειστικές ομάδες στο δέντρο επιπέδων
+Με αυτή τη δυνατότητα, μπορείτε να δημιουργήσετε ομάδες επιπέδων όπου μόνο ένα επίπεδο της ομάδας μπορεί να είναι ορατό κάθε φορά. Η δυνατότητα μπορεί να ενεργοποιηθεί μεμονωμένα για ομάδες στο μενού περιβάλλοντος της προβολής δέντρου επιπέδων.
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Martin Dobias στο [Lutra Consulting](http://www.lutraconsulting.co.uk/) με υπεργολαβία προς [Gis3W](http://www.gis3w.it/)
 
-**This feature was funded by:** Tuscany Region (Italy) - SITA (CIG: 63526840AE)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** Περιφέρεια Τοσκάνης (Ιταλία) - SITA (CIG: 63526840AE)
 
 ![image14](images/entries/5c68a4deab4d6058d05d3129fec89c6f9abb8530.webp)
-### Feature: Filtering for field values in expression widget
-When creating an expression that uses values from a field, you can now filter the field values preview panel.
+### Δυνατότητα: Φιλτράρισμα τιμών πεδίου στο widget εκφράσεων
+Κατά τη δημιουργία μιας έκφρασης που χρησιμοποιεί τιμές από ένα πεδίο, μπορείτε πλέον να φιλτράρετε το πλαίσιο προεπισκόπησης τιμών πεδίου.
 
-**This feature was developed by:** Salvatore Larosa
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Salvatore Larosa
 
 ![image15](images/entries/5d41174bdf2a059d41824590520857002a70a056.webp)
-### Feature: User Interface Theme support
-QGIS 2.12 now supports user interface theming support which you can use to customise the appearance of window backgrounds, buttons etc. By default we ship with two themes: **Default** and **Night mapping**. The latter is a dark theme which some people may prefer if they find that light themes cause eye strain. If you know a little CSS you can create your own custom themes fairly easily too\...
+### Δυνατότητα: Υποστήριξη θεμάτων διεπαφής χρήστη
+Το QGIS 2.12 υποστηρίζει πλέον θέματα διεπαφής χρήστη, τα οποία μπορείτε να χρησιμοποιήσετε για να προσαρμόσετε την εμφάνιση των παρασκηνίων παραθύρων, των κουμπιών κ.λπ. Εξ ορισμού παρέχουμε δύο θέματα: **Default** και **Night mapping**. Το δεύτερο είναι ένα σκούρο θέμα που ίσως προτιμούν όσοι βρίσκουν ότι τα φωτεινά θέματα προκαλούν κόπωση στα μάτια. Εάν γνωρίζετε λίγο CSS μπορείτε να δημιουργήσετε εύκολα και τα δικά σας προσαρμοσμένα θέματα\...
 
-Find out more about theming support by reading [Nathan Woodrow\'s blog article](http://nathanw.net/2015/08/29/ui-theme-support-now-core-in-qgis/).
+Μάθετε περισσότερα για την υποστήριξη θεμάτων διαβάζοντας [το άρθρο του Nathan Woodrow\'s](http://nathanw.net/2015/08/29/ui-theme-support-now-core-in-qgis/).
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nathan Woodrow](http://nathanw.net/)
 
 ![image16](images/entries/2ec302b12a3b0db8e7a66465afccb227bc543a3e.webp)
-### Feature: New expression functions in 2.12
-A set of functions for \"fuzzy matching\" have been added. These include functions for finding the similarity of two strings and also for performing phonetic matching between strings, and allow you to perform filters for records which \"nearly match\" a specified string.
+### Δυνατότητα: Νέες συναρτήσεις εκφράσεων στο 2.12
+Προστέθηκε ένα σύνολο συναρτήσεων για \"ασαφή αντιστοίχιση\". Αυτές περιλαμβάνουν συναρτήσεις για την εύρεση της ομοιότητας δύο συμβολοσειρών και επίσης για φωνητική αντιστοίχιση μεταξύ συμβολοσειρών, και σας επιτρέπουν να φιλτράρετε εγγραφές που \"σχεδόν ταιριάζουν\" μια συγκεκριμένη συμβολοσειρά.
 
-More geometry based functions have been added, including:
-- `num_points(geom)` for calculating the number of nodes in a geometry
-- `area(geom)`, `length(geom)` and `perimeter(geom)`, for calculating the area, length and perimeter of any geometry object. Previously only calculation of the area, length and perimeter of the current feature\'s geometry was possible.
-- `start_point(geom)`, `end_point(geom)`, `point_n(geom, n)`, for retrieving the first, last and numbered points from a geometry
-- `make_point(x,y)`, for manual creation of a point geometry
-- `x(geom)`, `y(geom)` functions which return the x and y coordinate for point geometries or the centroid x/y for non-point geometries
+Προστέθηκαν περισσότερες συναρτήσεις βάσει γεωμετρίας, όπως:
+- `num_points(geom)` για τον υπολογισμό του αριθμού των κόμβων σε μια γεωμετρία
+- `area(geom)`, `length(geom)` και `perimeter(geom)`, για τον υπολογισμό του εμβαδού, του μήκους και της περιμέτρου οποιουδήποτε γεωμετρικού αντικειμένου. Προηγουμένως ήταν δυνατός μόνο ο υπολογισμός του εμβαδού, του μήκους και της περιμέτρου της γεωμετρίας του τρέχοντος στοιχείου (feature\'s geometry).
+- `start_point(geom)`, `end_point(geom)`, `point_n(geom, n)`, για την ανάκτηση του πρώτου, του τελευταίου και των αριθμημένων σημείων από μια γεωμετρία
+- `make_point(x,y)`, για τη χειροκίνητη δημιουργία μιας σημειακής γεωμετρίας
+- Οι συναρτήσεις `x(geom)`, `y(geom)` επιστρέφουν τη συντεταγμένη x και y για σημειακές γεωμετρίες ή το x/y του κεντροειδούς για μη σημειακές γεωμετρίες
 
-A new `project_color` function has been added, which allows you to retrieve a color from the project\'s color scheme by name. This lets you create \'linked colors\', where the color of symbol or labeling components can be bound to a color in the project\'s color scheme. Update the color in the scheme, and all the linked colors will be automatically refreshed to match!
+Προστέθηκε μια νέα συνάρτηση `project_color`, η οποία σας επιτρέπει να ανακτήσετε ένα χρώμα από το χρωματικό σχήμα του έργου με βάση το όνομα (project\'s color scheme). Αυτό σας επιτρέπει να δημιουργείτε \'συνδεδεμένα χρώματα\', όπου το χρώμα στοιχείων συμβόλου ή ετικετοποίησης μπορεί να δεσμευτεί σε ένα χρώμα στο χρωματικό σχήμα του έργου (project\'s color scheme). Ενημερώστε το χρώμα στο σχήμα, και όλα τα συνδεδεμένα χρώματα θα ανανεωθούν αυτόματα για να ταιριάζουν!
 
-Additionally, some very useful expressions have been ported from the expressions+ plugin, including:
-- `color_part`: allows retreival of a specific color component (eg red, hue, alpha) from a color
-- `set_color_part`: allows a specific color component to be overridden, eg alter the alpha value (opacity) of a color
-- `day_of_week`: returns the day of week as a number from a date
+Επιπλέον, ορισμένες πολύ χρήσιμες εκφράσεις μεταφέρθηκαν από το plugin expressions+, όπως:
+- `color_part`: επιτρέπει την ανάκτηση ενός συγκεκριμένου στοιχείου χρώματος (π.χ. red, hue, alpha) από ένα χρώμα
+- `set_color_part`: επιτρέπει την παράκαμψη ενός συγκεκριμένου στοιχείου χρώματος, π.χ. αλλαγή της τιμής alpha (αδιαφάνεια) ενός χρώματος
+- `day_of_week`: επιστρέφει την ημέρα της εβδομάδας ως αριθμό από μια ημερομηνία
 
-Additionally, the context help for expression functions has been improved for better readability.
+Επιπλέον, η βοήθεια περιβάλλοντος για τις συναρτήσεις εκφράσεων έχει βελτιωθεί για καλύτερη αναγνωσιμότητα.
 
 ![image17](images/entries/b56f529af78b2d970f057c2c25ba89b87a85ce85.webp)
-### Feature: Variables in expressions
-You can now define custom variables for use in expressions. Variables can be defined at the application global level, project level, layer level and composition level. Just like CSS cascading rules, variables can be overwritten - eg, a project level variable will overwrite any application level variables set. You can use these variables to build text strings or other custom expressions. For example in composer creating a label with this content:
+### Δυνατότητα: Μεταβλητές σε εκφράσεις
+Μπορείτε πλέον να ορίσετε προσαρμοσμένες μεταβλητές για χρήση σε εκφράσεις. Οι μεταβλητές μπορούν να οριστούν σε καθολικό επίπεδο εφαρμογής, επίπεδο έργου, επίπεδο επιπέδου και επίπεδο σύνθεσης. Όπως ακριβώς οι κανόνες cascading του CSS, οι μεταβλητές μπορούν να αντικατασταθούν - π.χ. μια μεταβλητή επιπέδου έργου θα αντικαταστήσει οποιεσδήποτε μεταβλητές επιπέδου εφαρμογής έχουν οριστεί. Μπορείτε να χρησιμοποιήσετε αυτές τις μεταβλητές για να δημιουργήσετε συμβολοσειρές κειμένου ή άλλες προσαρμοσμένες εκφράσεις. Για παράδειγμα, στον composer δημιουργώντας μια ετικέτα με αυτό το περιεχόμενο:
 
 `This map was made using QGIS [% @qgis_version %].` `The project file for this map is: [% @project_path %]`
 
-Will render the label like this:
+Θα αποδώσει την ετικέτα όπως παρακάτω:
 
 `This map was made using QGIS 2.12.` `The project file for this map is: /gis/qgis-user-conference-2015.qgs`
 
-You can manage global variables from the `Settings -> Options` menu, and project level variables from `Project properties` (including adding your own custom variables).
+Μπορείτε να διαχειριστείτε τις καθολικές μεταβλητές από το μενού `Settings -> Options` και τις μεταβλητές επιπέδου έργου από το `Project properties` (συμπεριλαμβανομένης της προσθήκης των δικών σας προσαρμοσμένων μεταβλητών).
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image18](images/entries/19aca1d680543a4013c53ba80406bdd5ebff88c5.webp)
-## Analysis tools
-### Feature: Added number of vertices to derived fields in identify tool
-Using the identify tool on a line feature will now show the number of vertices in the feature as an additional derived attribute.
-### Feature: Raster alignment tool
-This new tool in qgis_analysis library is able to take several rasters as input and:
-- reproject to the same CRS
-- resample to the same cell size and offset in the grid
-- clip to a region of interest
-- rescale values when required
+## Εργαλεία ανάλυσης
+### Δυνατότητα: Προσθήκη αριθμού κορυφών στα παράγωγα πεδία του εργαλείου ταυτοποίησης
+Η χρήση του εργαλείου ταυτοποίησης σε ένα γραμμικό στοιχείο θα εμφανίζει πλέον τον αριθμό των κορυφών του στοιχείου ως ένα επιπλέον παράγωγο χαρακτηριστικό.
+### Δυνατότητα: Εργαλείο στοίχισης raster
+Αυτό το νέο εργαλείο της βιβλιοθήκης qgis_analysis μπορεί να λάβει ως είσοδο πολλά raster και:
+- επαναπροβολή στο ίδιο CRS
+- δειγματοληψία στο ίδιο μέγεθος κελιού και την ίδια μετατόπιση στο πλέγμα
+- κοπή σε μια περιοχή ενδιαφέροντος
+- αλλαγή κλίμακας τιμών όταν απαιτείται
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Kartoza](http://kartoza.com/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Martin Dobias στο [Lutra Consulting](http://www.lutraconsulting.co.uk/) με υπεργολαβία προς [Kartoza](http://kartoza.com/)
 
-**This feature was funded by:** [DFAT](http://dfat.gov.au) for the [InaSAFE project](http://inasafe.org/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [DFAT](http://dfat.gov.au) για το [έργο InaSAFE](http://inasafe.org/)
 
 ![image2](images/entries/c613bb210ba0e85eb3b479ab79cd895827c22602.webp)
-### Feature: Geometry Checker and Geometry Snapper plugins
-Two new plugins (which you need to manually enable in the plugin manager) are available for validating and correcting geometries. The **Geometry Checker** plugin (pictured right) will check and correct your vector dataset for a number of different types of systematic errors and attempt to resolve them for you. After resolving an error, the error list is automatically updated so that if, for example, fixing one error also resolves other errors, all the errors are removed from the issue list.
+### Δυνατότητα: Plugins Geometry Checker και Geometry Snapper
+Δύο νέα plugins (τα οποία πρέπει να ενεργοποιήσετε χειροκίνητα στη διαχείριση plugins) είναι διαθέσιμα για την επικύρωση και τη διόρθωση γεωμετριών. Το plugin **Geometry Checker** (εικονίζεται δεξιά) θα ελέγξει και θα διορθώσει το διανυσματικό σας σύνολο δεδομένων για διάφορους τύπους συστηματικών σφαλμάτων και θα προσπαθήσει να τα επιλύσει για εσάς. Μετά την επίλυση ενός σφάλματος, η λίστα σφαλμάτων ενημερώνεται αυτόματα, ώστε εάν, για παράδειγμα, η διόρθωση ενός σφάλματος επιλύει και άλλα σφάλματα, όλα τα σφάλματα αφαιρούνται από τη λίστα προβλημάτων.
 
-With the **Geometry Snapper** tool you can align the edges and vertices of one vector layer to the edges and vertices of a second layer using a user defined tolerance.
+Με το εργαλείο **Geometry Snapper** μπορείτε να ευθυγραμμίσετε τις ακμές και τις κορυφές ενός διανυσματικού επιπέδου με τις ακμές και τις κορυφές ενός δεύτερου επιπέδου χρησιμοποιώντας μια καθορισμένη από τον χρήστη ανοχή.
 
-**This feature was developed by:** Sandro Mani at [Sourcepole AG](http://www.sourcepole.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Sandro Mani στο [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Canton of Solothurn](http://www.sogis.so.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Καντόνι του Solothurn](http://www.sogis.so.ch/)
 
 ![image3](images/entries/319136e65a51c7a8d76adac7aef89806db170c2e.webp)
-## Application and Project Options
-### Feature: Encrypted password management
-QGIS 2.12 introduces a new authentication system (see [PR 2330, QEP 14](https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/qep-14-authentication-system.rst)). Here\'s what is included:
-- Master-password-encrypted authentication configurations stored in an SQLite database
-- Authentication method plugin architecture (like data providers)
-- Basic auth method plugin
-- Basic plugin integrated with PostGIS and OWS provider connections
-- Inline with current username/password setup (still fully functional)
-- SSL server connection configurations (save exceptions or custom configs for SSL connection errors)
+## Επιλογές εφαρμογής και έργου
+### Δυνατότητα: Διαχείριση κρυπτογραφημένων κωδικών πρόσβασης
+Το QGIS 2.12 εισάγει ένα νέο σύστημα ταυτοποίησης (δείτε [PR 2330, QEP 14](https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/qep-14-authentication-system.rst)). Ακολουθεί τι περιλαμβάνει (Here\'s what is included):
+- Διαμορφώσεις ταυτοποίησης κρυπτογραφημένες με κύριο κωδικό πρόσβασης, αποθηκευμένες σε μια βάση δεδομένων SQLite
+- Αρχιτεκτονική plugin μεθόδου ταυτοποίησης (όπως οι πάροχοι δεδομένων)
+- Plugin βασικής μεθόδου ταυτοποίησης
+- Βασικό plugin ενσωματωμένο με συνδέσεις παρόχων PostGIS και OWS
+- Σε συμφωνία με την τρέχουσα ρύθμιση ονόματος χρήστη/κωδικού πρόσβασης (παραμένει πλήρως λειτουργική)
+- Διαμορφώσεις σύνδεσης διακομιστή SSL (αποθήκευση εξαιρέσεων ή προσαρμοσμένων ρυθμίσεων για σφάλματα σύνδεσης SSL)
 
-PKI authentication related:
-- Import extra Certificate Authorities, intermediate cert issuers and personal identity bundles
-- Manage certificate components like in Firefox
-- Authentication method plugins for PEM and PKCS#12 bundles on disk, and for stored personal identities
-- Integrated with OWS provider connections (PostGIS and other databases will take a bit more work)
+Σχετικά με ταυτοποίηση PKI:
+- Εισαγωγή επιπλέον Αρχών Πιστοποίησης, ενδιάμεσων εκδοτών πιστοποιητικών και πακέτων προσωπικής ταυτότητας
+- Διαχείριση στοιχείων πιστοποιητικών όπως στο Firefox
+- Plugins μεθόδου ταυτοποίησης για πακέτα PEM και PKCS#12 στον δίσκο, και για αποθηκευμένες προσωπικές ταυτότητες
+- Ενσωματωμένο με συνδέσεις παρόχου OWS (η PostGIS και άλλες βάσεις δεδομένων θα χρειαστούν λίγη περισσότερη δουλειά)
 
-For shared project scenarios, including a network drive setup, you can edit the authentication configuration (authcfg) ID to something that is shared across users.
+Για σενάρια κοινόχρηστων έργων, συμπεριλαμβανομένης μιας ρύθμισης δικτυακού δίσκου, μπορείτε να επεξεργαστείτε το ID της διαμόρφωσης ταυτοποίησης (authcfg) σε κάτι που είναι κοινόχρηστο μεταξύ των χρηστών.
 
-Since the authcfg ID is embedded in the project file, each user just needs to make an auth config that has their specific credentials for that resource, then edit the ID (upon creation of config or after) to the same ID in the project file. Then, when the resource loads, the same configuration will be queried on everyone\'s QGIS, just with their respective credentials for the authentication method used.
+Επειδή το ID authcfg είναι ενσωματωμένο στο αρχείο έργου, κάθε χρήστης χρειάζεται απλώς να δημιουργήσει μια ρύθμιση ταυτοποίησης με τα συγκεκριμένα διαπιστευτήριά του για αυτόν τον πόρο, και στη συνέχεια να επεξεργαστεί το ID (κατά τη δημιουργία της ρύθμισης ή μετά) στο ίδιο ID στο αρχείο έργου. Στη συνέχεια, όταν φορτώνει ο πόρος, η ίδια διαμόρφωση θα ζητηθεί σε όλων των χρηστών το QGIS (everyone\'s QGIS), απλώς με τα αντίστοιχα διαπιστευτήρια για τη μέθοδο ταυτοποίησης που χρησιμοποιείται.
 
-For the Handle Bad Layers dialog, users can Add/Edit/Remove auth configs within the dialog and have the data source URI updated to match. So, in the scenario of a shared project, the user could immediately add an appropriate new auth config (and see exactly what shared authcfg ID should be used) upon project loading .
+Στο διάλογο Handle Bad Layers, οι χρήστες μπορούν να Προσθέσουν/Επεξεργαστούν/Αφαιρέσουν ρυθμίσεις ταυτοποίησης εντός του διαλόγου και να ενημερωθεί ανάλογα το URI της πηγής δεδομένων. Έτσι, στο σενάριο ενός κοινόχρηστου έργου, ο χρήστης θα μπορούσε αμέσως να προσθέσει μια κατάλληλη νέα ρύθμιση ταυτοποίησης (και να δει ακριβώς ποιο κοινόχρηστο ID authcfg πρέπει να χρησιμοποιηθεί) κατά τη φόρτωση του έργου.
 
-Currently, the master password auto-set can be set via Python, or by way of a custom C++ plugin, on launch setups using a call to `QgsAuthManager::instance()->setMasterPassword( "mypassword", true )`, or by QGIS_AUTH_PASSWORD_FILE environment variable to set the path to a file with the master password.
+Προς το παρόν, ο αυτόματος ορισμός του κύριου κωδικού πρόσβασης μπορεί να γίνει μέσω Python, ή μέσω ενός προσαρμοσμένου plugin C++, στις ρυθμίσεις εκκίνησης χρησιμοποιώντας μια κλήση στο `QgsAuthManager::instance()->setMasterPassword( "mypassword", true )`, ή μέσω της μεταβλητής περιβάλλοντος QGIS_AUTH_PASSWORD_FILE για τον ορισμό της διαδρομής προς ένα αρχείο με τον κύριο κωδικό πρόσβασης.
 
-**Note:** for Server, you can also use QGIS_AUTH_DB_DIR_PATH to set the path to a qgis-auth.db directory and QGIS_AUTH_PASSWORD_FILE to set the path to a file with the master password on the server.
+**Σημείωση:** για τον Server, μπορείτε επίσης να χρησιμοποιήσετε το QGIS_AUTH_DB_DIR_PATH για να ορίσετε τη διαδρομή προς έναν κατάλογο qgis-auth.db και το QGIS_AUTH_PASSWORD_FILE για να ορίσετε τη διαδρομή προς ένα αρχείο με τον κύριο κωδικό πρόσβασης στον διακομιστή.
 
-PKI example docs: <https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/extras/auth-system/pkiuser.rst>
+Έγγραφα παραδείγματος PKI: <https://github.com/dakcarto/QGIS-Enhancement-Proposals/blob/auth-system/extras/auth-system/pkiuser.rst>
 
-**This feature was developed by:** Larry Shaffer
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Larry Shaffer
 
-**This feature was funded by:** [Boundless Spatial, Inc.](http://boundlessgeo.com/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Boundless Spatial, Inc.](http://boundlessgeo.com/)
 
 ![image4](images/entries/d6c9305a8dcaea3a5a6c039dec40d50e0caf23ff.webp)
 ## Εξερεύνηση
-### Feature: Improvements to PostGIS connections in browser
-The QGIS browser now supports additional functionality for PostGIS connections, including the ability to **create, rename and delete schemas**, **support for renaming and truncating layers** and to **copy tables from one schema to an other**.
+### Δυνατότητα: Βελτιώσεις στις συνδέσεις PostGIS στον browser
+Ο browser του QGIS υποστηρίζει πλέον πρόσθετη λειτουργικότητα για συνδέσεις PostGIS, συμπεριλαμβανομένης της δυνατότητας **δημιουργίας, μετονομασίας και διαγραφής σχημάτων**, **υποστήριξης για μετονομασία και truncating επιπέδων** και **αντιγραφής πινάκων από ένα σχήμα σε άλλο**.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
-**Table copying by:** Jürgen Fischer at [norBIT GmbH](http://www.norbit.de/)
+**Αντιγραφή πινάκων από:** Jürgen Fischer στο [norBIT GmbH](http://www.norbit.de/)
 
 ![image5](images/entries/00820dbcf67c97b61154e7e1f41af0397009b548.webp)
-## Data Providers
-### Feature: PostGIS provider improvements
-The following improvements were made to the PostGIS provider:
-- performance improvements for rule based renderer for PostGIS layers
-- added support for compound keys on views
+## Πάροχοι δεδομένων
+### Δυνατότητα: Βελτιώσεις του παρόχου PostGIS
+Οι ακόλουθες βελτιώσεις έγιναν στον πάροχο PostGIS:
+- βελτιώσεις απόδοσης για τον rule based renderer για επίπεδα PostGIS
+- προστέθηκε υποστήριξη για compound keys σε views
 
-**Compound keys developed by:** Jürgen Fischer at [norBIT GmbH](http://www.norbit.de/)
+**Compound keys αναπτύχθηκαν από:** Jürgen Fischer στο [norBIT GmbH](http://www.norbit.de/)
 
 ![image6](images/entries/bc56564581d97034137956cd27e945b3d3ceb3df.webp)
-## Data management
-### Feature: DBManager Improvements
-There have been a number of improvements to the DB Manager tool:
-- In the DB Manager you can now export your data to any OGR supported data format instead of the Shapefile only that was available in the previous version.
-- Oracle Spatial is now supported in the DBManager
-- When importing data into a table you can use the new **import only selected features** option to restrict what will be imported.
-- New query windows are now created as tabs to reduce the number of dialogs
+## Διαχείριση δεδομένων
+### Δυνατότητα: Βελτιώσεις DBManager
+Έγιναν διάφορες βελτιώσεις στο εργαλείο DB Manager:
+- Στο DB Manager μπορείτε πλέον να εξάγετε τα δεδομένα σας σε οποιαδήποτε μορφή δεδομένων που υποστηρίζεται από OGR, αντί μόνο σε Shapefile όπως στην προηγούμενη έκδοση.
+- Το Oracle Spatial υποστηρίζεται πλέον στο DBManager
+- Κατά την εισαγωγή δεδομένων σε έναν πίνακα μπορείτε να χρησιμοποιήσετε τη νέα επιλογή **import only selected features** για να περιορίσετε τι θα εισαχθεί.
+- Τα νέα παράθυρα ερωτημάτων δημιουργούνται πλέον ως καρτέλες για τη μείωση του αριθμού των διαλόγων
 
 ![image7](images/entries/daa22cc4517b58f2457d78781d4dbab12663ce9d.webp)
-### Feature: Conditional formatting for attribute table cells
-This is a major improvement to QGIS\'s attribute table rendering support. You can now style table cells according to rules. For example you can colour all cells with a population of less than 50 000 in red. The option is enabled via a new icon on the table toolbar at the top right of the attribute table window. You can read more about this feature on [Nathan Woodrow\'s blog article](http://nathanw.net/2015/08/20/mixing-a-bit-of-excel-into-qgis-conditional-formatted-table-cells/).
+### Δυνατότητα: Μορφοποίηση υπό συνθήκη για κελιά πίνακα χαρακτηριστικών
+Αυτή είναι μια σημαντική βελτίωση στην υποστήριξη απόδοσης του πίνακα χαρακτηριστικών του QGIS (QGIS\'s). Μπορείτε πλέον να μορφοποιείτε κελιά πίνακα σύμφωνα με κανόνες. Για παράδειγμα μπορείτε να χρωματίσετε όλα τα κελιά με πληθυσμό μικρότερο των 50 000 με κόκκινο. Η επιλογή ενεργοποιείται μέσω ενός νέου εικονιδίου στη γραμμή εργαλείων του πίνακα, πάνω δεξιά στο παράθυρο του πίνακα χαρακτηριστικών. Μπορείτε να διαβάσετε περισσότερα για αυτή τη δυνατότητα στο [άρθρο του Nathan Woodrow\'s](http://nathanw.net/2015/08/20/mixing-a-bit-of-excel-into-qgis-conditional-formatted-table-cells/).
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nathan Woodrow](http://nathanw.net/)
 
 ![image8](images/entries/ae9afefda043d31ef7718528d506d98e90e7a1f7.webp)
-### Feature: Support for relative paths in widgets
-For the following edit widget types:
+### Δυνατότητα: Υποστήριξη για σχετικές διαδρομές σε widgets
+Για τους ακόλουθους τύπους widget επεξεργασίας:
 - Όνομα Αρχείου
 - Φωτογραφία
 - Προβολή Ιστού 
 
-If the path which is selected with the file browser is located in the same directory as the .qgs project file or below, paths are converted to relative paths. This increases portability of a QGIS project with multimedia information attached.
+Εάν η διαδρομή που επιλέγεται με τον browser αρχείων βρίσκεται στον ίδιο κατάλογο με το αρχείο έργου .qgs ή παρακάτω, οι διαδρομές μετατρέπονται σε σχετικές διαδρομές. Αυτό αυξάνει τη φορητότητα ενός έργου QGIS με συνημμένες πολυμεσικές πληροφορίες.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Matthias Kuhn στο [OpenGIS](http://www.opengis.ch/)
 
-**This feature was funded by:** [Alta ehf](http://www.alta.is/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Alta ehf](http://www.alta.is/)
 
 ![image9](images/entries/fcf703990b5cb743ffa5cc7778cb151022ff2d20.webp)
-## Digitising
-### Feature: Digitising improvements
-In QGIS 2.10 we mentioned that there is a new geometry architecture for QGIS but that not all features were supported in the digitising tools. With QGIS 2.12 we now have editing support for the **creation of curves / \'circular strings\`**. Note again that you need to be using a data provider (e.g. PostGIS, GML or WFS) that supports curves. These improvements to the digitising tools were also added in QGIS 2.12:
-- tool to add circular strings with two points and radius
-- tool to add circular strings with start point, curve point and end point
-- allow escape to cancel drawing new features
-- display a node table when editing using node tool, allowing you to manually enter the exact x and y coordinates for nodes, as well as the z and m values (depending on layer type)
+## Ψηφιοποίηση
+### Δυνατότητα: Βελτιώσεις ψηφιοποίησης
+Στο QGIS 2.10 αναφέραμε ότι υπάρχει μια νέα αρχιτεκτονική γεωμετρίας για το QGIS αλλά ότι δεν υποστηρίζονταν όλες οι δυνατότητες στα εργαλεία ψηφιοποίησης. Με το QGIS 2.12 έχουμε πλέον υποστήριξη επεξεργασίας για τη **δημιουργία καμπυλών / \'circular strings\`**. Σημειώστε ξανά ότι πρέπει να χρησιμοποιείτε έναν πάροχο δεδομένων (π.χ. PostGIS, GML ή WFS) που υποστηρίζει καμπύλες. Αυτές οι βελτιώσεις στα εργαλεία ψηφιοποίησης προστέθηκαν επίσης στο QGIS 2.12:
+- εργαλείο για προσθήκη circular strings με δύο σημεία και ακτίνα
+- εργαλείο για προσθήκη circular strings με σημείο έναρξης, σημείο καμπύλης και τελικό σημείο
+- επιτρέπει το escape για ακύρωση σχεδίασης νέων στοιχείων
+- εμφάνιση πίνακα κόμβων κατά την επεξεργασία με το εργαλείο κόμβων, επιτρέποντάς σας να εισάγετε χειροκίνητα τις ακριβείς συντεταγμένες x και y για τους κόμβους, καθώς και τις τιμές z και m (ανάλογα με τον τύπο επιπέδου)
 
-Additionally, more of the geometry editing and modification tools were updated to work correctly with layers containing z or m dimensions.
+Επιπλέον, περισσότερα από τα εργαλεία επεξεργασίας και τροποποίησης γεωμετρίας ενημερώθηκαν ώστε να λειτουργούν σωστά με επίπεδα που περιέχουν διαστάσεις z ή m.
 
-**This feature was developed by:** Marco Hugentobler at [Sourcepole AG](http://www.sourcepole.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Marco Hugentobler στο [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [Canton of Solothurn](http://www.sogis.so.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Καντόνι του Solothurn](http://www.sogis.so.ch/)
 
 ![image10](images/entries/215ead2dd5e43e394d47169a7fd82aa5cc08b6b6.webp)
-## Labelling
-### Feature: Data defined quadrant when in \"around point\" mode
-Its now possible to specify a data defined quadrant when a point label is set to the Around Point placement mode. This allows you to manually override the quadrant placement for a specific label while allowing the remaining labels to fall back to automatic placement.
+## Ετικετοποίηση
+### Δυνατότητα: Καθοριζόμενο από δεδομένα quadrant όταν βρίσκεστε σε λειτουργία \"around point\"
+Τώρα είναι δυνατό να καθορίσετε ένα data defined quadrant όταν μια ετικέτα σημείου έχει οριστεί στη λειτουργία τοποθέτησης Around Point. Αυτό σας επιτρέπει να παρακάμψετε χειροκίνητα την τοποθέτηση quadrant για μια συγκεκριμένη ετικέτα, ενώ οι υπόλοιπες ετικέτες επιστρέφουν σε αυτόματη τοποθέτηση.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Δείτε [αυτό το άρθρο](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) για περισσότερες λεπτομέρειες.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image19](images/entries/27a58b65cf449505c92cc6c8470a93d1f09893a1.webp)
-### Feature: Draw only labels which fit inside polygons
-An option has been added to polygon layers to only draw labels which fit completely within polygon features.
+### Δυνατότητα: Σχεδίαση μόνο των ετικετών που χωρούν μέσα στα πολύγωνα
+Προστέθηκε μια επιλογή σε πολυγωνικά επίπεδα για σχεδίαση μόνο των ετικετών που χωρούν πλήρως εντός των πολυγωνικών στοιχείων.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image20](images/entries/5c8461abe3aa5483c3243c0f145940b0d5fd1310.webp)
-### Feature: Control priority of labeling obstacles
-In 2.12 it\'s now possible to specify the priority for labeling obstacles. This allows you to make labels prefer to overlap features from certain layers rather than others. The priority can also be data defined so that certain features are more likely to be covered than others. You can also use data defined expressions or fields to control whether a specific feature in layer will act as an obstacle for labels.
+### Δυνατότητα: Έλεγχος προτεραιότητας των εμποδίων ετικετοποίησης
+Στο 2.12 είναι πλέον δυνατό (it\'s now possible) να καθορίσετε την προτεραιότητα για εμπόδια ετικετοποίησης. Αυτό σας επιτρέπει να κάνετε τις ετικέτες να προτιμούν να επικαλύπτουν στοιχεία από ορισμένα επίπεδα παρά από άλλα. Η προτεραιότητα μπορεί επίσης να είναι data defined ώστε ορισμένα στοιχεία να είναι πιο πιθανό να καλυφθούν από άλλα. Μπορείτε επίσης να χρησιμοποιήσετε data defined εκφράσεις ή πεδία για να ελέγξετε εάν ένα συγκεκριμένο στοιχείο σε επίπεδο θα λειτουργεί ως εμπόδιο για ετικέτες.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image21](images/entries/f07a082bd4e62f059788c18a9de353107b8bdc44.webp)
-### Feature: New options to control how polygon layers act as obstacles
-New options have been added to control how labels should be placed to avoid overlapping the features in polygon layers. The options are to either avoid placing labels over polygon interiors or avoid placing them over polygon boundaries. Avoiding placing labels over boundaries is useful for regional boundary layers, where the features cover an entire area. In this case it\'s impossible to avoid placing labels within these features and it looks much better to avoid placing them over the boundaries between features instead. The result is better cartographic placement of labels in this situation.
+### Δυνατότητα: Νέες επιλογές για τον έλεγχο του πώς τα πολυγωνικά επίπεδα λειτουργούν ως εμπόδια
+Προστέθηκαν νέες επιλογές για τον έλεγχο του πώς πρέπει να τοποθετούνται οι ετικέτες ώστε να αποφεύγεται η επικάλυψη των στοιχείων σε πολυγωνικά επίπεδα. Οι επιλογές είναι είτε να αποφεύγεται η τοποθέτηση ετικετών πάνω από τα εσωτερικά των πολυγώνων είτε να αποφεύγεται η τοποθέτησή τους πάνω από τα όρια των πολυγώνων. Η αποφυγή τοποθέτησης ετικετών πάνω από όρια είναι χρήσιμη για επίπεδα περιφερειακών ορίων, όπου τα στοιχεία καλύπτουν ολόκληρη μια περιοχή. Σε αυτή την περίπτωση είναι αδύνατο να αποφευχθεί η τοποθέτηση ετικετών εντός αυτών των στοιχείων (it\'s impossible) και φαίνεται πολύ καλύτερα να αποφεύγεται η τοποθέτησή τους πάνω από τα όρια μεταξύ των στοιχείων. Το αποτέλεσμα είναι καλύτερη χαρτογραφική τοποθέτηση ετικετών σε αυτή την κατάσταση.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Δείτε [αυτό το άρθρο](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) για περισσότερες λεπτομέρειες.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image22](images/entries/e37943c654080e33219acb5e519970cf748c87bf.webp)
-### Feature: Data defined control over label priority
-This often-requested feature allows users to set the priority for individual labels. In past releases QGIS allowed setting the label priority for an entire layer, but there was no option to control the priority of features within a layer. Now, you can use a data defined expression or field to prioritize labeling certain features over others within a layer!
+### Δυνατότητα: Data defined έλεγχος πάνω στην προτεραιότητα ετικετών
+Αυτή η συχνά ζητούμενη δυνατότητα επιτρέπει στους χρήστες να ορίσουν την προτεραιότητα για μεμονωμένες ετικέτες. Σε παλιές εκδόσεις το QGIS επέτρεπε τον ορισμό της προτεραιότητας ετικετών για ολόκληρο επίπεδο, αλλά δεν υπήρχε επιλογή ελέγχου της προτεραιότητας των στοιχείων εντός ενός επιπέδου. Τώρα, μπορείτε να χρησιμοποιήσετε μια data defined έκφραση ή πεδίο για να δώσετε προτεραιότητα στην ετικετοποίηση ορισμένων στοιχείων έναντι άλλων εντός ενός επιπέδου!
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details
+Δείτε [αυτό το άρθρο](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) για περισσότερες λεπτομέρειες
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image23](images/entries/bd185cde38420f50fb540d742d178768d28ac577.webp)
-### Feature: Option for obstacle-only layers
-This allows users to set a layer as just an obstacle for other layer\'s labels without rendering any labels of its own. It means that a non-labelled layer can act as an obstacle for the labels in other layers, so they will be discouraged from drawing labels over the features in the obstacle layer, and allows for improved automatic label placement by preventing overlap of labels and features from other layers.
+### Δυνατότητα: Επιλογή για επίπεδα μόνο εμποδίων
+Αυτό επιτρέπει στους χρήστες να ορίσουν ένα επίπεδο απλώς ως εμπόδιο για τις ετικέτες άλλων επιπέδων (other layer\'s labels) χωρίς να αποδίδει δικές του ετικέτες. Σημαίνει ότι ένα μη ετικετοποιημένο επίπεδο μπορεί να λειτουργήσει ως εμπόδιο για τις ετικέτες σε άλλα επίπεδα, οπότε θα αποθαρρύνονται από τη σχεδίαση ετικετών πάνω από τα στοιχεία του επιπέδου εμποδίου, και επιτρέπει βελτιωμένη αυτόματη τοποθέτηση ετικετών αποτρέποντας την επικάλυψη ετικετών και στοιχείων από άλλα επίπεδα.
 
-In the screenshot you can see that the Streets have the option \"Discourage other labels from covering features in this layer\" enabled. The red labels derived from polygon geometries are thus placed to avoid intersection with the street axis. You have to enable \"Horizontal\" or \"Free\" on the polygon layer in order to achieve proper results.
+Στο στιγμιότυπο οθόνης μπορείτε να δείτε ότι οι Streets έχουν ενεργοποιημένη την επιλογή \"Discourage other labels from covering features in this layer\". Οι κόκκινες ετικέτες που προέρχονται από πολυγωνικές γεωμετρίες τοποθετούνται έτσι ώστε να αποφεύγουν την τομή με τον άξονα του δρόμου. Πρέπει να ενεργοποιήσετε το \"Horizontal\" ή το \"Free\" στο πολυγωνικό επίπεδο για να επιτύχετε σωστά αποτελέσματα.
 
-Note, that it is also possible to both label a layer, but also act as obstacle layer, by enabling the checkbox \"Discourage labels from covering features\" in the \"rendering\" tab of the label settings.
+Σημειώστε ότι είναι επίσης δυνατό τόσο να ετικετοποιήσετε ένα επίπεδο, αλλά και να λειτουργήσετε ως επίπεδο εμποδίου, ενεργοποιώντας το πλαίσιο ελέγχου \"Discourage labels from covering features\" στην καρτέλα \"rendering\" των ρυθμίσεων ετικετών.
 
-See [this article](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) for more details.
+Δείτε [αυτό το άρθρο](http://nyalldawson.net/2015/07/recent-labelling-improvements-in-qgis-master/) για περισσότερες λεπτομέρειες.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image24](images/entries/de1eae1359ce92045d51c6fa9bc3f014a3f3ae67.webp)
-### Feature: Rule-based labeling
-Labels on features can now be styled using rules to add even more control over placement and styling of labels. Just like the rule based cartographic rendering, label rules can be nested to allow for extremely flexible styling options. For example you can render labels differently based on the size of the feature they will be rendered into (as illustrated in the screenshot).
+### Δυνατότητα: Ετικετοποίηση βάσει κανόνων
+Οι ετικέτες στα στοιχεία μπορούν πλέον να μορφοποιηθούν χρησιμοποιώντας κανόνες για να προστεθεί ακόμη περισσότερος έλεγχος πάνω στην τοποθέτηση και τη μορφοποίηση των ετικετών. Όπως ακριβώς η rule based χαρτογραφική απόδοση, οι κανόνες ετικετών μπορούν να φωλιάσουν για να επιτρέψουν εξαιρετικά ευέλικτες επιλογές μορφοποίησης. Για παράδειγμα μπορείτε να αποδώσετε ετικέτες διαφορετικά με βάση το μέγεθος του στοιχείου στο οποίο θα αποδοθούν (όπως απεικονίζεται στο στιγμιότυπο οθόνης).
 
-See [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) for more details
+Δείτε [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) για περισσότερες λεπτομέρειες
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Martin Dobias στο [Lutra Consulting](http://www.lutraconsulting.co.uk/) με υπεργολαβία προς [Gis3W](http://www.gis3w.it/)
 
-**This feature was funded by:** Tuscany Region (Italy) - SITA (CIG: 63526840AE)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** Περιφέρεια Τοσκάνης (Ιταλία) - SITA (CIG: 63526840AE)
 
 ![image25](images/entries/8846f57f0395e7f6b2543a92a5c55b67e8b19923.webp)
-## Map Composer
-### Feature: Atlas navigation improvements
-You can now set a field or expression as the \"page name\" for atlas compositions. A page number combobox has been added to the atlas toolbar, which shows both a list of available page numbers and names. This allows you to jump directly to a specific page within your atlas.
+## Συνθέτης Χαρτών
+### Δυνατότητα: Βελτιώσεις πλοήγησης στο Atlas
+Μπορείτε πλέον να ορίσετε ένα πεδίο ή μια έκφραση ως το \"page name\" για συνθέσεις atlas. Ένα combobox αριθμού σελίδας προστέθηκε στη γραμμή εργαλείων του atlas, το οποίο εμφανίζει τόσο μια λίστα διαθέσιμων αριθμών σελίδων όσο και ονομάτων. Αυτό σας επιτρέπει να μεταβείτε απευθείας σε μια συγκεκριμένη σελίδα εντός του atlas σας.
 
-The page name can also be used within symbology and labeling expressions to allow advanced styling of atlas features based on their page name.
+Το όνομα σελίδας μπορεί επίσης να χρησιμοποιηθεί εντός εκφράσεων συμβολογίας και ετικετοποίησης για να επιτρέψει προηγμένη μορφοποίηση των στοιχείων atlas με βάση το όνομα σελίδας τους.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image26](images/entries/bbf6147ef8be9d209fa188d6c524bce9d13d5ba8.webp)
-### Feature: Custom format for grid annotations
-Composer map grid annotations can now be formatted in custom formats, which are evaluated using the expression engine. Now you utilise whatever esoteric grid numbering format your maps require!
+### Δυνατότητα: Προσαρμοσμένη μορφή για σχολιασμούς πλέγματος
+Οι σχολιασμοί πλέγματος του χάρτη composer μπορούν πλέον να μορφοποιηθούν σε προσαρμοσμένες μορφές, οι οποίες αξιολογούνται χρησιμοποιώντας τη μηχανή εκφράσεων. Τώρα χρησιμοποιείτε όποια εσωτερική μορφή αρίθμησης πλέγματος απαιτούν οι χάρτες σας!
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image27](images/entries/a6cd03594ca802015ef4a5bf7806cc1ce291214b.webp)
-### Feature: Multiline text handling and automatic text wrapping in composer attribute tables
-Composer attribute tables now include full support for multi line strings. Control over the vertical alignment of text within a cell has also been added, along with options for wrapping text on certain characters or automatically calculating text wrapping to fit the size of columns. To enforce automatic text wrapping with automatic row heights, set the column width to a fixed size.
+### Δυνατότητα: Χειρισμός πολυγραμμικού κειμένου και αυτόματη αναδίπλωση κειμένου σε πίνακες χαρακτηριστικών composer
+Οι πίνακες χαρακτηριστικών composer περιλαμβάνουν πλέον πλήρη υποστήριξη για συμβολοσειρές πολλαπλών γραμμών. Προστέθηκε επίσης έλεγχος πάνω στην κατακόρυφη στοίχιση του κειμένου εντός ενός κελιού, μαζί με επιλογές για αναδίπλωση κειμένου σε ορισμένους χαρακτήρες ή αυτόματο υπολογισμό της αναδίπλωσης κειμένου ώστε να ταιριάζει στο μέγεθος των στηλών. Για να επιβάλετε αυτόματη αναδίπλωση κειμένου με αυτόματα ύψη γραμμών, ορίστε το πλάτος της στήλης σε σταθερό μέγεθος.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [City of Uster](http://gis.uster.ch/)
 
 ![image28](images/entries/db66b56f79949779ea32126bd22f2f1c9d4b55e6.webp)
-### Feature: Advanced customisation of cell background color
-This change allows users to set differing colors for alternating rows and columns, first/last row/column and header row within composer attribute tables.
+### Δυνατότητα: Προηγμένη προσαρμογή του χρώματος παρασκηνίου κελιού
+Αυτή η αλλαγή επιτρέπει στους χρήστες να ορίσουν διαφορετικά χρώματα για εναλλασσόμενες γραμμές και στήλες, πρώτη/τελευταία γραμμή/στήλη και γραμμή κεφαλίδας εντός των πινάκων χαρακτηριστικών composer.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [Ville de Morges](http://www.morges.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [Ville de Morges](http://www.morges.ch/)
 
 ![image29](images/entries/68266f6b11599dfa226952455ca150448a5d082a.webp)
-### Feature: Add fit page to contents option and options for cropping exports to contents
-A new option has been added in the composition panel to resize a composition to its contents, with optional extra margins if required.
+### Δυνατότητα: Προσθήκη επιλογής προσαρμογής σελίδας στο περιεχόμενο και επιλογών για κοπή εξαγωγών στο περιεχόμενο
+Προστέθηκε μια νέα επιλογή στο πλαίσιο σύνθεσης για αλλαγή μεγέθους μιας σύνθεσης στο περιεχόμενό της, με προαιρετικά επιπλέον περιθώρια εάν απαιτείται.
 
-Composer exports can also be cropped to their contents. If selected, this option will make the images output by composer include only the area of the composition with content. There\'s also an option for margins to add around the item bounds if required.
+Οι εξαγωγές composer μπορούν επίσης να κοπούν στο περιεχόμενό τους. Εάν επιλεγεί, αυτή η επιλογή θα κάνει τις εικόνες που εξάγει ο composer να περιλαμβάνουν μόνο την περιοχή της σύνθεσης με περιεχόμενο. Υπάρχει επίσης μια επιλογή για περιθώρια προς προσθήκη γύρω από τα όρια του στοιχείου εάν απαιτείται (There\'s also an option for margins).
 
-If the composition includes a single page, then the output will be sized to include EVERYTHING on the composition. If it\'s a multi-page composition, then each page will be cropped to only include the area of that page with items.
+Εάν η σύνθεση περιλαμβάνει μια μόνο σελίδα, τότε η έξοδος θα έχει μέγεθος που περιλαμβάνει τα ΠΑΝΤΑ στη σύνθεση. Εάν πρόκειται για σύνθεση πολλαπλών σελίδων (if it\'s a multi-page composition), τότε κάθε σελίδα θα κοπεί ώστε να περιλαμβάνει μόνο την περιοχή αυτής της σελίδας με στοιχεία.
 
-A new image export options dialog has been added to facilitate this, which also includes handy shortcuts for overriding the print resolution or exported image dimensions.
+Προστέθηκε ένα νέο διάλογο επιλογών εξαγωγής εικόνας για να διευκολύνει αυτό, το οποίο περιλαμβάνει επίσης χρήσιμες συντομεύσεις για παράκαμψη της ανάλυσης εκτύπωσης ή των διαστάσεων της εξαγόμενης εικόνας.
 
-**Sponsored by:** [NIWA](https://www.niwa.co.nz/)
+**Χορηγός:** [NIWA](https://www.niwa.co.nz/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image30](images/entries/38572cf4aa662cc4463c2a29f3d5ca38aa382632.webp)
-### Feature: Force vector layers to render as a raster images
-A new option has been added under the layer properties, rendering tab to force a vector layer to render as a raster. Extremely detailed layers (eg polygon layers with a huge number of nodes) can cause composer exports in PDF/SVG format to be huge as all nodes are included in the exported file. This can also make the resultant file very slow to work with or open in external programs. Now, you can force these layers to be rasterised on a layer-by-layer basis, so that the exported files won\'t have to include all the nodes contained in these layers. The end result is smaller file sizes and PDFs/SVGs which are faster to open.
+### Δυνατότητα: Εξαναγκασμός διανυσματικών επιπέδων να αποδίδονται ως εικόνες raster
+Προστέθηκε μια νέα επιλογή κάτω από τις ιδιότητες επιπέδου, καρτέλα απόδοσης, για εξαναγκασμό ενός διανυσματικού επιπέδου να αποδίδεται ως raster. Εξαιρετικά λεπτομερή επίπεδα (π.χ. πολυγωνικά επίπεδα με τεράστιο αριθμό κόμβων) μπορούν να κάνουν τις εξαγωγές composer σε μορφή PDF/SVG τεράστιες καθώς όλοι οι κόμβοι περιλαμβάνονται στο εξαγόμενο αρχείο. Αυτό μπορεί επίσης να κάνει το προκύπτον αρχείο πολύ αργό στη χρήση ή στο άνοιγμα σε εξωτερικά προγράμματα. Τώρα, μπορείτε να εξαναγκάσετε αυτά τα επίπεδα να rasterised σε βάση επίπεδο-προς-επίπεδο, ώστε τα εξαγόμενα αρχεία να μην χρειάζεται (won\'t have to) να περιλαμβάνουν όλους τους κόμβους που περιέχονται σε αυτά τα επίπεδα. Το τελικό αποτέλεσμα είναι μικρότερα μεγέθη αρχείων και PDF/SVG που ανοίγουν πιο γρήγορα.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image31](images/entries/0127fe10ecae31dbcd133492c93f33b0d569dcba.webp)
-### Feature: Data defined control over map layers and style presets
-A new data defined control has been added for the map layers and style presets to show in a composer map. The map layers data defined expression should result in a \| (pipe) delimited list of layer names which will be shown in the map, or the style preset data defined expression should result in the name of an existing style preset.
+### Δυνατότητα: Data defined έλεγχος πάνω στα επίπεδα χάρτη και τα προεπιλεγμένα στυλ
+Προστέθηκε ένας νέος data defined έλεγχος για τα επίπεδα χάρτη και τα προεπιλεγμένα στυλ που θα εμφανίζονται σε έναν χάρτη composer. Η data defined έκφραση των επιπέδων χάρτη πρέπει να έχει ως αποτέλεσμα μια λίστα ονομάτων επιπέδων οριοθετημένη με \| (pipe) που θα εμφανίζονται στον χάρτη, ή η data defined έκφραση του προεπιλεγμένου στυλ πρέπει να έχει ως αποτέλεσμα το όνομα ενός υπάρχοντος προεπιλεγμένου στυλ.
 
-Using this control over map layers allows for \"layer-based\" atlases, where the map layers should change between atlas pages instead of or in combination with the map extent changing. An example could be an atlas looping over different administrative units and at the same time looping over several historic maps or aerial images.
+Η χρήση αυτού του ελέγχου πάνω στα επίπεδα χάρτη επιτρέπει \"layer-based\" atlases, όπου τα επίπεδα χάρτη πρέπει να αλλάζουν μεταξύ των σελίδων atlas αντί ή σε συνδυασμό με την αλλαγή της έκτασης του χάρτη. Ένα παράδειγμα θα μπορούσε να είναι ένα atlas που περιηγείται σε διαφορετικές διοικητικές μονάδες και ταυτόχρονα σε αρκετούς ιστορικούς χάρτες ή αεροφωτογραφίες.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [City of Uster](http://gis.uster.ch/)
 
 ![image32](images/entries/a8dc3b35df4020897e39c81bd22a469ab5ea6225.webp)
-### Feature: Option to hide pages from view/export
-There\'s now an option to hide the display of pages while editing and exporting compositions. This option is useful for compositions which aren\'t intended for print and are not bound by any preset page sizes. You can hide the pages, then add and resize items in any way you desire without the visual distraction of page boundaries!
+### Δυνατότητα: Επιλογή απόκρυψης σελίδων από προβολή/εξαγωγή
+Υπάρχει τώρα (There\'s now) μια επιλογή απόκρυψης της προβολής σελίδων κατά την επεξεργασία και εξαγωγή συνθέσεων. Αυτή η επιλογή είναι χρήσιμη για συνθέσεις που δεν προορίζονται για εκτύπωση (aren\'t intended for print) και δεν δεσμεύονται από προκαθορισμένα μεγέθη σελίδας. Μπορείτε να κρύψετε τις σελίδες και στη συνέχεια να προσθέσετε και να αλλάξετε μέγεθος στα στοιχεία με όποιον τρόπο επιθυμείτε χωρίς την οπτική απόσπαση των ορίων σελίδας!
 
-**Sponsored by:** [NIWA](https://www.niwa.co.nz/)
+**Χορηγός:** [NIWA](https://www.niwa.co.nz/)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 ## Πρόσθετα
-### Feature: Update of the GRASS plugin
-The GRASS plugin was updated to enable support for GRASS 7. GRASS layers can be browsed and loaded from the QGIS browser or browser panel. GRASS vector data can be edited directly within QGIS. The project contains the following work packages:
-- Plugin library upgrade and multi version build
-- QGIS browser and browser panel integration
-- Support for mapsets, modules and shell to allow data analysis
-- vector editing
+### Δυνατότητα: Ενημέρωση του plugin GRASS
+Το plugin GRASS ενημερώθηκε για να ενεργοποιήσει την υποστήριξη για GRASS 7. Τα επίπεδα GRASS μπορούν να περιηγηθούν και να φορτωθούν από τον browser του QGIS ή το πλαίσιο browser. Τα διανυσματικά δεδομένα GRASS μπορούν να επεξεργαστούν απευθείας εντός του QGIS. Το έργο περιέχει τα ακόλουθα πακέτα εργασίας:
+- Αναβάθμιση βιβλιοθήκης plugin και build πολλαπλών εκδόσεων
+- Ενσωμάτωση browser QGIS και πλαισίου browser
+- Υποστήριξη για mapsets, modules και shell για να επιτραπεί η ανάλυση δεδομένων
+- επεξεργασία διανυσματικών
 
-For both GRASS 6 and GRASS 7 users you will find that the integration between GRASS and QGIS is much more seamless. You can create GRASS layers directly in the QGIS Browser panel, style GRASS vector layers using standard QGIS styling tools and use familiar QGIS digitising tools to create new vector geometries in a GRASS mapset.
+Τόσο για τους χρήστες GRASS 6 όσο και GRASS 7 θα διαπιστώσετε ότι η ενσωμάτωση μεταξύ GRASS και QGIS είναι πολύ πιο ομαλή. Μπορείτε να δημιουργήσετε επίπεδα GRASS απευθείας στο πλαίσιο Browser του QGIS, να μορφοποιήσετε διανυσματικά επίπεδα GRASS χρησιμοποιώντας τα standard εργαλεία μορφοποίησης QGIS και να χρησιμοποιήσετε τα οικεία εργαλεία ψηφιοποίησης QGIS για να δημιουργήσετε νέες διανυσματικές γεωμετρίες σε ένα GRASS mapset.
 
-See also [QGIS GRASS Plugin Upgrade project page](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/) and [progress report](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/progress.html)
+Δείτε επίσης τη [σελίδα έργου QGIS GRASS Plugin Upgrade](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/) και την [αναφορά προόδου](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/progress.html)
 
-**This feature was developed by:** [Radim Blazek](http://www.gissula.eu/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Radim Blazek](http://www.gissula.eu/)
 
-**This feature was funded by:** Crowd funding, see [project page](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** Crowd funding, δείτε τη [σελίδα έργου](http://www.gissula.eu/qgis-grass-plugin-crowdfunding/)
 
 ![image33](images/entries/fb9ac25e9ca6c5e4030167e289435e995f5af8f5.webp)
-## Programmability
-### Feature: Map tools moved from app-\>gui
-This change allows reuse of map tools from within PyQGIS scripts and Python plugins.
+## Προγραμματιστικότητα
+### Δυνατότητα: Τα εργαλεία χάρτη μεταφέρθηκαν από app-\>gui
+Αυτή η αλλαγή επιτρέπει την επαναχρησιμοποίηση των εργαλείων χάρτη από PyQGIS scripts και Python plugins.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Matthias Kuhn στο [OpenGIS](http://www.opengis.ch/)
 
-**This feature was funded by:** [SIGE](http://www.sige.ch/)
-### Feature: Editing layers via \`with edit(layer):\`
-Example:
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [SIGE](http://www.sige.ch/)
+### Δυνατότητα: Επεξεργασία επιπέδων μέσω \`with edit(layer):\`
+Παράδειγμα:
 
     from qgis.core import edit
     
@@ -416,91 +416,91 @@ Example:
        f[0]=5
        layer.updateFeature(f)
     
-This will automatically call commitChanges() in the end. If any exception occurs, it will rollBack() all the changes.
+Αυτό θα καλέσει αυτόματα το commitChanges() στο τέλος. Εάν προκύψει οποιαδήποτε εξαίρεση, θα κάνει rollBack() όλες τις αλλαγές.
 
-**This feature was developed by:** Matthias Kuhn at [OpenGIS](http://www.opengis.ch/)
-### Feature: New API for labeling engine (QgsLabelingEngineV2)
-The idea is to make the engine more flexible compared to QgsPalLabeling implementation:
-> - abstract dealing with text labels / diagrams from the engine itself
-> - allow multiple types of labels per layer
-> - support custom label providers (e.g. implemented by plugins)
-> - make the labeling engine independent from map rendering engine
-> - make it easier to auto-test the labeling engine and its components
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Matthias Kuhn στο [OpenGIS](http://www.opengis.ch/)
+### Δυνατότητα: Νέο API για τη μηχανή ετικετοποίησης (QgsLabelingEngineV2)
+Η ιδέα είναι να γίνει η μηχανή πιο ευέλικτη σε σύγκριση με την υλοποίηση QgsPalLabeling:
+> - αφηρημένη αντιμετώπιση των ετικετών κειμένου / διαγραμμάτων από την ίδια τη μηχανή
+> - επιτρέπει πολλαπλούς τύπους ετικετών ανά επίπεδο
+> - υποστήριξη προσαρμοσμένων παρόχων ετικετών (π.χ. υλοποιημένων από plugins)
+> - κάνει τη μηχανή ετικετοποίησης ανεξάρτητη από τη μηχανή απόδοσης χάρτη
+> - κάνει ευκολότερο τον αυτόματο έλεγχο της μηχανής ετικετοποίησης και των στοιχείων της
 
-See [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) for more details
+Δείτε [blogpost](http://www.lutraconsulting.co.uk/blog/2015/10/25/rule-based-labeling/) για περισσότερες λεπτομέρειες
 
-**This feature was developed by:** Martin Dobias at [Lutra Consulting](http://www.lutraconsulting.co.uk/) on subcontract to [Gis3W](http://www.gis3w.it/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Martin Dobias στο [Lutra Consulting](http://www.lutraconsulting.co.uk/) με υπεργολαβία προς [Gis3W](http://www.gis3w.it/)
 
-**This feature was funded by:** Tuscany Region (Italy) - SITA (CIG: 63526840AE)
-### Feature: Open scripts in external editor
-Pythonistas rejoice - you can now open your scripts in an external editor using the new button added to the console.
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** Περιφέρεια Τοσκάνης (Ιταλία) - SITA (CIG: 63526840AE)
+### Δυνατότητα: Άνοιγμα scripts σε εξωτερικό επεξεργαστή
+Οι Pythonistas χαίρονται - μπορείτε πλέον να ανοίξετε τα scripts σας σε έναν εξωτερικό επεξεργαστή χρησιμοποιώντας το νέο κουμπί που προστέθηκε στην κονσόλα.
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nathan Woodrow](http://nathanw.net/)
 
 ![image34](images/entries/78acf0058f4306bf408a58df3762dff5986633a7.webp)
-### Feature: New classes for PyQGIS programs
-A new class QgsStringUtils has been added which allows PyQGIS scripts to utilise the new fuzzy matching algorithms added in 2.12. These include functions for finding the Levenshtein edit distance between two strings and for calculating the soundex phonetic representation of a string. These algorithms have been highly optimized for performance, so they are ready for you to start fuzzy matching across millions of strings!
+### Δυνατότητα: Νέες κλάσεις για προγράμματα PyQGIS
+Προστέθηκε μια νέα κλάση QgsStringUtils που επιτρέπει στα scripts PyQGIS να χρησιμοποιήσουν τους νέους αλγορίθμους fuzzy matching που προστέθηκαν στο 2.12. Αυτοί περιλαμβάνουν συναρτήσεις για την εύρεση της απόστασης επεξεργασίας Levenshtein μεταξύ δύο συμβολοσειρών και για τον υπολογισμό της φωνητικής αναπαράστασης soundex μιας συμβολοσειράς. Αυτοί οι αλγόριθμοι έχουν βελτιστοποιηθεί σε μεγάλο βαθμό για απόδοση, οπότε είναι έτοιμοι για να ξεκινήσετε fuzzy matching σε εκατομμύρια συμβολοσειρές!
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 ## QGIS Εξυπηρετητής
-### Feature: QGIS Server Python API
-QGIS Server is now packed as a library with an initial (but growing) API and Python bindings. With the new API we have a set of Python tests for the server main component and for the server plugins. Invoking the server from Python is now as easy as:
+### Δυνατότητα: QGIS Server Python API
+Το QGIS Server είναι πλέον πακεταρισμένο ως βιβλιοθήκη με ένα αρχικό (αλλά αναπτυσσόμενο) API και Python bindings. Με το νέο API έχουμε ένα σύνολο Python tests για το κύριο στοιχείο του server και για τα plugins του server. Η κλήση του server από Python είναι πλέον τόσο εύκολη όσο:
 
     from qgis.server import QgsServer
     headers, body =  QgsServer().handleRequest(my_query_string)
     
-For more information see [this article](http://www.itopen.it/qgis-server-binding-news/)
+Για περισσότερες πληροφορίες δείτε [αυτό το άρθρο](http://www.itopen.it/qgis-server-binding-news/)
 
-**This work has been developed and funded by**: Alessandro Pasotti at [ItOpen](http://www.itopen.it/)
-### Feature: getMap in dxf format
-It is now possible to retrieve the result of a GetMap WMS request in DXF format. It supports the same features and options as available in QGIS desktop. With the same limitations.
+**Αυτή η εργασία έχει αναπτυχθεί και χρηματοδοτηθεί από**: Alessandro Pasotti στο [ItOpen](http://www.itopen.it/)
+### Δυνατότητα: getMap σε μορφή dxf
+Τώρα είναι δυνατό να ανακτήσετε το αποτέλεσμα ενός αιτήματος GetMap WMS σε μορφή DXF. Υποστηρίζει τις ίδιες δυνατότητες και επιλογές με αυτές που είναι διαθέσιμες στο QGIS desktop. Με τους ίδιους περιορισμούς.
 
-| Sample URL: | `http://yourserver.org/cgi-bin/qgismapserver.fcgi?` | `map=/path/to/your/projectfile.qgs&` | `SERVICE=WMS&` | `VERSION=1.3.0&` | `REQUEST=GetMAP&` | `FORMAT=application/dxf&` | `FORMAT_OPTIONS=SCALE:500;MODE:SYMBOLLAYERSYMBOLOGY&` | `FILE_NAME=youroutputfilename.dxf&` | `CRS=EPSG:EPSG:21781&` | `BBOX=695558.73070825,244430.77224034,697158.88528251,245722.25976142&` | `WIDTH=1042&` | `HEIGHT=841&` | `LAYERS=yourdxfexportlayers`
+| Δείγμα URL: | `http://yourserver.org/cgi-bin/qgismapserver.fcgi?` | `map=/path/to/your/projectfile.qgs&` | `SERVICE=WMS&` | `VERSION=1.3.0&` | `REQUEST=GetMAP&` | `FORMAT=application/dxf&` | `FORMAT_OPTIONS=SCALE:500;MODE:SYMBOLLAYERSYMBOLOGY&` | `FILE_NAME=youroutputfilename.dxf&` | `CRS=EPSG:EPSG:21781&` | `BBOX=695558.73070825,244430.77224034,697158.88528251,245722.25976142&` | `WIDTH=1042&` | `HEIGHT=841&` | `LAYERS=yourdxfexportlayers`
 
-See also [QGIS as OGC data server](http://docs.qgis.org/2.18/en/docs/user_manual/working_with_ogc/ogc_server_support.html#dxf-export) for all the available options.
+Δείτε επίσης το [QGIS as OGC data server](http://docs.qgis.org/2.18/en/docs/user_manual/working_with_ogc/ogc_server_support.html#dxf-export) για όλες τις διαθέσιμες επιλογές.
 
-In the screenshot you see QGIS Web Client on the left with the DXF export functionality (utilizing QGIS server) and the same extent viewed in Autodesk TrueView on the right.
+Στο στιγμιότυπο οθόνης βλέπετε το QGIS Web Client στα αριστερά με τη λειτουργικότητα εξαγωγής DXF (χρησιμοποιώντας QGIS server) και την ίδια έκταση προβεβλημένη στο Autodesk TrueView στα δεξιά.
 
-**This feature was developed by:** Marco Hugentobler [Sourcepole AG](http://www.sourcepole.ch/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** Marco Hugentobler [Sourcepole AG](http://www.sourcepole.ch/)
 
-**This feature was funded by:** [City of Uster](http://gis.uster.ch/)
+**Αυτή η δυνατότητα χρηματοδοτήθηκε από:** [City of Uster](http://gis.uster.ch/)
 
 ![image35](images/entries/beb2e9c00102c67ae703eac097ffba8866379609.webp)
 ## Σύμβολα
-### Feature: Export thumbnails from style manager
-Style manager now allows you to export selected style thumbnails as either SVG or PNG images.
+### Δυνατότητα: Εξαγωγή μικρογραφιών από τη διαχείριση στυλ
+Ο διαχειριστής στυλ σας επιτρέπει πλέον να εξάγετε επιλεγμένες μικρογραφίες στυλ είτε ως εικόνες SVG είτε PNG.
 
-**This feature was developed by:** [Nathan Woodrow](http://nathanw.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nathan Woodrow](http://nathanw.net/)
 
 ![image36](images/entries/8861a040751804f6c2691ee4d93d410efd6d99ac.webp)
-### Feature: New option for limiting size in mm when using map unit sizes
-Previously only the option to limit the scale range of the map unit sizes was available. Now you can also choose to limit the corresponding rendered size in mm.
+### Δυνατότητα: Νέα επιλογή για περιορισμό μεγέθους σε mm κατά τη χρήση μεγεθών μονάδων χάρτη
+Προηγουμένως ήταν διαθέσιμη μόνο η επιλογή περιορισμού του εύρους κλίμακας των μεγεθών μονάδων χάρτη. Τώρα μπορείτε επίσης να επιλέξετε να περιορίσετε το αντίστοιχο αποδιδόμενο μέγεθος σε mm.
 
 ![image37](images/entries/b822235ddb09b4184b926bf2e0acc5c892147d0b.webp)
-### Feature: Improvements to displacement renderer
-- Allow tolerance in mm/pixels for displacement renderer
-- Allow setting transparency for colors
-- Concentric ring placement mode (allows for more compact display than only with rings)
+### Δυνατότητα: Βελτιώσεις στον displacement renderer
+- Επιτρέπει ανοχή σε mm/pixel για τον displacement renderer
+- Επιτρέπει τον ορισμό διαφάνειας για χρώματα
+- Λειτουργία τοποθέτησης ομόκεντρων δακτυλίων (επιτρέπει πιο συμπαγή εμφάνιση από ό,τι μόνο με δακτυλίους)
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image38](images/entries/33b5f15429279a7ec75dd1f6a2e01b1a7df789ca.webp)
-### Feature: All color ramps can now be edited
-In QGIS 2.12 \"edit\" buttons have been added next to every color ramp choice. This allows you to easily edit an existing color ramp without having to create a new ramp and overwrite the existing one.
+### Δυνατότητα: Όλες οι χρωματικές κλίμακες μπορούν πλέον να επεξεργαστούν
+Στο QGIS 2.12 προστέθηκαν κουμπιά \"edit\" δίπλα σε κάθε επιλογή χρωματικής κλίμακας. Αυτό σας επιτρέπει να επεξεργαστείτε εύκολα μια υπάρχουσα χρωματική κλίμακα χωρίς να χρειάζεται να δημιουργήσετε μια νέα κλίμακα και να αντικαταστήσετε την υπάρχουσα.
 
 ![image39](images/entries/6ca1426e6e9bfd5500b08fb2185ae50a77258892.webp)
-### Feature: Improved handling of SVG marker outlines
-QGIS 2.12 fixes a number of issues regarding the handling of outlines within SVG marker and SVG fill symbols.
+### Δυνατότητα: Βελτιωμένος χειρισμός των περιγραμμάτων SVG marker
+Το QGIS 2.12 διορθώνει διάφορα προβλήματα σχετικά με τον χειρισμό των περιγραμμάτων εντός SVG marker και SVG fill συμβόλων.
 
-Previous versions of QGIS would render the outlines at a significantly smaller size than set, and drawing SVGs with outline sizes in map units was broken.
+Προηγούμενες εκδόσεις του QGIS απέδιδαν τα περιγράμματα σε σημαντικά μικρότερο μέγεθος από το ορισμένο, και η σχεδίαση SVG με μεγέθη περιγράμματος σε μονάδες χάρτη ήταν χαλασμένη.
 
-These issues have been fixed in QGIS 2.12, but as a result you may need to update your project symbology if you\'ve previously set oversized outlines for your symbols to overcome these bugs. In the image you see QGIS 2.12 vs QGIS 2.10 SVG markers in the symbol layer dialogs.
+Αυτά τα προβλήματα διορθώθηκαν στο QGIS 2.12, αλλά ως αποτέλεσμα μπορεί να χρειαστεί να ενημερώσετε τη συμβολογία του έργου σας εάν έχετε προηγουμένως ορίσει υπερμεγέθη περιγράμματα για τα σύμβολά σας για να ξεπεράσετε αυτά τα bugs (if you\'ve previously set oversized outlines). Στην εικόνα βλέπετε QGIS 2.12 έναντι QGIS 2.10 SVG markers στους διαλόγους επιπέδου συμβόλου.
 
 ![image40](images/entries/a678d22393345b4fcc07b5bd023babe383151b46.webp)
-### Feature: Add pixels as option for all symbology size unit choices
-For all size input widgets there is now a third option \"pixel\", next to \"mm\" and \"map units\". This concerns symbol sizes, stroke widths, dash sizes, offsets, etc. This may help, if you design for screens and not for print output.
+### Δυνατότητα: Προσθήκη pixel ως επιλογή για όλες τις επιλογές μονάδας μεγέθους συμβολογίας
+Για όλα τα widgets εισαγωγής μεγέθους υπάρχει πλέον μια τρίτη επιλογή \"pixel\", δίπλα στο \"mm\" και το \"map units\". Αυτό αφορά μεγέθη συμβόλων, πλάτη εγγραφής, μεγέθη παύλας, μετατοπίσεις κ.λπ. Αυτό μπορεί να βοηθήσει, εάν σχεδιάζετε για οθόνες και όχι για έξοδο εκτύπωσης.
 
-**This feature was developed by:** [Nyall Dawson](http://nyalldawson.net/)
+**Αυτή η δυνατότητα αναπτύχθηκε από:** [Nyall Dawson](http://nyalldawson.net/)
 
 ![image41](images/entries/cbc683061bcc06764361ab79874f1020ccfe8eb7.webp)
 

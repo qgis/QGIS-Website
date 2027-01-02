@@ -14,18 +14,18 @@ type: page
 
 Σημείωση: Τα βιβλία παρατίθενται με σειρά από το νεότερα προς τα παλαιότερα. Μετά τα αγγλικά βιβλία, υπάρχουν στοιχεία στα γαλλικά, ελληνικά, πολωνικά και άλλες γλώσσες.
 ## Αγγλικά
-### Geomorphometry: Concepts, Software, Applications - Second Edition
-Concepts, software and applications for quantitative land-surface analysis, including a chapter on terrain analysis with QGIS.
+### Γεωμορφομετρία: Έννοιες, Λογισμικό, Εφαρμογές - Δεύτερη Έκδοση
+Έννοιες, λογισμικό και εφαρμογές για ποσοτική ανάλυση της επιφάνειας του εδάφους, συμπεριλαμβανομένου κεφαλαίου για την ανάλυση εδάφους με QGIS.
 - [https://shop.elsevier.com/books/geomorphometry/reuter/978-0-443-33376-7](https://shop.elsevier.com/books/geomorphometry/reuter/978-0-443-33376-7)
-- Editors: Hannes I. Reuter, Vincent Lecours, Carlos Henrique Grohmann
-- Author chapter 14 (Geomorphometry in QGIS/PCRaster): Hans van der Kwast
-- Date: September 2026
+- Επιμέλεια: Hannes I. Reuter, Vincent Lecours, Carlos Henrique Grohmann
+- Συγγραφή κεφαλαίου 14 (Geomorphometry in QGIS/PCRaster): Hans van der Kwast
+- Ημερομηνία: Σεπτέμβριος 2026
 
-### Learn QGIS - Fifth Edition (Early Access)
-Learn QGIS (5th Edition)” offers a hands-on introduction to modern GIS analysis with QGIS and Python for students and professionals alike, covering Earth observation, mobile data collection, and the integration of AI and machine learning in GIS, while addressing data security and ethical aspects.
+### Μάθετε QGIS - Πέμπτη Έκδοση (Early Access)
+Το Learn QGIS (5η Έκδοση)” προσφέρει μια πρακτική εισαγωγή στη σύγχρονη ανάλυση GIS με QGIS και Python, τόσο για φοιτητές όσο και για επαγγελματίες, καλύπτοντας την παρατήρηση της Γης, τη συλλογή δεδομένων μέσω κινητών και την ενσωμάτωση AI και μηχανικής μάθησης στα GIS, ενώ παράλληλα θίγει ζητήματα ασφάλειας δεδομένων και δεοντολογίας.
 - [https://www.packtpub.com/en-de/product/learn-qgis-9781836203308](https://www.packtpub.com/en-de/product/learn-qgis-9781836203308)
-- Authors: Eugenia Sarafova, Ivan Ivanov, Andrew Cutts, Anita Graser
-- Date: March 2026
+- Συγγραφείς: Eugenia Sarafova, Ivan Ivanov, Andrew Cutts, Anita Graser
+- Ημερομηνία: Μάρτιος 2026
 
 ### Spatial Analysis of Gender Based Work Force in India Using QGIS
 A Comparative Study Of Village Level Census Data For Three Districts Of Cachar, Karimganj, Hailakandi In Assam State, North East India, For The Years 1991, 2001, And 2011
@@ -191,10 +191,10 @@ A workbook for Classroom or Independent Study
 - Ημερομηνία: Δεκέμβριος 2016
 
 ## Γαλλικά
-### Systèmes d'information géographique - 3e édition Avec logiciels libres GRASS et QGIS
+### Συστήματα γεωγραφικών πληροφοριών - 3η έκδοση Με ελεύθερα λογισμικά GRASS και QGIS
 - [https://www.dunod.com/sciences-techniques/systemes-d-information-geographique-avec-logiciels-libres-grass-et-qgis-0](https://www.dunod.com/sciences-techniques/systemes-d-information-geographique-avec-logiciels-libres-grass-et-qgis-0)
 - Συγγραφέας: Yves Auda
-- Date: September 2025
+- Ημερομηνία: Σεπτέμβριος 2025
 
 ### Μάθετε το QGIS με παραδείγματα στα γαλλικά
 Αυτό το βιβλίο καλύπτει βασικές ροές εργασίας στα GIS από τη δημιουργία δεδομένων έως την χαρτογραφική τους απεικόνιση και μερικές βασικές έννοιες στη χωρική ανάλυση.
@@ -214,11 +214,11 @@ A workbook for Classroom or Independent Study
 - Ημερομηνία: Μάρτιος 2015
 
 ## Ιταλικά
-### Analizzare e processare i dati con QGIS
-A practical guide to spatial data processing, analysis, and automation in QGIS, covering vector and raster workflows, databases, and Python integration.
+### Ανάλυση και επεξεργασία δεδομένων με QGIS
+Ένας πρακτικός οδηγός για την επεξεργασία, ανάλυση και αυτοματοποίηση χωρικών δεδομένων στο QGIS, με κάλυψη ροών εργασίας vector και raster, βάσεων δεδομένων και ολοκλήρωσης Python.
 - https://www.lafeltrinelli.it/analizzare-processare-dati-con-qgis-libro-faustino-cetraro/e/9788857917863
-- Author: Faustino Cetraro
-- Date: February 2026
+- Συγγραφέας: Faustino Cetraro
+- Ημερομηνία: Φεβρουάριος 2026
 
 ### Λυμένες ασκήσεις στο QGIS. Πρακτικός οδηγός για τη διανυσματική ανάλυση
 - [https://www.darioflaccovio.it/libri-universitari-ingegneria-architettura-geologia/1370-esercizi-svolti-in-qgis.html](https://www.darioflaccovio.it/libri-universitari-ingegneria-architettura-geologia/1370-esercizi-svolti-in-qgis.html)
@@ -250,19 +250,19 @@ A practical guide to spatial data processing, analysis, and automation in QGIS, 
 - Ημερομηνία: Οκτώβριος 2016
 
 ## Ισπανικά
-### Descubriendo QGIS 3.x
-Esta segunda edición es una actualización importante del título original Discover QGIS 3.x (English). Todos los ejercicios han sido actualizados para ser compatibles con QGIS 3.26. Los temas abarcan la interfaz de QGIS, conceptos básicos de SIG, análisis espacial, modelado, creación y edición de datos, diseño cartográfico y visualización de datos.Con mejoras en el procesamiento, flujos de trabajo más eficientes, compatibilidad con datos de nubes de puntos, desarrollo del Controlador Temporal y opciones de simbología mejoradas, ¡es un momento emocionante para aprender QGIS!
+### Ανακαλύπτοντας το QGIS 3.x
+Αυτή η δεύτερη έκδοση αποτελεί σημαντική ενημέρωση του πρωτότυπου τίτλου Discover QGIS 3.x (Αγγλικά). Όλες οι ασκήσεις έχουν ενημερωθεί για να είναι συμβατές με το QGIS 3.26. Τα θέματα καλύπτουν τη διεπαφή του QGIS, βασικές έννοιες GIS, χωρική ανάλυση, μοντελοποίηση, δημιουργία και επεξεργασία δεδομένων, χαρτογραφικό σχεδιασμό και οπτικοποίηση δεδομένων.Με βελτιώσεις στην επεξεργασία, πιο αποδοτικές ροές εργασίας, συμβατότητα με δεδομένα νεφών σημείων, ανάπτυξη του Ελεγκτή Χρόνου και βελτιωμένες επιλογές συμβολογίας, είναι μια συναρπαστική στιγμή για να μάθετε QGIS!
 - [https://locatepress.com/book/dq32-es](https://locatepress.com/book/dq32-es)
-- Author(s): Kurt Menke, Carlos Lopez, Sofia Logan
-- Organization: Locate Press
-- Date: June 2025
+- Συγγραφείς: Kurt Menke, Carlos Lopez, Sofia Logan
+- Οργανισμός: Locate Press
+- Ημερομηνία: Ιούνιος 2025
 
-### Guía de ejercicios QGIS: niveles principiante, intermedio y avanzado
-Tres guías prácticas de ejercicios en QGIS (niveles principiante, intermedio y avanzado) diseñadas para la gestión y el análisis de datos geoespaciales del Servicio Geológico Colombiano mediante soluciones de software libre y de código abierto.
+### Οδηγός ασκήσεων QGIS: επίπεδα αρχάριου, μέσου και προχωρημένου
+Τρεις πρακτικοί οδηγοί ασκήσεων στο QGIS (επίπεδα αρχάριου, μέσου και προχωρημένου) σχεδιασμένοι για τη διαχείριση και ανάλυση γεωχωρικών δεδομένων της Κολομβιανής Γεωλογικής Υπηρεσίας μέσω λύσεων ελεύθερου και ανοιχτού λογισμικού.
 - [https://www2.sgc.gov.co/Publicaciones/Cientificas/Paginas/Guias.aspx](https://www2.sgc.gov.co/Publicaciones/Cientificas/Paginas/Guias.aspx)
 - Συγγραφέας(ες): Samuel Mesa, Jaime Garzón, Luis Salas
 - Οργανισμός: Servicio Geológico Colombiano
-- Date: Enero 2026
+- Ημερομηνία: Ιανουάριος 2026
 
 ## Τουρκικά
 ### Γεωλογικές Εφαρμογές με Γεωγραφικά Συστήματα Πληροφοριών Ανοιχτού Κώδικα

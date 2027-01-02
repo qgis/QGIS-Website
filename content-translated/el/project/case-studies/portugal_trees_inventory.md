@@ -7,61 +7,62 @@ featured: true
 section: έργο
 sidebar: true
 thumbnail: images/portugal_trees_inventory3.webp
-title: Using QGIS and Mergin Maps for creating urban tree inventories in Portugal
+title: Χρήση QGIS και Mergin Maps για τη δημιουργία απογραφών αστικών δέντρων στην
+  Πορτογαλία
 type: case-study
 
 ---
 {{<content-start >}}
-# Using QGIS and Mergin Maps for creating urban tree inventories in Portugal
+# Χρήση QGIS και Mergin Maps για τη δημιουργία απογραφών αστικών δέντρων στην Πορτογαλία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>June 08, 2025</span>
+  <span>08 Ιουνίου 2025</span>
 </p>
 
-NaturalGIS \[<https://www.naturalgis.pt>\] is a Portuguese company specializing in Geographic Information Systems (GIS), with a particular focus on QGIS and PostGIS technologies. Their core business encompasses providing technical support, training and development of custom GIS solutions including WebGIS platforms and QGIS plugins.
+Η NaturalGIS \[<https://www.naturalgis.pt>\] είναι μια πορτογαλική εταιρεία που εξειδικεύεται στα Γεωγραφικά Συστήματα Πληροφοριών (GIS), με ιδιαίτερη έμφαση στις τεχνολογίες QGIS και PostGIS. Η κύρια δραστηριότητά της περιλαμβάνει την παροχή τεχνικής υποστήριξης, εκπαίδευσης και ανάπτυξης προσαρμοσμένων λύσεων GIS συμπεριλαμβανομένων πλατφορμών WebGIS και πρόσθετων QGIS.
 
-Mergin Maps \[<https://merginmaps.com>\] is a geospatial data platform that enables field data collection and synchronization using QGIS. Its core business is providing tools for offline mobile mapping and collaborative GIS workflows. The service is widely used in environmental monitoring, telecommunications, agriculture or asset management.
+Το Mergin Maps \[<https://merginmaps.com>\] είναι μια πλατφόρμα γεωχωρικών δεδομένων που επιτρέπει τη συλλογή δεδομένων πεδίου και τον συγχρονισμό χρησιμοποιώντας QGIS. Η κύρια δραστηριότητά του είναι η παροχή εργαλείων για χαρτογράφηση κινητών εκτός σύνδεσης και συνεργατικές ροές εργασίας GIS. Η υπηρεσία χρησιμοποιείται ευρέως στην περιβαλλοντική παρακολούθηση, τις τηλεπικοινωνίες, τη γεωργία ή τη διαχείριση περιουσιακών στοιχείων.
 
-In 2021, the Portuguese government passed a law governing the management of trees in urban areas that requires municipalities to publish an inventory of all trees on urban public land. NaturalGIS is using QGIS Mergin Maps to conduct surveys to create urban tree inventories in several Portuguese municipalities (i.e. Mação, Palmela, Lourinhã and Soure). The combination of QGIS and Mergin Maps allows the creation of a custom data structure to match the requirements of the regulations while providing a simplified mobile interface for non-technical users to collect accurate survey data.
+Το 2021, η πορτογαλική κυβέρνηση ψήφισε νόμο που διέπει τη διαχείριση των δέντρων σε αστικές περιοχές ο οποίος απαιτεί από τους δήμους να δημοσιεύσουν μια απογραφή όλων των δέντρων σε αστική δημόσια γη. Η NaturalGIS χρησιμοποιεί QGIS Mergin Maps για τη διεξαγωγή ερευνών για τη δημιουργία απογραφών αστικών δέντρων σε αρκετούς πορτογαλικούς δήμους (π.χ. Mação, Palmela, Lourinhã και Soure). Ο συνδυασμός QGIS και Mergin Maps επιτρέπει τη δημιουργία μιας προσαρμοσμένης δομής δεδομένων που ανταποκρίνεται στις απαιτήσεις των κανονισμών ενώ παρέχει μια απλοποιημένη κινητή διεπαφή για μη τεχνικούς χρήστες για τη συλλογή ακριβών δεδομένων έρευνας.
 
 <figure>
   <img src="../images/portugal_trees_inventory1.webp" class="align-right" alt="Simple user interface makes Mergin Maps easy to use for non-technical users" />
-  <figcaption>Simple user interface makes Mergin Maps easy to use for non-technical users</figcaption>
+  <figcaption>Η απλή διεπαφή χρήστη κάνει το Mergin Maps εύκολο στη χρήση για μη τεχνικούς χρήστες</figcaption>
 </figure>
 
-## Designing a Regulatory-Compliant Tree Survey with QGIS
-The regulation dictates that the following information must be collected for each tree that is on municipal owned land:
-- Species or other special class
-- Dimensions (total height, diameter, etc.)
-- Approximate age
-- Health status
-- Geolocation
-- Reasons for protective status (if any)
+## Σχεδιασμός Έρευνας Δέντρων Συμβατής με τους Κανονισμούς με QGIS
+Ο κανονισμός υπαγορεύει ότι οι ακόλουθες πληροφορίες πρέπει να συλλέγονται για κάθε δέντρο που βρίσκεται σε δημοτική γη:
+- Είδος ή άλλη ειδική κλάση
+- Διαστάσεις (συνολικό ύψος, διάμετρος, κ.λπ.)
+- Κατά προσέγγιση ηλικία
+- Κατάσταση υγείας
+- Γεωεντοπισμός
+- Λόγοι προστατευόμενου καθεστώτος (εάν υπάρχει)
 
-In order to confirm proper identification of the trees, photographs are also taken of the trunk, stems, leaves and any fruit/cones. Additional details such as the type of soil where the tree is planted, irrigation system, canopy size, signs of disease/distress or defects and other information are also collected.
+Προκειμένου να επιβεβαιωθεί η σωστή ταυτοποίηση των δέντρων, λαμβάνονται επίσης φωτογραφίες του κορμού, των κλαδιών, των φύλλων και τυχόν καρπών/κώνων. Συλλέγονται επίσης επιπρόσθετες λεπτομέρειες όπως ο τύπος του εδάφους όπου είναι φυτεμένο το δέντρο, το σύστημα άρδευσης, το μέγεθος της κόμης, σημάδια ασθένειας/δυσφορίας ή ελαττώματα και άλλες πληροφορίες.
 
-The project was designed using QGIS and the data was hosted on their own server with a deployment of Mergin Maps Community Edition (CE), a version of Mergin Maps published under the GNU AGPL-3 license.
+Το έργο σχεδιάστηκε χρησιμοποιώντας QGIS και τα δεδομένα φιλοξενήθηκαν στον δικό τους διακομιστή με μια ανάπτυξη του Mergin Maps Community Edition (CE), μια έκδοση του Mergin Maps που δημοσιεύθηκε υπό την άδεια GNU AGPL-3.
 
-The project setup used some conditional visibility and photo attachment widgets. Due to the large number of photos needed to collect for the project, a feature in Mergin Maps that restricts photo downloads for each device was used. To further save device storage, each day a script was run using the Mergin Maps CLI (Command Line Interface) tools to remove the photos from the project and store them on a web server. Then a link to the photo was stored in a dedicated field in the survey layer which allowed the photo to be previewed in the app.
+Η διαμόρφωση του έργου χρησιμοποίησε κάποια widgets υπό όρους ορατότητας και επισύναψης φωτογραφιών. Λόγω του μεγάλου αριθμού φωτογραφιών που έπρεπε να συλλεχθούν για το έργο, χρησιμοποιήθηκε μια λειτουργία στο Mergin Maps που περιορίζει τις λήψεις φωτογραφιών για κάθε συσκευή. Για περαιτέρω εξοικονόμηση χώρου αποθήκευσης της συσκευής, κάθε μέρα εκτελούνταν ένα script χρησιμοποιώντας τα εργαλεία Mergin Maps CLI (Command Line Interface) για την αφαίρεση των φωτογραφιών από το έργο και την αποθήκευσή τους σε έναν web server. Στη συνέχεια ένας σύνδεσμος προς τη φωτογραφία αποθηκεύονταν σε ένα αποκλειστικό πεδίο στο επίπεδο έρευνας που επέτρεπε την προεπισκόπηση της φωτογραφίας στην εφαρμογή.
 
 <figure>
   <img src="../images/portugal_trees_inventory2.webp" class="align-right" alt="Mobile forms were set up in QGIS project and transferred to Mergin Maps" />
-  <figcaption>Mobile forms were set up in QGIS project and transferred to Mergin Maps</figcaption>
+  <figcaption>Οι κινητές φόρμες ρυθμίστηκαν στο έργο QGIS και μεταφέρθηκαν στο Mergin Maps</figcaption>
 </figure>
 
-## Data collection optimised for mobile use
-The data was collected by teams of 2-4 surveyors in each municipality. Typically they could collect data at a pace of about 150 trees per day on average. The mobile-optimised interface for Mergin Maps made it easy for non-technical users to learn the data collection methods quickly.
+## Συλλογή δεδομένων βελτιστοποιημένη για κινητή χρήση
+Τα δεδομένα συλλέχθηκαν από ομάδες 2-4 ερευνητών σε κάθε δήμο. Τυπικά μπορούσαν να συλλέγουν δεδομένα με ρυθμό περίπου 150 δέντρων ανά ημέρα κατά μέσο όρο. Η βελτιστοποιημένη για κινητά διεπαφή του Mergin Maps έκανε εύκολο για μη τεχνικούς χρήστες να μάθουν γρήγορα τις μεθόδους συλλογής δεδομένων.
 
-Once the initial inventory was collected by the team, they would carry out a handover process to train the local municipality team on how to manage the project in QGIS and update the data in the app as needed. The use of QGIS and Mergin Maps for this project ensured that the tree inventory could be collected accurately and in a timely manner.
+Μόλις η αρχική απογραφή συλλέχθηκε από την ομάδα, θα πραγματοποιούσαν μια διαδικασία παράδοσης για την εκπαίδευση της τοπικής ομάδας του δήμου σχετικά με το πώς να διαχειρίζονται το έργο στο QGIS και να ενημερώνουν τα δεδομένα στην εφαρμογή όπως απαιτείται. Η χρήση QGIS και Mergin Maps για αυτό το έργο διασφάλισε ότι η απογραφή των δέντρων μπορούσε να συλλεχθεί με ακρίβεια και έγκαιρα.
 
 <figure>
   <img src="../images/portugal_trees_inventory3.webp" class="align-right" alt="The QGIS project used for the inventory" />
-  <figcaption>The QGIS project used for the inventory</figcaption>
+  <figcaption>Το έργο QGIS που χρησιμοποιήθηκε για την απογραφή</figcaption>
 </figure>
 
 ## Συντάκτης
-Giovanni Manghi B.Sc. in Biology, is co-owner and CTO at NaturalGIS located in Évora, Portugal.
+Ο Giovanni Manghi B.Sc. στη Βιολογία, είναι συνιδιοκτήτης και CTO στην NaturalGIS με έδρα το Évora, Πορτογαλία.
 
 {{<content-end >}}

@@ -7,50 +7,50 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/india_hyderabad1.png
-title: QGIS Trainings at NIRD Jaipur Centre, India
+title: Εκπαιδεύσεις QGIS στο Κέντρο NIRD Jaipur, Ινδία
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS Trainings at NIRD Jaipur Centre, India
+# Εκπαιδεύσεις QGIS στο Κέντρο NIRD Jaipur, Ινδία
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>July 01, 2012</span>
+  <span>01 Ιουλίου 2012</span>
 </p>
 
 ![](../images/india_hyderabad1.png)
 
-The National Institute of Rural Development (NIRD) is an Apex institute of Ministry of Rural Development, Government of India. Headquarter is located at Hyderabad city of India and it has three sub centres at Guwahati, Jaipur and Patna city. Jaipur city is capital of Rajasthan State (North Western side of country). The NIRD Jaipur Centre is actively involved in short (mostly 5 days including one-day handheld GPS survey and local visit) residential GIS trainings for middle level government officials of North Indian States. Reputed NGOs and Scholars are also trained if interested. Trainings are fully sponsored by NIRD and participants are to bear only their travel expenses. The author is working in NIRD Jaipur centre as an Assistant Professor and coordinating GIS and Watershed related trainings at the centre. Initially at the time of his posting at Headquarter of NIRD at Hyderabad, he was involved in GIS trainings with commercial software like ArcGIS and ERDAS. After getting opportunity of a two days training on QuantumGIS at IIT Madras in 2009, it was felt that the Open Source GIS can fulfil the need of Rural Development sector of India. The version learnt in training was QGIS 1.0.2. The training feedback was provided to seniors and it was recommended to introduce QGIS in further trainings but apprehensions were there in accepting the software in mainstream of trainings. Software was then pursued for the personal use for one year and its new versions were checked for the enhanced functionalities. During this whenever author was course coordinator in training, he used QGIS in trainings for introduction and feedbacks.
-## QGIS is used for all GIS training courses
+Το National Institute of Rural Development (NIRD) είναι ένα ανώτατο ινστιτούτο του Υπουργείου Αγροτικής Ανάπτυξης της Κυβέρνησης της Ινδίας. Η έδρα του βρίσκεται στην πόλη Hyderabad της Ινδίας και διαθέτει τρία υποκέντρα στις πόλεις Guwahati, Jaipur και Patna. Η πόλη Jaipur είναι πρωτεύουσα της Πολιτείας Rajasthan (βορειοδυτική πλευρά της χώρας). Το Κέντρο NIRD Jaipur συμμετέχει ενεργά σε σύντομες (κυρίως 5 ημερών, συμπεριλαμβανομένης μίας μονοήμερης έρευνας GPS χειρός και τοπικής επίσκεψης) δια ζώσης εκπαιδεύσεις GIS για μεσαίου επιπέδου κυβερνητικούς υπαλλήλους των Βορειοϊνδικών Πολιτειών. Εκπαιδεύονται επίσης αξιόλογες ΜΚΟ και μελετητές, εάν ενδιαφέρονται. Οι εκπαιδεύσεις χρηματοδοτούνται πλήρως από το NIRD και οι συμμετέχοντες καλούνται να καλύψουν μόνο τα έξοδα ταξιδιού τους. Ο συγγραφέας εργάζεται στο κέντρο NIRD Jaipur ως Επίκουρος Καθηγητής και συντονίζει εκπαιδεύσεις σχετικές με GIS και Λεκάνες Απορροής στο κέντρο. Αρχικά, κατά την τοποθέτησή του στην έδρα του NIRD στο Hyderabad, ασχολήθηκε με εκπαιδεύσεις GIS με εμπορικό λογισμικό όπως το ArcGIS και το ERDAS. Αφού του δόθηκε η ευκαιρία μιας διήμερης εκπαίδευσης στο QuantumGIS στο IIT Madras το 2009, διαπιστώθηκε ότι το GIS Ανοικτού Κώδικα μπορεί να καλύψει τις ανάγκες του τομέα Αγροτικής Ανάπτυξης της Ινδίας. Η έκδοση που διδάχθηκε στην εκπαίδευση ήταν η QGIS 1.0.2. Τα σχόλια της εκπαίδευσης υποβλήθηκαν στους ανωτέρους και προτάθηκε η εισαγωγή του QGIS σε περαιτέρω εκπαιδεύσεις, αλλά υπήρχαν επιφυλάξεις ως προς την αποδοχή του λογισμικού στο κύριο ρεύμα των εκπαιδεύσεων. Στη συνέχεια, το λογισμικό χρησιμοποιήθηκε για προσωπική χρήση για ένα έτος και ελέγχονταν οι νέες του εκδόσεις για τις βελτιωμένες λειτουργικότητες. Κατά τη διάρκεια αυτής της περιόδου, όποτε ο συγγραφέας ήταν συντονιστής μαθήματος σε εκπαίδευση, χρησιμοποιούσε το QGIS στις εκπαιδεύσεις για εισαγωγή και ανατροφοδότηση.
+## Το QGIS χρησιμοποιείται για όλα τα μαθήματα εκπαίδευσης GIS
 <figure>
 <img src="../images/india_hyderabad2.jpg" class="align-right" alt="india_hyderabad2.jpg" />
-<figcaption>QGIS training course at NIRD Jaipur Centre</figcaption>
+<figcaption>Μάθημα εκπαίδευσης QGIS στο Κέντρο NIRD Jaipur</figcaption>
 </figure>
 
-Since creation of NIRD Jaipur centre, only QuantumGIS is being used for all GIS trainings at the centre. Further it is being messaged and advised in all trainings that no commercial GIS software should be purchased at District (administrative unit in India after Nation and State) and below, if real requirement is not felt and this saving may be used for purchase of hardware like GPSs, computers etc.
+Από τη δημιουργία του κέντρου NIRD Jaipur, χρησιμοποιείται μόνο το QuantumGIS για όλες τις εκπαιδεύσεις GIS στο κέντρο. Επιπλέον, σε όλες τις εκπαιδεύσεις μεταφέρεται το μήνυμα και δίνεται η συμβουλή ότι δεν πρέπει να αγοράζεται εμπορικό λογισμικό GIS σε επίπεδο District (διοικητική μονάδα της Ινδίας μετά το Έθνος και την Πολιτεία) και κάτω, εάν δεν διαπιστώνεται πραγματική ανάγκη, και αυτή η εξοικονόμηση μπορεί να χρησιμοποιηθεί για την αγορά υλικού όπως GPS, υπολογιστές κ.λπ.
 
-There is a question why QGIS only when other software like uDig, MapWindow, gvSIG, GRASS are also there. The answer lies in the facts that QGIS is an OSGeo incubated project, less complex, its development is very fast and associated with huge community of users and developers and lastly authors expertise. With its latest version of 1.8, software is capable of satisfying the all needs of grass root rural development executors in India with satisfying the present queries and wishes for future.
+Υπάρχει το ερώτημα γιατί μόνο QGIS, όταν υπάρχουν επίσης και άλλα λογισμικά όπως τα uDig, MapWindow, gvSIG, GRASS. Η απάντηση έγκειται στο ότι το QGIS είναι ένα έργο υπό επώαση του OSGeo, λιγότερο πολύπλοκο, η ανάπτυξή του είναι πολύ γρήγορη και συνδέεται με μια τεράστια κοινότητα χρηστών και προγραμματιστών και, τέλος, στην εμπειρία του συγγραφέα. Με την τελευταία του έκδοση 1.8, το λογισμικό είναι ικανό να ικανοποιήσει όλες τις ανάγκες των φορέων υλοποίησης αγροτικής ανάπτυξης βάσης στην Ινδία, καλύπτοντας τα τρέχοντα ερωτήματα και τις μελλοντικές επιθυμίες.
 
-The applications of software during training are generally concentrated on Watershed and Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS) as these two are land based flagships of Government of India. Local Open Source Raster and Vector data are used in exercises. Participants are encouraged to come with their own or departmental data if available to work. Training is provided in lab equipped with 15 computers of i5, 8GB RAM and Windows7 OS. Per training number of trainees remains between 20-30.
+Οι εφαρμογές του λογισμικού κατά την εκπαίδευση επικεντρώνονται γενικά στη Λεκάνη Απορροής και στο Mahatma Gandhi National Rural Employment Guarantee Scheme (MGNREGS), καθώς αυτά τα δύο είναι εμβληματικά προγράμματα βασισμένα στη γη της Κυβέρνησης της Ινδίας. Στις ασκήσεις χρησιμοποιούνται τοπικά δεδομένα Raster και Vector Ανοικτού Κώδικα. Οι συμμετέχοντες ενθαρρύνονται να έρθουν με δικά τους ή υπηρεσιακά δεδομένα, εάν διαθέτουν, για να εργαστούν. Η εκπαίδευση παρέχεται σε εργαστήριο εξοπλισμένο με 15 υπολογιστές i5, 8GB RAM και λειτουργικό σύστημα Windows7. Ανά εκπαίδευση ο αριθμός των εκπαιδευομένων κυμαίνεται μεταξύ 20-30.
 
 <figure>
 <img src="../images/india_hyderabad3.png" class="align-right" alt="india_hyderabad3.png" />
-<figcaption>Conducted QGIS training courses and participants</figcaption>
+<figcaption>Διεξαχθέντα μαθήματα εκπαίδευσης QGIS και συμμετέχοντες</figcaption>
 </figure>
 
-General topics covered are basic introduction to the GIS and QGIS software , major tool bars, plug-in structure, geo-referencing, creation/editing of vector data, clip (Raster/Vector), merge, terrain analysis, contours, .csv to .shp layer, .shp to .kml and vice versa, handling GPS data, Interpolation, table editing/query, field calculator, print composer etc. and some basic analysis on vector data. Apart from introduction to various help links available, a LinkedIn group for participants has been created for post training support.
+Τα γενικά θέματα που καλύπτονται είναι βασική εισαγωγή στα λογισμικά GIS και QGIS, τις κύριες γραμμές εργαλείων, τη δομή των προσθέτων, τη γεωαναφορά, τη δημιουργία/επεξεργασία διανυσματικών δεδομένων, clip (Raster/Vector), merge, ανάλυση εδάφους, ισοϋψείς καμπύλες, επίπεδο .csv σε .shp, .shp σε .kml και αντίστροφα, διαχείριση δεδομένων GPS, Παρεμβολή, επεξεργασία/ερώτηση πινάκων, υπολογιστής πεδίων, συνθέτης εκτύπωσης κ.λπ. και μερική βασική ανάλυση σε διανυσματικά δεδομένα. Εκτός από την εισαγωγή στους διάφορους διαθέσιμους συνδέσμους βοήθειας, έχει δημιουργηθεί μια ομάδα στο LinkedIn για τους συμμετέχοντες για υποστήριξη μετά την εκπαίδευση.
 
-Number of QGIS-based trainings conducted by author with participants' details is shown in the table:
+Ο αριθμός των εκπαιδεύσεων βασισμένων στο QGIS που διεξήγαγε ο συγγραφέας με τα στοιχεία των συμμετεχόντων φαίνεται στον πίνακα:
 ## Επιτυχία
-Every month training is conducted with 20-30 participants so this number is increasing every month. Training feedbacks are remaining very positive and encouraging. Certificates are provided to the participants after completion of training. Presently handouts are being supplied to the participants in hard copy and tutorial, software and practice data in soft copies but plan is there to create DVDs containing screen-recorded lectures/demo of various topics in Hindi and English language. In future certificate and diploma programmes may also be initiated.
+Κάθε μήνα διεξάγεται εκπαίδευση με 20-30 συμμετέχοντες, οπότε αυτός ο αριθμός αυξάνεται κάθε μήνα. Τα σχόλια των εκπαιδεύσεων παραμένουν πολύ θετικά και ενθαρρυντικά. Μετά την ολοκλήρωση της εκπαίδευσης παρέχονται πιστοποιητικά στους συμμετέχοντες. Προς το παρόν, στους συμμετέχοντες παρέχονται σημειώσεις σε έντυπη μορφή και tutorial, λογισμικό και δεδομένα εξάσκησης σε ψηφιακή μορφή, αλλά υπάρχει το σχέδιο δημιουργίας DVD που θα περιέχουν βιντεοσκοπημένες διαλέξεις/επίδειξη διαφόρων θεμάτων στις γλώσσες Hindi και Αγγλικά. Στο μέλλον μπορεί επίσης να ξεκινήσουν προγράμματα πιστοποίησης και διπλώματος.
 ## Συντάκτης
 <figure>
 <img src="../images/india_hyderabadaut.png" class="align-left" alt="india_hyderabadaut.png" />
 <figcaption>H K Solanki</figcaption>
 </figure>
 
-This article was contributed in July 2012 by H K Solanki, Assistant professor, NIRD Jaipur centre, Website: <http://www.nird.org.in>
+Το άρθρο αυτό συνεισφέρθηκε τον Ιούλιο του 2012 από τον H K Solanki, Assistant professor, κέντρο NIRD Jaipur. Ιστοσελίδα: <http://www.nird.org.in>
 
 {{<content-end >}}

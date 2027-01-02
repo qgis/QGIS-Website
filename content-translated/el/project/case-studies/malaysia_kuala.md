@@ -7,56 +7,57 @@ featured: false
 section: έργο
 sidebar: true
 thumbnail: images/malaysia_kuala1.png
-title: QGIS at the Federal Department of Town and Country Planning, Peninsular Malaysia
+title: QGIS στο Ομοσπονδιακό Τμήμα Πολεοδομικού και Χωροταξικού Σχεδιασμού, Χερσόνησος
+  της Μαλαισίας
 type: case-study
 
 ---
 {{<content-start >}}
-# QGIS at the Federal Department of Town and Country Planning, Peninsular Malaysia
+# QGIS στο Ομοσπονδιακό Τμήμα Πολεοδομικού και Χωροταξικού Σχεδιασμού, Χερσόνησος της Μαλαισίας
 <p class="is-size-6 is-italic has-text-weight-medium">
   <span class="icon">
     <i class="fas fa-calendar-alt"></i>
   </span>
-  <span>January 01, 2012</span>
+  <span>01 Ιανουαρίου 2012</span>
 </p>
 
 ## Εισαγωγή
-The Federal Department of Town and Country Planning, Peninsular Malaysia (JPBD) is a federal agency that advises matters on town and country planning. The scope of administration for the department however is limited to Peninsular Malaysia as Sabah and Sarawak in East Malaysia have their respective town planning agencies. Town and country planning is on the concurrent list in the Federal Legislation, thus, at the federal level, JPBD advises the Housing and Local Government Minister from which JPBD gets its patronage as well as to advise the National Physical Planning Council chaired by the Prime Minister. At the state level, the state director advises the State Planning Committee chaired by the Chief Minister. At the local level, JPBD advises local planning authorities on planning matters by being involved in the preparation of mandatory development plans. At Headquarters, the National Physical Plan Division prepares the National Physical Plan while four regional project offices assist in the preparation of State Structure Plans, District Local Plans and Special Area Plans. As public agencies were traditionally established base on their specialization, JPBD is the custodian of landuse information.
-## The Project
-QGIS was first introduced to the Malaysian Open Source community as a viable alternative to proprietary GIS for public agencies by JPBD at the Malaysian Government Open Source Conference (MyGOSSCON) in 2009 and to the Malaysian GIS community at the 4th National GIS Conference and Exhibition (NGIS) in 2010. JPBD has traditionally been a user of proprietary GIS thus the introduction of QGIS was a real eye opener not only from the point-of-view of Open Source Software (OSS), what more, OSS GIS. Open source philosophy was different thus QGIS felt alien, unsure and unsafe, not surprisingly the idea to use QGIS did not receive much support internally, in fact, it faced resistance in 2010 from the top managment all the way down to the support group.
+Το Ομοσπονδιακό Τμήμα Πολεοδομικού και Χωροταξικού Σχεδιασμού της Χερσονήσου της Μαλαισίας (JPBD) είναι ένας ομοσπονδιακός οργανισμός που συμβουλεύει σε θέματα πολεοδομικού και χωροταξικού σχεδιασμού. Το πεδίο διοίκησης του τμήματος ωστόσο περιορίζεται στη Χερσόνησο της Μαλαισίας, καθώς η Sabah και η Sarawak στην Ανατολική Μαλαισία διαθέτουν τις δικές τους υπηρεσίες πολεοδομικού σχεδιασμού. Ο πολεοδομικός και χωροταξικός σχεδιασμός περιλαμβάνεται στον κατάλογο αρμοδιοτήτων στην Ομοσπονδιακή Νομοθεσία, έτσι, σε ομοσπονδιακό επίπεδο, το JPBD συμβουλεύει τον Υπουργό Στέγασης και Τοπικής Αυτοδιοίκησης από τον οποίο λαμβάνει και την αιγίδα του, καθώς και συμβουλεύει το Εθνικό Συμβούλιο Φυσικού Σχεδιασμού υπό την προεδρία του Πρωθυπουργού. Σε επίπεδο πολιτείας, ο διευθυντής της πολιτείας συμβουλεύει την Επιτροπή Σχεδιασμού της Πολιτείας υπό την προεδρία του Επικεφαλής Υπουργού. Σε τοπικό επίπεδο, το JPBD συμβουλεύει τις τοπικές αρχές σχεδιασμού σε θέματα σχεδιασμού συμμετέχοντας στην προετοιμασία υποχρεωτικών αναπτυξιακών σχεδίων. Στην Έδρα, η Διεύθυνση Εθνικού Φυσικού Σχεδίου προετοιμάζει το Εθνικό Φυσικό Σχέδιο ενώ τέσσερα περιφερειακά γραφεία έργων βοηθούν στην προετοιμασία των Σχεδίων Δομής Πολιτειών, των Τοπικών Σχεδίων Διαμερισμάτων και των Σχεδίων Ειδικών Περιοχών. Καθώς οι δημόσιοι οργανισμοί παραδοσιακά ιδρύονταν βάσει της εξειδίκευσής τους, το JPBD είναι ο θεματοφύλακας της πληροφορίας χρήσεων γης.
+## Το Έργο
+Το QGIS εισήχθη για πρώτη φορά στην μαλαισιανή κοινότητα Ανοικτού Κώδικα ως βιώσιμη εναλλακτική λύση στο ιδιόκτητο GIS για δημόσιους οργανισμούς από το JPBD στο Μαλαισιανό Συνέδριο Ανοικτού Κώδικα της Κυβέρνησης (MyGOSSCON) το 2009 και στην μαλαισιανή κοινότητα GIS στο 4ο Εθνικό Συνέδριο και Έκθεση GIS (NGIS) το 2010. Το JPBD παραδοσιακά ήταν χρήστης ιδιόκτητου GIS, έτσι η εισαγωγή του QGIS ήταν ένα πραγματικό άνοιγμα ματιών όχι μόνο από την άποψη του Λογισμικού Ανοικτού Κώδικα (OSS), πόσο μάλλον, OSS GIS. Η φιλοσοφία του ανοικτού κώδικα ήταν διαφορετική έτσι το QGIS φαινόταν ξένο, αβέβαιο και ανασφαλές, δεν προκαλεί έκπληξη ότι η ιδέα χρήσης του QGIS δεν έλαβε μεγάλη υποστήριξη εσωτερικά, στην πραγματικότητα, αντιμετώπισε αντίσταση το 2010 από την ανώτατη διοίκηση έως και την ομάδα υποστήριξης.
 
 <figure>
 <img src="../images/malaysia_kuala1.png" class="align-right" alt="malaysia_kuala1.png" />
 <figcaption>MyGOSSCON, 2009</figcaption>
 </figure>
 
-On the opposite side, request for technical talks on QGIS came from other technical agencies which JPBD gave to the Ministry of Works and the Department of Irrigation and Drainage. Other works to promote QGIS from JPBD came in the form of newsletter articles on QGIS to the Open Source Competency Centre (OSCC) at the Prime Minister\'s Department and articles introducing QGIS to the Survey Department\'s GIS Bulletin and the Ministry of Natural Resource\'s Public Sector GeoSpatial Bulletin. In the meantime, JPBD researched on developing a slope analysis module for QGIS\'s Windows and Ubuntu version.
+Από την άλλη πλευρά, αιτήματα για τεχνικές ομιλίες σχετικά με το QGIS προήλθαν από άλλες τεχνικές υπηρεσίες στις οποίες το JPBD απευθύνθηκε στο Υπουργείο Έργων και στο Τμήμα Άρδευσης και Αποστράγγισης. Άλλες εργασίες προώθησης του QGIS από το JPBD ήρθαν με τη μορφή άρθρων ενημερωτικού δελτίου για το QGIS προς το Κέντρο Ικανοτήτων Ανοικτού Κώδικα (OSCC) στο Τμήμα του Πρωθυπουργού και άρθρων που εισάγουν το QGIS στο GIS Bulletin του Τμήματος Τοπογραφίας και στο Public Sector GeoSpatial Bulletin του Υπουργείου Φυσικών Πόρων. Εν τω μεταξύ, το JPBD ερεύνησε την ανάπτυξη ενός module ανάλυσης κλίσης για την έκδοση Windows και Ubuntu του QGIS.
 
-The study highlighted pros and cons of customizing a module and the high level of commitment from the management needed to ensure its continual success and adoption. In 2011, JPBD began to further research on QGIS more as an analytical tool rather than a mapping tool in order to pioneer untapped modules or new approaches at exploiting QGIS.
+Η μελέτη ανέδειξε τα υπέρ και τα κατά της προσαρμογής ενός module και το υψηλό επίπεδο δέσμευσης από τη διοίκηση που απαιτείται για να διασφαλιστεί η συνεχής επιτυχία και υιοθέτησή του. Το 2011, το JPBD άρχισε να ερευνά περαιτέρω το QGIS περισσότερο ως αναλυτικό εργαλείο παρά ως εργαλείο χαρτογράφησης προκειμένου να πρωτοπορήσει σε αναξιοποίητα modules ή νέες προσεγγίσεις αξιοποίησης του QGIS.
 
-The department eventually promoted the QGIS-GRASS package instead of merely QGIS as it was found to be most powerful and helpful for town planning purposes such as cleaning topology error and overcoming limitations of the default standard inputs. That was merely the beginning.
+Το τμήμα τελικά προώθησε το πακέτο QGIS-GRASS αντί για απλά QGIS καθώς διαπιστώθηκε ότι είναι το πιο ισχυρό και χρήσιμο για σκοπούς πολεοδομικού σχεδιασμού όπως ο καθαρισμός σφαλμάτων τοπολογίας και η υπέρβαση των περιορισμών των προεπιλεγμένων τυπικών εισόδων. Αυτή ήταν απλώς η αρχή.
 
 <figure>
 <img src="../images/malaysia_kuala2.png" class="align-right" alt="malaysia_kuala2.png" />
-<figcaption>Northern Project Office get QGIS training</figcaption>
+<figcaption>Το Βόρειο Γραφείο Έργου λαμβάνει εκπαίδευση QGIS</figcaption>
 </figure>
 
-In order to centralize and share findings in the use of QGIS for town planning purpose which could also be use in other fields dealing with spatial analysis, an unofficial blog established by the author called "QGIS MALAYSIA" at <http://www.qgismalaysia.blogspot.com> was made to generate a QGIS community in Malaysia. External agencies seem to have more interest in QGIS than JPBD itself and upon their request, JPBD gave QGIS training to the Fire and Safety Department as well as to the Ministry of Education whom later was convinced QGIS will be their de facto GIS tool.
+Προκειμένου να συγκεντρωθούν και να κοινοποιηθούν τα ευρήματα στη χρήση του QGIS για σκοπούς πολεοδομικού σχεδιασμού τα οποία θα μπορούσαν επίσης να χρησιμοποιηθούν σε άλλους τομείς που ασχολούνται με χωρική ανάλυση, δημιουργήθηκε ένα ανεπίσημο blog από τον συγγραφέα με το όνομα "QGIS MALAYSIA" στο <http://www.qgismalaysia.blogspot.com> για τη δημιουργία μιας κοινότητας QGIS στη Μαλαισία. Οι εξωτερικές υπηρεσίες φαίνεται να έχουν μεγαλύτερο ενδιαφέρον για το QGIS από το ίδιο το JPBD και κατόπιν αιτήματός τους, το JPBD παρείχε εκπαίδευση QGIS στο Τμήμα Πυροσβεστικής και Ασφάλειας καθώς και στο Υπουργείο Παιδείας το οποίο αργότερα πείστηκε ότι το QGIS θα είναι το de facto εργαλείο GIS τους.
 
-Hearing this, JPBD\'s Research and Development Division took the initiative and requested for QGIS training and subsequently 12 persons were trained. Word of mouth (a godsend thing, though at times, extremely detrimental) spread that QGIS was indeed user-friendly, easy to use and at par with proprietary GIS in mapping task and could take on proprietary GIS when optimized with GRASS modules.
+Ακούγοντας αυτό, η Διεύθυνση Έρευνας και Ανάπτυξης του JPBD πήρε την πρωτοβουλία και ζήτησε εκπαίδευση QGIS και στη συνέχεια εκπαιδεύτηκαν 12 άτομα. Η από στόμα σε στόμα διάδοση (ένα θεϊκό δώρο, αν και μερικές φορές εξαιρετικά επιζήμιο) διαδόθηκε ότι το QGIS ήταν πράγματι φιλικό προς τον χρήστη, εύκολο στη χρήση και στο ίδιο επίπεδο με το ιδιόκτητο GIS σε εργασίες χαρτογράφησης και μπορούσε να αντιμετωπίσει το ιδιόκτητο GIS όταν βελτιστοποιηθεί με modules GRASS.
 
-Interest in QGIS stirred and in 2012, with the support of all project office directors, an all-out effort was undertaken by the National Landuse Information Division that spearheaded QGIS to train the 4 project offices as they hold the greatest number of GIS users. By the end of 2012, it is anticipated that at least 320 staff throughout JPBD will use QGIS which accounts for approximately 90 % of GIS users in the department.
+Το ενδιαφέρον για το QGIS ανακινήθηκε και το 2012, με την υποστήριξη όλων των διευθυντών των γραφείων έργων, αναλήφθηκε μια συνολική προσπάθεια από τη Διεύθυνση Εθνικής Πληροφορίας Χρήσεων Γης που ηγήθηκε του QGIS για την εκπαίδευση των 4 γραφείων έργων καθώς διαθέτουν τον μεγαλύτερο αριθμό χρηστών GIS. Μέχρι το τέλος του 2012, αναμένεται ότι τουλάχιστον 320 υπάλληλοι σε όλο το JPBD θα χρησιμοποιούν QGIS που αντιστοιχεί σε περίπου 90 % των χρηστών GIS στο τμήμα.
 
-That is not all. States town planning departments have also requested QGIS training such as Perak including strong interest from poorer states like Perlis and Kelantan. If this catches on, it is anticipated that the use of QGIS may dominate states planning departments and even extend to local planning authorities, many of which are not wealthy. In the meantime, JPBD is seriously studying the use of the QGIS-PosgreSQL-PostGIS package for every planning office\'s client GIS-geodatabase server structure to serve as the foundation of JPBD\'s integrated landuse (iPLAN) network.
-## Outcome from using QGIS
-- On the assumption of RM10,000 per proprietary GIS licence, the use of 320 QGIS installations will help save the federal government RM3,200,000;
-- A total eradication of pirate GIS and increasing trust and confidence in the use of OSS in general and specifically OSS GIS;
-- QGIS training has been simplier to manage. This means cross-learning between staff, divisions, public agencies and even local planning authorities that use QGIS can be more effective because the GIS used is uniform;
-- The use of QGIS helps towards synergy with a PostgreSQL-PostGIS geodatabase which the department is planning to use as the foundation of landuse geodatabase throughout Peninsular Malaysia.
-- It has been faster to process data verification and clean topology error.
-- Users become more courageous and begin to venture into Google Maps and other Internet sources for secondary information;
-- QGIS being user-friendly encourages users to be more adventureous and explore the many plugins available to their advantage and make their task easier.
-- GIS a complex tool becomes a friend rather than a hinderance.
+Αυτό δεν είναι όλα. Τα τμήματα πολεοδομικού σχεδιασμού των Πολιτειών έχουν επίσης ζητήσει εκπαίδευση QGIS όπως η Perak συμπεριλαμβανομένου έντονου ενδιαφέροντος από φτωχότερες πολιτείες όπως η Perlis και η Kelantan. Εάν αυτό εδραιωθεί, αναμένεται ότι η χρήση του QGIS μπορεί να κυριαρχήσει στα τμήματα σχεδιασμού των πολιτειών και ακόμη να επεκταθεί στις τοπικές αρχές σχεδιασμού, πολλές από τις οποίες δεν είναι εύπορες. Εν τω μεταξύ, το JPBD μελετά σοβαρά τη χρήση του πακέτου QGIS-PosgreSQL-PostGIS για τη δομή διακομιστή GIS-geodatabase πελάτη κάθε γραφείου σχεδιασμού ώστε να αποτελέσει το θεμέλιο του ολοκληρωμένου δικτύου χρήσεων γης (iPLAN) του JPBD.
+## Αποτελέσματα από τη χρήση του QGIS
+- Βάσει της υπόθεσης RM10,000 ανά άδεια ιδιόκτητου GIS, η χρήση 320 εγκαταστάσεων QGIS θα βοηθήσει την ομοσπονδιακή κυβέρνηση να εξοικονομήσει RM3,200,000·
+- Πλήρης εξάλειψη του πειρατικού GIS και αυξανόμενη εμπιστοσύνη στη χρήση του OSS γενικά και συγκεκριμένα του OSS GIS·
+- Η εκπαίδευση QGIS είναι πιο απλή στη διαχείριση. Αυτό σημαίνει ότι η διασταυρούμενη μάθηση μεταξύ υπαλλήλων, διευθύνσεων, δημόσιων οργανισμών και ακόμη τοπικών αρχών σχεδιασμού που χρησιμοποιούν QGIS μπορεί να είναι πιο αποτελεσματική επειδή το GIS που χρησιμοποιείται είναι ομοιόμορφο·
+- Η χρήση του QGIS βοηθά προς τη συνέργεια με μια γεωβάση δεδομένων PostgreSQL-PostGIS την οποία το τμήμα σχεδιάζει να χρησιμοποιήσει ως θεμέλιο της γεωβάσης δεδομένων χρήσεων γης σε ολόκληρη τη Χερσόνησο της Μαλαισίας.
+- Η επαλήθευση δεδομένων και ο καθαρισμός σφαλμάτων τοπολογίας γίνονται πιο γρήγορα.
+- Οι χρήστες γίνονται πιο τολμηροί και αρχίζουν να εξερευνούν τα Google Maps και άλλες πηγές του Διαδικτύου για δευτερεύουσες πληροφορίες·
+- Το QGIS όντας φιλικό προς τον χρήστη ενθαρρύνει τους χρήστες να είναι πιο περιπετειώδεις και να εξερευνήσουν τα πολλά διαθέσιμα πρόσθετα προς όφελός τους και να κάνουν την εργασία τους ευκολότερη.
+- Το GIS, ένα πολύπλοκο εργαλείο, γίνεται φίλος αντί για εμπόδιο.
 
 ## Συντάκτης
 <figure>
@@ -64,6 +65,6 @@ That is not all. States town planning departments have also requested QGIS train
 <figcaption>Abbas Abdul Wahab</figcaption>
 </figure>
 
-This article was contributed in January 2012 by Abbas Abdul Wahab. Abbas graduated as a town planner from Gloucestershire College of Arts & Design, United Kingdom in 1980 and has a Masters of Science in GIS & Geomatic Engineering from Putra University Malaysia in 2002. He is currently the Head of the National Landuse Information Unit at the National Landuse Information Division of the Federal Department of Town & Country Planning, Peninsular Malaysia.
+Το άρθρο αυτό συνεισφέρθηκε τον Ιανουάριο του 2012 από τον Abbas Abdul Wahab. Ο Abbas αποφοίτησε ως πολεοδόμος από το Gloucestershire College of Arts & Design, Ηνωμένο Βασίλειο το 1980 και κατέχει Μεταπτυχιακό Επιστημών στην GIS & Γεωπληροφορική Μηχανική από το Πανεπιστήμιο Putra Μαλαισίας το 2002. Είναι σήμερα Επικεφαλής της Μονάδας Εθνικής Πληροφορίας Χρήσεων Γης στη Διεύθυνση Εθνικής Πληροφορίας Χρήσεων Γης του Ομοσπονδιακού Τμήματος Πολεοδομικού & Χωροταξικού Σχεδιασμού, Χερσόνησος της Μαλαισίας.
 
 {{<content-end >}}

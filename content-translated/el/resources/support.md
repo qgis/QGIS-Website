@@ -13,12 +13,12 @@ type: page
 {{<rich-box-start >}}
 
 {{<rich-content-start themeClass="coloring-6" >}}
-## ✉️ Mailing Lists
-QGIS has various mailing lists for discussing QGIS related topics.
+## ✉️ Λίστες αλληλογραφίας
+Το QGIS έχει διάφορες λίστες αλληλογραφίας για συζήτηση θεμάτων σχετικά με το QGIS.
 
 Αν πρόκειται να υποβάλετε ερωτήματα, διαβάστε αυτό: [Πώς να υποβάλετε ένα ερώτημα για το QGIS;](faq/#how-to-ask-a-qgis-question).
 
-{{<button class="is-primary1 is-rounded" link="community/organisation/mailinglists" text="See Mailing lists" >}}
+{{<button class="is-primary1 is-rounded" link="community/organisation/mailinglists" text="Δείτε τις λίστες αλληλογραφίας" >}}
 
 {{<rich-content-end >}}
 
@@ -26,7 +26,7 @@ QGIS has various mailing lists for discussing QGIS related topics.
 ## Πριν ξεκινήσετε
 Πριν μεταβείτε για να εγγραφείτε στην ομάδα υποστήριξης της επιλογής σας, θα θέλαμε να αναφέρουμε μερικές κατευθυντήριες γραμμές για τη συμμετοχή στην κοινότητά μας:
 ### Μείνετε στο θέμα
-The forums are for sharing ideas, tools, tutorials, case studies, and questions related only to the use of QGIS (and related tools) in various fields. They are not for discussions about GIS in general or unrelated software (GIS or otherwise).
+Τα φόρουμ προορίζονται για κοινή χρήση ιδεών, εργαλείων, tutorials, μελετών περιπτώσεων και ερωτήσεων που αφορούν μόνο τη χρήση του QGIS (και σχετικών εργαλείων) σε διάφορους τομείς. Δεν προορίζονται για συζητήσεις για το GIS γενικά ή για άσχετο λογισμικό (GIS ή μη).
 ### Γλώσσα
 Επειδή είμαστε μια παγκόσμια ομάδα, όλες οι δημοσιεύσεις πρέπει να είναι στα αγγλικά (εκτός αν η ομάδα στην οποία εντάσσεστε είναι συγκεκριμένης γλώσσας). Αν έχετε δημοσίευση σε άλλη γλώσσα, παρακαλούμε παρέχετε μια μεταφρασμένη περιγραφή.
 ### Ανεπιθύμητες δημοσιεύσεις (spam)
@@ -38,7 +38,7 @@ The forums are for sharing ideas, tools, tutorials, case studies, and questions 
 ## Discourse
 Πρόσφατα ξεκινήσαμε ένα φόρουμ Discourse για υποστήριξη σχετικά με το QGIS. Με την πάροδο του χρόνου αναμένουμε να μεταφέρουμε περισσότερες από τις δραστηριότητες υποστήριξης της κοινότητάς μας σε αυτόν τον τομέα. Τα φόρουμ Discourse είναι διαθέσιμα [στη σελίδα Discourse που φιλοξενείται από την OSGEO](https://discourse.osgeo.org/tag/qgis).
 ## StackExchange
-You can ask questions on [GIS StackExchange](http://gis.stackexchange.com). If you use the tag `qgis` you’ll see all QGIS related questions and answers: http://gis.stackexchange.com/?tags=qgis
+Μπορείτε να υποβάλετε ερωτήματα στο [GIS StackExchange](http://gis.stackexchange.com). Αν χρησιμοποιήσετε την ετικέτα `qgis` θα δείτε όλες τις ερωτήσεις και απαντήσεις σχετικά με το QGIS: http://gis.stackexchange.com/?tags=qgis
 ## Κανάλια επικοινωνίας
 ### Telegram
 Υπάρχει μια ζωηρή ομάδα συνομιλίας σχετική με χρήστες και την κοινότητα (αγγλόφωνη) στο κανάλι Telegram, στην οποία μπορείτε [να ενταχθείτε εδώ](https://t.me/joinchat/Aq2V5RPoxYYhXqUPoxRWPQ).
@@ -49,7 +49,7 @@ You can ask questions on [GIS StackExchange](http://gis.stackexchange.com). If y
 ### Matrix / IRC
 Το Matrix (https://matrix.org) είναι ένα έργο για αποκεντρωμένη συνομιλία. Το QGIS έχει ένα δωμάτιο το οποίο είναι προσβάσιμο στο ψευδώνυμο **#qgis:osgeo.org** (μεταξύ άλλων) το οποίο συνδέεται με το κανάλι IRC **#qgis** του libera.chat.
 
-To use Matrix: create an account (at matrix.org is easiest, but if you have an OSGeo account you can also [use your OSGeo id as matrix id](https://wiki.osgeo.org/wiki/Matrix#Connecting_to_the_OSGeo_Matrix_Homeserver)), install a client (Element is easiest, but see https://matrix.org/ecosystem/clients/ for more), or point your browser to https://matrix.to/#/#qgis:osgeo.org.
+Για να χρησιμοποιήσετε το Matrix: δημιουργήστε έναν λογαριασμό (το matrix.org είναι το πιο εύκολο, αλλά αν έχετε λογαριασμό OSGeo μπορείτε επίσης [να χρησιμοποιήσετε το OSGeo id σας ως matrix id](https://wiki.osgeo.org/wiki/Matrix#Connecting_to_the_OSGeo_Matrix_Homeserver)), εγκαταστήστε έναν client (το Element είναι το πιο εύκολο, αλλά δείτε https://matrix.org/ecosystem/clients/ για περισσότερα), ή κατευθύνετε το πρόγραμμα περιήγησής σας στο https://matrix.to/#/#qgis:osgeo.org.
 
 Για να χρησιμοποιήσετε IRC: εγκαταστήστε έναν πελάτη IRC και συνδεθείτε στο irc://irc.libera.chat/#qgis ή κατευθύνετε το πρόγραμμα περιήγησής σας στο https://web.libera.chat/?channels=#qgis
 ### Facebook
@@ -60,16 +60,16 @@ To use Matrix: create an account (at matrix.org is easiest, but if you have an O
 Δείτε [Ομάδες Χρηστών]({{< ref "community/groups" >}}) για να μάθετε περισσότερα για τις τοπικές ομάδες χρηστών.
 ## Αναφορά Ευπαθειών Ασφαλείας
 Αν πιστεύετε ότι έχετε βρει ένα ζήτημα ασφαλείας, όπως ευπάθειες στο QGIS ή στις εξαρτήσεις του, ανατρέξτε στη [σελίδα ασφαλείας]({{< ref "resources/support/security" >}}) για λεπτομερείς πληροφορίες σχετικά με το πώς να το αναφέρετε υπεύθυνα.
-## Project Steering Committee (PSC)
-If you need to contact someone in the QGIS Project Steering Committee (PSC) for legal, trademark, funding, or administrative matters **(not for general support requests)**, please use the following mailing list or email address:
+## Επιτροπή Καθοδήγησης Έργου (PSC)
+Αν χρειαστεί να επικοινωνήσετε με κάποιον στην Επιτροπή Καθοδήγησης Έργου QGIS (PSC) για νομικά ζητήματα, εμπορικά σήματα, χρηματοδότηση ή διοικητικά θέματα **(όχι για γενικά αιτήματα υποστήριξης)**, χρησιμοποιήστε την ακόλουθη λίστα αλληλογραφίας ή διεύθυνση email:
 
-{{<rich-list listLink="https://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="QGIS PSC mailing list" listSubtitle="https://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
+{{<rich-list listLink="https://lists.osgeo.org/mailman/listinfo/qgis-psc" layoutClass="half" listTitle="Λίστα αλληλογραφίας QGIS PSC" listSubtitle="https://lists.osgeo.org/mailman/listinfo/qgis-psc" >}}
 
-{{<rich-list listLink="mailto:psc@qgis.org" layoutClass="half" listTitle="QGIS PSC email" listSubtitle="psc@qgis.org" >}}
+{{<rich-list listLink="mailto:psc@qgis.org" layoutClass="half" listTitle="Email QGIS PSC" listSubtitle="psc@qgis.org" >}}
 
-You can subscribe to the list by using the link above. Once you are subscribed, you can use the following email address to post your questions or discussion inputs: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
+Μπορείτε να εγγραφείτε στη λίστα χρησιμοποιώντας τον παραπάνω σύνδεσμο. Μόλις εγγραφείτε, μπορείτε να χρησιμοποιήσετε την ακόλουθη διεύθυνση email για να δημοσιεύσετε τα ερωτήματά σας ή τις εισφορές στη συζήτηση: [qgis-psc@lists.osgeo.org](mailto:qgis-psc@lists.osgeo.org).
 
-Alternatively, you can reach the PSC directly at [psc@qgis.org](mailto:psc@qgis.org).
-> **Note:** The PSC mailing list and email address are intended for legal, trademark, funding, or administrative matters only. For general support, please use the mailing lists or communication channels mentioned above.
+Εναλλακτικά, μπορείτε να επικοινωνήσετε απευθείας με την PSC στο [psc@qgis.org](mailto:psc@qgis.org).
+> **Σημείωση:** Η λίστα αλληλογραφίας και η διεύθυνση email της PSC προορίζονται μόνο για νομικά ζητήματα, εμπορικά σήματα, χρηματοδότηση ή διοικητικά θέματα. Για γενική υποστήριξη, χρησιμοποιήστε τις λίστες αλληλογραφίας ή τα κανάλια επικοινωνίας που αναφέρονται παραπάνω.
 
 {{<content-end >}}
