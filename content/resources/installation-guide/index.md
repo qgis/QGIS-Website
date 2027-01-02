@@ -745,7 +745,7 @@ toolbx run -c box sudo dnf update
 
 ## Binary packages (installers)
 
-Official All-in-one, signed and notarized installers for macOS can be downloaded from the [QGIS download page]({{< ref "download" >}}). They are compatible with High Sierra (10.14) and newer for Intel x64 and Apple silicon (ARM) devices.
+Official All-in-one, signed and notarized installers for macOS can be downloaded from the [QGIS download page]({{< ref "download" >}}). They are compatible with Mojave (10.14) and newer for Intel x64 and Apple silicon (ARM) devices.
 
 After downloading QGIS, open the DMG file. Drag and drop the QGIS application into the Applications folder.
 
